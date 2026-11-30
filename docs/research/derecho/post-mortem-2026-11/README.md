@@ -273,7 +273,9 @@ Por pedido del usuario, todo el trabajo local pasó a `main` de `Atenex_nova`, e
 | `9263eb1` | `chore(repo-context)`: el lanzador MCP rechaza a Codex (cambio local previo del usuario) |
 | `c9814e5` | `feat(frontend)`: citas literales, verificación y rol de fuente en la UI |
 | `bca8b10` | `feat(scripts)`: herramientas de investigación jurídica de `scripts/` (271 archivos, sin cambios) |
-| siguientes | `docs`: documentación de producto, investigación (catálogo, post mortem, ledger) y archivo |
+| `ef60a2f` | `docs`: contrato de producto, arquitectura, API, figura de módulos y plan |
+| `3579e28` | `docs(research)`: catálogo de resultados, benchmark de exámenes, este post mortem y ledger |
+| `5af93a6` | `docs(archive)`: registro de limpieza y snapshots superados |
 
 - **Antes de versionar.**
   - Escaneo de secretos sobre los 642 archivos: claves de API, tokens y llaves privadas, sin hallazgos.
@@ -282,4 +284,4 @@ Por pedido del usuario, todo el trabajo local pasó a `main` de `Atenex_nova`, e
 - **Fuera de git.**
   - `stash@{0}`, que no se tocó.
   - La carpeta de investigación `Atenex-juridico`, que no es un repositorio git. Sus resultados quedan protegidos por los `freeze*.json` con sha256.
-- **Pendiente.** El push a `origin` requiere confirmación.
+- **Pendiente.** Hacer push a `origin`: `main` va 8 commits por delante (9 con el que registra estos hashes), y el push requiere confirmación.
