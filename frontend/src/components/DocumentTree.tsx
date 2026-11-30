@@ -31,6 +31,9 @@ export function DocumentTree({ documentId }: { documentId: string }) {
             Estado: {doc.status.toUpperCase()}
           </span>
         )}
+        {doc?.source_role ? (
+          <span className="badge badge--info" title="Rol de la fuente en el corpus">Rol: {doc.source_role}</span>
+        ) : null}
       </div>
       <div className="flex flex-col gap-3">
         {nodes.map(node => (

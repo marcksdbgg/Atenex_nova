@@ -24,6 +24,7 @@ import type {
   QuerySearchRequest,
   QuerySearchResponse,
   RuntimeHealthStatus,
+  SourceRoleRule,
   Chat,
   ChatMessage,
   CreateChatRequest,
@@ -181,7 +182,7 @@ class ApiClient {
   uploadDocument = async (
     collectionId: string,
     file: File,
-    options: { collectionPath?: string; displayTitle?: string; importSessionId?: string } = {},
+    options: { collectionPath?: string; displayTitle?: string; importSessionId?: string; sourceRole?: string } = {},
   ): Promise<Document> => {
     const formData = new FormData();
     formData.append('file', file);
@@ -193,6 +194,9 @@ class ApiClient {
     }
     if (options.importSessionId) {
       formData.append('import_session_id', options.importSessionId);
+    }
+    if (options.sourceRole) {
+      formData.append('source_role', options.sourceRole);
     }
     return this.uploadForm<Document>(`/collections/${collectionId}/documents`, formData);
   };
@@ -224,16 +228,30 @@ class ApiClient {
 
     return all;
   };
-  importLocalDocument = (collectionId: string, sourcePath: string, title?: string, mimeType?: string) =>
+  importLocalDocument = (
+    collectionId: string,
+    sourcePath: string,
+    title?: string,
+    mimeType?: string,
+    sourceRole?: string,
+  ) =>
     this.request<Document>(`/collections/${collectionId}/documents/import`, {
       method: 'POST',
       body: JSON.stringify({
         source_path: sourcePath,
         title,
         mime_type: mimeType,
+        source_role: sourceRole,
       }),
     });
-  importLocalFolder = (collectionId: string, sourceFolder: string, collectionPath?: string, recursive = true) =>
+  /** ``sourceRoles``: glob rules (first match wins) before the folder's ``atenex-sources.json``/``.csv`` manifest. */
+  importLocalFolder = (
+    collectionId: string,
+    sourceFolder: string,
+    collectionPath?: string,
+    recursive = true,
+    sourceRoles: SourceRoleRule[] = [],
+  ) =>
     this.request<ImportLocalFolderResponse>(
       `/collections/${collectionId}/documents/import-folder`,
       {
@@ -242,9 +260,16 @@ class ApiClient {
           source_folder: sourceFolder,
           collection_path: collectionPath,
           recursive,
+          source_roles: sourceRoles,
         }),
       },
     );
+  /** Backfill or clear (``null``) a document's source role; no re-ingestion is needed. */
+  updateDocumentSourceRole = (documentId: string, sourceRole: string | null) =>
+    this.request<Document>(`/documents/${documentId}`, {
+      method: 'PATCH',
+      body: JSON.stringify({ source_role: sourceRole }),
+    });
   getDocument = (id: string) => this.request<Document>(`/documents/${id}`);
   getDocumentNodes = (id: string) => this.request<DocumentNode[]>(`/documents/${id}/nodes`);
   getDocumentStructure = (id: string) => this.request<DocumentNode[]>(`/documents/${id}/structure`);

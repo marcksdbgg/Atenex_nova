@@ -66,6 +66,13 @@ export interface Document {
   error_message?: string;
   created_at: string;
   updated_at: string;
+  /** Corpus role of the source (e.g. primary_norm, manual); empty when none. */
+  source_role?: string;
+}
+
+export interface SourceRoleRule {
+  glob: string;
+  role: string;
 }
 
 export interface ImportLocalFolderResponse {
@@ -220,6 +227,39 @@ export interface Citation {
   bbox?: Record<string, unknown> | null;
   heading_path?: string[];
   page_asset_path?: string | null;
+  /** Sentence-id contract (answer-v2): literal quote copied by Atenex from the cited sentences. */
+  quote?: string | null;
+  claim_index?: number | null;
+  sentence_ids?: string[];
+  /** Verification anchor of the quote: exact | whitespace_only | absent | passage_unavailable | malformed. */
+  anchor?: string | null;
+  source_id?: string | null;
+}
+
+export interface AnswerClaim {
+  index: number;
+  text: string;
+  citation_count: number;
+  anchored?: boolean | null;
+}
+
+export interface AnswerDiscrepancy {
+  claim_index: number;
+  category: string;
+  passages: string[];
+  values: string[][];
+}
+
+export interface AnswerVerification {
+  mode: string;
+  /** answer | qualified | abstain */
+  decision: string;
+  anchored_claim_ratio?: number | null;
+  claims: number;
+  anchored_claims: number;
+  reasons: string[];
+  discrepancies: AnswerDiscrepancy[];
+  insufficiency?: string | null;
 }
 
 export interface AnswerRequest {
@@ -275,6 +315,9 @@ export interface AnswerResponse {
   output_token_count?: number | null;
   chat_history_used?: boolean | null;
   chat_history_json?: string | null;
+  /** Sentence-id contract only. */
+  claims?: AnswerClaim[] | null;
+  verification?: AnswerVerification | null;
 }
 
 export interface QuerySearchResponse {

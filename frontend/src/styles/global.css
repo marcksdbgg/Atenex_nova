@@ -2770,6 +2770,44 @@ h6,
   margin-top: var(--space-1);
 }
 
+.query-citation__quote {
+  margin: var(--space-2) 0 0;
+  padding: var(--space-2) var(--space-3);
+  border-left: 3px solid var(--color-accent-primary);
+  background: rgba(248, 241, 228, 0.72);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-relaxed);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.query-citation-group {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.query-citation-group__claim {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.query-citation-group__text {
+  margin: 0;
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  overflow-wrap: anywhere;
+}
+
+.chat-citation-marker {
+  padding: 0 2px;
+  border: none;
+  background: none;
+  color: var(--color-accent-primary);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 .query-page-card {
   background: rgba(255, 255, 255, 0.72);
 }

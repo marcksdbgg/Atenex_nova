@@ -30,3 +30,41 @@ describe('answer trust presentation', () => {
     );
   });
 });
+
+describe('sentence-id verification decision', () => {
+  it('labels qualified answers and abstentions from the decision, over the verdict', () => {
+    assert.equal(getAnswerVerificationPresentation('partially_verified', 'qualified').label, 'Con salvedades');
+    assert.equal(getAnswerVerificationPresentation('unverified', 'abstain').label, 'Abstención');
+    assert.equal(getAnswerVerificationPresentation('verified', 'answer').key, 'verified');
+    assert.equal(getAnswerVerificationPresentation('verified', null).key, 'verified');
+  });
+
+  it('warns on abstentions and qualified answers instead of flagging them as errors', () => {
+    assert.equal(assessAnswerTrust('unverified', 0, 0, 'abstain')?.title, 'Abstención');
+    assert.equal(assessAnswerTrust('unverified', 0, 0, 'abstain')?.tone, 'warning');
+    assert.equal(assessAnswerTrust('partially_verified', 0.5, 2, 'qualified')?.title, 'Con salvedades');
+    assert.equal(assessAnswerTrust('unverified', 0.99, 12)?.tone, 'error');
+  });
+
+  it('explains the verification issue codes of sentence-id answers', () => {
+    const messages = formatVerificationIssues([
+      'insufficient_evidence', 'unanchored_claims', 'strong_numeric_mismatch', 'source_discrepancy',
+      'insufficiency_declared',
+    ]);
+    assert.equal(messages.length, 5);
+    assert.ok(messages.every(message => !message.startsWith('El verificador señaló')));
+  });
+});
+
+describe('citation markers', () => {
+  it('splits [n] and [n, m] markers out of the answer text', async () => {
+    const { splitCitationMarkers } = await import('../src/components/chatMessageText.ts');
+    assert.deepEqual(splitCitationMarkers('Plazo de tres días [2]. Otra [1, 3]'), [
+      { kind: 'text', text: 'Plazo de tres días ' },
+      { kind: 'marker', text: '[2]', indices: [2] },
+      { kind: 'text', text: '. Otra ' },
+      { kind: 'marker', text: '[1, 3]', indices: [1, 3] },
+    ]);
+    assert.deepEqual(splitCitationMarkers('sin marcas'), [{ kind: 'text', text: 'sin marcas' }]);
+  });
+});

@@ -90,6 +90,7 @@ type ChatTurn = {
   kind: 'search' | 'answer';
   answer?: string;
   verdict?: string;
+  verificationDecision?: string | null;
   verificationIssues?: string[];
   groundingScore?: number;
   citationsCount?: number;
@@ -315,6 +316,7 @@ function mapAnswerResultToTurn(response: AnswerResponse): ChatTurn {
     kind: 'answer',
     answer: response.answer,
     verdict: response.verdict,
+    verificationDecision: response.verification?.decision ?? null,
     verificationIssues: response.verification_issues,
     groundingScore: response.grounding_score,
     citationsCount: response.citations.length,
@@ -518,6 +520,7 @@ export function CollectionsPage() {
   const [localSourcePaths, setLocalSourcePaths] = useState<Record<string, string>>({});
   const [localFolderPaths, setLocalFolderPaths] = useState<Record<string, string>>({});
   const [localFolderCollectionPaths, setLocalFolderCollectionPaths] = useState<Record<string, string>>({});
+  const [sourceRolesByCollection, setSourceRolesByCollection] = useState<Record<string, string>>({});
   const [processingUploads, setProcessingUploads] = useState<Record<string, boolean>>({});
   const [selectedTraceDocumentIds, setSelectedTraceDocumentIds] = useState<Record<string, string>>({});
   const [auditEventsByDocument, setAuditEventsByDocument] = useState<Record<string, PipelineAuditEntry[]>>({});
@@ -841,7 +844,8 @@ export function CollectionsPage() {
     setImportingLocalByCollection(current => ({ ...current, [collectionId]: true }));
     setMessage('');
     try {
-      const document = await api.importLocalDocument(collectionId, sourcePath);
+      const sourceRole = (sourceRolesByCollection[collectionId] ?? '').trim() || undefined;
+      const document = await api.importLocalDocument(collectionId, sourcePath, undefined, undefined, sourceRole);
       setDocumentsByCollection(current => ({
         ...current,
         [collectionId]: [document, ...(current[collectionId] ?? []).filter(existing => existing.id !== document.id)],
@@ -1010,6 +1014,7 @@ export function CollectionsPage() {
                 collectionPath: item.collectionPath,
                 displayTitle: item.displayTitle,
                 importSessionId,
+                sourceRole: (sourceRolesByCollection[collectionId] ?? '').trim() || undefined,
               });
               updateQueueItem(collectionId, item.id, {
                 status: 'done',
@@ -1090,7 +1095,14 @@ export function CollectionsPage() {
     setImportingLocalFolderByCollection(current => ({ ...current, [collectionId]: true }));
     setMessage('');
     try {
-      const result = await api.importLocalFolder(collectionId, sourceFolder, collectionPath || undefined, true);
+      const folderRole = (sourceRolesByCollection[collectionId] ?? '').trim();
+      const result = await api.importLocalFolder(
+        collectionId,
+        sourceFolder,
+        collectionPath || undefined,
+        true,
+        folderRole ? [{ glob: '**', role: folderRole }] : [],
+      );
       setMessage(
         `Carpeta importada: ${result.discovered_count} descubiertos, ${result.created_count} creados, ${result.deduplicated_count} duplicados${result.failed_count ? `, ${result.failed_count} fallidos` : ''}.`,
       );
@@ -1830,6 +1842,23 @@ export function CollectionsPage() {
 
                       <div className="collection-dropzone__local">
                         <label className="collection-dropzone__local-label">
+                          <span className="collection-dropzone__local-caption">Rol de fuente (opcional)</span>
+                          <input
+                            value={sourceRolesByCollection[collection.id] ?? ''}
+                            onChange={event => setSourceRolesByCollection(current => ({ ...current, [collection.id]: event.target.value }))}
+                            placeholder="ej: norma_primaria, manual, tutorial"
+                            maxLength={80}
+                            className="collection-dropzone__local-input"
+                          />
+                        </label>
+                        <span className="collection-dropzone__helper">
+                          Se asigna a las subidas e importaciones siguientes. Sin rol, una carpeta usa su manifiesto
+                          atenex-sources.json o .csv (ruta → rol). La recuperación puede relegar los roles secundarios.
+                        </span>
+                      </div>
+
+                      <div className="collection-dropzone__local">
+                        <label className="collection-dropzone__local-label">
                           <span className="collection-dropzone__local-caption">
                             Importar archivo local
                           </span>
@@ -2342,6 +2371,7 @@ export function QueryPage() {
                   answerId: detail.answer_id,
                   groundingScore: detail.grounding_score,
                   verdict: detail.verdict,
+                  verificationDecision: detail.verification?.decision ?? null,
                   verificationIssues: detail.verification_issues,
                   citationsCount: detail.citations.length,
                   hits: evidence,
@@ -2558,8 +2588,8 @@ export function QueryPage() {
   );
 
   const activeVerification = useMemo(
-    () => getAnswerVerificationPresentation(activeTurn?.verdict),
-    [activeTurn?.verdict],
+    () => getAnswerVerificationPresentation(activeTurn?.verdict, activeTurn?.verificationDecision),
+    [activeTurn?.verdict, activeTurn?.verificationDecision],
   );
 
   const activeVerificationIssues = useMemo(
@@ -2747,10 +2777,14 @@ export function QueryPage() {
     const citationsCount = activeTurn.citationsCount ?? 0;
     const citationsInPanel = activeCitations.length;
     const groundingScore = activeTurn.groundingScore;
-    const verification = getAnswerVerificationPresentation(activeTurn.verdict);
+    const verification = getAnswerVerificationPresentation(activeTurn.verdict, activeTurn.verificationDecision);
     const answerText = (activeAnswer?.answer ?? activeTurn.answer ?? '').trim();
 
-    if (verification.key === 'unverified') {
+    if (verification.key === 'abstained') {
+      alerts.push('Atenex se abstuvo: la evidencia recuperada no permite una respuesta con citas verificables.');
+    } else if (verification.key === 'qualified') {
+      alerts.push('La respuesta tiene salvedades: revisa las advertencias de verificación y cada cita literal.');
+    } else if (verification.key === 'unverified') {
       alerts.push('El verificador marcó esta respuesta como no verificada; no la trates como una conclusión del corpus.');
     } else if (verification.key === 'conflicting') {
       alerts.push('La evidencia recuperada contiene conflictos no resueltos en esta respuesta.');
@@ -3058,6 +3092,11 @@ export function QueryPage() {
                 if (!selected) return;
                 void hydrateTurn(selected);
               }}
+              onSelectEvidence={(turnId: string, evidence: QueryHit) => {
+                const selected = visibleTurns.find(turn => turn.id === turnId);
+                if (selected && turnId !== activeTurnId) void hydrateTurn(selected);
+                if (evidence.document_id) selectInspectorDocument(evidence.document_id, evidence.page_number);
+              }}
             />
           </div>
 
@@ -3111,6 +3150,7 @@ export function QueryPage() {
                   <div className="query-panel-heading">Citas exactas</div>
                   <CitationSidebar
                     citations={activeCitations}
+                    claims={activeAnswer?.claims}
                     expectedCount={activeTurn.citationsCount ?? activeCitations.length}
                     hydrationFailed={activeCitationHydrationFailed}
                     documentTitles={documentTitleById}

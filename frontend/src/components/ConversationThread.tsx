@@ -10,6 +10,7 @@ export interface ConversationThreadTurn {
   intent: string;
   language: string;
   verdict?: string;
+  verificationDecision?: string | null;
   verificationIssues?: string[];
   groundingScore?: number;
   citationsCount?: number;
@@ -25,9 +26,17 @@ interface ConversationThreadProps {
   hydratingTurnId: string;
   pendingTurnId: string;
   onSelectTurn: (id: string) => void;
+  onSelectEvidence?: (turnId: string, evidence: QueryHit) => void;
 }
 
-export function ConversationThread({ turns, activeTurnId, hydratingTurnId, pendingTurnId, onSelectTurn }: ConversationThreadProps) {
+export function ConversationThread({
+  turns,
+  activeTurnId,
+  hydratingTurnId,
+  pendingTurnId,
+  onSelectTurn,
+  onSelectEvidence,
+}: ConversationThreadProps) {
   if (turns.length === 0) {
     return (
       <div className="query-empty-state" role="status" aria-live="polite">
@@ -52,6 +61,7 @@ export function ConversationThread({ turns, activeTurnId, hydratingTurnId, pendi
           intent={turn.intent}
           language={turn.language}
           verdict={turn.verdict}
+          verificationDecision={turn.verificationDecision}
           verificationIssues={turn.verificationIssues}
           groundingScore={turn.groundingScore}
           citationsCount={turn.citationsCount}
@@ -59,6 +69,7 @@ export function ConversationThread({ turns, activeTurnId, hydratingTurnId, pendi
           hits={turn.hits}
           createdAt={turn.createdAt}
           onSelect={onSelectTurn}
+          onSelectEvidence={onSelectEvidence}
         />
       ))}
     </ul>

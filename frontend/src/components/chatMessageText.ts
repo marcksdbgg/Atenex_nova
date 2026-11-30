@@ -44,3 +44,24 @@ export function summarizeAssistantText(text: string, language: string, maxLength
   const fallback = cutoff > 120 ? normalized.slice(0, cutoff + 1) : normalized.slice(0, maxLength);
   return `${fallback.trimEnd()}…`;
 }
+
+export type AnswerTextSegment =
+  | { kind: 'text'; text: string }
+  | { kind: 'marker'; text: string; indices: number[] };
+
+const CITATION_MARKER = /\[(\d+(?:\s*,\s*\d+)*)\]/g;
+
+/** Splits answer text into plain text and ``[n]`` / ``[n, m]`` evidence markers (1-based evidence positions). */
+export function splitCitationMarkers(text: string): AnswerTextSegment[] {
+  const segments: AnswerTextSegment[] = [];
+  let last = 0;
+  for (const match of text.matchAll(CITATION_MARKER)) {
+    const start = match.index ?? 0;
+    if (start > last) segments.push({ kind: 'text', text: text.slice(last, start) });
+    const indices = match[1].split(',').map(value => Number.parseInt(value.trim(), 10)).filter(Number.isFinite);
+    segments.push({ kind: 'marker', text: match[0], indices });
+    last = start + match[0].length;
+  }
+  if (last < text.length) segments.push({ kind: 'text', text: text.slice(last) });
+  return segments;
+}

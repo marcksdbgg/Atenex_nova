@@ -44,8 +44,9 @@ export function EvidenceCard({
   const headingPath = Array.isArray(evidence.metadata?.heading_path)
     ? evidence.metadata.heading_path.map(item => String(item)).filter(Boolean)
     : [];
+  const sourceRole = typeof evidence.metadata?.source_role === 'string' ? evidence.metadata.source_role.trim() : '';
   const visibleMetadata = Object.entries(evidence.metadata ?? {})
-    .filter(([key]) => !['heading_path', 'document_title', 'title'].includes(key))
+    .filter(([key]) => !['heading_path', 'document_title', 'title', 'source_role'].includes(key))
     .slice(0, 2);
 
   const displayText = shouldTruncate && !isExpanded
@@ -120,6 +121,7 @@ export function EvidenceCard({
         ) : null}
         {evidence.page_number !== null && evidence.page_number !== undefined ? <span className="query-chip">Página {evidence.page_number}</span> : null}
         <span className="query-chip" title={evidence.source_id}>Origen {compactIdentifier(evidence.source_id)}</span>
+        {sourceRole ? <span className="query-chip" title="Rol de la fuente en el corpus">Rol {sourceRole}</span> : null}
         {headingPath.length > 0 ? (
           <span className="query-chip">Sección {headingPath.join(' / ')}</span>
         ) : null}

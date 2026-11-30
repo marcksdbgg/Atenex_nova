@@ -1,7 +1,7 @@
 export type AnswerTrustTone = 'success' | 'warning' | 'error' | 'neutral';
 
 export interface AnswerVerificationPresentation {
-  key: 'verified' | 'partially_verified' | 'unverified' | 'conflicting' | 'unavailable' | 'unknown';
+  key: 'verified' | 'partially_verified' | 'qualified' | 'abstained' | 'unverified' | 'conflicting' | 'unavailable' | 'unknown';
   label: string;
   description: string;
   tone: AnswerTrustTone;
@@ -20,15 +20,21 @@ const ISSUE_MESSAGES: Readonly<Record<string, string>> = {
   empty_answer: 'No se produjo texto de respuesta.',
   hallucination: 'La respuesta contiene información que no aparece respaldada por el corpus.',
   incomplete_answer: 'La respuesta no cubre todos los aspectos necesarios de la consulta.',
+  insufficiency_declared: 'El modelo declaró que la evidencia no basta para responder por completo.',
   insufficient_evidence: 'La evidencia recuperada no es suficiente para sostener la conclusión.',
   invalid_citation_markers: 'La respuesta contiene referencias a citas que no existen.',
   low_grounding: 'La relación entre la respuesta y la evidencia recuperada es débil.',
   missing_citations: 'No se generaron citas explícitas para respaldar la respuesta.',
   overclaiming: 'La respuesta afirma más de lo que permiten concluir las fuentes.',
+  semantically_unsupported_claims: 'Hay afirmaciones cuyas citas no las respaldan en su contenido.',
+  source_discrepancy: 'Dos fuentes citadas para la misma afirmación indican cifras o plazos distintos; revísalas.',
+  strong_numeric_mismatch: 'Una cifra de la respuesta no aparece en la cita ni en el pasaje que la respalda.',
+  unanchored_claims: 'Hay afirmaciones sin una cita literal localizada en los pasajes recuperados.',
   uncitable_evidence_references: 'Parte de la evidencia mencionada no puede vincularse a una cita exacta.',
   uncited_claims: 'Hay afirmaciones sin una cita explícita.',
   unresolved_citation_binding: 'Al menos una cita no pudo localizarse en el documento fuente.',
   unresolved_citation_markers: 'No todas las marcas de cita pudieron vincularse con una fuente.',
+  unparsed_response: 'El modelo no devolvió una respuesta estructurada; se muestra su texto sin verificar.',
   unresolved_contradiction: 'La evidencia contiene una contradicción que la respuesta no resolvió.',
   unsupported_claims: 'Hay afirmaciones que no están respaldadas por la evidencia.',
   weak_claim_support: 'Algunas citas no respaldan con suficiente claridad las afirmaciones asociadas.',
@@ -66,9 +72,30 @@ const VERIFICATION_PRESENTATIONS: Readonly<Record<string, AnswerVerificationPres
   },
 };
 
+/** Decision of the sentence-id verification (answer | qualified | abstain); it refines the verdict when present. */
+const DECISION_PRESENTATIONS: Readonly<Record<string, AnswerVerificationPresentation>> = {
+  qualified: {
+    key: 'qualified',
+    label: 'Con salvedades',
+    description: 'Las afirmaciones citan oraciones literales, pero hay advertencias que revisar.',
+    tone: 'warning',
+    requiresAlert: false,
+  },
+  abstain: {
+    key: 'abstained',
+    label: 'Abstención',
+    description: 'Atenex no respondió: los pasajes recuperados no sustentan una respuesta verificable.',
+    tone: 'warning',
+    requiresAlert: true,
+  },
+};
+
 export function getAnswerVerificationPresentation(
   verdict: string | null | undefined,
+  decision?: string | null,
 ): AnswerVerificationPresentation {
+  const decisionPresentation = DECISION_PRESENTATIONS[decision?.trim().toLowerCase() ?? ''];
+  if (decisionPresentation) return decisionPresentation;
   const normalized = verdict?.trim().toLowerCase();
   if (!normalized) {
     return {
@@ -93,8 +120,24 @@ export function assessAnswerTrust(
   verdict: string | null | undefined,
   groundingScore: number | null | undefined,
   citationsCount: number | null | undefined,
+  decision?: string | null,
 ): AnswerTrustAlert | null {
-  const presentation = getAnswerVerificationPresentation(verdict);
+  const presentation = getAnswerVerificationPresentation(verdict, decision);
+
+  if (presentation.key === 'abstained') {
+    return {
+      title: presentation.label,
+      message: 'No hay respuesta que comprobar: reformula la pregunta o revisa si el corpus contiene la información.',
+      tone: 'warning',
+    };
+  }
+  if (presentation.key === 'qualified') {
+    return {
+      title: presentation.label,
+      message: 'Lee las advertencias y contrasta cada afirmación con su cita literal.',
+      tone: 'warning',
+    };
+  }
 
   if (presentation.key === 'unverified') {
     return {

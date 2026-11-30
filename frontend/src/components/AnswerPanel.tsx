@@ -10,11 +10,13 @@ interface AnswerPanelProps {
 }
 
 export function AnswerPanel({ answer }: AnswerPanelProps) {
-  const verification = getAnswerVerificationPresentation(answer.verdict);
+  const decision = answer.verification?.decision;
+  const verification = getAnswerVerificationPresentation(answer.verdict, decision);
   const trustAlert = assessAnswerTrust(
     answer.verdict,
     answer.grounding_score,
     answer.citations.length,
+    decision,
   );
   const readableIssues = formatVerificationIssues(answer.verification_issues);
 

@@ -4,7 +4,7 @@ import {
   formatVerificationIssues,
   getAnswerVerificationPresentation,
 } from './answerTrust';
-import { normalizeAssistantText } from './chatMessageText';
+import { normalizeAssistantText, splitCitationMarkers } from './chatMessageText';
 
 interface ChatMessageProps {
   id: string;
@@ -17,6 +17,8 @@ interface ChatMessageProps {
   intent: string;
   language: string;
   verdict?: string;
+  /** Sentence-id verification decision (answer | qualified | abstain), when the answer has one. */
+  verificationDecision?: string | null;
   verificationIssues?: string[];
   groundingScore?: number;
   citationsCount?: number;
@@ -24,6 +26,8 @@ interface ChatMessageProps {
   hits?: QueryHit[];
   createdAt: string;
   onSelect: (id: string) => void;
+  /** ``[n]`` markers become buttons that open evidence item n of this turn. */
+  onSelectEvidence?: (turnId: string, evidence: QueryHit) => void;
 }
 
 function formatTurnDate(value: string): string {
@@ -60,6 +64,7 @@ export function ChatMessage({
   routeMode,
   language,
   verdict,
+  verificationDecision,
   verificationIssues,
   groundingScore,
   citationsCount,
@@ -67,17 +72,18 @@ export function ChatMessage({
   hits,
   createdAt,
   onSelect,
+  onSelectEvidence,
 }: ChatMessageProps) {
-  const verification = getAnswerVerificationPresentation(verdict);
+  const verification = getAnswerVerificationPresentation(verdict, verificationDecision);
   const trustAlert = kind === 'answer'
-    ? assessAnswerTrust(verdict, groundingScore, citationsCount)
+    ? assessAnswerTrust(verdict, groundingScore, citationsCount, verificationDecision)
     : null;
   const readableIssues = formatVerificationIssues(verificationIssues);
 
   const rawAnswer = answer?.trim() ?? '';
   const assistantText = kind === 'answer'
     ? (loading
-      ? 'Gemma 4 está generando una respuesta fundamentada.'
+      ? 'Atenex está generando una respuesta fundamentada en la evidencia.'
       : (rawAnswer ? normalizeAssistantText(rawAnswer, language) : 'La respuesta está disponible en el panel lateral.'))
     : (loading
       ? 'Recuperando evidencia del corpus.'
@@ -85,6 +91,41 @@ export function ChatMessage({
 
   const handleSelect = () => {
     onSelect(id);
+  };
+
+  const renderAnswerText = (text: string) => {
+    if (kind !== 'answer' || !onSelectEvidence || !hits || hits.length === 0) return text;
+    return splitCitationMarkers(text).map((segment, position) => {
+      if (segment.kind === 'text') return <span key={position}>{segment.text}</span>;
+      const targets = segment.indices
+        .map(index => ({ index, hit: hits[index - 1] }))
+        .filter((target): target is { index: number; hit: QueryHit } => Boolean(target.hit));
+      if (targets.length === 0) return <span key={position}>{segment.text}</span>;
+      return (
+        <span key={position} className="chat-citation-markers">
+          [
+          {targets.map((target, order) => (
+            <span key={target.index}>
+              {order > 0 ? ', ' : null}
+              <button
+                type="button"
+                className="chat-citation-marker"
+                title={target.hit.title || `Evidencia ${target.index}`}
+                aria-label={`Abrir la evidencia ${target.index}${target.hit.title ? `: ${target.hit.title}` : ''}`}
+                onClick={event => {
+                  event.stopPropagation();
+                  onSelectEvidence(id, target.hit);
+                }}
+                onKeyDown={event => event.stopPropagation()}
+              >
+                {target.index}
+              </button>
+            </span>
+          ))}
+          ]
+        </span>
+      );
+    });
   };
 
   return (
@@ -154,7 +195,7 @@ export function ChatMessage({
                       </span>
                     </div>
                   ) : null}
-                  <div style={{ whiteSpace: 'pre-wrap' }}>{assistantText}</div>
+                  <div style={{ whiteSpace: 'pre-wrap' }}>{renderAnswerText(assistantText)}</div>
                   {readableIssues.length > 0 ? (
                     <div className="answer-trust-issues" aria-label="Aspectos de la respuesta que requieren revisión">
                       <strong>Qué debes revisar</strong>
