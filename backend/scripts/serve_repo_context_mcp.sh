@@ -1,6 +1,32 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Codex resource policy: repo-context is disabled for Codex.
+# Refuse cached Codex registrations before loading Python or indexing anything.
+# Other clients may still use this launcher.
+codex_context_parent_pid="$PPID"
+for ((codex_context_parent_depth=0; codex_context_parent_depth<32; codex_context_parent_depth++)); do
+  [[ -r "/proc/$codex_context_parent_pid/comm" ]] || break
+  IFS= read -r codex_context_parent_name < "/proc/$codex_context_parent_pid/comm" || break
+  case "$codex_context_parent_name" in
+    codex|codex-code-mode|ChatGPT)
+      printf '%s\n' 'Repo Context is disabled for Codex by the user; indexing and startup refused.' >&2
+      exit 2
+      ;;
+  esac
+  codex_context_next_parent=0
+  while IFS= read -r codex_context_status_line; do
+    if [[ "$codex_context_status_line" == PPid:* ]]; then
+      codex_context_next_parent="${codex_context_status_line#PPid:}"
+      codex_context_next_parent="${codex_context_next_parent//[[:space:]]/}"
+      break
+    fi
+  done < "/proc/$codex_context_parent_pid/status"
+  [[ "$codex_context_next_parent" =~ ^[0-9]+$ && "$codex_context_next_parent" -gt 1 ]] || break
+  codex_context_parent_pid="$codex_context_next_parent"
+done
+
+
 # Stable local launcher for GUI clients, whose PATH and working directory may
 # differ from an interactive shell. A relative first argument follows the MCP
 # process working directory, which lets one user-scoped Codex registration bind
