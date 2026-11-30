@@ -1,5 +1,27 @@
 # Auditoría técnica contrastiva
 
+## Revisión documental y jurídica — 2026-10-18
+
+Estado: **Verified** para inspección de fuentes y comprobaciones locales descritas;
+no se reejecutaron las suites del runtime. [ADR-0008](decisions/0008-document-memory-framework.md)
+reorienta el producto hacia Atenex documental y mantiene Repo Context especializado.
+
+| Hallazgo | Evidencia | Alcance |
+|---|---|---|
+| Corpus jurídico inventariado | 95 hashes originales coinciden con catálogo; todos los TXT escaneados | Integridad **Verified**; vigencia/lectura jurídica completas **Planned** |
+| 14 TXT sin contenido documental | Aviso único de OCR; 233 páginas PDF afectadas | Extracción y revisión **Planned** |
+| Scoring pierde negaciones | [Contraejemplo](research/derecho/scorer-diagnostic.json): afirmación y negación obtienen grounding 1,0 | Evaluador léxico inadecuado para gold jurídico; no es un test del verificador end-to-end |
+| MRR sensible al orden de keywords | Mismos hits producen 0,5 o 1,0 al permutar keywords | Sustituir por qrels de pasajes en el runner jurídico **Planned** |
+| Semillas trazables | 28 casos, 23 unidades en 11 PDF; hash, texto, offsets y páginas comprobados | Procedencia **Verified**; respuesta jurídica **Planned** |
+| Grafo documental heurístico | `BuildGraphJobHandler` recibe proposiciones del mismo documento y crea enlaces por adyacencia/keywords | No acredita relaciones normativas cross-document |
+| Transporte generativo | Ollama y llama.cpp; OpenAI-compatible existente para embeddings | Universalidad del generador **Planned** |
+
+El [dossier](research/README.md) registra método, límites y continuación. Los datos
+del resto de este ledger conservan sus fechas; no representan una revalidación de
+octubre.
+
+## Ledger anterior y alcance
+
 Estado: **Implemented / Verified** para el ledger Repo Context actualizado el
 2026-07-31, el diagnóstico del RAG del 2026-08-02 y las correcciones focalizadas del
 checkout actual. El runtime documental reconstruido sigue **Planned**.
@@ -95,7 +117,7 @@ transcripción que contiene la cadena argumentativa principal.
 | Seis servicios y CLI común | **Verified** | `application/services.py`, `presentation/cli.py`; contratos y paridad probados | paginación por cursor no existe en v1 |
 | MCP read-only | **Implemented / Verified** | subprocess `stdio`: cliente oficial MCP 2.0 inicializa, lista seis herramientas y ejecuta `repo_overview` | matriz cruzada Python/OS más amplia **Planned** |
 | Fuente viva como autoridad | **Verified** | rehash antes de extractos, stale envelope, sidecar binding y fail-closed por cambio de generación | ninguna garantía sobre semántica de ejecución dinámica |
-| Ollama/Qdrant opcionales | **Implemented** | adapters HTTP, namespaces y sentinel persistente; fakes verificados | proveedores vivos no revalidados |
+| Ollama/Qdrant requeridos en MCP | **Implemented / Verified** | ADR-0007 y verificación viva de agosto documentada; SQLite core conserva independencia | no reejecutados en octubre |
 | RRF y reranking | **Implemented / Planned** | RRF determinista y puerto de reranker probados | no hay adapter concreto ni live reranker |
 | Generalidad entre repositorios | **Verified** como smoke | mismo runner/código: 13/13 hits en Atenex y `client-romero`; regresión POS → API completa | held-out set amplio y benchmark externo **Planned** |
 | Skill portable de navegación | **Verified** | skill canónica `.agents/skills/atenex-repo-context` y adaptador Claude, ambos validados | adapters para otros clientes solo cuando sus formatos lo requieran |

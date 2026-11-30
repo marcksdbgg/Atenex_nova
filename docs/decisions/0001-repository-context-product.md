@@ -1,5 +1,8 @@
 # ADR-0001: Pivot to a repository context product
 
+> **Historical** para la prioridad de producto desde 2026-10-18: [ADR-0008](0008-document-memory-framework.md).
+> Los límites técnicos de Repo Context se conservan; ADR-0007 rige la semántica MCP.
+
 - **Status:** Accepted
 - **Date:** 2026-07-30
 - **Implementation status:** **Implemented**; smoke acceptance **Verified**.

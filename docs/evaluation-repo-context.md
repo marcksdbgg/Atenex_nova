@@ -372,8 +372,9 @@ All gates are evaluated on the held-out split unless stated otherwise.
 - **0 forbidden-path, secret, binary, oversized, traversal, or symlink-escape content
   in any index, semantic request, result, report, or log**.
 - The full core suite passes with external services and network unavailable.
-- Semantic outage produces an explicit core fallback and no partial semantic
-  generation.
+- Semantic outage fails the published MCP runtime explicitly with
+  `SEMANTIC_UNAVAILABLE`; service-free core tests remain a separate scope. No
+  partial semantic generation is served.
 
 Any failure above blocks release regardless of aggregate retrieval scores.
 

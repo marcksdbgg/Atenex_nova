@@ -6,7 +6,7 @@ RAG documental; la aceleración TurboVec viva y calibrada sigue **Planned**.
 
 Este documento describe una optimización del bounded context RAG documental.
 TurboQuant no está en la ruta crítica de Repo Context v1: el core determinista usa
-SQLite FTS5 e índices estructurales; la recuperación semántica opcional usa Qdrant.
+SQLite FTS5 e índices estructurales; la proyección semántica requerida del runtime MCP usa Qdrant (ADR-0007).
 
 Contraste vivo del 2026-08-02 (**Historical** respecto del checkout actual): la
 cuantización y el estimador existían, pero la aceleración no estaba **Verified**. El runtime no tenía

@@ -1,5 +1,12 @@
 # Ledger de reconstrucción del RAG hacia síntesis de corpus
 
+> Orientación 2026-10-18: Atenex documental es el marco principal (ADR-0008).
+> Este ledger conserva las correcciones y gates del corpus literario; el siguiente
+> caso prioritario es Derecho penal/procesal penal peruano, con
+> [protocolo jurídico](research/derecho/benchmark-protocol.md) y
+> [guía técnica](research/derecho/guia-tecnica.md). Cambiar el corpus no cierra
+> las puertas de calidad ni invalida los fallos de ingeniería ya documentados.
+
 Estado del ledger: **Implemented**. Registra el orden técnico, las entregas y las
 puertas derivadas de la
 [auditoría del 2026-08-02](auditoria-rag-respuestas-sota-2026-08-02.md). Un artefacto
@@ -738,3 +745,68 @@ Claims defendibles tras las puertas correspondientes:
    convertir tests focalizados en claims de calidad global.
 5. Mantener reranker, graph cross-document, NotebookLM y EOS como **Planned** hasta
    que sus respectivas ablaciones/puertas produzcan evidencia reproducible.
+
+
+Actualización técnica AJ: R4 y preparación 44 + 1 + 711 **Verified**; auditoría
+`e8049263…` autentica 104 miembros y conserva la intención 45 sin repetir.
+Los candidatos R2/R3 son **Historical**. Consumidores V9/costes V5: 221 pruebas y auditoría final **Verified**
+(`3b95e6b3…`, 5.040 miembros autenticados). Generación R4 interrumpida por OOMD tras69 respuestas nuevas. Ancestros conservan
+113 respuestas y dos desconocidos;641 trabajos jamás intentados. Continuación
+multicapa y ciclo de residencia máximo7 **Planned**, sin retry de los desconocidos. La captura conserva el JSON del servicio antes de
+parsear el contenido del modelo; no se afirma captura de bytes de transporte.
+A: 1.020 bundles y cobertura **Verified**, cero discrepancias en recomputación
+por intervalos (`2d38d3ac…`); preparación 540 **Verified** (`96987c0f…`).
+Corrección de retención del ejecutor A y generación **Planned**. Estos controles
+no cierran puertas AJ ni certifican corrección jurídica.
+
+
+AJ-01: consolidación de checkpoints **Verified**, congelada en
+`corpus-page-ledger-machine-v2` (`f8a86a92…`), 6.138 páginas/88 PDF y siete HTML
+separados. Mantiene hashes/anclas/métodos y deja orden, visual y revisión jurídica
+**Planned**; 96 candidatos vacíos y 39 páginas con avisos siguen sin adjudicar.
+No modifica originales ni la elegibilidad del benchmark.
+
+A4 **Verified** en un primer ciclo real: siete respuestas conservadas, siete
+técnicamente completas, ningún resultado desconocido y descarga/ausencia del modelo
+confirmadas. Runtime y consumidores auditados: 35 y 252 pruebas, respectivamente.
+La continuación de 533 trabajos está en ejecución (**Planned** hasta completar y
+verificar); su evaluación jurídica sigue **Planned**.
+R5 conserva 113 respuestas observadas y dos resultados desconocidos, con 641
+trabajos nuevos; diseño **Verified**, implementación y ejecución **Planned**.
+
+
+R5, implementación **Implemented**: runtime multicapa congelado con 22 pruebas y
+consumidores fijados a su hash con 290 pruebas y Ruff **Verified**. Preserva las
+113 observaciones y los dos intentos sin respuesta; sólo planifica los 641 trabajos
+nunca intentados. La retención del primer desconocido queda desconocida; en el
+segundo, no iniciada, conservando el intervalo de transporte observado. Auditoría
+independiente final, preparación real y generación R5: **Planned**. A4 continúa
+con su runtime y consumidores previamente auditados.
+
+
+Preflight real R5 **Verified** como rechazo: la preparación se detuvo antes de
+crear salida por un separador de prompt incompatible con R1. El contraste de los
+756 trabajos conserva sus prompts y hashes originales; no hubo generación R5.
+La corrección y nueva preparación quedan **Planned**. El helper de identidad A4
+ya exige recibo privado incluso sin marcador de origen: 293 pruebas y Ruff, más
+retest independiente del hallazgo, **Verified**; generación A4 continúa sin cambios.
+
+Actualización del 24/10/2026: A4 completo y su auditoría independiente están
+**Verified**: 540 capturas, 538 técnicamente completas, dos truncados retenidos y
+78 ciclos. V15/CostV9 produjeron costes del componente y el primer paquete de
+revisión; la calidad jurídica sigue **Planned**. La preparación R5 corregida v6
+(23 pruebas y preflight real sin generación) y su auditoría están **Verified**.
+El primer ciclo R5 guardó siete respuestas nuevas y descargó el modelo: 120
+objetos totales, dos intentos heredados desconocidos y 634 trabajos nuevos aún
+pendientes. Su auditoría independiente está **Verified** y la continuación
+se ejecuta sin reintento automático; el cierre completo sigue **Planned**.
+Ninguna puerta AJ se cierra con estos controles técnicos.
+
+Primer lote A4, comprobaciones de adjudicación del coordinador **Verified**:
+45 respuestas observadas, tres preguntas y cinco controles reutilizados excluidos.
+Los dos agentes sellaron sus 50 anotaciones independientes; se resolvieron 18
+desacuerdos de componentes y se mantuvo un juicio desconocido. El replay y los
+contextos realmente suministrados se autentican con V15; originales y coordenadas
+se verificaron de nuevo. La auditoría independiente del paquete adjudicado y la
+evaluación completa de las 540 respuestas siguen **Planned**. La selección de
+componentes no permite inferir superioridad a partir de este lote parcial.

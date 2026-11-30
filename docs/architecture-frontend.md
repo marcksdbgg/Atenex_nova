@@ -69,6 +69,10 @@ The collections page is the operational surface for corpus management:
 - upload documents
 - rebuild a collection
 - inspect document state
+- assign an optional source role (**Implemented** 2026-11-14): one `Rol de fuente` field applies to the following
+  uploads (`source_role` form field), local file imports and folder imports (a `**` rule); without it a folder uses
+  its `atenex-sources.json`/`.csv` manifest. `api.updateDocumentSourceRole` wraps `PATCH /documents/{id}` for
+  backfill (no UI control yet)
 
 The UI currently expects the backend to support pagination for collection documents, and it uses a full-pagination helper in the API client when it needs the complete inventory.
 
@@ -96,6 +100,20 @@ las incidencias de verificación. Los estados `unverified`, `conflicting`,
 `partially_verified` o desconocidos producen una alerta visible que no depende del
 número de citas. La alerta también cubre respuestas sin citas, grounding bajo y
 fallos al hidratar el detalle persistido.
+
+Contrato de oraciones (answer-v2), **Implemented** 2026-11-14 y cubierto por `npm test`, build y lint (comprobación
+manual en la app **Planned**: la app no arranca hasta corregir `backend/.env`):
+
+- `CitationSidebar` muestra `quote` como cita literal (`blockquote`), una insignia del anclaje (`anchor`), los
+  identificadores de oración y agrupa las citas por afirmación (`claim_index` + `AnswerResponse.claims`); sin `quote`
+  vuelve a `snippet`.
+- `answerTrust.ts` refina el veredicto con `verification.decision`: `qualified` → "Con salvedades", `abstain` →
+  "Abstención" (aviso, no error), y traduce `unanchored_claims`, `strong_numeric_mismatch`, `source_discrepancy`,
+  `insufficiency_declared` e `insufficient_evidence`.
+- `ChatMessage` convierte los marcadores `[n]` / `[n, m]` (`splitCitationMarkers` en `chatMessageText.ts`) en botones
+  que abren la evidencia n del turno en el inspector documental.
+- `EvidenceCard` y `DocumentTree` muestran el rol de fuente (`metadata.source_role`, `Document.source_role`).
+- La hidratación desde el historial usa el mismo `AnswerResponse`; el turno guarda `verificationDecision`.
 
 ### Observability
 
@@ -170,8 +188,8 @@ Practical rules for frontend work:
 - The hidden 50-document discovery limit was removed in the backend. Corpus-wide
   quality is nevertheless **Planned** until a clean rebuild and the Jesús G benchmark
   verify index completeness.
-- Structured claim→span display, explicit/derived claim labels and live capability
-  health for reranker/global/visual remain **Planned**.
+- Claim→quote display is **Implemented** for sentence-id answers (see Query Workspace). Explicit/derived claim
+  labels and live capability health for reranker/global/visual remain **Planned**.
 
 ## Related Docs
 

@@ -114,8 +114,9 @@ reemplaza el proceso con el servidor `stdio`. No imprime la indexación por stdo
 Cuando Claude crea un worktree, el argumento `.` liga el proceso a ese worktree y el
 segundo argumento identifica el checkout principal esperado. El launcher compara los
 `git-common-dir`: permite worktrees del mismo repositorio y rechaza otro `cwd` antes de
-indexar. Sin `EXPECTED_CHECKOUT`, `.` sigue el checkout Git del proceso; Codex usa
-esta forma en su registro global para enlazarse a la carpeta de cada sesión. El
+indexar. Sin `EXPECTED_CHECKOUT`, `.` sigue el checkout Git del proceso. El registro
+global de Codex es **Historical**: Mark lo deshabilitó el 2026-10-11 y no debe
+reactivarse ni usarse para indexar sin petición explícita posterior. El
 sidecar derivado queda bajo
 `INSTALL_ROOT/.atenex/context/repositories/HASH_DEL_ROOT/`; así no ensucia el
 worktree ni comparte una base ligada a otro root. El checkout principal conserva

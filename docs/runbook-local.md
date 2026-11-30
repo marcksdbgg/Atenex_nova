@@ -6,13 +6,13 @@ procesos, puertos, conexión Claude MCP y apagado completo en esta estación Lin
 MCP oficial, Ollama y Qdrant; no se repitió por ello el arranque integral del RAG
 documental.
 
-Este runbook separa dos productos que comparten el repositorio:
+Este runbook separa dos contextos de Atenex; la orientación está en [ADR-0008](decisions/0008-document-memory-framework.md):
 
-- **Repo Context MCP**: el mapa de repositorios para Claude, Codex y Cursor. Su core
+- **Repo Context MCP**: el mapa de repositorios para clientes CLI/MCP (Codex deshabilitado desde 2026-10-11). Su core
   offline solo necesita Python y SQLite, pero el contrato MCP vigente requiere
   además Ollama, Qdrant y una proyección semántica compatible. No necesita API ni
   frontend.
-- **RAG documental heredado**: API FastAPI, worker, frontend React, Ollama y Qdrant.
+- **Atenex documental**: API FastAPI, worker, frontend React, Ollama y Qdrant.
   Se levanta únicamente cuando se desea usar o probar la aplicación documental.
 
 ## Estado limpio registrado
@@ -94,34 +94,14 @@ claude mcp remove --scope user repo-context
 claude mcp list
 ```
 
-Codex mantiene sus MCP en la configuración del usuario, no en `.mcp.json`. Registrar
-Repo Context una sola vez con root relativo para que el proceso herede la carpeta de
-cada sesión:
+**Política Codex vigente (2026-10-11):** Repo Context está deshabilitado por Mark.
+No registrar, iniciar, indexar ni reactivar este servidor para Codex sin una petición
+explícita posterior. Los comandos de registro del snapshot anterior son
+**Historical**; no son parte del arranque habitual de esta estación.
 
-```bash
-cd /mnt/ssd/Atenex/Atenex_nova
-codex mcp add repo-context -- \
-  /usr/bin/bash \
-  /mnt/ssd/Atenex/Atenex_nova/backend/scripts/serve_repo_context_mcp.sh \
-  .
-codex mcp list
-```
-
-El launcher exige que `.` sea un checkout Git y deriva un sidecar independiente por
-root. Los archivos MCP de proyecto pueden añadir el checkout principal esperado para
-restringir el mismo launcher a ese repositorio y sus worktrees. Si ya existe un
-registro con ese nombre, inspeccionarlo antes de reemplazarlo.
-
-La primera ingesta semántica de un repositorio grande puede tardar varios minutos.
-El registro local verificado añade en `~/.codex/config.toml`:
-
-```toml
-[mcp_servers.repo-context]
-startup_timeout_sec = 900
-```
-
-El bloque conserva también `command` y `args`; no duplicarlo. Reiniciar MCP o abrir
-una conversación nueva después de cambiar el registro.
+El launcher sigue validando el checkout y sus worktrees; su contrato técnico está
+en [operations.md](operations.md). Los procedimientos siguientes se conservan para
+operación explícita de Repo Context en los clientes habilitados.
 
 Diagnóstico directo del índice de Atenex:
 
@@ -141,6 +121,7 @@ usar `.` como segundo argumento y la ruta absoluta de su checkout principal como
 tercero. Cada root recibe un sidecar independiente bajo
 `.atenex/context/repositories/`. El launcher rechaza un `cwd` de otra familia Git con
 `repository binding mismatch`.
+
 
 ## Arranque completo del RAG documental
 

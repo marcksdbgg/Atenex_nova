@@ -10,9 +10,11 @@
 
 Repo Context is a standalone, local product for giving coding agents and
 developers precise, navigable context about a source repository. Atenex Nova is
-the first integration repository, but the product must not depend on Atenex
-application models, its document-ingestion pipeline, Qdrant, Ollama, or its
-frontend.
+the first integration repository. This specialization keeps its own models and
+does not depend on the document-ingestion pipeline or frontend. Its deterministic
+SQLite core can operate without Qdrant/Ollama; its published MCP runtime requires
+them under ADR-0007. [ADR-0008](decisions/0008-document-memory-framework.md) places
+this bounded context within the broader Atenex framework.
 
 Version 1 exposes the same read-only application services through:
 

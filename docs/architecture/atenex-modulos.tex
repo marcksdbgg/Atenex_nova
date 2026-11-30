@@ -1,0 +1,87 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usetikzlibrary{arrows.meta, positioning, fit, backgrounds, calc}
+% Arquitectura de Atenex (estado 2026-11-13). Fuente única: este archivo -> PDF (paper) y PNG/SVG (docs).
+\definecolor{ver}{HTML}{2E7D32}   % Verified / Implemented
+\definecolor{nuevo}{HTML}{1565C0} % mejora validada en el corpus jurídico, activable por configuración
+\definecolor{plan}{HTML}{9E9E9E}  % Planned
+\definecolor{lane}{HTML}{F5F5F5}
+\tikzset{
+  m/.style={draw=ver, line width=0.6pt, rounded corners=2pt, fill=white, align=center, font=\scriptsize,
+            text width=4.0cm, minimum height=0.78cm, inner sep=2pt},
+  n/.style={m, draw=nuevo, line width=1.1pt, fill=nuevo!6},
+  p/.style={m, draw=plan, dashed, text=black!65},
+  st/.style={m, fill=black!3, text width=4.0cm},
+  h/.style={font=\bfseries\small, align=center, text width=4.2cm},
+  a/.style={-{Stealth[length=4pt]}, line width=0.55pt, black!70},
+  lanebox/.style={fill=lane, rounded corners=4pt, inner sep=5pt},
+}
+\begin{document}
+\begin{tikzpicture}[node distance=0.32cm]
+% ---------- columna 1: ingesta y publicación ----------
+\node[h] (h1) {1. Ingesta y publicación};
+\node[m, below=0.25cm of h1] (imp) {Importación de corpus\\(política: formatos, tamaño, exclusiones)};
+\node[m, below=of imp] (blob) {Almacén de archivos y originales\\(hash por contenido)};
+\node[m, below=of blob] (parse) {Parsing (Docling, OCR)\\y normalización};
+\node[m, below=of parse] (seg) {Segmentación estructural\\(unidades completas, $\leq$800 tok, solape 80)};
+\node[m, below=of seg] (emb) {Embeddings densos (EmbeddingGemma)\\+ vectores dispersos BM25};
+\node[m, below=of emb] (enr) {Enriquecimiento: proposiciones,\\resúmenes, grafo, páginas visuales};
+\node[m, below=of enr] (pub) {Publicación: readiness, generaciones\\inmutables, inventario, originales PDF};
+\node[p, below=of pub] (role) {Rol de fuente por documento\\(metadato de ingesta) --- Planned};
+% ---------- columna 2: índices y recuperación ----------
+\node[h, right=0.55cm of h1] (h2) {2. Índices y recuperación};
+\node[st, below=0.25cm of h2] (idx) {Almacenes: SQL (documentos, citas,\\auditoría) · Qdrant (denso + disperso)\\· índice candidato · grafo};
+\node[m, below=of idx] (route) {Ruteo de consulta\\(modo, idioma, intención)};
+\node[n, below=of route] (rw) {Variantes de consulta: contexto,\\facetas + \textbf{reformulación generativa (Q5)}};
+\node[m, below=of rw] (hyb) {Primera etapa híbrida\\RRF denso + BM25 (k=60, top 100)};
+\node[m, below=of hyb] (val) {Validación contra el inventario\\publicado (ids, dueño, huella)};
+\node[n, below=of val] (rr) {Reranker enchufable (cross-encoder\\o \textbf{dos etapas}) con la pregunta escrita};
+\node[n, below=of rr] (dd) {\textbf{Q5}: quitar casi duplicados\\+ prior por rol de fuente};
+\node[n, below=of dd] (pack) {\textbf{Presupuesto según la ventana}\\del LLM (evidencia primero) + empaquetado};
+% ---------- columna 3: generación ----------
+\node[h, right=0.55cm of h2] (h3) {3. Generación};
+\node[m, below=0.25cm of h3] (plan) {Plan de respuesta\\(directa / map-reduce por documento)};
+\node[n, below=of plan] (prof) {Perfil de corpus: instrucciones,\\plantilla de reformulación, roles};
+\node[n, below=of prof] (gw) {LLM gateway: Ollama · llama.cpp\\· OpenAI-compatible · \textbf{Anthropic}};
+\node[n, below=of gw] (v2) {\textbf{Contrato v2}: pasajes en oraciones\\numeradas; el modelo cita \texttt{pN.sM}};
+\node[n, below=of v2] (quote) {Atenex copia la cita literal\\de las oraciones citadas};
+\node[m, below=of quote] (bind) {Enlace de citas y localización exacta\\(offsets, página, documento)};
+% ---------- columna 4: verificación y salida ----------
+\node[h, right=0.55cm of h3] (h4) {4. Verificación y salida};
+\node[n, below=0.25cm of h4] (aud) {\textbf{Verificación}: anclaje de citas,\\guardia numérica, discrepancias};
+\node[n, below=of aud] (ver) {Política: responder / con reservas\\/ abstenerse (sin falsos rechazos)};
+\node[m, below=of ver] (strict) {Modo estricto: evidencia mínima,\\grounding mínimo, errores tipados};
+\node[m, below=of strict] (out) {Respuesta + citas + traza\\(persistida; API, UI)};
+\node[m, below=of out] (loc) {Localizador de citas y original PDF\\(verificable por el usuario)};
+\node[p, below=of loc] (cov) {Recuperación por faceta y chequeo\\de cobertura --- Planned};
+% ---------- bandas ----------
+\begin{scope}[on background layer]
+  \node[lanebox, fit=(h1)(imp)(role)] {};
+  \node[lanebox, fit=(h2)(idx)(pack)] {};
+  \node[lanebox, fit=(h3)(plan)(bind)] {};
+  \node[lanebox, fit=(h4)(aud)(cov)] {};
+\end{scope}
+% ---------- flechas ----------
+\foreach \x/\y in {imp/blob, blob/parse, parse/seg, seg/emb, emb/enr, enr/pub, route/rw, rw/hyb, hyb/val, val/rr, rr/dd, dd/pack,
+                   plan/prof, prof/gw, gw/v2, v2/quote, quote/bind, aud/ver, ver/strict, strict/out, out/loc}
+  \draw[a] (\x) -- (\y);
+\draw[a] (pub.east) -- ++(0.28,0) |- (idx.west);
+\draw[a, dashed, plan] (role.east) -- ++(0.28,0) |- (dd.west);
+\draw[a] (pack.east) -- ++(0.28,0) |- (plan.west);
+\draw[a] (bind.east) -- ++(0.28,0) |- (aud.west);
+% ---------- franja inferior: transversales ----------
+\node[st, text width=17.9cm, anchor=north west, minimum height=0.9cm] (eval) at ($(role.west |- pack.south)+(0,-0.55)$)
+  {\textbf{Transversal --- evaluación de investigación:} preguntas con referencia dorada (originales y llanas; test reservado HO-PE sellado), revisión ciega por dos
+   revisores + adjudicación, bootstrap por caso, controles, preregistro, \texttt{freeze.json} y ledger. \quad
+   \textbf{Transversal --- operación:} API FastAPI, workers por trabajos, auditoría del pipeline, modo estricto por perfil.};
+\node[st, text width=17.9cm, anchor=north west, minimum height=0.7cm] (rc) at ($(eval.south west)+(0,-0.25)$)
+  {\textbf{Contexto separado:} Repo Context (MCP de solo lectura sobre código) no comparte esquema ni entidades con el RAG documental.};
+% ---------- leyenda ----------
+\node[m, text width=2.6cm, minimum height=0.5cm, anchor=north west] (l1) at ($(rc.south west)+(0,-0.3)$) {Implementado / verificado};
+\node[n, text width=4.9cm, minimum height=0.5cm, right=0.3cm of l1] (l2) {Mejora validada en el corpus jurídico, activable por configuración};
+\node[p, text width=2.2cm, minimum height=0.5cm, right=0.3cm of l2] (l3) {Planned};
+\node[font=\scriptsize, anchor=west, right=0.3cm of l3, text width=5.4cm] {Ningún módulo es jurídico: el corpus se describe con un perfil (instrucciones, reformulación, roles).};
+\end{tikzpicture}
+\end{document}

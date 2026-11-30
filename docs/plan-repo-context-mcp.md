@@ -95,7 +95,7 @@ implementation.
 - six application-level query capabilities;
 - CLI lifecycle and query commands;
 - MCP `stdio` adapter;
-- optional Ollama/Qdrant/RRF/reranker adapters;
+- required Ollama/Qdrant/RRF adapters for MCP; concrete reranker **Planned**;
 - unit, integration, protocol, security, quality, and two-repository acceptance
   suites;
 - operational and user documentation.
@@ -108,7 +108,7 @@ implementation.
 - persistent notes, chat memory, or agent-authored annotations;
 - HTTP/SSE MCP transport;
 - cloud indexing;
-- mandatory semantic services;
+- remote/cloud semantic providers;
 - changes to the Atenex document-ingestion or query pipelines;
 - repository-specific parsing rules committed as core behavior.
 
@@ -593,7 +593,7 @@ source transformation. Recovery is therefore:
 1. stop the MCP/CLI process;
 2. remove the disposable `.atenex/context/` sidecar through the documented safe
    uninstall/rebuild command;
-3. disable optional Ollama/Qdrant configuration;
+3. remove the Repo Context Ollama/Qdrant configuration only if retiring its runtime;
 4. remove the bounded-context package or client registration.
 
 Before any automated cleanup, the command must resolve the exact repository
@@ -621,9 +621,10 @@ still requires:
   package, configuration, and ignore-rule changes;
 - the root snapshot and canonical audit contain reproducible results.
 
-The semantic adapters and RRF are **Implemented / Required**, but the tier is not
-**Verified** end-to-end until live local-service checks pass. A component becomes
-**Verified** only when the exact command, environment, and result are recorded.
+The required semantic adapters and RRF are **Implemented / Verified** in the
+recorded August live checks; they were not rerun in the October documentation
+review. A component becomes **Verified** only for the recorded command, environment
+and result. Reranking and extended release gates remain **Planned**.
 Superseded planning claims become **Historical** rather than current behavior.
 
 ## 15. Implementation Evidence — 2026-07-30

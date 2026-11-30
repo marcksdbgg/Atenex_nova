@@ -944,6 +944,10 @@ ingeniería: parsing estructural, recuperación híbrida, memoria multicapa, rou
 visual, verificación y citas. Declara correctamente que la contribución es de
 integración y evaluación, no un nuevo modelo fundacional (PDF pp. 15–19 y 35–42).
 
+> Corrección de lectura (2026-10-18): la tabla de la tesis suma 640 preguntas
+> **en total**, incluidas 60 institucionales; el desglose de la frase histórica
+> siguiente no debe reutilizarse. Ver [revisión de tesis](research/revision-tesis-2026-10-18.md).
+
 El protocolo propuesto también es razonable. Define 640 preguntas públicas, 60
 institucionales, baselines, tres corridas, desviación estándar, comparación pareada y
 bootstrap al 95 % (PDF pp. 45–49).
