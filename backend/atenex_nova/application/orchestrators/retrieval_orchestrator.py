@@ -3,15 +3,18 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 import time
-from collections.abc import Callable, Sequence
+from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass
 from urllib.parse import urlparse
 
 from sqlmodel import select
 from sqlmodel.ext.asyncio.session import AsyncSession
 
+from atenex_nova.application.evidence_answer import PassageReranker, contract_renderer
+from atenex_nova.application.passage_rerankers import RerankerSettings
 from atenex_nova.application.policies.collection_publication_policy import (
     CollectionPublicationPolicy,
     CollectionPublicationReport,
@@ -20,6 +23,7 @@ from atenex_nova.application.policies.context_packing_policy import (
     ContextPackingPolicy,
     EvidencePack,
 )
+from atenex_nova.application.policies.evidence_profiles import get_profile
 from atenex_nova.application.policies.indexing_policy import dense_goes_to_qdrant
 from atenex_nova.application.policies.multi_query_retrieval_policy import (
     MultiQueryRetrievalPolicy,
@@ -33,6 +37,14 @@ from atenex_nova.domain.entities.proposition import Proposition
 from atenex_nova.domain.entities.query import Query
 from atenex_nova.domain.entities.summary_node import SummaryNode
 from atenex_nova.domain.repositories.vector_index import HybridIndex
+from atenex_nova.domain.services.evidence_ranking import (
+    apply_role_prior,
+    clean_rewrite,
+    deduplicate,
+    order_by_scores,
+    rewrite_request,
+)
+from atenex_nova.domain.services.sentence_citation import AnswerContract
 from atenex_nova.domain.value_objects.identifiers import JobType, new_id
 from atenex_nova.infrastructure.db.repositories.sql_chunk_repo import SqlChunkRepository
 from atenex_nova.infrastructure.db.repositories.sql_collection_repo import SqlCollectionRepository
@@ -49,7 +61,15 @@ from atenex_nova.infrastructure.embeddings.bm25_encoder import (
 )
 from atenex_nova.infrastructure.embeddings.embedding_adapter import EmbeddingGemmaAdapter
 from atenex_nova.infrastructure.embeddings.reranker_adapter import RerankerAdapter
+from atenex_nova.infrastructure.llm.llm_gateway import LLMGateway
+from atenex_nova.infrastructure.llm.model_limits import settings_evidence_budget
+from atenex_nova.infrastructure.llm.token_counters import token_counter_from_settings
 from atenex_nova.infrastructure.qdrant.qdrant_adapter import QdrantAdapter
+from atenex_nova.infrastructure.rerankers.cross_encoder import (
+    PairScorer,
+    passage_reranker_from_settings,
+    shared_cross_encoder_scorer,
+)
 from atenex_nova.infrastructure.visual.colpali_adapter import VisualPageRetriever
 from atenex_nova.shared.config.settings import get_settings
 from atenex_nova.shared.exceptions.base import EntityNotFoundError, StrictModeViolationError
@@ -59,6 +79,9 @@ from atenex_nova.shared.observability.pipeline_audit import PipelineAuditService
 logger = get_logger(__name__)
 
 _TOKEN_RE = re.compile(r"[\w\-]+", re.UNICODE)
+
+# Builds the passage reranker for one request from the texts of its candidate pool (hit key -> text).
+PassageRerankerFactory = Callable[[Mapping[str, str]], PassageReranker | None]
 
 
 @dataclass
@@ -94,8 +117,14 @@ class RetrievalOrchestrator:
         visual_adapter: VisualPageRetriever | None = None,
         audit: PipelineAuditService | None = None,
         reranker: RerankerAdapter | None = None,
+        rewriter: LLMGateway | None = None,
+        passage_reranker: PassageRerankerFactory | None = None,
     ) -> None:
         self._session = session
+        self._rewriter = rewriter
+        # Injected passage reranker (tests, research composition); otherwise ``passage_reranker*`` settings decide.
+        self._passage_reranker_factory = passage_reranker
+        self._passage_rerank_audit: dict[str, object] | None = None
         self._settings = get_settings()
         if qdrant_adapter is None:
             qdrant_endpoint = urlparse(self._settings.qdrant_url)
@@ -122,7 +151,10 @@ class RetrievalOrchestrator:
         )
 
         self._candidate_index = build_candidate_index(session)
-        self._reranker = reranker or RerankerAdapter(required=self._settings.reranker_required)
+        # The legacy cross-encoder adapter loads its model at construction; the passage path does not need it.
+        self._reranker: RerankerAdapter | None = reranker or (
+            None if self._passage_reranking_active() else RerankerAdapter(required=self._settings.reranker_required)
+        )
 
     def _use_candidate_index(self) -> bool:
         # Qdrant is the scalable dense path. The exhaustive SQL/PurePy estimator is
@@ -198,6 +230,10 @@ class RetrievalOrchestrator:
             route_mode=route_mode_name,
         )
         planned_variants = list(multi_query_plan.variants)
+        if self._settings.retrieval_generative_rewrite:
+            rewrite_variant = await self._generative_rewrite_variant(query, len(planned_variants))
+            if rewrite_variant is not None:
+                planned_variants.append(rewrite_variant)
         variant_fallback_reason: str | None = None
         if len(planned_variants) > 1 and not self._qdrant.is_available:
             retrieval_variants = planned_variants[:1]
@@ -313,7 +349,7 @@ class RetrievalOrchestrator:
                     )
                 chunk_hits = self._fuse_query_variant_hits(
                     chunk_variant_results,
-                    limit=20,
+                    limit=self._chunk_candidate_limit(20),
                 )
                 step.metrics(
                     hit_count=len(chunk_hits),
@@ -572,12 +608,14 @@ class RetrievalOrchestrator:
                 publication=publication,
                 document_titles=document_titles,
                 query_text=query.retrieval_query,
+                document_roles={document.id: document.source_role for document in documents
+                                if getattr(document, "source_role", "")},
             )
             ranked_hits = self._rank_hits(
                 query,
                 validated_hits,
                 route_mode_name,
-                limit=self._result_limit(route_mode_name),
+                limit=self._ranked_limit(route_mode_name),
             )
             execution_metadata = {
                 "reason": multi_query_plan.reason,
@@ -621,6 +659,8 @@ class RetrievalOrchestrator:
                     2,
                 ),
             )
+            if self._passage_rerank_audit is not None:
+                audit.metrics(passage_reranker=self._passage_rerank_audit)
 
         evidence_items = [
             EvidenceItem(
@@ -635,10 +675,24 @@ class RetrievalOrchestrator:
                 title=hit.title,
                 snippet=hit.snippet,
                 metadata=hit.metadata or {},
+                text=self._generation_text(hit),
             )
             for index, hit in enumerate(ranked_hits)
         ]
-        evidence_pack = self._packer.build(query.id, query.route_mode, evidence_items)
+        window_budget = settings_evidence_budget(self._settings)
+        if window_budget is None:
+            evidence_pack = self._packer.build(query.id, query.route_mode, evidence_items)
+        elif self._settings.answer_citation_contract == "sentence_ids":
+            # evidence first: whole passages in rank order until the answering model's window is full
+            counter_label, count_tokens = token_counter_from_settings(self._settings)
+            evidence_pack = self._packer.build_window(query.id, query.route_mode, evidence_items,
+                                                      token_budget=window_budget, count_tokens=count_tokens,
+                                                      render=contract_renderer(AnswerContract.V2),
+                                                      token_counter=counter_label)
+        else:  # marker prompts show excerpts: the route packer with its count caps lifted
+            evidence_pack = self._packer.build(query.id, query.route_mode, evidence_items, token_budget=window_budget,
+                                               max_items=len(evidence_items) or 1,
+                                               max_per_document=len(evidence_items) or 1)
         self._enforce_strict_evidence(route_mode_name, evidence_pack.items)
         return SearchResult(query=query, hits=ranked_hits, evidence_pack=evidence_pack, route_reason=route_reason)
 
@@ -650,11 +704,14 @@ class RetrievalOrchestrator:
         publication: CollectionPublicationReport,
         document_titles: dict[str, str],
         query_text: str,
+        document_roles: dict[str, str] | None = None,
     ) -> tuple[list[SearchHit], dict[str, int]]:
         """Rehydrate retrieved evidence from SQL and drop unpublished sources.
 
         Qdrant and the candidate index are retrieval accelerators, not authorities.
         Text, ownership and publication state come from the current SQL transaction.
+        The document's ``source_role`` (``document_roles``) is copied to ``metadata["source_role"]`` of every hit of
+        that document (chunks, propositions, summaries, pages, edges): no index backfill or re-embedding is needed.
         """
         from atenex_nova.infrastructure.db.models.tables import (
             ChunkModel,
@@ -925,6 +982,11 @@ class RetrievalOrchestrator:
 
             reject("unsupported_source_type")
 
+        if document_roles:
+            for hit in validated:
+                role = document_roles.get(hit.document_id or "")
+                if role:
+                    hit.metadata = {**(hit.metadata or {}), "source_role": role}
         return validated, dict(sorted(discarded.items()))
 
     @staticmethod
@@ -1138,7 +1200,7 @@ class RetrievalOrchestrator:
             dense_started = time.perf_counter()
             try:
                 dense_hits = self._convert_qdrant_hits(
-                    await self._qdrant.search(f"collection_{query.collection_id}", query_vector, limit=40),
+                    await self._qdrant.search(f"collection_{query.collection_id}", query_vector, limit=self._chunk_candidate_limit(40)),
                     default_source_type="chunk",
                     document_titles=document_titles,
                     query_text=retrieval_text,
@@ -1164,7 +1226,7 @@ class RetrievalOrchestrator:
                     await self._qdrant.search(
                         f"collection_{query.collection_id}",
                         query_vector=None,
-                        limit=40,
+                        limit=self._chunk_candidate_limit(40),
                         query_sparse_indices=sparse_indices,
                         query_sparse_values=sparse_values,
                     ),
@@ -1190,7 +1252,7 @@ class RetrievalOrchestrator:
                         retrieval_text,
                     ),
                     text_getter=lambda item: item.text,
-                    limit=40,
+                    limit=self._chunk_candidate_limit(40),
                 )
 
         if not dense_hits and not sparse_hits:
@@ -1214,7 +1276,7 @@ class RetrievalOrchestrator:
                         retrieval_text,
                     ),
                     text_getter=lambda item: item.text,
-                    limit=20,
+                    limit=self._chunk_candidate_limit(20),
                 )
             return []
 
@@ -1223,7 +1285,7 @@ class RetrievalOrchestrator:
                 query,
                 sparse_hits,
                 route_mode,
-                limit=20,
+                limit=self._chunk_candidate_limit(20),
                 query_text=retrieval_text,
             )
         if not sparse_hits:
@@ -1231,7 +1293,7 @@ class RetrievalOrchestrator:
                 query,
                 dense_hits,
                 route_mode,
-                limit=20,
+                limit=self._chunk_candidate_limit(20),
                 query_text=retrieval_text,
             )
         return self._fuse_hits(
@@ -1239,7 +1301,7 @@ class RetrievalOrchestrator:
             dense_hits,
             sparse_hits,
             route_mode,
-            limit=20,
+            limit=self._chunk_candidate_limit(20),
             query_text=retrieval_text,
         )
 
@@ -1773,6 +1835,8 @@ class RetrievalOrchestrator:
         neural_scores: list[float] = []
         if self._settings.reranker_enabled or self._settings.reranker_required:
             pairs = [(query_text, f"{hit.title} {hit.snippet}") for hit in hits]
+            if self._reranker is None:
+                self._reranker = RerankerAdapter(required=self._settings.reranker_required)
             neural_scores = self._reranker.predict(pairs)
 
         self._apply_heuristic_scores(query, hits, route_mode, neural_scores=neural_scores or None)
@@ -1791,7 +1855,166 @@ class RetrievalOrchestrator:
                 and bool((hit.metadata or {}).get("metadata_only"))
             )
         ]
-        return self._rerank_hits(query, substantive_hits or hits, route_mode, limit=limit)
+        candidates = substantive_hits or hits
+        if self._passage_reranking_active():
+            return self._passage_rank_hits(query, candidates, limit)
+        if not self._post_processing_enabled():
+            return self._rerank_hits(query, candidates, route_mode, limit=limit)
+        ranked = self._post_process_hits(self._rerank_hits(query, candidates, route_mode, limit=len(candidates)))
+        for index, hit in enumerate(ranked[:limit], start=1):
+            hit.rank = index
+        return ranked[:limit]
+
+    def _passage_reranking_active(self) -> bool:
+        """Passage reranker (generic port) instead of the legacy heuristic-blended ``RerankerAdapter``."""
+        if getattr(self, "_passage_reranker_factory", None) is not None:
+            return True
+        return str(getattr(self._settings, "passage_reranker", "none")) != "none"
+
+    def _chunk_candidate_limit(self, default: int) -> int:
+        """Chunk first-stage depth: the legacy limit, widened to the reranker pool when the passage path is active."""
+        if not self._passage_reranking_active():
+            return default
+        return max(default, int(self._settings.retrieval_pool_size))
+
+    @staticmethod
+    def _passage_text(hit: SearchHit) -> str:
+        """Full text of the evidence unit (the whole chunk, not the query-centred excerpt)."""
+        source_text = (hit.metadata or {}).get("source_text")
+        return source_text if isinstance(source_text, str) and source_text.strip() else f"{hit.title} {hit.snippet}"
+
+    def _passage_reranker_for(self, texts: Mapping[str, str], counters: dict[str, int]) -> PassageReranker | None:
+        if self._passage_reranker_factory is not None:
+            return self._passage_reranker_factory(texts)
+        reranker_settings = RerankerSettings.from_settings(self._settings)
+
+        def make(model: str, max_length: int, batch_size: int, device: str) -> PairScorer:
+            scorer = shared_cross_encoder_scorer(model, max_length, batch_size, device,
+                                                 overflow=reranker_settings.overflow)
+
+            def score(question: str, passages: Sequence[str]) -> list[float]:
+                values, truncated = scorer.score_with_stats(question, passages)
+                counters["truncated_pairs"] = counters.get("truncated_pairs", 0) + truncated
+                return values
+
+            return score
+
+        return passage_reranker_from_settings(reranker_settings, texts, scorer_factory=make)
+
+    @staticmethod
+    def _rerank_question(query: Query) -> str:
+        """The TYPED question as validated (casing and accents kept), or its conversation-contextualized form."""
+        return query.retrieval_text or query.text
+
+    def _passage_rank_hits(self, query: Query, hits: list[SearchHit], limit: int) -> list[SearchHit]:
+        """Pool -> passage reranker over full texts -> ``order_by_scores`` -> Q5 post-processing (no heuristic blend).
+
+        The pool is the validated candidates de-duplicated by source key, best fused first-stage score first, cut to
+        ``retrieval_pool_size``. Scores are against ``_rerank_question`` (the typed question, or the contextualized one).
+        ``hit.score`` becomes the sigmoid of the reranker score (monotone; positive for the packer's utilities);
+        the raw score and the first-stage score stay in the metadata.
+        """
+        started = time.perf_counter()
+        best: dict[str, SearchHit] = {}
+        for hit in hits:
+            key = self._hit_key(hit)
+            if key not in best or hit.score > best[key].score:
+                best[key] = hit
+        pool = sorted(best.values(), key=lambda item: item.score, reverse=True)[: int(self._settings.retrieval_pool_size)]
+        keys = [self._hit_key(hit) for hit in pool]
+        by_key = dict(zip(keys, pool, strict=True))
+        counters: dict[str, int] = {}
+        audit: dict[str, object] = {
+            "kind": "injected" if self._passage_reranker_factory is not None else str(self._settings.passage_reranker),
+            "model": None if self._passage_reranker_factory is not None else self._settings.passage_reranker_model,
+            "pool_size": len(pool),
+            "candidates": len(hits),
+        }
+        scores: list[float] | None = None
+        if pool:
+            try:
+                reranker = self._passage_reranker_for({key: self._passage_text(by_key[key]) for key in keys}, counters)
+                if reranker is not None:
+                    scores = [float(value) for value in reranker.scores(self._rerank_question(query), keys)]
+            except Exception as exc:  # the chat must answer; keep the first-stage order and say so in the audit
+                if self._settings.reranker_required:
+                    raise
+                logger.warning("Passage reranker unavailable, keeping first-stage order: %s", type(exc).__name__)
+                audit["error"] = type(exc).__name__
+        if scores is not None:
+            ordered = order_by_scores(keys, scores)
+            score_of = dict(zip(keys, scores, strict=True))
+            for key in keys:
+                hit = by_key[key]
+                raw = score_of[key]
+                hit.metadata = {**(hit.metadata or {}), "first_stage_score": round(hit.score, 6),
+                                "passage_reranker_score": round(raw, 6)}
+                hit.score = 1.0 / (1.0 + math.exp(-max(-60.0, min(60.0, raw))))
+        else:
+            ordered = keys
+        ranked = [by_key[key] for key in ordered]
+        if self._post_processing_enabled():
+            ranked = self._post_process_hits(ranked)
+        audit["truncated_pairs"] = counters.get("truncated_pairs", 0)
+        audit["latency_ms"] = round((time.perf_counter() - started) * 1000, 2)
+        self._passage_rerank_audit = audit
+        for index, hit in enumerate(ranked[:limit], start=1):
+            hit.rank = index
+        return ranked[:limit]
+
+    def _post_processing_enabled(self) -> bool:
+        return bool(self._settings.retrieval_near_duplicate_jaccard or self._demoted_source_roles())
+
+    def _demoted_source_roles(self) -> frozenset[str]:
+        """``retrieval_demoted_source_roles`` when set, otherwise the evidence profile's own secondary roles."""
+        configured = getattr(self._settings, "retrieval_demoted_source_roles", None) or []
+        if configured:
+            return frozenset(configured)
+        return frozenset(get_profile(str(getattr(self._settings, "evidence_profile", "generic-es"))).demoted_roles)
+
+    def _post_process_hits(self, ranked: list[SearchHit]) -> list[SearchHit]:
+        """Q5 post-processing after reranking: near-duplicate removal, then the source-role prior.
+
+        Source roles come from ``metadata["source_role"]`` (set at ingestion from document metadata); hits without a
+        role keep their position. Removed hits are recorded on the first retained hit for audit.
+        """
+        by_key = {self._hit_key(hit): hit for hit in ranked}
+        keys = list(by_key)
+        threshold = self._settings.retrieval_near_duplicate_jaccard
+        if threshold:
+            if self._passage_reranking_active():  # whole passages, as validated; legacy compares excerpts
+                kept = deduplicate(keys, lambda key: self._passage_text(by_key[key]), threshold)
+            else:
+                kept = deduplicate(keys, lambda key: f"{by_key[key].title} {by_key[key].snippet}", threshold)
+            removed = [key for key in keys if key not in set(kept)]
+            if removed and kept:
+                first = by_key[kept[0]]
+                first.metadata = {**(first.metadata or {}), "retrieval_near_duplicates_removed": removed}
+            keys = kept
+        roles = self._demoted_source_roles()
+        if roles:
+            keys = apply_role_prior(keys, lambda key: str((by_key[key].metadata or {}).get("source_role", "")),
+                                    roles, self._settings.retrieval_role_shift)
+        return [by_key[key] for key in keys]
+
+    async def _generative_rewrite_variant(self, query: Query, index: int) -> RetrievalQueryVariant | None:
+        """Q5 rewrite: one vocabulary rewrite of the typed question, fused as another variant (reranking keeps the
+        typed question). Generator failures leave retrieval unchanged and are logged."""
+        if self._rewriter is None:
+            from atenex_nova.infrastructure.llm.gateway_factory import build_llm_gateway
+
+            self._rewriter = build_llm_gateway(self._settings)
+        profile = get_profile(self._settings.evidence_profile)
+        try:
+            result = await self._rewriter.generate(rewrite_request(profile.rewrite_template, query.text),
+                                                   max_tokens=512, temperature=0.0)
+        except Exception as exc:  # retrieval must not fail because the optional rewrite failed
+            logger.warning("Generative rewrite unavailable: %s", type(exc).__name__)
+            return None
+        text = clean_rewrite(result.text, query.text)
+        if text == query.text:
+            return None
+        return RetrievalQueryVariant(index=index, kind="generative_rewrite", text=text, audit_text=text[:240])
 
     async def _score_visual_pages(
         self,
@@ -2079,6 +2302,18 @@ class RetrievalOrchestrator:
     def _contains_contradiction(text: str) -> bool:
         lower = text.lower()
         return any(marker in lower for marker in ("however", "but", "sin embargo", "no obstante", "contradict"))
+
+    def _ranked_limit(self, route_mode: str) -> int:
+        """Ranked hits handed to packing: the route limit, or the whole pool when the window sizes the evidence."""
+        if getattr(self._settings, "evidence_budget_mode", "route") == "window":
+            return max(self._result_limit(route_mode), int(self._settings.retrieval_pool_size))
+        return self._result_limit(route_mode)
+
+    @staticmethod
+    def _generation_text(hit: SearchHit) -> str:
+        """Whole text of the evidence unit for the generator (the full chunk); the excerpt when there is none."""
+        source_text = (hit.metadata or {}).get("source_text")
+        return source_text if isinstance(source_text, str) and source_text.strip() else hit.snippet
 
     @staticmethod
     def _result_limit(route_mode: str) -> int:

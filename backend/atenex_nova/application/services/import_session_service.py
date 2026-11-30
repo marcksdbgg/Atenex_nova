@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import mimetypes
+from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -11,6 +12,12 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from atenex_nova.application.policies.corpus_import_policy import (
     CorpusImportDecision,
     CorpusImportPolicy,
+)
+from atenex_nova.application.policies.source_role_policy import (
+    SourceRoleRule,
+    is_manifest,
+    load_manifest,
+    resolve_role,
 )
 from atenex_nova.application.services.document_service import DocumentService
 from atenex_nova.domain.entities.document import Document
@@ -122,10 +129,15 @@ class ImportSessionService:
         source_folder: str,
         collection_path: str = "",
         recursive: bool = True,
+        *,
+        source_roles: Sequence[SourceRoleRule] = (),
+        use_source_manifest: bool = True,
     ) -> tuple[ImportSessionRecord, list[Document]]:
         resolved_folder = DocumentService._resolve_source_path(source_folder)
         if not resolved_folder.exists() or not resolved_folder.is_dir():
             raise ValueError(f"Source folder not found: {source_folder}")
+        # roles: request rules first, then the folder's sidecar manifest (see source_role_policy)
+        manifest = load_manifest(resolved_folder) if use_source_manifest else None
 
         candidates = self._discover_local_candidates(resolved_folder, recursive=recursive)
         if not candidates:
@@ -146,6 +158,17 @@ class ImportSessionService:
             file_path = candidate.path
             relative_file_path = candidate.relative_path
             mime_type = mimetypes.guess_type(file_path.name)[0]
+            if is_manifest(relative_file_path):  # role metadata of the import, not a document
+                await self._repo.add_item(
+                    import_session.id,
+                    relative_path=relative_file_path,
+                    source_path=str(file_path),
+                    mime_type=mime_type,
+                    status="skipped",
+                    error="source_role_manifest",
+                )
+                await self._repo.increment_counters(import_session.id, attempted=1, skipped=1)
+                continue
             if not candidate.decision.accepted:
                 await self._repo.add_item(
                     import_session.id,
@@ -169,6 +192,7 @@ class ImportSessionService:
             resolved_mime_type = mime_type or "application/octet-stream"
             checksum: str | None = None
             try:
+                role = resolve_role(relative_file_path, rules=source_roles, manifest=manifest)
                 checksum = DocumentService._checksum_file(file_path)
                 existing = await self._doc_service.find_by_collection_checksum(
                     collection_id, checksum
@@ -178,6 +202,8 @@ class ImportSessionService:
                 doc = doc_in_session or existing
 
                 if is_duplicate or (doc is not None and doc.status == DocumentStatus.READY):
+                    if doc is not None and role and doc.source_role != role:
+                        doc = await self._doc_service.set_source_role(doc.id, role)
                     await self._repo.add_item(
                         import_session.id,
                         relative_path=relative_file_path,
@@ -198,6 +224,7 @@ class ImportSessionService:
                         source_path=str(file_path),
                         title=target_collection_path or file_path.name,
                         collection_path=target_collection_path,
+                        source_role=role or None,
                     )
                     seen_checksums[checksum] = doc
                     jobs = await self._job_repo.list_by_target(doc.id, limit=1)

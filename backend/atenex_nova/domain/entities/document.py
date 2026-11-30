@@ -32,6 +32,9 @@ class Document:
     error_message: str | None = None
     created_at: datetime = field(default_factory=lambda: datetime.now(UTC))
     updated_at: datetime = field(default_factory=lambda: datetime.now(UTC))
+    # Corpus metadata (e.g. primary norm, manual, tutorial): which roles are secondary is decided by the evidence
+    # profile or ``retrieval_demoted_source_roles``; empty means no role.
+    source_role: str = ""
 
     def _transition_to(self, target: DocumentStatus) -> None:
         """Transition document to a new status with validation."""

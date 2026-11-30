@@ -20,3 +20,10 @@ class Citation:
     heading_path: list[str] = field(default_factory=list)
     page_asset_path: str | None = None
     created_at: datetime = field(default_factory=lambda: datetime.now(UTC))
+    # Sentence-id contract (answer-v2): literal quote copied by Atenex, the claim it supports, the cited sentence ids,
+    # the verification anchor (exact | whitespace_only | absent | ...) and the evidence unit (e.g. chunk id).
+    quote: str | None = None
+    claim_index: int | None = None
+    sentence_ids: list[str] = field(default_factory=list)
+    anchor: str | None = None
+    source_id: str | None = None

@@ -3,9 +3,12 @@
 from __future__ import annotations
 
 from collections import Counter
+from collections.abc import Callable, Sequence
 from dataclasses import dataclass, field
 
 from atenex_nova.domain.entities.evidence_item import EvidenceItem
+from atenex_nova.domain.services.evidence_packing import GreedyTokenPacker
+from atenex_nova.domain.services.sentence_citation import EvidencePassage
 
 
 @dataclass
@@ -21,6 +24,17 @@ class EvidencePack:
     budget_utilization: float = 0.0
     excluded_count: int = 0
     evidence_groups: dict[str, list[str]] = field(default_factory=dict)
+    # ``route`` (per-route caps, word estimate) or ``window`` (rank-order greedy over the rendered evidence block)
+    packing: str = "route"
+    token_counter: str | None = None
+
+
+def generation_passage(item: EvidenceItem, passage_id: str, *, full_text: bool = True) -> EvidencePassage:
+    """What the sentence-id prompt shows of one evidence item: its whole text (window mode) or the display excerpt,
+    headed by the document title (``fuente=``) and page."""
+    text = (item.text or item.snippet) if full_text else item.snippet
+    return EvidencePassage(passage_id, text, item.title or item.document_id or item.source_type,
+                           item.page_number, item.page_number)
 
 
 class ContextPackingPolicy:
@@ -39,7 +53,11 @@ class ContextPackingPolicy:
         route_mode: str,
         items: list[EvidenceItem],
         token_budget: int | None = None,
+        max_items: int | None = None,
+        max_per_document: int | None = None,
     ) -> EvidencePack:
+        # ``max_items``/``max_per_document`` override the route caps; the window-sized budget lifts them so that
+        # a question needing many provisions of one source is not cut by count before the token budget binds.
         ordered = self._order_items(route_mode, items)
         deduplicated = self._deduplicate(ordered)
 
@@ -48,8 +66,8 @@ class ContextPackingPolicy:
         budget = max(int(token_budget or self._token_budget(route_mode)), 1)
         document_counts: Counter[str] = Counter()
         type_counts: Counter[str] = Counter()
-        max_items = self._max_items(route_mode)
-        max_per_document = self._max_per_document(route_mode)
+        max_items = max_items or self._max_items(route_mode)
+        max_per_document = max_per_document or self._max_per_document(route_mode)
 
         def try_select(item: EvidenceItem) -> bool:
             nonlocal estimated_tokens
@@ -112,6 +130,49 @@ class ContextPackingPolicy:
             budget_utilization=min(1.0, round(estimated_tokens / budget, 3)),
             excluded_count=max(0, len(items) - len(selected)),
             evidence_groups=groups,
+        )
+
+    def build_window(
+        self,
+        query_id: str,
+        route_mode: str,
+        items: list[EvidenceItem],
+        *,
+        token_budget: int,
+        count_tokens: Callable[[str], int],
+        render: Callable[[Sequence[EvidencePassage]], str],
+        token_counter: str | None = None,
+    ) -> EvidencePack:
+        """Window mode: the ``GreedyTokenPacker`` policy over ``items`` in rank order.
+
+        Whole evidence units (``generation_passage``, full text); a unit that does not fit is skipped and packing
+        continues; tokens are counted on the exact rendered evidence block (``render``), so the budget binds what the
+        generator receives. No per-route, per-document or per-source-type caps: the candidate pool ends the pack.
+        """
+        budget = max(int(token_budget), 1)
+        ids = [str(number) for number in range(1, len(items) + 1)]
+        by_id = dict(zip(ids, items, strict=True))
+        passages = {pid: generation_passage(item, pid) for pid, item in by_id.items()}
+        chosen: list[EvidencePassage] = []
+        if items:
+            chosen = GreedyTokenPacker(passages, count_tokens, token_budget=budget, candidate_limit=len(items),
+                                       render=render).pack("", ids)
+        selected = [by_id[passage.id] for passage in chosen]
+        estimated_tokens = count_tokens(render(chosen)) if chosen else 0
+        return EvidencePack(
+            query_id=query_id,
+            route_mode=route_mode,
+            items=selected,
+            contradictions=[item for item in selected if self._is_contradictory(item)],
+            summaries=[item for item in selected if item.source_type == "summary"],
+            token_budget=budget,
+            estimated_tokens=estimated_tokens,
+            selected_count=len(selected),
+            budget_utilization=min(1.0, round(estimated_tokens / budget, 3)),
+            excluded_count=max(0, len(items) - len(selected)),
+            evidence_groups=self._group_items(selected),
+            packing="window",
+            token_counter=token_counter,
         )
 
     def _order_items(self, route_mode: str, items: list[EvidenceItem]) -> list[EvidenceItem]:

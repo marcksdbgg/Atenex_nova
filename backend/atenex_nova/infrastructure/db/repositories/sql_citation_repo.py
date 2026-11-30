@@ -27,6 +27,11 @@ class SqlCitationRepository:
                 bbox_json=json.dumps(citation.bbox) if citation.bbox else None,
                 heading_path_json=json.dumps(citation.heading_path),
                 page_asset_path=citation.page_asset_path,
+                quote=citation.quote,
+                claim_index=citation.claim_index,
+                sentence_ids_json=json.dumps(citation.sentence_ids) if citation.sentence_ids else None,
+                anchor=citation.anchor,
+                source_id=citation.source_id,
             )
             for citation in citations
         ]
@@ -54,4 +59,9 @@ class SqlCitationRepository:
             bbox=json.loads(model.bbox_json) if model.bbox_json else None,
             heading_path=json.loads(model.heading_path_json) if model.heading_path_json else [],
             page_asset_path=model.page_asset_path,
+            quote=model.quote,
+            claim_index=model.claim_index,
+            sentence_ids=json.loads(model.sentence_ids_json) if model.sentence_ids_json else [],
+            anchor=model.anchor,
+            source_id=model.source_id,
         )

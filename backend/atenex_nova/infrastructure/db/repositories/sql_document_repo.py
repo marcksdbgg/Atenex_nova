@@ -32,6 +32,7 @@ class SqlDocumentRepository:
             error_message=doc.error_message,
             created_at=doc.created_at,
             updated_at=doc.updated_at,
+            source_role=doc.source_role or None,
         )
         self._session.add(m)
         await self._session.flush()
@@ -111,6 +112,7 @@ class SqlDocumentRepository:
             model.language = doc.language
             model.error_message = doc.error_message
             model.updated_at = doc.updated_at
+            model.source_role = doc.source_role or None
             await self._session.flush()
         return doc
 
@@ -149,4 +151,5 @@ class SqlDocumentRepository:
             error_message=m.error_message,
             created_at=m.created_at,
             updated_at=m.updated_at,
+            source_role=m.source_role or "",
         )

@@ -8,22 +8,54 @@ from typing import Any, TypedDict
 
 from atenex_nova.application.orchestrators.retrieval_orchestrator import SearchResult
 from atenex_nova.application.policies.answer_planning_policy import AnswerPlanningPolicy
+from atenex_nova.application.policies.context_packing_policy import generation_passage
+from atenex_nova.application.policies.evidence_profiles import get_profile
 from atenex_nova.application.policies.query_routing_policy import QueryRoutingPolicy
 from atenex_nova.domain.entities.answer import Answer
 from atenex_nova.domain.entities.citation import Citation
 from atenex_nova.domain.entities.evidence_item import EvidenceItem
+from atenex_nova.domain.services.answer_verification import (
+    AnswerAssessment,
+    VerificationMode,
+    VerificationPolicy,
+    assess_answer,
+    enforce,
+)
+from atenex_nova.domain.services.sentence_citation import (
+    RESPONSE_SCHEMAS,
+    AnswerContract,
+    EvidencePassage,
+    build_prompt,
+    build_response,
+)
 from atenex_nova.domain.value_objects.identifiers import AnswerVerdict, new_id
+from atenex_nova.infrastructure.llm.gateway_factory import build_llm_gateway
 from atenex_nova.infrastructure.llm.llm_gateway import (
-    LlamaCppAdapter,
     LLMGateway,
     LLMGenerationResult,
-    OllamaAdapter,
+    supports_json_schema,
 )
+from atenex_nova.infrastructure.llm.model_limits import settings_context_limits
+from atenex_nova.infrastructure.llm.token_counters import token_counter_from_settings
 from atenex_nova.shared.config.settings import get_settings
 from atenex_nova.shared.exceptions.base import ServiceUnavailableError, StrictModeViolationError
 from atenex_nova.shared.logging.logger import get_logger
 
 logger = get_logger(__name__)
+
+ANSWER_V2_PROMPT_VERSION = "answer-v2-sentence-ids"
+# Verification reasons (domain/services/answer_verification.py) -> issue codes shown by the UI.
+V2_REASON_ISSUES = {
+    "no_anchored_claims": "unanchored_claims",
+    "anchored_claim_ratio_below_minimum": "unanchored_claims",
+    "unanchored_claims": "unanchored_claims",
+    "declared_insufficiency_without_anchored_claims": "insufficiency_declared",
+    "insufficiency_declared": "insufficiency_declared",
+    "strong_numeric_warning": "strong_numeric_mismatch",
+    "numeric_discrepancy_candidate": "source_discrepancy",
+    "semantically_unsupported_claims": "semantically_unsupported_claims",
+    "unparsed_response": "unparsed_response",
+}
 
 TOKEN_RE = re.compile(r"[\w\-]+", re.UNICODE)
 CITATION_MARKER_RE = re.compile(r"\[(\d+(?:\s*,\s*\d+)*)\]")
@@ -136,6 +168,11 @@ class StagedGeneration:
     result: LLMGenerationResult
     prompt: str
     stages: list[dict[str, object]]
+    # Sentence-id contract only: citations rebuilt from the resolved sentence traces, and the verification
+    # assessment when ``answer_verification`` is report/enforce.
+    citations: list[Citation] | None = None
+    assessment: AnswerAssessment | None = None
+    verification_mode: VerificationMode = VerificationMode.OFF
 
 
 class AnswerOrchestrator:
@@ -160,25 +197,41 @@ class AnswerOrchestrator:
             f"Plan Type: {plan_type} | Evidence Pack size: {len(search_result.evidence_pack.items)} hits"
         )
 
-        # Ensure chat history fits in token budget (e.g. max prompt size of 8000 tokens)
-        max_prompt_tokens = 8000
-        while chat_history and (len(self._build_prompt(search_result, plan_type, generation_profile, chat_history)) // 4) > max_prompt_tokens:
-            chat_history = chat_history[1:]
-
-        prompt = self._build_prompt(search_result, plan_type, generation_profile, chat_history)
-        staged_generation = await self._generate_for_plan(
-            search_result=search_result,
-            plan_type=plan_type,
-            generation_profile=generation_profile,
-            chat_history=chat_history,
-            fallback_prompt=prompt,
+        sentence_trace: dict[str, object] | None = None
+        # Sentence-id contract: one call for every plan when the window sizes the evidence (the whole pack fits one
+        # prompt); with route budgets, staged map/reduce plans keep the marker prompts.
+        use_sentence_ids = self._settings.answer_citation_contract == "sentence_ids" and (
+            self._window_mode() or not self._uses_staged_synthesis(plan_type, search_result.evidence_pack.items)
         )
+        if use_sentence_ids:
+            staged_generation, sentence_trace, chat_history = await self._generate_with_sentence_ids(
+                search_result, plan_type, chat_history
+            )
+        else:
+            # Chat history is charged against the prompt limit: 8000 tokens per route, or the answering model's
+            # window minus its reserved output in window mode (evidence keeps priority; old turns go first).
+            max_prompt_tokens = self._max_prompt_tokens()
+            while chat_history and self._prompt_tokens(
+                self._build_prompt(search_result, plan_type, generation_profile, chat_history)
+            ) > max_prompt_tokens:
+                chat_history = chat_history[1:]
+            prompt = self._build_prompt(search_result, plan_type, generation_profile, chat_history)
+            staged_generation = await self._generate_for_plan(
+                search_result=search_result,
+                plan_type=plan_type,
+                generation_profile=generation_profile,
+                chat_history=chat_history,
+                fallback_prompt=prompt,
+            )
         prompt = staged_generation.prompt
         gen_res = staged_generation.result
         draft_text = gen_res.text
         input_token_count = int(gen_res.prompt_tokens or 0)
         output_token_count = int(gen_res.completion_tokens or 0)
-        citations = self._bind_citations(search_result.evidence_pack.items, draft_text)
+        if staged_generation.citations is not None:  # sentence-id contract: literal quotes, not [n] markers
+            citations = staged_generation.citations
+        else:
+            citations = self._bind_citations(search_result.evidence_pack.items, draft_text)
         answer_text = self._finalize_text(
             draft_text,
             citations,
@@ -186,10 +239,18 @@ class AnswerOrchestrator:
             plan_type,
             search_result.query.language,
         )
-        verification = await self._verify(search_result, answer_text, plan_type, citations)
+        abstained = False
+        if staged_generation.assessment is not None:
+            verification = self._verification_from_assessment(staged_generation.assessment)
+            abstained = (staged_generation.assessment.decision == "abstain"
+                         and staged_generation.verification_mode is VerificationMode.ENFORCE)
+        else:  # the LLM verification prompt reasons over [n] markers: marker contract only
+            verification = await self._verify(search_result, answer_text, plan_type, citations,
+                                              use_llm=not use_sentence_ids)
         attempts = 1
 
-        if self._should_retry_generation(verification, citations):
+        # The repair prompt asks for marker prose; the sentence-id contract is not mixed with it.
+        if not use_sentence_ids and self._should_retry_generation(verification, citations):
             repair_prompt = self._build_repair_prompt(
                 prompt,
                 verification.issues,
@@ -258,7 +319,8 @@ class AnswerOrchestrator:
             f"Grounding Score: {verification.grounding_score:.3f} | Citations: {len(citations)} | Issues: {verification.issues}"
         )
 
-        self._enforce_strict_answer(answer_text, citations, verification, search_result.query.route_mode)
+        self._enforce_strict_answer(answer_text, citations, verification, search_result.query.route_mode,
+                                    abstained=abstained)
 
         serialized_history = []
         if chat_history:
@@ -278,7 +340,7 @@ class AnswerOrchestrator:
             text=answer_text,
             grounding_score=verification.grounding_score,
             verdict=verification.verdict.value,
-            prompt_version="v2",
+            prompt_version=ANSWER_V2_PROMPT_VERSION if use_sentence_ids else "v2",
             draft_text=draft_text,
             verification_issues=verification.issues,
             evidence_trace={
@@ -286,6 +348,7 @@ class AnswerOrchestrator:
                 "evidence_groups": search_result.evidence_pack.evidence_groups,
                 "excluded_evidence_count": search_result.evidence_pack.excluded_count,
                 "selected_count": search_result.evidence_pack.selected_count,
+                "evidence_budget": self._evidence_budget_trace(search_result),
                 "selected_evidence": [
                     self._serialize_evidence_item(item) for item in search_result.evidence_pack.items
                 ],
@@ -306,6 +369,7 @@ class AnswerOrchestrator:
                     generation_profile=generation_profile,
                     prompt=prompt,
                 ),
+                **({"sentence_citations": sentence_trace} if sentence_trace is not None else {}),
             },
             full_prompt=prompt if self._settings.store_prompts else None,
             input_token_count=input_token_count,
@@ -330,6 +394,27 @@ class AnswerOrchestrator:
             draft_text=draft_text,
             verification=verification,
         )
+
+    @staticmethod
+    def _evidence_budget_trace(search_result: SearchResult) -> dict[str, object]:
+        pack = search_result.evidence_pack
+        return {"packing": pack.packing, "token_budget": pack.token_budget, "estimated_tokens": pack.estimated_tokens,
+                "budget_utilization": pack.budget_utilization, "token_counter": pack.token_counter or "words",
+                "selected_count": pack.selected_count, "excluded_count": pack.excluded_count}
+
+    def _window_mode(self) -> bool:
+        return self._settings.evidence_budget_mode == "window"
+
+    def _max_prompt_tokens(self) -> int:
+        if not self._window_mode():
+            return 8000
+        limits = settings_context_limits(self._settings)
+        return limits.context_tokens - limits.reserved_output_tokens
+
+    def _prompt_tokens(self, prompt: str) -> int:
+        if not self._window_mode():
+            return len(prompt) // 4
+        return token_counter_from_settings(self._settings)[1](prompt)
 
     @staticmethod
     def _should_retry_generation(verification: VerificationResult, citations: list[Citation]) -> bool:
@@ -386,6 +471,219 @@ class AnswerOrchestrator:
             "Regenerate the answer with only grounded claims, explicit inline citations like [1], [2], and clear uncertainty if evidence is insufficient.\n"
             "Do not add claims without support in the evidence block.\n"
         )
+
+    def _uses_staged_synthesis(self, plan_type: str, items: list[EvidenceItem]) -> bool:
+        staged_plans = {"hierarchical_synthesis", "global_synthesis", "argument_synthesis"}
+        return plan_type in staged_plans and len(self._build_synthesis_groups(items)) >= 2
+
+    async def _generate_with_sentence_ids(
+        self, search_result: SearchResult, plan_type: str, chat_history: list[Any] | None = None,
+    ) -> tuple[StagedGeneration, dict[str, object], list[Any] | None]:
+        """Sentence-id contract (answer-v2): numbered sentences in, literal quotes rebuilt by Atenex.
+
+        Passages are the packed evidence units: whole texts in window mode (the pack was sized on exactly this block),
+        display excerpts with route budgets; each is headed by its document title. Earlier chat turns are shown so a
+        follow-up can be interpreted, oldest dropped first while the prompt exceeds the limit. Providers that support
+        it constrain the output to ``RESPONSE_SCHEMAS[V2]``.
+
+        The structured response is rendered back into marker prose (claim text + ``[n]`` of each evidence item whose
+        sentences it cites) so binding, verification and audits run unchanged; the literal quotes and traces are kept
+        in the evidence trace. Nothing is repaired: unknown sentence ids produce no marker. Returns the generation,
+        the trace and the chat history actually shown.
+        """
+        settings = self._settings
+        profile = get_profile(settings.evidence_profile, tuple(settings.retrieval_demoted_source_roles))
+        items = search_result.evidence_pack.items
+        full_text = self._window_mode()
+        passages = [generation_passage(item, str(number), full_text=full_text)
+                    for number, item in enumerate(items, start=1)]
+        instruction = profile.instructions[AnswerContract.V2]
+        history = self._history_turns(chat_history)
+        prompt, index = build_prompt(AnswerContract.V2, search_result.query.text, passages, instruction=instruction,
+                                     history=history)
+        max_prompt_tokens = self._max_prompt_tokens()
+        while history and self._prompt_tokens(prompt) > max_prompt_tokens:
+            history = history[1:]
+            chat_history = chat_history[1:] if chat_history else chat_history
+            prompt, index = build_prompt(AnswerContract.V2, search_result.query.text, passages,
+                                         instruction=instruction, history=history)
+        max_tokens = int(settings.evidence_answer_reserve_tokens) if full_text else 1536
+        schema = RESPONSE_SCHEMAS[AnswerContract.V2] if supports_json_schema(self._generator) else None
+        result = await self._generate_with_limits(prompt, max_tokens=max_tokens, temperature=0.15,
+                                                  json_schema=schema)
+        response, traces = build_response(self._parse_json_object(result.text), index)
+        verification_trace: dict[str, object] | None = None
+        shown, shown_traces = response, traces
+        policy = VerificationPolicy(mode=VerificationMode(settings.answer_verification),
+                                    min_anchored_claim_ratio=settings.answer_verification_min_anchored_ratio,
+                                    abstain_on_strong_numeric=settings.answer_verification_abstain_on_strong_numeric)
+        assessment: AnswerAssessment | None = None
+        if policy.mode is not VerificationMode.OFF:
+            assessment = assess_answer(response, {p.id: p.text for p in passages}, policy)
+            verification_trace = assessment.to_dict()
+            if policy.mode is VerificationMode.ENFORCE:
+                shown = enforce(response, assessment, policy)
+                shown_traces = self._kept_claim_traces(traces, assessment.unanchored_claim_indices,
+                                                       assessment.decision == "abstain")
+        draft = result.text if shown is None else self._render_sentence_draft(shown, shown_traces)
+        trace: dict[str, object] = {"contract": "sentence_ids", "profile": profile.name, "response": response,
+                                    "traces": traces, "parsed": response is not None,
+                                    "passage_text": "full" if full_text else "excerpt",
+                                    "structured_output": schema is not None, "history_turns": len(history)}
+        if verification_trace is not None:
+            trace["verification"] = verification_trace
+            trace["verification_mode"] = policy.mode.value
+            if shown is not response:
+                trace["shown_response"] = shown
+        rendered = LLMGenerationResult(text=draft, prompt_tokens=result.prompt_tokens,
+                                       completion_tokens=result.completion_tokens)
+        stage = {"stage": "sentence_ids", "plan": plan_type, "parsed": response is not None}
+        citations = self._sentence_citations(items, passages, response, traces, assessment, policy.mode, full_text)
+        staged = StagedGeneration(result=rendered, prompt=prompt, stages=[stage], citations=citations,
+                                  assessment=assessment, verification_mode=policy.mode)
+        return staged, trace, chat_history
+
+    def _sentence_citations(
+        self,
+        items: list[EvidenceItem],
+        passages: list[EvidencePassage],
+        response: dict[str, Any] | None,
+        traces: list[dict[str, Any]],
+        assessment: AnswerAssessment | None,
+        mode: VerificationMode,
+        full_text: bool,
+    ) -> list[Citation]:
+        """One citation per resolved sentence run of each shown claim, with the literal quote Atenex copied.
+
+        ``char_start``/``char_end`` are offsets of the quote in the evidence unit's text: direct when the passage was
+        the whole text (window mode), otherwise located in the source text like marker citations. Under ``enforce``
+        an abstention has no citations and removed claims lose theirs (claim indices follow the shown response).
+        """
+        if response is None:
+            return []
+        dropped: set[int] = set()
+        if assessment is not None and mode is VerificationMode.ENFORCE:
+            if assessment.decision == "abstain":
+                return []
+            dropped = set(assessment.unanchored_claim_indices)
+        anchors = {(c.claim_index, c.citation_index): c.anchor for c in assessment.citations} if assessment else {}
+        citations: list[Citation] = []
+        for trace in traces:
+            if not trace.get("resolved") or "claim_index" not in trace or "start" not in trace:
+                continue
+            claim_index = int(trace["claim_index"])
+            owner = str(trace.get("owner_passage_id", ""))
+            if claim_index in dropped or not owner.isdigit() or not 1 <= int(owner) <= len(items):
+                continue
+            item, passage = items[int(owner) - 1], passages[int(owner) - 1]
+            if not item.document_id or not item.citation_candidate or item.source_type == "graph_edge":
+                continue
+            start, end = int(trace["start"]), int(trace["end"])
+            raw = passage.text[start:end]
+            quote = raw.strip()
+            quote_start = start + len(raw) - len(raw.lstrip())
+            source_text = item.metadata.get("source_text")
+            char_start: int | None
+            char_end: int | None
+            if (full_text and isinstance(source_text, str)
+                    and source_text[quote_start:quote_start + len(quote)] == quote):
+                char_start, char_end = quote_start, quote_start + len(quote)
+            else:
+                char_start, char_end = self._locate_source_span(str(source_text or item.snippet), quote)
+            anchor = anchors.get((claim_index, int(trace.get("output_citation_index", -1))))
+            citation = Citation(
+                id=new_id(),
+                answer_id="",
+                document_id=item.document_id,
+                page_number=item.page_number,
+                node_id=self._extract_node_id(item),
+                char_start=char_start,
+                char_end=char_end,
+                snippet=quote,
+                bbox=self._extract_bbox(item),
+                heading_path=self._extract_heading_path(item),
+                page_asset_path=self._extract_page_asset_path(item),
+                quote=quote,
+                claim_index=claim_index - sum(1 for index in dropped if index < claim_index),
+                sentence_ids=[str(sid) for sid in trace.get("sentence_ids") or []],
+                anchor=anchor or ("exact" if quote and quote in passage.text else "absent"),
+                source_id=item.source_id,
+            )
+            if self._citation_is_resolved(citation):
+                citations.append(citation)
+        return citations
+
+    @staticmethod
+    def _verification_from_assessment(assessment: AnswerAssessment) -> VerificationResult:
+        """Verdict and issues shown by the UI from the sentence-id verification decision (structural, not semantic):
+        answer -> verified (every claim anchored) or partially_verified; qualified -> partially_verified;
+        abstain -> unverified with ``insufficient_evidence``. Grounding score = share of anchored claims."""
+        issues = {V2_REASON_ISSUES.get(reason, reason) for reason in assessment.reasons}
+        ratio = float(assessment.anchored_claim_ratio or 0.0)
+        if assessment.decision == "abstain":
+            verdict = AnswerVerdict.UNVERIFIED
+            issues.add("insufficient_evidence")
+        elif assessment.decision == "qualified" or ratio < 1.0:
+            verdict = AnswerVerdict.PARTIALLY_VERIFIED
+        else:
+            verdict = AnswerVerdict.VERIFIED
+        return VerificationResult(verdict=verdict, grounding_score=round(ratio, 3), issues=sorted(issues))
+
+    @staticmethod
+    def _history_turns(chat_history: list[Any] | None) -> list[tuple[str, str]]:
+        turns: list[tuple[str, str]] = []
+        for message in chat_history or []:
+            if isinstance(message, dict):
+                role, content = str(message.get("role", "user")), str(message.get("content", ""))
+            else:
+                role, content = str(getattr(message, "role", "user")), str(getattr(message, "content", ""))
+            turns.append((role, content))
+        return turns
+
+    @staticmethod
+    def _kept_claim_traces(traces: list[dict[str, Any]], dropped: tuple[int, ...],
+                           abstained: bool) -> list[dict[str, Any]]:
+        """Citation traces renumbered to the claims kept by the verification policy (none after abstention)."""
+        if abstained:
+            return []
+        removed = set(dropped)
+        renumber: dict[int, int] = {}
+        for old in sorted({int(t["claim_index"]) for t in traces if "claim_index" in t}):
+            if old not in removed:
+                renumber[old] = old - sum(1 for d in removed if d < old)
+        return [{**t, "claim_index": renumber[int(t["claim_index"])]} for t in traces
+                if "claim_index" in t and int(t["claim_index"]) in renumber]
+
+    @staticmethod
+    def _parse_json_object(text: str) -> object:
+        candidate = text.strip()
+        if candidate.startswith("```"):
+            candidate = candidate.split("\n", 1)[1] if "\n" in candidate else ""
+            candidate = candidate.rsplit("```", 1)[0].strip()
+        try:
+            return json.loads(candidate)
+        except ValueError:
+            return None
+
+    @staticmethod
+    def _render_sentence_draft(response: dict[str, Any], traces: list[dict[str, Any]]) -> str:
+        lines: list[str] = []
+        answer = response.get("answer")
+        if isinstance(answer, str) and answer.strip():
+            lines.append(answer.strip())
+        claims = response.get("claims")
+        for claim_index, claim in enumerate(claims if isinstance(claims, list) else []):
+            text = claim.get("text") if isinstance(claim, dict) else None
+            if not isinstance(text, str) or not text.strip():
+                continue
+            owners = sorted({int(str(t["owner_passage_id"])) for t in traces
+                             if t.get("claim_index") == claim_index and t.get("resolved")
+                             and str(t.get("owner_passage_id", "")).isdigit()})
+            lines.append(text.strip() + ("" if not owners else " " + "".join(f"[{n}]" for n in owners)))
+        insufficiency = response.get("insufficiency")
+        if isinstance(insufficiency, str) and insufficiency.strip():
+            lines.append(insufficiency.strip())
+        return "\n".join(lines)
 
     async def _generate_for_plan(
         self,
@@ -605,12 +903,16 @@ class AnswerOrchestrator:
         prompt: str,
         max_tokens: int,
         temperature: float,
+        *,
+        json_schema: dict[str, Any] | None = None,
     ) -> LLMGenerationResult:
+        extra: dict[str, Any] = {"json_schema": json_schema} if json_schema is not None else {}
         result = await self._generator.generate(
             prompt,
             max_tokens=max_tokens,
             temperature=temperature,
             stop=["\n[User]", "\n[Assistant]", "\n<END>"],
+            **extra,
         )
         if isinstance(result, str):
             result = LLMGenerationResult(
@@ -981,11 +1283,15 @@ class AnswerOrchestrator:
         citations: list[Citation],
         verification: VerificationResult,
         route_mode: str,
+        *,
+        abstained: bool = False,
     ) -> None:
         if not self._settings.strict_mode_enabled:
             return
         if not answer_text.strip():
             raise StrictModeViolationError("strict mode requires non-empty answer text", code="EMPTY_ANSWER")
+        if abstained:  # an enforced abstention is the verified outcome: it carries no citations by design
+            return
         if not citations:
             raise StrictModeViolationError("strict mode requires at least one citation", code="MISSING_CITATIONS")
         unresolved = [citation.id for citation in citations if not self._citation_is_resolved(citation)]
@@ -1019,6 +1325,8 @@ class AnswerOrchestrator:
         answer_text: str,
         plan_type: str,
         citations: list[Citation],
+        *,
+        use_llm: bool = True,
     ) -> VerificationResult:
         issues: list[str] = []
         if not answer_text.strip():
@@ -1098,7 +1406,7 @@ class AnswerOrchestrator:
             verdict = AnswerVerdict.PARTIALLY_VERIFIED
         else:
             verdict = AnswerVerdict.VERIFIED
-        llm_verification = await self._verify_with_llm(search_result, answer_text)
+        llm_verification = await self._verify_with_llm(search_result, answer_text) if use_llm else None
         if llm_verification is not None:
             issues = sorted(set([*issues, *llm_verification.issues]) - {"none"})
             verdict_rank = {
@@ -1130,10 +1438,11 @@ class AnswerOrchestrator:
         return VerificationResult(verdict=verdict, grounding_score=round(grounding_score, 3), issues=issues)
 
     def _build_generator(self, backend: str) -> LLMGateway:
+        """The configured gateway (one factory for the whole product: ``gateway_factory.build_llm_gateway``)."""
         settings = self._settings
-        if backend == "llamacpp":
-            return LlamaCppAdapter(url=settings.llm_url, required=settings.llm_required)
-        return OllamaAdapter(url=settings.llm_url, model=settings.llm_model, required=settings.llm_required)
+        if backend != settings.llm_backend:
+            settings = settings.model_copy(update={"llm_backend": backend})
+        return build_llm_gateway(settings)
 
     async def _verify_with_llm(self, search_result: SearchResult, answer_text: str) -> VerificationResult | None:
         template = self._load_prompt("verification")

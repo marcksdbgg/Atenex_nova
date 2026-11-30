@@ -437,3 +437,178 @@ async def test_qdrant_unavailable_runs_one_local_scan_for_expanded_route(
             search_audit["metrics"]["multi_query_fallback_reason"]
             == "qdrant_unavailable_single_local_query"
         )
+
+
+@pytest.mark.asyncio
+async def test_passage_reranker_orders_the_pool_by_full_text_scores_without_legacy_adapter(
+    session_factory,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    settings = Settings(
+        embedding_profile=EmbeddingProfile.LITE,
+        qdrant_dense_enabled=True,
+        strict_mode=False,
+        enable_reranker=True,
+        retrieval_pool_size=60,
+    )
+    monkeypatch.setattr(
+        "atenex_nova.application.orchestrators.retrieval_orchestrator.get_settings",
+        lambda: settings,
+    )
+    monkeypatch.setattr(
+        "atenex_nova.infrastructure.indexes.candidate_index_factory.get_settings",
+        lambda: settings,
+    )
+
+    class _NoLegacyAdapter:
+        def __init__(self, *args: object, **kwargs: object) -> None:
+            raise AssertionError("the legacy RerankerAdapter must not load on the passage path")
+
+    monkeypatch.setattr(
+        "atenex_nova.application.orchestrators.retrieval_orchestrator.RerankerAdapter",
+        _NoLegacyAdapter,
+    )
+    collection_id, liberty_id, _vulnerability_id = await _seed_documents(session_factory)
+    qdrant = _FacetQdrant(
+        collection_id,
+        liberty_id,
+        _vulnerability_id,
+        settings.embedding_contract_fingerprint,
+    )
+    seen: dict[str, object] = {}
+
+    class _ByText:
+        def __init__(self, texts):
+            self.texts = dict(texts)
+
+        def scores(self, question, ids):
+            seen["question"] = question
+            seen["ids"] = list(ids)
+            # the proposition outranks the chunk although its first-stage score is lower
+            return [5.0 if "responsabilidad" in self.texts[key] else -1.0 for key in ids]
+
+    def factory(texts):
+        seen["texts"] = dict(texts)
+        return _ByText(texts)
+
+    async with session_factory() as session:
+        orchestrator = RetrievalOrchestrator(
+            session,
+            qdrant_adapter=qdrant,
+            embedder=_FacetEmbedder(),
+            visual_adapter=_NoopVisualRetriever(),
+            passage_reranker=factory,
+        )
+        question = "Explica la libertad moral en Cervantes"
+        result = await orchestrator.search(collection_id, question)
+
+        assert seen["question"] == question
+        texts = seen["texts"]
+        assert isinstance(texts, dict)
+        assert texts["chunk:chunk-liberty"] == "Cervantes examina la libertad moral mediante sus personajes."
+        assert [hit.source_id for hit in result.hits][:2] == ["prop-seed", "chunk-liberty"]
+        first = result.hits[0]
+        assert (first.metadata or {})["passage_reranker_score"] == 5.0
+        assert "first_stage_score" in (first.metadata or {})
+        assert 0.0 < first.score < 1.0
+        chunk_calls = [
+            call for call in qdrant.calls if call["collection"] == f"collection_{collection_id}"
+        ]
+        assert chunk_calls and all(call["limit"] == 60 for call in chunk_calls)
+
+        audit_events = await SqlPipelineAuditRepository(session).list_by_run(result.query.id)
+        search_audit = next(event for event in audit_events if event["stage"] == "search")
+        passage_audit = search_audit["metrics"]["passage_reranker"]
+        assert passage_audit["kind"] == "injected"
+        assert passage_audit["pool_size"] == len(seen["ids"])
+        assert passage_audit["truncated_pairs"] == 0
+
+
+@pytest.mark.asyncio
+async def test_window_mode_packs_whole_passages_in_rank_order(
+    session_factory,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    settings = Settings(
+        embedding_profile=EmbeddingProfile.LITE,
+        qdrant_dense_enabled=True,
+        strict_mode=False,
+        enable_reranker=False,
+        evidence_budget_mode="window",
+        answer_citation_contract="sentence_ids",
+        llm_backend="anthropic",
+        llm_model="claude-opus-5-5",
+    )
+    monkeypatch.setattr(
+        "atenex_nova.application.orchestrators.retrieval_orchestrator.get_settings",
+        lambda: settings,
+    )
+    monkeypatch.setattr(
+        "atenex_nova.infrastructure.indexes.candidate_index_factory.get_settings",
+        lambda: settings,
+    )
+    collection_id, liberty_id, vulnerability_id = await _seed_documents(session_factory)
+    qdrant = _FacetQdrant(collection_id, liberty_id, vulnerability_id, settings.embedding_contract_fingerprint)
+    async with session_factory() as session:
+        orchestrator = RetrievalOrchestrator(
+            session,
+            qdrant_adapter=qdrant,
+            embedder=_FacetEmbedder(),
+            visual_adapter=_NoopVisualRetriever(),
+            reranker=_HeuristicOnlyReranker(),
+        )
+        result = await orchestrator.search(collection_id, "Explica la libertad moral en Cervantes")
+
+    pack = result.evidence_pack
+    assert pack.packing == "window" and pack.token_counter == "chars3"
+    assert pack.token_budget > 100_000 and pack.estimated_tokens > 0
+    assert [item.id for item in pack.items] == [hit.id for hit in result.hits]  # rank order, nothing capped
+    chunk = next(item for item in pack.items if item.source_id == "chunk-liberty")
+    assert chunk.text == "Cervantes examina la libertad moral mediante sus personajes."
+
+
+@pytest.mark.asyncio
+async def test_document_source_role_reaches_every_validated_hit(
+    session_factory,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    settings = Settings(
+        embedding_profile=EmbeddingProfile.LITE,
+        qdrant_dense_enabled=True,
+        strict_mode=False,
+        enable_reranker=False,
+        retrieval_demoted_source_roles=["manual"],
+    )
+    monkeypatch.setattr(
+        "atenex_nova.application.orchestrators.retrieval_orchestrator.get_settings",
+        lambda: settings,
+    )
+    monkeypatch.setattr(
+        "atenex_nova.infrastructure.indexes.candidate_index_factory.get_settings",
+        lambda: settings,
+    )
+    collection_id, liberty_id, vulnerability_id = await _seed_documents(session_factory)
+    async with session_factory() as session:
+        repository = SqlDocumentRepository(session)
+        liberty = await repository.get_by_id(liberty_id)
+        assert liberty is not None
+        liberty.source_role = "manual"  # backfilled role: no re-indexing, no Qdrant payload change
+        await repository.update(liberty)
+        await session.commit()
+    qdrant = _FacetQdrant(collection_id, liberty_id, vulnerability_id, settings.embedding_contract_fingerprint)
+    async with session_factory() as session:
+        orchestrator = RetrievalOrchestrator(
+            session,
+            qdrant_adapter=qdrant,
+            embedder=_FacetEmbedder(),
+            visual_adapter=_NoopVisualRetriever(),
+            reranker=_HeuristicOnlyReranker(),
+        )
+        result = await orchestrator.search(collection_id, "Explica la libertad moral en Cervantes")
+
+    liberty_hits = [hit for hit in result.hits if hit.document_id == liberty_id]
+    assert {hit.source_type for hit in liberty_hits} >= {"chunk", "proposition"}
+    assert all((hit.metadata or {}).get("source_role") == "manual" for hit in liberty_hits)
+    assert all("source_role" not in (hit.metadata or {}) for hit in result.hits if hit.document_id != liberty_id)
+    assert all((item.metadata or {}).get("source_role") == "manual"
+               for item in result.evidence_pack.items if item.document_id == liberty_id)

@@ -66,6 +66,7 @@ async def create_all_tables() -> None:
         if conn.dialect.name == "sqlite":
             await _ensure_sqlite_columns(conn, "documents", {
                 "collection_path": "ALTER TABLE documents ADD COLUMN collection_path VARCHAR(800) NOT NULL DEFAULT ''",
+                "source_role": "ALTER TABLE documents ADD COLUMN source_role VARCHAR(80) NULL",
             })
             await _ensure_sqlite_columns(conn, "retrieval_chunks", {
                 "metadata_json": "ALTER TABLE retrieval_chunks ADD COLUMN metadata_json TEXT NULL",
@@ -88,6 +89,11 @@ async def create_all_tables() -> None:
                 "bbox_json": "ALTER TABLE citations ADD COLUMN bbox_json TEXT NULL",
                 "heading_path_json": "ALTER TABLE citations ADD COLUMN heading_path_json TEXT NOT NULL DEFAULT '[]'",
                 "page_asset_path": "ALTER TABLE citations ADD COLUMN page_asset_path VARCHAR(1000) NULL",
+                "quote": "ALTER TABLE citations ADD COLUMN quote TEXT NULL",
+                "claim_index": "ALTER TABLE citations ADD COLUMN claim_index INTEGER NULL",
+                "sentence_ids_json": "ALTER TABLE citations ADD COLUMN sentence_ids_json TEXT NULL",
+                "anchor": "ALTER TABLE citations ADD COLUMN anchor VARCHAR(40) NULL",
+                "source_id": "ALTER TABLE citations ADD COLUMN source_id VARCHAR(255) NULL",
             })
             await conn.exec_driver_sql(
                 "CREATE INDEX IF NOT EXISTS ix_documents_collection_path ON documents (collection_path)"
@@ -100,6 +106,9 @@ async def create_all_tables() -> None:
         else:
             await conn.exec_driver_sql(
                 "ALTER TABLE documents ADD COLUMN IF NOT EXISTS collection_path VARCHAR(800) NOT NULL DEFAULT ''"
+            )
+            await conn.exec_driver_sql(
+                "ALTER TABLE documents ADD COLUMN IF NOT EXISTS source_role VARCHAR(80) NULL"
             )
             await conn.exec_driver_sql(
                 "ALTER TABLE retrieval_chunks ADD COLUMN IF NOT EXISTS metadata_json TEXT NULL"
@@ -143,6 +152,14 @@ async def create_all_tables() -> None:
             await conn.exec_driver_sql(
                 "ALTER TABLE citations ADD COLUMN IF NOT EXISTS page_asset_path VARCHAR(1000) NULL"
             )
+            for statement in (
+                "ALTER TABLE citations ADD COLUMN IF NOT EXISTS quote TEXT NULL",
+                "ALTER TABLE citations ADD COLUMN IF NOT EXISTS claim_index INTEGER NULL",
+                "ALTER TABLE citations ADD COLUMN IF NOT EXISTS sentence_ids_json TEXT NULL",
+                "ALTER TABLE citations ADD COLUMN IF NOT EXISTS anchor VARCHAR(40) NULL",
+                "ALTER TABLE citations ADD COLUMN IF NOT EXISTS source_id VARCHAR(255) NULL",
+            ):
+                await conn.exec_driver_sql(statement)
             await conn.exec_driver_sql(
                 "CREATE INDEX IF NOT EXISTS ix_documents_collection_path ON documents (collection_path)"
             )

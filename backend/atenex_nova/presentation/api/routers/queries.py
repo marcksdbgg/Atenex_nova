@@ -14,13 +14,13 @@ from atenex_nova.infrastructure.db.session import get_session
 from atenex_nova.presentation.api.dto.schemas import (
     AnswerResponse,
     AskRequest,
-    CitationResponse,
     QueryHistoryResponse,
     QueryHitResponse,
     QuerySearchResponse,
     SearchRequest,
     compact_evidence_metadata,
 )
+from atenex_nova.presentation.api.mappers.answer_mapper import answer_response
 from atenex_nova.shared.exceptions.base import (
     CollectionPublicationError,
     ServiceUnavailableError,
@@ -164,8 +164,8 @@ async def answer_query(
         raise HTTPException(status_code=422, detail={"code": exc.code, "message": exc.message}) from exc
     except ServiceUnavailableError as exc:
         raise HTTPException(status_code=503, detail={"code": exc.code, "message": exc.message}) from exc
-    return AnswerResponse(
-        answer_id=result.answer.id,
+    return answer_response(
+        answer=result.answer,
         query_id=result.query_id,
         collection_id=result.collection_id,
         query=result.query_text,
@@ -175,46 +175,6 @@ async def answer_query(
         route_mode=result.route_mode,
         route_reason=result.route_reason,
         plan_type=result.plan_type,
-        answer=result.answer.text,
-        verdict=result.answer.verdict,
-        grounding_score=result.answer.grounding_score,
-        prompt_version=result.answer.prompt_version,
-        verification_issues=result.answer.verification_issues,
-        evidence_trace=result.answer.evidence_trace,
-        full_prompt=result.answer.full_prompt,
-        input_token_count=result.answer.input_token_count,
-        output_token_count=result.answer.output_token_count,
-        chat_history_used=result.answer.chat_history_used,
-        chat_history_json=result.answer.chat_history_json,
-        citations=[
-            CitationResponse(
-                id=citation.id,
-                answer_id=citation.answer_id,
-                document_id=citation.document_id,
-                page_number=citation.page_number,
-                node_id=citation.node_id,
-                char_start=citation.char_start,
-                char_end=citation.char_end,
-                snippet=citation.snippet,
-                bbox=citation.bbox,
-                heading_path=citation.heading_path,
-                page_asset_path=citation.page_asset_path,
-            )
-            for citation in result.citations
-        ],
-        evidence=[
-            QueryHitResponse(
-                id=item.id,
-                source_type=item.source_type,
-                source_id=item.source_id,
-                document_id=item.document_id,
-                title=item.title,
-                snippet=item.snippet,
-                score=item.score,
-                rank=item.rank,
-                page_number=item.page_number,
-                metadata=compact_evidence_metadata(item.metadata),
-            )
-            for item in result.evidence_items
-        ],
+        citations=result.citations,
+        evidence_items=result.evidence_items,
     )

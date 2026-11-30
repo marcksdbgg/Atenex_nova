@@ -8,7 +8,7 @@ from enum import StrEnum
 from pathlib import Path
 from typing import Literal
 
-from pydantic import Field, model_validator
+from pydantic import Field, SecretStr, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 PROJECT_ROOT = Path(__file__).resolve().parents[4]
@@ -38,6 +38,27 @@ class GenerationProfile(StrEnum):
     LITE = "lite"  # Gemma 4 E2B
     STANDARD = "standard"  # Gemma 4 12B
     ADVANCED = "advanced"  # Gemma 4 26B/31B
+
+
+# ``pipeline_preset=recommended``: the documentary chat path with the five pieces validated on the legal corpus
+# (rewrite + near-duplicates + role prior, passage reranker over a pool, window-sized evidence, sentence-id contract,
+# verification report), with a generic reranker and the generic profile. Fields absent here keep their defaults:
+# ``retrieval_demoted_source_roles`` stays empty so the evidence profile's own roles apply; ``evidence_max_tokens``
+# stays unset because the pool bounds the evidence; ``retrieval_pool_size`` and ``passage_reranker_overflow`` already
+# default to 100 and ``truncate``.
+RECOMMENDED_PIPELINE_SETTINGS: dict[str, object] = {
+    "answer_citation_contract": "sentence_ids",
+    "retrieval_generative_rewrite": True,
+    "retrieval_near_duplicate_jaccard": 0.9,
+    "retrieval_pool_size": 100,
+    "passage_reranker": "cross_encoder",
+    "passage_reranker_model": "BAAI/bge-reranker-v2-m3",
+    "passage_reranker_max_length": 1024,
+    "passage_reranker_overflow": "truncate",
+    "evidence_budget_mode": "window",
+    "answer_verification": "report",
+    "evidence_profile": "generic-es",
+}
 
 
 class Settings(BaseSettings):
@@ -78,9 +99,65 @@ class Settings(BaseSettings):
     qdrant_dense_enabled: bool = True
 
     # --- LLM Runtime ---
-    llm_backend: Literal["llamacpp", "ollama"] = "ollama"
+    llm_backend: Literal["llamacpp", "ollama", "openai_compatible", "anthropic"] = "ollama"
     llm_url: str = "http://localhost:11434"
     llm_model: str = "gemma4:12b"
+    llm_api_key: SecretStr | None = None
+    llm_timeout_seconds: float = Field(default=120, gt=0, allow_inf_nan=False)
+    llm_token_parameter: Literal["max_completion_tokens", "max_tokens"] = "max_completion_tokens"
+    # Anthropic only (``llm_backend=anthropic``): thinking depth; sampling parameters are not sent.
+    llm_effort: Literal["low", "medium", "high", "xhigh", "max"] = "medium"
+
+    # --- Evidence pipeline (validated on the legal corpus; see docs/baseline.md) ---
+    # ``sentence_ids``: the model cites numbered sentences and Atenex copies the literal quotes (answer-v2).
+    answer_citation_contract: Literal["markers", "sentence_ids"] = "markers"
+    # Corpus profile by name, validated against the registry (application/policies/evidence_profiles.py).
+    evidence_profile: str = "generic-es"
+    # Verification of sentence-id answers (domain/services/answer_verification.py): ``report`` attaches citation
+    # anchors, strong numeric warnings, discrepancy candidates and the abstention decision to the evidence trace;
+    # ``enforce`` also shows the abstention text or removes claims without an anchored citation. Off by default.
+    answer_verification: Literal["off", "report", "enforce"] = "off"
+    answer_verification_min_anchored_ratio: float = Field(default=0.5, ge=0, le=1)
+    answer_verification_abstain_on_strong_numeric: bool = False
+    # Q5 pieces for the documentary retrieval path; all off by default.
+    retrieval_generative_rewrite: bool = False
+    retrieval_near_duplicate_jaccard: float | None = Field(default=None, gt=0, le=1)
+    retrieval_demoted_source_roles: list[str] = Field(default_factory=list)
+    retrieval_role_shift: int = Field(default=5, ge=0)
+    # Evidence budget. ``route``: fixed per route mode (2,400-6,000 tokens). ``window``: sized to the answering
+    # model's context window (``llm_context_tokens``, else provider/model table) minus the reserved answer and the
+    # prompt allowance; evidence takes the rest. ``llm_context_tokens`` is also sent to Ollama as ``num_ctx``.
+    evidence_budget_mode: Literal["route", "window"] = "route"
+    llm_context_tokens: int | None = Field(default=None, gt=0)
+    evidence_max_tokens: int | None = Field(default=None, gt=0)
+    evidence_prompt_allowance_tokens: int = Field(default=2500, ge=0)
+    evidence_answer_reserve_tokens: int = Field(default=4096, gt=0)
+    # Token counter of the window-mode packer: ``chars3`` estimates len(text)/3 (no model download); ``tokenizer``
+    # counts with ``evidence_tokenizer`` (a local Hugging Face tokenizer path or id).
+    evidence_token_counter: Literal["chars3", "tokenizer"] = "chars3"
+    evidence_tokenizer: str | None = None
+
+    # --- Pipeline preset ---
+    # ``legacy`` keeps every default of this file. ``recommended`` fills the fields that were NOT set explicitly
+    # (constructor or environment) with RECOMMENDED_PIPELINE_SETTINGS (the configuration validated on the legal
+    # corpus, made generic); explicit values always win.
+    pipeline_preset: Literal["legacy", "recommended"] = "recommended"
+
+    # --- Passage reranker (generic ``PassageReranker`` port; ``none`` keeps the legacy RerankerAdapter path) ---
+    # Same ``ATENEX_PASSAGE_RERANKER*`` names as ``application/passage_rerankers.RerankerSettings.from_environment``.
+    passage_reranker: Literal["none", "cross_encoder", "two_stage"] = "none"
+    passage_reranker_model: str = "BAAI/bge-reranker-v2-m3"
+    passage_reranker_second_model: str | None = None
+    passage_reranker_depth: int = Field(default=30, ge=1)
+    passage_reranker_max_length: int = Field(default=1024, ge=1)
+    passage_reranker_second_max_length: int = Field(default=1024, ge=1)
+    passage_reranker_batch_size: int = Field(default=16, ge=1)
+    passage_reranker_device: str = "cuda"
+    # A (question, passage) pair longer than ``max_length`` tokens: ``truncate`` cuts the passage (product default,
+    # counted in the audit), ``error`` rejects it (experiment behaviour).
+    passage_reranker_overflow: Literal["error", "truncate"] = "truncate"
+    # Candidates (validated, de-duplicated, best fused first) scored by the passage reranker.
+    retrieval_pool_size: int = Field(default=100, ge=1)
 
     # --- Embeddings (offline-first: Ollama local, igual que el LLM) ---
     # backend "ollama" → usa el modelo embeddinggemma servido por Ollama (sin Hugging Face).
@@ -223,6 +300,26 @@ class Settings(BaseSettings):
         digest = hashlib.sha256("\x1f".join(contract_fields).encode("utf-8")).hexdigest()
         return f"emb-v2-{digest[:16]}"
 
+    @field_validator("evidence_profile")
+    @classmethod
+    def known_evidence_profile(cls, value: str) -> str:
+        from atenex_nova.application.policies.evidence_profiles import profile_names
+
+        name = value.strip()
+        if name not in profile_names():
+            raise ValueError(f"unknown evidence profile {name!r}; registered: {', '.join(profile_names())}")
+        return name
+
+    @model_validator(mode="after")
+    def apply_pipeline_preset(self) -> "Settings":
+        """Fill the fields not set explicitly with the preset's values (explicit configuration always wins)."""
+        if self.pipeline_preset == "recommended":
+            for name, value in RECOMMENDED_PIPELINE_SETTINGS.items():
+                if name not in self.model_fields_set:
+                    # written directly so the field still reads as "not set explicitly"
+                    self.__dict__[name] = list(value) if isinstance(value, list) else value
+        return self
+
     @model_validator(mode="after")
     def adjust_defaults(self) -> "Settings":
         if self.chunk_min_tokens < 1:
@@ -231,6 +328,8 @@ class Settings(BaseSettings):
             raise ValueError("chunk_max_tokens must be greater than or equal to chunk_min_tokens")
         if self.chunk_overlap_tokens < 0 or self.chunk_overlap_tokens >= self.chunk_max_tokens:
             raise ValueError("chunk_overlap_tokens must be non-negative and smaller than chunk_max_tokens")
+        if self.evidence_token_counter == "tokenizer" and not self.evidence_tokenizer:
+            raise ValueError("evidence_token_counter=tokenizer needs evidence_tokenizer")
         default_sqlite = f"sqlite+aiosqlite:///{DEFAULT_SQLITE_DB_PATH.as_posix()}"
         if self.database_url == default_sqlite and self.profile == Profile.PROD:
             self.database_url = "postgresql+asyncpg://atenex:atenex_dev_password@localhost:5432/atenex_nova"

@@ -60,6 +60,25 @@ class DocumentResponse(BaseModel):
     error_message: str | None = None
     created_at: datetime
     updated_at: datetime
+    source_role: str = ""
+
+    @classmethod
+    def from_document(cls, document: Any) -> "DocumentResponse":
+        return cls(
+            id=document.id,
+            collection_id=document.collection_id,
+            title=document.title,
+            mime_type=document.mime_type,
+            source_path=document.source_path,
+            collection_path=document.collection_path,
+            status=document.status.value,
+            language=document.language,
+            version=document.version,
+            error_message=document.error_message,
+            created_at=document.created_at,
+            updated_at=document.updated_at,
+            source_role=document.source_role,
+        )
 
 
 class ImportLocalDocumentRequest(BaseModel):
@@ -67,12 +86,29 @@ class ImportLocalDocumentRequest(BaseModel):
     title: str | None = Field(default=None, max_length=255)
     mime_type: str | None = Field(default=None, max_length=255)
     collection_path: str | None = Field(default=None, max_length=800)
+    source_role: str | None = Field(default=None, max_length=80)
+
+
+class SourceRoleRuleRequest(BaseModel):
+    """Files whose path (relative to the imported folder) matches ``glob`` get ``role``; first match wins."""
+
+    glob: str = Field(min_length=1, max_length=800)
+    role: str = Field(min_length=1, max_length=80)
 
 
 class ImportLocalFolderRequest(BaseModel):
     source_folder: str = Field(min_length=1, max_length=1000)
     collection_path: str | None = Field(default=None, max_length=800)
     recursive: bool = True
+    source_roles: list[SourceRoleRuleRequest] = Field(default_factory=list)
+    # read ``atenex-sources.json`` / ``.csv`` at the folder root (path -> role); request rules take precedence
+    use_source_manifest: bool = True
+
+
+class UpdateDocumentRequest(BaseModel):
+    """``PATCH /documents/{id}``: backfill or clear (``""`` / ``null``) the document's source role."""
+
+    source_role: str | None = Field(default=None, max_length=80)
 
 
 class ImportLocalFolderResponse(BaseModel):
@@ -263,6 +299,41 @@ class CitationResponse(BaseModel):
     bbox: dict[str, object] | None = None
     heading_path: list[str] = Field(default_factory=list)
     page_asset_path: str | None = None
+    # Sentence-id contract (answer-v2) only; absent (null) for marker citations.
+    quote: str | None = None
+    claim_index: int | None = None
+    sentence_ids: list[str] = Field(default_factory=list)
+    anchor: str | None = None
+    source_id: str | None = None
+
+
+class AnswerClaimResponse(BaseModel):
+    """One material claim of a sentence-id answer, as shown (after ``enforce`` when it applied)."""
+
+    index: int
+    text: str
+    citation_count: int = 0
+    anchored: bool | None = None
+
+
+class AnswerDiscrepancyResponse(BaseModel):
+    claim_index: int
+    category: str
+    passages: list[str] = Field(default_factory=list)
+    values: list[list[str]] = Field(default_factory=list)
+
+
+class AnswerVerificationResponse(BaseModel):
+    """Structural verification of a sentence-id answer (anchors, numbers, discrepancies); not a correctness judgement."""
+
+    mode: str
+    decision: str
+    anchored_claim_ratio: float | None = None
+    claims: int = 0
+    anchored_claims: int = 0
+    reasons: list[str] = Field(default_factory=list)
+    discrepancies: list[AnswerDiscrepancyResponse] = Field(default_factory=list)
+    insufficiency: str | None = None
 
 
 class AnswerResponse(BaseModel):
@@ -289,6 +360,9 @@ class AnswerResponse(BaseModel):
     output_token_count: int | None = None
     chat_history_used: bool | None = None
     chat_history_json: str | None = None
+    # Sentence-id contract only (derived from ``evidence_trace.sentence_citations``).
+    claims: list[AnswerClaimResponse] | None = None
+    verification: AnswerVerificationResponse | None = None
 
 
 class EvaluationRunRequest(BaseModel):

@@ -6,6 +6,7 @@ import hashlib
 import mimetypes
 from pathlib import Path
 
+from atenex_nova.application.policies.source_role_policy import normalize_role
 from atenex_nova.domain.entities.document import Document
 from atenex_nova.domain.entities.job import Job
 from atenex_nova.domain.value_objects.identifiers import DocumentStatus, JobType, new_id
@@ -27,11 +28,17 @@ class DocumentService:
         checksum: str,
         doc_id: str | None = None,
         collection_path: str | None = None,
+        source_role: str | None = None,
     ) -> Document:
         resolved_title = title.strip() if title.strip() else Path(source_path).name
         normalized_collection_path = self._normalize_collection_path(collection_path)
+        role = normalize_role(source_role)
         existing = await self.find_by_collection_checksum(collection_id, checksum)
         if existing is not None:
+            if role and existing.source_role != role:
+                # a role is document metadata read at query time: no re-ingestion is needed
+                existing.source_role = role
+                await self._doc_repo.update(existing)
             if existing.status != DocumentStatus.READY:
                 existing.source_path = source_path
                 existing.collection_path = normalized_collection_path
@@ -50,6 +57,7 @@ class DocumentService:
             collection_path=normalized_collection_path,
             mime_type=mime_type,
             checksum=checksum,
+            source_role=role,
         )
         await self._doc_repo.create(doc)
         job = Job(id=new_id(), job_type=JobType.PARSE_DOCUMENT, target_id=doc.id)
@@ -67,6 +75,7 @@ class DocumentService:
         mime_type: str | None = None,
         doc_id: str | None = None,
         collection_path: str | None = None,
+        source_role: str | None = None,
     ) -> Document:
         resolved_path = self._resolve_source_path(source_path)
         if not resolved_path.exists() or not resolved_path.is_file():
@@ -83,7 +92,15 @@ class DocumentService:
             checksum=checksum,
             doc_id=doc_id,
             collection_path=collection_path,
+            source_role=source_role,
         )
+
+    async def set_source_role(self, document_id: str, source_role: str | None) -> Document:
+        """Backfill or clear the role of one document (read by retrieval at query time; no re-ingestion)."""
+        doc = await self.get(document_id)
+        doc.source_role = normalize_role(source_role)
+        await self._doc_repo.update(doc)
+        return doc
 
     async def register_local_folder(
         self,

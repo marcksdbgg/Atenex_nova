@@ -68,6 +68,7 @@ async def get_document_evidence(
             error_message=document.error_message,
             created_at=document.created_at,
             updated_at=document.updated_at,
+            source_role=document.source_role,
         ),
         jobs=[
             JobResponse(

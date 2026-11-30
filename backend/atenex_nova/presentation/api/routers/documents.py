@@ -5,13 +5,15 @@ import json
 from fastapi import APIRouter, Depends, HTTPException
 
 from atenex_nova.application.services.document_read_service import DocumentReadService
-from atenex_nova.dependencies import get_document_read_service
+from atenex_nova.application.services.document_service import DocumentService
+from atenex_nova.dependencies import get_document_read_service, get_document_service
 from atenex_nova.presentation.api.dto.schemas import (
     ChunkResponse,
     DocumentNodeResponse,
     DocumentPageResponse,
     DocumentResponse,
     PropositionResponse,
+    UpdateDocumentRequest,
 )
 from atenex_nova.shared.exceptions.base import EntityNotFoundError
 
@@ -40,7 +42,24 @@ async def get_document(
         error_message=doc.error_message,
         created_at=doc.created_at,
         updated_at=doc.updated_at,
+        source_role=doc.source_role,
     )
+
+
+@router.patch("/{document_id}", response_model=DocumentResponse)
+async def update_document(
+    document_id: str,
+    body: UpdateDocumentRequest,
+    service: DocumentService = Depends(get_document_service),
+) -> DocumentResponse:
+    """Backfill or clear the document's ``source_role`` (read by retrieval at query time; no re-ingestion)."""
+    try:
+        doc = await service.set_source_role(document_id, body.source_role)
+    except EntityNotFoundError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    return DocumentResponse.from_document(doc)
 
 
 @router.get("/{document_id}/nodes", response_model=list[DocumentNodeResponse])

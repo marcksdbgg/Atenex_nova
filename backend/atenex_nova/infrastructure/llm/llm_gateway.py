@@ -24,7 +24,12 @@ class LLMGenerationResult:
 
 
 class LLMGateway(Protocol):
-    """Protocol for LLM generation backends."""
+    """Protocol for LLM generation backends.
+
+    ``json_schema`` (optional capability): constrain the output to one JSON object of that schema. Adapters that
+    cannot constrain output ignore it; callers check ``supports_json_schema`` before passing it, because test and
+    research gateways may not accept the keyword.
+    """
 
     async def generate(
         self,
@@ -33,6 +38,17 @@ class LLMGateway(Protocol):
         temperature: float = 0.3,
         stop: list[str] | None = None,
     ) -> LLMGenerationResult: ...
+
+
+def supports_json_schema(gateway: object) -> bool:
+    """Whether ``gateway.generate`` accepts the optional ``json_schema`` keyword."""
+    import inspect
+
+    try:
+        parameters = inspect.signature(gateway.generate).parameters  # type: ignore[attr-defined]
+    except (AttributeError, TypeError, ValueError):
+        return False
+    return "json_schema" in parameters or any(p.kind is inspect.Parameter.VAR_KEYWORD for p in parameters.values())
 
 
 class OllamaAdapter:
@@ -48,6 +64,8 @@ class OllamaAdapter:
         self._url = url.rstrip("/")
         self._model = model
         self._required = settings.llm_required if required is None else required
+        # Ollama allocates num_ctx tokens and silently truncates longer prompts; send the configured window.
+        self._num_ctx = settings.llm_context_tokens
         logger.info("OllamaAdapter initialized → %s model=%s", self._url, model)
 
     async def generate(
@@ -56,11 +74,15 @@ class OllamaAdapter:
         max_tokens: int = 2048,
         temperature: float = 0.3,
         stop: list[str] | None = None,
+        *,
+        json_schema: dict[str, Any] | None = None,
     ) -> LLMGenerationResult:
         options: dict[str, Any] = {
             "num_predict": max_tokens,
             "temperature": temperature,
         }
+        if self._num_ctx:
+            options["num_ctx"] = self._num_ctx
         payload: dict[str, Any] = {
             "model": self._model,
             "prompt": prompt,
@@ -74,6 +96,8 @@ class OllamaAdapter:
         }
         if stop:
             options["stop"] = stop
+        if json_schema is not None:  # Ollama structured outputs: the schema goes in ``format``
+            payload["format"] = json_schema
 
         max_retries = 3
         backoff_base = 2.0
@@ -165,6 +189,8 @@ class LlamaCppAdapter:
         max_tokens: int = 2048,
         temperature: float = 0.3,
         stop: list[str] | None = None,
+        *,
+        json_schema: dict[str, Any] | None = None,
     ) -> LLMGenerationResult:
         payload: dict[str, Any] = {
             "prompt": prompt,
@@ -173,6 +199,8 @@ class LlamaCppAdapter:
         }
         if stop:
             payload["stop"] = stop
+        if json_schema is not None:  # llama.cpp server: grammar-constrained JSON
+            payload["json_schema"] = json_schema
 
         max_retries = 3
         backoff_base = 2.0

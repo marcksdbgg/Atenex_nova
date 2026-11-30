@@ -33,6 +33,7 @@ class DocumentModel(SQLModel, table=True):
     error_message: str | None = Field(default=None, sa_column=Column(Text, nullable=True))
     created_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
     updated_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
+    source_role: str | None = Field(default=None, max_length=80)
 
 
 class DocumentNodeModel(SQLModel, table=True):
@@ -138,6 +139,11 @@ class CitationModel(SQLModel, table=True):
     bbox_json: str | None = Field(default=None, sa_column=Column(Text, nullable=True))
     heading_path_json: str = Field(default="[]", sa_column=Column(Text))
     page_asset_path: str | None = Field(default=None, max_length=1000)
+    quote: str | None = Field(default=None, sa_column=Column(Text, nullable=True))
+    claim_index: int | None = Field(default=None)
+    sentence_ids_json: str | None = Field(default=None, sa_column=Column(Text, nullable=True))
+    anchor: str | None = Field(default=None, max_length=40)
+    source_id: str | None = Field(default=None, max_length=255)
 
 
 class JobModel(SQLModel, table=True):

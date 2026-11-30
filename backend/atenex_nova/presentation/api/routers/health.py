@@ -57,6 +57,35 @@ async def _probe_llamacpp(settings: Settings) -> DependencyHealthResponse:
         return DependencyHealthResponse(name="llm", endpoint=endpoint, available=False, detail=str(exc))
 
 
+async def _probe_anthropic(settings: Settings) -> DependencyHealthResponse:
+    """No billed call: checks that a key is configured and that the model's context window is known."""
+    import os
+
+    from atenex_nova.infrastructure.llm.model_limits import KNOWN_CONTEXT_TOKENS
+
+    has_key = bool(settings.llm_api_key) or bool(os.environ.get("ANTHROPIC_API_KEY"))
+    window = settings.llm_context_tokens or KNOWN_CONTEXT_TOKENS.get(settings.llm_model)
+    detail = None if has_key else "no API key in llm_api_key or ANTHROPIC_API_KEY"
+    if has_key and window:
+        detail = f"key configured; context window {window} tokens"
+    return DependencyHealthResponse(name="llm", endpoint=f"anthropic:{settings.llm_model}", available=has_key, detail=detail)
+
+
+async def _probe_openai_compatible(settings: Settings) -> DependencyHealthResponse:
+    endpoint = f"{settings.llm_url.rstrip('/')}/models"
+    headers = {"Authorization": f"Bearer {settings.llm_api_key.get_secret_value()}"} if settings.llm_api_key else {}
+    try:
+        async with httpx.AsyncClient(timeout=8.0) as client:
+            response = await client.get(endpoint, headers=headers)
+            response.raise_for_status()
+        return DependencyHealthResponse(name="llm", endpoint=endpoint, available=True)
+    except Exception as exc:
+        return DependencyHealthResponse(name="llm", endpoint=endpoint, available=False, detail=str(exc))
+
+
+_LLM_PROBES = {"ollama": "_probe_ollama", "anthropic": "_probe_anthropic", "openai_compatible": "_probe_openai_compatible"}
+
+
 async def _probe_qdrant(settings: Settings) -> DependencyHealthResponse:
     endpoint = f"{settings.qdrant_url.rstrip('/')}/collections"
     try:
@@ -130,6 +159,48 @@ async def _probe_reranker(settings: Settings) -> DependencyHealthResponse:
         )
 
 
+def _passage_model_location(model: str) -> str | None:
+    """Where a passage reranker checkpoint would load from without downloading it (None if not available offline)."""
+    from pathlib import Path
+
+    path = Path(model).expanduser()
+    if path.is_dir():
+        return str(path) if (path / "config.json").is_file() else None
+    try:
+        from huggingface_hub import try_to_load_from_cache
+
+        cached = try_to_load_from_cache(model, "config.json")
+    except Exception:
+        return None
+    return str(cached) if isinstance(cached, str) else None
+
+
+async def _probe_passage_reranker(settings: Settings) -> DependencyHealthResponse | None:
+    """The generic passage reranker of the chat path (``passage_reranker != none``); no model is loaded here."""
+    if settings.passage_reranker == "none":
+        return None
+    models = [settings.passage_reranker_model]
+    if settings.passage_reranker == "two_stage" and settings.passage_reranker_second_model:
+        models.append(settings.passage_reranker_second_model)
+    endpoint = " -> ".join(models)
+    summary = (f"{settings.passage_reranker}; max_length={settings.passage_reranker_max_length}; "
+               f"overflow={settings.passage_reranker_overflow}; device={settings.passage_reranker_device}; "
+               f"pool={settings.retrieval_pool_size}")
+    try:
+        import torch  # noqa: F401
+        import transformers  # noqa: F401
+    except Exception as exc:
+        return DependencyHealthResponse(name="passage_reranker", endpoint=endpoint, available=False,
+                                        detail=f"{summary}; runtime unavailable: {type(exc).__name__}", fallback=True)
+    missing = [model for model in models if _passage_model_location(model) is None]
+    if missing:
+        return DependencyHealthResponse(name="passage_reranker", endpoint=endpoint, available=False,
+                                        detail=f"{summary}; not available offline: {', '.join(missing)}",
+                                        fallback=True)
+    return DependencyHealthResponse(name="passage_reranker", endpoint=endpoint, available=True, detail=summary,
+                                    fallback=False)
+
+
 async def _probe_docling() -> DependencyHealthResponse:
     endpoint = "python:docling"
     try:
@@ -169,10 +240,11 @@ async def _probe_turbovec(settings: Settings) -> DependencyHealthResponse:
 @router.get("/health/dependencies", response_model=RuntimeHealthResponse)
 async def runtime_dependencies_health() -> RuntimeHealthResponse:
     settings = get_settings()
-    llm_probe = await (_probe_ollama(settings) if settings.llm_backend == "ollama" else _probe_llamacpp(settings))
+    llm_probe = await globals()[_LLM_PROBES.get(settings.llm_backend, "_probe_llamacpp")](settings)  # looked up at call time
     qdrant_probe = await _probe_qdrant(settings)
     embeddings_probe = await _probe_embeddings(settings)
-    reranker_probe = await _probe_reranker(settings)
+    passage_reranker_probe = await _probe_passage_reranker(settings)
+    reranker_probe = await _probe_reranker(settings) if passage_reranker_probe is None else None
     docling_probe = await _probe_docling()
     visual_probe = await _probe_visual_runtime(settings)
     turbovec_probe = await _probe_turbovec(settings)
@@ -181,11 +253,14 @@ async def runtime_dependencies_health() -> RuntimeHealthResponse:
         llm_probe,
         qdrant_probe,
         embeddings_probe,
-        reranker_probe,
         docling_probe,
         visual_probe,
         turbovec_probe,
     ]
+    if reranker_probe is not None:  # the legacy adapter is not used when the passage reranker is on
+        dependencies.insert(3, reranker_probe)
+    if passage_reranker_probe is not None:
+        dependencies.append(passage_reranker_probe)
     if sqlite_probe is not None:
         dependencies.append(sqlite_probe)
     status = "ok" if all(item.available for item in dependencies if item.name != "database") else "degraded"

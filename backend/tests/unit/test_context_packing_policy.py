@@ -175,3 +175,61 @@ def test_relevance_beats_source_type_priority() -> None:
     pack = policy.build("query-1", "multi_hop", [weak_graph, strong_chunk], token_budget=120)
 
     assert pack.items[0] is strong_chunk
+
+
+# --- window mode (evidence_budget_mode=window, sentence-id contract) ------------------------------------------------
+
+
+def _window_item(index: int, words: int, document_id: str = "document-1", source_type: str = "chunk") -> EvidenceItem:
+    item = _make_item(index, f"extracto {index}", source_type=source_type, document_id=document_id)
+    item.text = " ".join([f"palabra{index}"] * words)
+    item.score = 0.01 * index  # deliberately inverse to rank: window packing must keep rank order
+    return item
+
+
+def _word_count(text: str) -> int:
+    return len(text.split())
+
+
+def test_window_packing_keeps_rank_order_skips_what_does_not_fit_and_has_no_caps() -> None:
+    from atenex_nova.application.evidence_answer import contract_renderer
+    from atenex_nova.domain.services.sentence_citation import AnswerContract
+
+    render = contract_renderer(AnswerContract.V2)
+    items = [_window_item(1, 30), _window_item(2, 400), _window_item(3, 30), _window_item(4, 30),
+             _window_item(5, 30, source_type="summary")]  # one document: per-document caps would stop at 4
+    pack = ContextPackingPolicy().build_window("query-1", "exact", items, token_budget=200,
+                                               count_tokens=_word_count, render=render, token_counter="words-test")
+    assert [item.source_id for item in pack.items] == ["source-1", "source-3", "source-4", "source-5"]
+    assert pack.packing == "window" and pack.token_counter == "words-test"
+    assert pack.excluded_count == 1 and pack.selected_count == 4
+    # the budget binds the exact block the generator receives
+    from atenex_nova.application.policies.context_packing_policy import generation_passage
+
+    block = render([generation_passage(item, str(n)) for n, item in enumerate(pack.items, 1)])
+    assert pack.estimated_tokens == _word_count(block) <= 200
+    assert "palabra1 palabra1" in block and "extracto" not in block  # whole text, not the excerpt
+
+
+def test_window_packing_takes_everything_when_the_window_is_large() -> None:
+    from atenex_nova.application.evidence_answer import contract_renderer
+    from atenex_nova.domain.services.sentence_citation import AnswerContract
+
+    items = [_window_item(index, 50, document_id=f"document-{index % 2}") for index in range(1, 41)]
+    pack = ContextPackingPolicy().build_window("query-1", "exact", items, token_budget=1_000_000,
+                                               count_tokens=_word_count, render=contract_renderer(AnswerContract.V2))
+    assert pack.items == items and pack.budget_utilization < 0.01
+
+
+def test_generation_passage_uses_full_text_and_document_title_header() -> None:
+    from atenex_nova.application.policies.context_packing_policy import generation_passage
+    from atenex_nova.domain.services.sentence_citation import render_v1
+
+    item = _window_item(7, 3)
+    item.page_number = 4
+    passage = generation_passage(item, "1")
+    assert passage.text == "palabra7 palabra7 palabra7" and passage.source_sha256 == "Item 7"
+    assert render_v1([passage]).startswith("[1] fuente=Item 7 páginas=4-4")
+    assert generation_passage(item, "1", full_text=False).text == "extracto 7"
+    item.text = ""
+    assert generation_passage(item, "1").text == "extracto 7"

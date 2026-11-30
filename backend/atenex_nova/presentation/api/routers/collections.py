@@ -6,6 +6,7 @@ from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from atenex_nova.application.policies.source_role_policy import SourceRoleRule, normalize_role
 from atenex_nova.application.services.collection_cleanup_service import CollectionCleanupService
 from atenex_nova.application.services.collection_memory_service import CollectionMemoryService
 from atenex_nova.application.services.collection_service import CollectionService
@@ -259,6 +260,7 @@ async def list_collection_documents(
             error_message=item.error_message,
             created_at=item.created_at,
             updated_at=item.updated_at,
+            source_role=item.source_role,
         )
         for item in items
     ]
@@ -309,6 +311,7 @@ async def upload_document(
     collection_path: str | None = Form(default=None),
     display_title: str | None = Form(default=None),
     import_session_id: str | None = Form(default=None),
+    source_role: str | None = Form(default=None, max_length=80),
     session: AsyncSession = Depends(get_session),
     doc_service: DocumentService = Depends(get_document_service),
     import_service: ImportSessionService = Depends(get_import_session_service),
@@ -316,6 +319,10 @@ async def upload_document(
 ) -> DocumentResponse:
     normalized_collection_path = _normalize_collection_path(collection_path) or _normalize_collection_path(file.filename or "unknown")
     resolved_title = (display_title or "").strip() or normalized_collection_path or file.filename or "unknown"
+    try:
+        resolved_role = normalize_role(source_role)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
 
     audit = PipelineAuditService(session=session)
     async with audit.step(
@@ -333,6 +340,8 @@ async def upload_document(
         if existing is not None:
             doc = existing
             deduplicated = True
+            if resolved_role and doc.source_role != resolved_role:
+                doc = await doc_service.set_source_role(doc.id, resolved_role)
         else:
             provisional_doc_id = new_id()
             path = blob_store.store(
@@ -350,6 +359,7 @@ async def upload_document(
                 checksum=checksum,
                 doc_id=provisional_doc_id,
                 collection_path=normalized_collection_path,
+                source_role=resolved_role or None,
             )
             deduplicated = doc.id != provisional_doc_id
             if deduplicated:
@@ -388,6 +398,7 @@ async def upload_document(
             error_message=doc.error_message,
             created_at=doc.created_at,
             updated_at=doc.updated_at,
+            source_role=doc.source_role,
         )
 
 
@@ -407,13 +418,19 @@ async def import_local_document(
         stage="register_local",
         context={"source_path": body.source_path, "title": body.title, "mime_type": body.mime_type},
     ) as step:
-        doc = await doc_service.register_local(
-            collection_id=collection_id,
-            source_path=body.source_path,
-            title=body.title,
-            mime_type=body.mime_type,
-            collection_path=body.collection_path,
-        )
+        try:
+            doc = await doc_service.register_local(
+                collection_id=collection_id,
+                source_path=body.source_path,
+                title=body.title,
+                mime_type=body.mime_type,
+                collection_path=body.collection_path,
+                source_role=body.source_role,
+            )
+        except ValueError as exc:
+            if "source_role" not in str(exc):
+                raise
+            raise HTTPException(status_code=422, detail=str(exc)) from exc
         step.metrics(
             source_path=doc.source_path,
             checksum=doc.checksum,
@@ -433,6 +450,7 @@ async def import_local_document(
             error_message=doc.error_message,
             created_at=doc.created_at,
             updated_at=doc.updated_at,
+            source_role=doc.source_role,
         )
 
 
@@ -464,6 +482,8 @@ async def import_local_folder(
                 source_folder=body.source_folder,
                 collection_path=normalized_collection_path,
                 recursive=body.recursive,
+                source_roles=[SourceRoleRule(rule.glob, rule.role) for rule in body.source_roles],
+                use_source_manifest=body.use_source_manifest,
             )
         except ValueError as exc:
             raise HTTPException(status_code=400, detail=str(exc)) from exc
