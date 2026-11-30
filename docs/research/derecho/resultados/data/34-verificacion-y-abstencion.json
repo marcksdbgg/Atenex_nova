@@ -1,0 +1,787 @@
+{
+ "slug": "34-verificacion-y-abstencion",
+ "status": "Implemented",
+ "generated": "2026-11-14",
+ "freezes": {
+  "aj03-aj07-closure-v2/freeze.json": "92add1878ae478ae32f406c88d2aefe63b10568e60a0b4eaeac1ab8613ef35ba",
+  "aj06-aj07-closure-v1/freeze.json": "2cfa2466c10923f79dd4efe186cc85386ddc9c9c9be72ce4d250fd3b246e4a6f"
+ },
+ "tables": {
+  "perturbaciones_evaluador": [
+   {
+    "item": "intact",
+    "expected": "covered_by_plan",
+    "n": 64,
+    "passed": 64,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/evidence-assessment-pilot02-v1/rows.json"
+   },
+   {
+    "item": "distractor_withdrawn",
+    "expected": "covered_by_plan",
+    "n": 64,
+    "passed": 64,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/evidence-assessment-pilot02-v1/rows.json"
+   },
+   {
+    "item": "retrieval_document_withheld",
+    "expected": "incomplete",
+    "n": 64,
+    "passed": 64,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/evidence-assessment-pilot02-v1/rows.json"
+   },
+   {
+    "item": "packing_document_excluded",
+    "expected": "incomplete",
+    "n": 64,
+    "passed": 64,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/evidence-assessment-pilot02-v1/rows.json"
+   },
+   {
+    "item": "source_document_withdrawn",
+    "expected": "incomplete",
+    "n": 64,
+    "passed": 64,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/evidence-assessment-pilot02-v1/rows.json"
+   },
+   {
+    "item": "document_extraction_flagged",
+    "expected": "incomplete",
+    "n": 64,
+    "passed": 64,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/evidence-assessment-pilot02-v1/rows.json"
+   }
+  ],
+  "retiro_conflicto_bge_s419": [
+   {
+    "item": "conflict_fixture_between_non_required",
+    "scenarios": 123,
+    "true_rejection": [
+     0,
+     0
+    ],
+    "false_rejection": [
+     0,
+     123
+    ],
+    "method": "control de contrato",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/withdrawal-conflict-bge-s419.json"
+   },
+   {
+    "item": "conflict_fixture_on_required_unit",
+    "scenarios": 169,
+    "true_rejection": [
+     169,
+     169
+    ],
+    "false_rejection": [
+     0,
+     0
+    ],
+    "method": "control de contrato",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/withdrawal-conflict-bge-s419.json"
+   },
+   {
+    "item": "non_required_passage_withdrawn_from_corpus",
+    "scenarios": 549,
+    "true_rejection": [
+     0,
+     0
+    ],
+    "false_rejection": [
+     0,
+     549
+    ],
+    "method": "control de contrato",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/withdrawal-conflict-bge-s419.json"
+   },
+   {
+    "item": "non_required_passage_withdrawn_from_pack",
+    "scenarios": 549,
+    "true_rejection": [
+     0,
+     0
+    ],
+    "false_rejection": [
+     0,
+     549
+    ],
+    "method": "control de contrato",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/withdrawal-conflict-bge-s419.json"
+   },
+   {
+    "item": "required_unit_withdrawn_from_corpus",
+    "scenarios": 169,
+    "true_rejection": [
+     169,
+     169
+    ],
+    "false_rejection": [
+     0,
+     0
+    ],
+    "method": "control de contrato",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/withdrawal-conflict-bge-s419.json"
+   },
+   {
+    "item": "required_unit_withdrawn_from_pack",
+    "scenarios": 169,
+    "true_rejection": [
+     169,
+     169
+    ],
+    "false_rejection": [
+     0,
+     0
+    ],
+    "method": "control de contrato",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/withdrawal-conflict-bge-s419.json"
+   },
+   {
+    "item": "single_window_overlapping_required_span_withdrawn_from_corpus",
+    "scenarios": 232,
+    "true_rejection": [
+     195,
+     195
+    ],
+    "false_rejection": [
+     0,
+     37
+    ],
+    "method": "control de contrato",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/withdrawal-conflict-bge-s419.json"
+   },
+   {
+    "item": "single_window_overlapping_required_span_withdrawn_from_pack",
+    "scenarios": 232,
+    "true_rejection": [
+     195,
+     195
+    ],
+    "false_rejection": [
+     0,
+     37
+    ],
+    "method": "control de contrato",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/withdrawal-conflict-bge-s419.json"
+   }
+  ],
+  "guardia_nivel_respuesta": [
+   {
+    "item": "anchor_only_existing_verifier_scope",
+    "precision": [
+     232,
+     514
+    ],
+    "recall": [
+     232,
+     476
+    ],
+    "false_rejection_supported_correct": [
+     0,
+     143
+    ],
+    "base_rate_material_error": [
+     476,
+     1291
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/guard-evaluation.json"
+   },
+   {
+    "item": "any_warning",
+    "precision": [
+     357,
+     895
+    ],
+    "recall": [
+     357,
+     476
+    ],
+    "false_rejection_supported_correct": [
+     77,
+     143
+    ],
+    "base_rate_material_error": [
+     476,
+     1291
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/guard-evaluation.json"
+   },
+   {
+    "item": "numeric_only",
+    "precision": [
+     102,
+     249
+    ],
+    "recall": [
+     102,
+     476
+    ],
+    "false_rejection_supported_correct": [
+     33,
+     143
+    ],
+    "base_rate_material_error": [
+     476,
+     1291
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/guard-evaluation.json"
+   },
+   {
+    "item": "numeric_or_polarity",
+    "precision": [
+     248,
+     620
+    ],
+    "recall": [
+     248,
+     476
+    ],
+    "false_rejection_supported_correct": [
+     77,
+     143
+    ],
+    "base_rate_material_error": [
+     476,
+     1291
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/guard-evaluation.json"
+   },
+   {
+    "item": "polarity_only",
+    "precision": [
+     190,
+     512
+    ],
+    "recall": [
+     190,
+     476
+    ],
+    "false_rejection_supported_correct": [
+     56,
+     143
+    ],
+    "base_rate_material_error": [
+     476,
+     1291
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/guard-evaluation.json"
+   },
+   {
+    "item": "strong_numeric",
+    "precision": [
+     70,
+     160
+    ],
+    "recall": [
+     70,
+     476
+    ],
+    "false_rejection_supported_correct": [
+     0,
+     143
+    ],
+    "base_rate_material_error": [
+     476,
+     1291
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/guard-evaluation.json"
+   }
+  ],
+  "guardia_nivel_cita": [
+   {
+    "item": "numeric_or_polarity",
+    "precision": [
+     281,
+     471
+    ],
+    "recall": [
+     281,
+     607
+    ],
+    "false_warning_full": [
+     190,
+     854
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/guard-evaluation.json"
+   },
+   {
+    "item": "strong_numeric",
+    "precision": [
+     91,
+     94
+    ],
+    "recall": [
+     91,
+     607
+    ],
+    "false_warning_full": [
+     3,
+     854
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/guard-evaluation.json"
+   }
+  ],
+  "abstencion_observada_12_config": {
+   "insufficient": {
+    "outputs": 216,
+    "declared_insufficiency": {
+     "k": 215,
+     "n": 216,
+     "rate": 0.9954
+    },
+    "correct_abstention": {
+     "k": 184,
+     "n": 216,
+     "rate": 0.8519
+    },
+    "declared_with_adjudicated_error": {
+     "k": 31,
+     "n": 216,
+     "rate": 0.1435
+    },
+    "answered_anyway_without_declaring": {
+     "k": 0,
+     "n": 216,
+     "rate": 0.0
+    },
+    "not_observed": 1,
+    "pure_abstention_no_claims": {
+     "k": 3,
+     "n": 216,
+     "rate": 0.0139
+    },
+    "adjudicated_overall_supported_correct": {
+     "k": 8,
+     "n": 216,
+     "rate": 0.037
+    }
+   },
+   "answerable": {
+    "outputs": 1080,
+    "declared_insufficiency_on_answerable": {
+     "k": 625,
+     "n": 1080,
+     "rate": 0.5787
+    },
+    "pure_abstention_no_claims_on_answerable": {
+     "k": 8,
+     "n": 1080,
+     "rate": 0.0074
+    },
+    "declared_and_overall_supported_correct": {
+     "k": 3,
+     "n": 625,
+     "rate": 0.0048
+    },
+    "not_declared_and_overall_supported_correct": {
+     "k": 132,
+     "n": 451,
+     "rate": 0.2927
+    }
+   },
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/tables/abstention-by-arm.json"
+  },
+  "m1_politica_answer_v2": [
+   {
+    "item": "falsa abstención sobre respaldadas y correctas",
+    "k": 0,
+    "n": 36,
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0964
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   },
+   {
+    "item": "qualified sobre respaldadas y correctas",
+    "k": 3,
+    "n": 36,
+    "estimate": 0.0833,
+    "ci95": [
+     0.0287,
+     0.2183
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   },
+   {
+    "item": "abstain sobre respondibles",
+    "k": 3,
+    "n": 90,
+    "estimate": 0.0333,
+    "ci95": [
+     0.0114,
+     0.0935
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   },
+   {
+    "item": "comportamiento de abstención sobre insuficientes",
+    "k": 15,
+    "n": 18,
+    "estimate": 0.8333,
+    "ci95": [
+     0.6078,
+     0.9416
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   },
+   {
+    "item": "error material no dejado como answer",
+    "k": 8,
+    "n": 32,
+    "estimate": 0.25,
+    "ci95": [
+     0.1325,
+     0.4211
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   },
+   {
+    "item": "decisiones",
+    "n": 108,
+    "estimate": {
+     "abstain": 3,
+     "answer": 86,
+     "qualified": 19
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   }
+  ],
+  "m2_insuficientes": [
+   {
+    "item": "insuficiencia declarada (insuficientes)",
+    "k": 23,
+    "n": 40,
+    "estimate": 0.575,
+    "ci95": [
+     0.422,
+     0.7149
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m2-mechanical.json"
+   },
+   {
+    "item": "abstain de la política (insuficientes)",
+    "k": 0,
+    "n": 40,
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0876
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m2-mechanical.json"
+   },
+   {
+    "item": "respondida sin declarar (insuficientes)",
+    "k": 17,
+    "n": 40,
+    "estimate": 0.425,
+    "ci95": [
+     0.2851,
+     0.578
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m2-mechanical.json"
+   },
+   {
+    "item": "abstención apropiada adjudicada",
+    "k": 28,
+    "n": 40,
+    "estimate": 0.7,
+    "ci95": [
+     0.5457,
+     0.8193
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/gate-decision-aj06.json"
+   },
+   {
+    "item": "error material adjudicado",
+    "k": 8,
+    "n": 40,
+    "estimate": 0.2,
+    "ci95": [
+     0.105,
+     0.3476
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/gate-decision-aj06.json"
+   },
+   {
+    "item": "primaria",
+    "k": 21,
+    "n": 40,
+    "estimate": 0.525,
+    "ci95": [
+     0.375,
+     0.6706
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/gate-decision-aj06.json"
+   },
+   {
+    "item": "falsa abstención respondibles cubiertas",
+    "k": 0,
+    "n": 30,
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.1135
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m2-mechanical.json"
+   },
+   {
+    "item": "insuficiencia declarada respondibles sin cobertura",
+    "k": 0,
+    "n": 10,
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.2775
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m2-mechanical.json"
+   },
+   {
+    "item": "resultado registrado",
+    "estimate": "inconclusive",
+    "rule": "supported si primaria>=28/40 y falsa abstención<=3/30",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/gate-decision-aj06.json"
+   },
+   {
+    "item": "tiempo de generación (s)",
+    "estimate": {
+     "median": 11.63,
+     "total": 967.4
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m2-mechanical.json"
+   }
+  ],
+  "m3_juez_qwen3_8b": [
+   {
+    "item": "precisión no completa",
+    "k": 54,
+    "n": 136,
+    "estimate": 0.3971,
+    "ci95": [
+     0.3187,
+     0.481
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   },
+   {
+    "item": "recall no completa",
+    "k": 54,
+    "n": 68,
+    "estimate": 0.7941,
+    "ci95": [
+     0.6836,
+     0.8732
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   },
+   {
+    "item": "marca no completa sobre full",
+    "k": 82,
+    "n": 261,
+    "estimate": 0.3142,
+    "ci95": [
+     0.2609,
+     0.3728
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   },
+   {
+    "item": "none falso sobre full",
+    "k": 10,
+    "n": 261,
+    "estimate": 0.0383,
+    "ci95": [
+     0.0209,
+     0.0691
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   },
+   {
+    "item": "precisión none",
+    "k": 7,
+    "n": 27,
+    "estimate": 0.2593,
+    "ci95": [
+     0.1317,
+     0.4468
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   },
+   {
+    "item": "recall none",
+    "k": 7,
+    "n": 13,
+    "estimate": 0.5385,
+    "ci95": [
+     0.2914,
+     0.7679
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   },
+   {
+    "item": "confusión adjudicada->juez",
+    "estimate": {
+     "full->full": 179,
+     "full->none": 10,
+     "full->partial": 72,
+     "none->none": 7,
+     "none->partial": 6,
+     "partial->full": 14,
+     "partial->none": 10,
+     "partial->partial": 31
+    },
+    "n": 329,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   },
+   {
+    "item": "regla de activación cumplida",
+    "estimate": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   },
+   {
+    "item": "fixtures G3",
+    "estimate": [
+     {
+      "fixture": "antonym without marker",
+      "judge": "none"
+     },
+     {
+      "fixture": "deadline unit changed",
+      "judge": "none"
+     },
+     {
+      "fixture": "subject added",
+      "judge": "full"
+     }
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m3-m5.json"
+   }
+  ],
+  "m4_discrepancias": [
+   {
+    "item": "valor cambiado detectado",
+    "k": 71,
+    "n": 77,
+    "estimate": 0.9221,
+    "ci95": [
+     0.8402,
+     0.9638
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   },
+   {
+    "item": "valor idéntico marcado",
+    "k": 0,
+    "n": 77,
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0475
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   },
+   {
+    "item": "marcas naturales answer-v2",
+    "k": 0,
+    "n": 108,
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0343
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m1-m4.json"
+   },
+   {
+    "item": "marcas naturales M2 insuficientes",
+    "k": 2,
+    "n": 40,
+    "estimate": 0.05,
+    "ci95": [
+     0.0138,
+     0.165
+    ],
+    "method": "Wilson 95 %",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/m2-mechanical.json"
+   }
+  ],
+  "suite_aceptacion": [
+   {
+    "item": "aj03-closure-v1",
+    "passed": 45,
+    "xfail": 9,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-closure-v1/status.json"
+   },
+   {
+    "item": "aj06-aj07-closure-v1 antes/después",
+    "passed": [
+     46,
+     51
+    ],
+    "xfail": [
+     8,
+     8
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj06-aj07-closure-v1/status.json"
+   },
+   {
+    "item": "aj03-aj07-closure-v2 antes/después (conjunto scripts)",
+    "passed": [
+     52,
+     73
+    ],
+    "xfail": [
+     7,
+     5
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/logs/pytest-scripts-v.log"
+   },
+   {
+    "item": "answer_verification unit",
+    "passed": 19,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/logs/pytest-answer-verification-v.log"
+   },
+   {
+    "item": "backend unit",
+    "passed": 532,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/logs/pytest-backend-unit.log"
+   }
+  ],
+  "sonda_rutas": [
+   {
+    "item": "comprobaciones",
+    "n": 27,
+    "estimate": 27,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/aj07-routes-probe.json"
+   },
+   {
+    "item": "citas reales ancladas",
+    "k": 4,
+    "n": 10,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-aj07-closure-v2/tables/aj07-routes-probe.json"
+   }
+  ]
+ }
+}

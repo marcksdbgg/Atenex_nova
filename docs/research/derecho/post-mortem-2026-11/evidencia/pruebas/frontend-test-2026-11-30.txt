@@ -1,0 +1,24 @@
+npm notice run frontend@0.0.0 test
+npm notice run node --test tests/answerTrust.test.ts
+▶ answer trust presentation
+  ✔ keeps unverified and conflicting answers in an error state even with strong metrics (0.620174ms)
+  ✔ provides semantic labels for every supported verdict and for missing detail (0.12254ms)
+  ✔ turns verifier codes into deduplicated, understandable Spanish messages (0.549512ms)
+✔ answer trust presentation (2.19526ms)
+▶ sentence-id verification decision
+  ✔ labels qualified answers and abstentions from the decision, over the verdict (0.178104ms)
+  ✔ warns on abstentions and qualified answers instead of flagging them as errors (0.133009ms)
+  ✔ explains the verification issue codes of sentence-id answers (0.181781ms)
+✔ sentence-id verification decision (1.211374ms)
+▶ citation markers
+  ✔ splits [n] and [n, m] markers out of the answer text (1.789509ms)
+✔ citation markers (2.012557ms)
+ℹ tests 7
+ℹ suites 3
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 97.829622
+exit 0

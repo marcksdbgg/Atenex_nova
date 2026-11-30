@@ -1,0 +1,411 @@
+{
+ "slug": "12-controladores-etapa-C",
+ "status": "Verified",
+ "date": "2026-10-19 a 2026-10-22 (repeticiones fuera de línea) y 2026-11-13 (medición en línea y C-JEV)",
+ "data_role": "controladores ajustados en train (133 respondibles con las 4 acciones conocidas), elegidos en tuning_validation (30 respondibles); teacher_validation excluido; desarrollo, sin prueba reservada",
+ "ci_method": "reducciones de latencia: bootstrap por caso de la media y del p95 (aj09); coberturas de los controladores: descriptivas, sin IC",
+ "sources": {
+  "routing_policy": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-routing-policy-v1/policy.json",
+   "sha256": "111a325915a15fe3a337fae01a0acc204df9cf3ba92f9a12656e51e336454959"
+  },
+  "tabular_design": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controller-preparation-v3/design.json",
+   "sha256": "fea82e7c04b90eae5b57c310e1ccf445734ad97429972a09d3861715b48bc068"
+  },
+  "tabular_results": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json",
+   "sha256": "0968a1d97f0af6ff544789038084b2fe6f0a92119d4cea7654cf23638c6d0eb2"
+  },
+  "external_design": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-external-controller-design-v1/design.json",
+   "sha256": "b9a54d8be4e79f8d8fbdf8101f8850945476a4bbbb25b79e885cfbb6e17076f9"
+  },
+  "external_results": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-external-controllers-v1/results.json",
+   "sha256": "459a83a5fd93bb086ab034cb83ed127a6ef186345e1d2b29b1ef2b4d4c0781a4"
+  },
+  "laya_results": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-controllers-v1/results.json",
+   "sha256": "000a632462869b5fa96c18492bc8f165e70ab8c573e7fe88cdf97528970ab3d3"
+  },
+  "laya_ft_results": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-ft-controllers-v1/results.json",
+   "sha256": "04d5c7872a440526f40ab839737a9c5eafd648d80ecd8c036bab88ea34e948a4"
+  },
+  "bge_action_coverage": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-bge-action-coverage-v1/results.json",
+   "sha256": "eca914b881753bcea6212d6620a9436df1da34992ffda339923c93a4323ef4f1"
+  },
+  "qwen_action_coverage": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-qwen-action-coverage-v1/results.json",
+   "sha256": "ad4b81452edc72979d00f45ede5534db5a006dd2bb9b04914e3ddfdb8b0dbc72"
+  },
+  "aj09_online": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "sha256": "29edfd9ffbd8d1155b2c0926ed97d9da71a88790f41913753ea55c54d24033a3"
+  },
+  "aj09_prereg": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/preregistration.md",
+   "sha256": "08369206d1688cacaa5c450fda3a9ee4dc9b930c8cc3e893a484149081ba3baf"
+  },
+  "aj09_decision_table": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/decision-table.md",
+   "sha256": "ba6084b2e16e16563be129c5a59a4c798f1e11caa077bfe458b15d1d11a631ac"
+  },
+  "ledger": {
+   "path": "/mnt/ssd/Atenex/Atenex_nova/docs/research/derecho/execution-progress-v2.json",
+   "sha256": "e600e57b25ec1e33944492533753addaf7dc81029beb1d29c795681f1699be73"
+  }
+ },
+ "tables": {
+  "fixed_depth_coverage_tuning": {
+   "n": 30,
+   "BGE": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-bge-action-coverage-v1/results.json",
+    "rows": [
+     {
+      "depth": 0,
+      "cc_count": 15,
+      "cei": 0.6744
+     },
+     {
+      "depth": 20,
+      "cc_count": 17,
+      "cei": 0.7275
+     },
+     {
+      "depth": 50,
+      "cc_count": 17,
+      "cei": 0.7331
+     },
+     {
+      "depth": 100,
+      "cc_count": 17,
+      "cei": 0.7331
+     }
+    ]
+   },
+   "QWEN": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-qwen-action-coverage-v1/results.json",
+    "rows": [
+     {
+      "depth": 0,
+      "cc_count": 15,
+      "cei": 0.6744
+     },
+     {
+      "depth": 20,
+      "cc_count": 17,
+      "cei": 0.7369
+     },
+     {
+      "depth": 50,
+      "cc_count": 16,
+      "cei": 0.7258
+     },
+     {
+      "depth": 100,
+      "cc_count": 16,
+      "cei": 0.7258
+     }
+    ]
+   },
+   "specialist_selected": "BGE (17/30, CEI 0,7331) frente a QWEN (16/30, 0,7258) a profundidad 100"
+  },
+  "controllers_tuning": {
+   "n": 30,
+   "rows": [
+    {
+     "controller": "C-ALWAYS",
+     "seed": null,
+     "cc_count": 17,
+     "n": 30,
+     "cei": 0.7331,
+     "workload_mean": 100,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-RULES",
+     "seed": null,
+     "cc_count": 17,
+     "n": 30,
+     "cei": 0.7331,
+     "workload_mean": 80,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LOGIT",
+     "seed": 418,
+     "cc_count": 16,
+     "n": 30,
+     "cei": 0.6799,
+     "workload_mean": 3,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LOGIT",
+     "seed": 419,
+     "cc_count": 16,
+     "n": 30,
+     "cei": 0.6799,
+     "workload_mean": 3,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LOGIT",
+     "seed": 420,
+     "cc_count": 16,
+     "n": 30,
+     "cei": 0.6799,
+     "workload_mean": 3,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-TREES",
+     "seed": 418,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6799,
+     "workload_mean": 1.33,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-TREES",
+     "seed": 419,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6799,
+     "workload_mean": 1.33,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-TREES",
+     "seed": 420,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6799,
+     "workload_mean": 1.33,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-EXT",
+     "seed": 418,
+     "cc_count": 16,
+     "n": 30,
+     "cei": 0.6998,
+     "workload_mean": 4.33,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-external-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-EXT",
+     "seed": 419,
+     "cc_count": 16,
+     "n": 30,
+     "cei": 0.6998,
+     "workload_mean": 4.33,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-external-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-EXT",
+     "seed": 420,
+     "cc_count": 16,
+     "n": 30,
+     "cei": 0.6998,
+     "workload_mean": 4.33,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-external-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LAYA-ZS",
+     "seed": null,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6744,
+     "workload_mean": 0,
+     "choices_all_204": {
+      "KEEP_0": 204
+     },
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LAYA-CAL",
+     "seed": null,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6744,
+     "workload_mean": 0,
+     "choices_all_204": {
+      "KEEP_0": 204
+     },
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LAYA-FT-RAW",
+     "seed": 418,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6744,
+     "workload_mean": 0,
+     "choices_all_204": {
+      "KEEP_0": 204
+     },
+     "training_seconds": 76.5,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-ft-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LAYA-FT",
+     "seed": 418,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6744,
+     "workload_mean": 0,
+     "choices_all_204": {
+      "KEEP_0": 204
+     },
+     "training_seconds": 76.5,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-ft-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LAYA-FT-RAW",
+     "seed": 419,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6744,
+     "workload_mean": 0,
+     "choices_all_204": {
+      "KEEP_0": 204
+     },
+     "training_seconds": 79.8,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-ft-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LAYA-FT",
+     "seed": 419,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6744,
+     "workload_mean": 0,
+     "choices_all_204": {
+      "KEEP_0": 204
+     },
+     "training_seconds": 79.8,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-ft-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LAYA-FT-RAW",
+     "seed": 420,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6744,
+     "workload_mean": 0,
+     "choices_all_204": {
+      "KEEP_0": 204
+     },
+     "training_seconds": 80.2,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-ft-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-LAYA-FT",
+     "seed": 420,
+     "cc_count": 15,
+     "n": 30,
+     "cei": 0.6744,
+     "workload_mean": 0,
+     "choices_all_204": {
+      "KEEP_0": 204
+     },
+     "training_seconds": 80.2,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-ft-controllers-v1/results.json"
+    },
+    {
+     "controller": "C-JEV",
+     "seed": null,
+     "cc_count": 17,
+     "n": 30,
+     "cei": 0.7331,
+     "workload_mean": 100,
+     "choices_tuning_36": {
+      "KEEP_0": 0,
+      "RERANK_20": 0,
+      "RERANK_50": 0,
+      "RERANK_100": 36
+     },
+     "choices_train_168": {
+      "KEEP_0": 0,
+      "RERANK_20": 0,
+      "RERANK_50": 0,
+      "RERANK_100": 168
+     },
+     "option_order_agreement": "36/36",
+     "own_cost": {
+      "requests_per_question": 1,
+      "latency_mean_s": 0.31186436353333796,
+      "usd_per_1000_questions": 0.038586800000000004
+     },
+     "decision": "reject",
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json"
+    }
+   ]
+  },
+  "online_latency_C": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "traces": 108,
+   "C-ALWAYS(BGE-ZS)": {
+    "mean_s": 1.9019,
+    "p50_s": 1.8915,
+    "p95_s": 2.0779
+   },
+   "C-RULES-ONLINE": {
+    "mean_s": 1.5502,
+    "p50_s": 1.7707,
+    "p95_s": 2.0599
+   },
+   "reduction": {
+    "mean_reduction": 0.1849,
+    "mean_reduction_ci95": [
+     0.1036,
+     0.2676
+    ],
+    "p95_reduction": 0.0087,
+    "p95_reduction_ci95": [
+     -0.0206,
+     0.0406
+    ]
+   }
+  },
+  "decision_rules": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/preregistration.md",
+   "cascade": "C-RULES-ONLINE frente a C-ALWAYS: CEI dentro de -2 pp (límite inferior), CC estimado >= -2 pp y reducción medida >= 25 % del costo medio Y >= 20 % del p95",
+   "learned": "C-LOGIT/C-TREES/C-EXT/C-LAYA-*: rechazados si CEI o CC quedan más de 2 pp por debajo de C-ALWAYS, cualquiera sea su costo",
+   "C-JEV": "adoptado solo si límite inferior de Δ CEI >= -2 pp, Δ CC estimado >= -2 pp, carga <= 75 % de C-ALWAYS y no dominado por C-RULES"
+  },
+  "decisions": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/decision-table.md",
+   "C-ALWAYS": "referencia",
+   "C-RULES": "rechazado (ahorro 18,5 % medio y 0,9 % p95)",
+   "C-LOGIT": "rechazado (margen de calidad)",
+   "C-TREES": "rechazado (margen de calidad)",
+   "C-EXT": "rechazado (margen de calidad)",
+   "C-LAYA-ZS/C-LAYA-CAL": "rechazado (siempre KEEP_0)",
+   "C-LAYA-FT": "rechazado (colapsa a KEEP_0)",
+   "C-JEV": "rechazado (sin ahorro; dominado por C-RULES)"
+  },
+  "training_targets": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1/results.json",
+   "train_answerable_targets": 133,
+   "class_counts_min_depth": {
+    "0": 104,
+    "20": 23,
+    "50": 5,
+    "100": 1
+   }
+  },
+  "not_measured": [
+   "respuesta final con controladores: 432 trabajos preparados, generación no ejecutada (ledger, phases.AJ-09.controller_preparation.controller_response_generation_executed = false)",
+   "latencia en línea de los controladores aprendidos (solo carga de trabajo)"
+  ]
+ },
+ "discrepancies": [
+  "decision-table.md de aj09 redondea C-LOGIT/C-TREES CEI a 0,680 y C-EXT a 0,700; los archivos dan 0,6799 y 0,6998."
+ ]
+}

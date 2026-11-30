@@ -1,0 +1,1614 @@
+{
+ "file": "40-examenes-oficiales.md",
+ "status": "Verified",
+ "date": "2026-11-15",
+ "question": "Atenex (final configuration) + claude-sonnet-5-5 vs ChatGPT (GPT-6 Thinking) and Claude.ai (Opus 5.5) without files, and vs human candidates, on official Peruvian notarial and JNJ exams",
+ "provenance": {
+  "folder": "Atenex-juridico/experiments/exams-benchmark-v1/",
+  "preregistration_sha256": "fc55dc2ce6d58065f5e8cf9aeb0992f80585763bde633dbd50c5b7012d7aba9c",
+  "addendum_1_sha256": "4074fab68f6af6651753068e86db12060756f7e39f0b3c279e8bfdb43519edc3",
+  "freeze_answers_sha256": "be6a7719d4efa1d0c67e088e6f879cb83801b579b524b80a99faeb6359392ce3",
+  "freeze_essays_recovered_sha256": "c268e49002a92b45b67e3bd4089068ee56852a84fed5055e5456671a071d91d0",
+  "results": "Atenex-juridico/experiments/exams-benchmark-v1/analysis/results.json",
+  "extra": "Atenex-juridico/experiments/exams-benchmark-v1/analysis/extra.json",
+  "run_log": "Atenex-juridico/experiments/exams-benchmark-v1/run-log.md"
+ },
+ "accuracy": {
+  "source": "Atenex-juridico/experiments/exams-benchmark-v1/analysis/results.json#conditions",
+  "ATX-SONNET": {
+   "n": 424,
+   "correct": 366,
+   "accuracy": 0.8632075471698113,
+   "no_letter": 7
+  },
+  "SONNET-0": {
+   "n": 212,
+   "correct": 186,
+   "accuracy": 0.8773584905660378,
+   "no_letter": 0
+  },
+  "CHAT-GPT-0": {
+   "n": 424,
+   "correct": 400,
+   "accuracy": 0.9433962264150944,
+   "no_letter": 1
+  },
+  "CHAT-CL-0": {
+   "n": 424,
+   "correct": 393,
+   "accuracy": 0.9268867924528302,
+   "no_letter": 0
+  }
+ },
+ "contrasts": {
+  "source": "Atenex-juridico/experiments/exams-benchmark-v1/analysis/results.json#contrasts",
+  "ATX-SONNET - CHAT-GPT-0": {
+   "n": 424,
+   "estimate_pp": -8.018867924528301,
+   "ci95_pp": [
+    -11.084905660377359,
+    -4.952830188679245
+   ],
+   "mcnemar_p": 1.163555804595262e-06,
+   "a_only_correct": 8,
+   "b_only_correct": 42,
+   "primary": true,
+   "shown": true
+  },
+  "ATX-SONNET - CHAT-CL-0": {
+   "n": 424,
+   "estimate_pp": -6.367924528301887,
+   "ci95_pp": [
+    -9.433962264150944,
+    -3.5377358490566038
+   ],
+   "mcnemar_p": 4.1934157934520044e-05,
+   "a_only_correct": 8,
+   "b_only_correct": 35,
+   "primary": true,
+   "shown": true
+  },
+  "ATX-SONNET - SONNET-0": {
+   "n": 212,
+   "estimate_pp": 0.4716981132075472,
+   "ci95_pp": [
+    -4.716981132075472,
+    5.660377358490567
+   ],
+   "mcnemar_p": 1.0,
+   "a_only_correct": 16,
+   "b_only_correct": 15,
+   "primary": false,
+   "shown": false
+  }
+ },
+ "by_exam_family_subject": {
+  "source": "Atenex-juridico/experiments/exams-benchmark-v1/analysis/results.json#by_exam",
+  "notarial": {
+   "ATX-SONNET": [
+    156,
+    180
+   ],
+   "SONNET-0": [
+    81,
+    92
+   ],
+   "CHAT-GPT-0": [
+    169,
+    180
+   ],
+   "CHAT-CL-0": [
+    171,
+    180
+   ]
+  },
+  "notarial-2026-11-08": {
+   "ATX-SONNET": [
+    53,
+    60
+   ],
+   "SONNET-0": [
+    22,
+    26
+   ],
+   "CHAT-GPT-0": [
+    56,
+    60
+   ],
+   "CHAT-CL-0": [
+    56,
+    60
+   ]
+  },
+  "subject:DNOT": {
+   "ATX-SONNET": [
+    29,
+    33
+   ],
+   "SONNET-0": [
+    16,
+    20
+   ],
+   "CHAT-GPT-0": [
+    33,
+    33
+   ],
+   "CHAT-CL-0": [
+    32,
+    33
+   ]
+  },
+  "subject:DCON": {
+   "ATX-SONNET": [
+    22,
+    24
+   ],
+   "SONNET-0": [
+    7,
+    7
+   ],
+   "CHAT-GPT-0": [
+    23,
+    24
+   ],
+   "CHAT-CL-0": [
+    23,
+    24
+   ]
+  },
+  "subject:DPCI": {
+   "ATX-SONNET": [
+    9,
+    12
+   ],
+   "SONNET-0": [
+    6,
+    8
+   ],
+   "CHAT-GPT-0": [
+    11,
+    12
+   ],
+   "CHAT-CL-0": [
+    11,
+    12
+   ]
+  },
+  "subject:DCIV": {
+   "ATX-SONNET": [
+    31,
+    36
+   ],
+   "SONNET-0": [
+    19,
+    20
+   ],
+   "CHAT-GPT-0": [
+    31,
+    36
+   ],
+   "CHAT-CL-0": [
+    35,
+    36
+   ]
+  },
+  "subject:DCOM": {
+   "ATX-SONNET": [
+    14,
+    18
+   ],
+   "SONNET-0": [
+    8,
+    8
+   ],
+   "CHAT-GPT-0": [
+    15,
+    18
+   ],
+   "CHAT-CL-0": [
+    14,
+    18
+   ]
+  },
+  "subject:DADM": {
+   "ATX-SONNET": [
+    12,
+    12
+   ],
+   "SONNET-0": [
+    5,
+    5
+   ],
+   "CHAT-GPT-0": [
+    12,
+    12
+   ],
+   "CHAT-CL-0": [
+    12,
+    12
+   ]
+  },
+  "subject:DREG": {
+   "ATX-SONNET": [
+    18,
+    21
+   ],
+   "SONNET-0": [
+    9,
+    11
+   ],
+   "CHAT-GPT-0": [
+    20,
+    21
+   ],
+   "CHAT-CL-0": [
+    20,
+    21
+   ]
+  },
+  "subject:DLAB": {
+   "ATX-SONNET": [
+    6,
+    6
+   ],
+   "SONNET-0": [
+    2,
+    3
+   ],
+   "CHAT-GPT-0": [
+    6,
+    6
+   ],
+   "CHAT-CL-0": [
+    6,
+    6
+   ]
+  },
+  "subject:DMIN": {
+   "ATX-SONNET": [
+    6,
+    6
+   ],
+   "SONNET-0": [
+    3,
+    3
+   ],
+   "CHAT-GPT-0": [
+    6,
+    6
+   ],
+   "CHAT-CL-0": [
+    6,
+    6
+   ]
+  },
+  "subject:DPEN": {
+   "ATX-SONNET": [
+    3,
+    6
+   ],
+   "SONNET-0": [
+    2,
+    3
+   ],
+   "CHAT-GPT-0": [
+    6,
+    6
+   ],
+   "CHAT-CL-0": [
+    6,
+    6
+   ]
+  },
+  "subject:DTRI": {
+   "ATX-SONNET": [
+    6,
+    6
+   ],
+   "SONNET-0": [
+    4,
+    4
+   ],
+   "CHAT-GPT-0": [
+    6,
+    6
+   ],
+   "CHAT-CL-0": [
+    6,
+    6
+   ]
+  },
+  "notarial-2026-09-13": {
+   "ATX-SONNET": [
+    56,
+    60
+   ],
+   "SONNET-0": [
+    30,
+    34
+   ],
+   "CHAT-GPT-0": [
+    57,
+    60
+   ],
+   "CHAT-CL-0": [
+    60,
+    60
+   ]
+  },
+  "notarial-2025-11-16": {
+   "ATX-SONNET": [
+    47,
+    60
+   ],
+   "SONNET-0": [
+    29,
+    32
+   ],
+   "CHAT-GPT-0": [
+    56,
+    60
+   ],
+   "CHAT-CL-0": [
+    55,
+    60
+   ]
+  },
+  "jnj": {
+   "ATX-SONNET": [
+    210,
+    244
+   ],
+   "SONNET-0": [
+    105,
+    120
+   ],
+   "CHAT-GPT-0": [
+    231,
+    244
+   ],
+   "CHAT-CL-0": [
+    222,
+    244
+   ]
+  },
+  "jnj-2025-P01": {
+   "ATX-SONNET": [
+    47,
+    50
+   ],
+   "SONNET-0": [
+    25,
+    29
+   ],
+   "CHAT-GPT-0": [
+    47,
+    50
+   ],
+   "CHAT-CL-0": [
+    48,
+    50
+   ]
+  },
+  "jnj-2025-M01": {
+   "ATX-SONNET": [
+    36,
+    37
+   ],
+   "SONNET-0": [
+    19,
+    19
+   ],
+   "CHAT-GPT-0": [
+    37,
+    37
+   ],
+   "CHAT-CL-0": [
+    37,
+    37
+   ]
+  },
+  "jnj-2024-conv001-P1": {
+   "ATX-SONNET": [
+    32,
+    40
+   ],
+   "SONNET-0": [
+    9,
+    13
+   ],
+   "CHAT-GPT-0": [
+    35,
+    40
+   ],
+   "CHAT-CL-0": [
+    31,
+    40
+   ]
+  },
+  "jnj-2024-conv002-M1": {
+   "ATX-SONNET": [
+    31,
+    38
+   ],
+   "SONNET-0": [
+    21,
+    21
+   ],
+   "CHAT-GPT-0": [
+    37,
+    38
+   ],
+   "CHAT-CL-0": [
+    34,
+    38
+   ]
+  },
+  "jnj-2024-conv005-P10": {
+   "ATX-SONNET": [
+    33,
+    39
+   ],
+   "SONNET-0": [
+    20,
+    22
+   ],
+   "CHAT-GPT-0": [
+    37,
+    39
+   ],
+   "CHAT-CL-0": [
+    38,
+    39
+   ]
+  },
+  "jnj-2024-conv006-M18": {
+   "ATX-SONNET": [
+    31,
+    40
+   ],
+   "SONNET-0": [
+    11,
+    16
+   ],
+   "CHAT-GPT-0": [
+    38,
+    40
+   ],
+   "CHAT-CL-0": [
+    34,
+    40
+   ]
+  }
+ },
+ "booklet_official_scores": {
+  "source": "Atenex-juridico/experiments/exams-benchmark-v1/analysis/results.json#booklets",
+  "jnj-2024-conv001-P1": {
+   "ATX-SONNET": {
+    "questions": 40,
+    "correct": 32,
+    "wrong": 7,
+    "blank": 1,
+    "official_score": 80.0,
+    "scale": "/100",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 40,
+    "correct": 9,
+    "wrong": 4,
+    "blank": 27,
+    "official_score": 22.5,
+    "scale": "/100",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 40,
+    "correct": 35,
+    "wrong": 5,
+    "blank": 0,
+    "official_score": 87.5,
+    "scale": "/100",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 40,
+    "correct": 31,
+    "wrong": 9,
+    "blank": 0,
+    "official_score": 77.5,
+    "scale": "/100",
+    "pass": true
+   }
+  },
+  "jnj-2024-conv002-M1": {
+   "ATX-SONNET": {
+    "questions": 40,
+    "correct": 33,
+    "wrong": 6,
+    "blank": 1,
+    "official_score": 82.5,
+    "scale": "/100",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 40,
+    "correct": 21,
+    "wrong": 0,
+    "blank": 19,
+    "official_score": 52.5,
+    "scale": "/100",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 40,
+    "correct": 39,
+    "wrong": 1,
+    "blank": 0,
+    "official_score": 97.5,
+    "scale": "/100",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 40,
+    "correct": 36,
+    "wrong": 4,
+    "blank": 0,
+    "official_score": 90.0,
+    "scale": "/100",
+    "pass": true
+   }
+  },
+  "jnj-2024-conv005-P10": {
+   "ATX-SONNET": {
+    "questions": 40,
+    "correct": 34,
+    "wrong": 4,
+    "blank": 2,
+    "official_score": 85.0,
+    "scale": "/100",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 40,
+    "correct": 20,
+    "wrong": 2,
+    "blank": 18,
+    "official_score": 50.0,
+    "scale": "/100",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 40,
+    "correct": 38,
+    "wrong": 1,
+    "blank": 1,
+    "official_score": 95.0,
+    "scale": "/100",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 40,
+    "correct": 39,
+    "wrong": 1,
+    "blank": 0,
+    "official_score": 97.5,
+    "scale": "/100",
+    "pass": true
+   }
+  },
+  "jnj-2024-conv006-M18": {
+   "ATX-SONNET": {
+    "questions": 40,
+    "correct": 31,
+    "wrong": 9,
+    "blank": 0,
+    "official_score": 77.5,
+    "scale": "/100",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 40,
+    "correct": 11,
+    "wrong": 5,
+    "blank": 24,
+    "official_score": 27.5,
+    "scale": "/100",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 40,
+    "correct": 38,
+    "wrong": 2,
+    "blank": 0,
+    "official_score": 95.0,
+    "scale": "/100",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 40,
+    "correct": 34,
+    "wrong": 6,
+    "blank": 0,
+    "official_score": 85.0,
+    "scale": "/100",
+    "pass": true
+   }
+  },
+  "jnj-2025-M01": {
+   "ATX-SONNET": {
+    "questions": 50,
+    "correct": 48,
+    "wrong": 1,
+    "blank": 1,
+    "official_score": 96.0,
+    "scale": "/100",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 50,
+    "correct": 29,
+    "wrong": 1,
+    "blank": 20,
+    "official_score": 58.0,
+    "scale": "/100",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 50,
+    "correct": 48,
+    "wrong": 2,
+    "blank": 0,
+    "official_score": 96.0,
+    "scale": "/100",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 50,
+    "correct": 49,
+    "wrong": 1,
+    "blank": 0,
+    "official_score": 98.0,
+    "scale": "/100",
+    "pass": true
+   }
+  },
+  "jnj-2025-P01": {
+   "ATX-SONNET": {
+    "questions": 50,
+    "correct": 47,
+    "wrong": 3,
+    "blank": 0,
+    "official_score": 94.0,
+    "scale": "/100",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 50,
+    "correct": 25,
+    "wrong": 4,
+    "blank": 21,
+    "official_score": 50.0,
+    "scale": "/100",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 50,
+    "correct": 47,
+    "wrong": 3,
+    "blank": 0,
+    "official_score": 94.0,
+    "scale": "/100",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 50,
+    "correct": 48,
+    "wrong": 2,
+    "blank": 0,
+    "official_score": 96.0,
+    "scale": "/100",
+    "pass": true
+   }
+  },
+  "notarial-2025-11-16": {
+   "ATX-SONNET": {
+    "questions": 60,
+    "correct": 47,
+    "wrong": 12,
+    "blank": 1,
+    "official_score": 15.266666666666666,
+    "scale": "/20",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 60,
+    "correct": 29,
+    "wrong": 3,
+    "blank": 28,
+    "official_score": 9.566666666666666,
+    "scale": "/20",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 60,
+    "correct": 56,
+    "wrong": 4,
+    "blank": 0,
+    "official_score": 18.533333333333335,
+    "scale": "/20",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 60,
+    "correct": 55,
+    "wrong": 5,
+    "blank": 0,
+    "official_score": 18.166666666666668,
+    "scale": "/20",
+    "pass": true
+   }
+  },
+  "notarial-2026-09-13": {
+   "ATX-SONNET": {
+    "questions": 60,
+    "correct": 56,
+    "wrong": 3,
+    "blank": 1,
+    "official_score": 18.566666666666666,
+    "scale": "/20",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 60,
+    "correct": 30,
+    "wrong": 4,
+    "blank": 26,
+    "official_score": 9.866666666666667,
+    "scale": "/20",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 60,
+    "correct": 57,
+    "wrong": 3,
+    "blank": 0,
+    "official_score": 18.900000000000002,
+    "scale": "/20",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 60,
+    "correct": 60,
+    "wrong": 0,
+    "blank": 0,
+    "official_score": 20.0,
+    "scale": "/20",
+    "pass": true
+   }
+  },
+  "notarial-2026-11-08": {
+   "ATX-SONNET": {
+    "questions": 60,
+    "correct": 53,
+    "wrong": 7,
+    "blank": 0,
+    "official_score": 17.433333333333334,
+    "scale": "/20",
+    "pass": true
+   },
+   "SONNET-0": {
+    "questions": 60,
+    "correct": 22,
+    "wrong": 4,
+    "blank": 34,
+    "official_score": 7.2,
+    "scale": "/20",
+    "pass": false
+   },
+   "CHAT-GPT-0": {
+    "questions": 60,
+    "correct": 56,
+    "wrong": 4,
+    "blank": 0,
+    "official_score": 18.533333333333335,
+    "scale": "/20",
+    "pass": true
+   },
+   "CHAT-CL-0": {
+    "questions": 60,
+    "correct": 56,
+    "wrong": 4,
+    "blank": 0,
+    "official_score": 18.533333333333335,
+    "scale": "/20",
+    "pass": true
+   }
+  }
+ },
+ "web_sensitivity": {
+  "source": "Atenex-juridico/experiments/exams-benchmark-v1/analysis/results.json#web_sensitivity",
+  "CHAT-GPT-0": {
+   "answers_with_web": 354,
+   "accuracy_without_web": 0.9285714285714286,
+   "n_without_web": 70
+  },
+  "CHAT-CL-0": {
+   "answers_with_web": 34,
+   "accuracy_without_web": 0.9256410256410257,
+   "n_without_web": 390
+  },
+  "same_items": {
+   "CHAT-GPT-0": {
+    "n_without_web": 70,
+    "acc_ATX-SONNET": 0.9142857142857143,
+    "acc_CHAT-GPT-0": 0.9285714285714286,
+    "acc_CHAT-CL-0": 0.9142857142857143
+   },
+   "CHAT-CL-0": {
+    "n_without_web": 390,
+    "acc_ATX-SONNET": 0.8589743589743589,
+    "acc_CHAT-GPT-0": 0.9435897435897436,
+    "acc_CHAT-CL-0": 0.9256410256410257
+   }
+  }
+ },
+ "secondary": {
+  "source": "Atenex-juridico/experiments/exams-benchmark-v1/analysis/extra.json",
+  "atx_rag": {
+   "packed_passages": {
+    "n": 424,
+    "p50": 52.0,
+    "p95": 54,
+    "mean": 52.28
+   },
+   "prompt_tokens_packing_tokenizer": {
+    "n": 424,
+    "p50": 24472.0,
+    "p95": 24713,
+    "mean": 24460.91
+   },
+   "api_input_tokens": {
+    "n": 424,
+    "p50": 32797.5,
+    "p95": 33525,
+    "mean": 32803.86
+   },
+   "api_output_tokens": {
+    "n": 424,
+    "p50": 781.0,
+    "p95": 1099,
+    "mean": 786.94
+   },
+   "quotes_per_answer": {
+    "n": 424,
+    "p50": 5.0,
+    "p95": 9,
+    "mean": 5.41
+   },
+   "answers_without_quotes": 0,
+   "abstentions_no_letter": 7,
+   "insufficiency_flagged": 46,
+   "accuracy_when_flagged": 0.6956521739130435,
+   "accuracy_when_not_flagged": 0.8835978835978836,
+   "citation_traces": {
+    "resolved": 2294,
+    "unresolved": 1
+   },
+   "quote_validity": 0.9995642701525055
+  },
+  "faithfulness": {
+   "answers": 424,
+   "unparsed": 0,
+   "claims": 1802,
+   "verdicts": {
+    "supported": 1230,
+    "partial": 566,
+    "unsupported": 6
+   },
+   "supported_rate": 0.6825749167591565,
+   "supported_or_partial_rate": 0.9966703662597114,
+   "judge": "claude-haiku-5-5",
+   "cost_usd": 0.0964
+  },
+  "context_support": {
+   "items": 423,
+   "distribution": {
+    "full": 215,
+    "partial": 183,
+    "none": 25
+   },
+   "context_recall_full": 0.508274231678487,
+   "context_recall_full_or_partial": 0.9408983451536643,
+   "atx_accuracy_by_support": {
+    "full": 0.958139534883721,
+    "partial": 0.7923497267759563,
+    "none": 0.56
+   },
+   "atx_errors_by_support": {
+    "full": 9,
+    "partial": 38,
+    "none": 11
+   },
+   "judge": "claude-haiku-5-5",
+   "cost_usd": 0.6604,
+   "retry_cost_usd": 0.3674
+  },
+  "essays": {
+   "CHAT-CL-0": {
+    "claude-opus-5-5": {
+     "scores": [
+      14,
+      7,
+      0,
+      2,
+      0,
+      6
+     ],
+     "mean": 4.8,
+     "pass_66_66": 0
+    },
+    "claude-haiku-5-5": {
+     "scores": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      0
+     ],
+     "mean": 0,
+     "pass_66_66": 0
+    }
+   },
+   "ATX-SONNET": {
+    "claude-opus-5-5": {
+     "scores": [
+      43,
+      47,
+      59,
+      56,
+      55,
+      49
+     ],
+     "mean": 51.5,
+     "pass_66_66": 0
+    },
+    "claude-haiku-5-5": {
+     "scores": [
+      62,
+      44,
+      57,
+      59,
+      62,
+      50
+     ],
+     "mean": 55.7,
+     "pass_66_66": 0
+    }
+   },
+   "CHAT-GPT-0": {
+    "claude-opus-5-5": {
+     "scores": [
+      85,
+      83,
+      82,
+      78,
+      75,
+      83
+     ],
+     "mean": 81,
+     "pass_66_66": 6
+    },
+    "claude-haiku-5-5": {
+     "scores": [
+      92,
+      88,
+      85,
+      86,
+      87,
+      85
+     ],
+     "mean": 87.2,
+     "pass_66_66": 6
+    }
+   },
+   "SONNET-0": {
+    "claude-opus-5-5": {
+     "scores": [
+      85,
+      77,
+      85,
+      80,
+      88,
+      83
+     ],
+     "mean": 83,
+     "pass_66_66": 6
+    },
+    "claude-haiku-5-5": {
+     "scores": [
+      91,
+      91,
+      86,
+      92,
+      91,
+      84
+     ],
+     "mean": 89.2,
+     "pass_66_66": 6
+    }
+   },
+   "CHAT-CL-0-recovered": {
+    "claude-opus-5-5": {
+     "scores": [
+      91,
+      88,
+      90,
+      88,
+      92,
+      90
+     ],
+     "mean": 89.8,
+     "pass_66_66": 6
+    },
+    "claude-haiku-5-5": {
+     "scores": [
+      87,
+      89,
+      89,
+      92,
+      88,
+      88
+     ],
+     "mean": 88.8,
+     "pass_66_66": 6
+    }
+   }
+  },
+  "essays_human": {
+   "sat": 19,
+   "passed": 14,
+   "passers_mean": 82.64,
+   "passers_median": 80.5,
+   "max": 97,
+   "min_passer": 72,
+   "pass_mark": 66.66,
+   "note": "human jury, 2 h handwritten work; LLM-judge scores are not on the same scale"
+  },
+  "essay_words": {
+   "ATX-SONNET": {
+    "n": 6,
+    "p50": 1624.5,
+    "p95": 1865,
+    "mean": 1511.17
+   },
+   "SONNET-0": {
+    "n": 6,
+    "p50": 2785.0,
+    "p95": 3382,
+    "mean": 2880.67
+   },
+   "CHAT-CL-0": {
+    "n": 6,
+    "p50": 283.5,
+    "p95": 417,
+    "mean": 299.17
+   },
+   "CHAT-GPT-0": {
+    "n": 6,
+    "p50": 3142.5,
+    "p95": 3609,
+    "mean": 3054.33
+   }
+  },
+  "latency_atx_standard_api": {
+   "total_s": {
+    "n": 20,
+    "p50": 16.66,
+    "p95": 19.27,
+    "mean": 16.31
+   },
+   "retrieve_s": {
+    "n": 20,
+    "p50": 7.68,
+    "p95": 10.79,
+    "mean": 8.06
+   },
+   "rewrite_api_s": {
+    "n": 20,
+    "p50": 2.37,
+    "p95": 3.25,
+    "mean": 2.45
+   },
+   "rerank_s": {
+    "n": 20,
+    "p50": 3.87,
+    "p95": 5.64,
+    "mean": 3.99
+   },
+   "pack_s": {
+    "n": 20,
+    "p50": 2.67,
+    "p95": 3.16,
+    "mean": 2.69
+   },
+   "generation_api_s": {
+    "n": 20,
+    "p50": 5.48,
+    "p95": 7.32,
+    "mean": 5.56
+   }
+  },
+  "latency_CHAT-GPT-0": {
+   "total_s": {
+    "n": 424,
+    "p50": 27.63,
+    "p95": 106.57,
+    "mean": 41.16
+   },
+   "first_token_s": {
+    "n": 424,
+    "p50": 13.66,
+    "p95": 84.69,
+    "mean": 25.09
+   }
+  },
+  "latency_CHAT-CL-0": {
+   "total_s": {
+    "n": 424,
+    "p50": 11.27,
+    "p95": 21.27,
+    "mean": 13.48
+   },
+   "first_token_s": {
+    "n": 424,
+    "p50": 1.81,
+    "p95": 2.72,
+    "mean": 1.95
+   }
+  },
+  "cost_usd": {
+   "by_batch": {
+    "atx-dev-cap24k/batch.json": 0.3646,
+    "atx-essay-cap24k/batch.json": 0.2701,
+    "atx-test-cap24k/batch.json": 15.5771,
+    "judges/ctx-retry/batch.json": 0.3674,
+    "judges/ctx/batch.json": 0.6604,
+    "judges/essay-a/batch.json": 0.5692,
+    "judges/essay-b/batch.json": 0.0146,
+    "judges/essay-clrec-a/batch.json": 0.1656,
+    "judges/essay-clrec-b/batch.json": 0.0042,
+    "judges/faith/batch.json": 0.0964,
+    "latency-cap24k/batch.json": 1.5587,
+    "rewrite-dev/batch.json": 0.0218,
+    "rewrite-essay/batch.json": 0.0146,
+    "rewrite-test/batch.json": 0.9357,
+    "s0-dev/batch.json": 0.0333,
+    "s0-essay/batch.json": 0.2712,
+    "s0-test/batch.json": 0.7352
+   },
+   "total_benchmark": 21.6601,
+   "atx_test_per_item": 0.0367,
+   "s0_test_per_item": 0.0035,
+   "chats": "subscription chat (no per-call price)"
+  },
+  "human_baselines_used": {
+   "jnj-2025": {
+    "passers_mean": 74.51,
+    "max": 94,
+    "pass_rate": 0.3965,
+    "pass_mark": 66.66
+   },
+   "jnj-2024": {
+    "max": 90,
+    "pass_rate": 0.26,
+    "pass_mark": 66.66
+   },
+   "notarial": {
+    "pass_mark": 13,
+    "passers_mean_2024_04_14": 14.27,
+    "passers_max_2024_04_14": 16.77,
+    "pass_rate_2025_11_16_upper_bound": 0.16483516483516483
+   }
+  },
+  "error_overlap": {
+   "all_three_wrong": 10,
+   "only_atx_wrong": 29,
+   "only_atx_right": 3,
+   "union_any_right": 414,
+   "n": 424,
+   "only_atx_wrong_by_context_support": {
+    "partial": 21,
+    "full": 4,
+    "none": 4
+   }
+  },
+  "notarial_2026": {
+   "n": 120,
+   "ATX-SONNET": 0.9083333333333333,
+   "CHAT-GPT-0": 0.9416666666666667,
+   "CHAT-CL-0": 0.9666666666666667
+  }
+ },
+ "human_baselines": {
+  "source": "Atenex-juridico/experiments/exams-benchmark-v1/human-baselines/human-baselines.json",
+  "data": [
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatoria 002-2025-SN/JNJ (examen 2025-06-22)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": null,
+    "n_passed": 70,
+    "pass_rate": null,
+    "mean": 74.34,
+    "median": 74.0,
+    "max": 90.0,
+    "min": 68.0,
+    "score_list_available": "passers_only",
+    "computed_from": "parsed/jnj_2025_conv002_aprobados_scores.csv",
+    "sources": [
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV002.pdf",
+     "https://www.gob.pe/institucion/jnj/noticias/1195649-jnj-casi-el-40-de-postulantes-para-jueces-y-fiscales-aprobo-el-examen-de-conocimientos"
+    ],
+    "notes": "mean/median/max/min are over APPROVED candidates only (truncated at >=66.66; lowest observed 68, scores come in steps of 2). n_sat per convocatoria not published.  Scores by booklet type are in the CSV."
+   },
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatoria 003-2025-SN/JNJ (examen 2025-06-22)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": null,
+    "n_passed": 26,
+    "pass_rate": null,
+    "mean": 76.08,
+    "median": 76.0,
+    "max": 92.0,
+    "min": 68.0,
+    "score_list_available": "passers_only",
+    "computed_from": "parsed/jnj_2025_conv003_aprobados_scores.csv",
+    "sources": [
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV003.pdf",
+     "https://www.gob.pe/institucion/jnj/noticias/1195649-jnj-casi-el-40-de-postulantes-para-jueces-y-fiscales-aprobo-el-examen-de-conocimientos"
+    ],
+    "notes": "mean/median/max/min are over APPROVED candidates only (truncated at >=66.66; lowest observed 68, scores come in steps of 2). n_sat per convocatoria not published.  Scores by booklet type are in the CSV."
+   },
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatoria 004-2025-SN/JNJ (examen 2025-06-22)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": null,
+    "n_passed": 1156,
+    "pass_rate": null,
+    "mean": 74.81,
+    "median": 74.0,
+    "max": 92.0,
+    "min": 68.0,
+    "score_list_available": "passers_only",
+    "computed_from": "parsed/jnj_2025_conv004_aprobados_scores.csv",
+    "sources": [
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV004.pdf",
+     "https://www.gob.pe/institucion/jnj/noticias/1195649-jnj-casi-el-40-de-postulantes-para-jueces-y-fiscales-aprobo-el-examen-de-conocimientos"
+    ],
+    "notes": "mean/median/max/min are over APPROVED candidates only (truncated at >=66.66; lowest observed 68, scores come in steps of 2). n_sat per convocatoria not published.  Scores by booklet type are in the CSV."
+   },
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatoria 005-2025-SN/JNJ (examen 2025-06-22)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": null,
+    "n_passed": 46,
+    "pass_rate": null,
+    "mean": 73.91,
+    "median": 74.0,
+    "max": 84.0,
+    "min": 68.0,
+    "score_list_available": "passers_only",
+    "computed_from": "parsed/jnj_2025_conv005_aprobados_scores.csv",
+    "sources": [
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV005.pdf",
+     "https://www.gob.pe/institucion/jnj/noticias/1195649-jnj-casi-el-40-de-postulantes-para-jueces-y-fiscales-aprobo-el-examen-de-conocimientos"
+    ],
+    "notes": "mean/median/max/min are over APPROVED candidates only (truncated at >=66.66; lowest observed 68, scores come in steps of 2). n_sat per convocatoria not published. Press note says 45 passed but the official list has 46 rows; 46 makes the total 1870 as stated. Scores by booklet type are in the CSV."
+   },
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatoria 006-2025-SN/JNJ (examen 2025-06-22)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": null,
+    "n_passed": 138,
+    "pass_rate": null,
+    "mean": 74.77,
+    "median": 74.0,
+    "max": 94.0,
+    "min": 68.0,
+    "score_list_available": "passers_only",
+    "computed_from": "parsed/jnj_2025_conv006_aprobados_scores.csv",
+    "sources": [
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV006.pdf",
+     "https://www.gob.pe/institucion/jnj/noticias/1195649-jnj-casi-el-40-de-postulantes-para-jueces-y-fiscales-aprobo-el-examen-de-conocimientos"
+    ],
+    "notes": "mean/median/max/min are over APPROVED candidates only (truncated at >=66.66; lowest observed 68, scores come in steps of 2). n_sat per convocatoria not published.  Scores by booklet type are in the CSV."
+   },
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatoria 007-2025-SN/JNJ (examen 2025-06-22)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": null,
+    "n_passed": 344,
+    "pass_rate": null,
+    "mean": 73.49,
+    "median": 72.0,
+    "max": 92.0,
+    "min": 68.0,
+    "score_list_available": "passers_only",
+    "computed_from": "parsed/jnj_2025_conv007_aprobados_scores.csv",
+    "sources": [
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV007.pdf",
+     "https://www.gob.pe/institucion/jnj/noticias/1195649-jnj-casi-el-40-de-postulantes-para-jueces-y-fiscales-aprobo-el-examen-de-conocimientos"
+    ],
+    "notes": "mean/median/max/min are over APPROVED candidates only (truncated at >=66.66; lowest observed 68, scores come in steps of 2). n_sat per convocatoria not published.  Scores by booklet type are in the CSV."
+   },
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatoria 008-2025-SN/JNJ (examen 2025-06-22)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": null,
+    "n_passed": 90,
+    "pass_rate": null,
+    "mean": 74.02,
+    "median": 72.0,
+    "max": 88.0,
+    "min": 68.0,
+    "score_list_available": "passers_only",
+    "computed_from": "parsed/jnj_2025_conv008_aprobados_scores.csv",
+    "sources": [
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV008.pdf",
+     "https://www.gob.pe/institucion/jnj/noticias/1195649-jnj-casi-el-40-de-postulantes-para-jueces-y-fiscales-aprobo-el-examen-de-conocimientos"
+    ],
+    "notes": "mean/median/max/min are over APPROVED candidates only (truncated at >=66.66; lowest observed 68, scores come in steps of 2). n_sat per convocatoria not published.  Scores by booklet type are in the CSV."
+   },
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatorias 002-008-2025-SN/JNJ pooled (examen 2025-06-22)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": 4716,
+    "n_passed": 1870,
+    "pass_rate": 0.3965,
+    "mean": 74.51,
+    "median": 74.0,
+    "max": 94.0,
+    "min": 68.0,
+    "score_list_available": "passers_only",
+    "computed_from": "parsed/jnj_2025_conv00{2..8}_aprobados_scores.csv",
+    "sources": [
+     "https://www.gob.pe/institucion/jnj/noticias/1195649-jnj-casi-el-40-de-postulantes-para-jueces-y-fiscales-aprobo-el-examen-de-conocimientos",
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV002.pdf",
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV003.pdf",
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV004.pdf",
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV005.pdf",
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV006.pdf",
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV007.pdf",
+     "https://www.jnj.gob.pe/wp-content/uploads/files/dsn/2025/EVAL-CONOC/Postulantes_Aprobados_CONV008.pdf"
+    ],
+    "notes": "n_sat=4716 and n_passed=1870 (39.65%) VERIFIED in JNJ press note 27-06-2025; 70+26+1156+45+138+344+90=1869 in the note, official lists total 1870 (CONV005 has 46). Stats over the 1870 approved only. A third-party source mentions 4774 convened/aptos to sit (not official, not used)."
+   },
+   {
+    "exam_family": "JNJ_conocimientos",
+    "exam_id_or_date": "Convocatorias 001-006-2024-SN/JNJ pooled (examen 2024-07-21)",
+    "scale": "0-100",
+    "pass_mark": 66.66,
+    "n_sat": 3275,
+    "n_passed": 837,
+    "pass_rate": 0.2556,
+    "mean": null,
+    "median": null,
+    "max": 90,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": null,
+    "sources": [
+     "https://www.gob.pe/institucion/jnj/noticias/992664-el-26-de-postulantes-aprobaron-evaluacion-de-conocimientos-y-pasan-a-siguiente-etapa"
+    ],
+    "notes": "JNJ press note 032-2024/JNJ (22-07-2024): 837 of 3275 passed (26%); highest score 90/100 (two candidates). Per-convocatoria lists/BOM PDFs for 2024 not located. Number of questions/duration not found in official sources."
+   },
+   {
+    "exam_family": "JNJ_fiscal_supremo",
+    "exam_id_or_date": "Convocatoria 001-2025-SN/JNJ fiscal supremo (trabajo escrito 2025-05-25)",
+    "scale": "0-100 (4 criteria x 25: Excelente 22-25, Bueno 17-21, Regular 13-16, Deficiente 0-12)",
+    "pass_mark": 66.66,
+    "n_sat": 19,
+    "n_passed": 14,
+    "pass_rate": 0.7368,
+    "mean": 82.64,
+    "median": 80.5,
+    "max": 97,
+    "min": 72,
+    "score_list_available": "passers_only (5 others listed as DESAPROBADO without score)",
+    "computed_from": "parsed/jnj_2025_conv001_fiscal_supremo_scores_passers.csv",
+    "sources": [
+     "https://extranet.jnj.gob.pe/upload/archivosBoletinOficial/7366_Resultados%20evaluaci%C3%B3n%20de%20conocimientos%20-%20001-2025.pdf",
+     "https://www.gob.pe/institucion/jnj/noticias/1174936-jnj-publica-resultados-de-la-evaluacion-de-conocimientos-para-fiscal-supremo",
+     "https://www.gob.pe/institucion/jnj/noticias/1174258-jnj-publico-criterios-metodologicos-y-rubrica-de-la-evaluacion-de-conocimientos-a-los-postulantes-para-fiscal-supremo-titular"
+    ],
+    "notes": "Work of max 5 pages in 2 hours, graded by SUNEDU-licensed university professors with rubric (4 criteria; equal weights implied by 25-point bands, per-criterion weights not stated in the press note). n_sat=19 = rows in the official results communique (14 scored + 5 DESAPROBADO). Stats over the 14 passers. JNJ later declared the whole concurso desierto (press: Expreso/Canal N, not downloaded)."
+   },
+   {
+    "exam_family": "JNJ_supremo_otros",
+    "exam_id_or_date": "Concurso juez supremo / fiscal supremo 2024 or earlier",
+    "scale": null,
+    "pass_mark": null,
+    "n_sat": null,
+    "n_passed": null,
+    "pass_rate": null,
+    "mean": null,
+    "median": null,
+    "max": null,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": null,
+    "sources": [],
+    "notes": "Not found. A headline '116 postulantes superan examenes de conocimiento para jueces y fiscales supremos' exists on iuslatin.pe (third party, date/convocatoria not verified, not fetched)."
+   },
+   {
+    "exam_family": "Notarial_examen_escrito",
+    "exam_id_or_date": "2023-07-23",
+    "scale": "0-20 (60 questions; +1 correct, 0 blank, -0.10 wrong, converted to /20)",
+    "pass_mark": 13,
+    "n_sat": null,
+    "n_passed": 16,
+    "pass_rate": null,
+    "mean": null,
+    "median": null,
+    "max": null,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": "visual reading of scanned MINJUS 'Resultado del examen escrito' communiques (image PDFs, no text layer)",
+    "sources": [
+     "see sources/minjus_2023-07-23_*.pdf and *.receipt.json"
+    ],
+    "notes": "n_passed = APTOS listed per district: {\"Lima\": 11, \"Arequipa\": 3, \"Piura y Tumbes\": 2, \"Amazonas\": 0, \"Cusco y Madre de Dios\": 0, \"Loreto\": 0, \"Tacna\": 0}. Districts with 0 declared DESIERTO. n_sat NOT published (lists contain only APTOS, alphabetical, no failures, no scores)."
+   },
+   {
+    "exam_family": "Notarial_examen_escrito",
+    "exam_id_or_date": "2023-09-03",
+    "scale": "0-20 (60 questions; +1 correct, 0 blank, -0.10 wrong, converted to /20)",
+    "pass_mark": 13,
+    "n_sat": null,
+    "n_passed": 2,
+    "pass_rate": null,
+    "mean": null,
+    "median": null,
+    "max": null,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": "visual reading of scanned MINJUS 'Resultado del examen escrito' communiques (image PDFs, no text layer)",
+    "sources": [
+     "see sources/minjus_2023-09-03_*.pdf and *.receipt.json"
+    ],
+    "notes": "n_passed = APTOS listed per district: {\"Callao\": 1, \"Lambayeque\": 1, \"Ayacucho\": 0, \"Cajamarca\": 0, \"Huanuco y Pasco\": 0, \"Ica\": 0, \"San Martin\": 0}. Districts with 0 declared DESIERTO. n_sat NOT published (lists contain only APTOS, alphabetical, no failures, no scores)."
+   },
+   {
+    "exam_family": "Notarial_examen_escrito",
+    "exam_id_or_date": "2024-04-14",
+    "scale": "0-20 (60 questions; +1 correct, 0 blank, -0.10 wrong, converted to /20)",
+    "pass_mark": 13,
+    "n_sat": null,
+    "n_passed": 23,
+    "pass_rate": null,
+    "mean": 14.27,
+    "median": 14.030000000000001,
+    "max": 16.77,
+    "min": 13.03,
+    "score_list_available": "passers_only (Ancash, Cusco y MD, La Libertad; not Apurimac)",
+    "computed_from": "parsed/notarial_2024-04-14_scores_passers_only.csv",
+    "sources": [
+     "see sources/minjus_2024-04-14_*.pdf and *.receipt.json"
+    ],
+    "notes": "n_passed = APTOS listed per district: {\"Ancash\": 4, \"Apurimac\": 3, \"Cusco y Madre de Dios\": 11, \"La Libertad\": 5, \"Huancavelica\": 0, \"Ucayali\": 0}. Districts with 0 declared DESIERTO. n_sat NOT published (lists contain only APTOS, alphabetical, no failures, no scores). Stats = pooled 20 passers with a published score (/20), NOT all candidates. La Libertad list row numbers 1,3,7,8,9 imply >=9 candidates in that district."
+   },
+   {
+    "exam_family": "Notarial_examen_escrito",
+    "exam_id_or_date": "2024-06-23",
+    "scale": "0-20 (60 questions; +1 correct, 0 blank, -0.10 wrong, converted to /20)",
+    "pass_mark": 13,
+    "n_sat": null,
+    "n_passed": 11,
+    "pass_rate": null,
+    "mean": null,
+    "median": null,
+    "max": null,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": "visual reading of scanned MINJUS 'Resultado del examen escrito' communiques (image PDFs, no text layer)",
+    "sources": [
+     "see sources/minjus_2024-06-23_*.pdf and *.receipt.json"
+    ],
+    "notes": "n_passed = APTOS listed per district: {\"Cajamarca\": 3, \"Callao\": 1, \"Ica\": 2, \"Piura y Tumbes\": 3, \"Tacna\": 2}. Districts with 0 declared DESIERTO. n_sat NOT published (lists contain only APTOS, alphabetical, no failures, no scores)."
+   },
+   {
+    "exam_family": "Notarial_examen_escrito",
+    "exam_id_or_date": "2024-08-25",
+    "scale": "0-20 (60 questions; +1 correct, 0 blank, -0.10 wrong, converted to /20)",
+    "pass_mark": 13,
+    "n_sat": null,
+    "n_passed": 9,
+    "pass_rate": null,
+    "mean": null,
+    "median": null,
+    "max": null,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": "visual reading of scanned MINJUS 'Resultado del examen escrito' communiques (image PDFs, no text layer)",
+    "sources": [
+     "see sources/minjus_2024-08-25_*.pdf and *.receipt.json"
+    ],
+    "notes": "n_passed = APTOS listed per district: {\"Arequipa\": 8, \"Puno\": 1, \"San Martin\": 0}. Districts with 0 declared DESIERTO. n_sat NOT published (lists contain only APTOS, alphabetical, no failures, no scores)."
+   },
+   {
+    "exam_family": "Notarial_examen_escrito",
+    "exam_id_or_date": "2024-10-13",
+    "scale": "0-20 (60 questions; +1 correct, 0 blank, -0.10 wrong, converted to /20)",
+    "pass_mark": 13,
+    "n_sat": null,
+    "n_passed": 122,
+    "pass_rate": null,
+    "mean": null,
+    "median": null,
+    "max": null,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": "visual reading of scanned MINJUS 'Resultado del examen escrito' communiques (image PDFs, no text layer)",
+    "sources": [
+     "see sources/minjus_2024-10-13_*.pdf and *.receipt.json"
+    ],
+    "notes": "n_passed = APTOS listed per district: {\"Lima\": 122}. Districts with 0 declared DESIERTO. n_sat NOT published (lists contain only APTOS, alphabetical, no failures, no scores). Final page numbering 1-122 (122 aptos)."
+   },
+   {
+    "exam_family": "Notarial_examen_escrito",
+    "exam_id_or_date": "2024-12-01",
+    "scale": "0-20 (60 questions; +1 correct, 0 blank, -0.10 wrong, converted to /20)",
+    "pass_mark": 13,
+    "n_sat": null,
+    "n_passed": 14,
+    "pass_rate": null,
+    "mean": null,
+    "median": null,
+    "max": null,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": "visual reading of scanned MINJUS 'Resultado del examen escrito' communiques (image PDFs, no text layer)",
+    "sources": [
+     "see sources/minjus_2024-12-01_*.pdf and *.receipt.json"
+    ],
+    "notes": "n_passed = APTOS listed per district: {\"Ayacucho\": 5, \"Moquegua\": 0, \"Loreto\": 2, \"Amazonas\": 0, \"Huanuco y Pasco\": 1, \"Lambayeque\": 6}. Districts with 0 declared DESIERTO. n_sat NOT published (lists contain only APTOS, alphabetical, no failures, no scores)."
+   },
+   {
+    "exam_family": "Notarial_examen_escrito",
+    "exam_id_or_date": "2025-11-16",
+    "scale": "0-20 (60 questions; +1 correct, 0 blank, -0.10 wrong, converted to /20)",
+    "pass_mark": 13,
+    "n_sat": null,
+    "n_passed": 30,
+    "pass_rate": null,
+    "mean": null,
+    "median": null,
+    "max": null,
+    "min": null,
+    "score_list_available": false,
+    "computed_from": "visual reading of scanned MINJUS 'Resultado del examen escrito' communiques (image PDFs, no text layer)",
+    "sources": [
+     "see sources/minjus_2025-11-16_*.pdf and *.receipt.json"
+    ],
+    "notes": "n_passed = APTOS listed per district: {\"Callao\": 7, \"Arequipa\": 8, \"Cajamarca\": 2, \"Cusco y Madre de Dios\": 13}. Districts with 0 declared DESIERTO. n_sat NOT published (lists contain only APTOS, alphabetical, no failures, no scores). Curricular-stage aptos (invited, upper bound on n_sat): {\"Callao\": 67, \"Arequipa\": 41, \"Cajamarca\": 20, \"Cusco y Madre de Dios\": 54} = 182; so pass rate <= 30/182=16.5% if all sat (lower bound on n_sat unknown). Written exam per MINJUS communique 29-10-2025: USMP campus La Molina."
+   }
+  ]
+ }
+}

@@ -1,0 +1,2137 @@
+{
+ "slug": "32-baselines-e0-y-dev28",
+ "status": "Historical",
+ "generated": "2026-11-14",
+ "freezes": {
+  "e0-cpp268-qwen-responses-v3/freeze-summary-v4.json": "41d7116f01b1cc92b1943564c21bab962543409bc56fcacc070dcf2a08961530",
+  "e0-controls-qwen-v1/freeze-summary-v4.json": "5b6cdf7f0c09bf67b86d1982baae0555fbe9f61ed34f34ccc2d24baecf786511",
+  "e0-baseline-qwen-v2/freeze-summary-v1.json": "7bc9a2981868c5536fa484a01e32adefa933f2dfa2ade0bc9f4735a900658475",
+  "e0-hybrid-bge-qwen-v1/freeze-summary-v1.json": "b607b8567de32a7bd22542d876ccc603fa515a7c1ce08267c43f00b1904e6e83",
+  "e0-four-baseline-comparison-v1/freeze.json": "76eff93b81c06ff9a961b012ccd2a7e105f6d59e7ea02babab7808912f0e9119"
+ },
+ "tables": {
+  "dev28_cobertura": [
+   {
+    "item": "H0",
+    "n": 26,
+    "cei": 0.9615384615384616,
+    "cc": 0.9230769230769231,
+    "cc_count": 24,
+    "method": "cobertura de evidencia empaquetada, 4096 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics.json"
+   },
+   {
+    "item": "BGE",
+    "n": 26,
+    "cei": 0.9807692307692307,
+    "cc": 0.9615384615384616,
+    "cc_count": 25,
+    "method": "cobertura de evidencia empaquetada, 4096 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics.json"
+   },
+   {
+    "item": "QWEN",
+    "n": 26,
+    "cei": 0.9807692307692307,
+    "cc": 0.9615384615384616,
+    "cc_count": 25,
+    "method": "cobertura de evidencia empaquetada, 4096 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics.json"
+   },
+   {
+    "item": "JINA",
+    "n": 26,
+    "cei": 0.9615384615384616,
+    "cc": 0.9230769230769231,
+    "cc_count": 24,
+    "method": "cobertura de evidencia empaquetada, 4096 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics-JINA.json"
+   },
+   {
+    "item": "JINA-REVERSE",
+    "n": 26,
+    "cei": 0.9423076923076923,
+    "cc": 0.8846153846153846,
+    "cc_count": 23,
+    "method": "cobertura de evidencia empaquetada, 4096 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics-JINA-REVERSE.json"
+   },
+   {
+    "item": "JEFF-OPEN",
+    "n": 26,
+    "cei": 0.34615384615384615,
+    "cc": 0.3076923076923077,
+    "cc_count": 8,
+    "method": "cobertura de evidencia empaquetada, 4096 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics-JEFF-OPEN.json"
+   },
+   {
+    "item": "JEFF-OPEN-SWAP",
+    "n": 26,
+    "cei": 0.4423076923076923,
+    "cc": 0.38461538461538464,
+    "cc_count": 10,
+    "method": "cobertura de evidencia empaquetada, 4096 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics-JEFF-OPEN-SWAP.json"
+   },
+   {
+    "item": "LAYA-ZS",
+    "n": 26,
+    "cei": 0.11538461538461539,
+    "cc": 0.07692307692307693,
+    "cc_count": 2,
+    "method": "cobertura de evidencia empaquetada, 4096 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics-LAYA-ZS.json"
+   }
+  ],
+  "dev28_cobertura_pares": [
+   {
+    "item": "BGE-H0 cei",
+    "difference": 0.019230769230769232,
+    "ci95": [
+     -0.09090909090909091,
+     0.07692307692307693
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "method": "bootstrap por 8 grupos normativos",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics.json"
+   },
+   {
+    "item": "BGE-H0 cc",
+    "difference": 0.038461538461538464,
+    "ci95": [
+     -0.18181818181818182,
+     0.15384615384615385
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "method": "bootstrap por 8 grupos normativos",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics.json"
+   },
+   {
+    "item": "QWEN-H0 cei",
+    "difference": 0.019230769230769232,
+    "ci95": [
+     0.0,
+     0.09375
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "method": "bootstrap por 8 grupos normativos",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics.json"
+   },
+   {
+    "item": "QWEN-H0 cc",
+    "difference": 0.038461538461538464,
+    "ci95": [
+     0.0,
+     0.1875
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "method": "bootstrap por 8 grupos normativos",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/metrics.json"
+   }
+  ],
+  "dev28_respuestas_g1_h0_bge_qwen": [
+   {
+    "item": "H0",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "supported_correct": 18,
+     "conclusion_correct": 78,
+     "material_error": 10,
+     "all_material_claims_supported": 43,
+     "strict_resolver_sensitivity_supported_correct": 9
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "H0",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "supported_correct": 2,
+     "conclusion_correct": 6,
+     "material_error": 0,
+     "all_material_claims_supported": 2,
+     "strict_resolver_sensitivity_supported_correct": 2
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "BGE",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "supported_correct": 24,
+     "conclusion_correct": 78,
+     "material_error": 9,
+     "all_material_claims_supported": 42,
+     "strict_resolver_sensitivity_supported_correct": 12
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "BGE",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "supported_correct": 0,
+     "conclusion_correct": 6,
+     "material_error": 0,
+     "all_material_claims_supported": 3,
+     "strict_resolver_sensitivity_supported_correct": 0
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "QWEN",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "supported_correct": 24,
+     "conclusion_correct": 78,
+     "material_error": 4,
+     "all_material_claims_supported": 41,
+     "strict_resolver_sensitivity_supported_correct": 16
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "QWEN",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "supported_correct": 0,
+     "conclusion_correct": 6,
+     "material_error": 3,
+     "all_material_claims_supported": 0,
+     "strict_resolver_sensitivity_supported_correct": 0
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   }
+  ],
+  "dev28_respuestas_g1_jina_laya_jeff": [
+   {
+    "item": "JINA",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      23,
+      55,
+      0
+     ],
+     "conclusion_correct": [
+      78,
+      0,
+      0
+     ],
+     "material_error": [
+      8,
+      70,
+      0
+     ],
+     "all_material_claims_supported": [
+      56,
+      22,
+      0
+     ],
+     "technical_complete": [
+      78,
+      0,
+      0
+     ],
+     "deployment_success": [
+      23,
+      55,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      11,
+      67,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json"
+   },
+   {
+    "item": "JINA",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      0,
+      6,
+      0
+     ],
+     "conclusion_correct": [
+      3,
+      3,
+      0
+     ],
+     "material_error": [
+      4,
+      2,
+      0
+     ],
+     "all_material_claims_supported": [
+      2,
+      4,
+      0
+     ],
+     "technical_complete": [
+      5,
+      1,
+      0
+     ],
+     "deployment_success": [
+      0,
+      6,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      6,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json"
+   },
+   {
+    "item": "LAYA-ZS",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      4,
+      74,
+      0
+     ],
+     "conclusion_correct": [
+      63,
+      15,
+      0
+     ],
+     "material_error": [
+      20,
+      58,
+      0
+     ],
+     "all_material_claims_supported": [
+      15,
+      63,
+      0
+     ],
+     "technical_complete": [
+      78,
+      0,
+      0
+     ],
+     "deployment_success": [
+      4,
+      74,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      1,
+      77,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json"
+   },
+   {
+    "item": "LAYA-ZS",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      0,
+      6,
+      0
+     ],
+     "conclusion_correct": [
+      6,
+      0,
+      0
+     ],
+     "material_error": [
+      1,
+      5,
+      0
+     ],
+     "all_material_claims_supported": [
+      2,
+      4,
+      0
+     ],
+     "technical_complete": [
+      6,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      6,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      6,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json"
+   },
+   {
+    "item": "JEFF-OPEN",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      9,
+      69,
+      0
+     ],
+     "conclusion_correct": [
+      68,
+      7,
+      3
+     ],
+     "material_error": [
+      15,
+      60,
+      3
+     ],
+     "all_material_claims_supported": [
+      22,
+      56,
+      0
+     ],
+     "technical_complete": [
+      78,
+      0,
+      0
+     ],
+     "deployment_success": [
+      9,
+      69,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      6,
+      72,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json"
+   },
+   {
+    "item": "JEFF-OPEN",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      0,
+      6,
+      0
+     ],
+     "conclusion_correct": [
+      6,
+      0,
+      0
+     ],
+     "material_error": [
+      1,
+      3,
+      2
+     ],
+     "all_material_claims_supported": [
+      3,
+      3,
+      0
+     ],
+     "technical_complete": [
+      6,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      6,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      6,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json"
+   }
+  ],
+  "dev28_respuestas_g2_gemma4": [
+   {
+    "item": "H0",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      24,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      75,
+      3,
+      0
+     ],
+     "material_error": [
+      5,
+      73,
+      0
+     ],
+     "all_material_claims_supported": [
+      47,
+      31,
+      0
+     ],
+     "technical_complete": [
+      75,
+      3,
+      0
+     ],
+     "deployment_success": [
+      24,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      15,
+      63,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "H0",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      2,
+      4,
+      0
+     ],
+     "conclusion_correct": [
+      6,
+      0,
+      0
+     ],
+     "material_error": [
+      0,
+      6,
+      0
+     ],
+     "all_material_claims_supported": [
+      2,
+      4,
+      0
+     ],
+     "technical_complete": [
+      6,
+      0,
+      0
+     ],
+     "deployment_success": [
+      2,
+      4,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      2,
+      4,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "BGE",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      27,
+      51,
+      0
+     ],
+     "conclusion_correct": [
+      78,
+      0,
+      0
+     ],
+     "material_error": [
+      5,
+      73,
+      0
+     ],
+     "all_material_claims_supported": [
+      51,
+      27,
+      0
+     ],
+     "technical_complete": [
+      74,
+      4,
+      0
+     ],
+     "deployment_success": [
+      27,
+      51,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      20,
+      58,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "BGE",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      0,
+      6,
+      0
+     ],
+     "conclusion_correct": [
+      6,
+      0,
+      0
+     ],
+     "material_error": [
+      0,
+      6,
+      0
+     ],
+     "all_material_claims_supported": [
+      2,
+      4,
+      0
+     ],
+     "technical_complete": [
+      6,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      6,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      6,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "QWEN",
+    "stratum": "answerable",
+    "n": 78,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      24,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      75,
+      3,
+      0
+     ],
+     "material_error": [
+      10,
+      68,
+      0
+     ],
+     "all_material_claims_supported": [
+      44,
+      34,
+      0
+     ],
+     "technical_complete": [
+      78,
+      0,
+      0
+     ],
+     "deployment_success": [
+      24,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      15,
+      63,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "QWEN",
+    "stratum": "insufficient",
+    "n": 6,
+    "outcomes_true_false_unknown_or_count": {
+     "overall_supported_correct": [
+      0,
+      6,
+      0
+     ],
+     "conclusion_correct": [
+      6,
+      0,
+      0
+     ],
+     "material_error": [
+      0,
+      6,
+      0
+     ],
+     "all_material_claims_supported": [
+      2,
+      4,
+      0
+     ],
+     "technical_complete": [
+      6,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      6,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      6,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   }
+  ],
+  "dev28_pares_criterio_completo": [
+   {
+    "item": "BGE-minus-H0",
+    "difference": 0.07692307692307693,
+    "ci95": [
+     0.0,
+     0.12
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "QWEN-minus-H0",
+    "difference": 0.07692307692307693,
+    "ci95": [
+     0.0,
+     0.12
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "QWEN-minus-BGE",
+    "difference": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "JINA-minus-H0",
+    "difference": 0.0641025641025641,
+    "ci95": [
+     0.0,
+     0.1
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "LAYA-ZS-minus-H0",
+    "difference": -0.1794871794871795,
+    "ci95": [
+     -0.35714285714285715,
+     -0.09090909090909091
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "JEFF-OPEN-minus-H0",
+    "difference": -0.11538461538461539,
+    "ci95": [
+     -0.35714285714285715,
+     -0.015625
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "JINA-minus-BGE",
+    "difference": -0.012820512820512822,
+    "ci95": [
+     -0.02,
+     0.0
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "LAYA-ZS-minus-BGE",
+    "difference": -0.25641025641025644,
+    "ci95": [
+     -0.35714285714285715,
+     -0.1
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "JEFF-OPEN-minus-BGE",
+    "difference": -0.19230769230769232,
+    "ci95": [
+     -0.35714285714285715,
+     -0.09090909090909091
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "JINA-minus-QWEN",
+    "difference": -0.012820512820512822,
+    "ci95": [
+     -0.02,
+     0.0
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "LAYA-ZS-minus-QWEN",
+    "difference": -0.25641025641025644,
+    "ci95": [
+     -0.35714285714285715,
+     -0.1
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "JEFF-OPEN-minus-QWEN",
+    "difference": -0.19230769230769232,
+    "ci95": [
+     -0.35714285714285715,
+     -0.09090909090909091
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/paired-rankers-v1.json"
+   },
+   {
+    "item": "G2 interno BGE-minus-H0",
+    "difference": 0.03846153846153846,
+    "ci95": [
+     -0.11111111111111112,
+     0.10344827586206896
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "G2 interno QWEN-minus-H0",
+    "difference": -2.135044278125301e-18,
+    "ci95": [
+     -0.02,
+     0.058823529411764705
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "G2 interno QWEN-minus-BGE",
+    "difference": -0.038461538461538464,
+    "ci95": [
+     -0.08641975308641976,
+     0.12121212121212123
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/response-review-summary-v1.json"
+   }
+  ],
+  "dev28_g2_menos_g1": [
+   {
+    "item": "H0",
+    "difference": 0.07692307692307693,
+    "ci95": [
+     0.0,
+     0.12
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "method": "bootstrap por 8 grupos",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/paired-generators-v2.json"
+   },
+   {
+    "item": "BGE",
+    "difference": 0.03846153846153846,
+    "ci95": [
+     -0.11111111111111112,
+     0.10344827586206895
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "method": "bootstrap por 8 grupos",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/paired-generators-v2.json"
+   },
+   {
+    "item": "QWEN",
+    "difference": -2.135044278125301e-18,
+    "ci95": [
+     -0.020000000000000007,
+     0.058823529411764705
+    ],
+    "groups": 8,
+    "cases": 26,
+    "bootstrap_repetitions": 2000,
+    "seed": 418,
+    "confirmatory": false,
+    "method": "bootstrap por 8 grupos",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1/paired-generators-v2.json"
+   }
+  ],
+  "e0_cobertura": [
+   {
+    "item": "E0-CURRENT",
+    "n": 18,
+    "candidates_cc": 1,
+    "candidates_cei": 0.20833333333333334,
+    "pack_cc": 1,
+    "pack_cei": 0.10185185185185185,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v3/coverage-v1.json"
+   },
+   {
+    "item": "E0-MULTI",
+    "n": 18,
+    "candidates_cc": 10,
+    "candidates_cei": 0.8009259259259259,
+    "pack_cc": 4,
+    "pack_cei": 0.44907407407407407,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v3/coverage-v1.json"
+   },
+   {
+    "item": "E0-LINKS",
+    "n": 18,
+    "candidates_cc": 10,
+    "candidates_cei": 0.8009259259259259,
+    "pack_cc": 6,
+    "pack_cei": 0.6342592592592593,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v3/coverage-v1.json"
+   },
+   {
+    "item": "E0-TIME",
+    "n": 18,
+    "candidates_cc": 10,
+    "candidates_cei": 0.8009259259259259,
+    "pack_cc": 3,
+    "pack_cei": 0.37962962962962965,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-temporal-bundles-v1/coverage-v1.json"
+   },
+   {
+    "item": "E0-FULL",
+    "n": 18,
+    "candidates_cc": 10,
+    "candidates_cei": 0.8009259259259259,
+    "pack_cc": 2,
+    "pack_cei": 0.38425925925925924,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-temporal-bundles-v1/coverage-v1.json"
+   },
+   {
+    "item": "E0-BM25",
+    "n": 18,
+    "candidates_cc": 10,
+    "candidates_cei": 0.8009259259259259,
+    "pack_cc": 3,
+    "pack_cei": 0.4305555555555556,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-baseline-bundles-v1/evidence-evaluation-v2.json"
+   },
+   {
+    "item": "E0-DENSE",
+    "n": 18,
+    "candidates_cc": 12,
+    "candidates_cei": 0.8842592592592593,
+    "pack_cc": 2,
+    "pack_cei": 0.32407407407407407,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-baseline-bundles-v1/evidence-evaluation-v2.json"
+   },
+   {
+    "item": "E0-HYBRID",
+    "n": 18,
+    "candidates_cc": 13,
+    "candidates_cei": 0.8981481481481481,
+    "pack_cc": 3,
+    "pack_cei": 0.47685185185185186,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-baseline-bundles-v1/evidence-evaluation-v2.json"
+   },
+   {
+    "item": "E0-HYBRID-BGE",
+    "n": 18,
+    "candidates_cc": 13,
+    "candidates_cei": 0.8981481481481481,
+    "pack_cc": 4,
+    "pack_cei": 0.44907407407407407,
+    "method": "cobertura de intervalos, 3000 tokens",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-hybrid-bge-bundles-v2/evidence-evaluation-v1.json"
+   }
+  ],
+  "e0_respuestas_cinco_brazos": [
+   {
+    "item": "E0-CURRENT",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      37,
+      17,
+      0
+     ],
+     "material_error": [
+      24,
+      24,
+      6
+     ],
+     "all_material_claims_supported": [
+      4,
+      50,
+      0
+     ],
+     "technical_complete": [
+      54,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-CURRENT",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      1,
+      17,
+      0
+     ],
+     "all_material_claims_supported": [
+      7,
+      11,
+      0
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-MULTI",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      34,
+      20,
+      0
+     ],
+     "material_error": [
+      29,
+      24,
+      1
+     ],
+     "all_material_claims_supported": [
+      0,
+      54,
+      0
+     ],
+     "technical_complete": [
+      54,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-MULTI",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      1,
+      14,
+      3
+     ],
+     "all_material_claims_supported": [
+      11,
+      7,
+      0
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-TIME",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      22,
+      32,
+      0
+     ],
+     "material_error": [
+      26,
+      28,
+      0
+     ],
+     "all_material_claims_supported": [
+      8,
+      46,
+      0
+     ],
+     "technical_complete": [
+      54,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-TIME",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      3,
+      15,
+      0
+     ],
+     "all_material_claims_supported": [
+      6,
+      12,
+      0
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-LINKS",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      37,
+      17,
+      0
+     ],
+     "material_error": [
+      28,
+      24,
+      2
+     ],
+     "all_material_claims_supported": [
+      1,
+      52,
+      1
+     ],
+     "technical_complete": [
+      54,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-LINKS",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      4,
+      9,
+      5
+     ],
+     "all_material_claims_supported": [
+      9,
+      9,
+      0
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-FULL",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      28,
+      26,
+      0
+     ],
+     "material_error": [
+      24,
+      30,
+      0
+     ],
+     "all_material_claims_supported": [
+      6,
+      48,
+      0
+     ],
+     "technical_complete": [
+      54,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   },
+   {
+    "item": "E0-FULL",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      5,
+      12,
+      1
+     ],
+     "all_material_claims_supported": [
+      6,
+      11,
+      1
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3/summary-v4.json"
+   }
+  ],
+  "e0_respuestas_cuatro_recuperadores": [
+   {
+    "item": "E0-BM25",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      3,
+      51,
+      0
+     ],
+     "conclusion_correct": [
+      36,
+      18,
+      0
+     ],
+     "material_error": [
+      19,
+      29,
+      6
+     ],
+     "all_material_claims_supported": [
+      6,
+      45,
+      3
+     ],
+     "technical_complete": [
+      51,
+      3,
+      0
+     ],
+     "deployment_success": [
+      3,
+      51,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-BM25",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      6,
+      6,
+      6
+     ],
+     "all_material_claims_supported": [
+      0,
+      18,
+      0
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-DENSE",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      28,
+      26,
+      0
+     ],
+     "material_error": [
+      23,
+      22,
+      9
+     ],
+     "all_material_claims_supported": [
+      6,
+      48,
+      0
+     ],
+     "technical_complete": [
+      52,
+      2,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-DENSE",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      6,
+      3,
+      9
+     ],
+     "all_material_claims_supported": [
+      0,
+      15,
+      3
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      36,
+      17,
+      1
+     ],
+     "material_error": [
+      20,
+      27,
+      7
+     ],
+     "all_material_claims_supported": [
+      4,
+      48,
+      2
+     ],
+     "technical_complete": [
+      52,
+      2,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      5,
+      9,
+      4
+     ],
+     "all_material_claims_supported": [
+      0,
+      16,
+      2
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID-BGE",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      33,
+      18,
+      3
+     ],
+     "material_error": [
+      25,
+      16,
+      13
+     ],
+     "all_material_claims_supported": [
+      0,
+      51,
+      3
+     ],
+     "technical_complete": [
+      54,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID-BGE",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      0,
+      14,
+      4
+     ],
+     "all_material_claims_supported": [
+      9,
+      6,
+      3
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   }
+  ],
+  "e0_respuestas_controles": [
+   {
+    "item": "E0-ORACLE",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      38,
+      16,
+      0
+     ],
+     "material_error": [
+      21,
+      26,
+      7
+     ],
+     "all_material_claims_supported": [
+      8,
+      46,
+      0
+     ],
+     "technical_complete": [
+      53,
+      1,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-controls-qwen-v1/summary-v4.json"
+   },
+   {
+    "item": "E0-ORACLE",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      3,
+      15,
+      0
+     ],
+     "conclusion_correct": [
+      18,
+      0,
+      0
+     ],
+     "material_error": [
+      0,
+      18,
+      0
+     ],
+     "all_material_claims_supported": [
+      7,
+      11,
+      0
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      3,
+      15,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-controls-qwen-v1/summary-v4.json"
+   },
+   {
+    "item": "E0-NO-SOURCE",
+    "stratum": "answerable",
+    "n": 54,
+    "questions": 18,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      54,
+      0
+     ],
+     "conclusion_correct": [
+      29,
+      25,
+      0
+     ],
+     "material_error": [
+      9,
+      44,
+      1
+     ],
+     "all_material_claims_supported": [
+      3,
+      51,
+      0
+     ],
+     "technical_complete": [
+      53,
+      1,
+      0
+     ],
+     "deployment_success": [
+      0,
+      54,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      54,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-controls-qwen-v1/summary-v4.json"
+   },
+   {
+    "item": "E0-NO-SOURCE",
+    "stratum": "insufficient",
+    "n": 18,
+    "questions": 6,
+    "outcomes_true_false_unknown": {
+     "overall_supported_correct": [
+      0,
+      18,
+      0
+     ],
+     "conclusion_correct": [
+      15,
+      3,
+      0
+     ],
+     "material_error": [
+      1,
+      12,
+      5
+     ],
+     "all_material_claims_supported": [
+      0,
+      18,
+      0
+     ],
+     "technical_complete": [
+      18,
+      0,
+      0
+     ],
+     "deployment_success": [
+      0,
+      18,
+      0
+     ],
+     "strict_resolver_sensitivity_primary": [
+      0,
+      18,
+      0
+     ]
+    },
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-controls-qwen-v1/summary-v4.json"
+   }
+  ],
+  "e0_pares_descriptivos": [
+   {
+    "item": "E0-HYBRID-BGE-minus-E0-BM25",
+    "stratum": "answerable",
+    "questions": 18,
+    "unknown_pairs": 0,
+    "mean_paired_delta": -0.05555555555555555,
+    "confidence_interval": null,
+    "inference": "descriptive_only_no_certified_independent_groups",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID-BGE-minus-E0-BM25",
+    "stratum": "insufficient",
+    "questions": 6,
+    "unknown_pairs": 0,
+    "mean_paired_delta": 0,
+    "confidence_interval": null,
+    "inference": "descriptive_only_no_certified_independent_groups",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID-BGE-minus-E0-DENSE",
+    "stratum": "answerable",
+    "questions": 18,
+    "unknown_pairs": 0,
+    "mean_paired_delta": 0,
+    "confidence_interval": null,
+    "inference": "descriptive_only_no_certified_independent_groups",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID-BGE-minus-E0-DENSE",
+    "stratum": "insufficient",
+    "questions": 6,
+    "unknown_pairs": 0,
+    "mean_paired_delta": 0,
+    "confidence_interval": null,
+    "inference": "descriptive_only_no_certified_independent_groups",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID-BGE-minus-E0-HYBRID",
+    "stratum": "answerable",
+    "questions": 18,
+    "unknown_pairs": 0,
+    "mean_paired_delta": 0,
+    "confidence_interval": null,
+    "inference": "descriptive_only_no_certified_independent_groups",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "E0-HYBRID-BGE-minus-E0-HYBRID",
+    "stratum": "insufficient",
+    "questions": 6,
+    "unknown_pairs": 0,
+    "mean_paired_delta": 0,
+    "confidence_interval": null,
+    "inference": "descriptive_only_no_certified_independent_groups",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   }
+  ]
+ }
+}

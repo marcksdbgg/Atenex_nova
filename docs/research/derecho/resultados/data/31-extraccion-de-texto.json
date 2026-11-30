@@ -1,0 +1,1356 @@
+{
+ "slug": "31-extraccion-de-texto",
+ "status": "Implemented",
+ "generated": "2026-11-14",
+ "freezes": {
+  "aj01-closure-v2/freeze.json": "ee92368d1350954af78fe7718dc341d6bb408cb58106f2fb04f38f5171624e96",
+  "comparisons/extraction-pilot3-comparison-v1/freeze.json": "4ff76a618cdb52139f78794a94ad9e44ab88fd99ebdf9853949fef59ecda6037",
+  "aj01-closure-v2/preregistration.md": "723caef2bec38b11daf2c9f12d8a9b96f4066c77b31ca5e3696ccc5a27fc8621",
+  "run_freeze_sha256": "d19eae7390b75bccbb98dca6366bc5cb78317b6d15289c2772f01c939742d96b"
+ },
+ "tables": {
+  "cer_por_brazo_y_estrato": [
+   {
+    "scope": "pooled",
+    "arm": "tesseract",
+    "n_pages_scored": 58,
+    "planned_cells": 60,
+    "outcomes": {
+     "ok": 60
+    },
+    "cer_content": 0.07265353640672675,
+    "cer_ci95": [
+     0.04792994762660853,
+     0.10495535195775003
+    ],
+    "wer_content": 0.10393926959376282,
+    "character_edits": 11358,
+    "reference_characters": 156331,
+    "cer_native_literal": 0.07265353640672675,
+    "wer_native_literal": 0.10393926959376282,
+    "critical_units_exact": 301,
+    "critical_units_known": 448,
+    "critical_units_unknown": 1298,
+    "critical_units_planned": 1746,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "pooled",
+    "arm": "docling",
+    "n_pages_scored": 58,
+    "planned_cells": 60,
+    "outcomes": {
+     "ok": 60
+    },
+    "cer_content": 0.09004612009134465,
+    "cer_ci95": [
+     0.05796029583495524,
+     0.1283032609018757
+    ],
+    "wer_content": 0.1295034878949528,
+    "character_edits": 14077,
+    "reference_characters": 156331,
+    "cer_native_literal": 0.18246540993149152,
+    "wer_native_literal": 0.17734919983586378,
+    "critical_units_exact": 270,
+    "critical_units_known": 423,
+    "critical_units_unknown": 1323,
+    "critical_units_planned": 1746,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "pooled",
+    "arm": "markitdown",
+    "n_pages_scored": 58,
+    "planned_cells": 60,
+    "outcomes": {
+     "ok": 45,
+     "ok_empty": 15
+    },
+    "cer_content": 0.36090090896879057,
+    "cer_ci95": [
+     0.25674750055982193,
+     0.47842187450205553
+    ],
+    "wer_content": 0.38596635207221996,
+    "character_edits": 56420,
+    "reference_characters": 156331,
+    "cer_native_literal": 0.40755192508203747,
+    "wer_native_literal": 0.5043085761181781,
+    "critical_units_exact": 200,
+    "critical_units_known": 542,
+    "critical_units_unknown": 1204,
+    "critical_units_planned": 1746,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "pooled",
+    "arm": "poppler",
+    "n_pages_scored": 58,
+    "planned_cells": 60,
+    "outcomes": {
+     "ok": 45,
+     "ok_empty": 15
+    },
+    "cer_content": 0.4335864287953125,
+    "cer_ci95": [
+     0.32650763595955756,
+     0.5346184369150244
+    ],
+    "wer_content": 0.4863356585966352,
+    "character_edits": 67783,
+    "reference_characters": 156331,
+    "cer_native_literal": 0.4335864287953125,
+    "wer_native_literal": 0.4863356585966352,
+    "critical_units_exact": 238,
+    "critical_units_known": 561,
+    "critical_units_unknown": 1185,
+    "critical_units_planned": 1746,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "arm": "tesseract",
+    "n_pages_scored": 15,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.017053376186912047,
+    "cer_ci95": [
+     0.011527418282626836,
+     0.025762202924265946
+    ],
+    "wer_content": 0.03063314711359404,
+    "character_edits": 1162,
+    "reference_characters": 68139,
+    "cer_native_literal": 0.017053376186912047,
+    "wer_native_literal": 0.03063314711359404,
+    "critical_units_exact": 25,
+    "critical_units_known": 53,
+    "critical_units_unknown": 679,
+    "critical_units_planned": 732,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "arm": "docling",
+    "n_pages_scored": 15,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.01856499214840253,
+    "cer_ci95": [
+     0.013419083544616907,
+     0.02511585427730609
+    ],
+    "wer_content": 0.04432029795158287,
+    "character_edits": 1265,
+    "reference_characters": 68139,
+    "cer_native_literal": 0.032125508152453075,
+    "wer_native_literal": 0.0664804469273743,
+    "critical_units_exact": 39,
+    "critical_units_known": 53,
+    "critical_units_unknown": 679,
+    "critical_units_planned": 732,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "arm": "markitdown",
+    "n_pages_scored": 15,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.2369127812266103,
+    "cer_ci95": [
+     0.09452569141087265,
+     0.4200631037959861
+    ],
+    "wer_content": 0.2622905027932961,
+    "character_edits": 16143,
+    "reference_characters": 68139,
+    "cer_native_literal": 0.2551255521801024,
+    "wer_native_literal": 0.315828677839851,
+    "critical_units_exact": 8,
+    "critical_units_known": 53,
+    "critical_units_unknown": 679,
+    "critical_units_planned": 732,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "arm": "poppler",
+    "n_pages_scored": 15,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.5074920383334067,
+    "cer_ci95": [
+     0.3306245536068566,
+     0.6414577160534113
+    ],
+    "wer_content": 0.6064245810055866,
+    "character_edits": 34580,
+    "reference_characters": 68139,
+    "cer_native_literal": 0.5074920383334067,
+    "wer_native_literal": 0.6064245810055866,
+    "critical_units_exact": 9,
+    "critical_units_known": 53,
+    "critical_units_unknown": 679,
+    "critical_units_planned": 732,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "arm": "tesseract",
+    "n_pages_scored": 14,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.02559788056709151,
+    "cer_ci95": [
+     0.009208411465309402,
+     0.051798101496896676
+    ],
+    "wer_content": 0.043549520018730976,
+    "character_edits": 715,
+    "reference_characters": 27932,
+    "cer_native_literal": 0.02559788056709151,
+    "wer_native_literal": 0.043549520018730976,
+    "critical_units_exact": 112,
+    "critical_units_known": 130,
+    "critical_units_unknown": 108,
+    "critical_units_planned": 238,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "arm": "docling",
+    "n_pages_scored": 14,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.03530001432049262,
+    "cer_ci95": [
+     0.014082724136839773,
+     0.06858515322688254
+    ],
+    "wer_content": 0.06509014282369469,
+    "character_edits": 986,
+    "reference_characters": 27932,
+    "cer_native_literal": 0.054059859659172274,
+    "wer_native_literal": 0.10161554671037228,
+    "critical_units_exact": 99,
+    "critical_units_known": 130,
+    "critical_units_unknown": 108,
+    "critical_units_planned": 238,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "arm": "markitdown",
+    "n_pages_scored": 14,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.12161678361735644,
+    "cer_ci95": [
+     0.021959005877614346,
+     0.32453665523677244
+    ],
+    "wer_content": 0.12456099274174666,
+    "character_edits": 3397,
+    "reference_characters": 27932,
+    "cer_native_literal": 0.12161678361735644,
+    "wer_native_literal": 0.12456099274174666,
+    "critical_units_exact": 73,
+    "critical_units_known": 111,
+    "critical_units_unknown": 127,
+    "critical_units_planned": 238,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "arm": "poppler",
+    "n_pages_scored": 14,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.02642130889302592,
+    "cer_ci95": [
+     0.004105751889797015,
+     0.07076719576719577
+    ],
+    "wer_content": 0.05642706626082884,
+    "character_edits": 738,
+    "reference_characters": 27932,
+    "cer_native_literal": 0.02642130889302592,
+    "wer_native_literal": 0.05642706626082884,
+    "critical_units_exact": 123,
+    "critical_units_known": 130,
+    "critical_units_unknown": 108,
+    "critical_units_planned": 238,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "arm": "tesseract",
+    "n_pages_scored": 14,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.10921869770555204,
+    "cer_ci95": [
+     0.05755568212476393,
+     0.19391421027572175
+    ],
+    "wer_content": 0.15643564356435644,
+    "character_edits": 2937,
+    "reference_characters": 26891,
+    "cer_native_literal": 0.10921869770555204,
+    "wer_native_literal": 0.15643564356435644,
+    "critical_units_exact": 62,
+    "critical_units_known": 108,
+    "critical_units_unknown": 125,
+    "critical_units_planned": 233,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "arm": "docling",
+    "n_pages_scored": 14,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.1318656799672753,
+    "cer_ci95": [
+     0.09042759333419455,
+     0.19600064332815098
+    ],
+    "wer_content": 0.18465346534653465,
+    "character_edits": 3546,
+    "reference_characters": 26891,
+    "cer_native_literal": 0.30627347439663827,
+    "wer_native_literal": 0.275,
+    "critical_units_exact": 62,
+    "critical_units_known": 108,
+    "critical_units_unknown": 125,
+    "critical_units_planned": 233,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "arm": "markitdown",
+    "n_pages_scored": 14,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok_empty": 15
+    },
+    "cer_content": 1.0,
+    "cer_ci95": [
+     1.0,
+     1.0
+    ],
+    "wer_content": 1.0,
+    "character_edits": 26891,
+    "reference_characters": 26891,
+    "cer_native_literal": 1.0,
+    "wer_native_literal": 1.0,
+    "critical_units_exact": 0,
+    "critical_units_known": 221,
+    "critical_units_unknown": 12,
+    "critical_units_planned": 233,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "arm": "poppler",
+    "n_pages_scored": 14,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok_empty": 15
+    },
+    "cer_content": 1.0,
+    "cer_ci95": [
+     1.0,
+     1.0
+    ],
+    "wer_content": 1.0,
+    "character_edits": 26891,
+    "reference_characters": 26891,
+    "cer_native_literal": 1.0,
+    "wer_native_literal": 1.0,
+    "critical_units_exact": 0,
+    "critical_units_known": 221,
+    "critical_units_unknown": 12,
+    "critical_units_planned": 233,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "arm": "tesseract",
+    "n_pages_scored": 15,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.19611016212652463,
+    "cer_ci95": [
+     0.11969366871327655,
+     0.270069900444821
+    ],
+    "wer_content": 0.26057529610829105,
+    "character_edits": 6544,
+    "reference_characters": 33369,
+    "cer_native_literal": 0.19611016212652463,
+    "wer_native_literal": 0.26057529610829105,
+    "critical_units_exact": 102,
+    "critical_units_known": 157,
+    "critical_units_unknown": 386,
+    "critical_units_planned": 543,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "arm": "docling",
+    "n_pages_scored": 15,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.2481344960891846,
+    "cer_ci95": [
+     0.1456691604322527,
+     0.35973399728954586
+    ],
+    "wer_content": 0.311336717428088,
+    "character_edits": 8280,
+    "reference_characters": 33369,
+    "cer_native_literal": 0.4971680302076778,
+    "wer_native_literal": 0.3878548599360782,
+    "critical_units_exact": 70,
+    "critical_units_known": 132,
+    "critical_units_unknown": 411,
+    "critical_units_planned": 543,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "arm": "markitdown",
+    "n_pages_scored": 15,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.2993496958254668,
+    "cer_ci95": [
+     0.17634644374400438,
+     0.433174733388023
+    ],
+    "wer_content": 0.37920661778529796,
+    "character_edits": 9989,
+    "reference_characters": 33369,
+    "cer_native_literal": 0.4807156342713297,
+    "wer_native_literal": 0.8133107727016357,
+    "critical_units_exact": 119,
+    "critical_units_known": 157,
+    "critical_units_unknown": 386,
+    "critical_units_planned": 543,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "arm": "poppler",
+    "n_pages_scored": 15,
+    "planned_cells": 15,
+    "outcomes": {
+     "ok": 15
+    },
+    "cer_content": 0.16704126584554527,
+    "cer_ci95": [
+     0.11892638301544835,
+     0.2209459968366348
+    ],
+    "wer_content": 0.1989095694679451,
+    "character_edits": 5574,
+    "reference_characters": 33369,
+    "cer_native_literal": 0.16704126584554527,
+    "wer_native_literal": 0.1989095694679451,
+    "critical_units_exact": 106,
+    "critical_units_known": 157,
+    "critical_units_unknown": 386,
+    "critical_units_planned": 543,
+    "method": "micro CER (ediciones sumadas / caracteres de referencia sumados); IC por bootstrap de páginas, 2 000 remuestreos, semilla 20261113",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   }
+  ],
+  "diferencias_pareadas": [
+   {
+    "scope": "pooled",
+    "pair": "poppler-tesseract",
+    "n_pages": 58,
+    "cer_difference": 0.3609328923885857,
+    "ci95": [
+     0.2354182503724876,
+     0.47009999305165157
+    ],
+    "reading": "tesseract lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "pooled",
+    "pair": "poppler-markitdown",
+    "n_pages": 58,
+    "cer_difference": 0.07268551982652194,
+    "ci95": [
+     -0.04040621548592349,
+     0.1776260907562135
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "pooled",
+    "pair": "poppler-docling",
+    "n_pages": 58,
+    "cer_difference": 0.34354030870396784,
+    "ci95": [
+     0.21606472423457249,
+     0.46126029132362256
+    ],
+    "reading": "docling lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "pooled",
+    "pair": "tesseract-markitdown",
+    "n_pages": 58,
+    "cer_difference": -0.2882473725620638,
+    "ci95": [
+     -0.4007991755112373,
+     -0.18285557113435258
+    ],
+    "reading": "tesseract lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "pooled",
+    "pair": "tesseract-docling",
+    "n_pages": 58,
+    "cer_difference": -0.017392583684617893,
+    "ci95": [
+     -0.046473591284234145,
+     0.009570153085065959
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "pooled",
+    "pair": "markitdown-docling",
+    "n_pages": 58,
+    "cer_difference": 0.2708547888774459,
+    "ci95": [
+     0.16740492034276544,
+     0.3864000625464212
+    ],
+    "reading": "docling lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "pair": "poppler-tesseract",
+    "n_pages": 15,
+    "cer_difference": 0.4904386621464947,
+    "ci95": [
+     0.32518968133535664,
+     0.6284543941742877
+    ],
+    "reading": "tesseract lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "pair": "poppler-markitdown",
+    "n_pages": 15,
+    "cer_difference": 0.2705792571067964,
+    "ci95": [
+     0.06576213366413397,
+     0.4553864278351205
+    ],
+    "reading": "markitdown lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "pair": "poppler-docling",
+    "n_pages": 15,
+    "cer_difference": 0.4889270461850042,
+    "ci95": [
+     0.31432937971361175,
+     0.6225715632444552
+    ],
+    "reading": "docling lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "pair": "tesseract-markitdown",
+    "n_pages": 15,
+    "cer_difference": -0.21985940503969825,
+    "ci95": [
+     -0.3944082233555918,
+     -0.08005734041656126
+    ],
+    "reading": "tesseract lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "pair": "tesseract-docling",
+    "n_pages": 15,
+    "cer_difference": -0.0015116159614904819,
+    "ci95": [
+     -0.004374688724071556,
+     0.0018717032499574598
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "columns_or_notes",
+    "pair": "markitdown-docling",
+    "n_pages": 15,
+    "cer_difference": 0.2183477890782078,
+    "ci95": [
+     0.08081448601423236,
+     0.38758834260834907
+    ],
+    "reading": "docling lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "pair": "poppler-tesseract",
+    "n_pages": 14,
+    "cer_difference": 0.0008234283259344125,
+    "ci95": [
+     -0.027800591327201054,
+     0.03077449786975045
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "pair": "poppler-markitdown",
+    "n_pages": 14,
+    "cer_difference": -0.09519547472433051,
+    "ci95": [
+     -0.2413882413882414,
+     -0.013670493956025456
+    ],
+    "reading": "poppler lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "pair": "poppler-docling",
+    "n_pages": 14,
+    "cer_difference": -0.008878705427466702,
+    "ci95": [
+     -0.0361949510233336,
+     0.016925527678215847
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "pair": "tesseract-markitdown",
+    "n_pages": 14,
+    "cer_difference": -0.09601890305026492,
+    "ci95": [
+     -0.263232652379162,
+     0.0010407560051621488
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "pair": "tesseract-docling",
+    "n_pages": 14,
+    "cer_difference": -0.009702133753401114,
+    "ci95": [
+     -0.019717888277771538,
+     -0.0022369723862261173
+    ],
+    "reading": "tesseract lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "digital_simple",
+    "pair": "markitdown-docling",
+    "n_pages": 14,
+    "cer_difference": 0.08631676929686381,
+    "ci95": [
+     -0.005567308762943993,
+     0.2499817077632253
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "pair": "poppler-tesseract",
+    "n_pages": 14,
+    "cer_difference": 0.890781302294448,
+    "ci95": [
+     0.8104978949295258,
+     0.9420672079653885
+    ],
+    "reading": "tesseract lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "pair": "poppler-markitdown",
+    "n_pages": 14,
+    "cer_difference": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "pair": "poppler-docling",
+    "n_pages": 14,
+    "cer_difference": 0.8681343200327247,
+    "ci95": [
+     0.8071711678495714,
+     0.9115012281462216
+    ],
+    "reading": "docling lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "pair": "tesseract-markitdown",
+    "n_pages": 14,
+    "cer_difference": -0.890781302294448,
+    "ci95": [
+     -0.9436030641894867,
+     -0.8106611703847397
+    ],
+    "reading": "tesseract lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "pair": "tesseract-docling",
+    "n_pages": 14,
+    "cer_difference": -0.022646982261723264,
+    "ci95": [
+     -0.07271290258842125,
+     0.038801971197550356
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "scanned",
+    "pair": "markitdown-docling",
+    "n_pages": 14,
+    "cer_difference": 0.8681343200327247,
+    "ci95": [
+     0.8085742257948163,
+     0.9098607205911201
+    ],
+    "reading": "docling lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "pair": "poppler-tesseract",
+    "n_pages": 15,
+    "cer_difference": -0.02906889628097936,
+    "ci95": [
+     -0.08311052320508852,
+     0.026044352759154205
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "pair": "poppler-markitdown",
+    "n_pages": 15,
+    "cer_difference": -0.1323084299799215,
+    "ci95": [
+     -0.24954486345903773,
+     -0.02388234355469271
+    ],
+    "reading": "poppler lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "pair": "poppler-docling",
+    "n_pages": 15,
+    "cer_difference": -0.08109323024363932,
+    "ci95": [
+     -0.2144853362066063,
+     0.034785067873303155
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "pair": "tesseract-markitdown",
+    "n_pages": 15,
+    "cer_difference": -0.10323953369894215,
+    "ci95": [
+     -0.2083497336587158,
+     -0.0007714675686902872
+    ],
+    "reading": "tesseract lower CER",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "pair": "tesseract-docling",
+    "n_pages": 15,
+    "cer_difference": -0.05202433396265996,
+    "ci95": [
+     -0.17183442320327896,
+     0.05449335507138975
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "scope": "table_or_diagram",
+    "pair": "markitdown-docling",
+    "n_pages": 15,
+    "cer_difference": 0.05121519973628219,
+    "ci95": [
+     -0.10550379572118704,
+     0.2042097373598576
+    ],
+    "reading": "no difference shown",
+    "method": "bootstrap pareado por página (primer brazo − segundo)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   }
+  ],
+  "por_familia_de_referencia_y_particion": [
+   {
+    "split": "reference_family",
+    "value": "claude-subagent-57",
+    "arm": "tesseract",
+    "n_pages_scored": 56,
+    "cer_content": 0.07244636307572462,
+    "wer_content": 0.10379125223688043,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "reference_family",
+    "value": "claude-subagent-57",
+    "arm": "docling",
+    "n_pages_scored": 56,
+    "cer_content": 0.08957122918627673,
+    "wer_content": 0.12901077864247368,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "reference_family",
+    "value": "claude-subagent-57",
+    "arm": "markitdown",
+    "n_pages_scored": 56,
+    "cer_content": 0.3632574896945698,
+    "wer_content": 0.38919638769819803,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "reference_family",
+    "value": "claude-subagent-57",
+    "arm": "poppler",
+    "n_pages_scored": 56,
+    "cer_content": 0.4373592132169171,
+    "wer_content": 0.49065712264347244,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "reference_family",
+    "value": "gpt61-pilot-v6",
+    "arm": "tesseract",
+    "n_pages_scored": 2,
+    "cer_content": 0.08661417322834646,
+    "wer_content": 0.11436950146627566,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "reference_family",
+    "value": "gpt61-pilot-v6",
+    "arm": "docling",
+    "n_pages_scored": 2,
+    "cer_content": 0.1220472440944882,
+    "wer_content": 0.16422287390029325,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "reference_family",
+    "value": "gpt61-pilot-v6",
+    "arm": "markitdown",
+    "n_pages_scored": 2,
+    "cer_content": 0.2020997375328084,
+    "wer_content": 0.15835777126099707,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "reference_family",
+    "value": "gpt61-pilot-v6",
+    "arm": "poppler",
+    "n_pages_scored": 2,
+    "cer_content": 0.17935258092738407,
+    "wer_content": 0.18181818181818182,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "partition",
+    "value": "adjustment",
+    "arm": "tesseract",
+    "n_pages_scored": 29,
+    "cer_content": 0.07322882761544888,
+    "wer_content": 0.10195106348952503,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "partition",
+    "value": "adjustment",
+    "arm": "docling",
+    "n_pages_scored": 29,
+    "cer_content": 0.07175726738748175,
+    "wer_content": 0.10434991204221973,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "partition",
+    "value": "adjustment",
+    "arm": "markitdown",
+    "n_pages_scored": 29,
+    "cer_content": 0.3404292466359884,
+    "wer_content": 0.3472733088117704,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "partition",
+    "value": "adjustment",
+    "arm": "poppler",
+    "n_pages_scored": 29,
+    "cer_content": 0.45933879556536594,
+    "wer_content": 0.5197505197505198,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "partition",
+    "value": "reserved_engineering",
+    "arm": "tesseract",
+    "n_pages_scored": 29,
+    "cer_content": 0.07204769909644883,
+    "wer_content": 0.10603506405933917,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "partition",
+    "value": "reserved_engineering",
+    "arm": "docling",
+    "n_pages_scored": 29,
+    "cer_content": 0.10930605169153183,
+    "wer_content": 0.15601820633850302,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "partition",
+    "value": "reserved_engineering",
+    "arm": "markitdown",
+    "n_pages_scored": 29,
+    "cer_content": 0.38245955032569867,
+    "wer_content": 0.42675320296695884,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   },
+   {
+    "split": "partition",
+    "value": "reserved_engineering",
+    "arm": "poppler",
+    "n_pages_scored": 29,
+    "cer_content": 0.40646669468375707,
+    "wer_content": 0.45111260957518545,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+   }
+  ],
+  "denominadores": {
+   "planned_pages": 60,
+   "planned_cells": 240,
+   "eligible_pages": 58,
+   "ineligible_pages": [
+    "P003",
+    "R026"
+   ],
+   "outcomes": {
+    "ok": 210,
+    "ok_empty": 30
+   },
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/comparison-results.json"
+  },
+  "piloto_3_paginas": [
+   {
+    "arm": "POPPLER_DIGITAL",
+    "planned_cells": 3,
+    "outcomes": {
+     "ok": 2,
+     "ok_empty": 1
+    },
+    "n_pages_scored": 2,
+    "cer_content": 0.17935258092738407,
+    "wer_content": 0.18181818181818182,
+    "cer_native_literal": 0.17935258092738407,
+    "wer_native_literal": 0.18181818181818182,
+    "critical_units_exact": 27,
+    "critical_units_known": 33,
+    "critical_units_unknown": 12,
+    "ci95": null,
+    "method": "micro CER/WER sobre 2 páginas con referencia; sin IC",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/comparisons/extraction-pilot3-comparison-v1/summary.json"
+   },
+   {
+    "arm": "TESSERACT_SPA_FULLPAGE",
+    "planned_cells": 3,
+    "outcomes": {
+     "ok": 3
+    },
+    "n_pages_scored": 2,
+    "cer_content": 0.08661417322834646,
+    "wer_content": 0.11436950146627566,
+    "cer_native_literal": 0.08661417322834646,
+    "wer_native_literal": 0.11436950146627566,
+    "critical_units_exact": 27,
+    "critical_units_known": 33,
+    "critical_units_unknown": 12,
+    "ci95": null,
+    "method": "micro CER/WER sobre 2 páginas con referencia; sin IC",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/comparisons/extraction-pilot3-comparison-v1/summary.json"
+   },
+   {
+    "arm": "MARKITDOWN_NATIVE_PDF",
+    "planned_cells": 3,
+    "outcomes": {
+     "ok": 2,
+     "ok_empty": 1
+    },
+    "n_pages_scored": 2,
+    "cer_content": 0.2020997375328084,
+    "wer_content": 0.15835777126099707,
+    "cer_native_literal": 0.2020997375328084,
+    "wer_native_literal": 0.15835777126099707,
+    "critical_units_exact": 29,
+    "critical_units_known": 33,
+    "critical_units_unknown": 12,
+    "ci95": null,
+    "method": "micro CER/WER sobre 2 páginas con referencia; sin IC",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/comparisons/extraction-pilot3-comparison-v1/summary.json"
+   },
+   {
+    "arm": "DOCLING_NATIVE_OCR",
+    "planned_cells": 3,
+    "outcomes": {
+     "ok": 3
+    },
+    "n_pages_scored": 2,
+    "cer_content": 0.1220472440944882,
+    "wer_content": 0.16422287390029325,
+    "cer_native_literal": 0.5415573053368329,
+    "wer_native_literal": 0.21407624633431085,
+    "critical_units_exact": 24,
+    "critical_units_known": 33,
+    "critical_units_unknown": 12,
+    "ci95": null,
+    "method": "micro CER/WER sobre 2 páginas con referencia; sin IC",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/comparisons/extraction-pilot3-comparison-v1/summary.json"
+   }
+  ],
+  "referencias_57": {
+   "pages_with_two_transcriptions": 56,
+   "raw_identical": 30,
+   "normalized_identical": 35,
+   "hunks_adjudicated": 58,
+   "words_in_hunks_A": 123,
+   "words_A": 24175,
+   "no_reference": [
+    "R026 (transcription output blocked by the API content filter on 4 attempts, 2 per annotator)"
+   ],
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/gate-decision-aj01.json"
+  },
+  "evidencia_dorada": {
+   "pages": 129,
+   "pages_pass": 129,
+   "segments": 445,
+   "verdicts": {
+    "yes": 445
+   },
+   "automated_checks_pass_pages": 129,
+   "checker_control_not_preregistered": {
+    "on_page:yes": 36,
+    "decoy:no": 40
+   },
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/gate-decision-aj01.json"
+  },
+  "ocr_triaje_automatico": {
+   "pages": 353,
+   "flagged": 147,
+   "by_reason": {
+    "blank_candidate": 96,
+    "characters<200": 108,
+    "alpha_share<0.70": 100,
+    "warnings": 39
+   },
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/source-pages/ocr-triage-353.json"
+  },
+  "ocr_triaje_visual": {
+   "pages": 23,
+   "grades": {
+    "blank_or_nontext": 8,
+    "good": 7,
+    "fair": 7,
+    "poor": 1
+   },
+   "reading": "Of the 23 OCR pages seen by an agent: 8 blank/non-text, 7 good, 7 fair, 1 poor; among the 15 non-blank random-sample pages 8 were fair or poor, mostly where ink stamps overlay text. The automated rule flagged all 8 blank pages but none of the stamp-damaged fair/poor pages except 2 with warnings: automated triage does not detect stamp damage. The 3 OCR pages that fed a generator (MINJUS-CPP-2024 pp. 29-31) are blank/section cover pages.",
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/gate-decision-aj01.json"
+  },
+  "libro_de_paginas_v2": {
+   "pages": 6158,
+   "by_method": {
+    "pdftotext-raw (outside machine ledger)": 20,
+    "pdftotext-layout": 5785,
+    "tesseract-spa-psm3-oem1": 353
+   },
+   "agent_visual_pages": 152,
+   "human_review_pages": 0,
+   "html_items_skipped_no_pdf_page": {
+    "natural-questions-v2": 694
+   },
+   "summary_by_experiment_role": {
+    "E0": {
+     "retrieval_corpus": {
+      "pages": 177,
+      "anchored": 177,
+      "automated_review": 177,
+      "agent_visual": 70,
+      "agent_visual_pass": 70,
+      "human_review": 0,
+      "ocr_pages": 0
+     },
+     "generator_input": {
+      "pages": 96,
+      "anchored": 96,
+      "automated_review": 96,
+      "agent_visual": 44,
+      "agent_visual_pass": 44,
+      "human_review": 0,
+      "ocr_pages": 0
+     },
+     "gold_evidence": {
+      "pages": 10,
+      "anchored": 10,
+      "automated_review": 10,
+      "agent_visual": 10,
+      "agent_visual_pass": 10,
+      "human_review": 0,
+      "ocr_pages": 0
+     }
+    },
+    "natural-questions-v2": {
+     "retrieval_corpus": {
+      "pages": 6138,
+      "anchored": 6138,
+      "automated_review": 6138,
+      "agent_visual": 146,
+      "agent_visual_pass": 123,
+      "human_review": 0,
+      "ocr_pages": 353
+     },
+     "gold_evidence": {
+      "pages": 8,
+      "anchored": 8,
+      "automated_review": 8,
+      "agent_visual": 8,
+      "agent_visual_pass": 8,
+      "human_review": 0,
+      "ocr_pages": 0
+     }
+    },
+    "chat-vs-atenex-v1": {
+     "generator_input": {
+      "pages": 90,
+      "anchored": 90,
+      "automated_review": 90,
+      "agent_visual": 29,
+      "agent_visual_pass": 26,
+      "human_review": 0,
+      "ocr_pages": 3
+     },
+     "chat_attached_file": {
+      "pages": 288,
+      "anchored": 288,
+      "automated_review": 288,
+      "agent_visual": 106,
+      "agent_visual_pass": 106,
+      "human_review": 0,
+      "ocr_pages": 0
+     },
+     "gold_evidence": {
+      "pages": 2,
+      "anchored": 2,
+      "automated_review": 2,
+      "agent_visual": 2,
+      "agent_visual_pass": 2,
+      "human_review": 0,
+      "ocr_pages": 0
+     }
+    },
+    "pilot240": {
+     "retrieval_corpus": {
+      "pages": 319,
+      "anchored": 319,
+      "automated_review": 319,
+      "agent_visual": 112,
+      "agent_visual_pass": 112,
+      "human_review": 0,
+      "ocr_pages": 0
+     },
+     "gold_evidence": {
+      "pages": 106,
+      "anchored": 106,
+      "automated_review": 106,
+      "agent_visual": 106,
+      "agent_visual_pass": 106,
+      "human_review": 0,
+      "ocr_pages": 0
+     }
+    },
+    "natural-questions-v1": {
+     "retrieval_corpus": {
+      "pages": 319,
+      "anchored": 319,
+      "automated_review": 319,
+      "agent_visual": 112,
+      "agent_visual_pass": 112,
+      "human_review": 0,
+      "ocr_pages": 0
+     },
+     "gold_evidence": {
+      "pages": 8,
+      "anchored": 8,
+      "automated_review": 8,
+      "agent_visual": 8,
+      "agent_visual_pass": 8,
+      "human_review": 0,
+      "ocr_pages": 0
+     }
+    },
+    "dev28": {
+     "retrieval_corpus": {
+      "pages": 34,
+      "anchored": 34,
+      "automated_review": 34,
+      "agent_visual": 21,
+      "agent_visual_pass": 21,
+      "human_review": 0,
+      "ocr_pages": 0
+     },
+     "generator_input": {
+      "pages": 34,
+      "anchored": 34,
+      "automated_review": 34,
+      "agent_visual": 21,
+      "agent_visual_pass": 21,
+      "human_review": 0,
+      "ocr_pages": 0
+     },
+     "gold_evidence": {
+      "pages": 19,
+      "anchored": 19,
+      "automated_review": 19,
+      "agent_visual": 19,
+      "agent_visual_pass": 19,
+      "human_review": 0,
+      "ocr_pages": 0
+     }
+    }
+   },
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj01-closure-v2/source-pages/page-ledger-v2.json"
+  }
+ }
+}

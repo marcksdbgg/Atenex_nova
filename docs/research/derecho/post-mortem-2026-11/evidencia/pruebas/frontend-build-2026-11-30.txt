@@ -1,0 +1,12 @@
+npm notice run frontend@0.0.0 build
+npm notice run tsc -b && vite build
+vite v8.2.0 building client environment for production...
+[2Ktransforming...✓ 37 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.47 kB │ gzip:   0.30 kB
+dist/assets/index-D7R56SGH.css   64.51 kB │ gzip:  10.99 kB
+dist/assets/index-CVxG3j9F.js   384.05 kB │ gzip: 107.72 kB
+
+✓ built in 273ms
+exit 0

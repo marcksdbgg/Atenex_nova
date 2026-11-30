@@ -1,0 +1,326 @@
+{
+ "slug": "35-operacion-y-reproducibilidad",
+ "status": "Verified",
+ "generated": "2026-11-14",
+ "freezes": {
+  "aj04-closure-v1/freeze.json": "be6a75fdcdea874dcd2cb713401c8cdad15777260517465af28174ed9776997a",
+  "aj11-closure-v1/freeze.json": "68597593112f20e636a9d61d1caba28e86494d972e39cbaeb8edefa714d27e89",
+  "aj03-closure-v1/freeze.json": "2c6da357a9aa9b48ce5c94de6670f41adb14262ee62a0f3157ea567e23ccc7bd"
+ },
+ "tables": {
+  "crash_resume": [
+   {
+    "step": "A-publish-previous-generation",
+    "returncode": 0,
+    "wall_seconds": 15.598,
+    "reader_generation": "previous",
+    "target_sql_state": "-",
+    "target_points": null,
+    "target_journalled_vectors": null,
+    "n_passages": 976,
+    "method": "publicación conjunta SQLite+Qdrant con fallos inyectados",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/02-crash-resume.json"
+   },
+   {
+    "step": "B-sigkill-mid-projection",
+    "returncode": -9,
+    "wall_seconds": 8.628,
+    "reader_generation": "previous",
+    "target_sql_state": "staging",
+    "target_points": 240,
+    "target_journalled_vectors": 240,
+    "n_passages": 976,
+    "method": "publicación conjunta SQLite+Qdrant con fallos inyectados",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/02-crash-resume.json"
+   },
+   {
+    "step": "C-exit-after-upsert-before-journal",
+    "returncode": 86,
+    "wall_seconds": 6.613,
+    "reader_generation": "previous",
+    "target_sql_state": "staging",
+    "target_points": 648,
+    "target_journalled_vectors": 640,
+    "n_passages": 976,
+    "method": "publicación conjunta SQLite+Qdrant con fallos inyectados",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/02-crash-resume.json"
+   },
+   {
+    "step": "D-failure-after-verification-before-activation",
+    "returncode": 1,
+    "wall_seconds": 6.526,
+    "reader_generation": "previous",
+    "target_sql_state": "verified",
+    "target_points": 976,
+    "target_journalled_vectors": 976,
+    "n_passages": 976,
+    "method": "publicación conjunta SQLite+Qdrant con fallos inyectados",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/02-crash-resume.json"
+   },
+   {
+    "step": "E-resume-to-completion",
+    "returncode": 0,
+    "wall_seconds": 0.537,
+    "reader_generation": "target",
+    "target_sql_state": "active",
+    "target_points": 976,
+    "target_journalled_vectors": 976,
+    "n_passages": 976,
+    "method": "publicación conjunta SQLite+Qdrant con fallos inyectados",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/02-crash-resume.json"
+   },
+   {
+    "step": "F-idempotent-rerun",
+    "returncode": 0,
+    "wall_seconds": 0.579,
+    "reader_generation": "target",
+    "target_sql_state": "active",
+    "target_points": 976,
+    "target_journalled_vectors": 976,
+    "n_passages": 976,
+    "method": "publicación conjunta SQLite+Qdrant con fallos inyectados",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/02-crash-resume.json"
+   },
+   {
+    "step": "reference-uninterrupted",
+    "returncode": 0,
+    "wall_seconds": 16.191,
+    "reader_generation": "target",
+    "target_sql_state": "active",
+    "target_points": 976,
+    "target_journalled_vectors": 976,
+    "n_passages": 976,
+    "method": "publicación conjunta SQLite+Qdrant con fallos inyectados",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/01-reference-uninterrupted.json"
+   }
+  ],
+  "crash_identity": {
+   "item": "bytes de vectores almacenados, interrumpida vs ininterrumpida",
+   "n": 976,
+   "estimate": "idénticos",
+   "sha256": "84a06f87bfd6b3d2aa3c0441fd012f1ef541b2351cb38d6676cc3fb60d796398",
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/03-identity-comparison.json"
+  },
+  "api_probe": [
+   {
+    "item": "comprobaciones HTTP",
+    "n": 24,
+    "estimate": "24/24",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/04-api-probe.json"
+   },
+   {
+    "item": "pasajes iguales API/almacén/SQL",
+    "n": 20,
+    "estimate": "20/20",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/04-api-probe.json"
+   },
+   {
+    "item": "localizadores de citas qwen3:8b resueltos",
+    "n": 10,
+    "estimate": "10/10",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/04-api-probe.json"
+   },
+   {
+    "item": "cita en capa de texto PDF de su página (informativo)",
+    "n": 10,
+    "estimate": "9/10",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/04-api-probe.json"
+   },
+   {
+    "item": "rutas sin configurar devuelven 503",
+    "n": 3,
+    "estimate": "3/3",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/evidence/04-api-probe.json"
+   }
+  ],
+  "clean_rebuild": [
+   {
+    "item": "passages.json byte-idéntico",
+    "n": 1,
+    "estimate": true,
+    "sha256": "544287985d64cf931e3d16c3629f5949200a0e242b26c31f5d5f7628424e4a45"
+   },
+   {
+    "item": "hash de extracción por documento",
+    "n": 95,
+    "estimate": 95
+   },
+   {
+    "item": "registros de pasaje iguales",
+    "n": 19575,
+    "estimate": 19575
+   },
+   {
+    "item": "build.json igual salvo wall_seconds",
+    "n": 1,
+    "estimate": true,
+    "wall_seconds_frozen": 15.5996,
+    "wall_seconds_repro": 28.7059
+   }
+  ],
+  "rollback": [
+   {
+    "item": "pasos consistentes lector/SQL/Qdrant",
+    "n": 5,
+    "estimate": 5
+   },
+   {
+    "item": "observaciones del lector",
+    "n": 1857,
+    "partial_states": 0,
+    "errors": 0,
+    "sequence": [
+     [
+      "G1",
+      1401
+     ],
+     [
+      "G2",
+      134
+     ],
+     [
+      "G1",
+      322
+     ]
+    ]
+   }
+  ],
+  "new_source_regression": [
+   {
+    "item": "preservación de pasajes antiguos",
+    "n": 19575,
+    "estimate": 19575,
+    "pass": true
+   },
+   {
+    "item": "solo adiciones",
+    "n": 19588,
+    "added": 13,
+    "removed": 0,
+    "pass": true
+   },
+   {
+    "item": "BM25 recall@10 antes/después",
+    "n": 59,
+    "before": 0.776129943502825,
+    "after": 0.776129943502825
+   },
+   {
+    "item": "BM25 recall@100 antes/después",
+    "n": 59,
+    "before": 0.8980831315577079,
+    "after": 0.8980831315577079
+   },
+   {
+    "item": "top-10 orden antiguo estable",
+    "n": 72,
+    "estimate": 66,
+    "pass": false
+   },
+   {
+    "item": "top-10 idéntico",
+    "n": 72,
+    "estimate": 64
+   },
+   {
+    "item": "preguntas con doc nuevo en top-10",
+    "n": 72,
+    "estimate": 2
+   },
+   {
+    "item": "cambio relativo máximo de puntuación BM25",
+    "estimate": 0.05758690451955833
+   },
+   {
+    "item": "artefactos invalidados por hash",
+    "estimate": 11,
+    "pass": true
+   }
+  ],
+  "generation_latency": [
+   {
+    "item": "generación R qwen3:8b",
+    "n": 756,
+    "p50_s": 14.14,
+    "p95_s": 21.87,
+    "unmeasured": 2,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-closure-v1/traces/summary.md"
+   },
+   {
+    "item": "generación A qwen3:8b",
+    "n": 540,
+    "p50_s": 16.31,
+    "p95_s": 27.04,
+    "unmeasured": 0,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-closure-v1/traces/summary.md"
+   },
+   {
+    "item": "reranker BGE-FT por consulta (rango 3 semillas)",
+    "n": "204x3",
+    "p50_s": [
+     1.76,
+     2.61
+    ],
+    "p95_s": [
+     2.07,
+     4.59
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-closure-v1/traces/summary.md"
+   },
+   {
+    "item": "reranker LAYA FT/ZS por consulta (rango 4 corridas)",
+    "n": "204x4",
+    "p50_s": [
+     1.04,
+     1.31
+    ],
+    "p95_s": [
+     1.17,
+     1.71
+    ],
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-closure-v1/traces/summary.md"
+   },
+   {
+    "item": "latencia en línea de extremo a extremo",
+    "estimate": "no medido",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-closure-v1/traces/summary.md"
+   }
+  ],
+  "api_cost_usd": [
+   {
+    "item": "generación local qwen3:8b",
+    "estimate": 0,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-closure-v1/traces/summary.md"
+   },
+   {
+    "item": "AJ-10 v4 reformulaciones",
+    "estimate": 0.186
+   },
+   {
+    "item": "AJ-10 v4 generación (1827605 in / 37141 out tokens)",
+    "estimate": 4.027
+   },
+   {
+    "item": "AJ-10 v4 revisor a",
+    "estimate": 1.064
+   },
+   {
+    "item": "AJ-10 v4 revisor b",
+    "estimate": 0.147
+   },
+   {
+    "item": "AJ-10 v4 total",
+    "estimate": 5.42,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v4/report.md"
+   }
+  ]
+ },
+ "sources": {
+  "latency": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj03-closure-v1/traces/summary.md",
+  "rebuild": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj11-closure-v1/evidence/check1-repro-comparison.json",
+  "rollback": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj11-closure-v1/evidence/check2-assessment.json",
+  "regression": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj11-closure-v1/evidence/check3-regression.json",
+  "decision_aj11": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj11-closure-v1/gate-decision-AJ-11.json",
+  "status_aj04": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj04-closure-v1/status.json"
+ }
+}

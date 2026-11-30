@@ -1,0 +1,1592 @@
+{
+ "slug": "13-destilacion-etapa-D-y-jev",
+ "status": "Verified",
+ "dates": "2026-11-11 a 2026-11-12",
+ "data_role": "tuning_validation (30 elegibles de 36; 36 casos x 3 repeticiones a nivel de respuesta) y teacher_validation (29 de 36); desarrollo, sin prueba reservada",
+ "ci_method": "bootstrap pareado por pregunta/caso, 10 000 remuestreos, percentil 95 %; estudiantes = media de 3 semillas en ranking; sin corrección por multiplicidad",
+ "sources": {
+  "d_evaluation": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/evaluation-v1/evaluation.json",
+   "sha256": "fd83683ddcf97520ff2302ec823c8608c9f252d4a113dc1a8dfebcb7f3eb3785"
+  },
+  "jev_evaluation": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/evaluation.json",
+   "sha256": "e9d83310f0a6fbea644026707672f1c6108c5ca6c7b1e74cbeebe9d16758bbd6"
+  },
+  "jev_posthoc": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/posthoc-sensitivity.json",
+   "sha256": "1aa812ef2aaaf7d61d4bf8f6b066bbbe95fa9576fa9b4907321ac2bd780cc842"
+  },
+  "jev_status": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/status.json",
+   "sha256": "9734ca9f086f5a8fa91357748cd09d74e731baecf62dad4c2b99808f2a6b5710"
+  },
+  "jev_freeze": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/freeze.json",
+   "sha256": "537fce5c5170d9038a459d97cf5542591d10dea9fdac9ebbe1f29d3450e12a01"
+  },
+  "d_gate_pilot": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/gate-decision-d-pilot.json",
+   "sha256": "ccddd5ba88f7744586e09ab0ad5a7e630cc6ca5af76fa3841bcc3851d30674fb"
+  },
+  "d_gate_addendum1": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/gate-decision-d-pilot-addendum-1.json",
+   "sha256": "636a35512fc2c88493c4faa3780f2edc4d94df018b4ab503e711aa699537260e"
+  },
+  "d_gate_answer": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/gate-decision-d-answer-level.json",
+   "sha256": "68bc90e2cbf7a0a54bf091ca8f378c5372d5586281931d008110686727f2df80"
+  },
+  "d_audit": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/independent-audit-v1.json",
+   "sha256": "361da863f70da3cbc3a202025d2c81302bef4b07faf58787e373245f473102fe"
+  },
+  "d_latency": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/latency-addendum-v1.json",
+   "sha256": "edeee872f7ef435caa4240f83ea1ae5f9d62f410a5f4ca035b020ffaee09063d"
+  },
+  "d_answer_analysis": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-analysis-v1/analysis.json",
+   "sha256": "c375e49788ea65cb4be40c3c5682214644d2c1c7fd258854e8ec395212a49be5"
+  },
+  "d_answer_analysis_freeze": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-analysis-v1/freeze.json",
+   "sha256": "b6da04063e57402e5f4ea2b20f711487aa849cf4a999a88f3d8e9e23bac1515c"
+  },
+  "d_answer_sensitivity": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-sensitivity-v1/sensitivity.json",
+   "sha256": "53259828605964a0a3fcc5ed44ebe6f97397b9120131f9d01bb040f855e6a899"
+  },
+  "d_run_manifest": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-v1/run-manifest.json",
+   "sha256": "c17cc4730b0baaff11af2bf31308e9b70b24cf7b003edd3c607f9ba3250a1548"
+  },
+  "d_prereg_v1": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/preregistration-v1.md",
+   "sha256": "822bbbe0d2ba4f0267e23a8383646b2bb0ee0fe9398d93cdfe5611bed21ae4f6"
+  },
+  "d_prereg_a1": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/preregistration-amendment-1.md",
+   "sha256": "3c088e6ba49ecbf44ea844342e52a6632c29e51102d47b18f45e8705734cb5e6"
+  },
+  "d_prereg_a2": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/preregistration-amendment-2.md",
+   "sha256": "a461e6e3fdfb99ba7c5da3355ac65e9a62c18ba0abfc2223f9553ad5ba126d59"
+  },
+  "jev_prereg": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/preregistration-v1.md",
+   "sha256": "b0188a8dc1431d3a0f15a92c4b6bd88e68fc085ea9492f6ea98cff63d149c8a9"
+  }
+ },
+ "tables": {
+  "ranking_summary_tuning_validation": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/evaluation.json",
+   "n_questions": 30,
+   "questions_total": 36,
+   "rows": [
+    {
+     "system": "H0",
+     "recall": 0.7631,
+     "cc": 0.5667,
+     "ndcg": 0.9034
+    },
+    {
+     "system": "BGE-FT",
+     "recall": 0.868,
+     "cc": 0.6333,
+     "ndcg": 0.9441
+    },
+    {
+     "system": "LAYA-FT",
+     "recall": 0.4815,
+     "cc": 0.3333,
+     "ndcg": 0.3883
+    },
+    {
+     "system": "S-hard-seed418",
+     "recall": 0.7819,
+     "cc": 0.6,
+     "ndcg": 0.8996
+    },
+    {
+     "system": "S-hard-seed419",
+     "recall": 0.7901,
+     "cc": 0.5667,
+     "ndcg": 0.892
+    },
+    {
+     "system": "S-hard-seed420",
+     "recall": 0.7845,
+     "cc": 0.6,
+     "ndcg": 0.9063
+    },
+    {
+     "system": "S-reranker-seed418",
+     "recall": 0.8218,
+     "cc": 0.6,
+     "ndcg": 0.9354
+    },
+    {
+     "system": "S-reranker-seed419",
+     "recall": 0.822,
+     "cc": 0.6,
+     "ndcg": 0.9368
+    },
+    {
+     "system": "S-reranker-seed420",
+     "recall": 0.8245,
+     "cc": 0.6,
+     "ndcg": 0.9513
+    },
+    {
+     "system": "S-Laya-seed418",
+     "recall": 0.7642,
+     "cc": 0.5667,
+     "ndcg": 0.836
+    },
+    {
+     "system": "S-Laya-seed419",
+     "recall": 0.7739,
+     "cc": 0.5667,
+     "ndcg": 0.7946
+    },
+    {
+     "system": "S-Laya-seed420",
+     "recall": 0.7827,
+     "cc": 0.6,
+     "ndcg": 0.8301
+    },
+    {
+     "system": "JEV",
+     "recall": 0.8685,
+     "cc": 0.6333,
+     "ndcg": 0.9589
+    },
+    {
+     "system": "BGE-ZS",
+     "recall": 0.8315,
+     "cc": 0.6333,
+     "ndcg": 0.9501
+    },
+    {
+     "system": "S-Jev-seed418",
+     "recall": 0.8499,
+     "cc": 0.6333,
+     "ndcg": 0.9394
+    },
+    {
+     "system": "S-Jev-seed419",
+     "recall": 0.8444,
+     "cc": 0.6333,
+     "ndcg": 0.9265
+    },
+    {
+     "system": "S-Jev-seed420",
+     "recall": 0.8412,
+     "cc": 0.6333,
+     "ndcg": 0.9297
+    },
+    {
+     "system": "S-hard (mean of seeds)",
+     "recall": 0.7855,
+     "cc": 0.5889,
+     "ndcg": 0.8993
+    },
+    {
+     "system": "S-reranker (mean of seeds)",
+     "recall": 0.8228,
+     "cc": 0.6,
+     "ndcg": 0.9411
+    },
+    {
+     "system": "S-Laya (mean of seeds)",
+     "recall": 0.7736,
+     "cc": 0.5778,
+     "ndcg": 0.8202
+    },
+    {
+     "system": "S-Jev (mean of seeds)",
+     "recall": 0.8452,
+     "cc": 0.6333,
+     "ndcg": 0.9319
+    }
+   ]
+  },
+  "ranking_contrasts_tuning_validation": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/evaluation.json",
+   "unit": "diferencia (0-1)",
+   "rows": [
+    {
+     "contrast": "BGE-FT - S-hard",
+     "estimate": 0.0825,
+     "ci95": [
+      0.0233,
+      0.1516
+     ]
+    },
+    {
+     "contrast": "LAYA-FT - S-hard",
+     "estimate": -0.304,
+     "ci95": [
+      -0.4351,
+      -0.1842
+     ]
+    },
+    {
+     "contrast": "S-reranker - S-hard (recall)",
+     "estimate": 0.0373,
+     "ci95": [
+      0.0031,
+      0.0841
+     ]
+    },
+    {
+     "contrast": "S-reranker - S-hard (cc)",
+     "estimate": 0.0111,
+     "ci95": [
+      -0.0667,
+      0.1
+     ]
+    },
+    {
+     "contrast": "S-Laya - S-hard (recall)",
+     "estimate": -0.0119,
+     "ci95": [
+      -0.0418,
+      0.021
+     ]
+    },
+    {
+     "contrast": "S-Laya - S-hard (cc)",
+     "estimate": -0.0111,
+     "ci95": [
+      -0.0667,
+      0.0333
+     ]
+    },
+    {
+     "contrast": "JEV - H0 (recall)",
+     "estimate": 0.1054,
+     "ci95": [
+      0.0333,
+      0.1919
+     ]
+    },
+    {
+     "contrast": "JEV - H0 (cc)",
+     "estimate": 0.0667,
+     "ci95": [
+      0.0,
+      0.1667
+     ]
+    },
+    {
+     "contrast": "JEV - H0 (ndcg)",
+     "estimate": 0.0555,
+     "ci95": [
+      -0.0085,
+      0.1412
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-FT (recall)",
+     "estimate": 0.0005,
+     "ci95": [
+      -0.0254,
+      0.0261
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-FT (cc)",
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-FT (ndcg)",
+     "estimate": 0.0148,
+     "ci95": [
+      -0.0165,
+      0.0518
+     ]
+    },
+    {
+     "contrast": "JEV - LAYA-FT (recall)",
+     "estimate": 0.387,
+     "ci95": [
+      0.2502,
+      0.5275
+     ]
+    },
+    {
+     "contrast": "JEV - LAYA-FT (cc)",
+     "estimate": 0.3,
+     "ci95": [
+      0.1333,
+      0.4667
+     ]
+    },
+    {
+     "contrast": "JEV - LAYA-FT (ndcg)",
+     "estimate": 0.5706,
+     "ci95": [
+      0.4567,
+      0.6835
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-ZS (recall)",
+     "estimate": 0.0369,
+     "ci95": [
+      -0.0,
+      0.0803
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-ZS (cc)",
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-ZS (ndcg)",
+     "estimate": 0.0088,
+     "ci95": [
+      -0.0255,
+      0.0498
+     ]
+    },
+    {
+     "contrast": "JEV - S-hard (recall)",
+     "estimate": 0.083,
+     "ci95": [
+      0.0181,
+      0.157
+     ]
+    },
+    {
+     "contrast": "JEV - S-hard (cc)",
+     "estimate": 0.0444,
+     "ci95": [
+      -0.0444,
+      0.1667
+     ]
+    },
+    {
+     "contrast": "JEV - S-hard (ndcg)",
+     "estimate": 0.0596,
+     "ci95": [
+      0.0093,
+      0.1198
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-hard (recall)",
+     "estimate": 0.0596,
+     "ci95": [
+      0.0125,
+      0.1161
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-hard (cc)",
+     "estimate": 0.0444,
+     "ci95": [
+      -0.0222,
+      0.1333
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-hard (ndcg)",
+     "estimate": 0.0326,
+     "ci95": [
+      -0.004,
+      0.0745
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-reranker (recall)",
+     "estimate": 0.0224,
+     "ci95": [
+      0.0016,
+      0.0472
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-Laya (recall)",
+     "estimate": 0.0716,
+     "ci95": [
+      0.0267,
+      0.1273
+     ]
+    },
+    {
+     "contrast": "S-Jev - JEV (recall)",
+     "estimate": -0.0233,
+     "ci95": [
+      -0.0681,
+      0.0103
+     ]
+    },
+    {
+     "contrast": "S-Jev - BGE-FT (recall)",
+     "estimate": -0.0228,
+     "ci95": [
+      -0.0534,
+      0.0
+     ]
+    }
+   ]
+  },
+  "complementarity_vs_S_hard_tuning_validation": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/evaluation.json",
+   "BGE-FT": 0.2,
+   "LAYA-FT": 0.1,
+   "JEV": 0.2667
+  },
+  "ranking_summary_teacher_validation": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/evaluation.json",
+   "n_questions": 29,
+   "questions_total": 36,
+   "rows": [
+    {
+     "system": "H0",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9301
+    },
+    {
+     "system": "BGE-FT",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9809
+    },
+    {
+     "system": "LAYA-FT",
+     "recall": 0.4828,
+     "cc": 0.4138,
+     "ndcg": 0.2712
+    },
+    {
+     "system": "S-hard-seed418",
+     "recall": 0.9569,
+     "cc": 0.8621,
+     "ndcg": 0.9492
+    },
+    {
+     "system": "S-hard-seed419",
+     "recall": 0.9684,
+     "cc": 0.8966,
+     "ndcg": 0.949
+    },
+    {
+     "system": "S-hard-seed420",
+     "recall": 0.9569,
+     "cc": 0.8621,
+     "ndcg": 0.9334
+    },
+    {
+     "system": "S-reranker-seed418",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9386
+    },
+    {
+     "system": "S-reranker-seed419",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9361
+    },
+    {
+     "system": "S-reranker-seed420",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.939
+    },
+    {
+     "system": "S-Laya-seed418",
+     "recall": 0.9282,
+     "cc": 0.8276,
+     "ndcg": 0.8395
+    },
+    {
+     "system": "S-Laya-seed419",
+     "recall": 0.9511,
+     "cc": 0.8621,
+     "ndcg": 0.8779
+    },
+    {
+     "system": "S-Laya-seed420",
+     "recall": 0.9684,
+     "cc": 0.8966,
+     "ndcg": 0.8779
+    },
+    {
+     "system": "JEV",
+     "recall": 1.0,
+     "cc": 1.0,
+     "ndcg": 0.9826
+    },
+    {
+     "system": "BGE-ZS",
+     "recall": 0.977,
+     "cc": 0.931,
+     "ndcg": 0.9933
+    },
+    {
+     "system": "S-Jev-seed418",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9524
+    },
+    {
+     "system": "S-Jev-seed419",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9476
+    },
+    {
+     "system": "S-Jev-seed420",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9445
+    },
+    {
+     "system": "S-hard (mean of seeds)",
+     "recall": 0.9607,
+     "cc": 0.8736,
+     "ndcg": 0.9439
+    },
+    {
+     "system": "S-reranker (mean of seeds)",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9379
+    },
+    {
+     "system": "S-Laya (mean of seeds)",
+     "recall": 0.9492,
+     "cc": 0.8621,
+     "ndcg": 0.8651
+    },
+    {
+     "system": "S-Jev (mean of seeds)",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9481
+    }
+   ]
+  },
+  "ranking_contrasts_teacher_validation": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/evaluation.json",
+   "unit": "diferencia (0-1)",
+   "rows": [
+    {
+     "contrast": "BGE-FT - S-hard",
+     "estimate": 0.0278,
+     "ci95": [
+      0.0,
+      0.0623
+     ]
+    },
+    {
+     "contrast": "LAYA-FT - S-hard",
+     "estimate": -0.478,
+     "ci95": [
+      -0.6427,
+      -0.3103
+     ]
+    },
+    {
+     "contrast": "S-reranker - S-hard (recall)",
+     "estimate": 0.0278,
+     "ci95": [
+      0.0,
+      0.0613
+     ]
+    },
+    {
+     "contrast": "S-reranker - S-hard (cc)",
+     "estimate": 0.092,
+     "ci95": [
+      0.0,
+      0.2069
+     ]
+    },
+    {
+     "contrast": "S-Laya - S-hard (recall)",
+     "estimate": -0.0115,
+     "ci95": [
+      -0.0421,
+      0.0077
+     ]
+    },
+    {
+     "contrast": "S-Laya - S-hard (cc)",
+     "estimate": -0.0115,
+     "ci95": [
+      -0.069,
+      0.0345
+     ]
+    },
+    {
+     "contrast": "JEV - H0 (recall)",
+     "estimate": 0.0115,
+     "ci95": [
+      0.0,
+      0.0345
+     ]
+    },
+    {
+     "contrast": "JEV - H0 (cc)",
+     "estimate": 0.0345,
+     "ci95": [
+      0.0,
+      0.1034
+     ]
+    },
+    {
+     "contrast": "JEV - H0 (ndcg)",
+     "estimate": 0.0526,
+     "ci95": [
+      0.0028,
+      0.1151
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-FT (recall)",
+     "estimate": 0.0115,
+     "ci95": [
+      0.0,
+      0.0345
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-FT (cc)",
+     "estimate": 0.0345,
+     "ci95": [
+      0.0,
+      0.1034
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-FT (ndcg)",
+     "estimate": 0.0017,
+     "ci95": [
+      -0.0196,
+      0.0335
+     ]
+    },
+    {
+     "contrast": "JEV - LAYA-FT (recall)",
+     "estimate": 0.5172,
+     "ci95": [
+      0.3563,
+      0.6782
+     ]
+    },
+    {
+     "contrast": "JEV - LAYA-FT (cc)",
+     "estimate": 0.5862,
+     "ci95": [
+      0.4138,
+      0.7586
+     ]
+    },
+    {
+     "contrast": "JEV - LAYA-FT (ndcg)",
+     "estimate": 0.7114,
+     "ci95": [
+      0.5986,
+      0.8152
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-ZS (recall)",
+     "estimate": 0.023,
+     "ci95": [
+      0.0,
+      0.0575
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-ZS (cc)",
+     "estimate": 0.069,
+     "ci95": [
+      0.0,
+      0.1724
+     ]
+    },
+    {
+     "contrast": "JEV - BGE-ZS (ndcg)",
+     "estimate": -0.0107,
+     "ci95": [
+      -0.0299,
+      0.0105
+     ]
+    },
+    {
+     "contrast": "JEV - S-hard (recall)",
+     "estimate": 0.0393,
+     "ci95": [
+      0.0077,
+      0.0785
+     ]
+    },
+    {
+     "contrast": "JEV - S-hard (cc)",
+     "estimate": 0.1264,
+     "ci95": [
+      0.023,
+      0.2529
+     ]
+    },
+    {
+     "contrast": "JEV - S-hard (ndcg)",
+     "estimate": 0.0388,
+     "ci95": [
+      0.0027,
+      0.0811
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-hard (recall)",
+     "estimate": 0.0278,
+     "ci95": [
+      0.0,
+      0.0613
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-hard (cc)",
+     "estimate": 0.092,
+     "ci95": [
+      0.0,
+      0.2069
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-hard (ndcg)",
+     "estimate": 0.0043,
+     "ci95": [
+      -0.0143,
+      0.0234
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-reranker (recall)",
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "contrast": "S-Jev - S-Laya (recall)",
+     "estimate": 0.0393,
+     "ci95": [
+      0.0038,
+      0.0824
+     ]
+    },
+    {
+     "contrast": "S-Jev - JEV (recall)",
+     "estimate": -0.0115,
+     "ci95": [
+      -0.0345,
+      0.0
+     ]
+    },
+    {
+     "contrast": "S-Jev - BGE-FT (recall)",
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "complementarity_vs_S_hard_teacher_validation": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/evaluation.json",
+   "BGE-FT": 0.069,
+   "LAYA-FT": 0.069,
+   "JEV": 0.1034
+  },
+  "audit_recomputed_contrasts_tuning": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/independent-audit-v1.json",
+   "rows": [
+    {
+     "contrast": "S-reranker - S-hard (recall@10)",
+     "estimate": 0.0373,
+     "ci95_case_bootstrap": [
+      0.003,
+      0.0852
+     ],
+     "ci_lower_range_over_5_bootstrap_seeds": [
+      0.0028,
+      0.0031
+     ],
+     "questions_positive_negative_zero": [
+      7,
+      2,
+      21
+     ]
+    },
+    {
+     "contrast": "S-reranker - S-hard (CC@10)",
+     "estimate": 0.0111,
+     "ci95_case_bootstrap": [
+      -0.0667,
+      0.1
+     ],
+     "ci_lower_range_over_5_bootstrap_seeds": [
+      -0.0667,
+      -0.0667
+     ],
+     "questions_positive_negative_zero": [
+      1,
+      1,
+      28
+     ]
+    },
+    {
+     "contrast": "S-reranker - S-hard (nDCG@10)",
+     "estimate": 0.0418,
+     "ci95_case_bootstrap": [
+      -0.0132,
+      0.0982
+     ],
+     "ci_lower_range_over_5_bootstrap_seeds": [
+      -0.0132,
+      -0.0117
+     ],
+     "questions_positive_negative_zero": [
+      12,
+      5,
+      13
+     ]
+    },
+    {
+     "contrast": "S-Laya - S-hard (recall@10)",
+     "estimate": -0.0119,
+     "ci95_case_bootstrap": [
+      -0.0417,
+      0.0219
+     ],
+     "ci_lower_range_over_5_bootstrap_seeds": [
+      -0.0422,
+      -0.0412
+     ],
+     "questions_positive_negative_zero": [
+      2,
+      6,
+      22
+     ]
+    },
+    {
+     "contrast": "BGE-FT - S-hard (recall@10)",
+     "estimate": 0.0825,
+     "ci95_case_bootstrap": [
+      0.0222,
+      0.1536
+     ],
+     "ci_lower_range_over_5_bootstrap_seeds": [
+      0.0222,
+      0.0233
+     ],
+     "questions_positive_negative_zero": [
+      7,
+      1,
+      22
+     ]
+    },
+    {
+     "contrast": "S-reranker - BGE-FT (recall@10)",
+     "estimate": -0.0452,
+     "ci95_case_bootstrap": [
+      -0.087,
+      -0.0104
+     ],
+     "ci_lower_range_over_5_bootstrap_seeds": [
+      -0.087,
+      -0.0863
+     ],
+     "questions_positive_negative_zero": [
+      1,
+      6,
+      23
+     ]
+    },
+    {
+     "contrast": "S-reranker - H0 (recall@10)",
+     "estimate": 0.0597,
+     "ci95_case_bootstrap": [
+      0.0058,
+      0.1395
+     ],
+     "ci_lower_range_over_5_bootstrap_seeds": [
+      0.0054,
+      0.0062
+     ],
+     "questions_positive_negative_zero": [
+      8,
+      1,
+      21
+     ]
+    }
+   ]
+  },
+  "audit_s_reranker_robustness": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/independent-audit-v1.json",
+   "BCa_ci95": [
+    0.0091,
+    0.1054
+   ],
+   "sign_flip_permutation_p_two_sided": 0.066,
+   "bootstrap_fraction_of_means_le_0": 0.014,
+   "bootstrap_fraction_of_means_below_0.02": 0.215,
+   "ci_lower_bound_at_97.5pct_bonferroni_2": 0.0,
+   "leave_one_question_out_lower_bound_le_0": "4 of 9 non-tied questions"
+  },
+  "training_sets": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/independent-audit-v1.json",
+   "S-hard": {
+    "examples": 220,
+    "cases": 111,
+    "roles": {
+     "train": 111
+    }
+   },
+   "S-reranker": {
+    "examples": 893,
+    "hard": 220,
+    "soft_only": 673,
+    "cases": 111,
+    "roles": {
+     "train": 111
+    }
+   },
+   "S-Laya": {
+    "examples": 893,
+    "hard": 220,
+    "soft_only": 673,
+    "cases": 111,
+    "roles": {
+     "train": 111
+    }
+   },
+   "soft_sets_identical": true,
+   "optimizer_updates": {
+    "S-hard": 112,
+    "S-reranker": 448,
+    "S-Laya": 448
+   }
+  },
+  "relevance_calibration_failed": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/independent-audit-v1.json",
+   "reviewer_a_sonnet": {
+    "agreement": 0.8455,
+    "kappa": 0.691,
+    "labelled": 210,
+    "failed": 10,
+    "reference_relevant_labelled_0": 22,
+    "false_positives": 2,
+    "labelled_only": {
+     "agreement": 0.8857,
+     "kappa": 0.7611
+    }
+   },
+   "reviewer_b_haiku": {
+    "agreement": 0.8773,
+    "kappa": 0.7352,
+    "returned": 214,
+    "null_label": 1,
+    "failed": 6,
+    "false_positives": 8,
+    "false_negatives": 12,
+    "labelled_only": {
+     "agreement": 0.9061,
+     "kappa": 0.7903
+    }
+   }
+  },
+  "latency_seconds_per_question_offline": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/independent-audit-v1.json",
+   "BGE-FT": 2.013,
+   "BGE-FT_compute_only": 1.844,
+   "LAYA-FT": 1.192,
+   "LAYA-FT_compute_only": 1.006,
+   "S-reranker_mean_3_seeds": 0.181,
+   "speedup_vs_BGE-FT": 11.1,
+   "model_load_seconds_excluded": {
+    "BGE-FT": 7.07,
+    "LAYA-FT": 8.81,
+    "student": "not measured"
+   },
+   "scope": "36 teacher_validation questions x 100 candidates, same RTX 4060"
+  },
+  "teacher_gate": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/gate-decision-d-pilot.json",
+   "BGE-FT": {
+    "recall_vs_S_hard": {
+     "estimate": 0.0278,
+     "ci95": [
+      0.0,
+      0.0623
+     ]
+    },
+    "complementarity": 0.069,
+    "decision": "pass (quality rule a)"
+   },
+   "LAYA-FT": {
+    "recall_vs_S_hard": {
+     "estimate": -0.478,
+     "ci95": [
+      -0.6427,
+      -0.3103
+     ]
+    },
+    "complementarity": 0.069,
+    "decision": "fail -> S-Laya not scaled; branch closed with this evidence"
+   }
+  },
+  "jev_posthoc_sensitivity": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/evaluation-v1/posthoc-sensitivity.json",
+   "label": "post hoc, not pre-registered, descriptive only",
+   "S-Jev - S-hard tuning recall@10": {
+    "questions_up": 7,
+    "questions_down": 1,
+    "questions_equal": 22,
+    "leave_one_out_min_lower_bound": 0.0053,
+    "leave_one_out_cases_with_lower_bound_le_0": 0,
+    "per_seed_estimates": {
+     "418": 0.068,
+     "419": 0.0543,
+     "420": 0.0567
+    }
+   },
+   "JEV tie-break sensitivity": {
+    "tuning_validation": {
+     "eligible": 30,
+     "eligible_questions_with_tie_across_rank_10": 6,
+     "registered": {
+      "recall@10": 0.8685,
+      "CC@10": 0.6333
+     },
+     "reverse": {
+      "recall@10": 0.8685,
+      "CC@10": 0.6333
+     }
+    },
+    "teacher_validation": {
+     "eligible": 29,
+     "eligible_questions_with_tie_across_rank_10": 7,
+     "registered": {
+      "recall@10": 1.0,
+      "CC@10": 1.0
+     },
+     "reverse": {
+      "recall@10": 1.0,
+      "CC@10": 1.0
+     }
+    }
+   }
+  },
+  "jev_service_and_spend": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/status.json",
+   "service": {
+    "endpoint": "https://api.typesafe.ai/v1/systemone",
+    "model_pinned": "jev-1.14.0",
+    "models_that_answered": {
+     "jev-1.14.0": 8814
+    },
+    "price_usd_per_million_input_tokens": 0.041999999999999996
+   },
+   "spend": {
+    "cap_usd": 4.5,
+    "source": "sum of usage.input_tokens of stored responses x pinned price",
+    "responses": 8814,
+    "input_tokens": 6272009,
+    "output_tokens": 220549,
+    "cost_usd": 0.263424,
+    "usage_estimated": 0,
+    "not_counted": "failed calls, if the vendor bills them (undocumented); console balance is the authority"
+   },
+   "ran": {
+    "smoke": {
+     "requests": 3,
+     "cost_usd": 8.8e-05,
+     "checks": {
+      "schema_matches_contract": true,
+      "model_answered_is_pin": true,
+      "usage_reported": true,
+      "noul_relevant_pair": 0.95,
+      "noul_not_relevant_pair": 0.51,
+      "labelled_relevant_scores_higher": true,
+      "repeat_abs_difference": 0.01,
+      "conservative_estimate_never_exceeded": true
+     }
+    },
+    "soft": {
+     "requests": 893,
+     "already_in_store": 893,
+     "actual_input_tokens_in_store": 630403,
+     "actual_cost_usd_in_store": 0.026477,
+     "conservative_cost_usd": 0.035003,
+     "responses_over_conservative_estimate": 0,
+     "wall_seconds": 61.650207
+    },
+    "jev-arm": {
+     "requests": 7200,
+     "already_in_store": 7200,
+     "actual_input_tokens_in_store": 5057053,
+     "actual_cost_usd_in_store": 0.212396,
+     "conservative_cost_usd": 0.28184,
+     "responses_over_conservative_estimate": 3,
+     "wall_seconds": 462.169762
+    },
+    "a-jev": {
+     "requests": 720,
+     "already_in_store": 720,
+     "actual_input_tokens_in_store": 583860,
+     "actual_cost_usd_in_store": 0.024522,
+     "conservative_cost_usd": 0.036258,
+     "responses_over_conservative_estimate": 0,
+     "wall_seconds": 42.019345
+    },
+    "S-Jev students": {
+     "S-Jev-seed418": {
+      "sizes": {
+       "hard": 220,
+       "soft_only": 673
+      },
+      "optimizer_updates": 448,
+      "wall_seconds": 342.04759921000004,
+      "mean_loss_last_epoch": 0.2789194808620021,
+      "checkpoint_freeze": "eb49db71ee9e24134ee0b023b22ddd7bae06cf3378bef5fd515010fb0350d2bf"
+     },
+     "S-Jev-seed419": {
+      "sizes": {
+       "hard": 220,
+       "soft_only": 673
+      },
+      "optimizer_updates": 448,
+      "wall_seconds": 223.1473549580005,
+      "mean_loss_last_epoch": 0.28150227781038933,
+      "checkpoint_freeze": "3b5f710671a25462859c19788b254b2c4c2a67c27e254dbe243c1f8a8366aa05"
+     },
+     "S-Jev-seed420": {
+      "sizes": {
+       "hard": 220,
+       "soft_only": 673
+      },
+      "optimizer_updates": 448,
+      "wall_seconds": 225.94183602799967,
+      "mean_loss_last_epoch": 0.280213158707002,
+      "checkpoint_freeze": "dd30db8079a297f29ddf71a0fb6fb3e9013e3d6cc46e18b32970c6f6b639cd59"
+     }
+    }
+   }
+  },
+  "answer_level_rates": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-analysis-v1/analysis.json",
+   "rows": [
+    {
+     "arm": "S-hard-s419",
+     "cases": 36,
+     "outputs": 108,
+     "unknown_primary": 0,
+     "overall_supported_correct": 0.1667,
+     "conclusion_correct": 0.6759,
+     "material_error": 0.3056,
+     "all_material_claims_supported": 0.287,
+     "covered_all": 0.213
+    },
+    {
+     "arm": "S-reranker-s419",
+     "cases": 36,
+     "outputs": 108,
+     "unknown_primary": 0,
+     "overall_supported_correct": 0.1296,
+     "conclusion_correct": 0.8704,
+     "material_error": 0.1111,
+     "all_material_claims_supported": 0.2963,
+     "covered_all": 0.2222
+    },
+    {
+     "arm": "BGE-FT-s419-e8",
+     "cases": 36,
+     "outputs": 108,
+     "unknown_primary": 0,
+     "overall_supported_correct": 0.1667,
+     "conclusion_correct": 0.7593,
+     "material_error": 0.2778,
+     "all_material_claims_supported": 0.2315,
+     "covered_all": 0.287
+    },
+    {
+     "arm": "LAYA-FT-s419-e8",
+     "cases": 36,
+     "outputs": 108,
+     "unknown_primary": 1,
+     "overall_supported_correct": 0.1111,
+     "conclusion_correct": 0.6296,
+     "material_error": 0.3611,
+     "all_material_claims_supported": 0.1296,
+     "covered_all": 0.1389
+    }
+   ]
+  },
+  "answer_level_contrasts": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-analysis-v1/analysis.json",
+   "rows": [
+    {
+     "contrast": "S-reranker-s419 - S-hard-s419",
+     "metric": "overall_supported_correct",
+     "cases": 36,
+     "estimate": -0.037,
+     "ci95": [
+      -0.1389,
+      0.0556
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - S-hard-s419",
+     "metric": "conclusion_correct",
+     "cases": 36,
+     "estimate": 0.1944,
+     "ci95": [
+      0.0741,
+      0.3241
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - S-hard-s419",
+     "metric": "material_error",
+     "cases": 36,
+     "estimate": -0.1944,
+     "ci95": [
+      -0.3333,
+      -0.0648
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - S-hard-s419",
+     "metric": "all_material_claims_supported",
+     "cases": 36,
+     "estimate": 0.0093,
+     "ci95": [
+      -0.1296,
+      0.1574
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - S-hard-s419",
+     "metric": "covered_all",
+     "cases": 36,
+     "estimate": 0.0093,
+     "ci95": [
+      -0.037,
+      0.0741
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - BGE-FT-s419-e8",
+     "metric": "overall_supported_correct",
+     "cases": 36,
+     "estimate": -0.037,
+     "ci95": [
+      -0.1481,
+      0.0833
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - BGE-FT-s419-e8",
+     "metric": "conclusion_correct",
+     "cases": 36,
+     "estimate": 0.1111,
+     "ci95": [
+      0.0185,
+      0.2315
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - BGE-FT-s419-e8",
+     "metric": "material_error",
+     "cases": 36,
+     "estimate": -0.1667,
+     "ci95": [
+      -0.3056,
+      -0.037
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - BGE-FT-s419-e8",
+     "metric": "all_material_claims_supported",
+     "cases": 36,
+     "estimate": 0.0648,
+     "ci95": [
+      -0.0833,
+      0.2222
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - BGE-FT-s419-e8",
+     "metric": "covered_all",
+     "cases": 36,
+     "estimate": -0.0648,
+     "ci95": [
+      -0.1389,
+      -0.0093
+     ]
+    },
+    {
+     "contrast": "S-hard-s419 - BGE-FT-s419-e8",
+     "metric": "overall_supported_correct",
+     "cases": 36,
+     "estimate": 0.0,
+     "ci95": [
+      -0.1019,
+      0.1019
+     ]
+    },
+    {
+     "contrast": "S-hard-s419 - BGE-FT-s419-e8",
+     "metric": "conclusion_correct",
+     "cases": 36,
+     "estimate": -0.0833,
+     "ci95": [
+      -0.1759,
+      -0.0093
+     ]
+    },
+    {
+     "contrast": "S-hard-s419 - BGE-FT-s419-e8",
+     "metric": "material_error",
+     "cases": 36,
+     "estimate": 0.0278,
+     "ci95": [
+      -0.0741,
+      0.1204
+     ]
+    },
+    {
+     "contrast": "S-hard-s419 - BGE-FT-s419-e8",
+     "metric": "all_material_claims_supported",
+     "cases": 36,
+     "estimate": 0.0556,
+     "ci95": [
+      -0.0741,
+      0.1944
+     ]
+    },
+    {
+     "contrast": "S-hard-s419 - BGE-FT-s419-e8",
+     "metric": "covered_all",
+     "cases": 36,
+     "estimate": -0.0741,
+     "ci95": [
+      -0.1574,
+      -0.0093
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - LAYA-FT-s419-e8",
+     "metric": "overall_supported_correct",
+     "cases": 36,
+     "estimate": 0.0185,
+     "ci95": [
+      -0.1019,
+      0.1389
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - LAYA-FT-s419-e8",
+     "metric": "conclusion_correct",
+     "cases": 36,
+     "estimate": 0.2407,
+     "ci95": [
+      0.0926,
+      0.3981
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - LAYA-FT-s419-e8",
+     "metric": "material_error",
+     "cases": 36,
+     "estimate": -0.25,
+     "ci95": [
+      -0.4074,
+      -0.0926
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - LAYA-FT-s419-e8",
+     "metric": "all_material_claims_supported",
+     "cases": 36,
+     "estimate": 0.1667,
+     "ci95": [
+      0.0093,
+      0.3241
+     ]
+    },
+    {
+     "contrast": "S-reranker-s419 - LAYA-FT-s419-e8",
+     "metric": "covered_all",
+     "cases": 36,
+     "estimate": 0.0833,
+     "ci95": [
+      -0.0,
+      0.1852
+     ]
+    }
+   ]
+  },
+  "answer_level_process": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-analysis-v1/analysis.json",
+   "controls_pass": 20,
+   "controls": 20,
+   "observed_rows": 216,
+   "decided_rows": 114,
+   "primary_changed_against_both_reviewers": 2,
+   "reviewer_primary_agreement": 0.9873
+  },
+  "answer_level_sensitivity_primary": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-sensitivity-v1/sensitivity.json",
+   "rows": [
+    {
+     "variant": "registered",
+     "S-reranker-s419": 14,
+     "S-hard-s419": 18,
+     "estimate": -0.037,
+     "ci95": [
+      -0.1389,
+      0.0556
+     ]
+    },
+    {
+     "variant": "reviewers_only",
+     "S-reranker-s419": 14,
+     "S-hard-s419": 16,
+     "estimate": -0.0185,
+     "ci95": [
+      -0.1111,
+      0.0741
+     ]
+    },
+    {
+     "variant": "near_duplicates_all_true",
+     "S-reranker-s419": 15,
+     "S-hard-s419": 18,
+     "estimate": -0.0278,
+     "ci95": [
+      -0.1389,
+      0.0556
+     ]
+    },
+    {
+     "variant": "near_duplicates_all_false",
+     "S-reranker-s419": 12,
+     "S-hard-s419": 18,
+     "estimate": -0.0556,
+     "ci95": [
+      -0.1667,
+      0.0556
+     ]
+    }
+   ]
+  },
+  "generation_config": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/answer-level-v1/run-manifest.json",
+   "generator": "qwen3:8b",
+   "generator_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+   "options": {
+    "num_ctx": 8192,
+    "num_predict": 768,
+    "temperature": 0.2
+   },
+   "think": false,
+   "format": "json",
+   "ollama_version": "0.40.15"
+  },
+  "jev_registered_decisions": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/status.json",
+   "decisions": {
+    "teacher_gate_JEV": {
+     "split": "teacher_validation",
+     "recall@10_vs_S-hard": "+0.0393 [+0.0077, +0.0785]",
+     "complementarity": 0.10344827586206896,
+     "rule": "pass if estimate >= -2 pp or complementarity >= 20 %",
+     "decision": "pass"
+    },
+    "JEV_as_ranker_tuning_recall@10": {
+     "H0": {
+      "contrast": "+0.1054 [+0.0333, +0.1919]",
+      "wording": "JEV better than H0"
+     },
+     "BGE-FT": {
+      "contrast": "+0.0005 [-0.0254, +0.0261]",
+      "wording": "JEV inconclusive vs BGE-FT"
+     },
+     "LAYA-FT": {
+      "contrast": "+0.3870 [+0.2502, +0.5275]",
+      "wording": "JEV better than LAYA-FT"
+     },
+     "BGE-ZS": {
+      "contrast": "+0.0369 [-0.0000, +0.0803]",
+      "wording": "JEV inconclusive vs BGE-ZS"
+     },
+     "S-hard": {
+      "contrast": "+0.0830 [+0.0181, +0.1570]",
+      "wording": "JEV better than S-hard"
+     }
+    },
+    "promotion_S-Jev": {
+     "split": "tuning_validation",
+     "recall@10_vs_S-hard": "+0.0596 [+0.0125, +0.1161]",
+     "CC@10_vs_S-hard": "+0.0444 [-0.0222, +0.1333]",
+     "nDCG@10_vs_S-hard": "+0.0326 [-0.0040, +0.0745]",
+     "rule": "recall estimate >= +2 pp, CI excludes 0, CC estimate >= -2 pp",
+     "decision": "ranking-pilot promotion on evidence recall@10 only",
+     "CC_non_inferiority_demonstrated": false,
+     "would_hold_on_nDCG@10": false
+    }
+   }
+  },
+  "jev_notes": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/status.json",
+   "smoke_repeat": "0.94 vs 0.95 (no determinista en el segundo decimal)",
+   "distinct_scores_per_pool": "15-63",
+   "questions_with_tie_across_rank10": "16/72 (13/59 elegibles)",
+   "http_errors": 0
+  },
+  "student_training_config": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/code/train_student.py",
+   "student": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1@1427fd652930e4ba29e8149678df786c240d8825",
+   "epochs": 8,
+   "accumulation": 16,
+   "lr": 2e-05,
+   "schedule": "cosine",
+   "weight_decay": 0.01,
+   "soft_weight": 0.5,
+   "loss": "BCE(logit, etiqueta dura) + 0.5 * BCE(logit, probabilidad del maestro)",
+   "top_soft_per_train_question": 8,
+   "max_len": 512,
+   "seeds": [
+    418,
+    419,
+    420
+   ]
+  }
+ },
+ "discrepancies": [
+  "El preregistro v1 de la etapa D describe el término blando como KL con temperatura 1; el código (train_student.py) usa BCE con la probabilidad del maestro como objetivo, que es lo que describe el preregistro de jev-track-v1.",
+  "latency-addendum-v1.json decía que 0,18 s incluía la carga del modelo; la auditoría (check 7b) y gate-decision-d-pilot-addendum-1.json lo corrigen: la excluye. Aceleración 11,1x sin redondear (11,2 con cifras redondeadas).",
+  "gate-decision-d-pilot.json rotuló a S-reranker como \"promoted ... no CC degradation\"; el addendum 1 lo corrige: no inferioridad en CC@10 no demostrada."
+ ]
+}

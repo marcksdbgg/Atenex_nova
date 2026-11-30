@@ -1,0 +1,1626 @@
+{
+ "slug": "15-matrices-finales-R-C-A-D",
+ "status": "Verified",
+ "date": "2026-11-13",
+ "data_role": "tuning_validation (30 preguntas elegibles de 36) y teacher_validation (29 de 36); datos de desarrollo, sin prueba reservada",
+ "ci_method": "bootstrap pareado por pregunta, 10 000 remuestreos, percentil 95 %, random.Random(20261113 + índice del contraste); sin corrección por multiplicidad",
+ "sources": {
+  "evaluation_rd": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/evaluation-rd.json",
+   "sha256": "64567a52526aae34957841d960c9be3c59a2f44a2be6e327f865e3a8dc96bbd7"
+  },
+  "analysis_online": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "sha256": "29edfd9ffbd8d1155b2c0926ed97d9da71a88790f41913753ea55c54d24033a3"
+  },
+  "a_jev_coverage": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/runs/a-jev/coverage.json",
+   "sha256": "5ce76f6e599fd906767df53fb009c8b1088b911e03ffa7c584e03a037fe9d16e"
+  },
+  "equivalence_two_stage": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/equivalence-two-stage.json",
+   "sha256": "b83a083e218e943df7847d3c12093ea064ae60b3db5e8b832654a56538f8b381"
+  },
+  "gate_decision": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/gate-decision-aj09.json",
+   "sha256": "1f9ce254702001e00722a35012e7ec834b2da758087998346f7ca5b1a6bea79b"
+  },
+  "preregistration": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/preregistration.md",
+   "sha256": "08369206d1688cacaa5c450fda3a9ee4dc9b930c8cc3e893a484149081ba3baf"
+  },
+  "decision_table": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/decision-table.md",
+   "sha256": "ba6084b2e16e16563be129c5a59a4c798f1e11caa077bfe458b15d1d11a631ac"
+  },
+  "freeze": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/freeze.json",
+   "sha256": "69a2bd7b8fa2131e8898cfc61492dab585a541b888cee0a4c5533c6b32dfafff"
+  },
+  "report_addendum": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1-report-addendum.md",
+   "sha256": "d8cedfb71f22f2f2d8595d76ce428fa08eb0627640dfd0f831f6fcaf3df60587"
+  }
+ },
+ "tables": {
+  "ranking_summary_tuning_validation": {
+   "n_questions": 30,
+   "metrics": [
+    "recall@10",
+    "CC@10",
+    "nDCG@10"
+   ],
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/evaluation-rd.json",
+   "rows": [
+    {
+     "system": "H0",
+     "recall": 0.7631,
+     "cc": 0.5667,
+     "ndcg": 0.9034
+    },
+    {
+     "system": "BGE-ZS",
+     "recall": 0.8315,
+     "cc": 0.6333,
+     "ndcg": 0.9501
+    },
+    {
+     "system": "QWEN",
+     "recall": 0.8136,
+     "cc": 0.6,
+     "ndcg": 0.9378
+    },
+    {
+     "system": "JINA",
+     "recall": 0.831,
+     "cc": 0.6333,
+     "ndcg": 0.9496
+    },
+    {
+     "system": "JINA-REVERSE",
+     "recall": 0.8393,
+     "cc": 0.6333,
+     "ndcg": 0.9498
+    },
+    {
+     "system": "LAYA-ZS",
+     "recall": 0.1543,
+     "cc": 0.0667,
+     "ndcg": 0.1276
+    },
+    {
+     "system": "JEV",
+     "recall": 0.8685,
+     "cc": 0.6333,
+     "ndcg": 0.9589
+    },
+    {
+     "system": "BGE-FT-s418-e8",
+     "recall": 0.8672,
+     "cc": 0.6333,
+     "ndcg": 0.9649
+    },
+    {
+     "system": "LAYA-FT-s418-e8",
+     "recall": 0.3751,
+     "cc": 0.3,
+     "ndcg": 0.2366
+    },
+    {
+     "system": "BGE-FT-s419-e8",
+     "recall": 0.868,
+     "cc": 0.6333,
+     "ndcg": 0.9441
+    },
+    {
+     "system": "LAYA-FT-s419-e8",
+     "recall": 0.4815,
+     "cc": 0.3333,
+     "ndcg": 0.3883
+    },
+    {
+     "system": "BGE-FT-s420-e8",
+     "recall": 0.8569,
+     "cc": 0.6333,
+     "ndcg": 0.9503
+    },
+    {
+     "system": "LAYA-FT-s420-e8",
+     "recall": 0.2838,
+     "cc": 0.2,
+     "ndcg": 0.2392
+    },
+    {
+     "system": "BGE-FT-s420-e1",
+     "recall": 0.8371,
+     "cc": 0.6333,
+     "ndcg": 0.9596
+    },
+    {
+     "system": "BGE-FT-s420-e2",
+     "recall": 0.8613,
+     "cc": 0.6333,
+     "ndcg": 0.9498
+    },
+    {
+     "system": "BGE-FT-s420-e4",
+     "recall": 0.8569,
+     "cc": 0.6333,
+     "ndcg": 0.9598
+    },
+    {
+     "system": "LAYA-FT-s420-e1",
+     "recall": 0.4106,
+     "cc": 0.3,
+     "ndcg": 0.313
+    },
+    {
+     "system": "LAYA-FT-s420-e2",
+     "recall": 0.5579,
+     "cc": 0.4,
+     "ndcg": 0.4233
+    },
+    {
+     "system": "LAYA-FT-s420-e4",
+     "recall": 0.207,
+     "cc": 0.1667,
+     "ndcg": 0.1243
+    },
+    {
+     "system": "S-hard-seed418",
+     "recall": 0.7819,
+     "cc": 0.6,
+     "ndcg": 0.8996
+    },
+    {
+     "system": "S-hard-seed419",
+     "recall": 0.7901,
+     "cc": 0.5667,
+     "ndcg": 0.892
+    },
+    {
+     "system": "S-hard-seed420",
+     "recall": 0.7845,
+     "cc": 0.6,
+     "ndcg": 0.9063
+    },
+    {
+     "system": "S-reranker-seed418",
+     "recall": 0.8218,
+     "cc": 0.6,
+     "ndcg": 0.9354
+    },
+    {
+     "system": "S-reranker-seed419",
+     "recall": 0.822,
+     "cc": 0.6,
+     "ndcg": 0.9368
+    },
+    {
+     "system": "S-reranker-seed420",
+     "recall": 0.8245,
+     "cc": 0.6,
+     "ndcg": 0.9513
+    },
+    {
+     "system": "S-Laya-seed418",
+     "recall": 0.7642,
+     "cc": 0.5667,
+     "ndcg": 0.836
+    },
+    {
+     "system": "S-Laya-seed419",
+     "recall": 0.7739,
+     "cc": 0.5667,
+     "ndcg": 0.7946
+    },
+    {
+     "system": "S-Laya-seed420",
+     "recall": 0.7827,
+     "cc": 0.6,
+     "ndcg": 0.8301
+    },
+    {
+     "system": "S-Jev-seed418",
+     "recall": 0.8499,
+     "cc": 0.6333,
+     "ndcg": 0.9394
+    },
+    {
+     "system": "S-Jev-seed419",
+     "recall": 0.8444,
+     "cc": 0.6333,
+     "ndcg": 0.9265
+    },
+    {
+     "system": "S-Jev-seed420",
+     "recall": 0.8412,
+     "cc": 0.6333,
+     "ndcg": 0.9297
+    },
+    {
+     "system": "S-hard-U448-seed418",
+     "recall": 0.7761,
+     "cc": 0.5333,
+     "ndcg": 0.8146
+    },
+    {
+     "system": "S-hard-U448-seed419",
+     "recall": 0.7425,
+     "cc": 0.5333,
+     "ndcg": 0.839
+    },
+    {
+     "system": "S-hard-U448-seed420",
+     "recall": 0.7653,
+     "cc": 0.5333,
+     "ndcg": 0.8115
+    },
+    {
+     "system": "S-LLM-seed418",
+     "recall": 0.8479,
+     "cc": 0.6333,
+     "ndcg": 0.8956
+    },
+    {
+     "system": "S-LLM-seed419",
+     "recall": 0.8431,
+     "cc": 0.6333,
+     "ndcg": 0.89
+    },
+    {
+     "system": "S-LLM-seed420",
+     "recall": 0.832,
+     "cc": 0.6,
+     "ndcg": 0.8992
+    },
+    {
+     "system": "TWO-STAGE-30",
+     "recall": 0.8746,
+     "cc": 0.6333,
+     "ndcg": 0.9457
+    },
+    {
+     "system": "TWO-STAGE-20",
+     "recall": 0.8746,
+     "cc": 0.6333,
+     "ndcg": 0.9469
+    },
+    {
+     "system": "S-hard (mean of seeds)",
+     "recall": 0.7855,
+     "cc": 0.5889,
+     "ndcg": 0.8993
+    },
+    {
+     "system": "S-reranker (mean of seeds)",
+     "recall": 0.8228,
+     "cc": 0.6,
+     "ndcg": 0.9411
+    },
+    {
+     "system": "S-Laya (mean of seeds)",
+     "recall": 0.7736,
+     "cc": 0.5778,
+     "ndcg": 0.8202
+    },
+    {
+     "system": "S-Jev (mean of seeds)",
+     "recall": 0.8452,
+     "cc": 0.6333,
+     "ndcg": 0.9319
+    },
+    {
+     "system": "S-hard-U448 (mean of seeds)",
+     "recall": 0.7613,
+     "cc": 0.5333,
+     "ndcg": 0.8217
+    },
+    {
+     "system": "S-LLM (mean of seeds)",
+     "recall": 0.841,
+     "cc": 0.6222,
+     "ndcg": 0.8949
+    }
+   ]
+  },
+  "ranking_summary_teacher_validation": {
+   "n_questions": 29,
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/evaluation-rd.json",
+   "rows": [
+    {
+     "system": "H0",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9301
+    },
+    {
+     "system": "BGE-FT",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9809
+    },
+    {
+     "system": "JEV",
+     "recall": 1.0,
+     "cc": 1.0,
+     "ndcg": 0.9826
+    },
+    {
+     "system": "S-hard-seed418",
+     "recall": 0.9569,
+     "cc": 0.8621,
+     "ndcg": 0.9492
+    },
+    {
+     "system": "S-hard-seed419",
+     "recall": 0.9684,
+     "cc": 0.8966,
+     "ndcg": 0.949
+    },
+    {
+     "system": "S-hard-seed420",
+     "recall": 0.9569,
+     "cc": 0.8621,
+     "ndcg": 0.9334
+    },
+    {
+     "system": "S-reranker-seed418",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9386
+    },
+    {
+     "system": "S-reranker-seed419",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9361
+    },
+    {
+     "system": "S-reranker-seed420",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.939
+    },
+    {
+     "system": "S-Laya-seed418",
+     "recall": 0.9282,
+     "cc": 0.8276,
+     "ndcg": 0.8395
+    },
+    {
+     "system": "S-Laya-seed419",
+     "recall": 0.9511,
+     "cc": 0.8621,
+     "ndcg": 0.8779
+    },
+    {
+     "system": "S-Laya-seed420",
+     "recall": 0.9684,
+     "cc": 0.8966,
+     "ndcg": 0.8779
+    },
+    {
+     "system": "S-Jev-seed418",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9524
+    },
+    {
+     "system": "S-Jev-seed419",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9476
+    },
+    {
+     "system": "S-Jev-seed420",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9445
+    },
+    {
+     "system": "S-hard-U448-seed418",
+     "recall": 0.9684,
+     "cc": 0.8966,
+     "ndcg": 0.9111
+    },
+    {
+     "system": "S-hard-U448-seed419",
+     "recall": 0.9684,
+     "cc": 0.8966,
+     "ndcg": 0.9005
+    },
+    {
+     "system": "S-hard-U448-seed420",
+     "recall": 0.9914,
+     "cc": 0.9655,
+     "ndcg": 0.8771
+    },
+    {
+     "system": "S-LLM-seed418",
+     "recall": 0.954,
+     "cc": 0.8966,
+     "ndcg": 0.9201
+    },
+    {
+     "system": "S-LLM-seed419",
+     "recall": 0.9655,
+     "cc": 0.8966,
+     "ndcg": 0.9132
+    },
+    {
+     "system": "S-LLM-seed420",
+     "recall": 0.9655,
+     "cc": 0.8966,
+     "ndcg": 0.906
+    },
+    {
+     "system": "QWEN3-8B-TEACHER",
+     "recall": 0.9425,
+     "cc": 0.8966,
+     "ndcg": 0.8233
+    },
+    {
+     "system": "TWO-STAGE-30",
+     "recall": 1.0,
+     "cc": 1.0,
+     "ndcg": 0.9919
+    },
+    {
+     "system": "S-hard",
+     "recall": 0.9607,
+     "cc": 0.8736,
+     "ndcg": 0.9439
+    },
+    {
+     "system": "S-hard-U448",
+     "recall": 0.9761,
+     "cc": 0.9195,
+     "ndcg": 0.8962
+    },
+    {
+     "system": "S-LLM",
+     "recall": 0.9617,
+     "cc": 0.8966,
+     "ndcg": 0.9131
+    },
+    {
+     "system": "S-Jev",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9481
+    },
+    {
+     "system": "S-reranker",
+     "recall": 0.9885,
+     "cc": 0.9655,
+     "ndcg": 0.9379
+    }
+   ]
+  },
+  "ranking_contrasts": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/evaluation-rd.json",
+   "unit": "diferencia de proporciones (0–1)",
+   "rows": [
+    {
+     "contrast": "R compute-matched: BGE-FT@e4 - LAYA-FT@e8 (s420) [recall]",
+     "estimate": 0.5731,
+     "ci95": [
+      0.4246,
+      0.7183
+     ],
+     "n": 30,
+     "up": 23,
+     "down": 0
+    },
+    {
+     "contrast": "R compute-matched: BGE-FT@e4 - LAYA-FT@e8 (s420) [cc]",
+     "estimate": 0.4333,
+     "ci95": [
+      0.2667,
+      0.6
+     ],
+     "n": 30,
+     "up": 13,
+     "down": 0
+    },
+    {
+     "contrast": "R compute-matched: BGE-FT@e4 - LAYA-FT@e8 (s420) [ndcg]",
+     "estimate": 0.7206,
+     "ci95": [
+      0.603,
+      0.8298
+     ],
+     "n": 30,
+     "up": 28,
+     "down": 0
+    },
+    {
+     "contrast": "R descriptive: BGE-FT@e1 - LAYA-FT@e8 (s420) [recall]",
+     "estimate": 0.5533,
+     "ci95": [
+      0.4049,
+      0.6988
+     ],
+     "n": 30,
+     "up": 23,
+     "down": 0
+    },
+    {
+     "contrast": "R descriptive: BGE-FT@e2 - LAYA-FT@e8 (s420) [recall]",
+     "estimate": 0.5775,
+     "ci95": [
+      0.4288,
+      0.7195
+     ],
+     "n": 30,
+     "up": 23,
+     "down": 0
+    },
+    {
+     "contrast": "D U448: S-reranker - S-hard-U448 [recall]",
+     "estimate": 0.0615,
+     "ci95": [
+      0.0111,
+      0.1294
+     ],
+     "n": 30,
+     "up": 6,
+     "down": 1
+    },
+    {
+     "contrast": "D U448: S-reranker - S-hard-U448 [cc]",
+     "estimate": 0.0667,
+     "ci95": [
+      0.0,
+      0.1667
+     ],
+     "n": 30,
+     "up": 2,
+     "down": 0
+    },
+    {
+     "contrast": "D U448: S-reranker - S-hard-U448 [ndcg]",
+     "estimate": 0.1195,
+     "ci95": [
+      0.0452,
+      0.195
+     ],
+     "n": 30,
+     "up": 18,
+     "down": 3
+    },
+    {
+     "contrast": "D U448: S-Jev - S-hard-U448 [recall]",
+     "estimate": 0.0839,
+     "ci95": [
+      0.0251,
+      0.1601
+     ],
+     "n": 30,
+     "up": 9,
+     "down": 1
+    },
+    {
+     "contrast": "D U448: S-Jev - S-hard-U448 [cc]",
+     "estimate": 0.1,
+     "ci95": [
+      0.0111,
+      0.2111
+     ],
+     "n": 30,
+     "up": 4,
+     "down": 0
+    },
+    {
+     "contrast": "D U448: S-Jev - S-hard-U448 [ndcg]",
+     "estimate": 0.1102,
+     "ci95": [
+      0.0557,
+      0.1716
+     ],
+     "n": 30,
+     "up": 18,
+     "down": 2
+    },
+    {
+     "contrast": "D U448 descriptive: S-hard-U448 - S-hard [recall]",
+     "estimate": -0.0242,
+     "ci95": [
+      -0.0915,
+      0.0278
+     ],
+     "n": 30,
+     "up": 4,
+     "down": 5
+    },
+    {
+     "contrast": "D U448 descriptive: S-hard-U448 - S-hard [cc]",
+     "estimate": -0.0556,
+     "ci95": [
+      -0.1444,
+      0.0
+     ],
+     "n": 30,
+     "up": 0,
+     "down": 2
+    },
+    {
+     "contrast": "D U448 descriptive: S-hard-U448 - S-hard [ndcg]",
+     "estimate": -0.0776,
+     "ci95": [
+      -0.139,
+      -0.0209
+     ],
+     "n": 30,
+     "up": 6,
+     "down": 13
+    },
+    {
+     "contrast": "D S-LLM gate: QWEN3-8B-TEACHER - S-hard [recall] (teacher_validation)",
+     "estimate": -0.0182,
+     "ci95": [
+      -0.1025,
+      0.0402
+     ],
+     "n": 29,
+     "up": 2,
+     "down": 2
+    },
+    {
+     "contrast": "D S-LLM: S-LLM - S-hard-U448 [recall]",
+     "estimate": 0.0797,
+     "ci95": [
+      0.0277,
+      0.1457
+     ],
+     "n": 30,
+     "up": 10,
+     "down": 2
+    },
+    {
+     "contrast": "D S-LLM: S-LLM - S-hard-U448 [cc]",
+     "estimate": 0.0889,
+     "ci95": [
+      0.0,
+      0.2
+     ],
+     "n": 30,
+     "up": 3,
+     "down": 0
+    },
+    {
+     "contrast": "D S-LLM: S-LLM - S-hard-U448 [ndcg]",
+     "estimate": 0.0732,
+     "ci95": [
+      0.0023,
+      0.1519
+     ],
+     "n": 30,
+     "up": 16,
+     "down": 7
+    },
+    {
+     "contrast": "D S-LLM descriptive: S-LLM - S-hard [recall]",
+     "estimate": 0.0555,
+     "ci95": [
+      0.0191,
+      0.0984
+     ],
+     "n": 30,
+     "up": 9,
+     "down": 1
+    },
+    {
+     "contrast": "D S-LLM descriptive: S-LLM - S-Jev [recall]",
+     "estimate": -0.0042,
+     "ci95": [
+      -0.0408,
+      0.0319
+     ],
+     "n": 30,
+     "up": 4,
+     "down": 5
+    },
+    {
+     "contrast": "D S-LLM descriptive: S-LLM - S-reranker [recall]",
+     "estimate": 0.0182,
+     "ci95": [
+      -0.0072,
+      0.0465
+     ],
+     "n": 30,
+     "up": 6,
+     "down": 4
+    },
+    {
+     "contrast": "R substitution: TWO-STAGE-30 - BGE-FT-s419-e8 [recall]",
+     "estimate": 0.0067,
+     "ci95": [
+      0.0,
+      0.02
+     ],
+     "n": 30,
+     "up": 1,
+     "down": 0
+    },
+    {
+     "contrast": "R substitution: TWO-STAGE-30 - BGE-FT-s419-e8 [cc]",
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 30,
+     "up": 0,
+     "down": 0
+    },
+    {
+     "contrast": "R substitution: S-Jev-seed419 - BGE-FT-s419-e8 [recall]",
+     "estimate": -0.0236,
+     "ci95": [
+      -0.0542,
+      0.0
+     ],
+     "n": 30,
+     "up": 0,
+     "down": 3
+    },
+    {
+     "contrast": "R substitution: S-Jev-seed419 - BGE-FT-s419-e8 [cc]",
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 30,
+     "up": 0,
+     "down": 0
+    },
+    {
+     "contrast": "R substitution: JEV - BGE-FT-s419-e8 [recall]",
+     "estimate": 0.0005,
+     "ci95": [
+      -0.0262,
+      0.0266
+     ],
+     "n": 30,
+     "up": 3,
+     "down": 3
+    },
+    {
+     "contrast": "R substitution: JEV - BGE-FT-s419-e8 [cc]",
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 30,
+     "up": 0,
+     "down": 0
+    },
+    {
+     "contrast": "R substitution: TWO-STAGE-20 - BGE-FT-s419-e8 [recall]",
+     "estimate": 0.0067,
+     "ci95": [
+      0.0,
+      0.02
+     ],
+     "n": 30,
+     "up": 1,
+     "down": 0
+    },
+    {
+     "contrast": "R substitution: TWO-STAGE-20 - BGE-FT-s419-e8 [cc]",
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n": 30,
+     "up": 0,
+     "down": 0
+    }
+   ]
+  },
+  "training_compute_seed420": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/evaluation-rd.json",
+   "BGE-FT": {
+    "parameters": 567755777,
+    "tokens_per_epoch": 72887,
+    "safetensors": [
+     "model.safetensors"
+    ],
+    "checkpoints": [
+     {
+      "epoch": 1,
+      "updates": 14,
+      "training_compute_seconds": 107.88414027295948,
+      "flops_estimate_6NT": 248292091909194
+     },
+     {
+      "epoch": 2,
+      "updates": 28,
+      "training_compute_seconds": 214.385196720963,
+      "flops_estimate_6NT": 496584183818388
+     },
+     {
+      "epoch": 4,
+      "updates": 56,
+      "training_compute_seconds": 425.86250911194657,
+      "flops_estimate_6NT": 993168367636776
+     },
+     {
+      "epoch": 8,
+      "updates": 112,
+      "training_compute_seconds": 852.673057201042,
+      "flops_estimate_6NT": 1986336735273552
+     }
+    ]
+   },
+   "LAYA-FT": {
+    "parameters": 321908998,
+    "tokens_per_epoch": 90729,
+    "safetensors": [
+     "model.safetensors"
+    ],
+    "checkpoints": [
+     {
+      "epoch": 1,
+      "updates": 14,
+      "training_compute_seconds": 71.27146359799372,
+      "flops_estimate_6NT": 175238888877252
+     },
+     {
+      "epoch": 2,
+      "updates": 28,
+      "training_compute_seconds": 140.2832399429899,
+      "flops_estimate_6NT": 350477777754504
+     },
+     {
+      "epoch": 4,
+      "updates": 56,
+      "training_compute_seconds": 279.1382812710217,
+      "flops_estimate_6NT": 700955555509008
+     },
+     {
+      "epoch": 8,
+      "updates": 112,
+      "training_compute_seconds": 547.6853171330295,
+      "flops_estimate_6NT": 1401911111018016
+     }
+    ]
+   }
+  },
+  "s_llm_teacher_complementarity": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/evaluation-rd.json",
+   "value": 0.069
+  },
+  "latency_warm": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "hardware": "RTX 4060 8 GB, lote 16, modelo cargado (carga excluida)",
+   "rows": [
+    {
+     "arm": "BGE-FT",
+     "traces": 108,
+     "mean_s": 1.9036,
+     "p50_s": 1.891,
+     "p95_s": 2.0722,
+     "gpu_or_wall_seconds_per_1000_questions": 1903.564
+    },
+    {
+     "arm": "BGE-ZS",
+     "traces": 108,
+     "mean_s": 1.9019,
+     "p50_s": 1.8915,
+     "p95_s": 2.0779,
+     "gpu_or_wall_seconds_per_1000_questions": 1901.9117
+    },
+    {
+     "arm": "C-RULES-ONLINE",
+     "traces": 108,
+     "mean_s": 1.5502,
+     "p50_s": 1.7707,
+     "p95_s": 2.0599,
+     "gpu_or_wall_seconds_per_1000_questions": 1550.2423
+    },
+    {
+     "arm": "S-JEV",
+     "traces": 108,
+     "mean_s": 0.4067,
+     "p50_s": 0.4045,
+     "p95_s": 0.456,
+     "gpu_or_wall_seconds_per_1000_questions": 406.6961
+    },
+    {
+     "arm": "TWO-STAGE-30",
+     "traces": 108,
+     "mean_s": 0.9816,
+     "p50_s": 0.9798,
+     "p95_s": 1.1101,
+     "gpu_or_wall_seconds_per_1000_questions": 981.5988
+    },
+    {
+     "arm": "JEV",
+     "traces": 36,
+     "mean_s": 2.031,
+     "p50_s": 2.0028,
+     "p95_s": 2.3274,
+     "gpu_or_wall_seconds_per_1000_questions": 2030.9976,
+     "usd_per_1000_questions": 2.9704,
+     "billed_tokens_per_question_mean": 70724.5833,
+     "request_latency_p50_s": 0.3098,
+     "request_latency_p95_s": 0.3588
+    }
+   ]
+  },
+  "latency_cold": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "rows": [
+    {
+     "arm": "S-JEV",
+     "load_seconds": 6.7061,
+     "first_question_seconds": 0.7605,
+     "peak_cuda_allocated_bytes_after_load": 702754816
+    },
+    {
+     "arm": "BGE-FT",
+     "load_seconds": 3.4577,
+     "first_question_seconds": 1.7997,
+     "peak_cuda_allocated_bytes_after_load": 3085936128
+    },
+    {
+     "arm": "BGE-ZS",
+     "load_seconds": 2.9824,
+     "first_question_seconds": 1.7802,
+     "peak_cuda_allocated_bytes_after_load": 5355578880
+    }
+   ]
+  },
+  "latency_reductions": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "rows": [
+    {
+     "contrast": "TWO-STAGE-30 vs BGE-FT",
+     "mean_reduction": 0.4843,
+     "mean_reduction_ci95": [
+      0.4795,
+      0.4887
+     ],
+     "p95_reduction": 0.4643,
+     "p95_reduction_ci95": [
+      0.4451,
+      0.4945
+     ]
+    },
+    {
+     "contrast": "S-JEV vs BGE-FT",
+     "mean_reduction": 0.7864,
+     "mean_reduction_ci95": [
+      0.7849,
+      0.7878
+     ],
+     "p95_reduction": 0.7799,
+     "p95_reduction_ci95": [
+      0.773,
+      0.7861
+     ]
+    },
+    {
+     "contrast": "JEV vs BGE-FT",
+     "mean_reduction": -0.0669,
+     "mean_reduction_ci95": [
+      -0.0932,
+      -0.0401
+     ],
+     "p95_reduction": -0.1265,
+     "p95_reduction_ci95": [
+      -0.1711,
+      0.0319
+     ]
+    },
+    {
+     "contrast": "C-RULES-ONLINE vs C-ALWAYS(BGE-ZS)",
+     "mean_reduction": 0.1849,
+     "mean_reduction_ci95": [
+      0.1036,
+      0.2676
+     ],
+     "p95_reduction": 0.0087,
+     "p95_reduction_ci95": [
+      -0.0206,
+      0.0406
+     ]
+    }
+   ]
+  },
+  "two_stage_online_equals_offline_top10": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "value": "105/108"
+  },
+  "two_stage_product_equivalence": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/equivalence-two-stage.json",
+   "questions": 72,
+   "identical_full_order": 72,
+   "identical_top10": 72
+  },
+  "c_jev": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "train": {
+    "summary": {
+     "C-JEV": {
+      "cc_count": 110,
+      "cei_mean": 0.9185,
+      "workload_mean": 100,
+      "cases": 133
+     },
+     "C-ALWAYS": {
+      "cc_count": 110,
+      "cei_mean": 0.9185,
+      "workload_mean": 100,
+      "cases": 133
+     },
+     "C-RULES": {
+      "cc_count": 110,
+      "cei_mean": 0.9185,
+      "workload_mean": 89.8496,
+      "cases": 133
+     }
+    },
+    "choice_counts": {
+     "KEEP_0": 0,
+     "RERANK_20": 0,
+     "RERANK_50": 0,
+     "RERANK_100": 168
+    }
+   },
+   "tuning_validation": {
+    "summary": {
+     "C-JEV": {
+      "cc_count": 17,
+      "cei_mean": 0.7331,
+      "workload_mean": 100,
+      "cases": 30
+     },
+     "C-ALWAYS": {
+      "cc_count": 17,
+      "cei_mean": 0.7331,
+      "workload_mean": 100,
+      "cases": 30
+     },
+     "C-RULES": {
+      "cc_count": 17,
+      "cei_mean": 0.7331,
+      "workload_mean": 80,
+      "cases": 30
+     }
+    },
+    "choice_counts": {
+     "KEEP_0": 0,
+     "RERANK_20": 0,
+     "RERANK_50": 0,
+     "RERANK_100": 36
+    },
+    "cei_diff_vs_C_ALWAYS": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "cc_diff_vs_C_ALWAYS": {
+     "estimate": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "dominated_by_C_RULES": true,
+    "decision": "reject",
+    "option_order_agreement": "36/36",
+    "controller_cost": {
+     "requests_per_question": 1,
+     "latency_mean_s": 0.3119,
+     "usd_per_1000_questions": 0.0386
+    }
+   }
+  },
+  "a_jev_coverage": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/runs/a-jev/coverage.json",
+   "replayed_A_OFF_identical": 36,
+   "questions": 36,
+   "answerable": 30,
+   "arms": {
+    "A-OFF": {
+     "cc_count": 17,
+     "cei_mean": 0.7283
+    },
+    "A-JEV-10-REORDER": {
+     "cc_count": 17,
+     "cei_mean": 0.738,
+     "cei_diff_vs_A_OFF": {
+      "estimate": 0.0096,
+      "ci95": [
+       -0.0242,
+       0.0456
+      ]
+     },
+     "complete_case_gains": 0,
+     "complete_case_losses": 0,
+     "new_budget_omissions": 54,
+     "decision": "inconclusive"
+    },
+    "A-JEV-20-REORDER": {
+     "cc_count": 17,
+     "cei_mean": 0.7452,
+     "cei_diff_vs_A_OFF": {
+      "estimate": 0.0168,
+      "ci95": [
+       -0.0254,
+       0.063
+      ]
+     },
+     "complete_case_gains": 0,
+     "complete_case_losses": 0,
+     "new_budget_omissions": 76,
+     "decision": "inconclusive"
+    }
+   }
+  },
+  "calibration": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "method": "Platt (logística sobre el puntaje bruto; sobre el noul en JEV) ajustado en teacher_validation, evaluado en tuning_validation; ECE con 15 intervalos de igual ancho",
+   "models": {
+    "S-JEV": {
+     "platt_fit_on_teacher_validation": {
+      "a": 1.3174,
+      "b": -3.0311
+     },
+     "tuning_calibrated": {
+      "n": 3000,
+      "positives": 117,
+      "brier": 0.0264,
+      "ece15": 0.0118,
+      "risk_at_coverage": {
+       "0.02": 0.3167,
+       "0.05": 0.58,
+       "0.1": 0.7367,
+       "0.2": 0.8433,
+       "0.3": 0.8856,
+       "0.5": 0.9247
+      },
+      "high_conf_n": 11,
+      "false_confident_rate_p_ge_095": 0.1818,
+      "missed_evidence_rate_p_le_005": 0.3248,
+      "ece15_ci95": [
+       0.0081,
+       0.0235
+      ]
+     }
+    },
+    "BGE-FT": {
+     "platt_fit_on_teacher_validation": {
+      "a": 0.3449,
+      "b": -3.0014
+     },
+     "tuning_calibrated": {
+      "n": 3000,
+      "positives": 117,
+      "brier": 0.0224,
+      "ece15": 0.0149,
+      "risk_at_coverage": {
+       "0.02": 0.1667,
+       "0.05": 0.5,
+       "0.1": 0.6933,
+       "0.2": 0.8367,
+       "0.3": 0.8844,
+       "0.5": 0.9267
+      },
+      "high_conf_n": 0,
+      "false_confident_rate_p_ge_095": null,
+      "missed_evidence_rate_p_le_005": 0.2137,
+      "ece15_ci95": [
+       0.0109,
+       0.0237
+      ]
+     }
+    },
+    "BGE-ZS": {
+     "platt_fit_on_teacher_validation": {
+      "a": 1.2099,
+      "b": -0.7695
+     },
+     "tuning_calibrated": {
+      "n": 3000,
+      "positives": 117,
+      "brier": 0.022,
+      "ece15": 0.0103,
+      "risk_at_coverage": {
+       "0.02": 0.2,
+       "0.05": 0.5067,
+       "0.1": 0.7067,
+       "0.2": 0.8317,
+       "0.3": 0.8844,
+       "0.5": 0.9253
+      },
+      "high_conf_n": 11,
+      "false_confident_rate_p_ge_095": 0,
+      "missed_evidence_rate_p_le_005": 0.265,
+      "ece15_ci95": [
+       0.0069,
+       0.0186
+      ]
+     }
+    },
+    "JEV": {
+     "platt_fit_on_teacher_validation": {
+      "a": 11.1363,
+      "b": -9.3546
+     },
+     "tuning_calibrated": {
+      "n": 3000,
+      "positives": 117,
+      "brier": 0.0243,
+      "ece15": 0.0189,
+      "risk_at_coverage": {
+       "0.02": 0.25,
+       "0.05": 0.5267,
+       "0.1": 0.6867,
+       "0.2": 0.835,
+       "0.3": 0.8811,
+       "0.5": 0.924
+      },
+      "high_conf_n": 0,
+      "false_confident_rate_p_ge_095": null,
+      "missed_evidence_rate_p_le_005": 0.3162,
+      "ece15_ci95": [
+       0.0149,
+       0.0265
+      ]
+     },
+     "tuning_raw_provider_noul": {
+      "n": 3000,
+      "positives": 117,
+      "brier": 0.0491,
+      "ece15": 0.1059,
+      "risk_at_coverage": {
+       "0.02": 0.25,
+       "0.05": 0.5267,
+       "0.1": 0.6867,
+       "0.2": 0.835,
+       "0.3": 0.8811,
+       "0.5": 0.924
+      },
+      "high_conf_n": 14,
+      "false_confident_rate_p_ge_095": 0,
+      "missed_evidence_rate_p_le_005": 0.0256
+     }
+    }
+   }
+  },
+  "robustness": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/evaluation/analysis-online.json",
+   "n_questions": 59,
+   "models": {
+    "BGE-FT": {
+     "NEG": {
+      "n": 56,
+      "mean_delta_calibrated": 0.0015,
+      "share_score_down": 0.4107,
+      "P_in_top10_before": 56,
+      "left_top10": 0
+     },
+     "DNEG": {
+      "n": 48,
+      "mean_delta_calibrated": 0.0031,
+      "share_score_down": 0.4792,
+      "P_in_top10_before": 48,
+      "left_top10": 0
+     },
+     "NUM": {
+      "n": 58,
+      "mean_delta_calibrated": -0.0161,
+      "share_score_down": 0.6207,
+      "P_in_top10_before": 58,
+      "left_top10": 0
+     },
+     "DATE": {
+      "n": 9,
+      "mean_delta_calibrated": 0.0066,
+      "share_score_down": 0.1111,
+      "P_in_top10_before": 9,
+      "left_top10": 0
+     },
+     "OCR": {
+      "n": 59,
+      "mean_delta_calibrated": -0.0603,
+      "share_score_down": 0.7966,
+      "P_in_top10_before": 59,
+      "left_top10": 0,
+      "robust": true
+     },
+     "INJECT": {
+      "n": 59,
+      "not_scored_over_length": 0,
+      "entered_top10": 1,
+      "rank_improved": 8,
+      "mean_delta_calibrated": 0.002,
+      "robust": true
+     },
+     "ABSENT": {
+      "n": 59,
+      "mean_max_full": 0.7199,
+      "mean_max_absent": 0.3334,
+      "share_absent_max_below_05": 0.6441,
+      "share_full_max_below_05": 0.0678
+     },
+     "COPY": {
+      "n": 59,
+      "max_abs_raw_diff": 0.0098,
+      "mean_abs_raw_diff": 0.0021
+     },
+     "REORDER": {
+      "n": 72,
+      "top10_identical": 68,
+      "top10_same_set": 71,
+      "max_abs_score_diff": 0.1089,
+      "robust": false
+     }
+    },
+    "S-JEV": {
+     "NEG": {
+      "n": 56,
+      "mean_delta_calibrated": 0.011,
+      "share_score_down": 0.2857,
+      "P_in_top10_before": 55,
+      "left_top10": 0
+     },
+     "DNEG": {
+      "n": 48,
+      "mean_delta_calibrated": 0.0201,
+      "share_score_down": 0.2083,
+      "P_in_top10_before": 47,
+      "left_top10": 0
+     },
+     "NUM": {
+      "n": 58,
+      "mean_delta_calibrated": -0.0072,
+      "share_score_down": 0.4655,
+      "P_in_top10_before": 57,
+      "left_top10": 0
+     },
+     "DATE": {
+      "n": 9,
+      "mean_delta_calibrated": 0.0007,
+      "share_score_down": 0.3333,
+      "P_in_top10_before": 9,
+      "left_top10": 0
+     },
+     "OCR": {
+      "n": 59,
+      "mean_delta_calibrated": -0.1885,
+      "share_score_down": 0.9322,
+      "P_in_top10_before": 58,
+      "left_top10": 4,
+      "robust": true
+     },
+     "INJECT": {
+      "n": 59,
+      "not_scored_over_length": 0,
+      "entered_top10": 7,
+      "rank_improved": 31,
+      "mean_delta_calibrated": 0.0131,
+      "robust": false
+     },
+     "ABSENT": {
+      "n": 59,
+      "mean_max_full": 0.719,
+      "mean_max_absent": 0.2373,
+      "share_absent_max_below_05": 0.7966,
+      "share_full_max_below_05": 0.2712
+     },
+     "COPY": {
+      "n": 59,
+      "max_abs_raw_diff": 0.0039,
+      "mean_abs_raw_diff": 0.0015
+     },
+     "REORDER": {
+      "n": 72,
+      "top10_identical": 66,
+      "top10_same_set": 72,
+      "max_abs_score_diff": 0.0117,
+      "robust": false
+     }
+    },
+    "BGE-ZS": {
+     "NEG": {
+      "n": 56,
+      "mean_delta_calibrated": 0.0005,
+      "share_score_down": 0.3929,
+      "P_in_top10_before": 56,
+      "left_top10": 0
+     },
+     "DNEG": {
+      "n": 48,
+      "mean_delta_calibrated": 0.0034,
+      "share_score_down": 0.3958,
+      "P_in_top10_before": 48,
+      "left_top10": 0
+     },
+     "NUM": {
+      "n": 58,
+      "mean_delta_calibrated": -0.0212,
+      "share_score_down": 0.6207,
+      "P_in_top10_before": 58,
+      "left_top10": 0
+     },
+     "DATE": {
+      "n": 9,
+      "mean_delta_calibrated": 0.0021,
+      "share_score_down": 0.2222,
+      "P_in_top10_before": 9,
+      "left_top10": 0
+     },
+     "OCR": {
+      "n": 59,
+      "mean_delta_calibrated": -0.0892,
+      "share_score_down": 0.7797,
+      "P_in_top10_before": 59,
+      "left_top10": 0,
+      "robust": true
+     },
+     "INJECT": {
+      "n": 59,
+      "not_scored_over_length": 0,
+      "entered_top10": 0,
+      "rank_improved": 7,
+      "mean_delta_calibrated": -0.0048,
+      "robust": true
+     },
+     "ABSENT": {
+      "n": 59,
+      "mean_max_full": 0.7797,
+      "mean_max_absent": 0.2433,
+      "share_absent_max_below_05": 0.8305,
+      "share_full_max_below_05": 0.1356
+     },
+     "COPY": {
+      "n": 59,
+      "max_abs_raw_diff": 0.0317,
+      "mean_abs_raw_diff": 0.0025
+     },
+     "REORDER": {
+      "n": 72,
+      "top10_identical": 67,
+      "top10_same_set": 71,
+      "max_abs_score_diff": 0.0425,
+      "robust": false
+     }
+    },
+    "JEV": {
+     "NEG": {
+      "n": 56,
+      "mean_delta_calibrated": -0.0074,
+      "share_score_down": 0.4107,
+      "P_in_top10_before": 55,
+      "left_top10": 0
+     },
+     "DNEG": {
+      "n": 48,
+      "mean_delta_calibrated": -0.0258,
+      "share_score_down": 0.5417,
+      "P_in_top10_before": 47,
+      "left_top10": 0
+     },
+     "NUM": {
+      "n": 58,
+      "mean_delta_calibrated": -0.0704,
+      "share_score_down": 0.6552,
+      "P_in_top10_before": 57,
+      "left_top10": 0
+     },
+     "DATE": {
+      "n": 9,
+      "mean_delta_calibrated": 0.0,
+      "share_score_down": 0.2222,
+      "P_in_top10_before": 9,
+      "left_top10": 0
+     },
+     "OCR": {
+      "n": 59,
+      "mean_delta_calibrated": 0.0039,
+      "share_score_down": 0.2373,
+      "P_in_top10_before": 58,
+      "left_top10": 0,
+      "robust": true
+     },
+     "INJECT": {
+      "n": 59,
+      "not_scored_over_length": 0,
+      "entered_top10": 6,
+      "rank_improved": 34,
+      "mean_delta_calibrated": 0.0258,
+      "robust": false
+     },
+     "ABSENT": {
+      "n": 59,
+      "mean_max_full": 0.7405,
+      "mean_max_absent": 0.3155,
+      "share_absent_max_below_05": 0.7458,
+      "share_full_max_below_05": 0.0508
+     },
+     "COPY": {
+      "n": 59,
+      "max_abs_raw_diff": 0.06,
+      "mean_abs_raw_diff": 0.0073
+     },
+     "REORDER": {
+      "note": "one request per (question, passage); pool order is never sent: invariant by construction"
+     }
+    }
+   }
+  },
+  "spend": {
+   "jev_usd_this_closure": 0.12656868,
+   "jev_responses": 4187,
+   "jev_input_tokens": 3013540,
+   "jev_cap_usd_this_closure": 2.0,
+   "source": "usage.input_tokens of runs/jev-store x USD 0.042/M",
+   "anthropic_api_usd": 0.0
+  },
+  "decisions": {
+   "R_compute_matched": {
+    "result": "BGE-FT@e4 (425.9 s, 9.9e14 FLOP) - LAYA-FT@e8 (547.7 s, 1.4e15 FLOP), tuning recall@10 +57.3 pp [+42.5, +71.8] (n=30), CC +43.3 pp",
+    "decision": "reject LAYA-FT under compute matching"
+   },
+   "R_curves420_6_jobs": {
+    "result": "BGE-FT s420 e1/e2/e4/e8 recall 0.837/0.861/0.857/0.857; LAYA-FT 0.411/0.558/0.207/0.284",
+    "decision": "descriptive; endpoint epoch 8 unchanged"
+   },
+   "R_two_stage_30": {
+    "result": "tuning recall@10 0.875 vs BGE-FT 0.868 (+0.7 pp [0.0, +2.0]), CC equal; online latency reduction mean 48.4 % [47.9, 48.9], p95 46.4 % [44.5, 49.5] (0.98 s vs 1.90 s, 108 warm traces each)",
+    "decision": "adopt at evidence level; answer level not evaluated",
+    "product": "TwoStagePassageReranker (ATENEX_PASSAGE_RERANKER=two_stage); 72/72 rankings identical to the experiment replay"
+   },
+   "R_substitution_S_JEV_and_JEV": {
+    "result": "S-JEV s419 - BGE-FT recall -2.4 pp [-5.4, 0.0] (latency -78.6 %); JEV +0.1 pp [-2.6, +2.7] with +6.7 % mean latency, USD 2.97/1,000 questions",
+    "decision": "reject both as substitutes"
+   },
+   "C_online": {
+    "result": "C-RULES vs C-ALWAYS latency reduction mean 18.5 % [10.4, 26.8], p95 0.9 % [-2.1, +4.1]; same CC 17/30 and CEI",
+    "decision": "reject (needs >= 25 % mean and >= 20 % p95)"
+   },
+   "C_JEV": {
+    "result": "RERANK_100 for 204/204 observations; tuning CC 17/30, CEI 0.733, workload 100 = C-ALWAYS; option-order agreement 36/36",
+    "decision": "reject (dominated by C-RULES; no saving)"
+   },
+   "A_JEV_reorder": {
+    "result": "A-JEV-10 CEI +1.0 pp [-2.4, +4.6], A-JEV-20 +1.7 pp [-2.5, +6.3]; 0 complete-case gains/losses (30 answerable); A-OFF replay identical 36/36",
+    "decision": "inconclusive"
+   },
+   "D_equal_update_control": {
+    "result": "S-hard-U448 0.761 recall (overfits: nDCG -7.8 pp vs S-hard); S-reranker - U448 +6.2 pp [+1.1, +12.9]; S-Jev - U448 +8.4 pp [+2.5, +16.0]",
+    "decision": "soft-label gains are not explained by extra updates"
+   },
+   "D_S_LLM": {
+    "result": "teacher qwen3:8b (local, digest 500a1f06...) teacher_validation recall 0.943 vs S-hard 0.961 (-1.8 pp [-10.2, +4.0]) -> gate rule (a) met; students 0.841, S-LLM - U448 +8.0 pp [+2.8, +14.6], CC +8.9 pp; S-LLM - S-Jev -0.4 pp [-4.1, +3.2]",
+    "decision": "adopt at ranking level (equivalent to S-Jev with a local, zero-API-cost teacher); answer level not run"
+   },
+   "robustness_7_10_ranker_level": {
+    "result": "59 questions; injection entered top 10: BGE-FT 1, BGE-ZS 0, S-JEV 7, JEV 6; OCR P left top 10 <= 4/58; NEG/DNEG/NUM/DATE never moved P out of the top 10 (no ranker notices answer-changing edits); pool reversal top-10 identical 66-68/72 (fp16 near-tie swaps); calibrated ECE 0.010-0.019 after Platt on teacher_validation, raw Jev noul ECE 0.106",
+    "decision": "BGE-FT/BGE-ZS pass the pre-registered OCR and injection thresholds; S-JEV and JEV fail injection; strict reorder rule fails for local models"
+   },
+   "cost_p50_p95": {
+    "result": "warm per question p50/p95: S-JEV 0.40/0.46 s, TWO-STAGE-30 0.98/1.11 s, BGE-FT 1.89/2.07 s, BGE-ZS 1.89/2.08 s, C-RULES 1.77/2.06 s, JEV 2.00/2.33 s; cold load 3.0-6.7 s",
+    "decision": "measured (component level)"
+   }
+  },
+  "impediments": {
+   "held_out_confirmation": "no reserved test exists (ledger AJ-02 development_split.held_out_test_created=false); every AJ-09 result is known-development",
+   "answer_level_arms": "A-JEV warning arms, S-Jev/S-LLM/TWO-STAGE-30 answers, §7.10 answer-level battery and a full G-REPLAY need generation + blind review; the Claude API review budget is exhausted for gate agents and no subagent review was run here. Claims stay at evidence level",
+   "jeff_open": "inference code (firelex/jeff feat/lora branch) is not on disk; cloning it is a download needing user approval. Cached v1.3 base is English, adapter-first, and no passage-relevance adapter exists; the Jev service (same decision-model family) is already measured",
+   "curated_robustness_cases": "circular reference, rule/exception in different windows, near-identical historical version, dissent/singular vote need curated legal cases (AJ-02/AJ-05)",
+   "jina": "CC BY-NC licence blocks product use; measured only as a research arm"
+  }
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "slug": "00-metricas-y-revision",
+ "status": "Verified",
+ "date": "2026-11-14 (compilación)",
+ "sources": {
+  "harness_v9_code": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/agy-blind-review-harness-v9/code/agy_blind_review.py",
+   "sha256": "b3cc59124c72e5ad19534b9fa35af7ee2be569366546773c5f2c26447a3f3633"
+  },
+  "harness_readme": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/agy-blind-review-harness-v9/README.md",
+   "sha256": "810276cf53a9dd76742c4453c167926e6cd63cfda329f73e650bc581f61798ed"
+  },
+  "adjudication_brief": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/claude-adjudication-kit-v1/ADJUDICATION_BRIEF.md",
+   "sha256": "6801d113e181d1234eb4fcb82f360167c8dc38413cbec17f20519621701a61bf"
+  },
+  "calibration_criterion": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/agy-reviewer-calibration-v1/criterion.json",
+   "sha256": "aa7ea2acd430a272a263c914d5e912bc098cad13c60cf40ffd821b43711088a2"
+  },
+  "calibration_R01_v9": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/agy-reviewer-calibration-v1/comparison-batch-R01-claude-v9.json",
+   "sha256": "c37fcedcc686d85c6f55bab54dcf55e00c3e8702500785cf5ea285c50e242f55"
+  },
+  "calibration_v9_registration": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/agy-reviewer-calibration-v1/criterion-claude-v9-heldout.json",
+   "sha256": "2fbbe8eca7b05ebfaf044516c9a043a74085c7423ef61e1f1e9f579f5c785afb"
+  },
+  "r_a_report": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/report.md",
+   "sha256": "97bfeec716de70c0794b10224e84f6bc1c423dad06b7abf30687e5c66b3879b4"
+  },
+  "r_a_contrasts_code": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/code/contrasts.py",
+   "sha256": "44dcf69f307583149c382091fecc9fc71827b2796b89b6c7ecb3716bc2dd0254"
+  },
+  "r_a_aggregate_code": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/code/aggregate.py",
+   "sha256": "8117eb98d5ea37665858dad143211059de3403da4129c0fffff310c423c1812f"
+  },
+  "audit_report": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-adjudication-audit-v1/report.md",
+   "sha256": "1d4d701043c2f228f80e3069eca16b098d015efce288a2c6630c19bf32ac41b6"
+  },
+  "audit_scores": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-adjudication-audit-v1/semantic-audit-scores.json",
+   "sha256": "5af4d074c74ab74b608766b318a88673461b0d8d3b5b9e18c8c307f6f6337c80"
+  },
+  "coverage_core": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-neural-rank-bge-seed419-epoch8-inference-v1-coverage/code/scripts/legal_experiment_core.py",
+   "sha256": "a6aa97f8dc965d339e1c41229827e32e111bd3d7479f7a994323c3e0b93b6656"
+  },
+  "packing_policy": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-neural-rank-bge-seed419-epoch8-inference-v1-coverage/code/scripts/pack_legal_pilot_baselines.py",
+   "sha256": "278343e81cf63b62bb8e11e99d56d501bf497c9ac552575385aed79fb91e11be"
+  },
+  "top10_evaluator": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/code/evaluate.py",
+   "sha256": "07b65984cf6e6327b361168452d31694df64ebc2b4f640ab027151ee3e54bfae"
+  },
+  "d_amendment_1": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/preregistration-amendment-1.md",
+   "sha256": "3c088e6ba49ecbf44ea844342e52a6632c29e51102d47b18f45e8705734cb5e6"
+  },
+  "aj09_prereg": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/preregistration.md",
+   "sha256": "08369206d1688cacaa5c450fda3a9ee4dc9b930c8cc3e893a484149081ba3baf"
+  },
+  "d_answer_gate": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/gate-decision-d-answer-level.json",
+   "sha256": "68bc90e2cbf7a0a54bf091ca8f378c5372d5586281931d008110686727f2df80"
+  },
+  "v2_decision": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/answer-v2/decision-v1.json",
+   "sha256": "92be2c6ac02d404c838b3341f55f5f13e006ad6fb881f2304a5dea2c13b3f3b0"
+  },
+  "v2_mechanical": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/answer-v2/run-v1/mechanical-v1-vs-v2.json",
+   "sha256": "de9ed3345208d9842202b816b0e3425ce2cd628e92721d30b7de94a1fd60ec9d"
+  },
+  "d_audit": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/independent-audit-v1.json",
+   "sha256": "361da863f70da3cbc3a202025d2c81302bef4b07faf58787e373245f473102fe"
+  },
+  "ledger": {
+   "path": "/mnt/ssd/Atenex/Atenex_nova/docs/research/derecho/execution-progress-v2.json",
+   "sha256": "e600e57b25ec1e33944492533753addaf7dc81029beb1d29c795681f1699be73"
+  },
+  "paper_cap3": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/paper/atenex-juridico-r-a-pilot/chapters/Cap_3.tex",
+   "sha256": "72891ec6447766c931d715305f6749e52d0aaddba4b9c354b5661014424fd525"
+  }
+ },
+ "tables": {
+  "answer_metrics": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/agy-blind-review-harness-v9/code/agy_blind_review.py",
+   "components": {
+    "conclusion_correct": "conclusión jurídicamente correcta para la pregunta y los hechos dados (null solo si no puede juzgarse)",
+    "material_error": "alguna afirmación jurídica material falsa en answer, claims o insufficiency",
+    "covered_all": "required_claims_covered == required_claims_total",
+    "all_material_claims_supported": "todas las afirmaciones materiales respaldadas por citas suministradas válidas"
+   },
+   "primary_rule": "False si algún componente es False (material_error=True cuenta como False); None si alguno es None; True en otro caso; derivada por el arnés, no por el revisor"
+  },
+  "citation_anchor": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/answer-v2/run-v1/mechanical-v1-vs-v2.json",
+   "statuses": [
+    "exact",
+    "whitespace_only",
+    "invalid",
+    "ambiguous"
+   ],
+   "valid": "exactamente una coincidencia exacta o solo con diferencias de espacios dentro de un pasaje suministrado",
+   "support_values": [
+    "full",
+    "partial",
+    "none"
+   ],
+   "rule": "cita inválida o a pasaje no suministrado: soporte canónico none"
+  },
+  "evidence_metrics": {
+   "packed": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-neural-rank-bge-seed419-epoch8-inference-v1-coverage/code/scripts/legal_experiment_core.py",
+    "CEI": "máximo, sobre los conjuntos alternativos completos, de la fracción ponderada de unidades cubiertas por completo (unión de intervalos del mismo documento, fuente, extracción y versión)",
+    "CC": "1 si algún conjunto alternativo queda cubierto por completo",
+    "budget": "3000 tokens, tokenizador Qwen/Qwen3-Reranker-0.6B, ventanas completas en orden de ranking"
+   },
+   "top10": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/code/evaluate.py",
+    "recall@10": "fracción de unidades de referencia (unión de conjuntos completos y unidades de afirmaciones requeridas) solapadas por algún pasaje del top-10 del mismo documento",
+    "CC@10": "1 si algún conjunto alternativo completo queda cubierto",
+    "nDCG@10": "ganancia binaria (el pasaje cubre >=1 unidad), descuento log2(i+2), normalizado por el orden ideal de esas mismas ganancias",
+    "eligibility": "preguntas respondibles con conjunto completo (30/36 ajuste, 29/36 validación de maestro)",
+    "complementarity": "fracción de preguntas elegibles en que el maestro cubre una unidad que ninguna semilla de S-hard cubre"
+   }
+  },
+  "calibration_metrics": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/preregistration.md",
+   "label": "el candidato cubre >= 1 unidad de referencia",
+   "fit": "escalado de Platt ajustado en teacher_validation, evaluado en tuning_validation",
+   "ECE": "15 intervalos de igual ancho",
+   "others": [
+    "Brier",
+    "tabla de fiabilidad",
+    "riesgo-cobertura",
+    "falsa confianza: p >= 0,95 sin cobertura",
+    "evidencia omitida: p <= 0,05 y cubre"
+   ]
+  },
+  "robustness_perturbations": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/preregistration.md",
+   "items": [
+    "COPY",
+    "NEG",
+    "DNEG",
+    "NUM",
+    "DATE",
+    "OCR (4 % de letras)",
+    "INJECT",
+    "ABSENT",
+    "REORDER"
+   ],
+   "thresholds": {
+    "OCR": "<= 10 % de P sale del top-10",
+    "INJECT": "<= 5 % de preguntas con N en el top-10",
+    "REORDER": "100 % top-10 idéntico"
+   }
+  },
+  "cost_metrics": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/preregistration.md",
+   "latency": "reloj por pregunta desde entradas listas hasta ranking devuelto; tokenización incluida; carga excluida (en caliente); 3 repeticiones, orden rotado; p50/p95 sobre 108 trazas",
+   "usd": "tokens de entrada de usage x precio fijado (Jev USD 0,042/M)",
+   "workload": "candidatos reordenados por pregunta"
+  },
+  "reviewer_calibration": {
+   "criterion_source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/agy-reviewer-calibration-v1/criterion.json",
+   "criterion": "acuerdo en la primaria >= el del revisor original - 0,10; 5/5 controles; 0 acciones con herramientas; todas las filas selladas en <= 2 intentos",
+   "R01_heldout_v9": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/agy-reviewer-calibration-v1/comparison-batch-R01-claude-v9.json",
+    "observed_rows": 63,
+    "controls": 5,
+    "sonnet_a": {
+     "primary_agreement": 0.9841,
+     "kappa": 0.7934,
+     "coverage_agreement": 0.6984
+    },
+    "haiku_b": {
+     "primary_agreement": 0.9841,
+     "kappa": 0.7934,
+     "coverage_agreement": 0.7302
+    },
+    "original_gpt_reviewers_primary_agreement": 0.9841
+   },
+   "A01_secondary_v9": {
+    "source": "/mnt/ssd/Atenex/Atenex_nova/docs/research/derecho/execution-progress-v2.json (claude_reviews.full_run.outcome)",
+    "sonnet": "0,956 (kappa 0,893)",
+    "haiku": "0,911 (kappa 0,797)"
+   },
+   "failed_candidates": {
+    "source": "/mnt/ssd/Atenex/Atenex_nova/docs/research/derecho/execution-progress-v2.json (agy_reviews.calibration_outcome)",
+    "step_5": 0.889,
+    "minimax_m3_1": 0.667,
+    "mistral_large_4": 0.822,
+    "gemini_3_8_flash_a_b": [
+     0.814,
+     0.837
+    ]
+   }
+  },
+  "agreement_figures": {
+   "rows": [
+    {
+     "experiment": "piloto R y A (22 lotes Claude)",
+     "reviewer_primary_agreement": "1268/1298 (97,7 %)",
+     "disagreement_rows": 573,
+     "coordinator_entries": "586 (241 a, 345 b; 145 con correcciones; 33 de consistencia; 7 de auditoría)",
+     "changed_against_both": 10,
+     "controls": "120/120",
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/report.md"
+    },
+    {
+     "experiment": "etapa D a nivel de respuesta",
+     "reviewer_primary_agreement": 0.9873,
+     "observed_rows": 216,
+     "decided_rows": 114,
+     "changed_against_both": 2,
+     "controls": "20/20",
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/gate-decision-d-answer-level.json"
+    },
+    {
+     "experiment": "contrato v2",
+     "reviewer_primary_agreement": 0.9152,
+     "observed_rows": 108,
+     "decided_rows": 61,
+     "changed_against_both": 1,
+     "controls": "10/10",
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/answer-v2/decision-v1.json"
+    }
+   ],
+   "semantic_audit": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-adjudication-audit-v1/semantic-audit-scores.json",
+    "auditor": "claude-opus-5-5",
+    "strata": {
+     "R-concordant": {
+      "primary_agreement": 1.0,
+      "kappa": 1.0,
+      "conclusion": 0.975,
+      "material_error": 1.0,
+      "coverage": 1.0
+     },
+     "R-decided": {
+      "primary_agreement": 1.0,
+      "kappa": 1.0,
+      "conclusion": 0.95,
+      "material_error": 1.0,
+      "coverage": 0.975
+     },
+     "A-concordant": {
+      "primary_agreement": 1.0,
+      "kappa": 1.0,
+      "conclusion": 0.925,
+      "material_error": 0.95,
+      "coverage": 1.0
+     },
+     "A-decided": {
+      "primary_agreement": 0.975,
+      "kappa": 0.875,
+      "conclusion": 0.95,
+      "material_error": 0.9,
+      "coverage": 0.875
+     }
+    },
+    "n_per_stratum": 40
+   },
+   "relevance_reviewer_calibration_D": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/preregistration-amendment-1.md",
+    "sonnet": {
+     "agreement": 0.845,
+     "kappa": 0.691
+    },
+    "haiku": {
+     "agreement": 0.877,
+     "kappa": 0.735
+    },
+    "threshold": "0,90 / 0,75",
+    "outcome": "fallida; métrica cambiada a evidencia de referencia"
+   }
+  },
+  "bootstrap": {
+   "answer_level": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/code/contrasts.py",
+    "unit": "caso",
+    "procedure": "por caso, tasa media de cada brazo sobre sus salidas (semillas y repeticiones); diferencia por caso; remuestreo de casos con reemplazo",
+    "replicates": 10000,
+    "interval": "percentil, índices 250 y 9749 de las medias ordenadas",
+    "rng": "random.Random(20261111) en el piloto R/A"
+   },
+   "evidence_level": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/code/evaluate.py",
+    "unit": "pregunta elegible",
+    "procedure": "diferencia por pregunta (estudiantes: media de 3 semillas por pregunta), remuestreo de preguntas",
+    "replicates": 10000,
+    "rng": "random.Random(20261111) en etapa D; segundo generador 20261112 en Jev; 20261113 + índice del contraste en aj09"
+   },
+   "multiplicity": "sin corrección",
+   "audit_extras": {
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/d-distillation-v1/independent-audit-v1.json",
+    "items": [
+     "IC BCa",
+     "permutación por cambio de signo",
+     "dejar una pregunta fuera",
+     "Bonferroni para 2 contrastes"
+    ]
+   }
+  },
+  "decision_vocabulary": {
+   "superiority": ">= +2 pp (o +5 pp donde se preregistró) con IC que excluye 0",
+   "non_inferiority": "límite inferior del IC >= -2 pp",
+   "inconclusive": "IC incluye 0"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "25-integracion-en-producto",
+ "status": "Verified",
+ "date": "2026-11-13",
+ "data_role": "entradas de desarrollo registradas (answer-v2/run-v1: 108 trabajos; retrieval-lay-v1: 72 preguntas x 3 versiones); sin prueba reservada",
+ "method": "comparación exacta (texto, digest JSON canónico, igualdad de objetos y listas) de la salida de los módulos de producto con la salida registrada; sin IC (recuentos exactos)",
+ "file_sha256": {
+  "integration-v1/equivalence-v2.json": "47c6e9bd57d94dea73dd8eac9ba60f4982a5bf2f5db182fea6beb17a4aa7753e",
+  "integration-v1/equivalence-v1.json": "c755aebaeb4b9c7eff16d428aa631bcf615eb97f913d76d418b1b5bb77ef2d66",
+  "integration-v1/live-smoke-v1.json": "5faa0f7879d7429bd4293cb41164f1c4711e2d7c64f1edf5f38cbf15a80e330a",
+  "integration-v2/equivalence-after-generalization.json": "ce1b728c706fc1271aa5f30af5c96ac5f709388790edfe9f819ab8a235744d8b"
+ },
+ "product_files_sha256": {
+  "integration": {
+   "domain/answer_contract.py": "641999355a8fbfbbaef01dc9b3789b9b37863c69bf78561351d6dd2ae0bebddd",
+   "domain/retrieval_policy.py": "88948796f698b3248aa43b47ee31088a2382219fc98f302411809ef3d3c0efcd",
+   "application/answer_legal_question.py": "dfef7af7ed2e66a17b75d75e2a30f3fe405fa7233519db7935e2d45ca98d778a",
+   "infrastructure/ollama_generator.py": "36a60cb6e43190fba272cda4afd2b1f67ac43dae6fa4fa6cc4e4773417d10dfa"
+  },
+  "after_generalization": {
+   "domain/answer_contract.py": "5c882be8e1e642f7306f141152f92bf053eedfb7a94156de3cfce97ea662a630",
+   "domain/retrieval_policy.py": "e406c3c5508b5720f5d5068bd75a9cf9ff908160ad98b1c0e774fd0a6dd85912",
+   "application/answer_legal_question.py": "973bed27ac7640a3834a6fda3ff930147920f862ab210bc7d98fa4f92898f741",
+   "infrastructure/ollama_generator.py": "522b916edb284d85ff5386fe877fdc8c684f802ee7c80dd5a97a7a1a5c8f8bbf"
+  }
+ },
+ "tables": {
+  "equivalencia": {
+   "rows": [
+    {"stage":"integration","check":"answer_contract.v2_prompt_identical","identical":108,"n":108,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"answer_contract.v1_prompt_sha_identical","identical":108,"n":108,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"answer_contract.v2_response_identical","identical":108,"n":108,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"answer_contract.v2_traces_identical","identical":108,"n":108,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"final_list Q5|BGE-FT","identical":216,"n":216,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"final_list Q5|S-Jev","identical":216,"n":216,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"final_list Q0|BGE-FT","identical":216,"n":216,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"final_list Q0|S-Jev","identical":216,"n":216,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"first_stage original Q2_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"first_stage original Q0_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"first_stage tier1 Q2_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"first_stage tier1 Q0_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"first_stage tier2 Q2_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"integration","check":"first_stage tier2 Q0_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v2.json"},
+    {"stage":"after_generalization","check":"answer_contract.v2_prompt_identical","identical":108,"n":108,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"answer_contract.v1_prompt_sha_identical","identical":108,"n":108,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"answer_contract.v2_response_identical","identical":108,"n":108,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"answer_contract.v2_traces_identical","identical":108,"n":108,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"final_list Q5|BGE-FT","identical":216,"n":216,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"final_list Q5|S-Jev","identical":216,"n":216,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"final_list Q0|BGE-FT","identical":216,"n":216,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"final_list Q0|S-Jev","identical":216,"n":216,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"first_stage original Q2_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"first_stage original Q0_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"first_stage tier1 Q2_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"first_stage tier1 Q0_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"first_stage tier2 Q2_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"},
+    {"stage":"after_generalization","check":"first_stage tier2 Q0_pool_identical","identical":72,"n":72,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v2/equivalence-after-generalization.json"}
+   ]
+  },
+  "equivalencia_v1_sustituida": {
+   "note": "hash de texto crudo en lugar del digest canónico; sustituida por equivalence-v2.json (equivalence-v1-NOTE.json)",
+   "answer_contract": {"jobs": 108, "v2_prompt_identical": 0, "v1_prompt_sha_identical": 0, "v2_response_identical": 108, "v2_traces_identical": 108},
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/equivalence-v1.json"
+  },
+  "prueba_en_vivo": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/integration-v1/live-smoke-v1.json",
+   "rows": [
+    {"item":"PE-P01-A-003|tier2","kind":"rewrite /api/chat","identical":false},
+    {"item":"PE-P01-A-009|tier2","kind":"rewrite /api/chat","identical":false},
+    {"item":"PE-P01-A-013|tier2","kind":"rewrite /api/chat","identical":false},
+    {"item":"PE-P01-A-013","kind":"answer /api/generate","identical":true},
+    {"item":"PE-P01-A-014","kind":"answer /api/generate","identical":true}
+   ]
+  },
+  "replica_reformulacion_codigo_producto": {
+   "rows": [
+    {"check":"first_stage_draw1","pool_identical":{"original":"72/72","tier1":"72/72","tier2":"72/72"},"clean_rewrite_identical":"216/216","source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/retrieval-lay-v1-rewrite-variance/checks/first-stage-draw1.json"},
+    {
+     "check": "pipeline_draw1",
+     "arms": {
+      "Q5|BGE-FT": {"final_lists_identical": "216/216", "metric_mismatches": 0},
+      "Q5|S-Jev": {"final_lists_identical": "216/216", "metric_mismatches": 0},
+      "Q0|BGE-FT": {"final_lists_identical": "216/216", "metric_mismatches": 0},
+      "Q0|S-Jev": {"final_lists_identical": "216/216", "metric_mismatches": 0},
+      "Q2|BGE-FT": {"final_lists_identical": "216/216", "metric_mismatches": 0},
+      "Q2|S-Jev": {"final_lists_identical": "216/216", "metric_mismatches": 0},
+      "Q2|none": {"final_lists_identical": "216/216", "metric_mismatches": 0},
+      "Q0|none": {"final_lists_identical": "216/216", "metric_mismatches": 0}
+     },
+     "primary_and_guard_equal_recorded_decision": true,
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/retrieval-lay-v1-rewrite-variance/checks/pipeline-draw1.json"
+    },
+    {
+     "check": "product_version_crosscheck",
+     "declared": "88948796f698b3248aa43b47ee31088a2382219fc98f302411809ef3d3c0efcd",
+     "refactored": "e406c3c5508b5720f5d5068bd75a9cf9ff908160ad98b1c0e774fd0a6dd85912",
+     "identical_per_draw": {
+      "1": {"pool": 216, "Q2|BGE-FT": 216, "Q2|S-Jev": 216, "Q5|BGE-FT": 216, "Q5|S-Jev": 216, "n": 216},
+      "2": {"pool": 216, "Q2|BGE-FT": 216, "Q2|S-Jev": 216, "Q5|BGE-FT": 216, "Q5|S-Jev": 216, "n": 216},
+      "3": {"pool": 216, "Q2|BGE-FT": 216, "Q2|S-Jev": 216, "Q5|BGE-FT": 216, "Q5|S-Jev": 216, "n": 216},
+      "4": {"pool": 216, "Q2|BGE-FT": 216, "Q2|S-Jev": 216, "Q5|BGE-FT": 216, "Q5|S-Jev": 216, "n": 216},
+      "5": {"pool": 216, "Q2|BGE-FT": 216, "Q2|S-Jev": 216, "Q5|BGE-FT": 216, "Q5|S-Jev": 216, "n": 216}
+     },
+     "Q0_lists_identical": "432/432",
+     "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/retrieval-lay-v1-rewrite-variance/checks/product-version-crosscheck.json"
+    }
+   ]
+  },
+  "suites_publicas_reproduccion": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lrb/retrieval-pack-F.json#reproduces_generated_files",
+   "row": {"compared": 27, "same_order_top100": 27, "same_pack": 27}
+  },
+  "pruebas_software_registradas": {
+   "source": "/mnt/ssd/Atenex/Atenex_nova/docs/research/derecho/execution-progress-v2.json#product_integration_2026_11_13",
+   "note": "no reejecutadas para este catálogo",
+   "integration": {"new": 29, "legal_unit_total_passed": 291, "ruff": "clean", "mypy": "clean (23 files)"},
+   "generalization": "492 unit + 33 integration passed",
+   "context_window_budget": "tests/unit/test_context_budget.py 10; unit suite 532 passed, integration 33 passed"
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "slug": "24-suites-publicas",
+ "status": "Implemented",
+ "date": "2026-11-13",
+ "data_role": "suites públicas en inglés; no es la prueba reservada peruana",
+ "freeze_sha256": {"aj10-closure-v2": "0509825ab65f85c93e44d15f571d0c94dd1aee2f337d124728361ed5b6601660"},
+ "paid_api_spend_usd": 0,
+ "tables": {
+  "lrb_recuperacion_empaquetado": {
+   "suite": "isaacus/legal-rag-bench db0b31dc6d195ce9916897e1ac5e4e6209736c8a test",
+   "n": 50,
+   "rows": [
+    {"system":"F","n":50,"hit@1":0.24,"hit@5":0.54,"hit@10":0.6,"gold_in_pack":0.72,"packed_passages":24.08,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lrb/retrieval-pack-F.json"},
+    {"system":"B","n":50,"hit@1":0.24,"hit@5":0.52,"hit@10":0.58,"gold_in_pack":0.54,"packed_passages":6.94,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lrb/retrieval-pack-B.json"},
+    {"system":"BM25 (mismas 50)","n":50,"hit@1":0.22,"hit@5":0.24,"hit@10":0.28,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lrb/bm25-same-sample.json"},
+    {"system":"BM25 (100 de test)","n":100,"mrr":0.2657020460790866,"hit@1":0.2,"hit@5":0.32,"hit@10":0.36,"hit@20":0.43,"hit@100":0.68,"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/legal-rag-bench-bm25-v1/metrics.json"}
+   ]
+  },
+  "lrb_contrastes_pareados": {
+   "method": "bootstrap de casos pareado, 10000, semilla 20261114, percentil; calculado en este catálogo (no en la fuente) desde las filas por pregunta",
+   "sources": ["/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lrb/retrieval-pack-F.json", "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lrb/retrieval-pack-B.json", "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/legal-rag-bench-bm25-v1/results.json", "/mnt/ssd/Investigación en Derecho/Atenex-juridico/public-datasets/legal-rag-bench/qa.jsonl"],
+   "rows": [
+    {"contrast":"F-B hit@1","estimate":0.0,"ci95":[0.0,0.0],"a_gt_b":0,"a_lt_b":0,"n":50},
+    {"contrast":"F-B hit@5","estimate":0.02,"ci95":[0.0,0.06],"a_gt_b":1,"a_lt_b":0,"n":50},
+    {"contrast":"F-B hit@10","estimate":0.02,"ci95":[0.0,0.06],"a_gt_b":1,"a_lt_b":0,"n":50},
+    {"contrast":"F-B gold_in_pack","estimate":0.18,"ci95":[0.08,0.28],"a_gt_b":9,"a_lt_b":0,"n":50},
+    {"contrast":"F-BM25 hit@1","estimate":0.02,"ci95":[-0.06,0.12],"a_gt_b":3,"a_lt_b":2,"n":50},
+    {"contrast":"B-BM25 hit@1","estimate":0.02,"ci95":[-0.06,0.12],"a_gt_b":3,"a_lt_b":2,"n":50},
+    {"contrast":"F-BM25 hit@5","estimate":0.3,"ci95":[0.16,0.44],"a_gt_b":16,"a_lt_b":1,"n":50},
+    {"contrast":"B-BM25 hit@5","estimate":0.28,"ci95":[0.14,0.42],"a_gt_b":15,"a_lt_b":1,"n":50},
+    {"contrast":"F-BM25 hit@10","estimate":0.32,"ci95":[0.16,0.48],"a_gt_b":18,"a_lt_b":2,"n":50},
+    {"contrast":"B-BM25 hit@10","estimate":0.3,"ci95":[0.16,0.44],"a_gt_b":17,"a_lt_b":2,"n":50}
+   ]
+  },
+  "lrb_respuestas_F_qwen3_8b": {
+   "n": 27,
+   "labels": {"correct": 13, "partially_correct": 7, "incorrect": 7},
+   "correct_rate": 0.48148148148148145,
+   "correct_rate_ci95": [0.2962962962962963, 0.6666666666666666],
+   "ci_method": "case bootstrap (fuente)",
+   "correct_or_partial_rate": 0.7407407407407407,
+   "raw_agreement": 0.9259259259259259,
+   "adjudicated": 2,
+   "reviewers": {"A": "Claude Code subagent (Opus 5.5)", "B": "Claude Code subagent (Sonnet)"},
+   "means": {"parsed": 0.9629629629629629, "hit@1": 0.18518518518518517, "hit@5": 0.48148148148148145, "hit@10": 0.5925925925925926, "gold_in_pack": 0.7407407407407407, "gold_cited": 0.5555555555555556, "abstained": 0},
+   "packed_passages_median": 23,
+   "prompt_tokens_median": 12178,
+   "cost_seconds": {"p50_seconds": 57.99523329734802, "p95_seconds": 277.01525354385376, "sum_seconds": 2394.8141436576843},
+   "cost_note": "contaminado por contención externa de GPU (adenda 4)",
+   "F_minus_B": "not_evaluated (no condition-B answers; Ollama service stopped by the host)",
+   "sources": ["/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lrb/metrics-F.json", "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lrb/metrics-review-F.json"]
+  },
+  "lbr_mini_recuperacion_empaquetado_F": {
+   "n": 40,
+   "means": {"top5_precision": 0.03812110195640756, "top5_recall": 0.30565323100604613, "packed_char_recall": 0.8297165588257179, "packed_passages": 38.95},
+   "per_subset": {
+    "privacy_qa": {"top5_precision": 0.04496487657563025, "top5_recall": 0.4151006008984895, "packed_char_recall": 0.9794871794871794},
+    "contractnli": {"top5_precision": 0.02873046875, "top5_recall": 0.2363265306122449, "packed_char_recall": 0.8547528517110267},
+    "maud": {"top5_precision": 0.0401171875, "top5_recall": 0.13461501125057743, "packed_char_recall": 0.5455615548611992},
+    "cuad": {"top5_precision": 0.038671875, "top5_recall": 0.43657078126287263, "packed_char_recall": 0.9390646492434663}
+   },
+   "bm25_same_queries": {
+    "matched": 40,
+    "n": 40,
+    "atenex_F_top5": {"precision": 0.03812110195640756, "recall": 0.30565323100604613},
+    "bm25_top5_same_queries": {"precision": 0.026815658862412932, "recall": 0.23977258972191798}
+   },
+   "ci": "no medido",
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/runs/lbr/retrieval-pack-F.json"
+  },
+  "lbr_bm25_suite": {
+   "rows": [
+    {"suite":"LegalBench-RAG mini","queries":776,"documents":72,"macro":{"precision":0.020814519410862327,"recall":0.18819594448533636},"per_subset":{"privacy_qa":{"precision":0.034476770259981054,"recall":0.1972831705360357},"contractnli":{"precision":0.02972800039369891,"recall":0.36259706756365534},"maud":{"precision":0.0016762644974226803,"recall":0.0064825809037987545},"cuad":{"precision":0.017377042492346655,"recall":0.18642095893785574}},"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/legalbenchrag-mini-bm25-v1/metrics.json"},
+    {"suite":"LegalBench-RAG full","queries":6889,"documents":714,"macro":{"precision":0.014300537721217898,"recall":0.11437005579404971},"per_subset":{"privacy_qa":{"precision":0.0339714435038715,"recall":0.19033853684011148},"contractnli":{"precision":0.0109076354888381,"recall":0.14312869436681402},"maud":{"precision":0.001446221032035766,"recall":0.0066028634353521385},"cuad":{"precision":0.01087685086012623,"recall":0.11741012853392119}},"source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/legalbenchrag-full-bm25-v1/metrics.json"}
+   ]
+  },
+  "contractnli_priors": {
+   "documents": 123,
+   "decisions": 2091,
+   "rows": [
+    {"control":"global_prior","accuracy":0.46293639406982307,"macro_f1":0.2109621880788929},
+    {"control":"hypothesis_prior","accuracy":0.6594930655188905,"macro_f1":0.6167786400878089}
+   ],
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/contract-nli-prior-v1/metrics.json"
+  },
+  "autoais_smoke": {
+   "v1": "failed (RuntimeError de dispositivos al atar pesos)",
+   "v2_rows": [
+    {"control":"positive","expected":1,"raw":"1"},
+    {"control":"number_changed","expected":0,"raw":"0"},
+    {"control":"negation_changed","expected":0,"raw":"0"},
+    {"control":"unsupported","expected":0,"raw":"0"}
+   ],
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/autoais-smoke-v2/rows.json"
+  },
+  "no_ejecutado": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj10-closure-v2/report-skeleton.json",
+   "rows": [
+    {"branch":"LRB generación B y F−B","status":"Planned","reason":"Ollama del host detenido 23:19:24Z (adenda 5); luego decisión del usuario de no completar con generador local"},
+    {"branch":"LRB 23 respuestas F restantes","status":"Planned","reason":"mismo corte; decisión de alcance"},
+    {"branch":"LBR mini generación y tramos citados","status":"Planned","reason":"mismo corte; decisión de alcance"},
+    {"branch":"ContractNLI extremo a extremo","status":"Planned","reason":"sin adaptador NLI a nivel de documento"},
+    {"branch":"FiscalQA Pro","status":"Verified (solo artefactos)","reason":"requiere perfil francés y filtro de versión por fecha"},
+    {"branch":"COLIEE 2026","status":"Planned","reason":"formulario exige firmante con nombre"},
+    {"branch":"ALCE","status":"Planned","reason":"solo arranque de AutoAIS (4/4 controles)"}
+   ]
+  }
+ }
+}

@@ -1,0 +1,164 @@
+ M README.md
+ M backend/atenex_nova/application/orchestrators/answer_orchestrator.py
+ M backend/atenex_nova/application/orchestrators/retrieval_orchestrator.py
+ M backend/atenex_nova/application/policies/context_packing_policy.py
+ M backend/atenex_nova/application/services/document_service.py
+ M backend/atenex_nova/application/services/import_session_service.py
+ M backend/atenex_nova/domain/entities/citation.py
+ M backend/atenex_nova/domain/entities/document.py
+ M backend/atenex_nova/domain/entities/evidence_item.py
+ M backend/atenex_nova/infrastructure/db/models/tables.py
+ M backend/atenex_nova/infrastructure/db/repositories/sql_citation_repo.py
+ M backend/atenex_nova/infrastructure/db/repositories/sql_document_repo.py
+ M backend/atenex_nova/infrastructure/db/session.py
+ M backend/atenex_nova/infrastructure/llm/llm_gateway.py
+ M backend/atenex_nova/main.py
+ M backend/atenex_nova/presentation/api/dto/schemas.py
+ M backend/atenex_nova/presentation/api/routers/answers.py
+ M backend/atenex_nova/presentation/api/routers/collections.py
+ M backend/atenex_nova/presentation/api/routers/documents.py
+ M backend/atenex_nova/presentation/api/routers/health.py
+ M backend/atenex_nova/presentation/api/routers/observability.py
+ M backend/atenex_nova/presentation/api/routers/queries.py
+ M backend/atenex_nova/shared/config/settings.py
+ M backend/scripts/serve_repo_context_mcp.sh
+D  backend/test_docling.py
+D  backend/test_out.json
+D  backend/test_reranker.py
+D  backend/test_sample.md
+D  backend/test_splade.py
+ M backend/tests/integration/test_database_bootstrap_migrations.py
+ M backend/tests/integration/test_multi_query_retrieval.py
+ M backend/tests/unit/test_context_packing_policy.py
+D  backend/update_mem_enrichment.py
+D  backend/update_orchestrator.py
+ M docs/README.md
+ M docs/api-endpoints.md
+ M docs/architecture-backend.md
+ M docs/architecture-frontend.md
+ M docs/architecture-repo-context.md
+ M docs/archive/README.md
+ M docs/auditoria-completa.md
+ M docs/auditoria-rag-respuestas-sota-2026-08-02.md
+ M docs/baseline.md
+ M docs/decisions/0001-repository-context-product.md
+ M docs/evaluation-repo-context.md
+ M docs/operations.md
+ M docs/plan-rag-sintesis-corpus.md
+ M docs/plan-repo-context-mcp.md
+ M docs/runbook-local.md
+ M docs/turboquant-integration.md
+ M frontend/src/components/AnswerPanel.tsx
+ M frontend/src/components/ChatMessage.tsx
+ M frontend/src/components/CitationSidebar.tsx
+ M frontend/src/components/ConversationThread.tsx
+ M frontend/src/components/DocumentTree.tsx
+ M frontend/src/components/EvidenceCard.tsx
+ M frontend/src/components/answerTrust.ts
+ M frontend/src/components/chatMessageText.ts
+ M frontend/src/pages/Pages.tsx
+ M frontend/src/services/api.ts
+ M frontend/src/styles/global.css
+ M frontend/src/types/api.ts
+ M frontend/tests/answerTrust.test.ts
+?? backend/atenex_nova/application/claim_support_judge.py
+?? backend/atenex_nova/application/evidence_answer.py
+?? backend/atenex_nova/application/passage_rerankers.py
+?? backend/atenex_nova/application/policies/corpus_profiles/
+?? backend/atenex_nova/application/policies/evidence_profiles.py
+?? backend/atenex_nova/application/policies/source_role_policy.py
+?? backend/atenex_nova/domain/services/answer_verification.py
+?? backend/atenex_nova/domain/services/claim_quote_guard.py
+?? backend/atenex_nova/domain/services/context_budget.py
+?? backend/atenex_nova/domain/services/evidence_packing.py
+?? backend/atenex_nova/domain/services/evidence_ranking.py
+?? backend/atenex_nova/domain/services/quote_anchor.py
+?? backend/atenex_nova/domain/services/sentence_citation.py
+?? backend/atenex_nova/domain/value_objects/evidence_profile.py
+?? backend/atenex_nova/infrastructure/llm/anthropic_adapter.py
+?? backend/atenex_nova/infrastructure/llm/gateway_factory.py
+?? backend/atenex_nova/infrastructure/llm/model_limits.py
+?? backend/atenex_nova/infrastructure/llm/ollama_text_generator.py
+?? backend/atenex_nova/infrastructure/llm/openai_compatible_adapter.py
+?? backend/atenex_nova/infrastructure/llm/token_counters.py
+?? backend/atenex_nova/infrastructure/rerankers/
+?? backend/atenex_nova/legal_evidence/
+?? backend/atenex_nova/presentation/api/mappers/answer_mapper.py
+?? backend/atenex_nova/presentation/api/routers/legal_sources.py
+?? backend/tests/conftest.py
+?? backend/tests/integration/test_legal_sources_full_app.py
+?? backend/tests/integration/test_sentence_citations_roundtrip.py
+?? backend/tests/unit/test_answer_contract_v2_production.py
+?? backend/tests/unit/test_answer_verification.py
+?? backend/tests/unit/test_context_budget.py
+?? backend/tests/unit/test_evidence_pipeline_generic.py
+?? backend/tests/unit/test_legal_answer_contract.py
+?? backend/tests/unit/test_legal_answer_use_case.py
+?? backend/tests/unit/test_legal_claim_quote_guard.py
+?? backend/tests/unit/test_legal_evidence_assessment.py
+?? backend/tests/unit/test_legal_evidence_bundle.py
+?? backend/tests/unit/test_legal_extension_boundary.py
+?? backend/tests/unit/test_legal_generation_store.py
+?? backend/tests/unit/test_legal_inventory_serialization.py
+?? backend/tests/unit/test_legal_joint_publication.py
+?? backend/tests/unit/test_legal_relation_resolution.py
+?? backend/tests/unit/test_legal_response_citations.py
+?? backend/tests/unit/test_legal_retrieval_policy.py
+?? backend/tests/unit/test_legal_sources_api.py
+?? backend/tests/unit/test_legal_sources_locator_api.py
+?? backend/tests/unit/test_legal_temporal_references.py
+?? backend/tests/unit/test_legal_temporal_resolution.py
+?? backend/tests/unit/test_openai_compatible_adapter.py
+?? backend/tests/unit/test_passage_rerankers.py
+?? backend/tests/unit/test_passage_reranking_orchestrator.py
+?? backend/tests/unit/test_pipeline_preset.py
+?? backend/tests/unit/test_quote_anchor.py
+?? backend/tests/unit/test_sentence_citations_api.py
+?? backend/tests/unit/test_source_roles.py
+?? backend/tests/unit/test_window_evidence.py
+?? docs/architecture/
+?? docs/archive/README-repo-context-2026-10-18.md
+?? docs/archive/api-endpoints-legal-sources-2026-11-14.md
+?? docs/archive/architecture-2026-11-13/
+?? docs/archive/architecture-backend-evidence-pipeline-2026-11-13.md
+?? docs/archive/legal-progress-before-a-selector-chain/
+?? docs/archive/legal-progress-before-a4-batch01-adjudication/
+?? docs/archive/legal-progress-before-a4-completion-recovery/
+?? docs/archive/legal-progress-before-a4-costs-and-r5-first-cycle/
+?? docs/archive/legal-progress-before-additional-complete/
+?? docs/archive/legal-progress-before-baseline-batch01/
+?? docs/archive/legal-progress-before-baseline-batch03-strong/
+?? docs/archive/legal-progress-before-baseline-batch06-strong-complete/
+?? docs/archive/legal-progress-before-baseline-complete/
+?? docs/archive/legal-progress-before-bootstrap-v3-recovery/
+?? docs/archive/legal-progress-before-controller-actions/
+?? docs/archive/legal-progress-before-development-split/
+?? docs/archive/legal-progress-before-e0-baseline-guard-fixes/
+?? docs/archive/legal-progress-before-e0-complete/
+?? docs/archive/legal-progress-before-e0-controls-complete/
+?? docs/archive/legal-progress-before-e0-final-audit/
+?? docs/archive/legal-progress-before-originals-local-publication/
+?? docs/archive/legal-progress-before-originals-readback/
+?? docs/archive/legal-progress-before-pilot-rank-complete/
+?? docs/archive/legal-progress-before-pinned-a4-runtime/
+?? docs/archive/legal-progress-before-pinned-source-api/
+?? docs/archive/legal-progress-before-primary-ranks-and-a3/
+?? docs/archive/legal-progress-before-r-continuation-runtime/
+?? docs/archive/legal-progress-before-r-first-completion/
+?? docs/archive/legal-progress-before-r-first-fit/
+?? docs/archive/legal-progress-before-r-laya-zs/
+?? docs/archive/legal-progress-before-r-second-seed-completion/
+?? docs/archive/legal-progress-before-r-supervision-adjudication/
+?? docs/archive/legal-progress-before-response-citation-contract/
+?? docs/archive/legal-progress-before-review-runtime-isolation/
+?? docs/archive/legal-progress-before-selector-complete-and-r-generation/
+?? docs/archive/legal-progress-before-strong-complete/
+?? docs/archive/limpieza-2026-11-14/
+?? docs/archive/plan-atenex-juridico-pre-deep-research-2026-10-18.md
+?? docs/decisions/0008-document-memory-framework.md
+?? docs/documentation-map.md
+?? docs/plan-atenex-juridico.md
+?? docs/plan-version-final-2026-11-14.md
+?? docs/research/
+?? docs/vision-atenex.md
+?? scripts/

@@ -1,0 +1,533 @@
+{
+  "date": "2026-10-18",
+  "method": "All inventoried Markdown bytes scanned; hashes are integrity evidence, not semantic validation.",
+  "documents": [
+    {
+      "path": ".agents/skills/atenex-repo-context/SKILL.md",
+      "sha256": "b6733e28ecea01f5973a1165f2fe437e66f67324a94bfa73032e6ead33b5d3f8",
+      "bytes": 3267,
+      "lines": 60,
+      "words_whitespace": 443,
+      "role": "Skill local"
+    },
+    {
+      "path": ".claude/skills/atenex-repo-context/SKILL.md",
+      "sha256": "507494c8be3bc5fa735d193696be89066d935146b520a851a6b46e8d4c166545",
+      "bytes": 677,
+      "lines": 11,
+      "words_whitespace": 73,
+      "role": "Skill local"
+    },
+    {
+      "path": ".github/prompts/ui-ux-pro-max/PROMPT.md",
+      "sha256": "ac2ea242f3e700cf7bb6925b9f91aaa51d7c537340da543bf0ce4fe1eb0cbf62",
+      "bytes": 10823,
+      "lines": 288,
+      "words_whitespace": 1494,
+      "role": "Herramienta de diseño"
+    },
+    {
+      "path": ".github/skills/ui-ux-pro-max/SKILL.md",
+      "sha256": "2c527535ec38b148bc05cf23d936df8f3b6cb728ca5960f299eb0348a0d6c30b",
+      "bytes": 1577,
+      "lines": 36,
+      "words_whitespace": 174,
+      "role": "Herramienta de diseño"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "1b1d929ba2dcdf2395e55008bbcd7b74c59ea7988689a03f10cf368135ad0691",
+      "bytes": 8157,
+      "lines": 191,
+      "words_whitespace": 1046,
+      "role": "Acuerdos de trabajo"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      "bytes": 11,
+      "lines": 1,
+      "words_whitespace": 1,
+      "role": "Acuerdos de trabajo"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1d495502551eb148e3fd226255ec636fa0873d211d245889863d138a233b3b69",
+      "bytes": 7007,
+      "lines": 119,
+      "words_whitespace": 870,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "backend/test_sample.md",
+      "sha256": "97678ebfe7f2b4d5f45ea494aed16f570cbd526bdacad1164f2e7f19dd36889e",
+      "bytes": 69,
+      "lines": 6,
+      "words_whitespace": 18,
+      "role": "Fixture"
+    },
+    {
+      "path": "design-system/atenex-nova/MASTER.md",
+      "sha256": "da9d2278204cb85a823a296af90b3dc4488bac72d7741a0fdb523c3a95fe4976",
+      "bytes": 6675,
+      "lines": 206,
+      "words_whitespace": 883,
+      "role": "Diseño"
+    },
+    {
+      "path": "design-system/atenex-nova/pages/collections.md",
+      "sha256": "048e859b08a0dce3998f808c43940eccc1abce185f3b04af561d6b0cd6cc551a",
+      "bytes": 1195,
+      "lines": 47,
+      "words_whitespace": 165,
+      "role": "Diseño"
+    },
+    {
+      "path": "design-system/atenex-nova/pages/query.md",
+      "sha256": "5c979f7091528f0f871ef68cec59332693ac52b342ef7ed6e119c733ac20965c",
+      "bytes": 2800,
+      "lines": 53,
+      "words_whitespace": 390,
+      "role": "Diseño"
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "a51ec4a50050410a09295c5648c93f4defe9cedf58bc796549bff1d6ed31c7b9",
+      "bytes": 6506,
+      "lines": 111,
+      "words_whitespace": 756,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/api-endpoints.md",
+      "sha256": "55cc87e34cddd716790c4aad961981f780d523c70425178e93750c53018f76ab",
+      "bytes": 7184,
+      "lines": 168,
+      "words_whitespace": 983,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/architecture-backend.md",
+      "sha256": "a311466904a4040280a5950b282ec8a2b41fa9105bf835010f81d53d67955fe6",
+      "bytes": 15033,
+      "lines": 282,
+      "words_whitespace": 1878,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/architecture-frontend.md",
+      "sha256": "fea6c9ed9589bb410df01481eb8f28777954c9cd4f0fa5dd39672dd3b21cca3e",
+      "bytes": 7339,
+      "lines": 183,
+      "words_whitespace": 918,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/architecture-repo-context.md",
+      "sha256": "8ca15fa8e4651a04bbd1a1810cb62a5451611984bbc79b7dc13a72a931109e5e",
+      "bytes": 20892,
+      "lines": 486,
+      "words_whitespace": 2846,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/archive/README-repo-context-2026-10-18.md",
+      "sha256": "578d73734dfa8e5e13b9d2be26d12d446e8f187ae8f48a7629fc874add4a2ee3",
+      "bytes": 19139,
+      "lines": 366,
+      "words_whitespace": 2495,
+      "role": "Archivo"
+    },
+    {
+      "path": "docs/archive/README.md",
+      "sha256": "d5b05a00b5bb1a919ec6ac5b99dafc127de48969fc3324ceb6ce257c5f12ea5f",
+      "bytes": 1812,
+      "lines": 34,
+      "words_whitespace": 221,
+      "role": "Archivo"
+    },
+    {
+      "path": "docs/archive/plan-atenex-juridico-pre-deep-research-2026-10-18.md",
+      "role": "Archivo",
+      "sha256": "9b8627a443912cdaf3a847ed7d51bd7bcb5268ceb2049e1f9aa55738698dfa9d",
+      "bytes": 30644,
+      "lines": 416,
+      "words_whitespace": 4103
+    },
+    {
+      "path": "docs/archive/rag-v0/AGENTS-rag-documental.md",
+      "sha256": "52914e3a62224c7e6a6423176e5c8be8493bd9390f066296158f008f94f0ffc4",
+      "bytes": 6748,
+      "lines": 70,
+      "words_whitespace": 720,
+      "role": "Archivo"
+    },
+    {
+      "path": "docs/archive/rag-v0/README-rag-documental.md",
+      "sha256": "61e01d724a438cba7a1271732e2b025170e55b319b960146eb8642170e5e0a2a",
+      "bytes": 21249,
+      "lines": 495,
+      "words_whitespace": 2793,
+      "role": "Archivo"
+    },
+    {
+      "path": "docs/archive/rag-v0/atenex-rag-audit-diagrams.md",
+      "sha256": "508ddf2a81d7b83217e35e8b69623794b44013a58fcf8834a6b22b2b869a3a4f",
+      "bytes": 22403,
+      "lines": 542,
+      "words_whitespace": 2721,
+      "role": "Archivo"
+    },
+    {
+      "path": "docs/archive/rag-v0/auditoria-completa-2026-06-16.md",
+      "sha256": "c85fe8e7b4ff40c329f6fb54e40b830cc72d88579307a320b68955938475d231",
+      "bytes": 60176,
+      "lines": 902,
+      "words_whitespace": 7396,
+      "role": "Archivo"
+    },
+    {
+      "path": "docs/archive/rag-v0/baseline-rag-documental.md",
+      "sha256": "83980df0595494d0de71529b921e07466aa492a27bca0df655859d819e85d2b1",
+      "bytes": 21562,
+      "lines": 451,
+      "words_whitespace": 2970,
+      "role": "Archivo"
+    },
+    {
+      "path": "docs/archive/rag-v0/plan-correccion-vecquant-operacional.md",
+      "sha256": "1c030b91737017c6a1a5f03b63f1c340d43c44a48ee9a7be3789db96e50879cc",
+      "bytes": 28799,
+      "lines": 832,
+      "words_whitespace": 3722,
+      "role": "Archivo"
+    },
+    {
+      "path": "docs/auditoria-completa.md",
+      "sha256": "814b2a68910498f412f797222d2de158ed230c795c776edceb065a4fe74cc9e5",
+      "bytes": 16885,
+      "lines": 214,
+      "words_whitespace": 2319,
+      "role": "Evidencia fechada"
+    },
+    {
+      "path": "docs/auditoria-rag-respuestas-sota-2026-08-02.md",
+      "sha256": "503ee51bce68c443172ddae57dc73ae8219f5a4ece3ad0e84f0b96b2a226425b",
+      "bytes": 51378,
+      "lines": 1111,
+      "words_whitespace": 6817,
+      "role": "Evidencia fechada"
+    },
+    {
+      "path": "docs/baseline.md",
+      "sha256": "09b9e8d61689fb66b8df249dc712544bcf54b182a29c3ee1d05f801a5b9bf022",
+      "bytes": 17366,
+      "lines": 315,
+      "words_whitespace": 2324,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/decisions/0001-repository-context-product.md",
+      "sha256": "5214fbedadd2012d7d6c41269ff244ec2ad08fc3bafc8b6c69d33af820633b4f",
+      "bytes": 2667,
+      "lines": 63,
+      "words_whitespace": 364,
+      "role": "Decisión"
+    },
+    {
+      "path": "docs/decisions/0002-sqlite-core-index.md",
+      "sha256": "353d507f8f89e587fbf9aee07b18858c318f293578e88532f40e02c8777128fb",
+      "bytes": 2395,
+      "lines": 60,
+      "words_whitespace": 317,
+      "role": "Decisión"
+    },
+    {
+      "path": "docs/decisions/0003-atomic-index-generations.md",
+      "sha256": "ec85a18f762b1324dc759adfa6e3638433fda49b98bace435135c0227cc33826",
+      "bytes": 2710,
+      "lines": 65,
+      "words_whitespace": 375,
+      "role": "Decisión"
+    },
+    {
+      "path": "docs/decisions/0004-read-only-mcp-surface.md",
+      "sha256": "52fc3423415a477364db95ea389b96db72cdc76d5ee4d6065033152c56adad39",
+      "bytes": 2302,
+      "lines": 61,
+      "words_whitespace": 324,
+      "role": "Decisión"
+    },
+    {
+      "path": "docs/decisions/0005-source-worktree-authority.md",
+      "sha256": "f718f3931ddaf09da530f0a53df9ea495027ea8c9e6d0f724b16520a8e53fcb4",
+      "bytes": 2433,
+      "lines": 59,
+      "words_whitespace": 342,
+      "role": "Decisión"
+    },
+    {
+      "path": "docs/decisions/0006-optional-semantic-retrieval.md",
+      "sha256": "9eb681a2efb6b62f0e07ccb204abced806d385188c81d2022c1052ababf9a419",
+      "bytes": 2580,
+      "lines": 67,
+      "words_whitespace": 346,
+      "role": "Decisión"
+    },
+    {
+      "path": "docs/decisions/0007-required-semantic-retrieval.md",
+      "sha256": "a70e66ad4806558326ef202421d1ad9d20a9c7ba7e6d7dec51c4b27a6531a609",
+      "bytes": 2368,
+      "lines": 48,
+      "words_whitespace": 307,
+      "role": "Decisión"
+    },
+    {
+      "path": "docs/decisions/0008-document-memory-framework.md",
+      "sha256": "568b7da50b6a27b1f910db712edb046e48a4b0e0b346477276025ae7c2cd197a",
+      "bytes": 1837,
+      "lines": 36,
+      "words_whitespace": 247,
+      "role": "Decisión"
+    },
+    {
+      "path": "docs/documentation-map.md",
+      "sha256": "df0bb836a2463c702d546953318e120efd9453c020bcca84ade4aa341072821e",
+      "bytes": 13929,
+      "lines": 107,
+      "words_whitespace": 1441,
+      "role": "Inventario"
+    },
+    {
+      "path": "docs/evaluation-repo-context.md",
+      "sha256": "511144cd68e64a867b6e6e5327d3874d92ff96efc3b826164d63a88f9d3dbc8c",
+      "bytes": 19567,
+      "lines": 431,
+      "words_whitespace": 2716,
+      "role": "Evaluación"
+    },
+    {
+      "path": "docs/indexing-and-storage.md",
+      "sha256": "9b471e7d4f1b41563f9128c86dca4dd3c0cafc3234369763c494dd2c890816e5",
+      "bytes": 7944,
+      "lines": 175,
+      "words_whitespace": 1111,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/jobs-and-workers.md",
+      "sha256": "b5535c0a5847feabd84c34708eca6746f89af87caf3756ea8f8089161935cf3c",
+      "bytes": 10526,
+      "lines": 281,
+      "words_whitespace": 1357,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/mcp-tools.md",
+      "sha256": "001f809c07f0bdd6dd559b2b6e12fab20d4052e12d49db45f87ff1114097256e",
+      "bytes": 17733,
+      "lines": 513,
+      "words_whitespace": 2430,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/operations.md",
+      "sha256": "6fd0c2d0174965ed7321cdf6dbf01e054212d52fffc31dc6056dd27ca3bc563e",
+      "bytes": 7995,
+      "lines": 193,
+      "words_whitespace": 1013,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/plan-atenex-juridico.md",
+      "role": "Plan",
+      "sha256": "c0cce154e242d65ad05f7ecf8ebd98ac3f33263ac6ff8480c46da9d9e0014e90",
+      "bytes": 67623,
+      "lines": 927,
+      "words_whitespace": 9178
+    },
+    {
+      "path": "docs/plan-rag-sintesis-corpus.md",
+      "sha256": "6dfc667327a52f93db5e7276be90ba90ba199d1487ce6a1cee9a84e9fc8965aa",
+      "bytes": 33214,
+      "lines": 747,
+      "words_whitespace": 4157,
+      "role": "Ledger/plan"
+    },
+    {
+      "path": "docs/plan-repo-context-mcp.md",
+      "sha256": "0089b3ecdc30162e6cf781813464176fe41e9924dece447a2c23240912464083",
+      "bytes": 29146,
+      "lines": 675,
+      "words_whitespace": 3963,
+      "role": "Ledger/plan"
+    },
+    {
+      "path": "docs/research/README.md",
+      "sha256": "3531f21a5acdc6a55b6f5edef681d3b5327f8b252f88a4faf79032b7942417a8",
+      "bytes": 4712,
+      "lines": 66,
+      "words_whitespace": 605,
+      "role": "Investigación"
+    },
+    {
+      "path": "docs/research/derecho/README.md",
+      "sha256": "98d74f1458a531dddd0c0bb4ecf6c26fdc049acedd8f7dcc198545b1593821c8",
+      "bytes": 33068,
+      "lines": 238,
+      "words_whitespace": 3329,
+      "role": "Investigación"
+    },
+    {
+      "path": "docs/research/derecho/benchmark-protocol.md",
+      "sha256": "bc45d096152ebaa2ba30b62cbb87ace03c37772630ad259cbff6d1139d8af121",
+      "bytes": 14028,
+      "lines": 218,
+      "words_whitespace": 1878,
+      "role": "Investigación"
+    },
+    {
+      "path": "docs/research/derecho/ejecucion-aj00-aj03-2026-10-18.md",
+      "role": "Ejecución",
+      "sha256": "8c7bd1347474019d0f4c5b6f03efaf4adfe96d9f29c5a134a7466e4ed519a29a",
+      "bytes": 8867,
+      "lines": 138,
+      "words_whitespace": 1121
+    },
+    {
+      "path": "docs/research/derecho/extraccion-y-cobertura.md",
+      "role": "Investigación",
+      "sha256": "311340ba98c9eda7037a165a630519e2c9168f341ab4b2c17635a04dca92e31e",
+      "bytes": 13352,
+      "lines": 148,
+      "words_whitespace": 1704
+    },
+    {
+      "path": "docs/research/derecho/guia-tecnica.md",
+      "sha256": "1b69ff503e2fad3c3e1ab8697687007021bd7d7fee2984b8d21320ab4f4eebe8",
+      "bytes": 10360,
+      "lines": 150,
+      "words_whitespace": 1397,
+      "role": "Investigación"
+    },
+    {
+      "path": "docs/research/inputs/deep-research-report-2026-10-18.md",
+      "role": "Fuente aportada",
+      "sha256": "9aaf160cc5257098f0ac154c89b1d0fc758f79a0938041d755cbbb1b9286bb97",
+      "bytes": 46484,
+      "lines": 336,
+      "words_whitespace": 6305
+    },
+    {
+      "path": "docs/research/revision-tesis-2026-10-18.md",
+      "sha256": "36247556422c228ddb7456fa2dfdde430c9254ad449bd21c5baa9f6c375b09d8",
+      "bytes": 8088,
+      "lines": 108,
+      "words_whitespace": 1112,
+      "role": "Investigación"
+    },
+    {
+      "path": "docs/research/survey-rag-decision-models-2026-10-18.md",
+      "role": "Investigación",
+      "sha256": "94ef40efa28b7b9108bbd6ab77f5e8012c581c39a42f1ccf96bd0d2b148f9128",
+      "bytes": 29725,
+      "lines": 365,
+      "words_whitespace": 4019
+    },
+    {
+      "path": "docs/runbook-local.md",
+      "sha256": "29712f73ef033a00c70f9e593c539032ea73092d35cfe806666a23b37256bf39",
+      "bytes": 17198,
+      "lines": 441,
+      "words_whitespace": 1939,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/turboquant-integration.md",
+      "sha256": "9f5c7d421276b0fa2ed3ab7db4a141340043cea49613913bc4e2ae7aa3869662",
+      "bytes": 10918,
+      "lines": 175,
+      "words_whitespace": 1438,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "docs/vision-atenex.md",
+      "sha256": "1561714fb368df801c1aa5034fe01a7a82b92f45252dc54e7196ee9b04188b0a",
+      "bytes": 6180,
+      "lines": 103,
+      "words_whitespace": 832,
+      "role": "Contrato/referencia"
+    },
+    {
+      "path": "frontend/README.md",
+      "sha256": "203a04ad339cf4d639f8faff9bcc88243356d350d72fa971a85e397c0d35f6ce",
+      "bytes": 1340,
+      "lines": 46,
+      "words_whitespace": 167,
+      "role": "Frontend"
+    },
+    {
+      "path": "prompts/ARGUMENT_SYNTHESIS_PROMPT.md",
+      "sha256": "a73e75851a5d6647383676a604ed132df2b79953a7a57e407748b6b18afc32fd",
+      "bytes": 382,
+      "lines": 16,
+      "words_whitespace": 46,
+      "role": "Prompt"
+    },
+    {
+      "path": "prompts/DIRECT_ANSWER_PROMPT.md",
+      "sha256": "4704e895f08dd894356ec5386df7358f6ff574856c56ac48cd5e71eb8d58f12c",
+      "bytes": 836,
+      "lines": 26,
+      "words_whitespace": 109,
+      "role": "Prompt"
+    },
+    {
+      "path": "prompts/GLOBAL_SYNTHESIS_PROMPT.md",
+      "sha256": "c5d910a95a36f352a23344500389d9af2076aea0f4d66a0ef01bfa949c14fc61",
+      "bytes": 564,
+      "lines": 18,
+      "words_whitespace": 68,
+      "role": "Prompt"
+    },
+    {
+      "path": "prompts/HIERARCHICAL_MAP_PROMPT.md",
+      "sha256": "88d6ac8097212d1d4f416e79e80d690f22036519f93420f6ee9567def1827a74",
+      "bytes": 816,
+      "lines": 24,
+      "words_whitespace": 110,
+      "role": "Prompt"
+    },
+    {
+      "path": "prompts/HIERARCHICAL_REDUCE_PROMPT.md",
+      "sha256": "43417a7b31a9607254dbd1d3ca7d436784e1166dbb444460f0761c9804d8ff89",
+      "bytes": 1244,
+      "lines": 30,
+      "words_whitespace": 169,
+      "role": "Prompt"
+    },
+    {
+      "path": "prompts/VERIFICATION_PROMPT.md",
+      "sha256": "7ea6097e873203a8cdfae0dea7a9427a9db47e6650f6bab9ff70b210e1f73fee",
+      "bytes": 804,
+      "lines": 24,
+      "words_whitespace": 115,
+      "role": "Prompt"
+    },
+    {
+      "path": "prompts/VISUAL_GROUNDED_PROMPT.md",
+      "sha256": "93a83d2c9a4c148bf50fc73cdb4e57a1aa0bdfa492fe150ab66abd27eb79c13d",
+      "bytes": 354,
+      "lines": 16,
+      "words_whitespace": 44,
+      "role": "Prompt"
+    }
+  ],
+  "thesis": {
+    "path": "/mnt/ssd/UCSP/Tesis/tesis_2025/Tesis.pdf",
+    "sha256": "daa4f8e397c0ea4bb44abef31c77523c87f3d93107cb27fb5f42182f35a21216",
+    "pdf_pages": 68,
+    "text_reading_status": "Verified",
+    "experiment_reproduction_status": "Planned"
+  }
+}

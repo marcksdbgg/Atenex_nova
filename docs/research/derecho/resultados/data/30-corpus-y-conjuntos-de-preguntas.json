@@ -1,0 +1,488 @@
+{
+ "slug": "30-corpus-y-conjuntos-de-preguntas",
+ "status": "Verified",
+ "generated": "2026-11-14",
+ "freezes": {
+  "aj02-closure-v2/freeze.json": "297111e85b49133bb79fdec26c2cf28c1719495e84f1ae9419f8accc1e4d255a",
+  "aj02-closure-v2/heldout-freeze.json": "3272edb95157936862039a38518c17ddd8e6c8a88be17d3ef00ada0c5f79cd49",
+  "aj02-closure-v2/heldout-x1-freeze.json": "a6b776776d116baee83c06a26f6f1022852f99d18772faa628cf39ac75e89234",
+  "aj08-closure-v1/freeze.json": "c983ea91c3a4b87401f98e8141d1d77c95ff291c215f6f797f7e3a6d128f5bc3",
+  "aj08-corpus-v1/freeze.json": "0aaa7a1075ef6b091139dc52fc08144a553c4ceb26ba659b7804799cd9cfbca2"
+ },
+ "tables": {
+  "corpus_versiones": [
+   {
+    "item": "legal v1 (legal-cbe13bdb…)",
+    "documents": 95,
+    "pdf": 88,
+    "html": 7,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "legal-v3 (delta)",
+    "entries": 96,
+    "by_format": {
+     "pdf": 89,
+     "html": 7
+    },
+    "note": "95 + fe de erratas Ley 30076",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "piloto 5 normas",
+    "documents": 5,
+    "passages": 1591,
+    "window": "1200 caracteres, solape 200",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-bm25-fullsources-v1/metrics.json"
+   },
+   {
+    "item": "corpus completo 95 documentos",
+    "passages": 19575,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/natural-questions-v2-report.md; /mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj11-closure-v1/evidence/check1-repro-comparison.json"
+   },
+   {
+    "item": "generación E0",
+    "passages": 976,
+    "windows": 943,
+    "anchors": 33,
+    "relations": 15,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj05-closure-v1/status.json"
+   },
+   {
+    "item": "dev28 diagnóstico",
+    "passages": 104,
+    "pages": 34,
+    "pdfs": 11,
+    "source": "/mnt/ssd/Atenex/Atenex_nova/docs/research/derecho/experimento-dev28-2026-10-18.md"
+   },
+   {
+    "item": "aj08-corpus-v1",
+    "documents": 483,
+    "pdf_pages": 12808,
+    "ocr_pages": 762,
+    "passages": 38989,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/coverage-manifest.json"
+   },
+   {
+    "item": "índice unido Qdrant",
+    "points": 58564,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/gate-decision-aj08.json"
+   }
+  ],
+  "corpus_v3_por_categoria": [
+   {
+    "item": "13_manuales_y_protocolos/penal",
+    "documents": 14,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "13_manuales_y_protocolos/civil",
+    "documents": 10,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "01_bases_y_organizacion",
+    "documents": 8,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "13_manuales_y_protocolos/laboral",
+    "documents": 8,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "11_complementarias_penales",
+    "documents": 7,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "06_contencioso_y_administrativo",
+    "documents": 6,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "07_familia_ninez_violencia",
+    "documents": 6,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "14_jurisprudencia/constitucional",
+    "documents": 5,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "16_historicos_y_ediciones_anteriores",
+    "documents": 5,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "12_procesos_especiales",
+    "documents": 4,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "02_proceso_penal",
+    "documents": 3,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "15_garantias_internacionales",
+    "documents": 3,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "03_proceso_civil",
+    "documents": 2,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "05_proceso_laboral",
+    "documents": 2,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "10_arbitraje_conciliacion",
+    "documents": 2,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "13_manuales_y_protocolos/resoluciones",
+    "documents": 2,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "04_procesos_constitucionales",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "08_justicia_penal_adolescente",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "09_ejecucion_penal",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "12_militar_policial",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "13_manuales_y_protocolos/acceso_y_notificaciones",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "14_jurisprudencia",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "14_jurisprudencia/civil",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "14_jurisprudencia/laboral",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   },
+   {
+    "item": "14_jurisprudencia/penal",
+    "documents": 1,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/inventory/coverage-manifest-v3.json"
+   }
+  ],
+  "aj08_por_dominio": [
+   {
+    "item": "arbitral",
+    "documents": 108,
+    "pdf_documents": 106,
+    "html_documents": 2,
+    "pdf_pages": 2521,
+    "ocr_pages": 177,
+    "blank_pages": 6,
+    "passages": 6742,
+    "ocr_only_documents": 6,
+    "declared_missing": 2,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/coverage-manifest.json"
+   },
+   {
+    "item": "empresarial",
+    "documents": 15,
+    "pdf_documents": 13,
+    "html_documents": 2,
+    "pdf_pages": 368,
+    "ocr_pages": 24,
+    "blank_pages": 0,
+    "passages": 1860,
+    "ocr_only_documents": 2,
+    "declared_missing": 2,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/coverage-manifest.json"
+   },
+   {
+    "item": "tributario",
+    "documents": 106,
+    "pdf_documents": 79,
+    "html_documents": 27,
+    "pdf_pages": 1286,
+    "ocr_pages": 0,
+    "blank_pages": 1,
+    "passages": 4690,
+    "ocr_only_documents": 0,
+    "declared_missing": 4,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/coverage-manifest.json"
+   },
+   {
+    "item": "municipal",
+    "documents": 254,
+    "pdf_documents": 207,
+    "html_documents": 47,
+    "pdf_pages": 8633,
+    "ocr_pages": 561,
+    "blank_pages": 2,
+    "passages": 25697,
+    "ocr_only_documents": 27,
+    "declared_missing": 4,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/coverage-manifest.json"
+   }
+  ],
+  "aj08_totales": {
+   "acquired_files": 914,
+   "included_documents": 483,
+   "excluded_files": 431,
+   "post_extraction_exclusions": 0,
+   "passages": 38989,
+   "pdf_pages": 12808,
+   "ocr_pages": 762,
+   "blank_pages": 9,
+   "requests_by_status": {
+    "acquired": 200,
+    "skipped": 1,
+    "partial": 7,
+    "failed": 2
+   },
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/coverage-manifest.json"
+  },
+  "aj08_humo_hit10": {
+   "arbitral": "3/5",
+   "empresarial": "5/5",
+   "tributario": "5/5",
+   "municipal": "4/5",
+   "total": "17/20",
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/gate-decision-aj08.json"
+  },
+  "piloto240": {
+   "counts": {
+    "questions": 240,
+    "answerable": 192,
+    "insufficient": 46,
+    "ambiguous": 2,
+    "evidence_units": 369,
+    "source_spans": 370,
+    "required_claims": 415,
+    "original_sources": 5
+   },
+   "mechanical_overlap_components": 171,
+   "largest_mechanical_component": 14,
+   "operative_components": 154,
+   "conservative_components": 138,
+   "split_roles": {
+    "train": 168,
+    "tuning_validation": 36,
+    "teacher_validation": 36
+   },
+   "split_answerability": {
+    "train": {
+     "answerable": 133,
+     "insufficient": 34,
+     "ambiguous": 1
+    },
+    "tuning_validation": {
+     "answerable": 30,
+     "insufficient": 6
+    },
+    "teacher_validation": {
+     "answerable": 29,
+     "insufficient": 6,
+     "ambiguous": 1
+    }
+   },
+   "split_seed": 418,
+   "sources": [
+    "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/dataset-card-240-v2.json",
+    "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-development-split-v1/split.json"
+   ]
+  },
+  "ho_pe": {
+   "counts": {
+    "HO-PE-v1": {
+     "items": 151,
+     "answerable": 112,
+     "insufficient": 39,
+     "variants_per_item": 2,
+     "required_claims": 248,
+     "evidence_spans": 280,
+     "documents": 29,
+     "provision_groups": 151
+    },
+    "HO-PE-x1": {
+     "items": 239,
+     "answerable": 180,
+     "insufficient": 59,
+     "variants_per_item": 2,
+     "required_claims": 298,
+     "evidence_spans": 328,
+     "documents": 29,
+     "provision_groups": 239
+    }
+   },
+   "agreement_real_items": {
+    "HO-PE-v1": {
+     "items": 151,
+     "both_accept": 146,
+     "raw_agreement_accept_vs_not": 0.9801,
+     "cohen_kappa": 0.5632,
+     "A_not_accept": 5,
+     "B_not_accept": 2
+    },
+    "HO-PE-x1": {
+     "items": 239,
+     "both_accept": 236,
+     "raw_agreement_accept_vs_not": 0.9916,
+     "cohen_kappa": 0.4968,
+     "A_not_accept": 3,
+     "B_not_accept": 1
+    },
+    "note": "kappa is depressed by the very low prevalence of non-accept verdicts"
+   },
+   "adjudication": {
+    "HO-PE-v1": {
+     "accepted_unchanged": 146,
+     "corrected": 5,
+     "excluded": 0,
+     "author_skips": 4,
+     "spot_audit": "10/10"
+    },
+    "HO-PE-x1": {
+     "accepted_unchanged": 236,
+     "corrected": 3,
+     "excluded": 0,
+     "author_skips": 3,
+     "spot_audit": "8/8"
+    }
+   },
+   "negative_controls": {
+    "HO-PE-v1": {
+     "total": 24,
+     "detected_A": "24/24",
+     "detected_B": "24/24"
+    },
+    "HO-PE-x1": {
+     "total": 36,
+     "detected_A": "36/36",
+     "detected_B": "36/36"
+    },
+    "kinds": "planted_wrong_gold (gold replaced by the author's first forbidden claim) and reversed_conclusion (Sí/No inverted), half each, cross-batch",
+    "note": "controls perturb only the gold answer and were overt; detection does not bound subtle-error rates"
+   },
+   "files": {
+    "HO-PE-v1": {
+     "path": "heldout/HO-PE-v1.json",
+     "sha256": "95e7f317afcbb642c09cc8b3091082e8a2666260d776add585c994a945944119",
+     "freeze": "heldout-freeze.json"
+    },
+    "HO-PE-x1": {
+     "path": "heldout-x1/HO-PE-x1.json",
+     "sha256": "4f801d8431bd3a0c6335847fb7511ed651bd8964f428aa429ab9651a7603f94b",
+     "freeze": "heldout-x1-freeze.json"
+    }
+   },
+   "disjointness_from_pilot240": {
+    "rule": "no pilot instrument (CPP, Constitution, Penal Code, NCPConst, Arbitration) nor editions/commentaries of them; 12-token shingle guard against 448 pilot span texts",
+    "units_removed_by_guard": [
+     "HO-EP-9-art124-B (Penal Code amendment inside Ley 30364)"
+    ],
+    "final_quotes_with_pilot_overlap": 0
+   },
+   "x1_selection": "code/select_extension_units.py seed 20261114; excludes v1 articles/neighbourhood; guards: 6 pilot-overlap units and 5 units sharing >=8 12-token shingles with v1 removed (preregistration-addendum-1.md)",
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj02-closure-v2/dataset-card-HO-PE.json"
+  },
+  "conjuntos_preguntas": [
+   {
+    "item": "dev28",
+    "n": 28,
+    "answerable": 26,
+    "insufficient": 2,
+    "ambiguous": 0,
+    "role": "desarrollo",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/response-review-summary-v1.json"
+   },
+   {
+    "item": "E0",
+    "n": 24,
+    "answerable": 18,
+    "insufficient": 6,
+    "ambiguous": 0,
+    "role": "desarrollo",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-four-baseline-comparison-v1/comparison.json"
+   },
+   {
+    "item": "piloto 240",
+    "n": 240,
+    "answerable": 192,
+    "insufficient": 46,
+    "ambiguous": 2,
+    "role": "desarrollo",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/dataset-card-240-v2.json"
+   },
+   {
+    "item": "preguntas naturales nivel 1",
+    "n": 72,
+    "evaluable": 59,
+    "changed": 47,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/natural-questions-v1-report.md"
+   },
+   {
+    "item": "preguntas naturales nivel 2 (llanas)",
+    "n": 72,
+    "evaluable": 59,
+    "terms_replaced": 314,
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/natural-questions-v2-report.md"
+   },
+   {
+    "item": "comparación con chats",
+    "n": 12,
+    "answerable": 10,
+    "insufficient": 2,
+    "selection": "rol tuning_validation, random.Random(20261113)",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/chat-vs-atenex-v1/preregistration-v1.md"
+   },
+   {
+    "item": "HO-PE-v1",
+    "n": 151,
+    "answerable": 112,
+    "insufficient": 39,
+    "role": "prueba reservada sellada",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj02-closure-v2/dataset-card-HO-PE.json"
+   },
+   {
+    "item": "HO-PE-x1",
+    "n": 239,
+    "answerable": 180,
+    "insufficient": 59,
+    "role": "extensión reservada sellada",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj02-closure-v2/dataset-card-HO-PE.json"
+   },
+   {
+    "item": "humo AJ-08",
+    "n": 20,
+    "role": "prueba de humo",
+    "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj08-closure-v1/gate-decision-aj08.json"
+   }
+  ]
+ }
+}

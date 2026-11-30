@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "Implemented",
+  "snapshot_id": "legal-cbe13bdbf4378cba6b9fa0cb074acf9956bb67a3ef4df286a73b18d4a6ef4334",
+  "packet_sha256": "30e884499f59adb1d7b242851d1a8b785118cf1923de2a52d9e411295e24fef4",
+  "annotation_hashes": {
+    "a": "b2ef1f874842b177f4cc2d1b704846d8a282b183c3f178aff87e8a43211db66b",
+    "b": "9cf2deae0ab48098040fbd7d3e40f022bfb6d4a54fa6a5b1f868d9f66618f21a"
+  },
+  "reviewers": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "ultra",
+    "count": 2,
+    "human_review": false
+  },
+  "summary": {
+    "development_cases": 28,
+    "answerable": 26,
+    "insufficient": 2,
+    "answerability_agreement_cases": 28,
+    "material_disagreements_observed_by_coordinator": 0,
+    "held_out_cases": 0
+  },
+  "method": "Coordinator read both complete answer sets, audited original-source citations independently, and inspected exception/condition/numeration passages for cases 005/006/012/022/026/028. No majority vote as proof of validity. Selected B wording as a consistent reference candidate, not as a higher-scoring model.",
+  "limitations": [
+    "Same model family and shared navigation evidence can produce correlated errors",
+    "Agreement is not legal accuracy or an Atenex benchmark score",
+    "Development cases were already visible; never treated as reserved test",
+    "No external current-law applicability review",
+    "Human jurist review not performed; user authorized automated reviewers"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "date_lima": "2026-10-18",
+  "execution_kind": "AJ-00/AJ-01 technical preparation; AJ-02 automated development review; AJ-03 structural prototype",
+  "snapshot_id": "legal-cbe13bdbf4378cba6b9fa0cb074acf9956bb67a3ef4df286a73b18d4a6ef4334",
+  "local_artifact_root": "/mnt/ssd/Investigación en Derecho/Atenex-juridico",
+  "pdf_extraction_id": "extract-82cb63e4a7d20bbd72b925f71c846b111cb0f93aeaa52c6e2d4dd2bcc0eed928",
+  "html_extraction_id": "html-a84e84e4f2b7a21d3f1f3cf6b0f89c3bd5b8202f2bb0744cb574baa8f5b14a42",
+  "git_head": "1234bb69aa71ac64b45eb37c02014b0432898d11",
+  "working_tree_clean": false,
+  "code_files": {
+    "scripts/prepare_legal_corpus.py": "1fb4c811e6ac3e44db1264ca00730999f2c0478623b1cab454f969cbf25262da",
+    "scripts/build_legal_inventory.py": "570e069fa64f037eacb8fd8dcc612482431330d1d9d73848a39bbd6b97d0ef56",
+    "scripts/evaluate_legal_evidence.py": "80ec70a292f78e6d1f2b652ef15fddc07107a6a4daec065b8b1b88e1b5aab8a8",
+    "scripts/summarize_legal_extraction.py": "5e3a1ad0d06ed9b732f5d1651dd7d892d867e3d1f45c7a25b95d0e60ad4c50e0",
+    "scripts/extract_legal_html.py": "ef1f1ae452caac9140694bdd72539bbfa86d4e11c6b9cbcd77b82749057e1465",
+    "scripts/audit_legal_annotations.py": "545dd11b74b596f326bf700e26273e597d8882f623d12447d29a827ce6e08844"
+  },
+  "assets": {
+    "inventory/coverage-manifest.json": "a1cd612edd0a133b6baf72c854f1f6f9b6ba51111d01d404ea5732b014447def",
+    "inventory/source-requests.json": "d902e27298226ee8652b934ac5dcef6de10e48c88ae2d1de0d9e4b986a2bd89c",
+    "inventory/page-ledger-initial.json": "eceeb52bcd2b2a1832589fcc6807a9cb0e548b606326119cbf602f15550927f4",
+    "tools/tessdata_fast/provenance.json": "c1bd4af3a363a85761f71cd44d7b83edc808ff3c175f6b549514271df398ed64",
+    "tools/markitdown-requirements.txt": "7ac8d55e690311f26749597656d335cc1df9d7babd16a50afd260e5004f24263",
+    "comparisons/smoke-2026-10-18/results.json": "71790a25de1bf42f6e8abc61ea8749fc3813c2ffae62eaf89150838c32f30265",
+    "comparisons/smoke-2026-10-18/docling-preflight.json": "41fd688a13b3a58c41a7e90ce0b021a06f555e20ccb025ffaab7e5d2977d4751",
+    "review/spot-check-2026-10-18/observations.json": "ee65a4bb23ee5bb3b4b5abeb9ba222bf931aa198e965f8a4ad5da80fc9a5aeb6",
+    "review/independent-agents-2026-10-18/blind-review-packet.json": "30e884499f59adb1d7b242851d1a8b785118cf1923de2a52d9e411295e24fef4",
+    "html-extractions/html-a84e84e4f2b7a21d3f1f3cf6b0f89c3bd5b8202f2bb0744cb574baa8f5b14a42/summary.json": "2099a2b2cdf2bf8ed25ab80a185f1943776a56df19e62d984b93e76c570414e7",
+    "review/independent-agents-2026-10-18/audit-a.json": "daec47238cc7c7b6f246460ff3b75e2b9568eee4328d4d50c602f67a16dbabb2",
+    "review/independent-agents-2026-10-18/audit-b.json": "ca68633ffea010c1b8844e977c0578c4b92a5ce58f5ca5ab75f4160b46b44bc7",
+    "review/independent-agents-2026-10-18/coordinator-review.json": "bc4177d2e3e40517ab09aab7bb640b938ce3e5b302820ab88de36904bc93c288",
+    "review/independent-agents-2026-10-18/annotator-a/annotations.json": "b2ef1f874842b177f4cc2d1b704846d8a282b183c3f178aff87e8a43211db66b",
+    "review/independent-agents-2026-10-18/annotator-b/annotations.json": "9cf2deae0ab48098040fbd7d3e40f022bfb6d4a54fa6a5b1f868d9f66618f21a",
+    "review/independent-agents-2026-10-18/annotator-a/methods.md": "1b8f0290351c9400144a9299101b34cbd46135fdedbe22f032633f1b3f650a6e",
+    "review/independent-agents-2026-10-18/annotator-b/methods.md": "f8aa7a64880bc2bea8413f5e74f6d41130745921a0d5eb4edec6d19eb09f0e15"
+  },
+  "pdf_summary": {
+    "documents": 95,
+    "pdf_pages_expected": 6138,
+    "pages_processed": 6138,
+    "ocr_pages": 353,
+    "complete_pdf_documents": 88,
+    "expert_reviewed_pages": 0,
+    "benchmark_eligible_documents": 0
+  },
+  "html_documents": 7,
+  "tests": {
+    "command": "python3 -m unittest discover -s scripts/tests -v",
+    "passed": 25,
+    "failed": 0,
+    "ruff": "Verified on six new scripts and scripts/tests"
+  },
+  "review_method": {
+    "requested_by": "Mark",
+    "annotators": 2,
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "ultra",
+    "independence": "Separate agents and output directories; candidate answers withheld; same-model correlation remains",
+    "role_status": "Implemented",
+    "adjudication_status": "Implemented",
+    "human_jurist_review": false,
+    "development_cases": 28,
+    "held_out_cases": 0,
+    "adjudication_kind": "Automated documentary development review; legal validity remains Planned",
+    "source_citations_independently_verified": 84
+  },
+  "gates": {
+    "AJ-00": "Planned",
+    "AJ-01": "Planned",
+    "AJ-02": "Planned",
+    "AJ-03": "Planned"
+  },
+  "limitations": [
+    "Technical artifacts do not close full AJ gates",
+    "No 60-page human-reference comparison, CER/WER or legal benchmark score",
+    "No held-out gold, no retrieval/generation experiment",
+    "Docling offline preflight failed due to missing model artifacts",
+    "HTML source-node anchors are not a browser DOM or checked reading order"
+  ],
+  "external_conversion_or_generation_service_used": false,
+  "automated_agent_source_review": true
+}

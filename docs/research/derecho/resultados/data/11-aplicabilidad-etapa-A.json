@@ -1,0 +1,411 @@
+{
+ "slug": "11-aplicabilidad-etapa-A",
+ "status": "Verified",
+ "date": "2026-11-11 (respuesta, Laya) y 2026-11-13 (cobertura, Jev)",
+ "data_role": "tuning_validation: 36 casos (30 respondibles); desarrollo, sin prueba reservada",
+ "ci_method": "bootstrap por caso, 10 000 remuestreos, percentil 95 %; respuesta: random.Random(20261111); A-JEV: bootstrap pareado por pregunta del preregistro aj09",
+ "sources": {
+  "answer_aggregate_A": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/aggregate-A.txt",
+   "sha256": "5644e1b2848da84be6df056bf726efe178ca5b850065eec6b96ab386cb7ef9b7"
+  },
+  "answer_contrasts": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/contrasts.txt",
+   "sha256": "4e4ee66f1fb468f3a89d8395aff9d397affcd228ae9086cb029171df56a786de"
+  },
+  "answer_report": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/report.md",
+   "sha256": "97bfeec716de70c0794b10224e84f6bc1c423dad06b7abf30687e5c66b3879b4"
+  },
+  "failure_table": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/generated-tables/tab_fallos.tex",
+   "sha256": "48a9d672f73a056739ec69f61b570b10b9600392d2994e430994aa8576177322"
+  },
+  "audit_scores": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-adjudication-audit-v1/semantic-audit-scores.json",
+   "sha256": "5af4d074c74ab74b608766b318a88673461b0d8d3b5b9e18c8c307f6f6337c80"
+  },
+  "audit_report": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-adjudication-audit-v1/report.md",
+   "sha256": "1d4d701043c2f228f80e3069eca16b098d015efce288a2c6630c19bf32ac41b6"
+  },
+  "coverage_laya": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-applicability-selector-laya-inference-v1-coverage-recovery-v2/results.json",
+   "sha256": "d5b19049ebe23708dc81ea6134a99a8aecc0ec922d4e0e2230cf8790d015a0ff"
+  },
+  "coverage_laya_freeze": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-applicability-selector-laya-inference-v1-coverage-recovery-v2/freeze.json",
+   "sha256": "44c6d9d12a1bbbcd858c1d97fb30e816f35bce6b6afa81eaa4c1dfe6a8bbc6c6"
+  },
+  "coverage_ajev": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/runs/a-jev/coverage.json",
+   "sha256": "5ce76f6e599fd906767df53fb009c8b1088b911e03ffa7c584e03a037fe9d16e"
+  },
+  "selector_code": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-neural-response-review-runtime-v9/code/scripts/prepare_legal_applicability_selector.py",
+   "sha256": "7ed23354369745d23619e467d02fd08973f4168a1f160de33a73a9a3243951b6"
+  },
+  "jev_status": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/status.json",
+   "sha256": "9734ca9f086f5a8fa91357748cd09d74e731baecf62dad4c2b99808f2a6b5710"
+  },
+  "ledger": {
+   "path": "/mnt/ssd/Atenex/Atenex_nova/docs/research/derecho/execution-progress-v2.json",
+   "sha256": "e600e57b25ec1e33944492533753addaf7dc81029beb1d29c795681f1699be73"
+  },
+  "aj09_decision_table": {
+   "path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/decision-table.md",
+   "sha256": "ba6084b2e16e16563be129c5a59a4c798f1e11caa077bfe458b15d1d11a631ac"
+  }
+ },
+ "tables": {
+  "packed_coverage_laya_tuning": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-applicability-selector-laya-inference-v1-coverage-recovery-v2/results.json",
+   "n": 30,
+   "rows": [
+    {
+     "arm": "A-OFF",
+     "cc_count": 17,
+     "cei": 0.7283,
+     "complete_case_gains": 0,
+     "complete_case_losses": 0,
+     "new_budget_omissions": 0,
+     "explicit_removals": 0
+    },
+    {
+     "arm": "A-LAYA-10",
+     "cc_count": 17,
+     "cei": 0.7283,
+     "complete_case_gains": 0,
+     "complete_case_losses": 0,
+     "new_budget_omissions": 0,
+     "explicit_removals": 0
+    },
+    {
+     "arm": "A-LAYA-20",
+     "cc_count": 17,
+     "cei": 0.7283,
+     "complete_case_gains": 0,
+     "complete_case_losses": 0,
+     "new_budget_omissions": 0,
+     "explicit_removals": 0
+    },
+    {
+     "arm": "A-LAYA-10-REORDER",
+     "cc_count": 7,
+     "cei": 0.3721,
+     "complete_case_gains": 0,
+     "complete_case_losses": 10,
+     "new_budget_omissions": 83,
+     "explicit_removals": 0
+    },
+    {
+     "arm": "A-LAYA-20-REORDER",
+     "cc_count": 4,
+     "cei": 0.2226,
+     "complete_case_gains": 0,
+     "complete_case_losses": 13,
+     "new_budget_omissions": 121,
+     "explicit_removals": 0
+    }
+   ],
+   "train_role": [
+    {
+     "arm": "A-OFF",
+     "n": 133,
+     "cc_count": 103,
+     "cei": 0.8947
+    },
+    {
+     "arm": "A-LAYA-10",
+     "n": 133,
+     "cc_count": 103,
+     "cei": 0.8947
+    },
+    {
+     "arm": "A-LAYA-20",
+     "n": 133,
+     "cc_count": 103,
+     "cei": 0.8947
+    },
+    {
+     "arm": "A-LAYA-10-REORDER",
+     "n": 133,
+     "cc_count": 41,
+     "cei": 0.4029
+    },
+    {
+     "arm": "A-LAYA-20-REORDER",
+     "n": 133,
+     "cc_count": 15,
+     "cei": 0.1604
+    }
+   ]
+  },
+  "packed_coverage_jev_tuning": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/aj09-closure-v1/runs/a-jev/coverage.json",
+   "n": 30,
+   "replayed_A_OFF_identical": "36/36",
+   "rows": [
+    {
+     "arm": "A-OFF",
+     "cc_count": 17,
+     "cei": 0.7283
+    },
+    {
+     "arm": "A-JEV-10-REORDER",
+     "cc_count": 17,
+     "cei": 0.738,
+     "delta_cei_vs_A_OFF": 0.0096,
+     "ci95": [
+      -0.0242,
+      0.0456
+     ],
+     "complete_case_gains": 0,
+     "complete_case_losses": 0,
+     "new_budget_omissions": 54,
+     "decision": "inconclusive"
+    },
+    {
+     "arm": "A-JEV-20-REORDER",
+     "cc_count": 17,
+     "cei": 0.7452,
+     "delta_cei_vs_A_OFF": 0.0168,
+     "ci95": [
+      -0.0254,
+      0.063
+     ],
+     "complete_case_gains": 0,
+     "complete_case_losses": 0,
+     "new_budget_omissions": 76,
+     "decision": "inconclusive"
+    }
+   ]
+  },
+  "answer_level_by_arm": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/aggregate-A.txt",
+   "cases": 36,
+   "rows": [
+    {
+     "arm": "A-OFF",
+     "n": 108,
+     "supported_correct": 0.222,
+     "conclusion_correct": 0.769,
+     "material_error": 0.278,
+     "all_material_claims_supported": 0.278,
+     "covered_all": 0.296,
+     "unknown_primary": 0
+    },
+    {
+     "arm": "A-LAYA-10",
+     "n": 108,
+     "supported_correct": 0.204,
+     "conclusion_correct": 0.75,
+     "material_error": 0.315,
+     "all_material_claims_supported": 0.278,
+     "covered_all": 0.296,
+     "unknown_primary": 0
+    },
+    {
+     "arm": "A-LAYA-20",
+     "n": 108,
+     "supported_correct": 0.176,
+     "conclusion_correct": 0.759,
+     "material_error": 0.306,
+     "all_material_claims_supported": 0.259,
+     "covered_all": 0.278,
+     "unknown_primary": 0
+    },
+    {
+     "arm": "A-LAYA-10-REORDER",
+     "n": 108,
+     "supported_correct": 0.093,
+     "conclusion_correct": 0.556,
+     "material_error": 0.417,
+     "all_material_claims_supported": 0.12,
+     "covered_all": 0.148,
+     "unknown_primary": 0
+    },
+    {
+     "arm": "A-LAYA-20-REORDER",
+     "n": 108,
+     "supported_correct": 0.019,
+     "conclusion_correct": 0.537,
+     "material_error": 0.463,
+     "all_material_claims_supported": 0.056,
+     "covered_all": 0.093,
+     "unknown_primary": 1
+    }
+   ]
+  },
+  "answer_level_contrasts_vs_A_OFF": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/contrasts.txt",
+   "cases": 36,
+   "format": "[estimación, IC inferior, IC superior]",
+   "rows": [
+    {
+     "contrast": "A-LAYA-10 - A-OFF",
+     "supported_correct": [
+      -0.019,
+      -0.093,
+      0.046
+     ],
+     "conclusion_correct": [
+      -0.019,
+      -0.093,
+      0.046
+     ],
+     "material_error": [
+      0.037,
+      -0.056,
+      0.139
+     ],
+     "all_material_claims_supported": [
+      0.0,
+      -0.083,
+      0.083
+     ],
+     "covered_all": [
+      0.0,
+      -0.037,
+      0.046
+     ]
+    },
+    {
+     "contrast": "A-LAYA-20 - A-OFF",
+     "supported_correct": [
+      -0.046,
+      -0.12,
+      0.019
+     ],
+     "conclusion_correct": [
+      -0.009,
+      -0.093,
+      0.074
+     ],
+     "material_error": [
+      0.028,
+      -0.083,
+      0.139
+     ],
+     "all_material_claims_supported": [
+      -0.019,
+      -0.111,
+      0.074
+     ],
+     "covered_all": [
+      -0.019,
+      -0.093,
+      0.037
+     ]
+    },
+    {
+     "contrast": "A-LAYA-10-REORDER - A-OFF",
+     "supported_correct": [
+      -0.13,
+      -0.241,
+      -0.037
+     ],
+     "conclusion_correct": [
+      -0.213,
+      -0.37,
+      -0.065
+     ],
+     "material_error": [
+      0.139,
+      -0.009,
+      0.296
+     ],
+     "all_material_claims_supported": [
+      -0.157,
+      -0.269,
+      -0.065
+     ],
+     "covered_all": [
+      -0.148,
+      -0.259,
+      -0.046
+     ]
+    },
+    {
+     "contrast": "A-LAYA-20-REORDER - A-OFF",
+     "supported_correct": [
+      -0.204,
+      -0.333,
+      -0.093
+     ],
+     "conclusion_correct": [
+      -0.231,
+      -0.389,
+      -0.074
+     ],
+     "material_error": [
+      0.185,
+      0.009,
+      0.352
+     ],
+     "all_material_claims_supported": [
+      -0.222,
+      -0.352,
+      -0.102
+     ],
+     "covered_all": [
+      -0.204,
+      -0.333,
+      -0.083
+     ]
+    }
+   ]
+  },
+  "first_failing_criterion_A_OFF": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-final-analysis-v2/generated-tables/tab_fallos.tex",
+   "n": 108,
+   "supported_correct": 24,
+   "conclusion_incorrect": 25,
+   "material_error": 7,
+   "coverage_incomplete": 46,
+   "no_valid_support": 6
+  },
+  "semantic_audit_A": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-r-a-adjudication-audit-v1/semantic-audit-scores.json",
+   "A_concordant": {
+    "n": 40,
+    "primary_agreement": "40/40",
+    "kappa": 1.0
+   },
+   "A_decided": {
+    "n": 40,
+    "primary_agreement": "39/40",
+    "kappa": 0.875
+   },
+   "correction": "A11: 15 filas rejuzgadas, 7 pasan a cobertura completa y primaria verdadera; A-OFF 21,3 -> 22,2 %, A-LAYA-10 17,6 -> 20,4 %, A-LAYA-20 14,8 -> 17,6 %"
+  },
+  "laya_selector_inference_cost": {
+   "source": "/mnt/ssd/Atenex/Atenex_nova/docs/research/derecho/execution-progress-v2.json (clave applicability_selector_runtime)",
+   "physical_heads": 12240,
+   "logical_requested_heads": 18360,
+   "physical_forward_tokens": 10860438,
+   "physical_compute_seconds": 297.6,
+   "process_seconds": 1057.2,
+   "peak_cuda_allocated_bytes": 1357193216,
+   "full_online_latency_measured": false,
+   "scope": "204 preguntas (train + tuning) x top-20 x 3 cabezas"
+  },
+  "jev_selector_scoring_cost": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/jev-track-v1/status.json",
+   "requests": 720,
+   "input_tokens": 583860,
+   "cost_usd": 0.0245,
+   "wall_seconds": 42.0
+  },
+  "not_measured": [
+   "A-JEV-10/20 (advertencia y reordenamiento) a nivel de respuesta",
+   "exactitud de aplicabilidad del selector frente a un oro de aplicabilidad (no existe)",
+   "latencia en línea del selector"
+  ]
+ },
+ "discrepancies": [
+  "El paper (cap. 2) dice que A-JEV no se ejecutó por falta de presupuesto; después se calcularon los puntajes (jev-track-v1) y la cobertura (aj09-closure-v1); lo que no se ejecutó es la respuesta.",
+  "Auditoría A decidida: kappa 0,875 en semantic-audit-scores.json; el paper redondea a 0,87 y report.md a 0,88."
+ ]
+}

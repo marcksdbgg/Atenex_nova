@@ -1,0 +1,65 @@
+{
+ "slug": "22-presupuesto-de-evidencia-por-ventana",
+ "status": "Verified",
+ "date": "2026-11-13",
+ "data_role": "12 preguntas de desarrollo de chat-vs-atenex-v1; listas Q5|BGE-FT nivel 2 fijas (retrieval-lay-v1)",
+ "formula": "evidence_tokens = int((context_window - reserved_output - prompt_without_evidence) * 0.85); min 512; optional cap max_evidence_tokens",
+ "formula_source": "/mnt/ssd/Atenex/Atenex_nova/backend/atenex_nova/domain/services/context_budget.py#evidence_token_budget",
+ "packing_tokenizer": "Qwen/Qwen3-Reranker-0.6B@e61197ed45024b0ed8a2d74b80b4d909f1255473",
+ "preregistration_sha256": "21c5a28f56b45f1ef43cceb2e5be59fe2bdc29198bea521cbd0258d283db7b71",
+ "freeze_sha256": "b749cdce238c02002d9cee0f85481d3ddd4d48b280dab4146c78bf32c2056ac8",
+ "billed_usage_atx_opus_w": {"input_tokens": 732513, "output_tokens": 17473, "requests": 12, "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/chat-vs-atenex-v2/responses/ATX-OPUS-W/batch.json"},
+ "hardware_note": "qwen3:8b num_ctx 32768 offloads 46% to CPU on RTX 4060 8 GB (2 tok/s); 16384 used (preregistration-v2.md; execution-progress-v2.json chat_vs_atenex_v2.hardware_note)",
+ "preregistered_product_decision": "WINDOW recommended",
+ "spend_usd": 1.949,
+ "tables": {
+  "cobertura_por_ventana": {
+   "method": "v1 diagnostic: first 120 normalised characters of each gold quote in the normalised packed text",
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/chat-vs-atenex-v2/analysis/coverage-by-window.json",
+   "rows": [
+    {"config":"FIXED-3000","n":12,"complete_questions":7,"gold_units_in_pack":19,"gold_units":33,"packed_passages_range":[6,7],"evidence_tokens_range":[2096,2394],"budget_range":null},
+    {"config":"qwen3:8b num_ctx 8192 / out 768","n":12,"complete_questions":8,"gold_units_in_pack":22,"gold_units":33,"packed_passages_range":[13,14],"evidence_tokens_range":[4407,4601],"budget_range":[5925,6000]},
+    {"config":"qwen3:8b num_ctx 16384 / out 2048","n":12,"complete_questions":8,"gold_units_in_pack":26,"gold_units":33,"packed_passages_range":[25,27],"evidence_tokens_range":[8686,9167],"budget_range":[11800,11875]},
+    {"config":"qwen3:8b num_ctx 32768 / out 2048","n":12,"complete_questions":9,"gold_units_in_pack":28,"gold_units":33,"packed_passages_range":[55,58],"evidence_tokens_range":[19234,19926],"budget_range":[25726,25801]},
+    {"config":"claude-opus-5-5 1M / out 16000","n":12,"complete_questions":10,"gold_units_in_pack":31,"gold_units":33,"packed_passages_range":[99,100],"evidence_tokens_range":[33666,35777],"budget_range":[836014,836089]}
+   ]
+  },
+  "configuracion_corridas_v2": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/chat-vs-atenex-v2/inputs/atenex-jobs-v2.json",
+   "rows": [
+    {"condition":"ATX-OPUS-W","limits":{"context_tokens":1000000,"reserved_output_tokens":16000,"source":"model table 2026-11-13"},"budget_range":[836014,836089],"packed_range":[99,100],"prompt_tokens_packing_tokenizer_range":[44536,47122]},
+    {"condition":"ATX-QWEN-W","limits":{"context_tokens":16384,"reserved_output_tokens":2048,"source":"configured num_ctx"},"budget_range":[11800,11875],"packed_range":[25,27],"prompt_tokens_packing_tokenizer_range":[11892,12246]}
+   ]
+  },
+  "tasas_ventana_vs_fijo": {
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/chat-vs-atenex-v2/analysis/results.json#rates",
+   "ci_method": "Wilson calculado en este catálogo a partir de k/12",
+   "rows": [
+    {"condition":"ATX-OPUS-W","n":12,"supported_correct_k":9,"ci95_wilson_catalogue":[0.468,0.911],"conclusion_correct":1.0,"material_error":0.0,"covered_all":0.8333,"correct_source_cited":1.0,"fabricated_or_wrong_citation":0.0,"all_material_claims_supported":0.9167},
+    {"condition":"ATX-OPUS","n":12,"supported_correct_k":7,"ci95_wilson_catalogue":[0.32,0.807],"conclusion_correct":0.6667,"material_error":0.3333,"covered_all":0.5833,"correct_source_cited":0.5,"fabricated_or_wrong_citation":0.0833,"all_material_claims_supported":0.6667},
+    {"condition":"ATX-QWEN-W","n":12,"supported_correct_k":2,"ci95_wilson_catalogue":[0.047,0.448],"conclusion_correct":0.5,"material_error":0.75,"covered_all":0.25,"correct_source_cited":0.5833,"fabricated_or_wrong_citation":0.6667,"all_material_claims_supported":0.25},
+    {"condition":"ATX-QWEN","n":12,"supported_correct_k":3,"ci95_wilson_catalogue":[0.089,0.532],"conclusion_correct":0.5833,"material_error":0.5833,"covered_all":0.25,"correct_source_cited":0.25,"fabricated_or_wrong_citation":0.6667,"all_material_claims_supported":0.3333}
+   ]
+  },
+  "contrastes_ventana_vs_fijo": {
+   "method": "paired case bootstrap, 10000, seed 20261113, percentile",
+   "source": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/chat-vs-atenex-v2/analysis/results.json#contrasts",
+   "rows": [
+    {"a":"ATX-OPUS-W","b":"ATX-OPUS","metric":"supported_correct","n":12,"estimate":0.1667,"ci95":[-0.1667,0.5],"better":3,"worse":1},
+    {"a":"ATX-OPUS-W","b":"ATX-OPUS","metric":"material_error","n":12,"estimate":-0.3333,"ci95":[-0.5833,-0.0833],"better":0,"worse":4},
+    {"a":"ATX-OPUS-W","b":"ATX-OPUS","metric":"correct_source_cited","n":12,"estimate":0.5,"ci95":[0.25,0.75],"better":6,"worse":0},
+    {"a":"ATX-OPUS-W","b":"ATX-OPUS","metric":"fabricated_or_wrong_citation","n":12,"estimate":-0.0833,"ci95":[-0.25,0.0],"better":0,"worse":1},
+    {"a":"ATX-QWEN-W","b":"ATX-QWEN","metric":"supported_correct","n":12,"estimate":-0.0833,"ci95":[-0.3333,0.1667],"better":1,"worse":2},
+    {"a":"ATX-QWEN-W","b":"ATX-QWEN","metric":"material_error","n":12,"estimate":0.1667,"ci95":[0.0,0.4167],"better":2,"worse":0},
+    {"a":"ATX-QWEN-W","b":"ATX-QWEN","metric":"correct_source_cited","n":12,"estimate":0.3333,"ci95":[0.0833,0.5833],"better":4,"worse":0},
+    {"a":"ATX-QWEN-W","b":"ATX-QWEN","metric":"fabricated_or_wrong_citation","n":12,"estimate":0.0,"ci95":[-0.3333,0.3333],"better":2,"worse":2}
+   ]
+  },
+  "respuesta_segun_cobertura": {
+   "rows": [
+    {"condition":"ATX-OPUS","complete":"7/7","incomplete":"0/5","source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/chat-vs-atenex-v1/analysis/results.json#diagnostic_evidence_in_pack"},
+    {"condition":"ATX-OPUS-W","complete":"9/10","incomplete":"0/2","source":"/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/chat-vs-atenex-v2/analysis/results.json#atx_opus_w_by_coverage"}
+   ]
+  }
+ }
+}
