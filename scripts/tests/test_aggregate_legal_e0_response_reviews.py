@@ -1,0 +1,201 @@
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import aggregate_legal_e0_response_reviews as module
+from legal_experiment_core import digest
+from prepare_legal_corpus import atomic_json, sha256
+from run_legal_additional_generation import inspect_generation_row
+
+
+@pytest.fixture
+def inputs(tmp_path, monkeypatch):
+    prep, catalog, run = (tmp_path / n for n in ('prep', 'catalog', 'run'))
+    options = {'num_ctx': 8192, 'num_predict': 768, 'temperature': .2}
+    prepared = {'options': options, 'generation_id': 'g', 'snapshot_id': 's'}
+    atomic_json(prep / 'manifest.json', prepared)
+    atomic_json(catalog / 'reference.json', {})
+    atomic_json(catalog / 'dataset.json', {'cases': [{'id': 'q', 'answerability': 'answerable', 'required_claims': ['c']}],
+        'inventory_generation': 'g', 'inventory_snapshot': 's', 'reference_path': str(catalog / 'reference.json'),
+        'reference_sha256': sha256(catalog / 'reference.json')})
+    atomic_json(catalog / 'freeze.json', {'files': {'dataset.json': sha256(catalog / 'dataset.json')}})
+    catalog_pin = sha256(catalog / 'freeze.json')
+    manifest = {'preparation_freeze_sha256': 'pin', 'preparation_manifest_sha256': sha256(prep / 'manifest.json'),
+                'preparation_root': str(prep), 'configurations': list(module.ARMS), 'options': options}
+    atomic_json(run / 'manifest.json', manifest)
+    batch = run / 'blind-review-batch-01'
+    atomic_json(batch / 'coordinator-decisions-v1.json', {})
+    jobs, rows = [], []
+    for arm in module.ARMS:
+        for rep in range(3):
+            job = {'case_id': 'q', 'config_id': arm, 'repetition': rep, 'seed': 418+rep,
+                   'bundle_hash': 'b', 'prompt_sha256': 'p', 'expected_prompt_tokens': 100}
+            jobs.append(job)
+            # One technical failure remains evaluable and must not become deployment success.
+            bad = arm == module.ARMS[0] and rep == 0
+            body = {'answer': 'r', 'claims': [], 'insufficiency': None}
+            raw = {**job, 'run_hash': digest(manifest), 'status': 'ok', 'response': body,
+                   'raw_response': {'response': json.dumps(body), 'done': True,
+                                    'done_reason': 'length' if bad else 'stop', 'prompt_eval_count': 104},
+                   'complete_generation': not bad}
+            problems = inspect_generation_row(raw)[2]
+            raw.update(technical_complete=not problems, technical_problems=problems)
+            response = run / f'responses/{arm}/q-r{rep}.json'
+            atomic_json(response, raw)
+            rows.append({'review_id': f'{arm}-r{rep}', 'provenance': {'kind': 'observed', 'case_id': 'q', 'config_id': arm, 'rep': rep, 'path': str(response),
+                                        'sha256': sha256(response), 'answerability': 'answerable'},
+                'conclusion_correct': True, 'material_error': False, 'all_material_claims_supported': True,
+                'citations': [], 'required_claims_covered': 1, 'required_claims_total': 1, 'overall_supported_correct': True,
+                'technical_complete': not problems, 'technical_problems': problems,
+                'deployment_success': not problems, 'strict_resolver_sensitivity_primary': True})
+    controls = []
+    for i in range(5):
+        controls.append({'review_id': f'control-{i}', 'provenance': {'kind': 'control',
+                         'fault': None, 'expect_primary': True, 'expect_material_error': False},
+                         'conclusion_correct': True, 'material_error': False,
+                         'all_material_claims_supported': True, 'required_claims_covered': 1,
+                         'required_claims_total': 1, 'citations': [], 'overall_supported_correct': True})
+    atomic_json(batch / 'packet.json', {'rows': [{'review_id': r['review_id'], 'required_claims': ['c']} for r in rows + controls]})
+    atomic_json(batch / 'coordinator-key.json', {r['review_id']: r['provenance'] for r in rows + controls})
+    atomic_json(batch / 'adjudication-v1.json', {'expected_inputs': {
+        'coordinator-key.json': sha256(batch / 'coordinator-key.json'),
+        'packet.json': sha256(batch / 'packet.json')},
+        'decisions_sha256': sha256(batch / 'coordinator-decisions-v1.json'),
+        'controls': controls, 'control_checks': [{'review_id': r['review_id'], 'fault': None, 'pass': True}
+                                               for r in controls], 'observed_outputs': rows})
+    freeze_batch(batch)
+    monkeypatch.setattr(module, 'load_jobs', lambda *_: (prepared, jobs))
+    return prep, catalog, catalog_pin, run, batch
+
+
+def execute(inputs, target):
+    prep, catalog, pin, run, _ = inputs
+    module.aggregate(prep, 'pin', catalog, pin, run, target)
+
+
+def test_all_five_arms_and_failure_retained_without_invented_ci(inputs, tmp_path):
+    target = tmp_path / 'summary.json'
+    execute(inputs, target)
+    body = json.loads(target.read_text())
+    assert body['outputs'] == 15 and len(body['metrics_by_answerability']) == 5
+    row = body['metrics_by_answerability'][module.ARMS[0]]['answerable']
+    assert row['outcomes']['deployment_success']['true'] == 2
+    assert row['outcomes']['overall_supported_correct']['true'] == 3
+    for comparison in body['descriptive_paired_comparisons'].values():
+        assert comparison['answerable']['confidence_interval'] is None
+        assert comparison['answerable']['status'] == 'descriptive_only'
+
+
+@pytest.mark.parametrize('defect', ['missing', 'duplicate', 'seed', 'primary', 'deployment', 'label'])
+def test_corrupt_factorial_identity_or_outcomes_rejected(inputs, tmp_path, defect):
+    path = inputs[-1] / 'adjudication-v1.json'
+    d = json.loads(path.read_text())
+    row = d['observed_outputs'][0]
+    if defect == 'missing':
+        d['observed_outputs'].pop()
+    elif defect == 'duplicate':
+        d['observed_outputs'].append(row)
+    elif defect == 'seed':
+        p = Path(row['provenance']['path'])
+        raw = json.loads(p.read_text()); raw['seed'] = 123
+        atomic_json(p, raw); row['provenance']['sha256'] = sha256(p)
+    elif defect == 'primary':
+        row['overall_supported_correct'] = False
+    elif defect == 'deployment':
+        row['deployment_success'] = True
+    else:
+        row['provenance']['answerability'] = 'insufficient'
+    atomic_json(path, d)
+    freeze_batch(inputs[-1])
+    with pytest.raises(ValueError):
+        execute(inputs, tmp_path / 'summary.json')
+    assert not (tmp_path / 'summary.json').exists()
+
+
+def test_unknown_judgments_not_imputed_or_removed(inputs, tmp_path):
+    path = inputs[-1] / 'adjudication-v1.json'
+    d = json.loads(path.read_text()); row = d['observed_outputs'][1]
+    row.update(material_error=None, overall_supported_correct=None, deployment_success=None, strict_resolver_sensitivity_primary=False)
+    atomic_json(path, d)
+    freeze_batch(inputs[-1])
+    target = tmp_path / 'summary.json'; execute(inputs, target)
+    body = json.loads(target.read_text())
+    assert body['outputs'] == 15
+    pair = next(iter(body['descriptive_paired_comparisons'].values()))['answerable']
+    assert pair['status'] == 'not_computed' and pair['mean_paired_delta'] is None
+
+
+def freeze_batch(batch):
+    atomic_json(batch / 'freeze-adjudication-v1.json', {'files': {n: sha256(batch / n)
+        for n in ('adjudication-v1.json', 'coordinator-decisions-v1.json')}})
+
+
+def test_changed_frozen_result_is_rejected(inputs, tmp_path):
+    path = inputs[-1] / 'adjudication-v1.json'
+    data = json.loads(path.read_text()); data['observed_outputs'][0]['material_error'] = True
+    atomic_json(path, data)
+    with pytest.raises(ValueError, match='Frozen adjudication artifact changed'):
+        execute(inputs, tmp_path / 'summary.json')
+
+
+@pytest.mark.parametrize('defect', ['coverage', 'bool_coverage', 'sensitivity'])
+def test_resealed_inconsistent_coverage_and_sensitivity_rejected(inputs, tmp_path, defect):
+    path = inputs[-1] / 'adjudication-v1.json'
+    data = json.loads(path.read_text()); row = data['observed_outputs'][1]
+    if defect == 'sensitivity':
+        row['strict_resolver_sensitivity_primary'] = False
+    else:
+        row['required_claims_covered'] = 999 if defect == 'coverage' else True
+        row['overall_supported_correct'] = row['required_claims_covered'] == 1
+        row['deployment_success'] = row['overall_supported_correct']
+        row['strict_resolver_sensitivity_primary'] = row['overall_supported_correct']
+    atomic_json(path, data); freeze_batch(inputs[-1])
+    with pytest.raises(ValueError):
+        execute(inputs, tmp_path / 'summary.json')
+    assert not (tmp_path / 'summary.json').exists()
+
+
+@pytest.mark.parametrize('defect', ['missing_control', 'duplicate_control', 'phantom_control',
+                                   'integer_pass', 'duplicate_review', 'bool_rep', 'row_bool_key_int', 'zero_control_denominator',
+                                   'full_without_semantics', 'invented_semantics', 'partial_without_semantics'])
+def test_resealed_review_control_and_semantic_inconsistencies_rejected(inputs, tmp_path, defect):
+    batch = inputs[-1]
+    path = batch / 'adjudication-v1.json'
+    data = json.loads(path.read_text())
+    row = data['observed_outputs'][1]
+    if defect == 'missing_control':
+        data['control_checks'].pop()
+    elif defect == 'duplicate_control':
+        data['control_checks'][1] = data['control_checks'][0]
+    elif defect == 'phantom_control':
+        data['control_checks'][0]['review_id'] = 'phantom'
+    elif defect == 'integer_pass':
+        data['control_checks'][0]['pass'] = 1
+    elif defect == 'zero_control_denominator':
+        data['controls'][0].update(required_claims_covered=0, required_claims_total=0)
+    elif defect == 'duplicate_review':
+        row['review_id'] = data['observed_outputs'][0]['review_id']
+    elif defect in ('bool_rep', 'row_bool_key_int'):
+        row = data['observed_outputs'][0]
+        key = row['provenance']
+        raw_path = Path(key['path'])
+        false_path = raw_path.with_name('q-rFalse.json')
+        false_path.write_bytes(raw_path.read_bytes())
+        key.update(rep=False, path=str(false_path), sha256=sha256(false_path))
+        keys_path = batch / 'coordinator-key.json'
+        keys = json.loads(keys_path.read_text())
+        keys[row['review_id']] = {**key, 'rep': 0} if defect == 'row_bool_key_int' else key
+        atomic_json(keys_path, keys)
+        data['expected_inputs']['coordinator-key.json'] = sha256(keys_path)
+    else:
+        row['citations'] = [{'anchor_status': 'exact', 'strict_resolver_anchor_status': 'exact',
+                            'support': 'partial' if defect == 'partial_without_semantics' else 'full',
+                            'passage_semantic_support': 'invented' if defect == 'invented_semantics' else 'none'}]
+    atomic_json(path, data)
+    freeze_batch(batch)
+    with pytest.raises(ValueError):
+        execute(inputs, tmp_path / 'summary.json')
+    assert not (tmp_path / 'summary.json').exists()
