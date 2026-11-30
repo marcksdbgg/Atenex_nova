@@ -1,0 +1,541 @@
+# Atenex Nova — contrato de producto
+
+Estado del documento: **Implemented** como contrato vigente. El core determinista
+existe y su smoke acceptance está **Verified**; proveedores semánticos vivos,
+reranking concreto y la matriz exhaustiva de release siguen marcados por separado.
+
+## Producto
+
+Atenex Nova es un framework de memoria documental para respuestas fundamentadas
+sobre corpus complejos. La orientación aprobada el 2026-10-18 prioriza el motor
+documental y su integración futura con distintos LLM; [ADR-0008](decisions/0008-document-memory-framework.md)
+contextualiza la anterior prioridad de Repo Context. Ver [visión y componentes](vision-atenex.md).
+
+`atenex-context` es la especialización implementada para código: construye un índice
+verificable del worktree y lo expone por CLI/MCP. Mantiene su bounded context,
+modelos y contratos; no es un wrapper del pipeline documental. El motor de código
+es general: Atenex y `client-romero` son targets de aceptación, no reglas especiales.
+
+El RAG documental es un subsistema mantenido y la base del caso de investigación
+jurídico, prioritariamente penal/procesal penal peruano. Sus capacidades jurídicas
+nuevas y la portabilidad universal del generador son **Planned**. La generación
+actual tiene adapters Ollama, llama.cpp y OpenAI-compatible. Este último está
+**Implemented** con verificación mediante transportes simulados; no implica
+validación viva de todos los proveedores compatibles.
+
+Su adapter de respuestas Ollama
+solicita texto visible (`think=false`); Atenex conserva en su propia capa de
+aplicación la planificación, evidencia y verificación. Los marcadores heurísticos
+de ruta se comparan como palabras o frases completas, no como subcadenas. La UI
+reconcilia respuestas persistidas cuando se interrumpe el transporte y no elimina
+el turno pendiente mientras el backend continúa procesándolo.
+El perfil de idioma explícito de una colección prevalece sobre la detección de la
+consulta; en un corpus `es`, generación, reparación y respuesta se mantienen en
+español sin una etapa de traducción. Las preguntas simples no se convierten en
+`multi_hop` por llevar signo de interrogación ni adoptan síntesis global solo porque
+se recuperó un resumen. El grounding combina de forma conservadora la señal
+determinista y la revisión LLM: esta última puede reducir, pero no inflar, score o
+veredicto. Cada marcador `[n]` —incluidos grupos como `[2, 4]`— debe corresponder a
+evidencia citable y a un enlace resuelto; el sistema no fabrica marcadores al final
+de una respuesta.
+
+### Contrato vigente del RAG documental
+
+Estado de implementación: **Implemented**. Estado de validación: **Verified** en
+pruebas focalizadas del checkout. Estado del corpus vivo reconstruido con este
+contrato: **Planned**. La calidad comparable a NotebookLM y el aprendizaje continuo
+no forman parte de los claims actuales.
+
+La implementación mantenida:
+
+- aplica una allowlist al importar corpus y excluye metadata administrativa,
+  sidecars, bases, archives, dependencias, builds y symlinks fuera del root;
+- reconoce transcripciones y conserva timestamps, offsets de fuente y metadata
+  estructural fuera del cuerpo dominante;
+- subdivide incluso un nodo individual sobredimensionado con hard cap de 800 tokens,
+  overlap de 80 y spans trazables;
+- separa inputs de embedding para query y documento, registra el fingerprint de
+  compatibilidad `emb-v2`, procesa Ollama en lotes ordenados y validados y omite
+  perfiles PurePy legados incompatibles;
+- usa dense Qdrant como camino primario cuando está disponible, valida schema/dimensión
+  publica upserts en lotes idempotentes y limita el fallback PurePy exhaustivo por
+  cardinalidad;
+- evita inicializar Docling para TXT y usa un lock advisory de proceso que permite
+  reiniciar el único worker SQLite después de un crash sin confundir archivo
+  persistente con dueño vivo;
+- pagina el inventario completo de documentos y summaries, contextualiza follow-ups
+  y ejecuta variantes deterministas acotadas para rutas complejas; la fusión RRF
+  conserva la procedencia de cada etapa;
+- crea exactamente un summary de sección por chunk y uno de documento con procedencia;
+  una operación explícita reduce esos summaries a una memoria extractiva de colección
+  única y embebible;
+- evalúa una barrera temporal de readiness para chunks, propositions, summaries,
+  embeddings, graph y visual cuando corresponda, y en reanudación degrada `READY` y
+  agenda la reparación mínima de artefactos incompletos;
+- bloquea consultas mientras haya rebuild, estados transitorios, una colección vacía
+  o ningún documento `READY`; los documentos `FAILED` quedan fuera y se informan como
+  corpus gap. Toda evidencia recuperada se valida y rehidrata desde SQL, y un payload
+  con fingerprint incompatible se descarta;
+- limpia de forma simétrica e idempotente chunks, propositions, summaries, visuales,
+  aristas y sus representaciones candidate/Qdrant antes de reparse o rebuild;
+- empaqueta evidencia por relevancia, cobertura y citabilidad; las rutas global,
+  jerárquica y argumentativa ejecutan maps acotados y una reducción final;
+- segmenta la salida en claims, audita citation binding y soporte léxico por claim y
+  permite que el verificador LLM reduzca, pero no eleve, el veredicto determinista;
+- devuelve metadata de evidencia compacta y hace visible en la UI un verdict
+  `unverified`, `conflicting`, sin citas o con grounding bajo.
+
+La memoria de colección entregada es extractiva y su procedencia es explícita; no es
+todavía una jerarquía temática aprendida. La barrera de readiness usa artefactos y
+timestamps de jobs, no un `generation_id` común con activación atómica en SQL,
+Qdrant, candidate indexes, summaries y graph. El grafo permanece heurístico e
+intra-documento. El reranker neural vivo y calibrado tampoco está **Verified**.
+
+Por tanto permanecen **Planned**: `generation_id` y activación atómica definitivos,
+reconciliación completa entre stores, rebuild limpio del corpus vivo, benchmark Jesús
+G de 150 preguntas con revisión humana, reranker vivo calibrado, grafo cross-document
+evaluado y comparación reproducible con NotebookLM/EOS. El estado por entrega y las
+puertas G0–G6 se registran en
+[plan-rag-sintesis-corpus.md](plan-rag-sintesis-corpus.md). La evidencia causal está
+en [auditoria-rag-respuestas-sota-2026-08-02.md](auditoria-rag-respuestas-sota-2026-08-02.md).
+
+## Investigación jurídica y contrato de evidencia
+
+El [dossier](research/README.md) y la [guía](research/derecho/guia-tecnica.md)
+definen el siguiente caso de uso. El inventario y sus hashes están **Verified**;
+la lectura jurídica completa, gold experto, resolución normativa/temporal y
+benchmark end-to-end siguen **Planned**. Los ejemplos semilla no son un test ciego.
+
+Toda afirmación de calidad deberá identificar corpus/snapshot, configuración,
+baseline, métrica y evidencia de ejecución. Ni las tablas de la tesis ni las
+pruebas de código se convierten automáticamente en resultados jurídicos. Para
+ese dominio se separan cita existente, soporte del claim y aplicabilidad de la
+fuente a los hechos. Las memorias derivadas no sustituyen los originales.
+
+El [plan Atenex jurídico](plan-atenex-juridico.md) desarrolla el alcance **Planned**:
+penal/procesal como MVP y ampliaciones arbitral, empresarial, tributaria/SUNAT y
+municipal. Exige distinguir fuente ausente, hechos insuficientes, error de extracción,
+fallo de recuperación, diferencia de versión y conflicto jurídico candidato.
+La comparación usa benchmarks de sus autores/organizadores y un gold peruano propio;
+ningún resultado permite anticipar superioridad universal. La correspondencia de los
+95 originales/TXT y el HTML está **Verified**, pero su fidelidad integral no lo está.
+
+La [ejecución técnica inicial](research/derecho/ejecucion-aj00-aj03-2026-10-18.md)
+está **Implemented / Verified**: snapshot de 192 archivos, inventario por página,
+derivados de 88 PDF/6.138 páginas y siete HTML, incluyendo 353 páginas OCR. Las
+233 páginas de los 14 TXT de aviso tienen derivados nuevos, sin reemplazar los
+legados ni certificar fidelidad. Las anclas se vinculan al hash fuente y a la
+extracción; el prototipo de evaluación comprueba evidencia estructural y deja
+corrección jurídica sin puntuación. Pasaron 25 pruebas técnicas focalizadas.
+Por indicación de Mark, dos agentes GPT-6.1 `ultra` realizan esta ronda de revisión
+independiente de desarrollo, ya contrastada por el coordinador con 84 citas
+verificadas. La validez jurídica externa, la revisión integral y las puertas
+AJ-00–AJ-03 completas permanecen **Planned**. Este trabajo no modifica el runtime
+de ingesta documental ni publica generaciones en SQL/Qdrant.
+
+La revisión **AJ-plan-v2** integra la investigación externa y obliga a separar
+ranking, cascada, aplicabilidad y destilación, con configuraciones y evidencia de
+ejecución por rama. El [runner diagnóstico dev28](research/derecho/experimento-dev28-2026-10-18.md)
+implementa bundles independientes con hash y CEI/CC por spans/conjuntos alternativos,
+con pruebas focalizadas; su integración al pipeline vivo sigue **Planned**.
+El piloto de desarrollo reúne 240 preguntas con doble revisión automatizada y
+adjudicación: 192 respondibles, 46 insuficientes y dos ambiguas. La normalización
+conserva 369 unidades y 370 spans verificados. Su baseline BM25 sobre cinco fuentes
+completas obtiene cadena suficiente en 169/192 casos entre los candidatos y
+123/192 tras packing de 3.000 tokens; rankings y cobertura fueron recalculados
+independientemente. La adjudicación automatizada de agrupación está **Verified**
+sobre candidatos acotados: 154 componentes operativos y 138 conservadores. No
+certifica independencia ni búsqueda exhaustiva de pares. El test reservado y el
+split aprobado siguen **Planned**.
+Dev28 tiene 252/252 respuestas adjudicadas sobre 28 preguntas y tres repeticiones
+por configuración. En respondibles, el criterio completo es 18/78 para H0 y 24/78
+para BGE y Qwen; los intervalos exploratorios no permiten afirmar superioridad.
+Los dos casos insuficientes tienen desenlace separado. No son 252 preguntas
+independientes ni una evaluación confirmatoria.
+El replay entre generadores está **Verified** en ejecución técnica: Gemma completó
+252 salidas con los prompts/bundles congelados; 245 cumplen el esquema y siete
+fallan. El proceso original terminó con código 143 tras 251 salidas; la recuperación
+generó solo la pendiente y verificó que las anteriores conservaran sus hashes.
+Las comparaciones causales completas siguen **Planned**.
+El empaquetado de revisión de réplicas está **Implemented**: conserva fallos de
+formato y truncamientos, verifica identidad de prompts/bundles y separa estado
+técnico de corrección jurídica. Cinco pruebas focalizadas pasaron. El primer
+paquete de Gemma contiene 108 salidas observadas y los otros dos, 72 cada uno,
+todos con doble revisión automatizada y adjudicación. Cada lote incluye cinco controles
+reutilizados excluidos del resultado; no son nueva calibración independiente.
+El visor conserva la salida original y distingue fallos técnicos de juicios
+jurídicos incluso con claims malformados; tres regresiones pasan. La captura G2
+final `comparison-capture-04.html` contiene las 252 salidas, sus 252 juicios,
+415 citas canónicas y los siete fallos de formato; su QA visual sigue **Planned**.
+En las 26 preguntas respondibles, con tres repeticiones, Gemma obtiene 24/78,
+27/78 y 24/78 respuestas completas y soportadas para H0, BGE y Qwen. Frente al
+primer generador, las diferencias son +6/78, +3/78 y 0; los intervalos
+exploratorios por ocho grupos incluyen cero. Los errores materiales pasan de
+10/9/4 a 5/5/10 respectivamente: la regresión con Qwen como reranker se conserva.
+Prompts y evidencia son idénticos, pero familia, tokenización y contexto difieren
+(8.192 frente a 16.384); no se atribuye un efecto aislado al modelo o a Atenex.
+El soporte semántico se juzga contra el pasaje suministrado identificado por la
+cita, separando fidelidad de la cita y cobertura; no es entailment de la cita corta
+por sí sola. Los dos casos insuficientes se reportan aparte.
+La generación adicional Jina/Laya/Jeff está **Verified** en terminación de sus 252
+salidas con protocolo Qwen original; 251 cumplen esquema y una conserva fallo.
+Los siete lotes están **Verified** como revisión automatizada: 252 salidas sobre
+28 preguntas, doble anotación, adjudicación y 35 controles reutilizados superados
+y excluidos. En las 26 respondibles, el criterio completo obtiene Jina23/78,
+Laya4/78 y Jeff9/78; los seis resultados por configuración de las dos preguntas
+insuficientes se separan. Jeff conserva tres juicios de conclusión/error material
+no resueltos en respondibles y dos de error material en insuficientes; no se imputan.
+La comparación con H0/BGE/Qwen está **Verified** como diagnóstico automatizado: la
+auditoría independiente reprodujo agregado y nueve pares sin diferencias.
+Las ambigüedades de anclaje por espacios tienen coordenadas alternativas y una
+sensibilidad estricta separada. Las guardas rechazan crédito de cita inválida y
+consumo de adjudicaciones alteradas; el visor separa crédito y soporte semántico.
+E0 tiene 360 trabajos congelados, generación técnica completa y doble revisión,
+adjudicación y agregado automatizados **Verified** sobre desarrollo conocido.
+Los contratos inmutables de `legal_evidence` y la expansión acotada con incidencias
+están **Implemented**, con store local de generaciones por hash, publicación
+atómica, reanudación y rollback. La conexión a la API y la publicación conjunta
+en SQL/Qdrant permanecen **Planned**. El resolver
+de citas permite equivalencia solo de espacios con offsets originales; soporte
+semántico y aplicabilidad siguen separados. Dieciséis pruebas focalizadas verifican
+estos componentes, sin acreditar calidad jurídica end-to-end.
+La deduplicación de una coincidencia exacta y su variante sin espacios extremos
+está **Verified** mediante siete pruebas del resolver, incluidas dos regresiones
+nuevas. Se preservan coincidencias en ubicaciones distintas y auditorías anteriores.
+`assess_evidence` está **Implemented** y comprueba un plan revisado contra el
+inventario completo de una generación. Separa fuentes ausentes, fallos de retrieval,
+pérdidas de packing, texto defectuoso y hechos faltantes; basta una cadena alternativa
+completa y conserva conflictos candidatos sin resolverlos. Nueve pruebas adicionales
+de retirada, alternativas, corrupción y alcance temporal pasaron. La salida
+`covered_by_plan` expresa cobertura del plan, no suficiencia jurídica universal;
+descubrimiento de requisitos e integración en el pipeline vivo siguen **Planned**.
+La referencia temporal explícita por pasaje está **Implemented**. Builder y
+assessor comparan intervalos con el evento y fecha declarados para ese pasaje;
+sin evento, fecha o identificadores de base de selección, mantienen estado
+desconocido. `fact_date` y `known_at` no suplen esa selección. No se eliminan
+pasajes fuera de ventana ni se resuelven automáticamente transitorios o
+favorabilidad. Los IDs de base son trazabilidad declarada, no validación de su
+contenido jurídico. **Verified**: 29 pruebas focalizadas de temporalidad, bundles,
+assessment y store; ruff limpio y mypy sin errores en diez archivos del módulo.
+Los artefactos experimentales anteriores conservan sus contratos y hashes.
+La revisión independiente confirmó el rechazo de referencias de otra generación,
+incluso cuando el pasaje no se empaqueta; no quedaron hallazgos abiertos en ese
+cambio acotado. No sustituye una auditoría integral del pipeline.
+Las referencias E0 están **Verified** como adjudicación automatizada de desarrollo:
+24 preguntas, 18 respondibles, seis insuficientes, 62 claims y 29 unidades exactas.
+Las anotaciones temporales y el soporte de ausencia por pregunta/manifiesto se
+conservan como referencias, sin convertirlos en hechos de entrada de recuperación.
+Siete pruebas focalizadas verifican el normalizador. Se adjudicaron 15 relaciones
+documentales, seis con destino desconocido, y cuatro observaciones separadas;
+están publicadas solo en el inventario local tipado, sin pipeline vivo. El diagnóstico BM25 sobre cuatro PDF
+completos conserva evidencia suficiente en 10/18 casos entre top100 y 4/18 tras
+packing de 3.000 tokens. Rankings y cobertura se recalcularon independientemente;
+no se volvió a medir tokenización/decisiones greedy en esa auditoría. La ejecución
+completa de E0-CURRENT/MULTI/TIME/LINKS/FULL y su calidad de respuesta siguen **Planned**.
+La preparación de candidatos y bundles CURRENT/MULTI/LINKS está **Implemented**.
+CURRENT conserva 808 ventanas editoriales y MULTI 943 multiversión; BGE ordenó
+48 pools de 100 candidatos, sin truncamiento, y se prepararon 72 bundles con
+presupuesto de 3.000 tokens. La cobertura completa tras packing es
+1/18, 4/18 y 6/18; la auditoría independiente de los 72 resultados está **Verified**.
+Tres fallos de las guardas fueron corregidos mediante schema estricto y replay
+desde rankings congelados; v3 conserva por bytes los 72 bundles. El reaudit de
+esas correcciones está **Verified**: 1.505 comprobaciones, 27 probes y 44 pruebas
+de la selección auditada pasan. Las 162 relaciones consideradas de LINKS no
+son cadenas completas: solo cuatro tienen extremos y procedencia dentro del pack.
+El preparador rechaza metadata alterada y reclasificación de anclas;
+23 probes independientes y 11 pruebas pasaron, con 50 archivos de datos/pools
+idénticos en la reproducción corregida. La temporalidad documental tiene 15 hechos
+de las cuatro fuentes originales revisados independientemente, vinculados a
+sujetos concretos; no activa selección jurídica ni completa intervalos desconocidos.
+El compilador exige recibo de review fijado por hash y verifica fechas/aritmética;
+20 probes independientes cerraron dos fallos de integridad, sin cambios semánticos
+en los 15 hechos/30 unidades. Los inputs de las 24 preguntas tienen doble extracción
+y adjudicación automatizada: 15 fechas completas coinciden; no se seleccionó aún
+un evento gobernante ni ley aplicable. El consumidor temporal está **Implemented**
+como diagnóstico: 48 paquetes TIME/FULL cuentan pasajes, anotaciones de preguntas,
+fechas y límites dentro de 3.000 tokens. La revisión documental fijó 32 bindings,
+24 bloques y 52 unidades de prueba; diez afirmaciones acotadas conservan las
+exigencias de las originales. Sólo se proyectan identidad, fechas y límites;
+las afirmaciones materiales no se copian como respuestas anotadas. Cobertura
+inicial TIME 3/18 y FULL 2/18; la auditoría de implementación reprodujo 48 paquetes
+byte por byte, con 1.368 checks, 26 probes y 34 pruebas aprobadas. No hay
+generación E0, filtro jurídico ni cierre de la comparación end-to-end.
+La auditoría independiente de cobertura está **Verified**: 48 filas recalculadas,
+728 pasajes fuente y 307 ocurrencias empaquetadas comprobadas, 12 probes superados.
+Ver [experimento E0](research/derecho/experimento-e0-2026-10-18.md).
+La serialización/lectura tipada local está **Implemented**: los registros se
+guardan sin un hash de generación autorreferencial; después de verificarlos se
+vinculan a una referencia inmutable. El lector consulta el puntero activo una
+sola vez. Rechaza versiones con identidad compartida y contenido incompatible,
+relaciones revisadas con cita inválida, destinos resueltos ausentes y mezclas de
+snapshot/generación antes de activar. **Verified**: 30 pruebas focalizadas de
+serialización/store/publicador, ruff limpio y mypy sin errores en 11 archivos. La publicación
+local E0 leyó de vuelta 943 ventanas y 33 anclas, con 15 relaciones; nueve raíces
+pasaron expansión de prueba. El presupuesto de ese smoke se midió en caracteres,
+sin presentarlo como tokens de modelo. La auditoría independiente verificó 976
+spans contra cuatro originales y reprodujo dos fallos corregidos: tipos inválidos
+aceptados y referencia directa no vinculada al snapshot del manifiesto. Nueve
+probes de reaudit pasaron. El error posterior a reemplazar el puntero declara
+durabilidad incierta y conserva la referencia visible; no promete rollback de
+un commit ya visible. El publicador E0 prepara inventario y recibos en staging;
+un fallo conserva diagnóstico y permite reintento sin exponer output parcial.
+La republicación v2 reproduce el mismo hash de generación; API y publicación
+SQL/Qdrant siguen pendientes. No se certificó pérdida súbita de energía.
+El adaptador `OpenAICompatibleAdapter` y su selección explícita en el orquestador
+están **Implemented**. Preservan uso ausente como `null`, fallos y cancelación;
+una salida truncada no retorna como éxito. Veintidós pruebas de generación y
+orquestación pasaron desde la raíz del repositorio, sin llamadas externas.
+El replay local Qwen/Gemma tiene 252 salidas por generador revisadas; su carácter
+confirmatorio y la integración end-to-end de estas capacidades siguen **Planned**.
+La modalidad de referencia automatizada autorizada lleva procedencia explícita;
+no se presenta como adjudicación humana. Ver secciones 6–11 del plan jurídico.
+
+## Invariantes Repo Context
+
+1. **Local-first.** La indexación determinista funciona sin red, GPU, Ollama ni
+   Qdrant.
+2. **Fuente verificable.** Código, pruebas y configuración actuales prevalecen sobre
+   resúmenes, memoria e índice.
+3. **Worktree real.** La identidad de una consulta incluye `HEAD` y un fingerprint de
+   cambios confirmados y no confirmados.
+4. **Índice derivado.** El índice puede reconstruirse. No contiene decisiones que no
+   existan también en archivos versionados.
+5. **Lectura segura.** MCP v1 no escribe archivos, no ejecuta comandos solicitados por
+   el cliente y no sale del root autorizado.
+6. **Evidencia.** Resultados estructurales incluyen ruta relativa, rango de líneas,
+   hash de contenido y procedencia de la relación.
+7. **Degradación explícita.** Un parser o servicio opcional ausente reduce cobertura,
+   pero nunca se disfraza como recuperación completa.
+8. **Generaciones coherentes.** Los lectores solo observan generaciones completas y
+   atómicamente activadas.
+9. **Presupuesto estricto.** RepoMap y paquetes de contexto respetan el presupuesto
+   solicitado y declaran truncamiento.
+10. **Sin segunda verdad.** Resúmenes sirven para navegar; antes de modificar, el
+    agente debe leer la fuente exacta.
+
+## Alcance funcional Repo Context v1
+
+### Core determinista
+
+Estado: **Implemented / Verified** en la suite focalizada y los dos repositorios
+de aceptación.
+
+- Descubrimiento Git-aware de archivos rastreados y no rastreados no ignorados.
+- Fallback seguro para directorios sin Git.
+- Snapshots por hashes de contenido, estado Git y fingerprint del worktree.
+- Indexación incremental, no-op seguro para snapshots idénticos y reutilización por
+  hash cuando existe un cambio parcial.
+- SQLite sidecar con FTS5, símbolos, fragmentos, relaciones y componentes.
+- Extracción sintáctica para Python, TypeScript, TSX, JavaScript, SQL y Java.
+- Representación estructural-léxica para Markdown, JSON/JSONC, YAML, TOML, CSS y
+  shell.
+- Búsqueda exacta sobre la fuente viva y FTS5 adaptativo: intersección estricta,
+  relajación determinista, prefijos, cobertura de términos y vocabulario bilingüe
+  acotado; consulta del grafo por separado.
+- Descomposición determinista de focos transversales y fusión RRF por path para
+  separar offline, transporte, persistencia y autorización sin depender de un LLM.
+- RepoMap reproducible con centralidad, foco fusionado, diversidad por subsistema y
+  límite de tokens.
+- CLI de indexación, servicio, estado y diagnóstico.
+- MCP stdio de solo lectura con seis herramientas.
+- Skill de proyecto portable para imponer el flujo overview → búsqueda → fuente →
+  impacto/pruebas en Codex y Claude.
+
+### Semántica requerida
+
+Estado: **Implemented / Verified** para la composición obligatoria de Ollama, Qdrant,
+readiness y RRF, tanto con fakes como con servicios vivos sobre Atenex Nova y
+`client-romero`. El reranker concreto sigue **Planned**.
+
+- Embeddings locales con contexto de archivo, símbolo y rol.
+- Qdrant separado por repositorio y generación.
+- Fusión RRF de señales exactas, léxicas, estructurales y semánticas.
+- Puerto para reranking de un conjunto pequeño de
+  candidatos; el adapter concreto sigue **Planned**.
+- La indexación falla si no puede completar o reutilizar la proyección semántica.
+- Un lock advisory de proceso por sidecar serializa como una sola operación la
+  publicación SQLite y su proyección semántica requerida.
+- El servidor no publica herramientas sin sentinel semántico compatible.
+- `search_repo` y el foco de `repo_overview` usan fusión híbrida por defecto.
+
+## Interfaces públicas
+
+El ejecutable canónico es `atenex-context`:
+
+```text
+atenex-context index --repo PATH [--data-dir PATH] [--full]
+atenex-context serve --repo PATH [--data-dir PATH] [--transport stdio]
+atenex-context status --repo PATH [--data-dir PATH] [--json]
+atenex-context doctor --repo PATH [--data-dir PATH] [--json]
+```
+
+MCP v1:
+
+- `repo_overview`
+- `search_repo`
+- `get_symbol`
+- `trace_symbol`
+- `analyze_impact`
+- `related_tests`
+
+`trace_symbol` admite orientación entrante, saliente o `both`. `analyze_impact`
+resuelve rutas exactas mediante el índice de paths, incluye siempre el archivo
+objetivo y acepta archivos estructurales sin símbolos extraídos.
+
+El contrato detallado y los envelopes de respuesta están en
+[mcp-tools.md](mcp-tools.md).
+
+Una integración local puede ejecutar `index` incremental inmediatamente antes de
+abrir el transporte `stdio`, como hace
+`backend/scripts/serve_repo_context_mcp.sh`. Esa preparación ocurre fuera de la
+superficie MCP; durante la conversación las seis herramientas permanecen de solo
+lectura. Para roots relativos, el launcher resuelve el directorio de trabajo del
+proceso y exige que sea un checkout Git. Una configuración de proyecto puede pasar
+además el checkout principal esperado para restringir el root a ese checkout o sus
+worktrees. El registro global de Codex con `.` es **Historical**. Mark deshabilitó Repo Context
+para Codex el 2026-10-11: no registrarlo, iniciarlo ni indexar con él sin petición
+explícita posterior.
+
+## Datos y seguridad
+
+La ubicación predeterminada es:
+
+```text
+<repo>/.atenex/context/index.sqlite3
+```
+
+`--data-dir` permite mantener el sidecar fuera del repositorio. El scanner:
+
+- normaliza rutas relativas POSIX;
+- respeta `.gitignore`;
+- excluye secretos, binarios, dependencias, builds, bases de datos y archivos
+  demasiado grandes;
+- rechaza escapes mediante `..` o enlaces simbólicos;
+- ejecuta procesos con argumentos, nunca mediante shell;
+- registra exclusiones y fallos de análisis.
+
+Véase [indexing-and-storage.md](indexing-and-storage.md).
+
+## Criterios de aceptación
+
+El smoke manifest versionado cumple actualmente 13/13 hits, Recall@20 medio 1.0 y
+MRR 0.90384615 sobre Atenex Nova y `client-romero`. Incluye regresiones para una
+consulta natural de punta a punta del flujo offline y su `repo_overview`. Esto
+demuestra la primera versión
+usable, no sustituye el held-out set ni las mediciones de rendimiento descritas en
+el protocolo completo.
+
+- El conjunto gold de identificadores exactos obtiene 100 % de recuperación.
+- Al menos 95 % de los archivos elegibles se analizan sintácticamente; todo resto
+  queda diagnosticado y disponible por búsqueda léxica.
+- Recall@20 mínimo de 0.85 y MRR mínimo de 0.65 en el conjunto versionado.
+- Al menos 80 % de las tareas incluyen un archivo correcto dentro de 8 000 tokens.
+- El modo híbrido no es inferior a la mejor señal individual en el conjunto global.
+- MCP no modifica la fuente ni accede fuera del root.
+- El mismo snapshot, configuración y consulta producen el mismo RepoMap.
+- Atenex Nova y `client-romero` completan sus escenarios E2E.
+
+El procedimiento y los goldens se definen en
+[evaluation-repo-context.md](evaluation-repo-context.md).
+
+## Fuera de alcance de v1
+
+- Nueva interfaz web para Repo Context.
+- Transporte MCP remoto o multiusuario.
+- Escritura de memoria, archivos o decisiones desde MCP.
+- Ejecución de pruebas o comandos mediante herramientas MCP.
+- Inferencia completa de llamadas dinámicas.
+- Garantía de resolución total para metaprogramación, reflexión o SQL construido
+  dinámicamente.
+- Sustituir o reescribir el RAG documental heredado.
+
+## Autoridad documental
+
+1. Este archivo define el contrato.
+2. [plan-repo-context-mcp.md](plan-repo-context-mcp.md) define la secuencia de
+   implementación.
+3. [architecture-repo-context.md](architecture-repo-context.md) define límites y
+   componentes.
+4. [README.md](../README.md) describe el snapshot ejecutable y la puesta en marcha.
+5. [auditoria-completa.md](auditoria-completa.md) contrasta el contrato con la
+   implementación y enlaza la auditoría viva e histórica del RAG.
+6. [auditoria-rag-respuestas-sota-2026-08-02.md](auditoria-rag-respuestas-sota-2026-08-02.md)
+   es la evidencia vigente sobre calidad de respuesta documental.
+7. [plan-rag-sintesis-corpus.md](plan-rag-sintesis-corpus.md) es el ledger de
+   ejecución: distingue artefactos **Implemented** y pruebas **Verified** de las
+   puertas G0–G6 todavía **Planned**.
+
+E0, diagnóstico completo sobre desarrollo **Verified**: 360 respuestas (24 preguntas × 5 brazos × 3 repeticiones)
+con doble anotación y adjudicación automatizada; ninguna cumple el criterio completo.
+Treinta apariciones de controles pasan y quedan excluidas; 132 desacuerdos resueltos.
+Dieciocho juicios de error material y dos de soporte permanecen desconocidos por ambigüedad.
+El agregado distingue 18 preguntas respondibles y seis insuficientes, promedia las
+repeticiones dentro de cada pregunta y no calcula intervalos sin grupos independientes.
+Captura04 conserva las 360 salidas/adjudicaciones con QA de contenido/DOM simulado;
+QA visual **Planned**. Auditorías independientes del agregado y captura04 **Verified**.
+El consumidor v4 rechaza identidades y controles alterados, denominadores ajenos al
+paquete y crédito canónico incompatible con soporte semántico; conserva todas las
+métricas previas. 357 salidas omiten claims y las tres restantes fallan por soporte.
+Los controles oracle/sin fuentes tienen preparación **Verified** de 144 trabajos;
+su auditoría técnica independiente pasa 48 pruebas. La generación terminó con
+144 salidas: 142 cumplen el esquema y dos conservan sus fallos. Doble revisión y
+adjudicación completas: 15 controles aprobados/excluidos, 13 juicios materiales
+desconocidos y cero éxitos completos en las 54 salidas respondibles de cada brazo.
+Oracle obtiene 3/18 en insuficientes: tres repeticiones de una pregunta; con resolución
+collapse-only pasa a cero. Agregado v4 y visor05 completos con auditorías finales **Verified**; QA visual
+**Planned**. Contextos completos de hasta 1.261 tokens,
+parámetros Qwen idénticos y respuestas de referencia fuera del prompt. Algunos contextos
+identifican fuentes sólo con hashes, sin instrumento/año legibles: la cobertura de
+referencias no garantiza un techo oracle. La suite focalizada actual pasa 89 pruebas.
+Este diagnóstico no cierra AJ-05 ni acredita aplicabilidad o superioridad general.
+
+Comparadores E0 BM25/dense/híbrido **Implemented**: 72 rankings y 72 paquetes
+reproducidos sobre los 943 pasajes MULTI. Sin gold en ranking ni cambio de presupuesto
+(3.000 tokens). Cobertura completa empaquetada 3/18, 2/18 y 3/18; CEI 0,430556,
+0,324074 y 0,476852. EmbeddingGemma usa manifiesto exacto nuevo, explícitamente
+distinto de dev28. Auditorías iniciales verificaron datos y cobertura; detectaron
+cuatro grupos de guardas de integridad/ciclo de vida. Correcciones implementadas,
+55 pruebas de preparación/ranking/runner/revisión pasaron en el cierre preflight.
+La nueva suite focalizada de consumidores y referencias pasa 96 pruebas.
+Evaluación V2 conserva todas las métricas y la preparación V2 los 216 trabajos.
+Segunda auditoría de correcciones **Verified**, sin hallazgos materiales abiertos
+en ese alcance. Humo de tres respuestas: dos completas y una truncada en 768 tokens,
+con contexto íntegro en las tres. Generación ampliada **Verified**: 216/216 salidas,
+209 completas y siete fallos; identidad de trabajos y hashes comprobados, modelo descargado.
+Los ocho lotes están adjudicados y congelados: 216 respuestas, 84 diferencias
+resueltas, 41 juicios materiales y diez de soporte global desconocidos, 40 controles
+aprobados/excluidos. En respondibles, BM25 obtiene 3/54 y dense/híbrido 0/54; los
+éxitos son tres repeticiones de una pregunta, con ancla única por normalización de
+todos los espacios. Bajo el resolver estricto son cero. En insuficientes, todos
+obtienen 0/18. Agregado y visor completo **Verified** por el coordinador;
+auditoría independiente final **Planned**, sin claim de superioridad.
+La primera decisión sobre cita inventada fue rechazada por el control y conservada;
+se corrigió su clasificación como error documental material. La nueva guarda exige el hash del
+paquete dentro de cada entrega semántica: repetir auditorías mecánicas de citas
+no permite transferir el veredicto a texto modificado. Verificación independiente
+**Verified**: 72 pruebas, 27 defectos rechazados y seis aceptaciones válidas,
+1591 archivos congelados comprobados. Alcance sintético, sin QA visual.
+
+
+Comparador fuerte RRF+BGE **Implemented**, ejecución de ranking y empaquetado
+**Verified**: 24 preguntas, mismos 100 candidatos RRF por pregunta, BGE
+`953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e`, FP16/CUDA, batch4, máximo observado
+483 tokens por par y cero truncamiento. Presupuesto de evidencia 3.000 tokens;
+paquetes V2 idénticos a V1 con guardas adicionales de procedencia. Generación de
+72 respuestas **Verified**, todas completas técnicamente; calidad y revisión
+independiente del nuevo comparador **Planned**. Perfil explícito del runner acepta los tres baselines completos o
+únicamente RRF+BGE, conservando contexto8192, salida768, temperatura0.2 y semillas
+418–420. Los runners históricos congelados se conservan. Pruebas focalizadas de
+la extensión y consumidores:137 pasan, más22 subcasos; ruff limpio.
+
+Evaluación de evidencia RRF+BGE **Verified** mediante replay de fuentes:4/18
+preguntas respondibles con conjunto completo en paquete, CEI0.44907407. RRF
+tenía3/18 y CEI0.47685185: efecto mixto, sin conclusión de superioridad. Seis
+preguntas insuficientes quedan fuera de ese denominador.
+
+Guarda de membresía de evidencia **Implemented**: preparación y carga de trabajos
+exigen que cada envelope esté incluido en el freeze de bundles fijado. La auditoría
+reprodujo aceptación de un envelope no comprometido en un fixture; los artefactos
+reales sí tienen membresía completa y replay idéntico. La corrección pasa 47 pruebas
+focalizadas de bindings/generación y ruff; reauditoría independiente **Planned**.
+Los outputs y snapshots históricos permanecen intactos.

@@ -1,0 +1,212 @@
+# Atenex Nova
+
+**Framework de memoria documental para respuestas fundamentadas en fuentes.**
+
+Atenex organiza un corpus, recupera evidencia pertinente y ayuda a un LLM a producir
+respuestas con citas comprobables. Su objetivo son preguntas de alta complejidad
+conceptual y relacional: conectar documentos, distinguir definiciones, reconocer
+excepciones y justificar una conclusión sin ocultar los límites de las fuentes.
+
+La generación tiene adapters Ollama, llama.cpp y OpenAI-compatible seleccionables
+por configuración. El último está **Implemented** y probado con transportes
+simulados; su validación contra proveedores remotos sigue **Planned**.
+
+## Dos contextos, un propósito
+
+| Contexto | Qué hace | Interfaces |
+|---|---|---|
+| Atenex documental | Ingesta, memorias, recuperación híbrida, reranking, síntesis y verificación | API FastAPI y frontend React/Vite |
+| Repo Context | Contexto verificable de código: archivos, símbolos, relaciones, impacto y pruebas | CLI `atenex-context` y MCP de solo lectura |
+
+Repo Context es una especialización implementada, con modelos y almacenamiento
+propios; no ejecuta todo el pipeline documental. Sus resultados sobre código no
+miden calidad de respuestas jurídicas. [Visión y componentes](docs/vision-atenex.md)
+y [ADR-0008](docs/decisions/0008-document-memory-framework.md) explican la relación.
+
+## Cómo funciona Atenex documental
+
+1. Conserva originales, metadata y procedencia; parsea y segmenta documentos.
+2. Construye chunks, proposiciones, resúmenes e índices derivados.
+3. Recupera con señales léxicas y semánticas, fusiona candidatos y selecciona evidencia.
+4. Planifica la respuesta y solicita la síntesis al adapter del LLM.
+5. Verifica afirmaciones y enlaces a evidencia; presenta respuesta, citas e incidencias.
+
+Estas etapas existen con distintos grados de validación. El grafo actual es
+heurístico; no demuestra resolución de excepciones entre leyes. La ruta visual
+actual usa texto de páginas y no equivale a ColPali sobre imágenes. El detalle está
+en [arquitectura backend](docs/architecture-backend.md) y el
+[ledger de implementación](docs/auditoria-completa.md).
+
+## Caso de investigación actual: Derecho peruano
+
+El corpus literario de Jesús G. Maestro permitió detectar problemas de ingesta,
+recuperación y síntesis. El corpus de Derecho permite formular pruebas más
+controladas, priorizando derecho penal y procesal penal: reglas, remisiones,
+excepciones, vigencia y efectos de sentencias.
+
+La [revisión de tesis y corpus](docs/research/README.md) contiene:
+
+- Revisión completa del texto de la tesis de 68 páginas y contraste con el código.
+- Inventario de 95 fuentes jurídicas: 88 PDF, 7 HTML y 6.138 páginas declaradas.
+- Auditoría de integridad de originales/TXT; 14 TXT contienen solo un aviso de OCR.
+- Guía técnica apoyada en fuentes primarias y un protocolo de benchmark.
+- 28 casos candidatos de desarrollo con 23 unidades de evidencia ancladas a 11 PDF.
+
+El [plan completo de Atenex jurídico](docs/plan-atenex-juridico.md) ordena extracción,
+gold experto, baselines, relaciones normativas, detección de vacíos/discrepancias y
+evaluación reproducible. Incluye ampliación a arbitraje, empresarial, tributario/SUNAT
+y ámbito municipal. La [reconciliación y matriz de cobertura](docs/research/derecho/extraccion-y-cobertura.md)
+confirma correspondencia 95/95 entre catálogo y TXT; esto no certifica transcripción
+completa. La [ejecución inicial](docs/research/derecho/ejecucion-aj00-aj03-2026-10-18.md)
+congeló los 95 originales/TXT y procesó las 6.138 páginas PDF y siete HTML en
+derivados separados. Los 14 avisos ya tienen candidatos OCR de sus 233 páginas;
+su revisión de fidelidad y aprobación final siguen **Planned**. Dos agentes
+GPT-6.1 `ultra`, autorizados por Mark, revisan independientemente los 28 casos de
+desarrollo; esto no constituye gold humano ni test reservado.
+
+La revisión **AJ-plan-v2** integra Deep Research: matrices de temporalidad,
+ranking BGE/Qwen/Jina, Laya/Jev, control de cascada, aplicabilidad, destilación y
+replay con dos generadores. Define CEI/CC, no inferioridad, coste/latencia y
+criterios para refutar hipótesis. Esas pruebas siguen **Planned**; terminar OCR o
+tests de software no demuestra una mejora de respuesta.
+
+El [experimento diagnóstico dev28](docs/research/derecho/experimento-dev28-2026-10-18.md)
+ya implementa bundles con hashes, CEI/CC por spans y un runner local de comparación
+H0/BGE/Qwen. Sus 252 respuestas tienen revisión automatizada doble y adjudicación.
+En 26 preguntas respondibles con tres repeticiones, el criterio completo obtiene
+18/78 para H0 y 24/78 para BGE y Qwen; el intervalo exploratorio de la diferencia
+incluye cero. Los casos insuficientes se reportan aparte. Jina y Jeff completaron sus dos
+variantes de orden; sus auditorías conservan candidatos y verifican las métricas
+de evidencia. Gemma completó las 252 salidas, con 245 estructuras válidas y siete
+fallos conservados. Una recuperación tras interrupción preservó las 251 salidas
+anteriores. Las 252 respuestas de Gemma tienen doble revisión automatizada y
+adjudicación: H0 obtiene 24/78, BGE 27/78 y Qwen 24/78 en respondibles.
+Los intervalos exploratorios entre generadores incluyen cero; con Qwen como
+reranker, los errores materiales aumentan de 4/78 a 10/78 al cambiar a Gemma.
+Son páginas revisadas de desarrollo, sin resultados
+confirmatorios ni integración con el runtime vivo.
+Las 252 salidas adicionales de Jina/Laya/Jeff tienen doble revisión automatizada
+y adjudicación; un fallo de esquema se conserva y los 35 controles reutilizados
+pasan y se excluyen. En respondibles, el criterio completo obtiene 23/78, 4/78 y
+9/78, respectivamente, frente a 24/78 de BGE y Qwen. La comparación es exploratoria
+sobre desarrollo conocido, con agregado auditado independientemente. E0 ya generó
+sus 360 respuestas, todas con doble revisión y adjudicación automatizada.
+El piloto nuevo ya contiene 240 preguntas con doble revisión automatizada y
+adjudicación: 192 respondibles, 46 insuficientes y dos ambiguas. Su baseline BM25
+sobre cinco documentos completos conserva evidencia suficiente en 169/192 casos
+entre los 100 candidatos y en 123/192 tras empaquetar 3.000 tokens. La agrupación
+automatizada produce 154 componentes operativos y 138 en sensibilidad conservadora;
+no certifica independencia. El test reservado sigue pendiente; estas cifras BM25
+miden recuperación.
+El [avance por fase/configuración](docs/research/derecho/execution-progress-v2.json)
+conserva los pendientes del objetivo completo.
+También existen contratos backend de evidencia jurídica y expansión acotada con
+incidencias explícitas y un store local con publicación atómica y rollback.
+La comparación temporal requiere evento, fecha y base de selección por pasaje,
+sin sustituirlos por la fecha de hechos o de consulta. Los contratos todavía
+no resuelven automáticamente la aplicabilidad jurídica.
+E0 dispone de 24 referencias de desarrollo con doble revisión automatizada y
+adjudicación: 18 respondibles y seis insuficientes. Su diagnóstico BM25 sobre
+cuatro PDF completos encuentra evidencia completa en 10/18 casos entre los
+100 candidatos y en 4/18 tras empaquetar 3.000 tokens. Las cinco configuraciones
+temporales/relacionales de E0 ya tienen un diagnóstico de respuesta completo sobre desarrollo.
+El [diagnóstico estructural E0](docs/research/derecho/experimento-e0-2026-10-18.md)
+ya ejecutó 48 rankings BGE y preparó 72 bundles de CURRENT/MULTI/LINKS.
+La cobertura tras packing es 1/18, 4/18 y 6/18 cadenas completas, recalculada
+independientemente. La reproducción corregida conserva los 72 bundles y el reaudit
+cerró los tres fallos de sus guardas. Hay 15 hechos documentales temporales revisados e inputs
+de las 24 preguntas adjudicados. TIME/FULL prepararon otros 48 bundles con todo el
+contexto temporal dentro de los 3.000 tokens: cobertura inicial 3/18 y 2/18,
+respectivamente. La auditoría del consumidor reprodujo los 48 paquetes y pasó 26
+pruebas adversariales sin hallazgos materiales. Esta regresión de cobertura
+se conserva; otra auditoría recalculó las 48 filas y pasó 12 probes de cobertura.
+No representa calidad de respuesta. La generación E0 terminó con 360/360 salidas técnicamente completas. Sus
+360 respuestas tienen doble revisión y adjudicación automatizada: cero cumplen el
+criterio completo, con treinta apariciones de controles aprobadas y excluidas.
+El agregado conserva componentes y desconocidos; su auditoría independiente está **Verified**.
+357 respuestas omiten al menos un claim obligatorio; las otras tres fallan por soporte.
+Los controles oracle/sin fuentes completaron 144 salidas y su doble revisión/adjudicación
+automatizada: dos fallos técnicos conservados, 15 controles aprobados/excluidos y 13
+juicios materiales desconocidos. Ninguna salida respondible cumple el criterio completo;
+el oracle logra tres éxitos en una misma pregunta insuficiente, sensibles a la política
+de espacios de citas. Las auditorías finales de agregado y visor están **Verified**; QA visual **Planned**. Los hashes de fuente del oracle carecen
+de un mapa legible a instrumento/año en algunos contextos; no se considera un techo
+garantizado. No cierra AJ-05 ni constituye test reservado.
+Los comparadores BM25/dense/híbrido ya tienen 72 rankings y paquetes reproducidos
+sobre los mismos 943 pasajes MULTI. Su evidencia completa empaquetada cubre 3/18,
+2/18 y 3/18 preguntas respondibles. Las auditorías confirmaron los datos y detectaron
+guardas faltantes, corregidas y verificadas en segunda revisión. Los 216 trabajos
+conservan sus prompts. La generación terminó: 216 salidas, 209 completas y siete
+fallos conservados. Ocho lotes preparados y leídos por el coordinador; dos adjudicados
+(54 observadas y diez controles excluidos), sin éxitos completos en esas seis preguntas.
+Resto de anotación y adjudicación en curso; ese resultado parcial no determina el de
+los comparadores. El visor congelado incluye las 216 salidas y 27 juicios del primer lote. Las guardas de consumidores pasan 96 pruebas
+focalizadas junto con las de referencias; última auditoría de integridad **Verified** en los tres consumidores.
+La conexión a la API y a SQL/Qdrant permanece **Planned**.
+El lector tipado del almacén local fija una generación por lectura y valida
+identidades de versión y relaciones antes de publicar. Su prueba con el inventario
+E0 cargó 976 pasajes y 15 relaciones; es verificación de integridad, sin medida de
+calidad jurídica ni activación en la API.
+La auditoría independiente verificó esos pasajes contra los cuatro originales.
+Se corrigieron tipos inválidos y referencias de snapshot falsificadas; 30 pruebas
+focalizadas y nueve probes independientes pasaron. Un error de sincronización
+posterior al cambio de puntero informa durabilidad incierta; el publicador E0
+expone su directorio final sólo después de guardar y verificar los recibos.
+La comprobación de planes de evidencia revisados está **Implemented**: distingue
+fuente ausente, fallo de recuperación, pérdida de packing, texto defectuoso y
+hechos pendientes, y conserva cadenas alternativas completas. Sus nueve controles
+de perturbación pasaron; todavía no descubre requisitos jurídicos automáticamente.
+El adaptador de generación `openai_compatible` está **Implemented** y se puede
+seleccionar explícitamente por configuración; 22 pruebas focalizadas del adaptador
+y del orquestador pasaron. El replay local entre dos familias está revisado sobre
+dev28; la evaluación confirmatoria y el uso de otro proveedor siguen **Planned**.
+El resolver de citas evita contar dos veces una misma coincidencia por espacios
+en sus extremos; siete pruebas focalizadas pasaron y se conserva la evidencia
+anterior a la corrección.
+
+**La lectura jurídica completa del corpus, el gold experto y los resultados del
+benchmark siguen Planned.** El escaneo íntegro de TXT no certifica comprensión
+jurídica; tampoco garantiza que todas las compilaciones estén vigentes hoy.
+
+## Estado y evidencia
+
+| Capacidad | Estado y alcance |
+|---|---|
+| Pipeline documental mantenido | **Implemented**; pruebas focalizadas documentadas, calidad integral jurídica **Planned** |
+| Repo Context: core, CLI, MCP y semántica requerida | **Implemented**; verificaciones fechadas en su documentación |
+| Grafo jurídico, resolución temporal y entailment calibrado | **Planned** |
+| Adapters para cualquier LLM | **Planned**; soporte efectivo limitado a adapters existentes |
+| Auditoría del corpus y anclas de las semillas | **Verified** el 2026-10-18; no valida respuestas jurídicas |
+| Superioridad frente a baselines | **Planned**; ninguna puntuación jurídica publicada |
+
+Las pruebas registradas de julio/agosto no se han vuelto a ejecutar en esta revisión.
+Los resultados previos se conservan en el [ledger](docs/auditoria-completa.md) y en
+el [README archivado](docs/archive/README-repo-context-2026-10-18.md).
+
+## Empezar
+
+Para entender el proyecto: [visión](docs/vision-atenex.md) →
+[contrato](docs/baseline.md) → [arquitectura](docs/architecture-backend.md).
+Para arrancar o detener esta estación: [runbook local](docs/runbook-local.md).
+Contiene entornos, dependencias, puertos, API, worker y frontend; no es necesario
+arrancar servicios para leer el dossier o verificar los hashes del corpus.
+
+Para la especialización de código: [operación](docs/operations.md),
+[contrato MCP](docs/mcp-tools.md) y [evaluación](docs/evaluation-repo-context.md).
+El core SQLite es independiente; el runtime MCP publicado requiere Ollama, Qdrant
+y proyección semántica compatible. **Repo Context está deshabilitado para Codex**
+por decisión de Mark del 2026-10-11; no registrarlo, indexarlo ni activarlo sin una
+petición explícita posterior.
+
+Para reproducir las comprobaciones documentales, consultar los comandos del
+[protocolo jurídico](docs/research/derecho/benchmark-protocol.md).
+Las suites backend/frontend y sus límites de entorno están en el runbook.
+
+## Documentación
+
+[Índice por función](docs/README.md) · [Mapa de todos los Markdown](docs/documentation-map.md)
+· [Revisión de tesis](docs/research/revision-tesis-2026-10-18.md)
+· [Corpus jurídico](docs/research/derecho/README.md)
+· [Guía recomendada](docs/research/derecho/guia-tecnica.md)
+· [Plan de correcciones RAG](docs/plan-rag-sintesis-corpus.md)
+· [Archivo histórico](docs/archive/README.md).

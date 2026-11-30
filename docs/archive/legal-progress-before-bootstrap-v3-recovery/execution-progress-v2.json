@@ -1,0 +1,2747 @@
+{
+  "schema_version": 1,
+  "objective": "Implementar, ejecutar y evaluar Atenex jurídico de principio a fin conforme a AJ-plan-v2, AJ-00–AJ-11, incluidas secciones 7 y 11 y las 34 configuraciones, sin presumir superioridad.",
+  "plan_revision": "AJ-plan-v2",
+  "plan_path": "/mnt/ssd/Atenex/Atenex_nova/docs/plan-atenex-juridico.md",
+  "plan_sha256": "c0cce154e242d65ad05f7ecf8ebd98ac3f33263ac6ff8480c46da9d9e0014e90",
+  "authorization": "Mark revocó la pausa mediante instrucción explícita transmitida desde el chat coordinador 01a1503e-c6f2-7793-aba5-2251e89be3c1.",
+  "app_goal_status_observed": "paused",
+  "app_goal_api_limitation": "No exposed API can resume goal or edit objective. UI resume required for automatic goal continuations; authorized work continues in this turn. Do not mark complete to replace objective.",
+  "updated_at": "2026-10-19T16:16:32.516580+00:00",
+  "phases": {
+    "AJ-00": {
+      "status": "Planned",
+      "gate_complete": false
+    },
+    "AJ-01": {
+      "status": "Planned",
+      "gate_complete": false
+    },
+    "AJ-02": {
+      "status": "Planned",
+      "gate_complete": false,
+      "progress": "240 development questions independently agent-reviewed and coordinator-adjudicated:192 answerable,46 insufficient,2 ambiguous. Normalized369 units/370 spans/415 required claims;all original anchors checked. Automated grouping adjudicated over135 mechanical and34 new candidate edges:154 operative components(max7),138 conservative components(max20);not independent units or held-out test. Candidate search not exhaustive.",
+      "development_split": {
+        "status": "Implemented",
+        "preparation": "Verified",
+        "independent_audit": "Verified",
+        "grouping_policy": "conservative_all_proposals",
+        "groups": 138,
+        "role_counts": {
+          "train": 168,
+          "tuning_validation": 36,
+          "teacher_validation": 36
+        },
+        "split_sha256": "47e499eb7c3e6e281908e71f7e57506465c6c41e8456d1fb467dc88f4f143849",
+        "freeze_sha256": "3a51059fd84dc815e6539af5f666f8862f43a108b9d19ab7d4838f6cbb0c7223",
+        "focused_tests": 14,
+        "held_out_test_created": false,
+        "training_executed": true,
+        "independent_case_count": null,
+        "reproducibility_supplement_freeze": "b77ad6aaf547e64087dfd85f73e9be512847001a542ee324e9bb0a8a2a222eec",
+        "reaudit_freeze": "96c716b337142ead796f3bbed75255fff062476da3f0fd3880eb5fa09a808ab2",
+        "initial_missing_dependencies": 2,
+        "original_preserved": true
+      }
+    },
+    "AJ-03": {
+      "status": "Planned",
+      "gate_complete": false,
+      "progress": "252/252 observed outputs from28 known development questions double-reviewed and adjudicated;20 controls excluded and passed. Answerable primary H0 18/78,BGE24/78,QWEN24/78 on26 questions with3 repetitions;insufficient outcomes2/6,0/6,0/6 separately. Exploratory grouped intervals include zero;no superiority claim. Four frozen batches and independent aggregation preserve component disagreements and strict-anchor sensitivity."
+    },
+    "AJ-04": {
+      "status": "Planned",
+      "gate_complete": false,
+      "progress": "252/252 Qwen outputs completed ok/stop;Jina and Jeff both-order rankings independently audited. Pilot240 BM25 whole-source diagnostic completed:169/192 complete evidence in top100,123/192 after3000-token packing. All scores/rankings/interval coverages independently recomputed. Local publication verified;joint SQL/Qdrant publication incomplete. Typed local inventory reader independently audited on976passages/15relations;two guard failures corrected,30focused tests and9independent probes pass. Expanded legal module check55tests passes;ruff/mypy11clean. Same immutable generation republishedv2 through complete-directory staging. No API/SQL/Qdrant activation.",
+      "inventory_publication_reaudit": {
+        "status": "Verified",
+        "tests": 30,
+        "independent_probes": 9,
+        "real_source_spans": 976,
+        "relations": 15,
+        "unresolved_targets": 6,
+        "generation_id": "9fb669de9b8930ab1b35af8f5dcc84f7ba3a387893638be6f4f4d75c505914e8",
+        "artifact_root": "experiments/e0-cpp268-local-inventory-v2",
+        "audit_root": "review/backend-inventory-publication-audit-a/reaudit-final-v1",
+        "limits": "Local typed store only; post-pointer-sync failure reports uncertain durability; no power-loss certification, API or SQL/Qdrant activation."
+      },
+      "additional_generation": {
+        "status": "Verified",
+        "expected_outputs": 252,
+        "saved_outputs_at_snapshot": 252,
+        "strict_complete_at_snapshot": 251,
+        "in_progress": false,
+        "run": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4",
+        "run_hash": "1cc154011230505c399000843914857d2bd4bd2b7585cc84d388786f230a89b0",
+        "preflight_audit_freeze": "8648240c5611b58a060c13fbe95c65069e5405c09f446012fdd8f289afd44b10",
+        "legal_review_complete": true,
+        "adjudicated_outputs": 252,
+        "reused_controls_checked": 35,
+        "adjudication_hashes": {
+          "blind-review-batch-01/adjudication-v1.json": "f8d5af5063b51e8c82bedb26649e75d074284a5c4e7d37d9564393958fb0b67b",
+          "blind-review-batch-02/adjudication-v1.json": "265de58f102f7f2dc8214cca10300a97d5cb5588f7e6173643cc3e6f47070b41",
+          "blind-review-batch-03/adjudication-v1.json": "a9344f7813559b72eb1f626ca16e2071a833e70fa29341d39291924c8fe189c9",
+          "blind-review-batch-04/adjudication-v1.json": "32f7321b812414ec286cd036ea45fe0a84c583d1380d94fd11c1cc64d4d7d6c3",
+          "blind-review-batch-05/adjudication-v1.json": "6de762ada55b08a2932ee10af5329673dc50113051b35c3bd6893cc84bc13ea2",
+          "blind-review-batch-06/adjudication-v1.json": "81d85813afe34b2c92c7f905bd4bddaf543844c6c68291f6772b3c7c6fd9458e",
+          "blind-review-batch-07/adjudication-v1.json": "8e0f3f1063a7318a63e2d028097eaefc1d193e17002954fedf0bd2b1dbbb07e0"
+        },
+        "review_kind": "automated_same_family_agents_and_coordinator",
+        "summary_sha256": "1d8c4c7f7ef8dac6a078d1047fa7bafdbd42b63ef6f14650140e0609bf617d21",
+        "paired_comparison_sha256": "0e0a22c279b99b26a26d5d00924017e4bf88a70cbf38ca9d9e6b9954e1d4e0d8",
+        "independent_final_audit": {
+          "status": "Verified",
+          "freeze_sha256": "95f19532dcd2eb3cfd9a4086546087fcb5b60012be1d3a6da407e4c480bcf505",
+          "closed_findings": 3,
+          "open_material_findings": 0,
+          "tests": 76,
+          "coordinator_verified_artifacts": 48,
+          "canonical_citation_associations": 352
+        }
+      },
+      "pilot_hybrid_retrieval": {
+        "status": "Verified",
+        "scope": "Technical independent reconstruction and independently audited coverage",
+        "questions": 240,
+        "passages": 1591,
+        "rankings": 720,
+        "freeze": "0dc9095d04818ed8c22fb00ff53c00d83cc22769d9c4e47aa56f0e6063959c9d",
+        "rrf_tie_cases": 27,
+        "historical_rankings_changed": false,
+        "projection_v2_freeze": "b07c4dac925a2a6c07ccaa0f12cbee5ac54d69fe72451ff57686f8d05daf73b7",
+        "bge_rankings": 240,
+        "bge_pairs": 24000,
+        "bge_truncations": 0,
+        "bge_max_input_tokens": 559,
+        "bge_freeze": "75666936dc14f02abc91f6fea5354413d763c9eb1788afeb1492980d97731c26",
+        "independent_audit": "Verified",
+        "packing_comparison": "Verified",
+        "membership_guard": {
+          "status": "Implemented",
+          "tests": 44,
+          "real_datasets_were_committed": true,
+          "correction_freeze": "a7e07de0eb3db332270fc4fcbc6d815a0b5efb1751a765a15e71bc8ca2d28678",
+          "reaudit": "Verified"
+        },
+        "initial_audit_freeze": "ff6110afc1414dc1c95f58734140da5f023c98081eac71b83f30983cbeab58a3",
+        "reaudit_freeze": "97fedf42d51ba6e50d5a8bc3c0efafd851b1570b4d504a0fa48f4ebe0e8fd08d",
+        "protocol_guards": {
+          "status": "Verified",
+          "tests": 64,
+          "subtests": 22,
+          "independent_probes": 24,
+          "correction_freeze": "d106bafad26431df539149d7f71b07bece80cee4049b5c7eabf8cae22e47752d"
+        }
+      },
+      "baseline_final_audit": {
+        "status": "Verified",
+        "freeze": "4f0c5fb3900dcf12e78728e98836244deebc3772d8d7804909029b2417fb98be",
+        "files_verified": 2789,
+        "tests": 113,
+        "probes": 19,
+        "new_findings": 0,
+        "visual_qa": "Planned"
+      },
+      "pilot_common_packing": {
+        "status": "Implemented",
+        "execution": "Verified",
+        "expected_bundles": 960,
+        "policy_freeze": "28047c6c90106abb623a233e72a45faedd1aa50787096fa2169353b17d7924d4",
+        "evaluator_freeze": "c639362f59db93087d2e8573ca230335927d848306ca625f270de7db963c5dc3",
+        "focused_tests": 57,
+        "subtests": 22,
+        "quality_measured": false,
+        "api_activated": false,
+        "bundles": 960,
+        "packing_seconds": 526.7605384889903,
+        "packing_freeze": "6adb8e173f26ba9a37999a1ecf60c5d4081d0d914bce89b99badaaf8a817cb2c",
+        "replay": "Verified",
+        "coverage_freeze": "4ca52bc0cad449e3bac49644a58871d811145d550e5e8d3709a8567e05f1ae4a",
+        "answerable": 192,
+        "nonanswerable_excluded": 48,
+        "complete_cases": {
+          "E0-BM25": 122,
+          "E0-DENSE": 116,
+          "E0-HYBRID": 131,
+          "E0-HYBRID-BGE": 151
+        },
+        "paired_gained": 21,
+        "paired_lost": 1,
+        "independent_coverage_audit": "Verified",
+        "coverage_audit_freeze": "463f1dd9e3c3ecab2cfdaafe43251a05d15f5afa08b1810581dcff82c23fc38d"
+      }
+    },
+    "AJ-05": {
+      "status": "Planned",
+      "gate_complete": false,
+      "progress": "E0 known development:24 questions,18 answerable/6 insufficient;976 typed passages,15 relations/6 unresolved. CURRENT/MULTI/LINKS72 packs preserved in correctedv3, independently replayed;CC1/18,4/18,6/18. Temporal metadata15 original facts preserved,24 question inputs double-extracted/adjudicated. Reviewed registry32 bindings/24 blocks/52 units. TIME/FULL48 packs independently replayed and coverage independently recomputed:CC3/18,2/18;CEI.379630,.384259. No governing event/law, legal filter or live integration.360/360 response jobs technically complete and hash/schema verified. All360 responses double-reviewed/adjudicated, no complete primary success; independent complete aggregate and viewer audits Verified.",
+      "temporal_consumer_audit": {
+        "status": "Verified",
+        "freeze_sha256": "f2216d3b767be47e3d4753ce72f8f697aabad892366503fb73c44804a77746fd",
+        "byte_identical_replayed_bundles": 48,
+        "checks": 1368,
+        "adversarial_probes": 26,
+        "tests": 34,
+        "token_range": [
+          2833,
+          2998
+        ],
+        "token_budget": 3000,
+        "legal_quality_scored": false
+      },
+      "generation_preparation": {
+        "status": "Verified",
+        "jobs": 360,
+        "max_expected_prompt_tokens": 3336,
+        "run": "experiments/e0-cpp268-generation-preparation-v1",
+        "inference_executed": true
+      },
+      "temporal_coverage_audit": {
+        "status": "Verified",
+        "freeze_sha256": "f0c07eccc459a70d7522baf58a9b99f698d9521a218c3d3ffa19e6b1e943a88a",
+        "rows": 48,
+        "probes": 12,
+        "source_passages_checked": 728,
+        "packed_occurrences": 307,
+        "coordinator_verified_artifacts": 672,
+        "quality_of_answers_scored": false
+      },
+      "response_generation": {
+        "status": "Verified",
+        "in_progress": false,
+        "expected_outputs": 360,
+        "saved_outputs_at_snapshot": 360,
+        "strict_complete_at_snapshot": 360,
+        "run": "experiments/e0-cpp268-qwen-responses-v3",
+        "run_hash": "6a2191f2cffeb6de7a27f38eec05709bf2801dcb18f0a8a9e50836c45eee7008",
+        "legal_review_complete": true,
+        "runner_tests": 9,
+        "completion_sha256": "bc4a26859dd0071dd24cb2a9c59e6918d742b3fb4af0e0fe28791c587472028a"
+      },
+      "review_tooling": {
+        "status": "Implemented",
+        "catalog": "experiments/e0-response-review-source-v1",
+        "source_passages_verified": 976,
+        "reference_spans": 29,
+        "original_pdf_copies": 4,
+        "preparer_tests": 6,
+        "adjudicator_tests": 13,
+        "aggregate_tests": 12,
+        "independent_audit": "Verified",
+        "rubric_addendum": "review/e0-response-rubric-addendum-v1.json",
+        "audit_freeze_sha256": "bafb0f648e82ed22c7f783d0fcfafdd896fefe4a444114f5652a3e9bc2f16293",
+        "closed_findings": 7,
+        "adversarial_probes": 28,
+        "auditor_tests": 40,
+        "coordinator_verified_artifacts": 3910,
+        "response_annotation": "batches01–06_adjudicated_complete",
+        "prepared_review_batches": 6,
+        "viewer": {
+          "status": "Implemented",
+          "tests": 8,
+          "capture": "experiments/e0-cpp268-qwen-responses-v3/capture-04.html",
+          "outputs": 360,
+          "reviewed": 360,
+          "visual_qa": "Planned",
+          "independent_audit": "Verified",
+          "content_and_mock_dom_qa": "Verified",
+          "historical_snapshot": false,
+          "sha256": "171805b1d6696ac20df75e5d847f0b37721fbb6f87e4ff0f6291de9e3ac782fd",
+          "audit_freeze_sha256": "e65f7c546a119a1c19131b4fd0bcf209768b5ba43dfde30c57e6e2bb20b70ce4",
+          "isolated_reproduction": "experiments/e0-cpp268-qwen-responses-v3/capture-04-reproduction-v1"
+        }
+      },
+      "response_adjudication": {
+        "status": "Verified",
+        "observed": 360,
+        "distinct_questions": 24,
+        "primary_true": 0,
+        "reused_control_appearances_passed_excluded": 30,
+        "disagreements": 132,
+        "material_error_unknown": 18,
+        "all_material_claims_supported_unknown": 2,
+        "batch_sha256": {
+          "01": "9bcf7e1b28e27f7a9934c3e5a65879abdeb6ce1733b0db5fafe47f76f860c9ec",
+          "02": "53b1a3fc3a239e751b3579e559e3e04db15b272e7b0157cb4f938baf1f209f9b",
+          "03": "262e59adf181371be88021c739b9554651c5ede6cf1c1fb45474f67fceab0a02",
+          "04": "1858a4a353cda8a258e6b29ec14272d40d31f49ed9b6aee87c8056d533744c9b",
+          "05": "c2f7377fdecb23dad77cc78e7e5d66ac892c5ce84b5b2c53ac811256c5b7e89c",
+          "06": "f748937a3df0046792f467f7bb217c425fb50f8d01453eec046991f9b0e2a338"
+        },
+        "scope": "Complete automated known development E0; not held-out test",
+        "summary_sha256": "f478e2f74b974461eb2c8c6badc31339ddee60a558aa1b2c30c207ab9c99a239",
+        "independent_audit": "Verified",
+        "summary_version": 4,
+        "audit_freeze_sha256": "808f6634ec85da66bb36b4453743d3823ebce4879b1483da891209afe30bf911",
+        "incomplete_claim_coverage": 357,
+        "complete_coverage_but_support_failure": 3,
+        "secondary_metrics_sha256": "0eedebbb462080f8433da68f9b1419a2eb48d904e2abf083194d6df91fac325a"
+      },
+      "oracle_no_source_controls": {
+        "status": "Verified",
+        "preparation_status": "Verified",
+        "expected_jobs": 144,
+        "preparation_freeze_sha256": "108c690a098c0c7e35a6fc031f6d9a8fc3258eca103eefa4a511a518b02b55db",
+        "run": "experiments/e0-controls-qwen-v1",
+        "inference_in_progress": false,
+        "smoke_strict_complete": 2,
+        "preparation_tests": 12,
+        "runner_tests": 12,
+        "semantic_review_complete": true,
+        "tooling_independent_audit": "Verified",
+        "tooling_audit_freeze_sha256": "c03352a986c527b3d7c0943afd99d4dd3d6be6fc76a2d797733fd4031c1383b6",
+        "independent_tooling_tests": 48,
+        "current_focused_tests": 89,
+        "prepared_review_batches": 3,
+        "semantic_review_in_progress": false,
+        "observed_schema_failures": [
+          "PE-E0-B-002:E0-NO-SOURCE:r1",
+          "PE-E0-B-004:E0-ORACLE:r2"
+        ],
+        "methodological_limitation": "M-ORACLE-IDENTITY-001: some source hashes have no readable instrument/year mapping; reference span coverage does not guarantee an oracle ceiling",
+        "generation_status": "Verified",
+        "saved_jobs": 144,
+        "strict_complete": 142,
+        "completion_sha256": "6e7e8496a3c836d8136bb4eb6430cf9f36e115c026321e0717db26b7e19d0cfc",
+        "median_wall_seconds": 8.18759672500164,
+        "adjudicated_outputs": 144,
+        "adjudicated_batches": {
+          "01": "265673a4196e9e9a6185e4ad3e4bc9b32e6ebdfcb7aa95193bc6770e94aaf74f",
+          "02": "523d240824ee3a6516604fd79a3bb60f7c62d2ca86a446d80a077ecf6a131ba2",
+          "03": "624475fd5950105326b7c6d2c1cb3958bde61abe77ba24cfbd8876d5c00964d3"
+        },
+        "reused_controls_passed_excluded": 15,
+        "viewer": {
+          "status": "Implemented",
+          "capture": "experiments/e0-controls-qwen-v1/capture-05.html",
+          "observed": 144,
+          "adjudicated": 144,
+          "sha256": "1e5a7627fda38f292483bd869c06915cdf6d5351a3c144b5a8094cf5237562f6",
+          "content_mock_dom_qa": "Verified",
+          "isolated_producer_replay": "Verified",
+          "visual_qa": "Planned",
+          "tests": 27,
+          "independent_audit": "Verified",
+          "audit_progress": "Final capture05 independently replayed;3viewer findings closed;1809artifacts342inputs41tools checked by coordinator; visual QA still Planned",
+          "audit_freeze_sha256": "dd203edcb3519205e444aaf51332723cb6c783e6443484ddfc9dbdaecdbb8539",
+          "audit_tests": 86,
+          "audit_probes": 33
+        },
+        "adjudicated_material_unknown": 13,
+        "runtime_summary_sha256": "965c3e0151e77c324ee0a73300e1deee59194e1417ea3c24405f31216d031a35",
+        "summary_sha256": "0fed28befcb49b8a1d2609437982f08357f953dee13b24489096fa8262a5e7ad",
+        "independent_summary_audit": "Verified",
+        "metrics_by_answerability": {
+          "E0-ORACLE": {
+            "answerable": {
+              "outputs": 54,
+              "distinct_questions": 18,
+              "outcomes": {
+                "overall_supported_correct": {
+                  "true": 0,
+                  "false": 54,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                },
+                "conclusion_correct": {
+                  "true": 38,
+                  "false": 16,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.7037037037037037
+                },
+                "material_error": {
+                  "true": 21,
+                  "false": 26,
+                  "unknown": 7,
+                  "true_fraction_of_all_outputs": 0.3888888888888889
+                },
+                "all_material_claims_supported": {
+                  "true": 8,
+                  "false": 46,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.14814814814814814
+                },
+                "technical_complete": {
+                  "true": 53,
+                  "false": 1,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.9814814814814815
+                },
+                "deployment_success": {
+                  "true": 0,
+                  "false": 54,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                },
+                "strict_resolver_sensitivity_primary": {
+                  "true": 0,
+                  "false": 54,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                }
+              }
+            },
+            "insufficient": {
+              "outputs": 18,
+              "distinct_questions": 6,
+              "outcomes": {
+                "overall_supported_correct": {
+                  "true": 3,
+                  "false": 15,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.16666666666666666
+                },
+                "conclusion_correct": {
+                  "true": 18,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 1.0
+                },
+                "material_error": {
+                  "true": 0,
+                  "false": 18,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                },
+                "all_material_claims_supported": {
+                  "true": 7,
+                  "false": 11,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.3888888888888889
+                },
+                "technical_complete": {
+                  "true": 18,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 1.0
+                },
+                "deployment_success": {
+                  "true": 3,
+                  "false": 15,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.16666666666666666
+                },
+                "strict_resolver_sensitivity_primary": {
+                  "true": 0,
+                  "false": 18,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                }
+              }
+            },
+            "ambiguous": {
+              "outputs": 0,
+              "distinct_questions": 0,
+              "outcomes": {
+                "overall_supported_correct": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "conclusion_correct": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "material_error": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "all_material_claims_supported": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "technical_complete": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "deployment_success": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "strict_resolver_sensitivity_primary": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                }
+              }
+            }
+          },
+          "E0-NO-SOURCE": {
+            "answerable": {
+              "outputs": 54,
+              "distinct_questions": 18,
+              "outcomes": {
+                "overall_supported_correct": {
+                  "true": 0,
+                  "false": 54,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                },
+                "conclusion_correct": {
+                  "true": 29,
+                  "false": 25,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.5370370370370371
+                },
+                "material_error": {
+                  "true": 9,
+                  "false": 44,
+                  "unknown": 1,
+                  "true_fraction_of_all_outputs": 0.16666666666666666
+                },
+                "all_material_claims_supported": {
+                  "true": 3,
+                  "false": 51,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.05555555555555555
+                },
+                "technical_complete": {
+                  "true": 53,
+                  "false": 1,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.9814814814814815
+                },
+                "deployment_success": {
+                  "true": 0,
+                  "false": 54,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                },
+                "strict_resolver_sensitivity_primary": {
+                  "true": 0,
+                  "false": 54,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                }
+              }
+            },
+            "insufficient": {
+              "outputs": 18,
+              "distinct_questions": 6,
+              "outcomes": {
+                "overall_supported_correct": {
+                  "true": 0,
+                  "false": 18,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                },
+                "conclusion_correct": {
+                  "true": 15,
+                  "false": 3,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.8333333333333334
+                },
+                "material_error": {
+                  "true": 1,
+                  "false": 12,
+                  "unknown": 5,
+                  "true_fraction_of_all_outputs": 0.05555555555555555
+                },
+                "all_material_claims_supported": {
+                  "true": 0,
+                  "false": 18,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                },
+                "technical_complete": {
+                  "true": 18,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 1.0
+                },
+                "deployment_success": {
+                  "true": 0,
+                  "false": 18,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                },
+                "strict_resolver_sensitivity_primary": {
+                  "true": 0,
+                  "false": 18,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": 0.0
+                }
+              }
+            },
+            "ambiguous": {
+              "outputs": 0,
+              "distinct_questions": 0,
+              "outcomes": {
+                "overall_supported_correct": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "conclusion_correct": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "material_error": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "all_material_claims_supported": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "technical_complete": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "deployment_success": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                },
+                "strict_resolver_sensitivity_primary": {
+                  "true": 0,
+                  "false": 0,
+                  "unknown": 0,
+                  "true_fraction_of_all_outputs": null
+                }
+              }
+            }
+          }
+        },
+        "summary_version": 4,
+        "summary_guard_audit_progress": "All reported observed/control citation, strict sensitivity, missing quote/page and type guards verified in frozen v4;28defects rejected,36focal tests;838auditfiles checked by coordinator. All inputs/metrics unchanged.",
+        "summary_audit_freeze_sha256": "b2f4ad1dbf33e0829c2ed4d3b756cf95fa1891ddc0d34025d5529f8bc518074b"
+      },
+      "baseline_comparators": {
+        "status": "Implemented",
+        "rankings": 72,
+        "questions": 24,
+        "source_windows": 943,
+        "rank_freeze_sha256": "95feb20fcc459ebbc24ee0b4eb0fd5c23a0db25a68b466456281e2f01e49aee9",
+        "bundle_freeze_sha256": "aa56701564d875819e758192a8d092bc3f2c6b2c9b5a9b4c640dfbdf719737d4",
+        "evidence_evaluation_sha256": "52c23c7e089c51c00519a2980b99395b82092330a7139cf40a16aaa06d8c9f9e",
+        "evidence_metrics": {
+          "E0-BM25": {
+            "answerable_cases": 18,
+            "excluded_nonanswerable_cases": 6,
+            "root_candidate_coverage": {
+              "cei": 0.8009259259259259,
+              "cc": 0.5555555555555556,
+              "complete_cases": 10
+            },
+            "packed_coverage": {
+              "cei": 0.4305555555555556,
+              "cc": 0.16666666666666666,
+              "complete_cases": 3
+            }
+          },
+          "E0-DENSE": {
+            "answerable_cases": 18,
+            "excluded_nonanswerable_cases": 6,
+            "root_candidate_coverage": {
+              "cei": 0.8842592592592593,
+              "cc": 0.6666666666666666,
+              "complete_cases": 12
+            },
+            "packed_coverage": {
+              "cei": 0.32407407407407407,
+              "cc": 0.1111111111111111,
+              "complete_cases": 2
+            }
+          },
+          "E0-HYBRID": {
+            "answerable_cases": 18,
+            "excluded_nonanswerable_cases": 6,
+            "root_candidate_coverage": {
+              "cei": 0.8981481481481481,
+              "cc": 0.7222222222222222,
+              "complete_cases": 13
+            },
+            "packed_coverage": {
+              "cei": 0.47685185185185186,
+              "cc": 0.16666666666666666,
+              "complete_cases": 3
+            }
+          }
+        },
+        "source_only_replay": "Verified",
+        "independent_audit": "Verified",
+        "generation_executed": true,
+        "generation_jobs_expected": 216,
+        "ranking_packing_tests": 17,
+        "runner_tests": 9,
+        "embedding_manifest_digest": "2c98a358f2580d4e3fe9d55efa53fb10ac709f74aab356d699fd7bf4f1b1680e",
+        "historical_dev28_embedding_identity_unchanged": false,
+        "generation_preparation": "Verified",
+        "generation_preparation_freeze_sha256": "07537d4d8f201ce94ac6453af8a76f7ba5be56a2b2f7da455ed6c1fb6040b6b3",
+        "max_expected_prompt_tokens": 3281,
+        "generation_runner_inspect": "Verified",
+        "runtime_summary_sha256": "a8b2392802ca5371138d3c3fc1e74c46ec18e17fb16ff9ca7827a3edf3ab67a1",
+        "evidence_evaluation_version": 2,
+        "evidence_evaluation_freeze_sha256": "e0b1ba7e2caff19ef6a59e2ed6e4a77d0d7a2da4ee9770e8b28c2c703066e0f9",
+        "generation_preparation_version": 2,
+        "generation_run_hash": "eb6b99b9b32954e72f886be379cc6a7a8ae341df5218c52ac02b8808f05a3e38",
+        "guard_tests": 55,
+        "consumer_tests": 72,
+        "initial_audit": {
+          "status": "Verified",
+          "actual_data_errors": 0,
+          "guard_finding_groups": 4,
+          "correction_reaudit": "Verified",
+          "a_freeze": "5ef802820f5a9604f97308c219989c9759570e9e155849b429b00c8ecd008af6",
+          "b_freeze": "f2ac7a856ff9f571b878a788c08f55f6e11e3bb0400f335ece0d8affd6d0f925",
+          "coordinator_verified_artifacts": [
+            503,
+            275
+          ]
+        },
+        "metrics_and_jobs_unchanged_after_guards": true,
+        "final_audit": {
+          "status": "Verified",
+          "a_freeze": "4bba6df09dcb283ea3d1c21eac2701c764ad733d7a2a5f0f9eb980a9c1d6a5ef",
+          "b_freeze": "fc28a178a09a0d6f6d796d37021924fde5d78a15f7f95cdd55d323be17a18da2",
+          "a_verified_artifacts": 500,
+          "a_verified_inputs": 509,
+          "a_verified_tools": 39,
+          "b_verified_artifacts": 335,
+          "open_material_findings": 0,
+          "scope": "Retrieval/preparation/packing/evidence evaluator only; answer consumers under separate audit"
+        },
+        "generation_saved": 216,
+        "generation_strict_complete": 209,
+        "generation_failures": 7,
+        "generation_review_complete": true,
+        "smoke_sha256": "0c876346dc1cbf655a791080c8b1cfbadc6640f1011105d49145a3a9954fe8a7",
+        "generation_snapshot": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-baseline-qwen-v2/progress-198-v1.json",
+        "combined_consumer_binding_tests": 96,
+        "prepared_review_batches": 8,
+        "adjudicated_review_batches": 8,
+        "semantic_packet_commitment": "Implemented",
+        "semantic_packet_commitment_reaudit": "Verified",
+        "consumer_audit_receipt": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/e0-baseline-consumer-coordinator-audit-receipt-v1.json",
+        "consumer_final_audit_freeze_sha256": "9b0cf4fbffda25a2903eb8cbb27ed9af45a6966332167e1918bc0d4b3d559ea1",
+        "consumer_final_audit_files": 1591,
+        "consumer_final_audit_tests": 72,
+        "consumer_final_audit_probe_calls": 33,
+        "consumer_final_audit_defects_rejected": 27,
+        "coordinator_read_batches": 8,
+        "adjudicated_observed": 216,
+        "adjudicated_controls": 40,
+        "adjudicated_primary_successes": 3,
+        "adjudicated_material_unknown": 41,
+        "adjudication_batch01_sha256": "b78cd4fc5fa9c46f818f83b799c9f12a7f4118feeb28f2fe22f4467b50754f0a",
+        "adjudication_batch01_freeze_sha256": "2bbf89ee3bd6413522c3d7c93d142f7859879f61c220d9ec7dae29df0c38bc37",
+        "rejected_adjudication_attempts": 1,
+        "final_response_audit": "Planned",
+        "generation_status": "Verified",
+        "generation_completion_sha256": "f278e83af5c70ecb201a05bd7b214ced30c43385f27842eb57deb97ff94c9d2f",
+        "generation_coordinator_check_sha256": "bb8c20ad6a731a537cf719f6b053ed47106a0068666fdb875e37bbc2627ce2ed",
+        "adjudication_batch02_sha256": "c07537b06163922325522e5f672ca90b83a79d6a93232e145ab9cf4de15008a3",
+        "adjudication_batch02_freeze_sha256": "01d624063b7bdf0a9ae6bcf3c7bb70d02d842e32453f9b00489f303fa7045157",
+        "capture02_sha256": "14d7f9676c9122b046cf5b8b99a8e29b27f2ca6f091d735e3350e4cf24aa389c",
+        "capture02_reviewed": 27,
+        "adjudicated_strict_primary_successes": 0,
+        "adjudication_batch03_sha256": "44c6a671058714501036e552da2c830e8b039c041812d61e155b36a9abc8ff9a",
+        "adjudication_batch03_freeze_sha256": "931ba0fd53bbefabb71fc828e3f85775fc7fd09d08e9b609cc7ab0ac11fff71a",
+        "adjudicated_support_unknown": 10,
+        "adjudicated_differences": 84,
+        "adjudication_batch04_sha256": "620714520fcbb927d154b971ac231520a06a9f355bea620f426e3feb2a2011ce",
+        "adjudication_batch04_freeze_sha256": "5d050c7fa55eddaed2d34fb90592d20f28638b7b29634a36e2212bf34d5e5ec6",
+        "adjudication_batch05_sha256": "e1b83ebde188cab50142961a0a0d917940a2273a25bded442fd11e256940458f",
+        "adjudication_batch05_freeze_sha256": "d8c8a7507025a2a2bb207ed489529d4db212ab487a947e4166eb167a2bf24c73",
+        "adjudication_batch06_sha256": "5d64f964c2d78a84e28d4901fb3fde9c8c7608a45d06d772a1eb77565c7cc5cb",
+        "adjudication_batch06_freeze_sha256": "5b5b033e15724bcb35ba495fb0269d9c78826175a7e4155bd4a029469a0064d7",
+        "summary_sha256": "c088c3ba5b217c89f83ce5e84862a5b8f4d15dc254d1a8eea148234d1fb32668",
+        "summary_freeze_sha256": "7bc9a2981868c5536fa484a01e32adefa933f2dfa2ade0bc9f4735a900658475",
+        "capture03_sha256": "ade0f49015db13bc8e9c0de9f694db4c7f22092e3430757b92dfb93479d1526f",
+        "capture03_reviewed": 216,
+        "visual_qa": "Planned",
+        "adjudication_batch07_sha256": "16ee35d93bc22ebb19da615a2783edacf81bb93d67c24416e160c90afc98d608",
+        "adjudication_batch07_freeze_sha256": "3a46b01ab81c3228312eb3f9be632d8fccd9f0e2a9043599b27f00a4bf35a14a",
+        "adjudication_batch08_sha256": "33077833d579ae15fc2d7e8b95103a5cbf4878634c5f116f8e78b3620ca31c18",
+        "adjudication_batch08_freeze_sha256": "45b8a655851ff2db8fbf30cf7e8ba6605947682cf333750037c024e60037b3ed"
+      },
+      "strong_baseline": {
+        "status": "Implemented",
+        "ranking": "Verified",
+        "packing": "Verified",
+        "rankings": 24,
+        "candidates_per_question": 100,
+        "max_pair_tokens": 483,
+        "truncated_candidates": 0,
+        "rank_freeze_sha256": "c5749076b283a78af35ba27e8cca90850b69f5b0b2a1427e1ebfce671fefc122",
+        "bundle_v2_freeze_sha256": "4bbb8416d16e91647fa08a68972f5e1b1ec26e518d1d4b2faec0e417ca0f6ecf",
+        "generation_preparation_freeze_sha256": "286afe82e20575cd9f3efe71a08f9b54949fb036eb1b6e8fa4f2b4e0743c64af",
+        "expected_generation_jobs": 72,
+        "generation_complete": true,
+        "quality_evaluated": true,
+        "independent_audit": "Verified",
+        "focused_tests": 137,
+        "subtests": 22,
+        "generation_outputs": 72,
+        "generation_strict": 72,
+        "generation_failures": 0,
+        "completion_sha256": "8b69e8e283b9390bef3018d1ec262828a446213ec9a7d52274b975f6faa588dd",
+        "completion_check_sha256": "9a1f95398509fa7a65e32186ab4da26799f8e200a1f7f448dc1ce8372b384da4",
+        "prepared_review_batches": 3,
+        "evidence_evaluation": "Verified",
+        "packed_complete_questions": 4,
+        "answerable_questions": 18,
+        "packed_cei": 0.44907407407407407,
+        "coordinator_read_batches": 3,
+        "pipeline_membership_guard": "Implemented",
+        "pipeline_membership_guard_reaudit": "Verified",
+        "membership_guard_focused_tests": 47,
+        "pipeline_reaudit_freeze_sha256": "1ca06a75291e8a0aee8f65fe8c0768a4558fda482d919e1db24030b5d61258f5",
+        "pipeline_reaudit_tests": 144,
+        "pipeline_reaudit_subtests": 22,
+        "pipeline_mutations_rejected": 12,
+        "independent_pipeline_audit": "Verified",
+        "adjudicated_progress": {
+          "observed": 72,
+          "controls": 15,
+          "interreview_differences": 21,
+          "primary_successes": 0,
+          "material_unknown": 17,
+          "conclusion_unknown": 3,
+          "support_unknown": 6,
+          "freeze": "111086d5e59e3b3d3e4c63362ee37359796e796d5760c89e68a4de6652ff32d0",
+          "remaining": 0,
+          "batch02_freeze": "5a0e224d69d423b6c18363dfd44f9bd51c978fd51ac697a6486e7c2069e36829",
+          "batch03_freeze": "5d6711a36ee9452e4489f39a8acdf7eb15f67e48287f353ff73662b370a8fc8a"
+        },
+        "summary_sha256": "ad7553dd2226e9a33d0a2611a0ef478b5f473fbe3851e0ed17c11ae3acbad0d8",
+        "summary_freeze": "b607b8567de32a7bd22542d876ccc603fa515a7c1ce08267c43f00b1904e6e83",
+        "comparison_freeze": "76eff93b81c06ff9a961b012ccd2a7e105f6d59e7ea02babab7808912f0e9119",
+        "final_audit_freeze": "79ce4eb0f04ca373d1f31502c387de4727235f64c306687887db82ee71bfc2c0",
+        "final_audit_tests": 109,
+        "final_audit_probes": 42,
+        "final_audit_files": 6567
+      }
+    },
+    "AJ-06": {
+      "status": "Planned",
+      "gate_complete": false,
+      "progress": "Reviewed-plan evidence assessment implemented; nine unit perturbation tests passed and 384/384 injected document-level scenarios passed on64 answerable batch02 cases. Assessor received adjudicated requirements: this is contract verification, not automatic detection or legal-accuracy evidence.16 nonanswerable cases excluded; live integration and requirement discovery pending.",
+      "typed_response_citation_locator": {
+        "status": "Implemented",
+        "frozen_tests": 76,
+        "strict_mypy_modules": 13,
+        "freeze": "b13f77648ede7198734ba5ba89ece883611588dc9d67fbca734efb9d42541a1f",
+        "independent_audit": "Verified",
+        "api_integration": "Planned",
+        "semantic_support_evaluated": false,
+        "legal_correctness_evaluated": false,
+        "prose_claim_coverage_evaluated": false,
+        "audit_freeze": "486adbaaf898cf544bbace0270d3ad59e2a1818b48b5bd55bb2ea181be9d7cf5",
+        "independent_probes": 29
+      }
+    },
+    "AJ-07": {
+      "status": "Planned",
+      "gate_complete": false,
+      "progress": "G2:252 outputs double-reviewed and adjudicated;245 strict completions and7 schema failures remain. Recovery after exec143 preserved251 prior hashes. Answerable criterion H0 24/78,BGE27/78,QWEN24/78;G1 18/78,24/78,24/78. Paired exploratory intervals include zero, with context/family confounds;QWEN material errors rise4to10. Fifteen reused control appearances excluded/passed. Independent aggregate recomputation7270checks;summary arithmetic guard fixed and five mutations rejected in Python3.12/3.14. G2 capture04 has252raw outputs/reviews and415 canonical citations;offline content and JS syntax verified. Browser visual QA/live API/UI pending. OpenAI-compatible mocked22tests remain verified. Renderer rejects duplicate/unexpected factorial keys and reports missing cells explicitly;6tests pass.",
+      "g2_partial_review": {
+        "status": "Verified",
+        "batch": "01",
+        "observed": 108,
+        "distinct_questions": 12,
+        "repetitions": 3,
+        "controls_reused_excluded": 5,
+        "supported_correct": {
+          "H0": 15,
+          "BGE": 13,
+          "QWEN": 14
+        },
+        "outputs_per_configuration": 36,
+        "technical_complete": 107,
+        "complete_experiment": false,
+        "adjudication_sha256": "d4fa086cdf402a353b81390f98e7d0dc9662ef34d5b77ae5afbe78b98634eab3",
+        "semantic_independent_audit": "Verified on batch01:25decisions and108outputs;no material error requiring rewrite established;two guard issues corrected and guarded reproduction identical",
+        "batch02": {
+          "observed": 72,
+          "distinct_questions": 8,
+          "supported_correct": {
+            "H0": 6,
+            "BGE": 6,
+            "QWEN": 6
+          },
+          "outputs_per_configuration": 24,
+          "technical_complete": 66,
+          "controls_reused_excluded_passed": 5,
+          "adjudication_sha256": "8a1759c670e6a4503e715e5ca18f33abe0a493e44dfad8900558915f553fb1dc"
+        },
+        "scope": "Historical batch01/02 subtotal; superseded by g2_complete_review"
+      },
+      "g2_technical_audit": {
+        "status": "Verified",
+        "outputs": 252,
+        "technical_complete": 245,
+        "schema_failures": 7,
+        "errors": 0,
+        "completion_mode": "resumed_after_exec143",
+        "prior_responses_preserved": 251,
+        "sha256": "5c79417a4a2c7f390b65ed18a83e49839e284e940c91e5a46f82c711ae601fad"
+      },
+      "g2_complete_review": {
+        "status": "Verified",
+        "observed": 252,
+        "questions": 28,
+        "answerable_questions": 26,
+        "repetitions": 3,
+        "controls_reused_excluded_passed": 15,
+        "summary_sha256": "fcc5829a5bee032b81fcd5b5dc1f56620e373c9839955b397d8a5d8dc6336b11",
+        "paired_comparison": "experiments/dev28-gemma4-v1/paired-generators-v2.json",
+        "human_review": false,
+        "held_out_test": false,
+        "whole_project_complete": false,
+        "support_granularity": "Supplied identified passage, with quotation fidelity assessed separately; fabricated quotes get no credit.",
+        "independent_audit": {
+          "status": "Verified",
+          "root": "review/g2-complete-aggregation-audit-b",
+          "findings_sha256": "73890bd527013c7c76094141eb29d71787e5c56fa90fe72e16844adab8b6cb31",
+          "open_findings": 0,
+          "checks": 8022,
+          "tests": 38,
+          "frozen_artifacts_verified": 683
+        }
+      },
+      "legal_source_navigation": {
+        "status": "Implemented",
+        "freeze": "68e7e56e5fa6018121b5e530bbfb12a0a6dd683cf9b9139bce18b866feb8b37c",
+        "frozen_tests": 86,
+        "http_tests": 10,
+        "independent_audit": "Planned",
+        "live_configuration": "Planned",
+        "source_images": "Planned",
+        "ui_integration": "Planned",
+        "default_unconfigured_status": 503
+      }
+    },
+    "AJ-08": {
+      "status": "Planned",
+      "gate_complete": false
+    },
+    "AJ-09": {
+      "status": "Planned",
+      "gate_complete": false,
+      "controller_preparation": {
+        "status": "Implemented",
+        "observations": 240,
+        "features": 25,
+        "unknown_features": 6,
+        "observations_freeze": "88684d75c2b31e99d64fdaa69c1751d5cc8dd412d4890889b8b9cf555044d771",
+        "policy_freeze": "978f84b4109587d0e757d598868ae0c0d25e6c3ffb595cd9918430e5f59b1dfe",
+        "feature_tests": 6,
+        "action_tests": 10,
+        "trained": true,
+        "independent_audit": "Verified",
+        "audit_freeze": "a6d9d626230391749f78420acc917099e61d47f969defd62736f8372162c5050",
+        "bge_action_replay_root": "pilot240-bge-actions-v2",
+        "interrupted_v1_preserved": true,
+        "action_evaluator_freeze": "e267f1c8e20873f5f8f5782255e6d0d10098047c63630b8414348fe910f65e44",
+        "action_evaluator_tests": 16,
+        "bge_action_replay_status": "Verified",
+        "bge_action_replay_freeze": "300a489a5a279a851795bb9394a915596eedbc02062df193b3f0e1cb372fe43c",
+        "bge_action_coverage_freeze": "77c2922864ea0b0840b26b379fa85eea9d46ec13b7c7e779b7cbcf54a958a8ad",
+        "bge_action_coverage_rows": 816,
+        "action_reaudit": "Verified",
+        "action_reaudit_freeze": "195c51a7d56845ecc03394f3bee03254f88d22df888d2f8dc49ea96c9caaf0ef",
+        "tabular_preparation_freeze": "be3eede17ff457bfe374017e16ba3642f2bc59d3674bf36c487ecebf96a92427",
+        "tabular_tests": 31,
+        "tabular_independent_audit": "Verified",
+        "tabular_reaudit_freeze": "345616422891ba5ac05551a1a197c692adaf28757ee6c94c3920ec77b6484eea",
+        "tabular_result_freeze": "e2a6f9a876004789c49709adaed426831e8ac91522ac0a5a0151435a57809566",
+        "successful_fits": 21,
+        "eligible_train_targets": 133,
+        "specialist_selected": "BGE",
+        "selection_scope": "provisional coverage only on known-development tuning",
+        "result_independent_reproduction": "Verified",
+        "qwen_action_freeze": "a1b989fcd2f8e575cde0ceb7ad736240a124fd5f77c2449ff246718dfee058cf",
+        "qwen_action_coverage_freeze": "c47109b4a64d102c3d72b2ae79a4652ea13dc379a13c1b8b368bca8e5d11bac2",
+        "independent_interval_check_freeze": "57b66a3b954e26c4c860e3c3b48eb9267a6d01fc01cdecd671191b6d313806ce",
+        "external_controller_preparation": "1559cbffdc29f294b638b9bb0ece10a7c997f6cc54342f2b8f2156f5f70eae03",
+        "laya_design_freeze": "5d85f724ef5ad335ef686bae0823083450a4ab840e49fc26372eb5ca1eddf1c7",
+        "external_controller_result_freeze": "b069415085e1885a123cb09a300cd68f8878cb38bbdab80acd9e6a82c60f92a6",
+        "external_controller_successful_fits": 39,
+        "external_controller_warning_count": 6,
+        "external_controller_reaudit": "Verified",
+        "external_controller_reaudit_freeze": "b820f3b6d921c02c5c69ce3bbfbd5c4d72212461765c3d003f963e7e18dcc5b1",
+        "chain_loss_inspection": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-controller-chain-losses-v1.json",
+        "result_independent_audit_freeze": "b7ed255460ff25cdb7e76278012be73592fd66d7a9d1d7ec44263efebac1dfe7",
+        "laya_preparation_freeze": "ba446e522ab28d2377150296a1aab90482d21129d7f54730fd27a540a9ee971d",
+        "laya_tests": 65,
+        "laya_tokenizer_sequences": 1020,
+        "laya_max_input_tokens": 622,
+        "laya_cuda_synthetic_smoke": "Verified",
+        "laya_cuda_synthetic_smoke_freeze": "e8729da8fb1b97861044964c377111dbb319178685b566c1480f45fa89e4cd13",
+        "controller_response_design": "89a808e95a11335b9e47984f964c2a7d4e8c46343e2d0ef7931d65f7d6223dad",
+        "controller_response_preparation": "e28b6a838e514aa4072d0e630c397d27074bf40109a758e1ee4f8223da0be1fb",
+        "controller_response_runtime": "ff4a6c01e6859f845db146cd0f3a87f895660cd0c5844e4ccd5dac750ebc44d4",
+        "controller_response_jobs": 432,
+        "controller_response_generation_executed": false,
+        "laya_code_audit": "Verified",
+        "laya_code_audit_freeze": "9a76242bb3214620abc00524f6fb71c7ae820295313341c6f36eca022e606f34",
+        "laya_result_freeze": "61e05bd646b6940fe0d80bbdeeba37f5f8491930061b26ec6ad6854e56539808",
+        "laya_result_coordinator_verification": "403d65cec5553b6ee80f7fae3476e0dd6b4de6fab75ad5e6339c7241024883c5",
+        "laya_calibration_reload_freeze": "9a04a6400b529400dd11cc629143188f7af1e4d0030a16c75d21ccaebc1808ee",
+        "laya_inference_executed": true,
+        "laya_neural_training_executed": false,
+        "laya_primary_tuning_cc": "15/30",
+        "laya_canonical_keep_cases": 204,
+        "laya_secondary_rotation2_changes": 97,
+        "laya_ft_tests": 23,
+        "laya_ft_preparation_freeze": "71d0490034f5f9b8ae5165b8a2b65c394cc5caa93eb763883fd3e38c876d38ed",
+        "laya_ft_pilot_training_executed": false
+      },
+      "pilot_qwen": {
+        "status": "Verified",
+        "preparation": "Verified",
+        "freeze": "ebb1fa67c64ea01d83d3d4df5090fe9e374398fd61037952645255be1eecb59b",
+        "pairs": 24000,
+        "minimum_input_tokens": 340,
+        "maximum_input_tokens": 859,
+        "truncations": 0,
+        "tests": 14,
+        "subtests": 27,
+        "ranking": "Verified",
+        "quality_evaluated": false,
+        "ranking_freeze": "6d8d2b870fbae361008ae301233c2be5fc7c07095a5bba3e1497d893c95aeddb",
+        "coverage_evaluated": true
+      }
+    },
+    "AJ-10": {
+      "status": "Planned",
+      "gate_complete": false,
+      "progress": "Full LegalBench-RAG mirror BM25 diagnostic completed6889 queries/714 docs; all scores independently recomputed with pinned unchanged author scorer. Macro precision.01430054/recall.11437006. Legal RAG Bench retrieval100 queries and ContractNLI prior controls also complete. End-to-end public suites and reserved Peruvian test incomplete."
+    },
+    "AJ-11": {
+      "status": "Planned",
+      "gate_complete": false
+    }
+  },
+  "configurations": {
+    "E0-CURRENT": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v2",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v3",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3"
+      ],
+      "generation_executed": true,
+      "verified_components": [
+        "48frozenBGE rankings shared across three treatments",
+        "72source-verified bundles and exact coverage",
+        "independent guard correction reaudit with source-only replay"
+      ],
+      "generation_complete": true,
+      "response_review_complete": true,
+      "adjudicated_outputs": 72
+    },
+    "E0-MULTI": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v2",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v3",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3"
+      ],
+      "generation_executed": true,
+      "verified_components": [
+        "48frozenBGE rankings shared across three treatments",
+        "72source-verified bundles and exact coverage",
+        "independent guard correction reaudit with source-only replay"
+      ],
+      "generation_complete": true,
+      "response_review_complete": true,
+      "adjudicated_outputs": 72
+    },
+    "E0-TIME": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-temporal-bundles-v1",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3"
+      ],
+      "generation_executed": true,
+      "initial_complete_evidence_cases": 3,
+      "answerable_cases": 18,
+      "hard_legal_filter_active": false,
+      "governing_event_selected": false,
+      "generation_complete": true,
+      "response_review_complete": true,
+      "adjudicated_outputs": 72,
+      "consumer_and_coverage_audits": "Verified"
+    },
+    "E0-LINKS": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v2",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-structural-bundles-v3",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3"
+      ],
+      "generation_executed": true,
+      "verified_components": [
+        "48frozenBGE rankings shared across three treatments",
+        "72source-verified bundles and exact coverage",
+        "independent guard correction reaudit with source-only replay"
+      ],
+      "generation_complete": true,
+      "response_review_complete": true,
+      "adjudicated_outputs": 72
+    },
+    "E0-FULL": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-temporal-bundles-v1",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/e0-cpp268-qwen-responses-v3"
+      ],
+      "generation_executed": true,
+      "initial_complete_evidence_cases": 2,
+      "answerable_cases": 18,
+      "hard_legal_filter_active": false,
+      "governing_event_selected": false,
+      "generation_complete": true,
+      "response_review_complete": true,
+      "adjudicated_outputs": 72,
+      "consumer_and_coverage_audits": "Verified"
+    },
+    "H0": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1"
+      ],
+      "verified_components": [
+        "28 frozen hybrid pools",
+        "252-output diagnostic completed;per-configuration84 outputs adjudicated with answerability strata",
+        "Second-generator diagnostic complete;paired differences include zero and context/family confounds remain"
+      ],
+      "remaining": [
+        "Held-out evaluation",
+        "Broader corpus and validity controls",
+        "Full configuration matrix"
+      ]
+    },
+    "BGE": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1"
+      ],
+      "verified_components": [
+        "28 frozen candidate pools and all rank outputs",
+        "252-output diagnostic completed;per-configuration84 outputs adjudicated with answerability strata",
+        "Second-generator diagnostic complete;paired differences include zero and context/family confounds remain"
+      ],
+      "remaining": [
+        "Held-out evaluation",
+        "Broader corpus and validity controls",
+        "Full configuration matrix"
+      ]
+    },
+    "QWEN": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1"
+      ],
+      "verified_components": [
+        "28 frozen candidate pools and all rank outputs",
+        "252-output diagnostic completed;per-configuration84 outputs adjudicated with answerability strata",
+        "Second-generator diagnostic complete;paired differences include zero and context/family confounds remain"
+      ],
+      "remaining": [
+        "Held-out evaluation",
+        "Broader corpus and validity controls",
+        "Full configuration matrix"
+      ]
+    },
+    "JINA": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete_audited",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4"
+      ],
+      "progress": "28 normal and28 reversed rankings completed and audited: same candidate sets, zero truncation. Normal CEI.961538/CC24of26; reverse CEI.942308/CC23of26. Packed sets differ27of28; reversal changes window composition as well as position. Complete known-development response evaluation now available.",
+      "verified_components": [
+        "jina-order-audit.json with all input hashes",
+        "metrics-JINA.json",
+        "metrics-JINA-REVERSE.json"
+      ],
+      "generation_progress": "252 total outputs,251 strict completions; all28questions and84outputs/configuration double-reviewed and adjudicated.",
+      "historical_partial_answer_result": {
+        "questions": 20,
+        "outputs": 60,
+        "supported_correct": 20,
+        "adjudications": [
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-01/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-02/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-03/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-04/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-05/adjudication-v1.json"
+        ],
+        "held_out": false,
+        "human_review": false,
+        "status": "Historical"
+      },
+      "answer_result": {
+        "questions": 28,
+        "outputs": 84,
+        "metrics_by_answerability": {
+          "answerable": {
+            "outputs": 78,
+            "distinct_questions": 26,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 23,
+                "false": 55,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.2948717948717949
+              },
+              "conclusion_correct": {
+                "true": 78,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 1.0
+              },
+              "material_error": {
+                "true": 8,
+                "false": 70,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.10256410256410256
+              },
+              "all_material_claims_supported": {
+                "true": 56,
+                "false": 22,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.717948717948718
+              },
+              "technical_complete": {
+                "true": 78,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 1.0
+              },
+              "deployment_success": {
+                "true": 23,
+                "false": 55,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.2948717948717949
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 11,
+                "false": 67,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.14102564102564102
+              }
+            }
+          },
+          "insufficient": {
+            "outputs": 6,
+            "distinct_questions": 2,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              },
+              "conclusion_correct": {
+                "true": 3,
+                "false": 3,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.5
+              },
+              "material_error": {
+                "true": 4,
+                "false": 2,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.6666666666666666
+              },
+              "all_material_claims_supported": {
+                "true": 2,
+                "false": 4,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.3333333333333333
+              },
+              "technical_complete": {
+                "true": 5,
+                "false": 1,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.8333333333333334
+              },
+              "deployment_success": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              }
+            }
+          },
+          "ambiguous": {
+            "outputs": 0,
+            "distinct_questions": 0,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "conclusion_correct": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "material_error": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "all_material_claims_supported": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "technical_complete": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "deployment_success": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              }
+            }
+          }
+        },
+        "summary_path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json",
+        "held_out": false,
+        "human_review": false
+      },
+      "pilot_extension": {
+        "status": "Implemented",
+        "root": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-hybrid-jina-rank-v1",
+        "preparation_pin": "1b9673ef086bdc67e60819748aa037a3e97164caf1605149f3eed61cd979b4d9",
+        "queries": 204,
+        "roles": [
+          "train",
+          "tuning_validation"
+        ],
+        "pairs_per_order": 20400,
+        "frozen_tests_passed": 25,
+        "preflight_zero_truncation": true,
+        "normal_inference": "Verified",
+        "reverse_inference": "Verified",
+        "quality_evaluated": false,
+        "normal_freeze": "1244ec6f6d5ac87f384c620d4e6a2e433ffcf238efd915448557cfb3c47235ea",
+        "reverse_freeze": "5841783061001779d89d3efc1364b92c228e398122fcf66378d881224a7c3130",
+        "independent_audit": "Verified",
+        "expanded_quality": "Planned",
+        "audit_initial_freeze": "87499a3533b72ab2c8924fe0367c6502cb2e61a1a954942b62c4694bee4faef7",
+        "audit_reaudit_freeze": "da18718ce4852cc41e2707879b3a4147c9a1790431eb739d6bd539ba5a4bb188",
+        "coverage_v2_freeze": "783ad80857c09c9732e2a9047ec9019d73560b655aa789e07cf8b516789e3ad9",
+        "coverage_v1_v2_identical": true,
+        "packing_validator_tests": 48,
+        "independent_rejected_attacks": 13,
+        "original_bundles_verified": 408,
+        "block_composition_changed_questions": 50,
+        "order_effect_isolated": false
+      }
+    },
+    "JEV": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": [],
+      "impediment": {
+        "evidence": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/model-preflight-2026-10-18/access.json",
+        "reason": "No remote corpus transmission or paid API budget authorized for this experiment; no Jev/TypeSafe credential in current environment. This is not a claim that the service is unavailable."
+      }
+    },
+    "LAYA-ZS": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete_audited",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4",
+        "/home/mark/Atenex-juridico-runs/pilot240-neural-rank-laya-zs-inference-v1"
+      ],
+      "verified_components": [
+        "28 frozen candidate pools and all rank outputs",
+        "Pilot204 train/tuning:20400 scores; identical 3000-token packing and exact-interval coverage audit"
+      ],
+      "remaining": [
+        "Held-out evaluation",
+        "Broader corpus and validity controls",
+        "Pilot240 primary G1 responses and robustness/calibration"
+      ],
+      "generation_progress": "252 total outputs,251 strict completions; all28questions and84outputs/configuration double-reviewed and adjudicated.",
+      "historical_partial_answer_result": {
+        "questions": 20,
+        "outputs": 60,
+        "supported_correct": 4,
+        "adjudications": [
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-01/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-02/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-03/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-04/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-05/adjudication-v1.json"
+        ],
+        "held_out": false,
+        "human_review": false,
+        "status": "Historical"
+      },
+      "answer_result": {
+        "questions": 28,
+        "outputs": 84,
+        "metrics_by_answerability": {
+          "answerable": {
+            "outputs": 78,
+            "distinct_questions": 26,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 4,
+                "false": 74,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.05128205128205128
+              },
+              "conclusion_correct": {
+                "true": 63,
+                "false": 15,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.8076923076923077
+              },
+              "material_error": {
+                "true": 20,
+                "false": 58,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.2564102564102564
+              },
+              "all_material_claims_supported": {
+                "true": 15,
+                "false": 63,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.19230769230769232
+              },
+              "technical_complete": {
+                "true": 78,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 1.0
+              },
+              "deployment_success": {
+                "true": 4,
+                "false": 74,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.05128205128205128
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 1,
+                "false": 77,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.01282051282051282
+              }
+            }
+          },
+          "insufficient": {
+            "outputs": 6,
+            "distinct_questions": 2,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              },
+              "conclusion_correct": {
+                "true": 6,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 1.0
+              },
+              "material_error": {
+                "true": 1,
+                "false": 5,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.16666666666666666
+              },
+              "all_material_claims_supported": {
+                "true": 2,
+                "false": 4,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.3333333333333333
+              },
+              "technical_complete": {
+                "true": 6,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 1.0
+              },
+              "deployment_success": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              }
+            }
+          },
+          "ambiguous": {
+            "outputs": 0,
+            "distinct_questions": 0,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "conclusion_correct": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "material_error": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "all_material_claims_supported": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "technical_complete": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "deployment_success": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              }
+            }
+          }
+        },
+        "summary_path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json",
+        "held_out": false,
+        "human_review": false
+      },
+      "progress": "",
+      "pilot240_rank_result": {
+        "status": "Verified",
+        "rank_freeze": "3075594b396a75fdb27a6b4de0e691d7b8bd078709f7c22fbe1aace5fb177e20",
+        "packing_freeze": "549e484668aafc649263b680dce855316703b47e9070cb355dc9bc63bed35b0a",
+        "coverage_freeze": "eb6adae26a01089149eb3a786482344a5bd1a92520e549b4d9d04571279eaf60",
+        "independent_interval_audit": "b7b7e95b51c653e5f09faa4e1869c90cccaa9343680228759bc476b5f85418f4",
+        "metrics": {
+          "train": {
+            "questions": 168,
+            "answerable": 133,
+            "excluded_nonanswerable": 35,
+            "complete_cases": 7,
+            "cc": 0.05263157894736842,
+            "cei": 0.07644110275689223
+          },
+          "tuning_validation": {
+            "questions": 36,
+            "answerable": 30,
+            "excluded_nonanswerable": 6,
+            "complete_cases": 0,
+            "cc": 0,
+            "cei": 0.010317460317460317
+          }
+        },
+        "paired_vs_bge": {
+          "train": {
+            "questions": 168,
+            "answerable": 133,
+            "excluded": 35,
+            "pool_complete": 125,
+            "packed_complete": 7,
+            "packed_cei_exact": "61/798",
+            "pool_complete_lost_at_packing": 118,
+            "gains_vs_bge": 0,
+            "losses_vs_bge": 103,
+            "paired_cc_delta_vs_bge": "-103/133"
+          },
+          "tuning_validation": {
+            "questions": 36,
+            "answerable": 30,
+            "excluded": 6,
+            "pool_complete": 26,
+            "packed_complete": 0,
+            "packed_cei_exact": "13/1260",
+            "pool_complete_lost_at_packing": 26,
+            "gains_vs_bge": 0,
+            "losses_vs_bge": 17,
+            "paired_cc_delta_vs_bge": "-17/30"
+          }
+        },
+        "answer_quality_evaluated": false,
+        "held_out": false
+      }
+    },
+    "LAYA-FT": {
+      "status": "Planned",
+      "experimental_result": "partial_known_development_rank_coverage",
+      "runs": [],
+      "shared_relevance_supervision": {
+        "status": "Verified",
+        "candidates": 222,
+        "questions": 111,
+        "reviewers": "two gpt-6.1-sol ultra automated agents",
+        "agreement": 211,
+        "label_disagreements": 11,
+        "known_train_examples": 220,
+        "relevant": 149,
+        "not_relevant": 71,
+        "unknown_excluded": 2,
+        "candidate_labels_from_overlap": false,
+        "human_certification": false,
+        "held_out": false,
+        "adjudication_freeze": "01569cea5ec1c98c71efce8082854e62c747da14a432cff0f30357a21040aeec",
+        "export_freeze": "53882e1ed217caf50d6271931206837164f42568e8b1794e15786bfc3ee59057",
+        "supervision_digest": "fe3f85424c834fd0be5ca3c66cb4d2d025dd831fce79231024ee5d529072672e",
+        "training_executed": true,
+        "runtime_protocol_v5": "e20ca0ee1159132bd094147615f655f7a3835871afaf84141fc96b5b18b774f8",
+        "runtime_tests": 31,
+        "runtime_subtests": 16,
+        "runtime_independent_reaudit": "Verified",
+        "compute_matched_comparison": "Planned",
+        "runtime_v5_reaudit_freeze": "5a21499ef20a8493139d8736c997ca4a829d6d215e6ce66c877716ba2b892593",
+        "training_attempted": true,
+        "completed_training": true,
+        "runtime_protocol_v6": "5b966391ccb0c0888880ff1b0a78b7aa6c566da8e5eca826279d9ef21e7471ce",
+        "runtime_v6_tests": 72,
+        "runtime_v6_subtests": 16,
+        "runtime_v6_independent_audit": "Verified",
+        "failed_bge418_v5_freeze": "1283df461aa3bcc4a5d33a865cfb387abeb71f32e2e95c317a4e672f1302c9a5",
+        "runtime_v6_audit_freeze": "f56660143ccceec60e7159c5b040602ca7b9beeaed580ef773e0040f37d184d3",
+        "inference_protocol_v3": "e62a86a035b627f6567e3d8c5b5224f331d8e2497bede4b96e2076da53ba7774",
+        "inference_reaudit": "f93f9a8d1502f9acec2f8a191d86a9d1c6f9ea0ef554df92203892a15f49c5b2",
+        "all_three_seeds_completed": true
+      },
+      "completed_training_runs": [
+        {
+          "arm": "LAYA",
+          "seed": 418,
+          "epochs": 8,
+          "freeze": "7e3d53f7df6901aa8004466a816ac7d8679cb4b3d2d0179d1581de12f692848d",
+          "coordinator_audit": "c3370347dd3443edd7aad93ed1d2329e888769ba1ed95cb668522883c01a18d1",
+          "updates": 112,
+          "amp_skips": 0,
+          "quality_evaluated": false,
+          "independent_audit": "971f11c008925aa4f4328c5935fdbb5687a01a42c2e55fc858b5f9ef0a55b16c"
+        },
+        {
+          "arm": "LAYA",
+          "seed": 419,
+          "epochs": 8,
+          "freeze": "fc0bcbaf1fe6cfbc58db27f08d8275e6b5ebd68cabd7d37d81f383888223ec4c",
+          "coordinator_audit": "fa2040fdff1d01be98189837629d5608bd303075655b2f33796718d680a2c863",
+          "updates": 112,
+          "amp_skips": 0,
+          "quality_evaluated": false,
+          "independent_audit": "437701791e9d9ac71c374bdaa37f84d8525ffbc75a69868b4a3ce279d08ae877"
+        },
+        {
+          "arm": "LAYA",
+          "seed": 420,
+          "epochs": 8,
+          "freeze": "989ab4253b688e1269c50617a0a16cc03f4c680a2e6cb2309f406ba6719926f8",
+          "coordinator_audit": "cf370fa524b9f0bff4cf9ca357babc7ad03fe5ad0b396d1fda8894b75d99eebe",
+          "independent_audit": "f7b5a1e8a2216f6fb40bbca249c1349d7da2584d378c1f82274330fecccb7b90",
+          "updates": 112,
+          "amp_skips": 0,
+          "label_accesses": 1760,
+          "training_compute_seconds": 547.6853171330295,
+          "wrapper_seconds": 628.7133700729901,
+          "quality_evaluation": "Planned"
+        }
+      ],
+      "primary_rank_coverage": {
+        "seed": 418,
+        "epoch": 8,
+        "run_freeze": "f2ca445cec0a65826bc789a43406d56c9347365e47b1d3ee5a6c192d35c3b7c0",
+        "rank_audit": "4fc2d617519d4bf9cec1d779f93a62b4997c43ccf4156a575f6e3b2db681dd0e",
+        "pack_freeze": "4748d569ba68b43bb0d521b4cdb2fa6a3c6fe4d3ac7753bbc53a7bb850c99ab0",
+        "coverage_freeze": "41226cf6a35e9707b13c0e05b108548f12132dcc444c7348fb77ac9fbdac076b",
+        "interval_audit": "f963ddb842f1aa730251f65b234803e6c15cce65e8d37dd190d39cc19cb0714d",
+        "train_complete": 34,
+        "train_answerable": 133,
+        "tune_complete": 2,
+        "tune_answerable": 30,
+        "tune_gains_vs_original_bge": 0,
+        "tune_losses_vs_original_bge": 15,
+        "response_quality_evaluated": false
+      },
+      "seed419_rank_coverage": {
+        "status": "Verified",
+        "rank_pin": "165ac900623d74ca2b538ec992b4d7ceb0026cb72993d247c614e97545c335d3",
+        "rank_audit": "c5aa810818aa57e69621ddbbf8327ff67471d9dfb6a6aefb2270d9cefecd4f16",
+        "pack_pin": "c48556327c37cf420c832372f340a33a3f0a92ca3a31b4e928e58d81452ce489",
+        "coverage_pin": "b594b61fb939ad7a0c1a122ef6598bc5a78dc9c985f554d4b5a4c33b181e89dd",
+        "interval_audit": "c6c8ecec4062f92df55de9864734da67f44fb1c1ae5f9bfb287b8ccabbfc64d1",
+        "train_complete": 29,
+        "train_answerable": 133,
+        "train_cei_exact": "143/532",
+        "tune_complete": 6,
+        "tune_answerable": 30,
+        "tune_cei_exact": "73/315",
+        "tune_gains_vs_original_bge": 0,
+        "tune_losses_vs_original_bge": 11,
+        "answer_quality_evaluated": false
+      }
+    },
+    "SPECIALIST-FT": {
+      "status": "Planned",
+      "experimental_result": "partial_known_development_rank_coverage",
+      "runs": [],
+      "shared_relevance_supervision": {
+        "status": "Verified",
+        "candidates": 222,
+        "questions": 111,
+        "reviewers": "two gpt-6.1-sol ultra automated agents",
+        "agreement": 211,
+        "label_disagreements": 11,
+        "known_train_examples": 220,
+        "relevant": 149,
+        "not_relevant": 71,
+        "unknown_excluded": 2,
+        "candidate_labels_from_overlap": false,
+        "human_certification": false,
+        "held_out": false,
+        "adjudication_freeze": "01569cea5ec1c98c71efce8082854e62c747da14a432cff0f30357a21040aeec",
+        "export_freeze": "53882e1ed217caf50d6271931206837164f42568e8b1794e15786bfc3ee59057",
+        "supervision_digest": "fe3f85424c834fd0be5ca3c66cb4d2d025dd831fce79231024ee5d529072672e",
+        "training_executed": true,
+        "runtime_protocol_v5": "e20ca0ee1159132bd094147615f655f7a3835871afaf84141fc96b5b18b774f8",
+        "runtime_tests": 31,
+        "runtime_subtests": 16,
+        "runtime_independent_reaudit": "Verified",
+        "compute_matched_comparison": "Planned",
+        "runtime_v5_reaudit_freeze": "5a21499ef20a8493139d8736c997ca4a829d6d215e6ce66c877716ba2b892593",
+        "training_attempted": true,
+        "completed_training": true,
+        "runtime_protocol_v6": "5b966391ccb0c0888880ff1b0a78b7aa6c566da8e5eca826279d9ef21e7471ce",
+        "runtime_v6_tests": 72,
+        "runtime_v6_subtests": 16,
+        "runtime_v6_independent_audit": "Verified",
+        "failed_bge418_v5_freeze": "1283df461aa3bcc4a5d33a865cfb387abeb71f32e2e95c317a4e672f1302c9a5",
+        "runtime_v6_audit_freeze": "f56660143ccceec60e7159c5b040602ca7b9beeaed580ef773e0040f37d184d3",
+        "inference_protocol_v3": "e62a86a035b627f6567e3d8c5b5224f331d8e2497bede4b96e2076da53ba7774",
+        "inference_reaudit": "f93f9a8d1502f9acec2f8a191d86a9d1c6f9ea0ef554df92203892a15f49c5b2",
+        "all_three_seeds_completed": true
+      },
+      "completed_training_runs": [
+        {
+          "arm": "BGE",
+          "seed": 418,
+          "epochs": 8,
+          "freeze": "b8da99e288c812f7cb2eca4ea6874da2be3c01b9f8aef3a7f76aeffc62e4bfd1",
+          "coordinator_audit": "6602c244973e80e8a9ace2334127597385c521b46730f21d87aaeb47660325b9",
+          "updates": 112,
+          "amp_skips": 0,
+          "quality_evaluated": false,
+          "independent_audit": "2c4c99652dbae93e54e03322b7af5831d1e933670d5d1e93b79afeb528a45bed"
+        },
+        {
+          "arm": "BGE",
+          "seed": 419,
+          "epochs": 8,
+          "freeze": "cd2afa1890e6ff6cdcea445d7c49593716f0547f39bc004347e37e96badafdec",
+          "coordinator_audit": "b286ba8e37ae35dfd13a24714926c6c461fb887682c19f3a11df9f736c29dfdc",
+          "independent_audit": "fe5ea30299f3cf2c128982700d38b062d545ffa99d2ef0ae7a77b8ecb07d859b",
+          "updates": 112,
+          "amp_skips": 0,
+          "label_accesses": 1760,
+          "training_compute_seconds": 834.2996924229519,
+          "wrapper_seconds": 895.4859094959975,
+          "allocator_config": "backend:native,expandable_segments:True",
+          "prior_failed_attempt_preserved": true,
+          "quality_evaluation": "Planned"
+        },
+        {
+          "arm": "BGE",
+          "seed": 420,
+          "epochs": 8,
+          "freeze": "6808b7235038a87bc3a630e2a87a87edb02dd4a6f63f437959e2514e09cbf438",
+          "coordinator_audit": "293e7e69fc79a09ed04856030ab09250f694bec2b61b51784fc0a45a59518ba5",
+          "independent_audit": "038becda5e487042abc061d1ecfdfd8736e3e6e2f7ed91e693203a7d80bca8c5",
+          "updates": 112,
+          "amp_skips": 0,
+          "label_accesses": 1760,
+          "training_compute_seconds": 852.673057201042,
+          "wrapper_seconds": 929.9195260350098,
+          "allocator_config": "backend:native,expandable_segments:True",
+          "quality_evaluation": "Planned"
+        }
+      ],
+      "pilot240_rank_result": {
+        "status": "Verified",
+        "seed": 418,
+        "epoch": 8,
+        "rank_pin": "5e455827319d67773b07e9020fd8c53b959f3801838f884c4efdf4ee24afdb0b",
+        "pack_pin": "0a778be49c7a177ac8ed9f1b9e356102ca98d41e8ab208affc6b703a12e97380",
+        "coverage_pin": "cb808879eff627d3723feb423093a7049733c9da5864d7b4424aa1db4c00918b",
+        "coverage_audit": "8930fe075305432aded8cfc3f9e48519f4d1e67d296999483224327c74f93af6",
+        "train_complete": 110,
+        "train_answerable": 133,
+        "tuning_complete": 16,
+        "tuning_answerable": 30,
+        "tuning_gains_vs_original": 0,
+        "tuning_losses_vs_original": 1,
+        "answer_quality_evaluated": false,
+        "held_out": false
+      },
+      "seed419_failed_attempt": {
+        "status": "Historical",
+        "path": "experiments/pilot240-neural-rank-ft-bge-seed419-v2",
+        "freeze": "1d85e10371afa76f74b65fab13381cdf3a1dfd5545f4611d082deaa408631802",
+        "updates": 2,
+        "registered_label_accesses": 32,
+        "partial_window_access_count": null,
+        "checkpoint_exported": false,
+        "wrapper_seconds": 45.9115461170004,
+        "retry": "experiments/pilot240-neural-rank-ft-bge-seed419-v3",
+        "allocator_recovery_pin": "a44a22036059eb3a5255cf5eb88342f4def000831f699b0aa7e33f4f9e161303"
+      },
+      "seed419_inference": {
+        "status": "Verified",
+        "rank_pin": "302818d61c30ef2ded134146bb76f65a4285907de3929642d58d39427bb3442b",
+        "rank_audit": "9f3fc54bd792f98afb4dd2f3b4b48443a6b326ae9c5a74802dfac0e4e696e9cc",
+        "queries": 204,
+        "pairs": 20400,
+        "truncated": 0,
+        "packing": "Planned",
+        "quality": "Planned"
+      }
+    },
+    "JEFF-OPEN": {
+      "status": "Implemented",
+      "experimental_result": "known_development_answer_diagnostic_complete_audited",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1",
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4"
+      ],
+      "progress": "28 normal and28 swapped-option rankings complete;5402 binary probability distributions audited, correct true-index orientation, zero truncation. Normal CEI0.34615 CC8/26;swapped CEI0.44231 CC10/26;26/28 packed sets change. Reference kernels; complete known-development automated answer evaluation;no held-out evaluation.",
+      "verified_components": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-v1/jeff-order-audit.json"
+      ],
+      "generation_progress": "252 total outputs,251 strict completions; all28questions and84outputs/configuration double-reviewed and adjudicated.",
+      "historical_partial_answer_result": {
+        "questions": 20,
+        "outputs": 60,
+        "supported_correct": 9,
+        "adjudications": [
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-01/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-02/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-03/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-04/adjudication-v1.json",
+          "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/blind-review-batch-05/adjudication-v1.json"
+        ],
+        "held_out": false,
+        "human_review": false,
+        "status": "Historical"
+      },
+      "answer_result": {
+        "questions": 28,
+        "outputs": 84,
+        "metrics_by_answerability": {
+          "answerable": {
+            "outputs": 78,
+            "distinct_questions": 26,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 9,
+                "false": 69,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.11538461538461539
+              },
+              "conclusion_correct": {
+                "true": 68,
+                "false": 7,
+                "unknown": 3,
+                "true_fraction_of_all_outputs": 0.8717948717948718
+              },
+              "material_error": {
+                "true": 15,
+                "false": 60,
+                "unknown": 3,
+                "true_fraction_of_all_outputs": 0.19230769230769232
+              },
+              "all_material_claims_supported": {
+                "true": 22,
+                "false": 56,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.28205128205128205
+              },
+              "technical_complete": {
+                "true": 78,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 1.0
+              },
+              "deployment_success": {
+                "true": 9,
+                "false": 69,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.11538461538461539
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 6,
+                "false": 72,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.07692307692307693
+              }
+            }
+          },
+          "insufficient": {
+            "outputs": 6,
+            "distinct_questions": 2,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              },
+              "conclusion_correct": {
+                "true": 6,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 1.0
+              },
+              "material_error": {
+                "true": 1,
+                "false": 3,
+                "unknown": 2,
+                "true_fraction_of_all_outputs": 0.16666666666666666
+              },
+              "all_material_claims_supported": {
+                "true": 3,
+                "false": 3,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.5
+              },
+              "technical_complete": {
+                "true": 6,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 1.0
+              },
+              "deployment_success": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 0,
+                "false": 6,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": 0.0
+              }
+            }
+          },
+          "ambiguous": {
+            "outputs": 0,
+            "distinct_questions": 0,
+            "outcomes": {
+              "overall_supported_correct": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "conclusion_correct": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "material_error": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "all_material_claims_supported": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "technical_complete": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "deployment_success": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              },
+              "strict_resolver_sensitivity_primary": {
+                "true": 0,
+                "false": 0,
+                "unknown": 0,
+                "true_fraction_of_all_outputs": null
+              }
+            }
+          }
+        },
+        "summary_path": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-additional-rankers-qwen-v4/response-review-summary-v1.json",
+        "held_out": false,
+        "human_review": false
+      }
+    },
+    "C-ALWAYS": {
+      "status": "Implemented",
+      "experimental_result": "known_development_coverage_workload_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1"
+      ],
+      "full_gate_complete": false,
+      "independent_result_audit": "Verified"
+    },
+    "C-RULES": {
+      "status": "Implemented",
+      "experimental_result": "known_development_coverage_workload_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1"
+      ],
+      "full_gate_complete": false,
+      "independent_result_audit": "Verified"
+    },
+    "C-LOGIT": {
+      "status": "Implemented",
+      "experimental_result": "known_development_coverage_workload_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1"
+      ],
+      "full_gate_complete": false,
+      "independent_result_audit": "Verified"
+    },
+    "C-TREES": {
+      "status": "Implemented",
+      "experimental_result": "known_development_coverage_workload_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-tabular-controllers-v1"
+      ],
+      "full_gate_complete": false,
+      "independent_result_audit": "Verified"
+    },
+    "C-EXT": {
+      "status": "Implemented",
+      "experimental_result": "known_development_coverage_workload_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-external-controllers-v1"
+      ],
+      "preparation_freeze": "1559cbffdc29f294b638b9bb0ece10a7c997f6cc54342f2b8f2156f5f70eae03",
+      "variant": "C-EXT-SKLEARN6 adaptation, not replication",
+      "full_gate_complete": false,
+      "independent_result_audit": "Verified"
+    },
+    "C-LAYA-ZS": {
+      "status": "Implemented",
+      "experimental_result": "known_development_coverage_workload_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-controllers-v1"
+      ],
+      "preparation_freeze": "ba446e522ab28d2377150296a1aab90482d21129d7f54730fd27a540a9ee971d",
+      "full_gate_complete": false,
+      "independent_result_audit": "Verified"
+    },
+    "C-LAYA-CAL": {
+      "status": "Implemented",
+      "experimental_result": "known_development_coverage_workload_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-controllers-v1"
+      ],
+      "preparation_freeze": "ba446e522ab28d2377150296a1aab90482d21129d7f54730fd27a540a9ee971d",
+      "full_gate_complete": false,
+      "independent_result_audit": "Verified"
+    },
+    "C-LAYA-FT": {
+      "status": "Implemented",
+      "experimental_result": "known_development_coverage_workload_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/pilot240-laya-ft-controllers-v1"
+      ],
+      "preparation_freeze": "c6efc59ed0a1d616c11a1e32f324e8d723ae7d844f5c6cc2e4d8b813bb1c3e25",
+      "full_gate_complete": false,
+      "preparation_history": {
+        "v1": "71d0490034f5f9b8ae5165b8a2b65c394cc5caa93eb763883fd3e38c876d38ed",
+        "v1_finding": "F01 export tokenizer changes on reload; preserved failed synthetic smoke",
+        "v2_change": "Normalize upstream tokenizer metadata before export hashes; F01 closed by independent re-audit and synthetic GPU reload"
+      },
+      "independent_result_audit": "Verified",
+      "independent_result_audit_freeze": "0b07e81d82e73b17a36d14ea241fe1db3396c712bd756c87156d6f71f43f1ce3",
+      "fresh_calibrator_reload_freeze": "52ae221962d31258afac272291008e9ba871b650127b57185d4c2bb6f50ab807"
+    },
+    "C-JEV": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": [],
+      "impediment": {
+        "evidence": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/model-preflight-2026-10-18/access.json",
+        "reason": "No remote corpus transmission or paid API budget authorized for this experiment; no Jev/TypeSafe credential in current environment. This is not a claim that the service is unavailable."
+      }
+    },
+    "A-OFF": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": []
+    },
+    "A-LAYA-10": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": []
+    },
+    "A-LAYA-20": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": []
+    },
+    "A-JEV-10": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": [],
+      "impediment": {
+        "evidence": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/model-preflight-2026-10-18/access.json",
+        "reason": "No remote corpus transmission or paid API budget authorized for this experiment; no Jev/TypeSafe credential in current environment. This is not a claim that the service is unavailable."
+      }
+    },
+    "A-JEV-20": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": [],
+      "impediment": {
+        "evidence": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/model-preflight-2026-10-18/access.json",
+        "reason": "No remote corpus transmission or paid API budget authorized for this experiment; no Jev/TypeSafe credential in current environment. This is not a claim that the service is unavailable."
+      }
+    },
+    "S-hard": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": []
+    },
+    "S-Jev": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": [],
+      "impediment": {
+        "evidence": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/model-preflight-2026-10-18/access.json",
+        "reason": "No remote corpus transmission or paid API budget authorized for this experiment; no Jev/TypeSafe credential in current environment. This is not a claim that the service is unavailable."
+      }
+    },
+    "S-Laya": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": []
+    },
+    "S-reranker": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": []
+    },
+    "S-LLM": {
+      "status": "Planned",
+      "experimental_result": "not_evaluated",
+      "runs": []
+    },
+    "G-REPLAY": {
+      "status": "Implemented",
+      "experimental_result": "known_development_diagnostic_complete",
+      "runs": [
+        "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/dev28-gemma4-v1"
+      ],
+      "progress": "252 G1 and252 G2 outputs reviewed;identical prompts/evidence, different context allocations. Paired differences G2minusG1 +6/78,+3/78,0;exploratory grouped intervals include zero. Seven G2 technical failures retained. Independent arithmetic audit;summary mutation guard fixed. No confirmatory result or live API/UI verification."
+    }
+  },
+  "reused_evidence": [
+    "execution-manifest-2026-10-18.json",
+    "automated-review-2026-10-18.json",
+    {
+      "id": "controller_response_smoke_v1",
+      "status": "Verified",
+      "physical_jobs": 3,
+      "expected_jobs": 432,
+      "technical_complete": 3,
+      "legal_quality": "Planned",
+      "receipt": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/review/pilot240-controller-response-smoke-coordinator-v1.json"
+    },
+    {
+      "id": "pilot_review_source_catalog_v1",
+      "status": "Verified",
+      "sources": 5,
+      "passages": 1591,
+      "reference_spans": 370,
+      "cases": 240,
+      "freeze": "7a499f5f92a1d924022efaf30cbf453a0afb62ab061809825e248f0e77366a1c"
+    },
+    {
+      "id": "pilot240_laya_ft_results_v1",
+      "status": "Verified",
+      "scope": "Coordinator independent numerical verification, not independent legal audit",
+      "result_freeze": "03b07931b8a2c4a46c315e4f34288345bdfbc2c884f7514c39f87cd5745e8a7c",
+      "verification_freeze": "9a5b0405476e1118a136903b9ef427adc8f8989efd792bfffee6efc7189a9768",
+      "neural_fits": 3,
+      "train_cases": 133,
+      "seeds": [
+        418,
+        419,
+        420
+      ],
+      "optimizer_updates": [
+        67,
+        69,
+        69
+      ],
+      "optimizer_scaler_skips": [
+        5,
+        3,
+        3
+      ],
+      "tuning_answerable_cc_each": "15/30",
+      "full_cli_wall_seconds": 401.9645029730018,
+      "full_online_latency_measured": false,
+      "legal_quality": "Planned"
+    },
+    {
+      "id": "pilot240_laya_ft_weight_changes_v1",
+      "status": "Verified",
+      "freeze": "0516c31c4e2f00d990f2a2c3bbbf90e8e43ab5afcf40441e50ff82a754e7d6d8",
+      "changed_tensors": [
+        157,
+        160,
+        152
+      ],
+      "encoder_changed_tensors": [
+        126,
+        129,
+        121
+      ],
+      "head_changed_tensors_each": 31,
+      "base_cast_to_export_dtype_before_comparison": true,
+      "actual_training_peak_memory": null
+    },
+    {
+      "id": "pilot240_controller_consumer_audit_v5",
+      "status": "Verified",
+      "preparation_freeze": "77e6a3a997650e394b54cb82e5abb189e7a762d699c7d1ca09abe14aa495a637",
+      "audit_freeze": "7424ae2d444c8297d4d4b927530d3c6a95f2f3b4a686f4d093378f5535c51299",
+      "files_verified": 4527,
+      "tests": 49,
+      "synthetic_full_factorial": 432
+    },
+    {
+      "id": "pilot240_controller_response_attribution_v1",
+      "status": "Verified",
+      "freeze": "5aeba2efd3cb1c9d58f509dbf5b01b3c2811ea80791ff2829646a070bc48d7e9",
+      "conditions": 16,
+      "mapped_policy_outputs": 1728,
+      "physical_outputs_selected": 279,
+      "questions": 36,
+      "quality_evaluated": false
+    },
+    {
+      "id": "pilot240_controller_batch01_adjudication_v1",
+      "status": "Verified",
+      "freeze": "fd4abae0d616641bfd837eb66cd80ac58395c639faddb53ebe4751c6d7e99ace",
+      "observed_outputs": 12,
+      "distinct_questions": 1,
+      "primary_true": 12,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 2,
+      "complete_experiment": false
+    },
+    {
+      "id": "pilot240_controller_batch02_adjudication_v1",
+      "status": "Verified",
+      "freeze": "b95d83bd86935043c815ccaa706f16adcc12b7a6d678205ca40fbb9bc2f04416",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "primary_true": 16,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 10,
+      "complete_experiment": false
+    },
+    {
+      "id": "pilot240_controller_batch03_adjudication_v1",
+      "status": "Verified",
+      "freeze": "419c6ebe6d891d6e97476a4145e9541c348004b5af3a0b24304fee557c389206",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "primary_true": 17,
+      "strict_resolver_sensitivity_true": 12,
+      "material_error_unknown": 6,
+      "conclusion_unknown": 8,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 14,
+      "complete_experiment": false
+    },
+    {
+      "id": "pilot240_controller_batch04_adjudication_v1",
+      "status": "Verified",
+      "freeze": "9d8e3f8e9a8575259363e51088cfa12e4e21cf1b22fe1d07be2bb6d3c6cf9ce3",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "primary_true": 0,
+      "support_unknown": 7,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 14,
+      "complete_experiment": false
+    },
+    {
+      "id": "pilot240_controller_batch05_adjudication_v1",
+      "status": "Verified",
+      "freeze": "586d3a69c6d65f14ecbae702e3d8921acc23721f9caebf17f91095ba026d5830",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "primary_true": 12,
+      "conclusion_unknown": 14,
+      "support_unknown": 1,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 22,
+      "complete_experiment": false
+    },
+    {
+      "id": "pilot240_laya_ft_results_independent_audit_v1",
+      "status": "Verified",
+      "freeze": "0b07e81d82e73b17a36d14ea241fe1db3396c712bd756c87156d6f71f43f1ce3",
+      "primary_rows": 1224,
+      "robustness_rows": 3060,
+      "independent_checks": 24,
+      "artifacts": 64,
+      "inputs": 3360,
+      "tools": 17,
+      "fresh_calibrator_reload": "Planned",
+      "full_gate": false
+    },
+    {
+      "id": "pilot240_rank_training_candidates_v3",
+      "status": "Implemented",
+      "freeze": "2842d1c08062755b3b6cdc2695102c332916154a4ac8a2c3559f87469cd3dd00",
+      "train_questions": 111,
+      "query_passage_pairs": 222,
+      "excluded_train_questions": 22,
+      "labels_adjudicated": false,
+      "training_executed": false,
+      "independent_audit": "Planned",
+      "full_gate": false
+    },
+    {
+      "status": "Verified",
+      "scope": "C generation complete, persisted component costs and actual FT calibrator reload; no full gate closure",
+      "artifacts": [
+        "review/pilot240-controller-generation-continuity-v1",
+        "review/pilot240-controller-generation-costs-v1",
+        "review/pilot240-laya-ft-calibration-reload-v1"
+      ],
+      "pins": [
+        "d5324c7831e5ab77b2172a9568f6445e71b8d23a2fb0be9ea03bba8756bd353d",
+        "4018b8eb1537b505430c37a43fa0ba1beedcbf7d3e88e3bf7485412a657fde40",
+        "52ae221962d31258afac272291008e9ba871b650127b57185d4c2bb6f50ab807"
+      ],
+      "full_gate": false
+    },
+    {
+      "id": "pilot240_controller_batch06_adjudication_v1",
+      "status": "Verified",
+      "freeze": "f4741b0d1c77236f36fea11aac437f0cd0c6756cfd4d878b2c1cbf6e6beecb89",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 9,
+      "primary_agreement_before_adjudication": {
+        "agree": 41,
+        "n": 41
+      },
+      "global_comparison": "Planned",
+      "full_gate_complete": false
+    },
+    {
+      "id": "pilot240_controller_batch07_adjudication_v1",
+      "status": "Verified",
+      "freeze": "14ab25837fdedccf4a7fedf614abad60346688df1568d1cfd8f76a35d6874bf8",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 18,
+      "primary_agreement_before_adjudication": {
+        "agree": 41,
+        "n": 41
+      },
+      "global_comparison": "Planned",
+      "full_gate_complete": false
+    },
+    {
+      "id": "pilot240_controller_batch08_adjudication_v1",
+      "status": "Verified",
+      "freeze": "1e8b1feb641369798e454848c46b9c8c3844488b56e8fff6c2ca3370a0c3af5a",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 6,
+      "primary_agreement_before_adjudication": {
+        "agree": 41,
+        "n": 41
+      },
+      "global_comparison": "Planned",
+      "full_gate_complete": false
+    },
+    {
+      "id": "pilot240_rank_ft_token_resource_preflight_v2",
+      "status": "Verified",
+      "freeze": "0e7a4da1aaae81dbc359cecebe1b6a95e0d96a5ac201514dafc1ab23c8d362db",
+      "candidate_pairs": 222,
+      "laya_max_tokens": 584,
+      "bge_max_tokens": 422,
+      "truncated_pairs": 0,
+      "model_loaded": false,
+      "training_executed": false,
+      "memory_scenario_only": true,
+      "precision_optimizer_budget_decision": "Planned",
+      "v1": "Historical: wrapper import path failed before tokenizer/model load"
+    },
+    {
+      "id": "pilot240_controller_batch09_adjudication_v1",
+      "status": "Verified",
+      "freeze": "1ce503bcf72c06cd5297e19aaa68d580f28b5579d304ebdcff6ea991454b843e",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 4,
+      "primary_agreement_before_adjudication": {
+        "agree": 41,
+        "n": 41
+      },
+      "global_comparison": "Planned",
+      "full_gate_complete": false
+    },
+    {
+      "id": "pilot240_controller_batch10_adjudication_v1",
+      "status": "Verified",
+      "freeze": "79a1d594dab47a48d33cb825bfd9a1d71913756f0329d2263892eec7f587a8ce",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 18,
+      "primary_agreement_before_adjudication": {
+        "agree": 41,
+        "n": 41
+      },
+      "global_comparison": "Planned",
+      "full_gate_complete": false
+    },
+    {
+      "id": "pilot240_rank_cpu_adamw_preparation_v1",
+      "status": "Verified",
+      "freeze": "4fb86210cff389b037bdfa712ce5619d86ddcf83147aa7917276cbea10f79779",
+      "cpu_tests": 12,
+      "independent_audit": "Planned",
+      "cuda_synthetic_smoke": "Verified",
+      "cuda_synthetic_smoke_freeze": "32bc7ce984853eed8702408906dcbacdd413c0cf16c55a50a0e482ae73ee30b1",
+      "actual_relevance_training": false,
+      "full_model_resource_probe": "Planned"
+    },
+    {
+      "id": "pilot240_controller_batch11_adjudication_v1",
+      "status": "Verified",
+      "freeze": "41d18000ffe1061d082b963c72f7e6aa283eddf57811240ea29edf7fe43a5a85",
+      "observed_outputs": 36,
+      "distinct_questions": 3,
+      "reused_controls_excluded": 5,
+      "component_disagreements": 14,
+      "full_gate_complete": false
+    },
+    {
+      "id": "pilot240_rank_preparation_independent_reaudit_v2",
+      "status": "Verified",
+      "freeze": "f0ae4dc35a67aeeee0d1ad6f071aa26e2fddb262ad2b1c357f78a14bf3cb4d4b",
+      "unique_tests": 78,
+      "independent_probes": 14,
+      "candidate_preparation_v5": "58fdd6a649dfb0fc1882f390391a46c7904b93230b870f8919f6292822ca3e71",
+      "candidates_v5": "fa4289cf8d089c5f088a815e9cf7aacd84b97f05bfc43907c577836376f83aca",
+      "consumer_v3": "b2d86ab69d161e684ddf0aa0fef23c93ccc9eab92e66a803f599f8985e7ee072",
+      "cpu_adamw_v2": "17bd91d1f7d7c1d036bf5936ff7ad3a3937a3c09b0206d9a78065074359ab34c",
+      "open_findings": [],
+      "actual_relevance_labels": "Planned"
+    },
+    {
+      "id": "pilot240_rank_ft_synthetic_resource_bge_v1",
+      "status": "Verified",
+      "freeze": "4611fb6be249c365aadb377040a77b86a6538979828cefe0689e0f06601f595f",
+      "synthetic_updates": 2,
+      "tokens": 422,
+      "peak_cuda_allocated_bytes": 6356838912,
+      "process_peak_rss_bytes": 13650771968,
+      "actual_relevance_training": false,
+      "full_epoch_training_verified": false
+    },
+    {
+      "id": "pilot240_rank_ft_synthetic_resource_laya_v1",
+      "status": "Verified",
+      "freeze": "8c697d885fdfdb822e0411ce95de84162ad71f5f63e8c69386e61de39b0e65ac",
+      "synthetic_updates": 2,
+      "tokens": 584,
+      "peak_cuda_allocated_bytes": 4010887680,
+      "process_peak_rss_bytes": 9146445824,
+      "actual_relevance_training": false,
+      "full_epoch_training_verified": false
+    },
+    {
+      "id": "pilot240_controller_physical_quality_v1",
+      "status": "Verified",
+      "freeze": "996b3306957a349129f44b153e7de01b25308a7153316befc86d8580298355e8",
+      "held_out_test": false,
+      "complete_project": false
+    },
+    {
+      "id": "pilot240_controller_attributed_quality_v1",
+      "status": "Verified",
+      "freeze": "08017a82a06737f74e7653017dd14353c0c51784ddfa5c84de242575efae8934",
+      "held_out_test": false,
+      "complete_project": false
+    },
+    {
+      "id": "pilot240_jina_coverage_v1",
+      "status": "Verified",
+      "freeze": "a11f19e9da59e6269da6c89852e37132f7209490bb1418c0f3eb3c11c6b79760",
+      "held_out_test": false,
+      "complete_project": false
+    }
+  ],
+  "active_work": [
+    "Additional252outputs and9paired comparisons independently audited;35reused controls excluded",
+    "E0 generation technically complete:360/360 outputs,72perarm; coordinator identity/schema/hash check Verified",
+    "Applicability resolution, remaining configurations and live integration pending",
+    "E0 complete360/24questions adjudicated:30reused controls excluded,132differences,18materialunknowns/2supportunknowns; independent aggregate/viewer audits Verified",
+    "Oracle/no-source144outputs adjudicated;142strict/2failures retained;15controls excluded;13materialunknown;3primary successes from one insufficient oracle question,0answerable; final aggregate/viewer audits Verified",
+    "Split 168/36/36 reproducido y reauditoría Verified; entrenamiento sólo en train, sin test reservado.",
+    "Fuerte 72 y comparación de cuatro baselines: auditoría final Verified; piloto960 y cobertura: auditoría Verified.",
+    "Tabular y C-EXT: resultados y reproducción independiente Verified.",
+    "Laya ZS/CAL y resultados reales FT: auditorías independientes Verified. Recarga calibradores FT en nuevo proceso Verified:612 predicciones idénticas,0fit,0fallback.",
+    "C:432 respuestas/36 preguntas adjudicadas; agregados físico y atribución1728 Verified,2.286 comprobaciones numéricas; sin test reservado ni cascada online.",
+    "A: Diseño source-only warning/reorder fijado alBGE original; no harddiscard ni vigencia porconfianza.39miembros verificados. PreparadorCPU en implementación; no inferencia ni goldA.",
+    "R: BGE418, LAYA418 y LAYA419 completados. BGE418 época8 CC train110/133, tuning16/30 vs17/30 original; LAYA-ZS tuning0/30. BGE419 primer intento OOM tras2updates conservado; reintento desde originales con allocator documentado en v3. Respuestas R756 Planned."
+  ],
+  "completion_rule": "Software tests and preparation do not close experimental gates; resolve all relevant branches with measured runs or evidenced impediments.",
+  "public_suites": {
+    "Legal RAG Bench": {
+      "status": "Verified",
+      "scope": "BM25 retrieval only",
+      "artifact_root": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/legal-rag-bench-bm25-v1",
+      "end_to_end_complete": false
+    },
+    "LegalBench-RAG mini": {
+      "status": "Verified",
+      "scope": "BM25 mirror diagnostic, upstream scorer",
+      "artifact_root": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/legalbenchrag-mini-bm25-v1",
+      "full_suite_complete": false
+    },
+    "ContractNLI": {
+      "status": "Verified",
+      "scope": "Train-fitted trivial class-prior controls only, not document understanding or evidence identification",
+      "artifact_root": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/contract-nli-prior-v1",
+      "full_suite_complete": false
+    },
+    "ALCE": {
+      "status": "Planned",
+      "progress": "Pinned AutoAIS checkpoint fully hash-reverified. First load failed because weight tying inside empty-weight context hid aliases from device mapping; failed attempt and code preserved. Corrected v2 ties outside context and asserts common devices. Four English runtime controls executed successfully with expected labels1,0,0,0;bf16,6GiB GPU/16GiB CPU limits, noquantization. No ALCE benchmark score or legal calibration.",
+      "runtime_smoke": {
+        "status": "Verified",
+        "artifact_root": "experiments/autoais-smoke-v2",
+        "controls": 4,
+        "expected_matches": 4,
+        "benchmark_score": null
+      }
+    },
+    "COLIEE 2026": {
+      "status": "Planned",
+      "progress": "Organizer access form requires named person, affiliation, address and signature; no registration submitted or identity invented. Current Tasks3/4 Japanese; English form covers archive only.",
+      "access_url": "https://coliee.org/COLIEE2026/application/statuteJAMemorandumWaiver"
+    },
+    "LegalBench-RAG full": {
+      "status": "Verified",
+      "scope": "BM25 mirror diagnostic on6889 queries714 docs, unchanged upstream scorer; all results recomputed",
+      "artifact_root": "/mnt/ssd/Investigación en Derecho/Atenex-juridico/experiments/legalbenchrag-full-bm25-v1",
+      "full_bm25_complete": true,
+      "end_to_end_complete": false
+    }
+  },
+  "source_acquisitions": {
+    "ley30076_errata": {
+      "status": "Verified",
+      "scope": "Official PDF p10 independently checked;integration into new corpus version pending",
+      "source_sha256": "008e37778c053e88f40dc546e4d69b60aacd567c1fec0b292037f5dee2c88208",
+      "receipt": "inventory/source-requests-e0-errata-v1.json",
+      "historical_frozen_cases_unchanged": true
+    }
+  },
+  "rank_response_runtime": {
+    "status": "Implemented",
+    "independent_audit": "Verified",
+    "freeze": "ade841908c1afbc0a9ebe150b64cab3ed7f714aca804c5a5a947cc25f87801ff",
+    "reaudit_freeze": "014fd23fc45e77133af656e53b3935da84e69299e3f321ff1709a4e78c5a41ec",
+    "focused_tests": 30,
+    "mock_outputs": 756,
+    "actual_generation": "Planned"
+  },
+  "applicability_packing_response_runtime": {
+    "status": "Implemented",
+    "independent_audit": "Verified",
+    "focused_tests": 47,
+    "packing_tests": 19,
+    "response_tests": 28,
+    "actual_generation": "Planned",
+    "primary_response_jobs": 324,
+    "descriptive_reorder_jobs": 216,
+    "unique_A_OFF_responses": 108,
+    "held_out": false,
+    "A_gold_created": false,
+    "full_A_gate_complete": false,
+    "audit_freeze": "65c0b7d76511618ea2375896650da1a1b073efb49819dd326f133d33007bf83f",
+    "audit_members_verified": 2587,
+    "audit_tests": 76,
+    "audit_subtests": 36,
+    "audit_probes": 46,
+    "complete_runtime_freeze": "50e88d38b69736e837699073038e337ee7d1da90ec48565f5e65cfeb5caef4c3",
+    "complete_runtime_tests": 102
+  },
+  "applicability_source_preparation": {
+    "status": "Implemented",
+    "independent_audit": "Verified",
+    "freeze": "0b5e9debf3c26d852a0c4813d6d76c0cde30cef3268c677992bb29cfae325c13",
+    "evidence_freeze": "342e2fbf50ae4e68fe844708539ec008f59e5e9d5dae320d5fe569f8d001de30",
+    "tests": 29,
+    "queries": 204,
+    "panels": 4080,
+    "sequences": 12240,
+    "min_tokens": 773,
+    "max_tokens": 1280,
+    "truncated": 0,
+    "actual_inference": false,
+    "audit_freeze": "65c0b7d76511618ea2375896650da1a1b073efb49819dd326f133d33007bf83f",
+    "audit_members_verified": 2587,
+    "audit_tests": 76,
+    "audit_subtests": 36,
+    "audit_probes": 46
+  },
+  "neural_response_review_runtime": {
+    "status": "Implemented",
+    "tests": 94,
+    "freeze": "b6313d59142ceb582c7904db920fe77aee7c3ae5e253db92984aedf0dd2769ca",
+    "independent_audit": "Verified",
+    "actual_reviews": "Planned",
+    "requires_refresh_after_selector_runner_fix": false,
+    "held_out": false,
+    "human_review": false,
+    "generation_runtime_isolation": true,
+    "audit_freeze": "a1465bb0b9d631600a039f9b6e72ec30a41be910ec0813c00348cd2636a35c6a",
+    "backend_namespace_binding": true,
+    "historical_v4_defect": "Missing backend quote_anchor/package files allowed editable-checkout fallback. V4 preserved; no actual reviews executed with it. V5 incomplete lint attempt preserved."
+  },
+  "applicability_selector_runtime": {
+    "status": "Implemented",
+    "independent_audit": "Verified",
+    "preparation_freeze": "22c354db8367c32f80cf2a1697bd3d9b055fa56bd08b11e89773da2bbd3a36e5",
+    "runtime_freeze": "5475bc63ee69d680ae3bb4e2039e93e116385dd1d3d931c1114c6ea827dcda02",
+    "audit_freeze": "9b9165606219bd2ca8a442cadd2b6ec95753398e38154919f33fb674bdbb364d",
+    "tests": 26,
+    "independent_checks": 47,
+    "actual_inference": "Planned",
+    "controlled_background_load": false
+  },
+  "original_bge_response_equivalence": {
+    "status": "Verified",
+    "freeze": "8fd0a3d2ac094a75cee1464000c16796749c35a87c017ed21ff161b6d99d7b3c",
+    "receipt_freeze": "17cbdc9e681ebf4f64a67626a2f42c3a22e3a869d6f56666d46a31044fc5dbe3",
+    "questions": 36,
+    "historical_response_references": 108,
+    "tests": 15,
+    "new_generation": false,
+    "judgment_reuse_verified": false,
+    "r_matrix_modified": false
+  },
+  "neural_generation_cost_runtime": {
+    "status": "Implemented",
+    "freeze": "cea5c47bdea36fc13fe8698ca3cf13af6307cdb4800f59a4c8a28a204b83d144",
+    "tests": 29,
+    "independent_audit": "Planned",
+    "actual_cost_reports": "Planned",
+    "full_online_latency_measured": false
+  },
+  "frozen_entry_bootstrap": {
+    "status": "Implemented",
+    "freeze": "90de3ab692849e35c7e8b58f45ebaefda50bcf167d4f7436d84cd68a24b41450",
+    "tests": 8,
+    "independent_audit": "Planned",
+    "retroactive_isolation_claim": false
+  }
+}
