@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q51",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 202 del TUO de la Ley 27444 (art. 213 en el TUO de 2019) regula la nulidad de oficio. Se contrasta cada enunciado:\n\n- **I (correcto):** el numeral 202.1 dice que, en cualquiera de los casos del artículo 10, puede declararse de oficio la nulidad de los actos administrativos, aun cuando hayan quedado firmes, siempre que agravien el interés público o lesionen derechos fundamentales [p5][p2].\n- **II (incorrecto):** el numeral 202.2 permite a la autoridad, además de declarar la nulidad, resolver sobre el fondo del asunto si cuenta con elementos suficientes. Por eso la afirmación de que \"nunca\" puede hacerlo es falsa [p2].\n- **III (correcto):** según el numeral 202.2, la nulidad de oficio solo puede ser declarada por el funcionario jerárquico superior al que expidió el acto. Si el acto proviene de una autoridad sin subordinación jerárquica, la declara el mismo funcionario [p2][p17].\n\nSon correctos solo I y III.",
+ "usage": {
+  "input_tokens": 12717,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 396,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

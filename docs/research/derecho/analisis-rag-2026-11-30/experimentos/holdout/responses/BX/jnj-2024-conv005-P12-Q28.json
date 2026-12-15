@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q28",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 93 del Código de los Niños y Adolescentes dispone que, por ausencia de los padres o desconocimiento de su paradero, prestan alimentos en este orden de prelación: 1) los hermanos mayores de edad; 2) los abuelos; 3) los parientes colaterales hasta el tercer grado; y 4) otros responsables del niño o del adolescente [a1][p8].\n\n- La alternativa A omite el cuarto obligado, \"otros responsables del niño o del adolescente\".\n- Las alternativas C y D señalan el segundo grado, pero el texto dice tercer grado.\n- La alternativa B reproduce los cuatro numerales tal como figuran en la norma.",
+ "usage": {
+  "input_tokens": 13470,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 245,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

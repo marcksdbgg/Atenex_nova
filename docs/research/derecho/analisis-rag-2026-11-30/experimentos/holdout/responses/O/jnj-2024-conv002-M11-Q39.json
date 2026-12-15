@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q39",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Ley N.° 30424, art. 1 (objeto y ámbito).** Esta ley regula la responsabilidad administrativa autónoma de las personas jurídicas en el proceso penal. El catálogo de delitos que comprende incluye el **lavado de activos** previsto en el **Decreto Legislativo N.° 1106** (arts. 1 al 6: actos de conversión, transferencia, ocultamiento, tenencia, transporte, etc.). Ese catálogo fue ampliado, entre otras, por la Ley N.° 31740 (2023).\n- **Ley N.° 30424, art. 3.** La persona jurídica responde cuando el delito se comete en su nombre o por cuenta de ella y en su beneficio directo o indirecto, por sus socios, directores, administradores o representantes.\n- **Aplicación al caso.** Artidoro obtiene dinero ilícito mediante cohecho pasivo (art. 393 del Código Penal), al que se suma la posible participación de María. Lucrecia usa ese dinero para constituir \"Mivan S.A.\" y \"Rutas S.A.\", con sus hijos como socios. Eso puede configurar actos de conversión, transferencia u ocultamiento (arts. 1 y 2 del D. Leg. 1106). Si se acredita esa vinculación, las empresas pueden ser sancionadas conforme al **art. 5 de la Ley 30424** (multa, inhabilitación, cancelación de licencias, clausura, disolución).\n\n**Descarte de las demás alternativas:**\n\n- **A es falsa.** La propia Ley 30424 consagra la responsabilidad (administrativa) de las personas jurídicas. Además existen las consecuencias accesorias de los arts. 104 y 105 del Código Penal.\n- **B es falsa.** El lavado de activos está expresamente incluido en el art. 1 de la ley.\n- **C es falsa.** El art. 27 del Código Penal (\"actuar en nombre de otro\") regula la responsabilidad de la persona natural que actúa como órgano o representante. No excluye la responsabilidad autónoma de la persona jurídica prevista en la Ley 30424; ambas son compatibles.",
+ "usage": {
+  "input_tokens": 771,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1060,
+  "output_tokens_details": {
+   "thinking_tokens": 294
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 294,
+ "stop_reason": "end_turn"
+}

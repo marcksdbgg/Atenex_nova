@@ -1,0 +1,48 @@
+{
+ "case_id": "notarial-2024-10-13-Q59",
+ "text": "Respuesta: B\n\nLa alternativa B es la incorrecta. Verifiqué el texto de los artículos del D. Leg. 1049 (Ley del Notariado):\n\n- **A (correcta):** el art. 127 define el distrito notarial como \"la demarcación territorial de la República en la que ejerce competencia un colegio de notarios\".\n- **B (incorrecta):** el art. 129, en su texto modificado por el D. Leg. 1232, dice que los colegios de notarios son \"personas jurídicas de **derecho público**, cuyo funcionamiento se rige por Estatuto, que deberá ceñirse a la presente Ley y su Reglamento\". La alternativa los llama de \"derecho privado\", y ese es el error.\n- **C (correcta):** el art. 130, inciso f), atribuye a los colegios \"convocar a concurso público para la provisión de vacantes en el ámbito de su demarcación territorial y cuando así lo determine el Consejo del Notariado, conforme a lo previsto en la presente ley\".\n- **D (correcta):** el art. 128 dispone que \"los Distritos Notariales de la República son veintidós con la demarcación territorial establecida\".\n\nEl Análisis A tomó D como incorrecta porque recordaba 21 distritos. El texto del art. 128 dice veintidós, así que esa cifra era errónea.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "127"
+   },
+   "chars": 217
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "128"
+   },
+   "chars": 247
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "129"
+   },
+   "chars": 536
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "130"
+   },
+   "chars": 6063
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1036,
+  "cache_creation_input_tokens": 17908,
+  "cache_read_input_tokens": 14631
+ },
+ "usd": 0.029,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

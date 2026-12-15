@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv001-P3-Q21",
+ "text": "Respuesta: C\n\n- **Tipo penal vigente.** El artículo 232 del Código Penal, modificado por la Ley 31775 (publicada el 7/6/2023, por tanto vigente el 21/07/2024), solo sanciona a quien \"participa en acuerdo o práctica anticompetitiva sujeto a una prohibición absoluta\" del D. Leg. 1034. El delito ya no se configura por el mero abuso de posición de dominio que sostuvo el Ministerio Público.\n- **Abuso de dominio y prohibición relativa.** El artículo 10.4 del D. Leg. 1034 dice que el abuso de posición de dominio es una prohibición relativa, así que queda fuera del tipo penal. El artículo 7.2 agrega que la sola posición de dominio, aquí el 90% del mercado, no es ilícita.\n- **Prohibiciones absolutas.** Según el artículo 11.2, las prohibiciones absolutas son las prácticas colusorias horizontales entre competidores, como fijar precios o limitar ventas con cuotas. Todas exigen un acuerdo o práctica concertada.\n- **Aplicación al caso.** La Tamera no subió sus precios y los puntos de venta los subieron \"de manera espontánea\". No se acreditó ningún acuerdo con los supermercados, solo un paralelismo de precios. Falta entonces el elemento central del delito. Sancionar sin él vulneraría el principio de legalidad (art. II del Título Preliminar del Código Penal) y la prohibición de analogía.\n- **Descarte de las demás.** A y B afirman responsabilidad sin acuerdo alguno, lo que contradice el artículo 232. D llega al mismo resultado, pero por un fundamento equivocado: la ausencia de delito no se debe a la \"libre discrecionalidad empresarial\", sino a que no hay acuerdo sujeto a prohibición absoluta.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 232 Código Penal abuso del poder económico Ley 31775 prohibición absoluta acuerdo anticompetitivo"
+   },
+   "chars": 7474
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1034",
+    "numero": "7"
+   },
+   "chars": 1240
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1607,
+  "cache_creation_input_tokens": 25830,
+  "cache_read_input_tokens": 20863
+ },
+ "usd": 0.0424,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

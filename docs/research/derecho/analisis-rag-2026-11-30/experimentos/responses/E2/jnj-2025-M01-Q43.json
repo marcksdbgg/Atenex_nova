@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q43",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\nLa Corte IDH, en *Fornerón e hija vs. Argentina* (2012) y luego en *Ramírez Escobar y otros vs. Guatemala* (2018), estableció que toda medida que separe a un niño de su familia biológica, incluido el acogimiento familiar, debe cumplir estos requisitos:\n\n- estar prevista en la ley;\n- perseguir un fin legítimo, que es el interés superior del niño;\n- ser idónea (adecuada);\n- ser necesaria, es decir, excepcional y aplicable solo si no existe una alternativa menos lesiva que preserve el vínculo familiar;\n- ser proporcional en sentido estricto, además de temporal y revisable.\n\nEstos parámetros se aplican en el Perú por las siguientes normas:\n\n- **Constitución**: el art. 4 protege al niño y a la familia. El art. 55 incorpora los tratados al derecho nacional. La Cuarta Disposición Final y Transitoria ordena interpretar los derechos conforme a los tratados de derechos humanos.\n- **Nuevo Código Procesal Constitucional (Ley 31307)**: el art. VIII del Título Preliminar exige interpretar los derechos conforme a las decisiones de los tribunales internacionales de derechos humanos, incluida la Corte IDH.\n- **Convención Americana sobre Derechos Humanos**: el art. 11.2 prohíbe las injerencias arbitrarias en la familia, el art. 17 protege a la familia y el art. 19 reconoce los derechos del niño.\n- **Convención sobre los Derechos del Niño**: el art. 3 consagra el interés superior del niño, el art. 9 regula la separación excepcional de los padres y el art. 20 trata de los niños privados de su medio familiar.\n- **Decreto Legislativo 1297** y su reglamento: regulan el acogimiento familiar como medida de protección. Según recuerdo, recogen los principios de necesidad, idoneidad, excepcionalidad y temporalidad, aunque conviene verificar el artículo exacto en el texto vigente.\n- **Ley 30466** y art. IX del Título Preliminar del Código de los Niños y Adolescentes: consagran el interés superior del niño.\n\n**Por qué se descartan las demás**\n\n- **A)** Los criterios del Código Penal sobre sustracción de menores sirven para la responsabilidad penal, no para evaluar medidas de protección.\n- **B)** La Corte de La Haya (CIJ) no forma parte del sistema interamericano.\n- **C)** El \"abandono tácito\" no es un parámetro interamericano. Además, la Corte IDH rechaza que la pobreza o una desprotección presunta justifiquen la separación familiar.",
+ "usage": {
+  "input_tokens": 324,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1464,
+  "output_tokens_details": {
+   "thinking_tokens": 510
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 510,
+ "stop_reason": "end_turn"
+}

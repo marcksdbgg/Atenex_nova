@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q36",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: A**\n\n**Fundamento:**\n- **Ley N.º 25129, art. 1:** los trabajadores de la actividad privada cuyas remuneraciones no se regulan por negociación colectiva perciben, por asignación familiar, el equivalente al 10 % de la remuneración mínima vital (antes \"ingreso mínimo legal\"). El beneficio corresponde a quienes tienen a su cargo uno o más hijos menores de 18 años.\n- **Ley N.º 25129, art. 2:** si el hijo, al cumplir la mayoría de edad, sigue estudios superiores o universitarios, el beneficio se extiende hasta que termine dichos estudios, con un máximo de seis años posteriores a los 18. Ese límite equivale a los 24 años que menciona la alternativa.\n- **Reglamento (D.S. N.º 035-90-TR):** el monto es único para cada trabajador, sin importar cuántos hijos tenga.\n\n**Por qué se descartan las otras alternativas:**\n- **B** es incorrecta porque el porcentaje se calcula sobre la RMV, no sobre la remuneración mensual del trabajador.\n- **C** es incorrecta porque el beneficio no se paga por cada hijo.\n- **D** es incorrecta porque la ley no exige que los estudios superiores se cursen en entidades privadas. Además, omite a los hijos menores de 18 años.",
+ "usage": {
+  "input_tokens": 415,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1179,
+  "output_tokens_details": {
+   "thinking_tokens": 694
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 694,
+ "stop_reason": "end_turn"
+}

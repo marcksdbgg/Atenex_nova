@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q30",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl enunciado A es incorrecto porque altera el texto del **artículo 139, inciso 1, de la Constitución Política del Perú de 1993**. Ese inciso dice que no existe ni puede establecerse jurisdicción alguna independiente, \"con excepción de la **militar y la arbitral**\", no de la electoral. La jurisdicción electoral no es una excepción a la unidad jurisdiccional.\n\nLos demás enunciados se ajustan a la Constitución:\n- **B:** reproduce el artículo 139, inciso 3 (debido proceso y tutela jurisdiccional; jurisdicción predeterminada, y prohibición de órganos de excepción y comisiones especiales).\n- **C:** la pluralidad de la instancia está en el artículo 139, inciso 6.\n- **D:** el principio de no ser penado sin proceso judicial está en el artículo 139, inciso 10.",
+ "usage": {
+  "input_tokens": 431,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 653,
+  "output_tokens_details": {
+   "thinking_tokens": 339
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 339,
+ "stop_reason": "end_turn"
+}

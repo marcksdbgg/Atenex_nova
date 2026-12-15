@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q38",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 690-D del TUO del CPC dispone que la contradicción solo puede fundarse \"según la naturaleza del título\" en tres causales: inexigibilidad o iliquidez, nulidad formal o falsedad del título, y extinción de la obligación [a1].\n\nCuando el mandato se sustenta en un título de ejecución de naturaleza judicial, la contradicción solo puede alegar el cumplimiento de lo ordenado o la extinción de la obligación, acreditados con prueba instrumental. Cualquier otra causal se rechaza liminarmente [a1]. Por tanto, la nulidad formal solo puede invocarse frente a títulos de naturaleza extrajudicial, es decir, los que tienen mérito ejecutivo. Esto coincide con el fragmento que distingue entre el título de ejecución, con menos causales, y el título con mérito ejecutivo, donde la contradicción admite más causales y medios probatorios [p4].\n\nLas demás alternativas corresponden a otras causales o no son nulidad formal:\n- **B:** el pago o cancelación es extinción de la obligación (inciso 3) [a1][p6].\n- **D:** el plazo o la condición pendiente configura inexigibilidad de la obligación (inciso 1) [a1][p19].\n- **C:** que el demandado no sea el señalado en el título no es un defecto de forma del documento. La nulidad formal se da cuando el título carece de los requisitos formales que exige la ley para su validez [p8].",
+ "usage": {
+  "input_tokens": 13504,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 779,
+  "output_tokens_details": {
+   "thinking_tokens": 261
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 261,
+ "stop_reason": "end_turn"
+}

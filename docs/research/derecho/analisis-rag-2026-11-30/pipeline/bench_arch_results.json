@@ -1,0 +1,255 @@
+{
+ "bm25_python_index_build_s": 6.07,
+ "bm25_numpy_index_build_s": 3.17,
+ "bm25_postings": 9096492,
+ "A_first_stage": {
+  "harness bm25(question)": {
+   "n": 20,
+   "p50": 435.534,
+   "p95": 511.483,
+   "min": 296.292,
+   "max": 517.32,
+   "unit": "ms"
+  },
+  "harness dense(question) f64 matmul+tolist": {
+   "n": 20,
+   "p50": 19.891,
+   "p95": 22.128,
+   "min": 18.154,
+   "max": 23.384,
+   "unit": "ms"
+  },
+  "harness bm25(rewrite)": {
+   "n": 20,
+   "p50": 265.78,
+   "p95": 363.278,
+   "min": 161.171,
+   "max": 379.715,
+   "unit": "ms"
+  },
+  "harness dense(rewrite) f64 matmul+tolist": {
+   "n": 20,
+   "p50": 20.151,
+   "p95": 21.862,
+   "min": 17.534,
+   "max": 25.873,
+   "unit": "ms"
+  },
+  "harness rank_order x4 (python sort)": {
+   "n": 20,
+   "p50": 215.236,
+   "p95": 235.251,
+   "min": 199.226,
+   "max": 246.371,
+   "unit": "ms"
+  },
+  "harness rrf (python)": {
+   "n": 20,
+   "p50": 94.809,
+   "p95": 120.031,
+   "min": 89.494,
+   "max": 124.019,
+   "unit": "ms"
+  },
+  "harness first stage total (excl. rewrite API, query embedding)": {
+   "n": 20,
+   "p50": 1047.607,
+   "p95": 1166.881,
+   "min": 852.945,
+   "max": 1185.432,
+   "unit": "ms"
+  },
+  "numpy bm25(question)": {
+   "n": 20,
+   "p50": 8.527,
+   "p95": 9.814,
+   "min": 5.838,
+   "max": 9.906,
+   "unit": "ms"
+  },
+  "numpy bm25(rewrite)": {
+   "n": 20,
+   "p50": 4.321,
+   "p95": 6.279,
+   "min": 2.42,
+   "max": 6.359,
+   "unit": "ms"
+  },
+  "numpy dense x2 f64 (no tolist)": {
+   "n": 20,
+   "p50": 32.689,
+   "p95": 35.234,
+   "min": 31.564,
+   "max": 35.976,
+   "unit": "ms"
+  },
+  "numpy dense x2 f32": {
+   "n": 20,
+   "p50": 16.716,
+   "p95": 18.5,
+   "min": 15.678,
+   "max": 22.761,
+   "unit": "ms"
+  },
+  "numpy rrf full argsort x4": {
+   "n": 20,
+   "p50": 40.411,
+   "p95": 50.729,
+   "min": 39.573,
+   "max": 73.211,
+   "unit": "ms"
+  },
+  "numpy first stage total (bm25 x2 + dense f64 x2 + rrf)": {
+   "n": 20,
+   "p50": 86.174,
+   "p95": 98.881,
+   "min": 82.457,
+   "max": 120.65,
+   "unit": "ms"
+  },
+  "numpy truncated rrf (top 2000 per list)": {
+   "n": 20,
+   "p50": 6.456,
+   "p95": 7.308,
+   "min": 5.12,
+   "max": 13.14,
+   "unit": "ms"
+  },
+  "harness_pool_equals_recorded": "20/20",
+  "numpy_bm25_bit_identical_both": "20/20",
+  "numpy_pool_identical_in_order": "20/20",
+  "truncated_pool_identical_in_order": "0/20",
+  "truncated_certificate_holds": "20/20",
+  "f32_dense_pool_identical_in_order": "20/20",
+  "f32_dense_pool_same_set": "20/20",
+  "pool_overlap_768_vs_384d_dense_mean": 0.85
+ },
+ "A_product_local_bm25_fallback_whole_corpus": {
+  "n": 3,
+  "p50": 10.581,
+  "p95": 11.347,
+  "min": 10.561,
+  "max": 11.432,
+  "unit": "s"
+ },
+ "A_product_lexical_hash_query_encoding": {
+  "n": 20,
+  "p50": 0.169,
+  "p95": 0.305,
+  "min": 0.076,
+  "max": 0.388,
+  "unit": "ms"
+ },
+ "A2_h0_vs_q5_pool": {
+  "items": 424,
+  "overlap_mean": 0.615,
+  "overlap_p50": 0.61,
+  "overlap_p10": 0.47,
+  "new_candidates_after_rewrite_p50": 39.0,
+  "new_candidates_after_rewrite_p90": 53.0,
+  "q5_pool_equals_recorded": 424
+ },
+ "B_post_process": {
+  "n": 20,
+  "p50": 58.969,
+  "p95": 60.899,
+  "min": 56.77,
+  "max": 2,
+  "unit": "ms",
+  "near_duplicates_removed_p50": 0.0,
+  "ordered_equals_job_ordered_top100": "20/20"
+ },
+ "C_tokenizer_load_s": 0.75,
+ "C_packing": {
+  "harness pack + build_prompt (= latency pack_s)": {
+   "n": 20,
+   "p50": 2430.275,
+   "p95": 2549.123,
+   "min": 2068.92,
+   "max": 2559.313,
+   "unit": "ms"
+  },
+  "  of which tokenizer.encode": {
+   "n": 20,
+   "p50": 2118.371,
+   "p95": 2241.514,
+   "min": 1762.25,
+   "max": 2243.631,
+   "unit": "ms"
+  },
+  "  of which sentence_spans (re-split on every render)": {
+   "n": 20,
+   "p50": 283.863,
+   "p95": 292.538,
+   "min": 266.444,
+   "max": 292.597,
+   "unit": "ms"
+  },
+  "  of which rest (render strings, dataclasses)": {
+   "n": 20,
+   "p50": 18.181,
+   "p95": 19.395,
+   "min": 16.582,
+   "max": 19.579,
+   "unit": "ms"
+  },
+  "ALT incremental exact packer (spans once + one encode per block)": {
+   "n": 20,
+   "p50": 57.818,
+   "p95": 59.451,
+   "min": 51.233,
+   "max": 59.499,
+   "unit": "ms"
+  },
+  "  ALT of which sentence_spans once": {
+   "n": 20,
+   "p50": 7.999,
+   "p95": 8.258,
+   "min": 7.622,
+   "max": 8.269,
+   "unit": "ms"
+  },
+  "ALT final build_prompt only (counts precomputed)": {
+   "n": 20,
+   "p50": 3.89,
+   "p95": 4.031,
+   "min": 3.674,
+   "max": 4.077,
+   "unit": "ms"
+  },
+  "product counter chars3, same O(n^2) packer, cap 24k": {
+   "n": 20,
+   "p50": 284.875,
+   "p95": 297.7,
+   "min": 271.532,
+   "max": 300.194,
+   "unit": "ms"
+  },
+  "harness_pack_equals_job_packed_ids": "20/20",
+  "prompt_sha_equals_job": "20/20",
+  "incremental_same_selection": "20/20",
+  "incremental_running_count_equals_full_render_count": "4/20",
+  "count_calls_per_question_p50": 102.0,
+  "tokens_tokenized_per_question_p50": 1833498.0,
+  "sentence_spans_calls_per_question_p50": 4074.0,
+  "chars3_packed_passages_p50": 53.0,
+  "packed_passages_p50": 52.0,
+  "header_line_tokens_p50": 3742.5,
+  "prompt_tokens_qwen_p50": 24428.5,
+  "header_share_of_prompt_p50": 0.1527
+ },
+ "E_generation": {
+  "n": 20,
+  "intercept_s": 1.259,
+  "seconds_per_output_token": 0.00553,
+  "output_tokens_per_second_marginal": 180.8,
+  "pearson_r": 0.971,
+  "output_tokens_p50": 767.0,
+  "input_tokens_p50": 32959.0,
+  "mean_s_per_output_token_overall": 0.00724
+ },
+ "E_rewrite": {
+  "rewrite_api_s_p50": 2.371,
+  "rewrite_api_s_p95": 2.794
+ }
+}

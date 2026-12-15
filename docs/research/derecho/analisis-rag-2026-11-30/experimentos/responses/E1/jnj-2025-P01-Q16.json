@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q16",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El juez no se queda en el texto de la norma (literal), no construye su decisión con categorías doctrinales (dogmático) ni se limita a indagar la finalidad de la norma (teleológico). Reconoce que aplicar la misma regla a grupos en situaciones estructuralmente distintas produciría una injusticia en el caso concreto, y por eso corrige esa rigidez con un trato diferenciado a favor del grupo históricamente excluido. Eso es razonamiento por equidad: justicia material frente a una igualdad solo formal, o \"tratar desigual a los desiguales\".\n\n**Sustento normativo:**\n- **Constitución Política del Perú, art. 2 inc. 2:** reconoce la igualdad ante la ley y prohíbe la discriminación. El Tribunal Constitucional ha entendido que este artículo permite diferenciaciones razonables y proporcionales, como las acciones afirmativas, para lograr la igualdad material.\n- **Constitución, art. 103:** permite leyes especiales \"porque así lo exige la naturaleza de las cosas\", no por la diferencia de las personas. Esto legitima el trato distinto cuando existe una diferencia objetiva y relevante.\n- **Constitución, art. 139 incs. 8 y 9:** el juez debe resolver aun con vacío o deficiencia de la ley, acudiendo a los principios generales del derecho. La equidad cumple esa función de integración y corrección.\n\nLa alternativa D (teleológico) es la más cercana, pero el rasgo central del supuesto es la corrección del resultado injusto en el caso concreto, no la interpretación según el fin de la norma.",
+ "usage": {
+  "input_tokens": 294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1140,
+  "output_tokens_details": {
+   "thinking_tokens": 565
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 565,
+ "stop_reason": "end_turn"
+}

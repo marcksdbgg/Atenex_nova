@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q47",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Relación contractual.** El cliente contrató los servicios del abogado, que asumió una obligación de medios: patrocinar diligentemente el caso. Los practicantes no tienen vínculo contractual con el cliente. Actúan como auxiliares del abogado en la ejecución de esa prestación, con conocimiento y aceptación del cliente.\n\n- **Norma aplicable.** El artículo 1325 del Código Civil dispone que quien, para cumplir la obligación, se vale de terceros responde de los hechos dolosos o culposos de estos, salvo pacto distinto. Por tanto, el olvido del practicante en presentar la apelación se imputa al abogado como inejecución de su obligación, o como cumplimiento parcial, tardío o defectuoso. Esto se rige por los artículos 1321 y siguientes sobre responsabilidad contractual. El artículo 1321 establece que queda sujeto a indemnización de daños y perjuicios quien no ejecuta sus obligaciones por dolo, culpa inexcusable o culpa leve.\n\n- **Por qué no las otras alternativas:**\n  - A) Los artículos 1183 y 1182 del Código Civil exigen pacto expreso o ley para que la solidaridad o la mancomunidad opere de ese modo. El practicante no es deudor frente al cliente.\n  - B) La responsabilidad vicaria no es una categoría que defina bien la situación. Ambos no responden de ese modo frente al cliente, porque quien responde es el abogado, deudor de la prestación.\n  - C) La responsabilidad extracontractual (artículo 1969 y siguientes, y artículo 1981 sobre responsabilidad del principal por el dependiente) no es la aplicable, porque existe un contrato previo entre abogado y cliente. El daño proviene del incumplimiento de ese contrato.\n\n- **Complemento deontológico.** El Código de Ética del Abogado exige diligencia en el patrocinio y responsabilidad por la supervisión de quienes colaboran con él.",
+ "usage": {
+  "input_tokens": 374,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 710,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

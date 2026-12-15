@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q15",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 85, inciso 2, del Código Procesal Civil peruano regula los requisitos de la acumulación objetiva de pretensiones. Exige que las pretensiones \"no sean contrarias entre sí, salvo que sean propuestas en forma subordinada o alternativa\". Esa es la excepción que permite acumular pretensiones incompatibles.\n\nEsta regla se complementa con el artículo 87 del mismo Código, que regula las pretensiones subordinadas, alternativas y accesorias. En la subordinada, la pretensión principal se plantea con otra que solo se examina si la primera es desestimada. En la alternativa, el juez puede amparar cualquiera de las pretensiones planteadas.\n\nLas demás opciones no son excepciones previstas por la norma. Plantear pretensiones contrarias de forma simultánea (A) o en días distintos (B) no las vuelve compatibles. Tampoco lo hace la renuncia a una de ellas (D).",
+ "usage": {
+  "input_tokens": 305,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1065,
+  "output_tokens_details": {
+   "thinking_tokens": 720
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 720,
+ "stop_reason": "end_turn"
+}

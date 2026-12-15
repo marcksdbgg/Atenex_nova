@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q20",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa alternativa A reproduce casi literalmente el artículo 44 de la Convención Americana sobre Derechos Humanos. Este artículo permite que cualquier persona, grupo de personas o entidad no gubernamental legalmente reconocida en uno o más Estados miembros de la OEA presente a la Comisión peticiones con denuncias o quejas de violación de la Convención por un Estado parte [p18]. El artículo 23 del Reglamento de la CIDH recoge la misma legitimación para presentar peticiones [p3].\n\nLas demás alternativas son incorrectas:\n- B es falsa. Lo que se exige es agotar los recursos de la jurisdicción interna, no la jurisdicción de la Corte IDH (art. 46 CADH; art. 31 del Reglamento de la CIDH) [p12]. Además, el acceso a la Corte pasa por la Comisión, no al revés [conocimiento propio].\n- C es falsa. La Comisión promueve la observancia y defensa de los derechos humanos, tramita peticiones y presenta casos ante la Corte. La Corte ejerce funciones contenciosas, consultivas y de medidas provisionales. Las particulares no pueden acudir directamente a la Corte [p13][p19].\n- D es falsa. Están vinculadas: la Comisión comparece ante la Corte, presenta casos, solicita medidas provisionales y opiniones consultivas (arts. 19, 61 y 63.2 CADH; art. 19 del Estatuto) [p19][p20].",
+ "usage": {
+  "input_tokens": 12222,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 530,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,44 @@
+{
+ "case_id": "notarial-2024-08-25-Q38",
+ "text": "Respuesta: C\n\n**Norma decisiva.** El art. 118, inc. 7 de la Constitución obliga al Presidente a dirigir mensajes al Congreso \"obligatoriamente, en forma personal y por escrito, al instalarse la primera legislatura ordinaria anual\". Ese mismo inciso dispone que \"los mensajes del Presidente de la República, salvo el primero de ellos, son aprobados por el Consejo de Ministros\". Según el art. 120, los actos presidenciales sin refrendación ministerial son nulos. Las búsquedas no trajeron jurisprudencia ni doctrina que aclarara el punto, así que la respuesta se apoya solo en el texto constitucional.\n\n**Por qué C.** La aprobación y refrendación del Consejo de Ministros es un requisito de validez del acto. Por eso debe existir antes de la exposición y no puede subsanarse después, lo que descarta A. La pregunta describe un mensaje ordinario del 28 de julio, así que el defecto se corrige pidiendo al Consejo que firme antes de que el Presidente exponga.\n\n**Por qué no las demás.**\n- **B:** la Constitución no exonera de forma general la lectura del 28 de julio. La excepción alcanza solo al primer mensaje.\n- **D:** es cierto que la lectura es un deber constitucional, pero esa alternativa no resuelve el vicio formal que la Mesa Directiva debe decidir.\n\n**Reserva.** La clave de esta respuesta depende de cómo se entienda \"el primero de ellos\". Boluarte asumió en diciembre de 2022, de modo que el mensaje del 28 de julio de 2023 pudo ser su primero. En ese caso quedaría exento de aprobación y sería defendible B, o incluso D. Elijo C porque el enunciado habla de \"el Presidente de la República\" en abstracto y presenta la falta de firma como un defecto, lo que apunta a un mensaje que sí requiere aprobación. Es un juicio sobre la intención del examinador, no una conclusión que las fuentes confirmen.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "mensaje del Presidente de la República 28 de julio aprobado por el Consejo de Ministros salvo el primero refrendación"
+   },
+   "chars": 4292
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "refrendación ministerial actos del Presidente exentos mensaje al Congreso nulidad artículo 120 Constitución"
+   },
+   "chars": 7766
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "mensaje presidencial ante el Congreso 28 de julio \"salvo el primero\" aprobación Consejo de Ministros comentario doctrina"
+   },
+   "chars": 5568
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento del Congreso mensaje presidencial instalación primera legislatura ordinaria anual Presidente de la República lectura del mensaje"
+   },
+   "chars": 6183
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 9240,
+  "cache_creation_input_tokens": 36100,
+  "cache_read_input_tokens": 42706
+ },
+ "usd": 0.0956,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

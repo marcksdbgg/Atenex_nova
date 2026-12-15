@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q20",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación (breve):** Elijo B por descarte, porque ninguna alternativa se ajusta del todo al texto del Código Tributario y no pude verificar la redacción exacta del artículo 70.\n\n- **Causal y presunción son distintas.** El artículo 64, numeral 3, del Código Tributario solo habilita a SUNAT a determinar sobre base presunta. Para sostener el reparo, la presunción concreta aplicada (artículos 65 y 70) debe cumplir sus propios presupuestos legales. Por eso el Tribunal Fiscal pudo confirmar la causal y, aun así, levantar el reparo, lo que descarta C y D. D es falsa porque la revocación también procede cuando la presunción se aplicó mal, no solo cuando falta la causal.\n- **La presunción exige un hecho base probado.** Las presunciones del Código Tributario operan a partir de un hecho cierto que SUNAT debe acreditar. En la presunción por patrimonio no declarado, ese hecho es la existencia y titularidad o disponibilidad del bien, o del monto, en el patrimonio del contribuyente. Sin esa prueba el reparo carece de sustento, y esto fundamenta B.\n- **Revocar y no declarar la nulidad.** Cuando la presunción no se ajusta a la norma, el defecto es de fondo y no un vicio formal subsanable (artículo 109). Por eso el Tribunal Fiscal puede revocar el reparo conforme al artículo 129. Declarar la nulidad solo permitiría a SUNAT completar su prueba o rehacer el cálculo, y eso no corresponde a una presunción mal aplicada.\n- **A es incorrecta.** El Tribunal Fiscal no recorta las facultades de SUNAT al revocar el reparo.",
+ "usage": {
+  "input_tokens": 1130,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1775,
+  "output_tokens_details": {
+   "thinking_tokens": 1146
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1146,
+ "stop_reason": "end_turn"
+}

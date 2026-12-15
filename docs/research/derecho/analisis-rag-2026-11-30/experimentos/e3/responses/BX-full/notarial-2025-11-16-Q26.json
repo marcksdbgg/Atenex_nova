@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q26",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 608 del TUO del Código Procesal Civil, modificado por la Ley 29803, dispone que el juez competente para dictar medidas cautelares es el que está habilitado para conocer las pretensiones de la demanda. Añade que puede dictarlas antes de iniciado el proceso. Por eso, en una medida cautelar fuera de proceso, el juez legitimado es el que conocerá la demanda de fondo [a1].\n\nEl mismo artículo exige que todas las medidas cautelares fuera de proceso destinadas a asegurar una misma pretensión se soliciten ante el mismo juez, bajo sanción de nulidad. También obliga al solicitante a expresar con claridad la pretensión que demandará [a1]. Esto confirma que no basta un juez cualquiera del mismo rango, como plantea la alternativa B.\n\nEl artículo 33 del Código habla del juez competente por razón de grado para conocer la demanda próxima a interponerse [p4]. Esa regla se integra con el artículo 608 y no permite acudir a cualquier juez del mismo grado, de modo que la B no es la respuesta [a1].\n\nLas demás alternativas no tienen sustento. No existe un \"juez especializado en lo cautelar\" con competencia por el domicilio del demandado (C). La cuantía (D) sirve para determinar quién conoce la demanda, pero no crea una regla propia para la medida cautelar [a1].",
+ "usage": {
+  "input_tokens": 13282,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1236,
+  "output_tokens_details": {
+   "thinking_tokens": 743
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 743,
+ "stop_reason": "end_turn"
+}

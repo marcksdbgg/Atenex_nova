@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q31",
+ "text": "Respuesta: A\n\n**Punto decisivo.** Los criterios ordinarios del artículo 481 del Código Civil son la necesidad del alimentista y la posibilidad del obligado. Se corresponden con las alternativas B y C, que son los dos términos de una misma proporción. Por eso ninguna de las dos puede ser la respuesta única. Lo que distingue a las alternativas es el artículo 485, que restringe los alimentos según la conducta del alimentista.\n\n**Norma que lo sustenta.**\n- El artículo 474, inc. 2, establece que ascendientes y descendientes se deben alimentos recíprocamente. Rosendo puede demandar a su hija.\n- El artículo 485 dispone que el alimentista que sea indigno de suceder o que pueda ser desheredado por el deudor «no puede exigir sino lo estrictamente necesario para subsistir».\n- El artículo 667, inc. 7, hace indigno al progenitor que no prestó alimentos y asistencia al hijo conforme a sus posibilidades. Rosendo dejó de pasar la pensión y dejó a Nancy en un hogar de acogimiento.\n- Los artículos 462 y 463 confirman la gravedad del abandono, el maltrato y la negativa a dar alimentos. Pueden llevar a perder la patria potestad.\n- Según mi recuerdo, el artículo 745 del Código Civil permite desheredar al ascendiente que negó alimentos al hijo o fue privado de la patria potestad. No lo verifiqué con las herramientas.\n\nEl juez debe entonces valorar el comportamiento de Rosendo con Nancy en su infancia. Esa conducta puede reducir la pensión a lo estrictamente necesario para subsistir.\n\n**Por qué no el artículo 473.** Su último párrafo solo dice que la limitación por «propia inmoralidad» no rige cuando el alimentista es ascendiente. Esa regla se refiere al mayor de edad cuya incapacidad proviene de su inmoralidad. No excluye el artículo 485.\n\n**Descarte de las demás.** B y C son criterios ordinarios del artículo 481 y no distinguen. D, la edad, no es un criterio legal. Solo sirve como indicio de la necesidad.\n\nFuentes: Código Civil, arts. 474, 481, 485, 667 inc. 7, 462 y 463, obtenidos con las herramientas. El art. 745 es solo recuerdo.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "485"
+   },
+   "chars": 260
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "483"
+   },
+   "chars": 830
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "alimentos de padre a hijo ascendiente abandono indigno de suceder solo lo estrictamente necesario para subsistir"
+   },
+   "chars": 7593
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2097,
+  "cache_creation_input_tokens": 22307,
+  "cache_read_input_tokens": 17711
+ },
+ "usd": 0.0401,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

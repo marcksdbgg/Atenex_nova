@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q24",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La Ley del Notariado (Decreto Legislativo 1049), en su artículo 54, regula el contenido de la introducción de la escritura pública. La cito de memoria y no pude verificar el texto literal, en especial si el nombre del notario figura en la lista. Según ese artículo, la introducción debe consignar, entre otros datos:\n\n- los datos de los otorgantes: nombre, nacionalidad, estado civil, domicilio y profesión u ocupación (alternativa D);\n- la intervención de una persona en representación de otra, con indicación del documento que la autoriza (alternativa B);\n- la intervención de otra persona cuando el otorgante es analfabeto o no sabe o no puede firmar, sin perjuicio de que imprima su huella digital (alternativa A);\n- la intervención de un intérprete cuando algún otorgante ignora el idioma en que se redacta el instrumento.\n\nSobre la alternativa C, la norma exige indicar que intervino un intérprete. No exige que sea un \"intérprete oficial\", y esa exigencia es lo que la hace incorrecta. El intérprete es designado por el otorgante y firma el instrumento junto con los demás intervinientes. Por eso C es la opción incorrecta.",
+ "usage": {
+  "input_tokens": 412,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1465,
+  "output_tokens_details": {
+   "thinking_tokens": 1032
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1032,
+ "stop_reason": "end_turn"
+}

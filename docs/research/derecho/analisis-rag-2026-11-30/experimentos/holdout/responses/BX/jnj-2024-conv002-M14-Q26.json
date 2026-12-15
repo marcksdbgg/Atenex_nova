@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q26",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl caso se ubica en la regla de exclusión de la prueba ilícita. El juez no puede utilizar, directa o indirectamente, fuentes o medios de prueba obtenidos con vulneración del contenido esencial de los derechos fundamentales (art. 159 CPP) [a1]. El art. VIII del Título Preliminar del CPP dice lo mismo. Solo se valora el medio de prueba obtenido e incorporado por un procedimiento constitucionalmente legítimo, y carecen de efecto legal las pruebas obtenidas con violación del contenido esencial de los derechos fundamentales [p9][p16]. El Acuerdo Plenario 03-2023/CIJ-112 incluye entre las pruebas ilícitas las obtenidas al margen de un procedimiento constitucionalmente legítimo [p6].\n\nLos libros contables y la información privada de la empresa llegaron por un robo. Esa sustracción afecta derechos como la intimidad, el secreto de los documentos privados y la propiedad. En el CPP, los documentos privados solo se incorporan por incautación o aseguramiento con orden judicial (arts. 232-234) [p10]. Por eso la fuente es ilícita y no puede usarse, ni directa ni indirectamente, lo que alcanza también a los testimonios derivados de ella. Aquí asumo la tesis de que la regla opera aun cuando la sustracción la haya hecho un particular, que es la que busca la pregunta, aunque la doctrina discute ese punto [conocimiento propio].\n\nLas demás alternativas no se sostienen:\n- **A:** el enunciado no dice que los documentos fueran de conocimiento público, y la difusión en redes no purga la ilicitud de su origen [conocimiento propio].\n- **B:** los documentos no se obtuvieron por una búsqueda abierta, sino por un robo, y el Ministerio Público no los consiguió por un procedimiento legítimo [conocimiento propio].\n- **D:** el CPP no exige certificación notarial para usar documentos como prueba. Lo que se exige es la legitimidad de su obtención e incorporación (arts. 184-186) [p8].",
+ "usage": {
+  "input_tokens": 12677,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1076,
+  "output_tokens_details": {
+   "thinking_tokens": 327
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 327,
+ "stop_reason": "end_turn"
+}

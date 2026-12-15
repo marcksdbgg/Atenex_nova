@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q54",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Mariana sostiene que el documento es falso y que ella no lo firmó. En el Código Procesal Civil peruano, ese cuestionamiento se hace mediante tacha, no mediante oposición.\n\n- **Art. 242 CPC:** pueden ser objeto de tacha los testigos, los documentos, la declaración de parte y los medios probatorios atípicos. La fotocopia presentada con la demanda es un documento y, por tanto, puede ser tachada.\n- **Art. 243 CPC:** la tacha contra un documento procede por falsedad o por nulidad formal. La alegación de Mariana, que niega haber firmado, es de falsedad y encaja en este supuesto.\n- **Art. 247 CPC:** la oposición se reserva para la declaración de parte, la exhibición de documentos, la pericia y la inspección judicial. No procede contra un documento ya presentado, lo que descarta la alternativa C.\n\nLas otras alternativas tampoco son correctas:\n\n- **B:** la legalización notarial de una copia no convierte el documento en público. El art. 235 CPC define el documento público como el otorgado por funcionario público o el escrito autorizado por notario.\n- **A:** la copia legalizada de un documento privado sigue siendo, en esencia, un documento privado, por lo que la afirmación de que no puede considerarse tal es incorrecta.",
+ "usage": {
+  "input_tokens": 535,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 875,
+  "output_tokens_details": {
+   "thinking_tokens": 397
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 397,
+ "stop_reason": "end_turn"
+}

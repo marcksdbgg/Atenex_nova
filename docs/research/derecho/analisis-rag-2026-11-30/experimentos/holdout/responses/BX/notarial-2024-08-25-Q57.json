@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q57",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **A es falsa.** El art. 165 del TUO de la LGM dice que el contrato de opción minera se celebra «por un plazo no mayor de cinco años». El art. 133 del Reglamento (DS 03-94-EM) fija además 5 años si no se pactó plazo [p5][p2].\n- **B es falsa.** El contrato de opción debe contener «todos los elementos y condiciones del contrato definitivo», no solo algunos (art. 165 TUO LGM y art. 1422 CC) [p5][a2].\n- **C es correcta.** El titular de la concesión se obliga de manera incondicional e irrevocable a celebrar el contrato definitivo, siempre que el opcionista ejerza su derecho dentro del plazo (art. 165 TUO LGM) [p1]. El optante tiene el derecho exclusivo de celebrar o no el contrato definitivo (art. 1419 CC) [a1]. El Noveno Pleno Casatorio lo describe como un derecho potestativo frente a un estado de sujeción [p3].\n- **D es falsa**, porque C es correcta.",
+ "usage": {
+  "input_tokens": 13475,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 589,
+  "output_tokens_details": {
+   "thinking_tokens": 204
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 204,
+ "stop_reason": "end_turn"
+}

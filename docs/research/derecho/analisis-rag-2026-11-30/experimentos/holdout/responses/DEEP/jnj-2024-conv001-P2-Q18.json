@@ -1,0 +1,54 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q18",
+ "text": "Respuesta: A\n\n**Punto decisivo.** Sofía es hija de Erick y, por tanto, heredera forzosa (CC arts. 724 y 816). Erick la desheredó sin expresar causa. El art. 743 CC dice que «la desheredación dispuesta sin expresión de causa [...] no es válida». Solo la desheredación fundada en causa falsa es «anulable». Por eso la cláusula no priva a Sofía de su legítima, y el art. 815.1 CC confirma que, si se declara inválida la desheredación, la herencia corresponde a los herederos legales.\n\n**Por qué A.**\n- Sofía no posee bienes de la herencia y quien los posee a título sucesorio es Juana, instituida heredera única.\n- El art. 664 CC da la petición de herencia al heredero que no posee los bienes, contra quien los posee a título sucesorio, «para excluirlo o para concurrir con él».\n- Es la acción que permite a Sofía concurrir con Juana y recibir su parte.\n- Antes o a la vez, puede contradecir la desheredación (art. 750 CC), derecho que caduca a los dos años de la muerte del testador o de conocer el testamento.\n\n**Por qué no las otras.**\n- **B:** la reivindicatoria (art. 923 CC) es del propietario que reclama un bien determinado. Sofía reclama su calidad de heredera y su cuota, no un bien concreto como propietaria.\n- **C:** el testamento cumple la forma ológrafa del art. 707 CC (totalmente escrito, fechado y firmado por el testador). Las causales de nulidad de los arts. 808 a 813 no concurren. Lo inválido es solo la cláusula de desheredación, no todo el testamento. Es la objeción más seria a esta respuesta: el examinador podría haber querido «nulidad» por el «no es válida» del art. 743.\n- **D:** la anulabilidad del art. 743 exige causa falsa, y aquí no se expresó ninguna causa. Tampoco hay incapacidad relativa ni vicio de la voluntad (art. 808 CC).",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "743"
+   },
+   "chars": 334
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "806"
+   },
+   "chars": 423
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "desheredación sin expresión de causa no es válida heredero forzoso petición de herencia nulidad de testamento"
+   },
+   "chars": 7447
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "casación desheredación inválida sin expresar causa heredero forzoso demanda nulidad de desheredación y petición de herencia"
+   },
+   "chars": 7689
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "808"
+   },
+   "chars": 378
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 4031,
+  "cache_creation_input_tokens": 26827,
+  "cache_read_input_tokens": 38504
+ },
+ "usd": 0.0575,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

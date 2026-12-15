@@ -1,0 +1,56 @@
+{
+ "case_id": "notarial-2024-04-14-Q35",
+ "text": "Respuesta: A\n\nLas alternativas A y C contradicen ambas el texto vigente del TUO del Código Procesal Civil. Elijo A por su contradicción con el art. 821, pero la clave de la prueba no queda del todo cerrada.\n\n- **A (incorrecta):** el art. 821 limita los medios de prueba en este proceso con fórmulas restrictivas (\"sólo se admite\", \"solamente\", \"sólo son admisibles\").\n  - En el testamento cerrado se admite el acta notarial de otorgamiento. A falta de ella o con el sobre deteriorado, solo se admiten la copia certificada del acta, la declaración de los testigos y el cotejo de firma y letra.\n  - En el testamento ológrafo se admiten el cotejo de letra y firma, la pericia y, en su defecto, de tres a cinco testigos con requisitos de edad, vecindad y falta de parentesco.\n  - Por eso no rige una libertad de prueba \"sin ninguna limitación\".\n- **B (correcta):** el art. 822 declara improcedentes las contradicciones sobre la validez del contenido del testamento.\n- **D (correcta):** el art. 823, segundo párrafo, dice que la resolución \"no prejuzga la validez formal del testamento ni la del contenido de las disposiciones testamentarias\".\n- **C (también falsa en su texto literal):** el art. 817, numeral 1, legitima a \"quien tenga en su poder el testamento\", y el artículo abarca expresamente al testamento cerrado. Afirmar que ese tenedor no tiene legitimación activa contradice la norma.\n\nNo pude resolver cuál de las dos falsas es la clave oficial. Me decanto por A porque el límite probatorio del art. 821 es el rasgo característico de este proceso, y la expresión \"sin ninguna limitación\" es la que más claramente lo contradice. Si el examinador consideró el art. 817 como el punto decisivo, la clave sería C.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "817"
+   },
+   "chars": 636
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "821"
+   },
+   "chars": 1061
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "822"
+   },
+   "chars": 212
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "823"
+   },
+   "chars": 535
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "815"
+   },
+   "chars": 413
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 4811,
+  "cache_creation_input_tokens": 19670,
+  "cache_read_input_tokens": 32452
+ },
+ "usd": 0.0519,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

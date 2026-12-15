@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q48",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Fundamento**\n\n1. **No hay delito de defraudación tributaria.** El artículo 1 de la Ley Penal Tributaria (D. Leg. N.° 813) exige que el agente deje de pagar los tributos \"en provecho propio o de un tercero, valiéndose de cualquier artificio, engaño, astucia, ardid u otra forma fraudulenta\". Las modalidades agravadas del artículo 4 (ocultar ingresos, simular hechos, etc.) también suponen fraude. Aquí la deuda está correctamente declarada y no hay ocultamiento ni maniobras, por lo que falta el elemento típico. A esto se suma el principio constitucional de que no hay prisión por deudas (art. 2, inc. 24, literal c, de la Constitución). Por eso se descartan A y C.\n\n2. **No hay infracción tributaria.** Según el artículo 164 del Código Tributario (TUO, D.S. N.° 133-2013-EF), solo es infracción la conducta tipificada como tal (principio de legalidad). El artículo 178, numeral 4, sanciona no pagar en los plazos establecidos los tributos **retenidos o percibidos**, no el tributo propio autoliquidado. El impago oportuno del Impuesto a la Renta propio, correctamente declarado, no está tipificado como infracción. Por eso se descarta B.\n\n3. **Consecuencias que sí se producen:**\n   - **Intereses moratorios** sobre el tributo no pagado dentro del plazo (art. 33 del Código Tributario).\n   - **Orden de pago:** la SUNAT puede emitirla por los tributos autoliquidados por el deudor (art. 78, numeral 1). Su reclamación exige, como regla, el pago previo de la deuda no reclamada (art. 136).\n   - **Cobranza coactiva:** la orden de pago es deuda exigible coactivamente (art. 115, literal d), y puede ejecutarse mediante embargos y otras medidas (arts. 116 a 118).",
+ "usage": {
+  "input_tokens": 580,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 966,
+  "output_tokens_details": {
+   "thinking_tokens": 265
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 265,
+ "stop_reason": "end_turn"
+}

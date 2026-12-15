@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q59",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl Pagaré debe contener «la promesa incondicional de pagar una cantidad determinada de dinero» (art. 158.1.c). Además, el emitente firma y es el obligado principal (art. 158.1.g) [a1][p7].\n\nLas otras alternativas no cumplen:\n- **Cheque:** contiene una «orden pura y simple de pagar» dirigida al banco girado, no una promesa del propio emitente (art. 174.c) [p10].\n- **Letra de cambio:** contiene una «orden incondicional de pagar» dirigida al girado (art. 119.1.c) [p19].\n- **Warrant:** es un título de crédito que se emite junto con el certificado de depósito, y su régimen está en la Ley de Almacenes Generales de Depósito, no en la Ley de Títulos Valores. Acredita un crédito prendario sobre las mercaderías depositadas y no es una promesa de pago incondicional del emitente en el sentido del pagaré [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14906,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 347,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

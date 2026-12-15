@@ -1,0 +1,37 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q37",
+ "text": "Respuesta: B\n\nLa querella sirve para ejercer la acción penal privada, y esa vía no corresponde a la Fiscalía de Prevención del Delito. No pude contrastar el reglamento de esas fiscalías, que no figura en el corpus. Esa parte de la respuesta descansa en mi conocimiento del reglamento, citado de memoria, sin número de resolución ni artículo.\n\n- **Norma que decide:** el art. 1.2 del CPP dice que en los delitos de persecución privada la acción la ejerce el directamente ofendido \"ante el órgano jurisdiccional competente\", mediante querella. El art. 459.1 CPP precisa que la querella se formula ante el Juzgado Penal Unipersonal. La Casación del compendio confirma que en ese proceso (arts. 459 a 467 CPP) \"no interviene el Ministerio Público\".\n- **Consecuencia para el Fiscal de Prevención:** su función es preventiva y no persecutoria. Según el reglamento de esas fiscalías, si los hechos corresponden a la acción penal privada, declara \"no ha lugar\" al inicio del procedimiento preventivo. Esa es la opción B.\n- **Por qué no D:** el Fiscal no tramita ni \"deriva\" querellas al juez. Presentar la querella es un acto de parte del querellante, y el control de admisibilidad lo hace el Juez Penal (art. 460 CPP).\n- **Por qué no C:** solo el Juez Penal puede ordenar a la Policía una investigación preliminar, y lo hace excepcionalmente a pedido del querellante (art. 461 CPP). No lo hace el Fiscal.\n- **Por qué no A:** la denuncia de prevención por las amenazas es un trámite distinto, que puede seguir su curso. Archivar la acción preventiva no responde a la querella.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscalía de Prevención del Delito reglamento no ha lugar al inicio del procedimiento preventivo acción penal privada querella"
+   },
+   "chars": 7598
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal de Prevención del Delito denuncia de prevención hechos delictivos derivar a Fiscalía Penal archivo acción preventiva"
+   },
+   "chars": 7753
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de las Fiscalías de Prevención del Delito resolución Fiscalía de la Nación procedimiento preventivo improcedencia"
+   },
+   "chars": 7715
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2064,
+  "cache_creation_input_tokens": 27170,
+  "cache_read_input_tokens": 39478
+ },
+ "usd": 0.0482,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

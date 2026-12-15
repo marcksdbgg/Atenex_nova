@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q39",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 648, inciso 6, del Código Procesal Civil establece que las remuneraciones y pensiones son, en principio, inembargables, salvo cuando se trata de garantizar obligaciones alimentarias. En ese caso el embargo procede **hasta el 60 % del total de los ingresos**, con la sola deducción de los descuentos establecidos por ley.\n\nLa norma habla del \"total de los ingresos\" y no solo de la remuneración en planilla. Por eso el juez puede pedir al empleador que informe todo lo que percibe el demandado, sea remunerativo o no, en efectivo o en especie, regular o variable. Además, el artículo 648 del Código Procesal Civil debe leerse con el principio del interés superior del niño y del derecho alimentario (Código de los Niños y Adolescentes, art. 92 sobre qué comprende los alimentos y art. 93 sobre quiénes están obligados). Esto respalda que el límite se calcule sobre la totalidad de los ingresos del obligado y no solo sobre su remuneración en efectivo.\n\nLas demás alternativas no son correctas. La A es falsa porque la inembargabilidad cede ante los alimentos. La B (50 %) y la D (70 %) no coinciden con el límite legal del 60 %.",
+ "usage": {
+  "input_tokens": 519,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 905,
+  "output_tokens_details": {
+   "thinking_tokens": 453
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 453,
+ "stop_reason": "end_turn"
+}

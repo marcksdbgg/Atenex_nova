@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q05",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEn el sistema anglosajón (notary public) el notario es un simple fedatario: certifica la autenticidad de las firmas, pero no asesora ni redacta el documento, y no necesita formación jurídica. [conocimiento propio]\n\nLas demás alternativas no son correctas:\n- B describe el notariado latino (da fe y da forma, función de asesoría y autenticidad). [conocimiento propio]\n- C es incorrecta porque el Decreto Legislativo 1049 sigue el sistema del notariado latino. Esto se ve en el art. 2, que atribuye al notario formalizar la voluntad de las partes, redactar los instrumentos y conferirles autenticidad, y en el art. 138, que menciona la difusión de los principios del sistema de notariado latino. [a1] [p3]\n- D es incorrecta porque la colegiación obligatoria de los notarios es propia del sistema latino. En el anglosajón normalmente no existen colegios de notarios. [conocimiento propio]",
+ "usage": {
+  "input_tokens": 13223,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 345,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn",
+ "latency_s": 3.4
+}

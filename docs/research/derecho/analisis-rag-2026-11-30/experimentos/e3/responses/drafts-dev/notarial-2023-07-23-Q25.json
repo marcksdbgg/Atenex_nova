@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q25",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** En el Código Civil peruano, la desheredación solo priva de la legítima al heredero forzoso. Así lo señala el art. 742: el testador puede \"privar de la legítima\" al heredero forzoso que incurra en una causal legal. No equivale a la indignidad, que es una sanción distinta y de efectos más amplios (arts. 667 y ss.). Por eso se descarta la A.\n\nSobre el derecho de representación, el art. 750 dispone que los descendientes del desheredado heredan por representación la legítima que le habría correspondido a este. Añade que el desheredado no tiene derecho al usufructo ni a la administración de los bienes que sus descendientes reciban por esa causa. Esto descarta la B, que afirma lo contrario.\n\nRespecto de los demás derechos, la desheredación se limita a la legítima. No alcanza a las donaciones, legados, alimentos u otros derechos que el desheredado tenga, pues no están comprendidos en la privación del art. 742. Esto es lo que recoge la C, aunque no pude recordar con certeza qué artículo regula expresamente ese punto. Se descarta también la D, porque la desheredación no afecta una donación con dispensa de colación.",
+ "usage": {
+  "input_tokens": 314,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1109,
+  "output_tokens_details": {
+   "thinking_tokens": 684
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 684,
+ "stop_reason": "end_turn"
+}

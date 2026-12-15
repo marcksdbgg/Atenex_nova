@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q38",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma aplicable:** Código de los Niños y Adolescentes (Ley N.º 27337), artículo 89, que regula el régimen de visitas.\n\n**Contenido del artículo:** dispone que el padre o la madre que haya sido impedido o limitado de ejercer el derecho de visitar a su hijo puede interponer la demanda correspondiente acompañando la **partida de nacimiento que acredite su entroncamiento**. Si el caso lo requiere, puede solicitar además un régimen provisional.\n\n**Por qué se descartan las demás alternativas:**\n- **B)** La declaración jurada no acredita el vínculo filial. La filiación se prueba con la partida de nacimiento.\n- **C)** La prueba de ADN no es requisito para demandar visitas. Es propia de los procesos de filiación, que presuponen un vínculo no acreditado.\n- **D)** El DNI identifica a las personas, pero no prueba el entroncamiento entre padre o madre e hijo. Por eso no basta \"solo\" con él.",
+ "usage": {
+  "input_tokens": 319,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 567,
+  "output_tokens_details": {
+   "thinking_tokens": 207
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 207,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q17",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma:** artículo 74 del TUO del Decreto Legislativo N.° 728, Ley de Productividad y Competitividad Laboral (D.S. N.° 003-97-TR).\n\n**Contenido:** el artículo permite celebrar contratos por periodos menores al plazo máximo de cada modalidad, siempre que sumados no lo excedan. Además, cuando corresponda, permite celebrar en forma sucesiva con el mismo trabajador diversos contratos bajo distintas modalidades en el centro de trabajo, según las necesidades empresariales. El límite es que **en conjunto no superen la duración máxima de cinco (5) años**.\n\n**Alternativas incorrectas:** el plazo de 3 años corresponde al tope de ciertas modalidades individuales (por ejemplo, el contrato por necesidades del mercado, según el art. 65 del mismo TUO). No es el límite conjunto de la contratación sucesiva. Los plazos de 8 y 10 años no figuran en este supuesto.\n\n**Consecuencia:** si se supera el límite de cinco años, el contrato se considera de duración indeterminada (art. 77, inciso a, del TUO).",
+ "usage": {
+  "input_tokens": 249,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 625,
+  "output_tokens_details": {
+   "thinking_tokens": 214
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 214,
+ "stop_reason": "end_turn"
+}

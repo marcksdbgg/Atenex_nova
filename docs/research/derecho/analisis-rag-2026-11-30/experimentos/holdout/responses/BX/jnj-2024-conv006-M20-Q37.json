@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q37",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl caso encaja sobre todo en el plagio. Juan copió el código fuente y lo vendió a una empresa competidora «atribuyéndose la autoría». El artículo 219 del Código Penal (Plagio) sanciona con pena privativa de libertad de 3 a 6 años a quien difunda una obra como propia, en todo o en parte, copiándola o reproduciéndola textualmente, y se atribuya la autoría o titularidad ajena [a1][p16]. Esa atribución de autoría es lo que distingue el plagio de la simple reproducción o distribución no autorizada, que corresponde al artículo 217 [a3]. Por eso el plagio es el delito principal, aunque la venta sin autorización pueda concurrir como delito del artículo 217.\n\nDescarto las demás alternativas:\n- **C** es incorrecta porque la falta de registro en INDECOPI no deja la obra sin protección. El derecho de autor nace con la creación y el registro es solo declarativo, no constitutivo [conocimiento propio: D. Leg. 822]. El software es obra protegida como programa de ordenador [conocimiento propio].\n- **B** es incorrecta porque la falsificación de documentos es un delito contra la fe pública, no el tipo contra la propiedad intelectual que describe el caso [conocimiento propio].\n- **D** describe el artículo 217, que sanciona el acto de reproducir, distribuir o comunicar sin autorización, pero no recoge el rasgo central del caso, que es presentarse como autor [a3].",
+ "usage": {
+  "input_tokens": 13796,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 865,
+  "output_tokens_details": {
+   "thinking_tokens": 334
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 334,
+ "stop_reason": "end_turn"
+}

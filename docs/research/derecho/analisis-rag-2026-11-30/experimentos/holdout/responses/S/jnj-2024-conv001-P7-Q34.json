@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q34",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El acuerdo de confidencialidad (NDA) tiene por objeto proteger la información sensible, reservada o secreta que una parte entrega a otra, obligando al receptor a no divulgarla ni usarla sin autorización, y a emplearla solo para la finalidad pactada, en este caso evaluar la fusión.\n\n**Sustento normativo (Perú):**\n\n- **Código Civil, art. 1361 y art. 1362:** los contratos son obligatorios en cuanto se haya expresado en ellos y deben negociarse, celebrarse y ejecutarse según las reglas de la buena fe y común intención de las partes. Esto fundamenta tanto la obligación de reserva como la responsabilidad en la etapa de tratativas.\n- **Código Civil, art. 1321:** indemnización por dolo, culpa inexcusable o culpa leve, que cubre daño emergente y lucro cesante. Es la base de la pretensión resarcitoria de la Empresa A.\n- **Decreto Legislativo 1044 (Ley de Represión de la Competencia Desleal), art. 15 (violación de secretos empresariales):** sanciona el uso o la divulgación sin autorización de secretos empresariales a los que se accedió legítimamente con deber de reserva, como ocurre en una negociación.\n- **Decreto Legislativo 823 (Ley de Propiedad Industrial), arts. 259 a 262 (Título XIII):** protegen la información no divulgada que sea secreta, tenga valor comercial y haya sido objeto de medidas razonables de protección. Este régimen está vigente en lo pertinente, aunque el D. Leg. 1075 modificó otras partes de la norma.\n\n**Por qué las otras opciones no son correctas:**\n\n- A) Es lo contrario de la finalidad del acuerdo, que restringe el uso y la divulgación.\n- B) Es demasiado amplia e inexacta. El NDA protege información confidencial, no \"toda\" la propiedad intelectual, y no sustituye los regímenes de patentes, marcas o derechos de autor.\n- D) Las condiciones laborales se regulan por la normativa laboral. Un pacto de confidencialidad laboral es solo una especie de NDA y no define su objeto.",
+ "usage": {
+  "input_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 781,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

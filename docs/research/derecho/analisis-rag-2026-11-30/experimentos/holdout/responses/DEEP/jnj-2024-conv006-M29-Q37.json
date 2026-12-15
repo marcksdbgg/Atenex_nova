@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv006-M29-Q37",
+ "text": "Respuesta: B\n\n**Punto decisivo.** La falta del título deja al notario sin competencia, pero eso no basta para declarar nula la unión. Lo que decide es la buena fe de los contrayentes y quién puede demandar.\n\n**Norma aplicable.**\n- Art. 274, inc. 9 CC: es nulo el matrimonio de los contrayentes que, \"actuando ambos de mala fe\", lo celebren ante funcionario incompetente. La norma agrega que la acción \"no puede ser planteada por los cónyuges\".\n- Art. 277, inc. 8 CC: si el matrimonio se celebra de buena fe ante funcionario incompetente, solo es anulable. Eso se entiende \"sin perjuicio de la responsabilidad administrativa, civil o penal de dicho funcionario\". La acción \"corresponde únicamente al cónyuge o cónyuges de buena fe\" y debe interponerse dentro de los seis meses de celebrado el matrimonio.\n\n**Aplicación al caso.**\n- Juan y María se casaron ante quien había sido designado notario por una resolución ministerial válida. El caso no sugiere que supieran de la falta de título, y la buena fe se presume. Por eso no se configura la nulidad del art. 274, inc. 9, que exige mala fe de ambos.\n- Aun si se aceptara que el notario era incompetente, la consecuencia sería la anulabilidad del art. 277, inc. 8. Esa acción solo la tienen los cónyuges de buena fe, no un tercero interesado.\n- Por tanto, la demanda de nulidad del tercero no procede. La alternativa B recoge ese fundamento: consentimiento expreso de los contrayentes y buena fe.\n\n**Alternativas descartadas.**\n- C es incorrecta porque la falta de título, sin mala fe de ambos, no produce nulidad.\n- A y D se apoyan en que el notario sería competente, o en que el título es una mera formalidad. Ese no es el fundamento que establece la norma.\n\n**Fuentes.** Verifiqué el art. 277 con la herramienta. El art. 274 lo tomé del texto ya localizado [a1]. Quedó sin comprobar si la ley notarial hace del título un requisito de competencia, y no hallé jurisprudencia específica.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "277"
+   },
+   "chars": 2595
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notario designado por resolución ministerial sin título matrimonio funcionario incompetente nulidad buena fe"
+   },
+   "chars": 7899
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1459,
+  "cache_creation_input_tokens": 21955,
+  "cache_read_input_tokens": 17247
+ },
+ "usd": 0.0365,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

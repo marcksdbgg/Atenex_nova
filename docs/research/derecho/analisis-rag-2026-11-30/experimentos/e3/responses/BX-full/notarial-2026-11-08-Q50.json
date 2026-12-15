@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q50",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 96 del TUO del Reglamento General de los Registros Públicos dispone que la anotación de demanda se extiende \"en mérito del parte judicial\". Ese parte debe contener el oficio del juez y las copias certificadas por el auxiliar jurisdiccional de la integridad de la demanda, del auto admisorio y de la resolución que contiene la medida [p3]. El artículo 673 del Código Procesal Civil exige lo mismo: el juez remite partes al registrador con copia íntegra de la demanda, de la resolución que la admite y de la cautelar [a1][p2].\n\nEn el caso, se presentó copia simple sin certificación del secretario y sin el oficio del juez. La observación debe señalar que el título es el parte judicial, formado por el oficio del juez y las copias certificadas de esas tres piezas.\n\n- **A:** se acerca, pero omite la figura del \"parte judicial\". Además, parece atribuir la certificación de las copias al juez, cuando corresponde al auxiliar jurisdiccional.\n- **B:** es incorrecta, porque el oficio debe ser del juez y las copias deben ser certificadas, no simples.\n- **D:** es incompleta, porque el oficio solo no basta sin las copias certificadas.",
+ "usage": {
+  "input_tokens": 13872,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 746,
+  "output_tokens_details": {
+   "thinking_tokens": 311
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 311,
+ "stop_reason": "end_turn"
+}

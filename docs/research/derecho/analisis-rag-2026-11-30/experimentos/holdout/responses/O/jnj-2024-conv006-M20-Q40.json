@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q40",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** Ley N.° 28008, Ley de los Delitos Aduaneros, artículo 10 (circunstancias agravantes), modificado por el Decreto Legislativo N.° 1111.\n\nEn el caso concurren dos agravantes previstas en ese artículo:\n\n1. **Destinatarios inexistentes.** En cada envío se usaron nombres y direcciones de destinatario que resultaron inexistentes. El artículo 10 sanciona como agravante hacer figurar como destinatario a personas naturales o jurídicas inexistentes.\n\n2. **Valor superior a 20 UIT.** El valor acumulado es S/ 125,000. Supera las 20 UIT tanto con la UIT 2023 (S/ 4,950, es decir, 20 UIT = S/ 99,000) como con la UIT 2024 (S/ 5,150, es decir, 20 UIT = S/ 103,000).\n\nLas demás alternativas no son correctas:\n\n- **A y B:** el artículo 10 no prevé como agravante realizar transacciones mediante cuentas bancarias en el extranjero.\n- **C:** el enunciado no indica que los componentes electrónicos sean mercancías restringidas o prohibidas.",
+ "usage": {
+  "input_tokens": 779,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 961,
+  "output_tokens_details": {
+   "thinking_tokens": 535
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 535,
+ "stop_reason": "end_turn"
+}

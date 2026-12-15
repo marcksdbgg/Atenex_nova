@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q44",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- El contrato por necesidad de mercado es una modalidad de contrato temporal regulada en el art. 58 del TUO de la Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR). Solo procede para atender incrementos coyunturales de la producción cuya causa sea imprevisible y de carácter temporal. Además, el art. 53 exige que la causa objetiva conste por escrito en el contrato.\n- Aquí no hubo un incremento coyuntural, temporal e imprevisible de la demanda, es decir, la causa objetiva no existió. Por eso el contrato es simulado o fraudulento y se desnaturaliza conforme al art. 77, inc. d), del mismo TUO. El resultado es que se considera un contrato de duración indeterminada.\n- Al ser indefinido, el vencimiento del plazo no es una causa válida de extinción (art. 16 del TUO). El cese comunicado por \"vencimiento del contrato\" equivale a un despido sin expresión de causa. La jurisprudencia del Tribunal Constitucional lo califica como despido incausado (STC Exp. 976-2001-AA/TC, *Llanos Huasco*, y su desarrollo posterior), con protección frente al despido arbitrario según los arts. 22 y 27 de la Constitución.\n- Descarto A porque el periodo de prueba es de 3 meses (art. 10 del TUO), no de 8. Descarto D porque, al estar desnaturalizado, el contrato no puede extinguirse válidamente por vencimiento del plazo.\n- C es la alternativa más cercana. El art. 34 del TUO prevé la indemnización por despido arbitrario (art. 38). Sin embargo, la calificación jurisprudencial precisa de este supuesto es despido incausado, que además permite pedir la reposición. Por eso elijo B.",
+ "usage": {
+  "input_tokens": 400,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2268,
+  "output_tokens_details": {
+   "thinking_tokens": 1615
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1615,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q29",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El régimen de visitas está regulado en el Código de los Niños y Adolescentes (Ley N.º 27337), en el Capítulo sobre Régimen de Visitas, cuyo eje es el artículo 88. Según este régimen, el padre o la madre que no ejerce la patria potestad o la tenencia tiene derecho a visitar a su hijo. Para ello debe acreditar con prueba suficiente que cumple la obligación alimentaria o que está imposibilitado de cumplirla.\n\nNo cito de memoria el texto exacto de ese requisito ni su ubicación precisa dentro del capítulo, así que conviene verificarlo en el texto vigente del Código.\n\nLas demás alternativas no corresponden a lo que exige la norma:\n- **A:** el desconocimiento no es un requisito legal.\n- **C y D:** la prueba de ADN y la acreditación de la convivencia con la madre tienen que ver con la filiación, no con el régimen de visitas.",
+ "usage": {
+  "input_tokens": 380,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1043,
+  "output_tokens_details": {
+   "thinking_tokens": 697
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 697,
+ "stop_reason": "end_turn"
+}

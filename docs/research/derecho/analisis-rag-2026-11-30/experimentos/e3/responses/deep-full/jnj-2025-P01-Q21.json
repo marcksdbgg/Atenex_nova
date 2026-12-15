@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2025-P01-Q21",
+ "text": "Respuesta: D\n\n**Qué decide la pregunta.** Las tres primeras alternativas contradicen el texto del D. Leg. 1106. La D describe una regla real de la Ley 28306, pero con una cifra que no coincide con la norma vigente. Por eso la elijo por descarte y no con plena seguridad.\n\n**Por qué descarto A, B y C**\n- **A es falsa.** Los arts. 1 y 2 del D. Leg. 1106 usan la fórmula amplia «dinero, bienes, efectos o ganancias». El art. 10 habla del «dinero, bienes, efectos o ganancias» y de «cualquier otro [delito] con capacidad de generar ganancias ilegales». Esa fórmula no excluye los activos digitales, así que no es «insostenible» tratarlos como objeto material.\n- **B es falsa.** Ninguna disposición limita el objeto material a la moneda extranjera.\n- **C es falsa.** El art. 3 no se limita al dinero físico. Alcanza también a los «instrumentos financieros negociables emitidos al portador». Comprende el transporte o traslado «por cualquier medio» dentro del territorio, y el ingreso o la salida del país.\n\n**Por qué D es la que queda, con reparo**\n- La Sexta Disposición Complementaria, Transitoria y Final de la Ley 28306 (modificada por la Cuarta Disposición Modificatoria del D. Leg. 1106) crea la obligación de declarar bajo juramento el ingreso o la salida de dinero en efectivo o de instrumentos financieros negociables al portador.\n- El umbral que trae esa norma es **US$ 10,000**, no US$ 8,000. También prohíbe portar más de US$ 30,000 (6.2) y prevé la retención y la acreditación del origen lícito en 72 horas.\n- La cifra de la alternativa D es, por tanto, inexacta. Con todo, D es la única alternativa que recoge una obligación que la Ley 28306 realmente establece. Supongo que la cifra es un error de redacción de la pregunta.\n\nLas fuentes que usé son los arts. 1, 2, 3 y 10 del D. Leg. 1106 y el texto de la Sexta Disposición de la Ley 28306 tal como lo modifica el D. Leg. 1106.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 28306 obligación de declarar ingreso o salida de dinero en efectivo instrumentos financieros negociables al portador monto superior US$ 10,000"
+   },
+   "chars": 7535
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "activos virtuales criptomonedas objeto material del delito de lavado de activos bienes Decreto Legislativo 1106"
+   },
+   "chars": 8205
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Ley 25428 dinero objeto material lavado de activos fungibilidad activos virtuales criptoactivos"
+   },
+   "chars": 8086
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 28306 sexta disposición declarar bajo juramento dinero en efectivo US$ 8,000 texto anterior"
+   },
+   "chars": 7545
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 9687,
+  "cache_creation_input_tokens": 23777,
+  "cache_read_input_tokens": 21402
+ },
+ "usd": 0.1606,
+ "latency_s": 72.4,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

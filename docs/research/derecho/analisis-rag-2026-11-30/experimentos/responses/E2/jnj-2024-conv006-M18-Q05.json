@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q05",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación:**\n\n- **Tipo penal aplicable.** El Código Penal peruano, en su **artículo 217**, sanciona con el *nomen iuris* \"Reproducción, difusión, distribución y circulación de la obra sin la autorización del autor\". Castiga a quien, sin autorización escrita del titular, reproduce una obra o la distribuye mediante venta u otra forma de transferencia.\n\n- **Agravante.** Como las copias piratas se vendían con fines comerciales, la conducta encaja también en las formas agravadas del **artículo 218**, que se aplican cuando la reproducción o distribución se realiza con fines de comercialización.\n\n- **El software es obra protegida.** El **Decreto Legislativo N.º 822** (Ley sobre el Derecho de Autor) protege los programas de ordenador como obras (art. 5, inc. l). Su art. 31 reconoce al titular el derecho exclusivo de autorizar la reproducción y distribución. La \"piratería\" de software es, por tanto, un delito contra los derechos de autor.\n\n- **Por qué falla el argumento de TechHub.** Adquirir el software como consumidor solo otorga una licencia de uso. No transfiere los derechos patrimoniales de reproducción ni de distribución. La única excepción legal es la copia de resguardo para uso personal (arts. 70 y siguientes del D. Leg. 822), que no permite comercializar copias.\n\n- **Responsabilidad penal.** Responden penalmente las personas naturales que actuaron por TechHub (art. 27 del Código Penal, \"actuar en lugar de otro\"). A la empresa le pueden alcanzar las consecuencias accesorias del art. 105.\n\n**Descarte de las demás alternativas:**\n\n- **A) Plagio** (art. 219 del Código Penal): consiste en atribuirse como propia una obra ajena. Aquí no hubo apropiación de la autoría, sino copia y venta no autorizada.\n- **C) \"Robo de propiedad intelectual\"**: no es un tipo penal en el ordenamiento peruano.\n- **D) Uso indebido de la marca**: corresponde a los delitos contra la propiedad industrial (arts. 222 y siguientes del Código Penal). El caso trata de la explotación no autorizada de una obra (software), no de signos distintivos.",
+ "usage": {
+  "input_tokens": 629,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1110,
+  "output_tokens_details": {
+   "thinking_tokens": 305
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 305,
+ "stop_reason": "end_turn"
+}

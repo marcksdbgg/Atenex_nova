@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q10",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 16 de la Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos) regula quiénes pueden solicitar la rectificación de partidas ante notario. Su texto aparece en [p7] y se repite en el artículo 827 del Código Procesal Civil [p15].\n\n- **Partidas de defunción:** la solicitud puede ser formulada por cualquiera de los parientes del fallecido hasta el cuarto grado de consanguinidad o segundo de afinidad [p15]. Esto coincide con la alternativa A.\n- **Partidas de matrimonio:** pueden pedirla cualquiera de los cónyuges o, si han fallecido, sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad [p7][p15]. La alternativa B es incorrecta porque omite esa limitación de grado.\n- **Partidas de nacimiento de mayor de edad:** puede solicitarla el propio titular y, si ha fallecido, sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad [p7][p15]. La alternativa C es incorrecta porque dice «solo el mismo titular».\n- **Partidas de nacimiento de un menor o incapaz:** la solicita su representante legal y, a falta de este, sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad [p7][p15]. La alternativa D es incorrecta porque dice «sin limitación alguna».",
+ "usage": {
+  "input_tokens": 12880,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 846,
+  "output_tokens_details": {
+   "thinking_tokens": 320
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 320,
+ "stop_reason": "end_turn"
+}

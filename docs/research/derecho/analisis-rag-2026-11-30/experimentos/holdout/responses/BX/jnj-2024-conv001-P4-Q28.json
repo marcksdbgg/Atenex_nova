@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q28",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **A es la correcta.** El despido fraudulento, según la jurisprudencia del Tribunal Constitucional (STC 976-2001-AA/TC, citada en [p8]), tiene varios supuestos:\n  - imputar al trabajador hechos notoriamente inexistentes, falsos o imaginarios;\n  - atribuirle una falta no prevista legalmente, lo que vulnera el principio de tipicidad;\n  - extinguir la relación con vicio de voluntad o mediante pruebas fabricadas.\n\n  El actor debe delimitar en su demanda el supuesto que invoca, para que el juez fije el objeto de la controversia y la carga probatoria. En el amparo, el TC exige además que el fraude se acredite de forma fehaciente e indubitable ([p14]). Es una exigencia de carga de alegación y delimitación de la pretensión [conocimiento propio]. Este supuesto concreto no figura literalmente en los textos, por lo que A es la opción más sólida frente a las otras tres.\n- **B es falsa.** Además del despido arbitrario y del nulo (art. 29 LPCL [a3]), la jurisprudencia admite cuestionar el despido incausado y el fraudulento. La reposición por estos últimos se tramita en el proceso abreviado laboral si es pretensión principal única, y en el ordinario si se acumula con otras pretensiones, como la indemnización ([p4], [p5], [p7]).\n- **C es falsa.** La indemnización por daños derivados de un despido incausado o fraudulento proviene de la inejecución de la obligación contractual, no de responsabilidad extracontractual. Se rige por los arts. 1321 y 1322 del Código Civil, que prevén el resarcimiento de daño emergente, lucro cesante y daño moral ([a4], [a5]). El V Pleno Supremo acumula la indemnización, incluido el daño moral, a la reposición ([p12]).\n- **D es falsa.** Los supuestos de despido nulo son taxativos (art. 29 LPCL [a3]). El despido fraudulento no es un tipo de nulo por discriminación, sino que se equipara al despido incausado y se clasifica como arbitrario ([p8]).",
+ "usage": {
+  "input_tokens": 16485,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1268,
+  "output_tokens_details": {
+   "thinking_tokens": 500
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 500,
+ "stop_reason": "end_turn"
+}

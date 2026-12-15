@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q16",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Norma aplicable.** El artículo 950 del Código Civil peruano regula la prescripción adquisitiva de inmuebles y distingue dos supuestos:\n\n- **Prescripción extraordinaria (sin buena fe ni justo título):** requiere 10 años de posesión continua, pacífica, pública y como propietario. Es el supuesto de la pregunta.\n- **Prescripción ordinaria:** requiere 5 años cuando el poseedor tiene justo título y buena fe.\n\n**Aplicación al caso.** Luisa López poseyó desde julio de 2018 hasta agosto de 2023, es decir, unos 5 años. El juzgado acreditó su mala fe, con lo que desaparece la prescripción corta y se exigirían 10 años. Además, la demanda de desalojo de agosto de 2020 interrumpió el plazo, según el artículo 953 en concordancia con el artículo 1996, inciso 3, del Código Civil. Por ello no cumplió el plazo legal.\n\n**Advertencia.** Según el artículo 89 de la Constitución, las tierras de las comunidades campesinas son imprescriptibles, salvo abandono. Si el inmueble fuera tierra comunal, la usucapión no procedería en ningún plazo. Sin embargo, la pregunta pide el plazo general de prescripción sin buena fe, que es de 10 años.",
+ "usage": {
+  "input_tokens": 542,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 850,
+  "output_tokens_details": {
+   "thinking_tokens": 370
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 370,
+ "stop_reason": "end_turn"
+}

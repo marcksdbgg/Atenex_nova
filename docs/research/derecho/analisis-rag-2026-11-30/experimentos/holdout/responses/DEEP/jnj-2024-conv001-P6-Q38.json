@@ -1,0 +1,23 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q38",
+ "text": "Respuesta: A\n\n**Punto decisivo.** El último párrafo del art. 731 del Código Civil dice: «En su caso, los otros bienes se dividen entre los demás herederos, con exclusión del cónyuge sobreviviente». Este párrafo es lo que cambia el reparto cuando la cónyuge opta por la habitación.\n\n**Aplicación al caso:**\n- Zaraí, hija extramatrimonial reconocida, es heredera forzosa (arts. 724 y 816). Su preterición en el testamento no la excluye. El art. 806 invalida la institución de herederos solo en cuanto afecte su legítima, que es una cuota igual a la de la sucesión intestada (art. 729).\n- Si Inocencia opta por la habitación vitalicia y gratuita sobre la casa (art. 731), ese derecho recae sobre la diferencia entre el valor de la casa y los derechos de ella por legítima y gananciales. Los ahorros de 1 millón son «los otros bienes». Se dividen solo entre los demás herederos, con exclusión de la cónyuge.\n- Esos demás herederos son los tres hijos: Juan, José y Zaraí. En la sucesión intestada de primer orden los hijos heredan por partes iguales (art. 816; el cónyuge hereda como un hijo según el art. 822, pero aquí queda excluido del reparto de los demás bienes). La cuota inicial de Zaraí es entonces 1/3 de 1 millón de soles.\n\n**Por qué no las otras opciones:**\n- B (1/4) y C (1/8) incluyen a la cónyuge en el reparto de los ahorros. Eso solo sería correcto si ella no hubiera optado por la habitación, y entonces la condición de la pregunta no tendría efecto.\n- D es incorrecta porque la preterición no deja a Zaraí sin derechos (art. 806).\n\n**Salvedad.** Un cálculo más fino descontaría la mitad de los ahorros que corresponde a la cónyuge como gananciales (arts. 301 y 318 inc. 5). Eso daría 1/6 de 1 millón, que no figura entre las alternativas. Por eso la clave que mejor encaja con el art. 731 es A.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "derecho de habitación cónyuge supérstite artículo 731 Código Civil otros bienes se dividen entre los demás herederos con exclusión del cónyuge"
+   },
+   "chars": 7537
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3665,
+  "cache_creation_input_tokens": 22569,
+  "cache_read_input_tokens": 17234
+ },
+ "usd": 0.0483,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

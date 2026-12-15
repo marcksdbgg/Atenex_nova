@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q10",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Por qué A es correcta.** La contratación temporal en el Perú se rige por el **principio de causalidad**: solo procede cuando existe una necesidad temporal o accidental real que la justifique.\n- El **art. 53 del TUO del D. Leg. 728 (D.S. 003-97-TR, Ley de Productividad y Competitividad Laboral)** permite los contratos sujetos a modalidad solo cuando lo requieran las necesidades del mercado o una mayor producción, o cuando lo exija la naturaleza temporal o accidental del servicio u obra.\n- El **art. 4** de la misma norma presume que el contrato es a plazo indeterminado. La temporalidad es la excepción y debe sustentarse en una causa objetiva.\n- El **art. 72** exige consignar por escrito la causa objetiva de la contratación.\n\n**Por qué las demás son incorrectas.**\n- **B:** Un contrato defectuoso no se subsana con las prórrogas. El **art. 77** de la misma norma establece que el contrato se desnaturaliza y se considera de duración indeterminada si se simula o hay fraude, o si se sigue laborando tras el vencimiento. Esta desnaturalización es aplicable al caso del trabajador recontratado durante siete años por \"servicio específico\".\n- **C:** Las nueve modalidades de los arts. 54 a 63 no son las únicas. El **art. 82** admite otras modalidades no previstas, siempre que su objeto sea temporal. Además, existen regímenes especiales, como el de exportación no tradicional (D. Ley 22342).\n- **D:** La contratación temporal no está prohibida en el sector agrario. La **Ley 31110** (nuevo régimen laboral agrario) y su reglamento la permiten, aunque con reglas como el derecho preferente de contratación de los trabajadores de temporada.",
+ "usage": {
+  "input_tokens": 517,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1088,
+  "output_tokens_details": {
+   "thinking_tokens": 443
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 443,
+ "stop_reason": "end_turn"
+}

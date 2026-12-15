@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q02",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\nEl derecho al libre desarrollo de la personalidad está reconocido en el **artículo 2, inciso 1, de la Constitución Política del Perú de 1993** («Toda persona tiene derecho: 1. A la vida, a su identidad, a su integridad moral, psíquica y física y a su libre desarrollo y bienestar…»).\n\nEl Tribunal Constitucional lo ha calificado como un **derecho fundamental general**, es decir, una cláusula general de libertad. Así lo sostuvo en la **STC Exp. N.° 00032-2010-PI/TC** (caso Ley Antitabaco) y antes en la **STC Exp. N.° 00007-2006-PI/TC**. Según esta jurisprudencia, protege las conductas que expresan la autonomía de la persona y no están cubiertas por otro derecho específico. Por eso su aplicación es **subsidiaria**: solo se acude a él cuando ningún derecho fundamental especial ampara la conducta concreta.\n\nLas demás alternativas son derechos especiales, pues cada una tiene un ámbito de protección propio y delimitado:\n- **A)** La integridad personal protege la integridad moral, psíquica y física.\n- **B)** La identidad protege la identidad personal.\n- **D)** La vida protege la existencia de la persona.",
+ "usage": {
+  "input_tokens": 294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 702,
+  "output_tokens_details": {
+   "thinking_tokens": 245
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 245,
+ "stop_reason": "end_turn"
+}

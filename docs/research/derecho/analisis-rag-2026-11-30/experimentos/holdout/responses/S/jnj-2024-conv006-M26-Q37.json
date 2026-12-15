@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q37",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La interdicción de la persecución múltiple (*ne bis in idem*) impide sancionar o procesar más de una vez por el mismo hecho cuando coinciden sujeto, hecho y fundamento. Su base normativa es:\n\n- **Art. III del Título Preliminar del Código Procesal Penal de 2004:** \"Nadie podrá ser procesado, ni sancionado más de una vez por un mismo hecho, siempre que se trate del mismo sujeto y fundamento\". Por eso la alternativa D es falsa.\n- **Art. 139.13 de la Constitución**, según la interpretación del Tribunal Constitucional, que reconoce el *ne bis in idem* material y procesal.\n- **Art. 248.11 del TUO de la Ley 27444 (D.S. 004-2019-JUS):** no se puede imponer sucesiva o simultáneamente una pena y una sanción administrativa por el mismo hecho cuando hay identidad de sujeto, hecho y fundamento.\n\nLa teoría del injusto cuantitativo sostiene que el delito y la infracción administrativa solo se diferencian en grado de gravedad, no en esencia. Con ella, el fundamento de ambas sanciones es el mismo, es decir, la protección de la fauna silvestre. Si Ruperta ya fue sancionada administrativamente (multa de 4 UIT e incautación) por poseer el mono, la persecución penal posterior por el mismo hecho vulneraría el *ne bis in idem*.\n\nLas alternativas B y C combinan mal la teoría con la conclusión. La teoría cualitativa, que ve diferencias de esencia entre ambos ilícitos, permitiría la doble persecución, no la impediría. La teoría cuantitativa no la permitiría.",
+ "usage": {
+  "input_tokens": 639,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1266,
+  "output_tokens_details": {
+   "thinking_tokens": 648
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 648,
+ "stop_reason": "end_turn"
+}

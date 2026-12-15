@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q31",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El artículo 425.2 del CPP impide a la Sala Superior otorgar un valor probatorio distinto a la prueba personal que el juez de primera instancia valoró con inmediación, salvo que otra prueba actuada en segunda instancia la cuestione [a1][p10]. Esa prohibición alcanza al cambio de credibilidad que depende de la inmediación. No elimina el control de la motivación ni de la razonabilidad de la valoración. La Sala puede revisar la logicidad de las inferencias, el respeto a las reglas de la sana crítica, las máximas de la experiencia y la suficiencia de la motivación [conocimiento propio]. Por eso D es correcta.\n- A es incorrecta. El artículo 425.2 no prohíbe controlar la motivación de la valoración de la prueba personal. Solo prohíbe reasignarle un valor distinto [a1][conocimiento propio].\n- B es incorrecta. El artículo 425.3.b del CPP faculta expresamente a la Sala a dictar sentencia condenatoria cuando la de primera instancia es absolutoria. La condena del absuelto está prevista, no proscrita, y el literal c) añade la apelación ante la Corte Suprema [a1][p19].\n- C es incorrecta. La restricción de revalorar prueba personal se funda en el principio de inmediación, no en el de relevancia [a1][p14].",
+ "usage": {
+  "input_tokens": 14540,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 738,
+  "output_tokens_details": {
+   "thinking_tokens": 252
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 252,
+ "stop_reason": "end_turn"
+}

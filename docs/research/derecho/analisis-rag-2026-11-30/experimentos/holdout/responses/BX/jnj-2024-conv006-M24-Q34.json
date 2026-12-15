@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M24-Q34",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl Sub gerente Quispichito excluyó a Cindy Flores del equipo y la maltrató \"por ser mujer\". Esa conducta es un acto de distinción, exclusión o restricción que menoscaba el ejercicio de sus derechos, entre ellos el de acceso y permanencia en el empleo, y está basada en el sexo. Es el supuesto del artículo 323 del Código Penal, que enumera expresamente el «sexo» entre los motivos de discriminación [a1].\n\nAdemás, el agente actúa como servidor civil, lo que activa el segundo párrafo del artículo 323: pena privativa de libertad de dos a cuatro años e inhabilitación según los numerales 1 y 2 del artículo 36 [a1].\n\nLas demás alternativas no encajan:\n- **A y B:** el artículo 122-B sanciona lesiones corporales de menos de diez días de descanso, o afectación psicológica, cognitiva o conductual, contra una mujer por su condición de tal o contra integrantes del grupo familiar [a2]. El caso no describe lesiones ni afectación psicológica acreditada. Tampoco existe una \"modalidad de violencia laboral\" en ese tipo. El hecho es discriminación en el ámbito laboral, no una agresión de las que cubre el 122-B.\n- **D:** la «identidad de género» es un motivo distinto del «sexo» [a1]. El agente actuó porque Cindy es mujer, no por su identidad de género.",
+ "usage": {
+  "input_tokens": 14377,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 621,
+  "output_tokens_details": {
+   "thinking_tokens": 110
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 110,
+ "stop_reason": "end_turn"
+}

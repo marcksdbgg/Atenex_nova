@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q35",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Delito previo.** La usura (art. 214 del Código Penal) genera ganancias ilícitas. El art. 10 del Decreto Legislativo 1106 admite como actividad criminal previa a \"otros similares que generen ganancias ilegales\", así que puede ser delito fuente del lavado de activos.\n- **Conducta típica.** Marco compró dos casas con el dinero de los intereses usureros, a sabiendas de su origen ilícito y para evitar su decomiso. Esto encaja en los actos de conversión y transferencia del art. 1 del D. Leg. 1106, que sanciona convertir o transferir dinero cuyo origen ilícito se conoce, con el fin de evitar su identificación, incautación o decomiso.\n- **Autolavado.** El art. 10 del D. Leg. 1106 establece que el lavado de activos es un delito autónomo, y el autor del delito previo puede ser también sujeto activo del lavado. Por eso el autolavado es punible en el Perú, como también reconoce la jurisprudencia (Acuerdo Plenario 3-2010/CJ-116).\n\n**Por qué no las demás:**\n\n- **A)** Es incorrecta. Comprar las casas no es mero agotamiento de la usura, porque es un acto posterior que afecta un bien jurídico distinto (el orden socioeconómico y la administración de justicia).\n- **B)** Es incorrecta. Afirma que el autolavado no se castiga, y en el Perú sí se castiga.\n- **D)** Es incorrecta. No existe una excusa absoluta que haga impune este comportamiento, y el art. 404 del Código Penal (encubrimiento personal) no corresponde a este caso.",
+ "usage": {
+  "input_tokens": 629,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1298,
+  "output_tokens_details": {
+   "thinking_tokens": 700
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 700,
+ "stop_reason": "end_turn"
+}

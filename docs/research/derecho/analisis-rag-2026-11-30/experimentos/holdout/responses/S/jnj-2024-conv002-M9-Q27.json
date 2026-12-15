@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M9-Q27",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El delito de obstaculización de la acción de la justicia está en el artículo 409-A del Código Penal, incorporado por la Ley 30077 (Ley contra el Crimen Organizado). Sanciona a quien, mediante **violencia, amenaza, ofrecimiento o promesa de beneficios (cohecho)**, induce a un testigo, perito, traductor o intérprete a no comparecer o a faltar a la verdad, o impide o perturba la actuación de la justicia. Es decir, el tipo exige medios coactivos o corruptivos.\n\nEn el caso, Fernando solo guarda las computadoras en su estudio. No usa fuerza, amenaza ni cohecho sobre ningún sujeto procesal, así que el hecho no se subsume en el artículo 409-A.\n\nEse comportamiento, de ser doloso, se analizaría más bien como encubrimiento real (artículo 405 del Código Penal) o como colaboración con el terrorismo (artículo 4 del Decreto Ley 25475). Pero no como obstaculización de la justicia.\n\nLas otras alternativas no son correctas:\n- **B** es incorrecta: la confidencialidad del abogado no ampara ocultar objetos o evidencias del delito, y la razón que da no es la que descarta este tipo.\n- **C** es incorrecta: basta el conocimiento para otros tipos, pero no para el artículo 409-A, que exige los medios típicos.\n- **D** es incorrecta: la razón que da no es la que excluye el tipo, que se descarta por la falta de medios coactivos o corruptivos.",
+ "usage": {
+  "input_tokens": 629,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1165,
+  "output_tokens_details": {
+   "thinking_tokens": 608
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 608,
+ "stop_reason": "end_turn"
+}

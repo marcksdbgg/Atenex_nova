@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q35",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Norma aplicable:** Código Procesal Penal peruano (D. Leg. N.° 957), artículo 385, inciso 2. Este dispone que el Juez Penal, **excepcionalmente**, una vez culminada la recepción de las pruebas, **podrá** disponer, de oficio o a pedido de parte, la actuación de nuevos medios probatorios **si en el curso del debate resultasen indispensables o manifiestamente útiles** para esclarecer la verdad. Añade que el juez **cuidará de no reemplazar** por este medio la actuación propia de las partes. El artículo 155.3 del mismo Código confirma que la prueba de oficio solo procede **por excepción**, en los casos que la ley establece.\n\n**Análisis de las alternativas:**\n\n- **A) Incorrecta.** No se emplea comúnmente. La ley la califica como \"excepcional\" (arts. 155.3 y 385.2).\n- **B) Incorrecta.** No es un deber del juez, sino una facultad: la norma dice \"podrá disponer\". La carga de la prueba corresponde al Ministerio Público (art. IV del Título Preliminar y art. 61).\n- **C) Incorrecta.** El propio artículo 385.2 prohíbe expresamente que el juez reemplace la actuación probatoria de las partes. Por eso no puede usarse para suplir la omisión de la Fiscalía de presentar a tiempo el acta de nacimiento o el DNI de la menor, como pretende en el caso.\n- **D) Correcta.** La necesidad de la prueba de oficio debe surgir del debate en el juicio oral (\"si en el curso del debate resultasen indispensables o manifiestamente útiles\"). Es un instrumento complementario para esclarecer la verdad, no un mecanismo para subsanar la inactividad probatoria de una parte.",
+ "usage": {
+  "input_tokens": 558,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 939,
+  "output_tokens_details": {
+   "thinking_tokens": 298
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 298,
+ "stop_reason": "end_turn"
+}

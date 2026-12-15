@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q10",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El régimen disciplinario y procedimiento sancionador de la **Ley N.° 30057, Ley del Servicio Civil**, aplicable a los servidores civiles conforme a su Reglamento General (D.S. N.° 040-2014-PCM), establece en su **artículo 88** que las sanciones por faltas disciplinarias son solo tres:\n\na) **Amonestación** verbal o escrita (opción A).\nb) **Suspensión sin goce de remuneraciones** desde un día hasta doce meses (opción C).\nc) **Destitución** (opción D).\n\nLa **multa pecuniaria** no figura en este catálogo cerrado. Por el principio de legalidad y tipicidad de la potestad sancionadora, recogido en el **artículo 248 del TUO de la Ley N.° 27444** (D.S. N.° 004-2019-JUS), no puede imponerse como sanción disciplinaria.\n\nHay que distinguir este caso de los procedimientos sancionadores dirigidos a administrados. En esos sí caben multas, pero no son procedimientos administrativos disciplinarios.",
+ "usage": {
+  "input_tokens": 248,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 521,
+  "output_tokens_details": {
+   "thinking_tokens": 131
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 131,
+ "stop_reason": "end_turn"
+}

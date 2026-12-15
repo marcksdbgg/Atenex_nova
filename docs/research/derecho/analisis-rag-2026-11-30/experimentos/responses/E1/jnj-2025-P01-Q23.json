@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q23",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl lavado de activos está regulado en el **Decreto Legislativo N.º 1106** (Ley de lucha eficaz contra el lavado de activos y otros delitos relacionados con la minería ilegal y el crimen organizado). Sus tipos base son:\n\n- **Art. 1**: actos de conversión y transferencia.\n- **Art. 2**: actos de ocultamiento y tenencia.\n- **Art. 3**: transporte, traslado, ingreso o salida del país de dinero o títulos valores de origen ilícito.\n\nEl **art. 1** sanciona a quien \"convierte o transfiere dinero, bienes, efectos o ganancias cuyo origen ilícito conoce o *debía presumir*, con la finalidad de evitar la identificación de su origen, su incautación o decomiso\". La expresión \"debía presumir\" admite la imputación a título de **dolo eventual**. Luis retiró fondos públicos y los depositó en cuentas de terceros, que son precisamente actos de conversión o transferencia.\n\nEl **art. 4** prevé la agravante cuando el agente actúa como integrante de una organización criminal. También es relevante la **Ley N.º 30077** (Ley contra el crimen organizado), que define a la organización criminal.\n\nLas demás alternativas son incorrectas por lo siguiente:\n\n- **A)** El beneficio económico no es un elemento típico del lavado de activos.\n- **B)** El error de prohibición o la obediencia debida son eximentes o atenuantes, no elementos de la imputación. Además, la obediencia debida no ampara órdenes manifiestamente ilícitas (art. 20 inc. 9 del Código Penal, que exige una orden dentro de las atribuciones y obligatoria).\n- **D)** No se exige ser líder. Basta ser integrante o actuar al servicio de la organización. Un ejecutor puede responder como autor o partícipe, y el art. 4 del D. Leg. 1106 agrava la pena para quien integra la organización o actúa por encargo de ella.\n\nAdemás, el art. 10 del D. Leg. 1106 establece que el lavado de activos es un delito autónomo, y que el conocimiento del origen ilícito puede inferirse de los indicios concurrentes. Esto responde a la defensa de Luis, que alega no haber tenido conocimiento completo del plan delictivo.",
+ "usage": {
+  "input_tokens": 450,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 816,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q30",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** Según la Ley de Títulos Valores (Ley N.º 27287), en su artículo 49 sobre el protesto, este lo efectúa el notario del lugar de pago. Solo si no hay notaría en ese lugar, lo realiza el Juez de Paz del distrito correspondiente al lugar de pago. Cito el número de artículo de memoria, así que conviene verificarlo en el texto de la ley.\n\n**Por qué las demás son incorrectas:**\n- **C y D:** invierten o desfiguran la regla. El protesto no corresponde primero al juez, y la Sala Superior no interviene en él.\n- **B:** la ley regula de forma específica los supuestos de dispensa o innecesariedad del protesto. La afirmación de que no hace falta en caso de fallecimiento del obligado principal o del girado, y en caso de insolvencia del obligado principal, no refleja correctamente esa regulación.",
+ "usage": {
+  "input_tokens": 494,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1192,
+  "output_tokens_details": {
+   "thinking_tokens": 866
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 866,
+ "stop_reason": "end_turn"
+}

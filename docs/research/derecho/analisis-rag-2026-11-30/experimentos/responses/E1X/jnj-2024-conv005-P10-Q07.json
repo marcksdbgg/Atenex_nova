@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q07",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Al decidir sobre un régimen de visitas, el juez debe guiarse por el **interés superior del niño y del adolescente**. Este principio está en el **Art. IX del Título Preliminar del Código de los Niños y Adolescentes (Ley 29287, CNA)** y en el **Art. 3 de la Convención sobre los Derechos del Niño**. Además, el **Art. 88 del CNA** reconoce el derecho de los hijos a mantener contacto con el padre que no ejerce la tenencia, y el juez puede fijar o modificar ese régimen según lo que más convenga a los hijos.\n\nPor eso la opción B es la más completa. El juez debe ponderar la relación de los niños con ambos padres, la estabilidad de su rutina y las posibilidades reales de cumplimiento (horarios de trabajo, logística). Las demás opciones son parciales:\n\n- **A** y **C** son solo elementos que se valoran dentro del interés superior. La opinión del niño, según su edad y madurez, se recoge conforme al **Art. 9 del CNA** y al **Art. 12 de la Convención**, pero no es el criterio rector ni vinculante por sí solo.\n- **D** (las razones del cambio de empleo) es secundaria. Lo relevante es el efecto del nuevo horario en los hijos, no el motivo del cambio laboral.",
+ "usage": {
+  "input_tokens": 626,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1413,
+  "output_tokens_details": {
+   "thinking_tokens": 935
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 935,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q48",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La garantía (real o personal, como el aval, la prenda o la hipoteca) no es un requisito para emitir un título valor ni es obligatoria para el tráfico comercial. Su función es reforzar el cumplimiento de la obligación cambiaria y asegurar al acreedor la satisfacción del pago. Por eso A y C son incorrectas, y también lo son D y E.\n\n**Sustento normativo (Ley N.º 27287, Ley de Títulos Valores):**\n- **Art. 1:** los títulos valores incorporan derechos patrimoniales y los requisitos formales son los que la ley señala para cada título. La garantía no figura entre ellos.\n- **Arts. 18 y 3.** Art. 18 sobre la fuerza cambiaria y la responsabilidad solidaria de los obligados. Art. 3 sobre la posibilidad de garantizar el título.\n- **Arts. 64 a 66:** regulan el aval como garantía personal e independiente. Quien lo otorga responde solidariamente con el avalado y asegura el pago al tenedor.\n- **Art. 4.** Sobre la posibilidad de garantizar con garantías reales; refuerza que se trata de un añadido voluntario.\n\nLa garantía es, por tanto, facultativa y su razón de ser es dar mayor seguridad de pago al acreedor, lo que corresponde a la alternativa B.",
+ "usage": {
+  "input_tokens": 274,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 487,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

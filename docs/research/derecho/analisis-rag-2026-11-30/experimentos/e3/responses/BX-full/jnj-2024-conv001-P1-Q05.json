@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q05",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- La Nueva Ley Procesal del Trabajo, art. 2.1.b, atribuye a los juzgados especializados de trabajo la responsabilidad por daño patrimonial o extrapatrimonial. Esto incluye el daño moral derivado de la prestación personal de servicios [a1]. El literal e) añade la responsabilidad civil por enfermedades profesionales y accidentes de trabajo [a1].\n- El I Pleno Jurisdiccional Supremo en materia laboral acordó que los jueces laborales conocen de las demandas de daños y perjuicios por responsabilidad contractual, tanto por daño patrimonial como por daño moral, especialmente en casos de enfermedad profesional [p3][p6]. También señaló que obligar al trabajador a demandar el daño moral en la vía civil generaría dos procesos con riesgo de sentencias contradictorias [p6].\n- La excepción de incompetencia de la empresa carece de sustento. Si el covid fue contraído en el trabajo es cuestión de fondo y de prueba, y no afecta la competencia. Por eso la alternativa C es la correcta.\n- B es falsa: el juez laboral sí conoce indemnizaciones de origen civil cuando derivan de la prestación de servicios [a1][p6].\n- A es falsa: la representación judicial se otorga para todo el proceso y faculta al representante a realizar todos los actos, salvo los que exigen intervención personal [a3].\n- D no se sustenta: la competencia del juez de paz letrado depende del monto indemnizatorio, y el enunciado no lo da. En 2024 el tope vigente era de 50 URP, no de 70 [a4]. Las referencias a 70 URP provienen de la Ley 32155, publicada el 7/11/2024, posterior al examen [a1][a4]. Además, la pretensión central es declarar el covid como enfermedad profesional, lo que corresponde al juzgado especializado [a1].",
+ "usage": {
+  "input_tokens": 16573,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 976,
+  "output_tokens_details": {
+   "thinking_tokens": 299
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 299,
+ "stop_reason": "end_turn"
+}

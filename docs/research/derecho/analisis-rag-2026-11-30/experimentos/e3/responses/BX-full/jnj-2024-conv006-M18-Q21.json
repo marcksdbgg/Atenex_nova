@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q21",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- **B es correcta.** El Acuerdo Plenario Extraordinario 2-2016/CIJ-116 entiende la prueba evidente como la que persuade *prima facie* y refleja, \"sin el menor asomo de duda\", la realidad del delito y la intervención del imputado. Exige además que los actos de investigación sean precisos y que el caso no sea complejo, es decir, que no requiera indagaciones dificultosas [p3], [p5]. El art. 446.1.c CPP habla de elementos de convicción \"evidentes\" y el 446.2 exceptúa los casos complejos [a1].\n- **A es incorrecta.** El art. 446.2 CPP excluye del proceso inmediato los casos que por su complejidad requieren ulteriores actos de investigación. Una confesión no habilita el proceso en un hecho complejo [a1]. La confesión idónea debe además ser verosímil y no calificada [p13].\n- **C es incorrecta.** El imputado fue detenido dos días después de los hechos. Conforme al art. 259 CPP vigente a la fecha del examen (21/07/2024), los numerales 3 y 4 solo admiten un máximo de 24 horas. La ampliación a 72 horas se incorporó recién en 2026 y solo para delitos como homicidio, sicariato o extorsión, entre los que no está la violación [a2]. No hay flagrancia ni cuasiflagrancia.\n- **D es incorrecta.** La defensa alega consentimiento, por lo que la declaración de la víctima por sí sola no da certeza indudable. Habría que corroborarla con otros actos de investigación [p3], [p5], [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14834,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 759,
+  "output_tokens_details": {
+   "thinking_tokens": 180
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 180,
+ "stop_reason": "end_turn"
+}

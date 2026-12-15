@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q47",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Entre el abogado y su cliente existe una relación contractual de prestación de servicios profesionales (locación de servicios, arts. 1764 y ss. del Código Civil). Por eso, el daño causado por no presentar la apelación se rige por las reglas de **inejecución de obligaciones** y no por la responsabilidad extracontractual.\n\n- **Art. 1325 del Código Civil:** \"El deudor que para ejecutar la obligación se vale de terceros, responde de los hechos dolosos o culposos de éstos, salvo pacto en contrario.\" El abogado (deudor) usó a su practicante (auxiliar) para cumplir su prestación. Por tanto, responde ante el cliente por la negligencia del practicante como si fuera propia. Que el cliente supiera de la intervención del practicante no exime al abogado, pues no hubo pacto en contrario.\n- **Arts. 1314, 1319, 1320 y 1321 del Código Civil:** quien no ejecuta sus obligaciones por culpa (leve o inexcusable) queda sujeto a indemnizar el daño emergente, el lucro cesante y, de ser el caso, la pérdida de chance derivada de la apelación no presentada.\n\n**Por qué se descartan las otras alternativas:**\n- **A:** El practicante no es parte del contrato con el cliente, así que no responde contractualmente frente a él. Además, la mancomunidad no aplica a este supuesto.\n- **B:** La responsabilidad \"vicaria\" recae en el principal (el abogado), no en \"ambos\".\n- **C:** La responsabilidad por el dependiente del art. 1981 es extracontractual. Aquí existe un vínculo contractual previo, por lo que rige el art. 1325.",
+ "usage": {
+  "input_tokens": 374,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 696,
+  "output_tokens_details": {
+   "thinking_tokens": 90
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 90,
+ "stop_reason": "end_turn"
+}

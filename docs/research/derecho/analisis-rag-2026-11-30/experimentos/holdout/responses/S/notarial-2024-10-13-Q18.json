@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q18",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación (Ley General de Sociedades, Ley N.° 26887):**\n\n- **B es correcta.** La LGS permite crear acciones con derechos distintos, entre ellos un rendimiento (dividendo) máximo, mínimo o fijo, acumulable o no. Ese derecho solo se paga si hay utilidades distribuibles, porque la sociedad no puede repartir dividendos sin ellas (art. 40). La base está en el régimen de clases de acciones y derechos especiales (art. 88) y en el de acciones sin voto con dividendo preferencial (arts. 94-95). No he podido verificar de memoria el artículo exacto donde figura esa redacción literal.\n- **A es incorrecta.** El art. 82 dice que las acciones representan partes alícuotas del capital, pero \"en todos los casos un voto\" es falso. La ley admite acciones sin derecho a voto (art. 94), por lo que no todas dan derecho a un voto.\n- **C es incorrecta.** Según el art. 88, las acciones de una misma clase tienen los mismos derechos y también las mismas obligaciones. No cabe que tengan obligaciones distintas dentro de la clase.\n- **D es incorrecta,** porque B es correcta.",
+ "usage": {
+  "input_tokens": 375,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2107,
+  "output_tokens_details": {
+   "thinking_tokens": 1674
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1674,
+ "stop_reason": "end_turn"
+}

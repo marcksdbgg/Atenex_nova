@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q01",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa alternativa A es la incorrecta, porque contradice el texto del DS 012-2006-JUS.\n\n- El art. 1 literal d) dispone que los instrumentos del Registro Notarial se extenderán \"respetando el orden de la estructura de datos de los Formularios aprobados por la SUNARP\". Por eso el notario no tiene libertad sobre el orden [p2].\n- B es correcta. El mismo literal d) permite que contengan, adicionalmente, los pactos especiales que acuerden las partes [p2].\n- C es correcta. El art. 2 limita la calificación de los pactos especiales a lo necesario para adecuar el instrumento al antecedente registral o completar el tracto sucesivo, sin evaluar el acto constitutivo [p2].\n- D es correcta. El art. 1 literal a) exige que el notario comunique la apertura del registro especial al Colegio de Notarios correspondiente [p1].",
+ "usage": {
+  "input_tokens": 12366,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 323,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

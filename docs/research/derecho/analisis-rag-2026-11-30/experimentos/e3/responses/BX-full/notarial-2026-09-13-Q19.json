@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q19",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa fractura del nexo causal es una figura que opera sobre la relación de causalidad. Se da cuando una causa ajena interrumpe la cadena causal iniciada por el presunto agente. El artículo 1972 del Código Civil enumera los supuestos: caso fortuito o fuerza mayor, hecho determinante de tercero e imprudencia de quien padece el daño [a1]. Cuando la causa ajena concurre solo en parte, el artículo 1973 prevé la reducción de la indemnización [a3].\n\n- **A es correcta.** La causa ajena limita o excluye la responsabilidad del agente de la causa inicial, pues el autor \"no está obligado a la reparación\" [a1]. Si la causa ajena solo concurre en parte, la indemnización se reduce [a3].\n- **B es correcta.** La figura supone una causa inicial atribuida al presunto agente y una causa ajena que la desplaza [p4][p8].\n- **C es incorrecta.** La fractura no responsabiliza automáticamente al autor de la causa ajena. En el caso fortuito la causa es un suceso anónimo, sin autor. En la imprudencia de la víctima, el daño recae en quien lo sufre. Solo en el hecho determinante de tercero hay un tercero al que cabe imputar el daño [p8]. El efecto de la fractura es exonerar al agente inicial, no imputar responsabilidad a otro.\n- **D es correcta.** Es un factor que atañe a la relación de causalidad, y los textos la llaman \"ruptura del nexo causal\" [p4][p8].",
+ "usage": {
+  "input_tokens": 13094,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1040,
+  "output_tokens_details": {
+   "thinking_tokens": 492
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 492,
+ "stop_reason": "end_turn"
+}

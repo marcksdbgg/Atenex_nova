@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q59",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación (Ley General de Sociedades, Ley N.º 26887):**\n\n- **Art. 219 LGS.** El acreedor cuyo crédito no está adecuadamente garantizado puede oponerse a la **ejecución** del acuerdo de reducción de capital. Debe hacerlo dentro de los 30 días siguientes a la última publicación del aviso. La oposición se tramita en proceso sumarísimo y suspende la ejecución del acuerdo hasta que la sociedad pague o garantice el crédito. No busca que el acuerdo se declare inválido; el acuerdo sigue siendo válido, pero no puede ejecutarse en perjuicio del acreedor. En cambio, la impugnación (arts. 139 y siguientes) y la nulidad (art. 150) buscan que se declare la invalidez del acuerdo.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) Incorrecta.** El art. 150 LGS permite que cualquier persona con **legítimo interés** interponga la acción de nulidad, lo que incluye a terceros.\n- **C) Incorrecta.** La impugnación y la nulidad también tienen plazos de caducidad:\n  - Impugnación (art. 142): 2 meses desde el acuerdo si el accionista asistió a la junta; 3 meses si no asistió; si el acuerdo es inscribible, 1 mes desde la inscripción.\n  - Nulidad (art. 150): 1 año desde la adopción del acuerdo.\n- **D) Incorrecta.** Las vías procesales son otras:\n  - Oposición: proceso **sumarísimo** (art. 219).\n  - Impugnación: proceso **abreviado** (art. 143), salvo los casos de defecto de convocatoria o falta de quórum, que se tramitan en proceso sumarísimo.\n  - Nulidad: proceso de **conocimiento** (art. 150).",
+ "usage": {
+  "input_tokens": 488,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 856,
+  "output_tokens_details": {
+   "thinking_tokens": 191
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 191,
+ "stop_reason": "end_turn"
+}

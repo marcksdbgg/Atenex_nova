@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q01",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:** Los hechos describen un encierro. La hija permanece en una habitación de ocho metros cuadrados, con rejas, y solo sale cuando la madre lo decide. Esto es una restricción física de su libertad ambulatoria, es decir, una privación de la libertad personal, que puede provenir también de un particular, como aquí la madre.\n\n- **Constitución Política, art. 2 inc. 24:** reconoce el derecho a la libertad y seguridad personales. Su literal b) dispone que no se permite forma alguna de restricción de la libertad personal, salvo en los casos previstos por la ley.\n- **Constitución Política, art. 200 inc. 1:** el hábeas corpus procede ante el hecho u omisión, de cualquier autoridad, funcionario **o persona**, que vulnera o amenaza la libertad individual o los derechos conexos.\n- **Nuevo Código Procesal Constitucional (Ley 31307), art. 33:** desarrolla los derechos que protege el hábeas corpus como parte de la libertad individual. No recuerdo con certeza el inciso aplicable, por lo que cito solo el artículo.\n\nLas otras alternativas no se ajustan al caso:\n- **Libertad de tránsito (art. 2 inc. 11):** protege el desplazamiento por el territorio, la entrada y la salida del país. Aquí hay un confinamiento total, no una limitación al tránsito.\n- **Libre desarrollo de la personalidad (art. 2 inc. 1):** no es el derecho directamente afectado por el encierro.\n- **Libertad de expresión (art. 2 inc. 4):** la falta de comunicación es una consecuencia del encierro, no la afectación principal.",
+ "usage": {
+  "input_tokens": 449,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1390,
+  "output_tokens_details": {
+   "thinking_tokens": 791
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 791,
+ "stop_reason": "end_turn"
+}

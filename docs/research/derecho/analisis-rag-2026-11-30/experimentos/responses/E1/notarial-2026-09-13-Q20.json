@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q20",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Según el Decreto Legislativo 1049 (Ley del Notariado), la escritura pública se extiende en castellano. Cuando los otorgantes solo hablan otro idioma, como el inglés, la escritura sigue redactándose en castellano. A solicitud expresa y por escrito de los otorgantes, puede insertarse también el texto en su idioma, o adherirse la copia legalizada notarialmente. Cito de memoria el artículo 58, sobre otorgantes que desconocen el castellano, y conviene verificarlo en el texto de la norma.\n\nLas demás alternativas fallan por estas razones:\n- **A y D:** La ley no exige la intervención del cónsul ni limita a los extranjeros a contratar ante su representante consular.\n- **B:** La escritura no se extiende íntegramente en inglés, porque el idioma de la escritura es el castellano.",
+ "usage": {
+  "input_tokens": 549,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1110,
+  "output_tokens_details": {
+   "thinking_tokens": 798
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 798,
+ "stop_reason": "end_turn"
+}

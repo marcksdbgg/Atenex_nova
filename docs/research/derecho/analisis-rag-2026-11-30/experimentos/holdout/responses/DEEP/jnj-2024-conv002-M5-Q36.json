@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q36",
+ "text": "Respuesta: B\n\n**Norma:** artículo 32 del T.U.O. de la Ley N° 30364. Verifiqué el texto con la herramienta. El artículo 32 enumera las medidas de protección «entre otras» y su numeral 12 deja abierta la lista.\n\n**Qué distingue las alternativas:**\n- **B** es el numeral 2: impedimento de acercamiento o proximidad a la víctima en cualquier forma, a su domicilio, centro de trabajo, centro de estudios u otros lugares de sus actividades cotidianas, a una distancia idónea para garantizar su seguridad e integridad. La Ley N° 31715 (2023) añadió «lugar de esparcimiento», «de habitual concurrencia» y «determinada por la autoridad judicial». La alternativa B sigue la redacción anterior a esa reforma, pero la medida existe en el texto vigente.\n- **A** corresponde al numeral 1, pero el texto dice «prohibición de **regresar** al mismo», no «ingresar». El texto vigente, tras la Ley N° 31715, añade además condiciones por nivel de riesgo.\n- **C**, «Inventario de bienes», también figura literalmente en el numeral 5.\n- **D** es la única incorrecta. El numeral 11 prevé el albergue «en un establecimiento en el que se garantice su seguridad, previa coordinación con la institución a cargo», no con la familia extensa.\n\n**Cómo decidí:** el enunciado admite como válidas A, B y C, pues las tres figuran en el artículo 32. Elijo B porque reproduce casi al pie de la letra una medida del artículo 32 y no sustituye ninguna de sus palabras, como sí hace A con «ingresar». Esta elección no es concluyente, porque C también es literal.\n\n**Sobre el conflicto entre los fiscales:** las medidas de protección las dicta el juzgado de familia (artículos 32 y siguientes del T.U.O.). Las cautelares penales se rigen por el Código Procesal Penal, y ambas pueden coexistir.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "32"
+   },
+   "chars": 4396
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "medidas de protección artículo 32 Ley 30364 retiro del agresor del domicilio impedimento de acercamiento inventario de bienes albergue"
+   },
+   "chars": 7820
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "34"
+   },
+   "chars": 957
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 6985,
+  "cache_creation_input_tokens": 23884,
+  "cache_read_input_tokens": 54783
+ },
+ "usd": 0.0703,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

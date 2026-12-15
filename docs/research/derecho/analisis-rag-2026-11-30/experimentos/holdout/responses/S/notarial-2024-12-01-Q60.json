@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q60",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n- Según el Decreto Legislativo 1400, la garantía mobiliaria es un negocio jurídico. Su publicidad se logra mediante el **aviso electrónico**, que el usuario ingresa al SIGM con un formulario electrónico para publicitar la constitución, modificación, cancelación y ejecución de la garantía. Esto corresponde a las disposiciones del Decreto sobre el SIGM y el aviso electrónico (Capítulo sobre publicidad, aprox. arts. 18 y ss.; no he verificado la numeración exacta).\n- **B es incorrecta:** el Decreto permite ingresar el aviso al SIGM incluso antes de la constitución de la garantía, de modo que sí es posible hacerlo.\n- **C es incorrecta:** el SIGM es una base de datos **pública** y de acceso remoto, no privada.\n- **D es incorrecta:** el Decreto admite la garantía mobiliaria con desposesión, es decir, con entrega del bien al acreedor o a un tercero designado, además de la garantía sin desposesión.",
+ "usage": {
+  "input_tokens": 508,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 899,
+  "output_tokens_details": {
+   "thinking_tokens": 515
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 515,
+ "stop_reason": "end_turn"
+}

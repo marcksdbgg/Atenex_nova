@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q33",
+ "text": "Respuesta: D\n\nLa norma decisiva es el artículo 141 del Código de los Niños y Adolescentes (Ley 27337), que traje con la herramienta y cuyo texto es: «El Dictamen, en los casos que procede, es fundamentado después de actuadas las pruebas y antes de que se expida Sentencia. Los pedidos que formula deben ser motivados y presentados en una sola oportunidad».\n\n- **D es correcta.** Repite la regla del artículo: el dictamen va después de actuadas las pruebas y antes de la sentencia.\n- **A es incorrecta.** Fija solo el límite final (\"hasta antes de la sentencia\") y omite que el dictamen debe presentarse después de actuadas las pruebas.\n- **B es incorrecta.** La ley exige que los pedidos se presenten «en una sola oportunidad», no en más de dos.\n- **C es incorrecta.** Además de motivados, los pedidos deben presentarse en una sola oportunidad. La motivación no es el único requisito.\n\nEl Código de Responsabilidad Penal de Adolescentes (D. Leg. 1348) sigue un modelo acusatorio, con formalización y acusación fiscal. Sin embargo, el enunciado (\"los fiscales de familia procederán… dictamen… pruebas… sentencia\") reproduce literalmente el artículo 141 del Código de los Niños y Adolescentes. Por eso la clave que busca el examen es D.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "141"
+   },
+   "chars": 290
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fiscal de familia dictamen después de actuadas las pruebas antes de la sentencia adolescente infractor pedidos debidamente motivados"
+   },
+   "chars": 7780
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1042,
+  "cache_creation_input_tokens": 18831,
+  "cache_read_input_tokens": 15134
+ },
+ "usd": 0.0303,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

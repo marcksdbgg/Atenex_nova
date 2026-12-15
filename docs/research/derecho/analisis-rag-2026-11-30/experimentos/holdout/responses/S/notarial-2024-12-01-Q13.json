@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q13",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La Ley General de Sociedades (Ley N.º 26887) regula la responsabilidad de los socios de la sociedad colectiva en su **artículo 265**. Según esta norma, los socios responden *personalmente y en forma solidaria, con todo su patrimonio*, por las deudas sociales, pero con **carácter subsidiario**. El beneficio de excusión (artículo 1883 del Código Civil, aplicable por analogía a la fianza) permite al socio demandado exigir que se ejecute primero el patrimonio de la sociedad. La subsidiariedad significa que los acreedores deben dirigirse primero contra el patrimonio social, y solo después contra el patrimonio personal de los socios.\n\nLas demás alternativas son incorrectas:\n- **A)** Todos los socios responden con su patrimonio, no solo el administrador.\n- **B)** La gestión no es la razón de la subsidiariedad, y la ley no declara gestores natos a los socios fundadores.\n- **D)** La prohibición de representar las participaciones en títulos valores es un rasgo de la sociedad colectiva (artículo 269 de la LGS), pero no explica la subsidiariedad.",
+ "usage": {
+  "input_tokens": 358,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 416,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

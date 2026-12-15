@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q45",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación (Código Civil peruano, cláusula penal, arts. 1341 a 1350):**\n\n- **A) Correcta.** La penalidad por cada día de atraso es moratoria. El art. 1342 permite al acreedor exigir la penalidad junto con el cumplimiento de la obligación, es decir, la entrega de la obra.\n- **B) Correcta.** El art. 1343 dispone que, para exigir la pena, el acreedor no necesita probar daño o perjuicio alguno.\n- **C) y E) Correctas.** Ambas expresan la misma idea. La penalidad es consecuencia del incumplimiento o la mora imputables al deudor (arts. 1318, 1321 y 1332). Si el retraso se debe a caso fortuito o fuerza mayor, que son causas no imputables (art. 1315), no hay responsabilidad ni se debe la pena.\n- **D) Incorrecta.** El art. 1346 faculta al juez a reducir equitativamente la pena cuando sea *manifiestamente excesiva* (o cuando la obligación se hubiera cumplido en parte o de forma irregular). La reducción no extingue el derecho del acreedor a cobrarla. Además, la ley no habla de pena \"abusiva\", sino de pena \"manifiestamente excesiva\". Por eso no se puede decir que el acreedor pueda exigirla \"salvo que el juez decida reducirla\", como si la reducción excluyera la exigibilidad. Es la alternativa incorrecta.",
+ "usage": {
+  "input_tokens": 415,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1539,
+  "output_tokens_details": {
+   "thinking_tokens": 1016
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1016,
+ "stop_reason": "end_turn"
+}

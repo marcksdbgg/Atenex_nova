@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q16",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 6 de la Ley 26662, modificado por la Ley 32377 (junio de 2025), exige el consentimiento unánime de los interesados. Si alguno se opone, el notario debe suspender su actuación y remitir lo actuado al juez. [a1]\n\nPara la sucesión intestada, la misma norma añade una condición: la oposición debe acreditarse con los documentos del artículo 834 del Código Procesal Civil. Si no se acredita, el notario la rechaza y continúa con el trámite. [a1]\n\nEl artículo 42 de la misma ley sigue la misma lógica: quien se considere heredero debe acreditar su calidad con los documentos del artículo 834 del CPC. [p7]\n\nAquí el opositor no adjuntó su partida de nacimiento, que es el documento que acredita su vínculo con el causante. Por eso su oposición no está acreditada y el notario debe rechazarla y continuar el procedimiento. [a1][conocimiento propio]\n\nLas demás alternativas fallan por estas razones:\n- A es incorrecta porque el notario no resuelve conflictos ni determina quién tiene mejor derecho; eso corresponde al juez. [conocimiento propio]\n- C es incorrecta porque la oposición sí tiene relevancia. Si estuviera debidamente acreditada, suspendería el trámite y lo derivaría al juez. [a1]\n- D es menos precisa que B porque afirma que el notario continúa \"necesariamente\". Esa continuación depende de que la oposición no esté acreditada, y la alternativa no explica que el motivo sea el rechazo de la oposición. [a1]",
+ "usage": {
+  "input_tokens": 14456,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 826,
+  "output_tokens_details": {
+   "thinking_tokens": 261
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 261,
+ "stop_reason": "end_turn"
+}

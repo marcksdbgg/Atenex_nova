@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q48",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Según la Ley de Títulos Valores (Ley 27287), en la sección sobre certificado de depósito y warrant, el endoso conjunto de ambos títulos transfiere la propiedad y la libre disposición de las mercaderías depositadas. Esto ocurre porque el derecho de propiedad y la prenda vuelven a unirse en el mismo titular. No puedo asegurar el número exacto del artículo; creo que se ubica en el bloque de artículos sobre los efectos del endoso de estos títulos (alrededor del art. 236).\n\nLas demás opciones atribuyen mal los efectos:\n- **A) Incorrecta.** El endoso del certificado de depósito por separado transfiere la propiedad de las mercaderías, pero gravada con la prenda que consta en el warrant. No transfiere la prenda ni el crédito.\n- **B) Incorrecta.** El primer endoso del warrant separado no transfiere la propiedad. Constituye la prenda sobre las mercaderías en garantía del crédito que se consigne en el título.\n- **C) Incorrecta.** Los endosos posteriores al primero no constituyen una prenda nueva. Transfieren la prenda ya constituida y el crédito incorporado en el warrant.",
+ "usage": {
+  "input_tokens": 430,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1172,
+  "output_tokens_details": {
+   "thinking_tokens": 733
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 733,
+ "stop_reason": "end_turn"
+}

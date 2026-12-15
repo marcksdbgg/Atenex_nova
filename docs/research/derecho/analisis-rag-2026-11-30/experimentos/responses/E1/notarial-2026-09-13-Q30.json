@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q30",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El Código Civil peruano, en su artículo 302, enumera los bienes propios de cada cónyuge en el régimen de sociedad de gananciales. Entre ellos están:\n\n- **Inciso 2:** los bienes que se adquieren durante el régimen a título gratuito, como la herencia, la donación y el legado.\n- **Inciso 4:** los bienes adquiridos \"con el valor o en sustitución de otros bienes propios\". Es la llamada subrogación real.\n\nEl inmueble se compró exclusivamente con dinero heredado, que es un bien propio. Por eso el inmueble ocupa su lugar y conserva la calidad de bien propio, aunque se haya adquirido durante el matrimonio.\n\n**Por qué no son correctas las demás alternativas:**\n\n- **A** es incorrecta porque la fecha de adquisición no basta. El artículo 310 presume sociales los bienes adquiridos durante el matrimonio, pero solo cuando no se prueba que son propios. Aquí se prueba el origen hereditario de los fondos.\n- **C** es incorrecta porque la calidad de propio no depende de un pacto inscrito. Ese pacto corresponde al cambio de régimen patrimonial (artículo 295), no a esta situación.\n- **D** es incorrecta porque el destino del bien a vivienda familiar no altera su naturaleza propia o social.\n\nEn la práctica conviene dejar constancia, en la escritura de compraventa y en el Registro, de que el origen de los fondos es propio, para evitar discusiones posteriores.",
+ "usage": {
+  "input_tokens": 396,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 875,
+  "output_tokens_details": {
+   "thinking_tokens": 332
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 332,
+ "stop_reason": "end_turn"
+}

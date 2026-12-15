@@ -1,0 +1,46 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q17",
+ "text": "Respuesta: D\n\n**Punto decisivo.** Las alternativas A y D coinciden en el resultado: la acción penal no prescribió. Se distinguen en el fundamento. A solo dice que, \"si no se aplica\" la reforma, no habría prescrito. D dice qué debe hacer el juez frente a esa reforma según la Corte Suprema.\n\n**Normas.**\n- La Ley 31751 (25-05-2023) modificó el art. 84 CP. Ahora dice: «En ningún caso dicha suspensión será mayor a un año». También modificó el art. 339.1 CPP, que remite a ese art. 84 CP.\n- El Acuerdo Plenario 05-2023/CIJ-112 (28-11-2023) es vinculante según el art. 112 LOPJ. En su fundamento 27° declara que «la Ley 31751 es desproporcionada y, por consiguiente, inconstitucional». Ordena a los jueces no aplicarla (art. 138, segundo párrafo, de la Constitución). Dispone que rige lo previsto en el Acuerdo Plenario 3-2012/CJ-116: la suspensión por formalización llega hasta que se sobrepasa en una mitad el plazo ordinario de prescripción.\n\n**Aplicación al caso.**\n- Los hechos son de junio de 2014 y el delito es el del art. 304 CP, con pena máxima de 6 años. El plazo ordinario es de 6 años (art. 80 CP).\n- La investigación de 2019 interrumpió la prescripción (art. 83 CP). El plazo extraordinario es de 9 años, hasta junio de 2023.\n- La formalización de 2022 suspendió el curso de la prescripción (art. 339.1 CPP). Esto ocurrió antes de que venciera el plazo extraordinario.\n- Si se aplicara la Ley 31751, la suspensión duraría un año como máximo y la acción habría prescrito hacia junio de 2024, antes del examen (21-07-2024).\n- Esa ley no se aplica, por el Acuerdo Plenario 05-2023. Rige el criterio del Acuerdo Plenario 3-2012, la prescripción sigue suspendida y la excepción debe rechazarse.\n\n**Por qué no las otras.**\n- **B** es incorrecta. El art. 339 CPP es una norma procesal de aplicación inmediata. Rige desde que el CPP entra en vigor en el distrito judicial, aunque los hechos sean anteriores.\n- **C** es incorrecta. No hay prescripción, y la retroactividad solo opera si favorece al reo.\n- **A** es verdadera pero incompleta. Solo plantea un supuesto hipotético y omite la regla que fijó la Corte Suprema, que es el punto que la pregunta evalúa.\n\n**Reserva.** Los tres análisis previos eligieron A. Afirmaron que la Corte Suprema no declaró inconstitucional la Ley 31751. El fundamento 27° del Acuerdo Plenario 05-2023 la califica expresamente de inconstitucional. Sin embargo, esa declaración se hace por control difuso y no tiene efectos generales, que corresponden al Tribunal Constitucional. La redacción de D (\"se aplica el plazo original\") es algo imprecisa. Aun así, es la alternativa que sigue el criterio vinculante del Acuerdo Plenario.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31751 suspensión de la prescripción formalización de la investigación preparatoria Acuerdo Plenario control difuso"
+   },
+   "chars": 7980
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "84"
+   },
+   "chars": 564
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 05-2023/CIJ-112 decisión Ley 31751 inaplicación control difuso suspensión no mayor a un año irretroactividad"
+   },
+   "chars": 7918
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 05-2023 decisión \"Ley 31751\" desproporcionada inaplicar un año suspensión; se aplica Acuerdo Plenario 3-2012 plazo ordinario más mitad; vigencia temporal hechos anteriores"
+   },
+   "chars": 7939
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 4762,
+  "cache_creation_input_tokens": 19842,
+  "cache_read_input_tokens": 35595
+ },
+ "usd": 0.1044,
+ "latency_s": 36.4,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

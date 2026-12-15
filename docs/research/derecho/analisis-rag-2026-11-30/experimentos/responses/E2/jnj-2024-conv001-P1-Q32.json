@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q32",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación de la alternativa D**\n\nLa Ley N.° 27942, Ley de Prevención y Sanción del Hostigamiento Sexual, y su Reglamento (D.S. N.° 014-2019-MIMP, art. 18) disponen que, recibida la queja o denuncia, se dicten medidas de protección a favor de la víctima. Entre ellas está la rotación o cambio de lugar de la persona denunciada (presunto hostigador). Por eso es correcto decir que *se puede* cambiar de lugar de trabajo al denunciado.\n\n**Por qué se descartan las demás**\n\n- **A) Falsa.** El hostigamiento sexual sí es causa justificada de despido. Es falta grave según el art. 25, inciso i), del D.S. N.° 003-97-TR (TUO del D. Leg. 728), incorporado por la Ley N.° 29430, en concordancia con la Ley N.° 27942.\n- **B) Falsa.** El empleador regula y conduce el procedimiento de investigación mediante sus políticas internas y el Comité de Intervención. La ley no exige que la Autoridad Administrativa de Trabajo apruebe esos procedimientos. Al empleador solo le corresponden deberes de comunicación al MTPE (y la fiscalización corresponde a SUNAFIL).\n- **C) Falsa.** El cambio de lugar de la víctima no es obligatorio. Solo procede si ella lo solicita (Reglamento, art. 18), para no revictimizarla.\n\n**Sobre el amparo**\n\nEl amparo debería declararse improcedente o infundado:\n\n- El amparo contra resoluciones judiciales no es una \"cuarta instancia\" para revalorar pruebas. Solo procede ante una vulneración manifiesta de la tutela procesal efectiva (Nuevo Código Procesal Constitucional, Ley N.° 31307, arts. 7 y 9).\n- La declaración de la víctima puede sustentar válidamente la decisión si es coherente, verosímil y persistente (Acuerdo Plenario N.° 2-2005/CJ-116 y criterios con enfoque de género). Por ello, no hay afectación automática de la presunción de inocencia.",
+ "usage": {
+  "input_tokens": 551,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1330,
+  "output_tokens_details": {
+   "thinking_tokens": 567
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 567,
+ "stop_reason": "end_turn"
+}

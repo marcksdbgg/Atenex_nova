@@ -1,0 +1,23 @@
+{
+ "case_id": "jnj-2024-conv002-M12-Q28",
+ "text": "Respuesta: C\n\nEduardo hace nacer en Rosa la decisión de cometer el delito y no ejecuta el transporte. Eso es instigación.\n\n- **Instigación (art. 24 CP).** Es instigador \"el que, dolosamente, determina a otro a cometer el hecho punible\", y se le reprime con la pena del autor. El caso dice que Eduardo \"convence a su esposa\" para que lleve la droga a la prisión. Rosa estaba sin empleo y no había decidido nada antes, así que Eduardo le crea la resolución criminal. Rosa ejecuta el hecho: oculta la droga, presenta el certificado falso y la transporta. Su conducta encaja en el art. 296 CP, con la agravante del art. 297 inc. 4 por tratarse de un lugar de reclusión.\n- **El criterio de la Corte Suprema.** El IX Pleno Jurisdiccional 2015 (fund. 10) define la instigación como \"hacer surgir en otro la resolución criminal\". Exige que el acto sea objetivamente idóneo para determinar la decisión. Ese pleno trata el tráfico de influencias, pero el criterio sobre qué es instigar se aplica igual aquí.\n- **No es coautor (art. 23 CP).** La coautoría exige dominio funcional del hecho y una contribución en la fase ejecutiva. Eduardo está recluido y no interviene en el transporte. La entrega posterior a otro interno es un plan que no llegó a ejecutarse, porque Rosa fue intervenida.\n- **No es cómplice secundario (art. 25 CP).** La complicidad supone auxilio a una decisión ya tomada por el autor, y aquí la decisión la genera Eduardo.\n- **No es encubridor.** El encubrimiento es un delito autónomo, posterior al hecho, y Eduardo interviene antes de la ejecución.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "instigación tráfico ilícito de drogas establecimiento penitenciario interno convence a familiar para ingresar droga penal instigador"
+   },
+   "chars": 7530
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 962,
+  "cache_creation_input_tokens": 20218,
+  "cache_read_input_tokens": 16689
+ },
+ "usd": 0.0318,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

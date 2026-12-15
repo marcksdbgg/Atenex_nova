@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q55",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **Principio de legitimación.** El asiento registral se presume cierto y produce todos sus efectos mientras no se rectifique en sede registral o no se declare su invalidez por resolución judicial o laudo arbitral firme (art. 2013 CC) [a1]. El Reglamento General de los Registros Públicos recoge lo mismo: los asientos se presumen exactos y válidos y producen todos sus efectos mientras no se rectifiquen o se declare su invalidez judicial o arbitral (Título Preliminar, art. VII) [p15].\n- **Precedente del Pleno Registral.** El X Pleno (22/01/2003) fijó que \"no procede denegar la inscripción de un título alegando la presunta falsedad de los documentos que originaron una inscripción anterior, en tanto no conste inscrita la nulidad del asiento\" [p8][p18]. Este es el supuesto de la pregunta: el registrador tacha porque cree que el asiento del transferente se extendió con documentos falsos, pero no consta inscrita la nulidad de ese asiento.\n- **Tacha por falsedad documentaria.** El art. 36 del TUO del RGRP exige acreditar indubitablemente la falsedad del documento *en cuyo mérito se solicita la inscripción*, es decir, del título presentado [p11]. No alcanza a los documentos que dieron origen a un asiento anterior. Tampoco el art. 42 TUO RGRP, que enumera las causales de tacha sustantiva, autoriza tachar por una presunta falsedad del asiento previo [p5].\n- **Las demás alternativas.** A y B invocan la legalidad y el tracto sucesivo, pero ambos principios operan sobre un asiento que se presume válido, y el art. 2013 CC lo impide desvirtuar en la calificación [a1]. D invoca la seguridad jurídica y un \"asiento nulo\" que no está declarado ni inscrito, y la presunción de validez del asiento se mantiene hasta que se declare su invalidez.",
+ "usage": {
+  "input_tokens": 14337,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 893,
+  "output_tokens_details": {
+   "thinking_tokens": 193
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 193,
+ "stop_reason": "end_turn"
+}

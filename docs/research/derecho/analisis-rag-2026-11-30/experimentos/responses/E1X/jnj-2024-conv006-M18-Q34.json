@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q34",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** En los delitos contra la administración pública, como la colusión (art. 384 del Código Penal), el acuerdo entre funcionario y particular suele ser clandestino y casi nunca deja prueba documental o testimonial directa. Por eso se acredita con **prueba indirecta, indiciaria o circunstancial**. Los indicios aquí serían la amistad cercana, el incumplimiento de requisitos por parte de la empresa favorecida, las adendas que ampliaron plazos y el perjuicio económico. A partir de ellos se infiere el concierto colusorio.\n\n**Sustento normativo:**\n- Art. 158, inciso 3 del Código Procesal Penal (Decreto Legislativo 957). Regula la prueba por indicios y exige que el indicio esté probado, que la inferencia respete la lógica, la ciencia o la experiencia, y que los indicios contingentes sean plurales, concordantes y convergentes.\n- Art. 384 del Código Penal, que tipifica la colusión simple y agravada.\n- La jurisprudencia vinculante, como el Acuerdo Plenario 1-2006/ESV-22 y la R.N. 1912-2005-Piura, desarrolla los requisitos de la prueba indiciaria.",
+ "usage": {
+  "input_tokens": 557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 804,
+  "output_tokens_details": {
+   "thinking_tokens": 364
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 364,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,37 @@
+{
+ "case_id": "notarial-2024-04-14-Q57",
+ "text": "Respuesta: A\n\nLa alternativa A reproduce el artículo 45.10 del TUO de la Ley 30225, Ley de Contrataciones del Estado (D.S. 082-2019-EF), vigente al 14/04/2024. Ese numeral dice que las controversias se resuelven aplicando la Constitución, la Ley y su reglamento, las normas de derecho público y las de derecho privado, \"manteniendo obligatoriamente este orden de preferencia\", y que \"esta disposición es de orden público\". Lo confirmé en el texto de la norma, no solo de memoria.\n\nLas demás alternativas son incorrectas:\n- **B** es falsa. El artículo 45.2 dice que el inicio del procedimiento de solución de controversias no suspende ni paraliza las obligaciones contractuales, salvo que la entidad disponga lo contrario.\n- **C** es falsa. El artículo 45.7 limita las controversias posteriores al pago final a dos supuestos: vicios ocultos en bienes, servicios u obras, y obligaciones del contrato que deban cumplirse después del pago final. La \"nulidad del contrato\" no está en esa lista, y la alternativa la añade como distractor.\n- **D** es falsa. El artículo 45.14 dice que el arbitraje es de derecho y lo resuelve un árbitro único o un tribunal arbitral de tres miembros. No exige siempre un tribunal de tres.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de Contrataciones del Estado artículo 45 medios de solución de controversias orden de preferencia Constitución derecho público derecho privado obligatoriamente"
+   },
+   "chars": 7404
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "luego del pago final las controversias solo pueden estar referidas a vicios ocultos y obligaciones que deban cumplirse con posterioridad Ley 30225"
+   },
+   "chars": 7399
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "45.14 arbitraje de derecho árbitro único o tribunal arbitral conformado por tres miembros contrataciones del Estado"
+   },
+   "chars": 7416
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2891,
+  "cache_creation_input_tokens": 26898,
+  "cache_read_input_tokens": 37733
+ },
+ "usd": 0.0519,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

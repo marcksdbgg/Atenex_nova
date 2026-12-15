@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q25",
+ "text": "Respuesta: B\n\nLa alternativa B es la que sigue el texto del tipo. Lo decisivo es qué exige el art. 307-C y si el art. 307-E lo desplaza.\n\n- **Art. 307-C del Código Penal.** Sanciona a «el que financia la comisión de los delitos previstos en los artículos 307-A o sus formas agravadas», con pena de 4 a 12 años (D. Leg. 1102). El verbo «financiar» no limita el aporte a dinero en efectivo. Basta proveer los medios económicos o materiales que hacen posible la actividad minera ilegal. Aquí esos medios son la balsa draga, las herramientas y el camión que Nicolás entrega a Raúl. Esa interpretación es mi lectura del tipo, no una cita de jurisprudencia. La sentencia del TC (Exp. 00008-2024) que apareció en la búsqueda dice que la minería ilegal exige costear dragas, maquinaria pesada y vehículos. Esto es coherente con esa lectura, pero la sentencia trata la extinción de dominio y no el tipo penal.\n- **Alternativa A.** Es incorrecta. El texto del art. 307-C no restringe el financiamiento al efectivo.\n- **Alternativa C.** El art. 307-E tipifica otra conducta: el tráfico de insumos químicos y maquinarias, es decir, adquirir, vender, distribuir, transportar o ceder en uso esos bienes. No regula el financiamiento ni desplaza al art. 307-C. Picos, palas y un camión tampoco son propiamente «maquinarias». Además, la propia redacción del enunciado («financista») apunta al financiamiento y no al tráfico. La excepción de especialidad que propone C no está en la norma. El texto de 307-E que devolvió la herramienta es el modificado por el D. Leg. 1695 de 2026, posterior al examen. Mi razonamiento no depende de esa redacción.\n- **Alternativa D.** Es incorrecta. El tipo no exige ningún documento que pruebe el financiamiento, y la prueba es libre.\n- **Casa de cambios.** Es un distractor. Solo compra minerales con origen acreditado fuera de zonas de minería ilegal, así que no se configura el tráfico de recursos minerales del art. 307-F. Tampoco afecta la conclusión sobre el art. 307-C.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "307-E"
+   },
+   "chars": 947
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "financiamiento minería ilegal artículo 307-C Código Penal financia entrega de maquinaria no necesariamente dinero"
+   },
+   "chars": 7677
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito de financiamiento de la minería ilegal concepto de financiar aporte de bienes maquinaria concurso con tráfico de maquinarias 307-E"
+   },
+   "chars": 7644
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2398,
+  "cache_creation_input_tokens": 24685,
+  "cache_read_input_tokens": 36638
+ },
+ "usd": 0.0465,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

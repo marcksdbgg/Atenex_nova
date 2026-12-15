@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q40",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El artículo 950 del Código Civil peruano regula la usucapión de inmuebles. La prescripción ordinaria exige posesión continua, pacífica y pública como propietario durante 10 años. El mismo artículo establece que *\"se adquiere a los cinco años cuando median justo título y buena fe\"*. Por eso el plazo de la prescripción de buena fe, o corta, es de 5 años.\n\n**Observación sobre el caso:** Serafina Solís ejercía la guardianía por encargo del club. Por eso sería una servidora de la posesión (art. 897 del Código Civil), y no poseedora como propietaria. Su situación no cumple los requisitos de la usucapión, ni la corta ni la larga, aunque hayan transcurrido casi 6 años. Faltan el *animus domini* y el justo título.",
+ "usage": {
+  "input_tokens": 510,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 785,
+  "output_tokens_details": {
+   "thinking_tokens": 490
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 490,
+ "stop_reason": "end_turn"
+}

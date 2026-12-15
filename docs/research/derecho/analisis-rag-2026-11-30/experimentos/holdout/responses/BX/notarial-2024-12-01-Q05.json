@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q05",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa alternativa D es la incorrecta. Las demás reproducen, en lo esencial, el TUO de la Ley 27444.\n\n- **A (correcta):** el artículo 213 dispone que el error en la calificación del recurso no obsta su tramitación, siempre que del escrito se deduzca su verdadero carácter [p1][p5].\n- **B (correcta):** el artículo 214 establece que los recursos se ejercitan por una sola vez en cada procedimiento y nunca simultáneamente [p5].\n- **C (correcta, aunque imprecisa):** el artículo 216.1 fija como regla que el recurso no suspende la ejecución del acto. El 216.2 permite a la autoridad suspenderla de oficio o a petición de parte si la ejecución pudiera causar perjuicios de imposible o difícil reparación, o si se aprecia un vicio de nulidad trascendente [p5].\n- **D (incorrecta):** el recurso de reconsideración es facultativo. El artículo 219 del TUO dispone que su no interposición no impide recurrir en apelación [conocimiento propio]. El artículo 207.1 lo enumera junto a la apelación sin hacerlo obligatorio [p14]. Para agotar la vía administrativa basta, por tanto, la apelación u otro recurso que cierre la vía, sin pasar por la reconsideración.",
+ "usage": {
+  "input_tokens": 12162,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 699,
+  "output_tokens_details": {
+   "thinking_tokens": 226
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 226,
+ "stop_reason": "end_turn"
+}

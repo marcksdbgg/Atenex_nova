@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q55",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 428 del Código Penal sanciona a quien inserta o hace insertar, en instrumento público, declaraciones falsas concernientes a hechos que deban probarse con el documento, con el objeto de emplearlo como si fueran verdaderas [a1]. La conducta punible es, por tanto, consignar declaraciones falsas sobre hechos que el documento está llamado a probar. Eso describe la alternativa D.\n\nHay una imprecisión en D: en la falsedad ideológica el documento es auténtico y lo falso es su contenido, de modo que lo que se afecta es la veracidad y no la autenticidad. Aun así, D es la única alternativa que no contradice el tipo, y por eso la elijo [conocimiento propio].\n\nLas demás son incorrectas:\n- **A:** el tipo exige que del uso del documento \"pueda resultar algún perjuicio\", así que no basta la sola inserción [a1]. Esa condición distingue este delito del 427, que exige lo mismo respecto al uso del documento falso [a2].\n- **B:** la edad de la compradora no es un hecho que deba probarse con la escritura de compraventa. Es un dato accesorio y sin relevancia jurídica, por lo que no hay falsedad típica [conocimiento propio].\n- **C:** la fecha de nacimiento sí es un hecho que debe probarse con la partida de nacimiento. Alterarla puede causar perjuicio, así que sí puede constituir delito, y la afirmación de que no lo es resulta errónea [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13526,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2031,
+  "output_tokens_details": {
+   "thinking_tokens": 1495
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1495,
+ "stop_reason": "end_turn"
+}

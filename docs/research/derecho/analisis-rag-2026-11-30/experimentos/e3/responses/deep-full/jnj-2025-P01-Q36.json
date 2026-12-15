@@ -1,0 +1,46 @@
+{
+ "case_id": "jnj-2025-P01-Q36",
+ "text": "Respuesta: A\n\n**Punto decisivo.** Las alternativas se distinguen por tres cosas: si la modalidad es simple o agravada, quiénes responden además de los funcionarios, y si el arbitraje queda dentro de la contratación pública.\n\n- **Modalidad.** El art. 384 CP (texto de la Ley 31178) tiene dos párrafos [a1]:\n  - El primero sanciona la colusión simple, que solo exige concertar para defraudar.\n  - El segundo sanciona la colusión agravada, que exige defraudar patrimonialmente al Estado mediante la concertación.\n  - Aquí hay concertación y un perjuicio patrimonial efectivo, porque el laudo obliga a pagar S/ 100 millones en mayores costos no justificados. Corresponde la agravada, lo que descarta B.\n- **Representante de Grischman SAC.** Es el \"interesado\" que concierta. Responde como partícipe, porque el art. 25 CP dice que el cómplice responde por el hecho del autor aunque no tenga la calidad especial del tipo [a2]. Los funcionarios ministeriales son autores por el art. 425 CP [a3]. C es incorrecta porque dice \"únicamente\" y deja fuera al representante.\n- **Persona jurídica.** El art. 1 de la Ley 30424 incluye el art. 384 CP entre los delitos por los que responde la empresa. Lo hace como responsabilidad administrativa autónoma, que se declara en el proceso penal.\n- **Árbitro.** El art. 384 alcanza la intervención \"en cualquier etapa\" de la contratación y \"cualquier operación a cargo del Estado\". El arbitraje de contratación pública es una etapa de la ejecución contractual y su laudo obliga a pagar con fondos públicos. La jurisdicción arbitral no exime de responsabilidad penal, como lo reconoce el propio TC en la sentencia que deja abierta la vía penal contra árbitros. D es una afirmación categórica y errada.\n\n**Reserva.** El enunciado no dice expresamente que Sebastián participara en la concertación. Mis búsquedas tampoco hallaron una norma ni un precedente que lo declare funcionario público a efectos penales. Elijo A por descarte: B, C y D tienen errores claros y A es la única compatible con el art. 384 CP, el art. 25 CP y la Ley 30424.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30424",
+    "numero": "1"
+   },
+   "chars": 665
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "árbitro colusión agravada funcionario público arbitraje contratación pública responsabilidad penal laudo"
+   },
+   "chars": 7412
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 32069 árbitros responsabilidad penal civil administrativa tribunal arbitral contrataciones públicas"
+   },
+   "chars": 6590
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "árbitro funcionario público a efectos penales colusión cohecho jurisdicción arbitral Corte Suprema"
+   },
+   "chars": 7715
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2312,
+  "cache_creation_input_tokens": 18365,
+  "cache_read_input_tokens": 19403
+ },
+ "usd": 0.0729,
+ "latency_s": 19.9,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

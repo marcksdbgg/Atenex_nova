@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q08",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nEn el derecho laboral peruano, la distinción entre conceptos remunerativos y no remunerativos no determina por sí sola si un concepto se computa para los beneficios sociales. Hay que revisar además otros elementos, como la regularidad y la naturaleza de cada beneficio.\n\n- **Concepto de remuneración:** el art. 6 del TUO del Decreto Legislativo 728 (D.S. 003-97-TR, Ley de Productividad y Competitividad Laboral) define remuneración como todo lo que el trabajador recibe por sus servicios, en dinero o en especie, siempre que sea de su libre disposición. El art. 7 enumera los conceptos no remunerativos: condiciones de trabajo, canastas de Navidad, gratificaciones extraordinarias, etc.\n\n- **Computabilidad según el beneficio:** las normas de cada beneficio exigen requisitos propios. Por ejemplo:\n  - **CTS:** el art. 9 del TUO de la Ley de CTS (D.S. 001-97-TR) computa la remuneración básica y todo concepto remunerativo regular. Las remuneraciones complementarias de naturaleza variable o imprecisa se computan si se perciben al menos tres meses en el período de seis.\n  - **Gratificaciones:** la Ley 27735 y su reglamento (D.S. 005-2002-TR) siguen un criterio similar de regularidad.\n  - **Vacaciones:** el D.Leg. 713 y el D.S. 012-92-TR aplican su propio criterio de cómputo.\n\n  Por tanto, un concepto remunerativo no se computa siempre para todos los beneficios, porque también debe evaluarse su regularidad. Esto confirma la alternativa B.\n\n**Por qué se descartan las demás:**\n- **A)** Es incorrecta por lo anterior: no todo concepto remunerativo es computable para todos los beneficios.\n- **C)** Es falsa. Un concepto no remunerativo puede entregarse de forma regular, como la movilidad o las condiciones de trabajo, y seguir siendo no remunerativo por su naturaleza legal (art. 7 del TUO del D.Leg. 728 y art. 19 del TUO de la Ley de CTS).\n- **D)** Es falsa. El paso del tiempo no convierte un concepto en remunerativo. Lo que importa es su naturaleza, es decir, si es contraprestación de libre disposición.",
+ "usage": {
+  "input_tokens": 592,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 852,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

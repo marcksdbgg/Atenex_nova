@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q41",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El artículo 9 de la Convención Interamericana para Prevenir, Sancionar y Erradicar la Violencia contra la Mujer («Convención de Belém do Pará») dispone que los Estados Parte tendrán especialmente en cuenta la situación de vulnerabilidad de la mujer en razón, entre otras, de su raza o condición étnica, de migrante, refugiada o desplazada. Añade que «en igual sentido se considerará a la mujer que es objeto de violencia cuando está embarazada, es discapacitada, menor de edad, anciana, o está en situación socioeconómica desfavorable o afectada por situaciones de conflictos armados o de privación de su libertad».\n\nLa alternativa B reproduce ese listado. Las demás lo alteran:\n- A limita la discapacidad a la estrictamente física.\n- C agrega «tener más de tres hijos», que la Convención no menciona.\n- D excluye el embarazo como causa de vulnerabilidad.\n\nLa Convención fue aprobada en el Perú por la Resolución Legislativa N.º 26583 (1996) y forma parte del derecho nacional conforme al artículo 55 de la Constitución.",
+ "usage": {
+  "input_tokens": 515,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 665,
+  "output_tokens_details": {
+   "thinking_tokens": 251
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 251,
+ "stop_reason": "end_turn"
+}

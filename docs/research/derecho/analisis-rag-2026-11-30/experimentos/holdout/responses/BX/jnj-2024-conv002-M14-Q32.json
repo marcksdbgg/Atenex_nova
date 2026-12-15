@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q32",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 105 del Código Penal enumera las medidas aplicables a las personas jurídicas cuando el delito se comete en el ejercicio de su actividad o usando su organización. Son la clausura temporal o definitiva de locales, la disolución y liquidación, la suspensión de actividades, la prohibición de realizar en el futuro actividades de la clase de aquellas en cuyo ejercicio se cometió, favoreció o encubrió el delito, y la multa [a1][p11].\n\n- **A) Clausura de locales o establecimientos.** Está prevista en el art. 105 inc. 1 CP. La doctrina del Acuerdo Plenario añade que el local debe haber servido para el delito [a1][p2].\n- **B) Disolución y liquidación.** Está prevista en el art. 105 inc. 2 CP. Es la sanción más grave y se reserva para personas jurídicas de fachada [a1][p2].\n- **D) Prohibición de actividades futuras.** Está prevista en el art. 105 inc. 4 CP [a1].\n- **C) Embargo temporal o definitivo de bienes muebles.** No figura entre las consecuencias accesorias del art. 105. El embargo es una medida real de aseguramiento de responsabilidades pecuniarias, ligada a la indagación de bienes embargables del imputado o del tercero civil (art. 302 CPP) [a2]. Las medidas preventivas del art. 313 CPP contra personas jurídicas son clausura, suspensión, administrador judicial, vigilancia judicial y anotación registral; el embargo tampoco está entre ellas [p6][p10].\n\nPor eso el embargo no es una consecuencia accesoria que se pueda imponer a las personas jurídicas.",
+ "usage": {
+  "input_tokens": 13746,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 768,
+  "output_tokens_details": {
+   "thinking_tokens": 165
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 165,
+ "stop_reason": "end_turn"
+}

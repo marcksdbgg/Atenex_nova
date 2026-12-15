@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q06",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- La regla general del art. 21 de la NLPT es que los medios probatorios se ofrecen únicamente en la demanda y en la contestación [a1].\n- La excepción permite ofrecerlos solo hasta el momento previo a la actuación probatoria, y únicamente si se refieren a hechos nuevos o a pruebas conocidas u obtenidas con posterioridad [a1].\n- La empresa presentó el certificado de defunción con su apelación, es decir, después de la audiencia de actuación probatoria y de la sentencia de primera instancia. Eso queda fuera de la oportunidad excepcional, así que la prueba es extemporánea [a1].\n- El art. 21 también dice que la presentación extemporánea no acarrea la nulidad de la sentencia apelada y que esos medios probatorios no pueden servir de fundamento de la sentencia. Por eso no debe admitirse [a1].\n- En segunda instancia, el art. 33 solo regula la audiencia de vista con exposición oral de los abogados. No prevé una nueva oportunidad para ofrecer prueba [a3].\n- La alternativa C es incorrecta porque que la prueba haya sido \"recién obtenida\" solo habilita su ofrecimiento hasta antes de la actuación probatoria, no en la apelación [a1].\n- La alternativa A es incorrecta porque no existe prohibición de presentar la historia clínica en un proceso laboral. Al contrario, el trabajador o sus sucesores deben probar la existencia de la enfermedad y del daño alegado [p7], [p8].\n- La alternativa D es incorrecta porque el propio art. 21 prevé una excepción [a1].",
+ "usage": {
+  "input_tokens": 14768,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1076,
+  "output_tokens_details": {
+   "thinking_tokens": 499
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 499,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q01",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Tipo penal:** el ocultamiento de activos de origen ilícito está tipificado en el **art. 2 del Decreto Legislativo 1106** (lavado de activos). Se imputa a título de dolo, que puede ser eventual, y el art. 10 permite probar el origen delictivo y el conocimiento por prueba indiciaria.\n- **Fundamento de la responsabilidad:** el Gerente General no responde por un deber específico de verificar cada depósito. Responde porque creó y promovió una política de apertura de cuentas que generaba un riesgo jurídicamente desaprobado. Esta es una competencia por organización, que fundamenta la autoría conforme al **art. 23 del Código Penal**. Si se lo viera como omisión, la base sería el **art. 13 del Código Penal**, por la posición de garante derivada de su dominio sobre la organización.\n- **Delegación:** delegar funciones en gerencias inferiores no elimina el deber de supervisión y control de quien dirige la entidad. Conserva un deber residual de vigilancia, y más aún cuando él mismo diseñó el sistema defectuoso.\n- **Normativa sectorial:** la **Ley 27693** (UIF-Perú) y la normativa de la SBS sobre prevención del lavado de activos (**Resolución SBS N.º 2660-2015**) imponen a las entidades financieras sistemas de prevención y debida diligencia (conocimiento del cliente). La alta dirección responde por su implementación.\n\nPor eso la defensa de que no tenía posición de garante no es válida. La alternativa B introduce un hecho no previsto en el caso, el de impedir la supervisión de los subordinados.",
+ "usage": {
+  "input_tokens": 761,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1103,
+  "output_tokens_details": {
+   "thinking_tokens": 509
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 509,
+ "stop_reason": "end_turn"
+}

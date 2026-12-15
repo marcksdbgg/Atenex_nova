@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv002-M9-Q38",
+ "text": "Respuesta: C\n\n**Punto decisivo.** La versión del colaborador solo puede sustentar los «graves y fundados elementos de convicción» del art. 268.a CPP si está corroborada. No basta por sí sola, y la corroboración no puede venir de otro aspirante a colaborador.\n\n**Normas que lo sustentan:**\n- **Art. 481-A CPP, modificado por la Ley 31990 (21/03/2024, anterior al examen).**\n  - Los numerales 1 y 2 permiten usar para pedir medidas coercitivas tanto los elementos de convicción de las diligencias de corroboración como la declaración del aspirante.\n  - Esa declaración debe ir acompañada de otros elementos de convicción del proceso especial, conforme al art. 158.2.\n  - El numeral 3 solo admite varias declaraciones de aspirantes si cada una está corroborada de manera independiente en su propia carpeta fiscal de colaboración.\n- **Art. 158.2 CPP.** La declaración de arrepentidos o colaboradores exige otras pruebas que la corroboren para imponer una medida coercitiva.\n- **Art. 473.1 y 473.10 CPP.** El Fiscal ordena las diligencias de corroboración, que la Policía puede ejecutar bajo su conducción. Está prohibido corroborar la declaración de un aspirante con la de otros aspirantes.\n\n**Alternativas:**\n- A es incorrecta, porque los arts. 158.2 y 481-A.2 exigen corroboración.\n- B es incorrecta, porque el art. 473.10 prohíbe corroborar con otros aspirantes.\n- C es la que recoge la exigencia vigente de corroboración mediante actos de investigación de la Fiscalía.\n- D no corresponde, porque C se ajusta a la norma.\n\nEl «No» inicial de C es impreciso, ya que la versión del colaborador sí puede servir si está corroborada. Aun así, es la opción que mejor refleja el art. 481-A y la pregunta alude a «la normativa actual». No encontré una fuente que confirme la clave oficial. Con la norma como único criterio, D queda como el riesgo residual.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "colaboración eficaz Ley 31990 declaración del colaborador corroboración medidas coercitivas prisión preventiva"
+   },
+   "chars": 7582
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "481-A"
+   },
+   "chars": 1334
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "473"
+   },
+   "chars": 5181
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1743,
+  "cache_creation_input_tokens": 23632,
+  "cache_read_input_tokens": 17278
+ },
+ "usd": 0.04,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q32",
+ "text": "Respuesta: B\n\n**Punto decisivo.** El peculado (art. 387 CP) es un delito especial de infracción de deber. Solo es autor el funcionario que tiene un vínculo funcional con los caudales, es decir, su percepción, administración o custodia por razón del cargo. El Acuerdo Plenario 2-2011/CJ-116 (fundamentos 10-11 y 19) fija el criterio para quien no tiene ese vínculo. El *extraneus* no puede ser autor, pero sí partícipe, como inductor o cómplice, y responde por el mismo delito (unidad de título de imputación). El art. 25, último párrafo, CP, incorporado por el D. Leg. 1351, lo confirma. El cómplice responde por el hecho del autor aunque en él no concurran los elementos especiales del tipo.\n\n**Alternativa C.** Es incorrecta. El alcalde Pablo Casas y el gerente municipal Eduardo Contreras tienen disponibilidad funcional sobre los fondos municipales. Además, utilizaron el crédito presupuestario en su propio beneficio, para pagar sus alquileres. Son los *intranei*, así que responden como autores (o coautores), no como cómplices.\n\n**Alternativa D.** Es incorrecta. La instigación (art. 24 CP) exige determinar dolosamente a otro a delinquir. Quien determinó a Daniel fue el alcalde, que le pidió el \"supuesto evento\". Daniel y Bryan no determinaron a nadie.\n\n**Alternativa B.** Es correcta. Daniel Manrique, jefe de imagen, no tiene vínculo funcional con los caudales. Su nota de pedido por un evento que sabía ficticio abrió el procedimiento que terminó en el crédito presupuestario. Sin ese aporte el hecho no se habría perpetrado como se perpetró. Eso es complicidad primaria (art. 25, primer párrafo, CP).\n\n**Alternativa A.** Es la menos sólida. La firma de Bryan Escudero en la nota de crédito se describe como un acto \"adicional\", que sigue al trámite ya iniciado. El enunciado tampoco dice que supiera que el evento era ficticio. Esa firma encaja mejor como asistencia secundaria (art. 25, segundo párrafo) que como auxilio indispensable. Esta valoración es mía: las fuentes consultadas no resuelven el caso concreto. Es una inferencia sobre cómo lee el examinador el verbo \"adicionalmente\" y las funciones de cada cargo.\n\n**Fuentes:** arts. 24, 25 y 387 CP; Acuerdo Plenario 2-2011/CJ-116.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado cómplice primario extraneus nota de pedido crédito presupuestario evento ficticio alcalde gerente municipal"
+   },
+   "chars": 8003
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado infracción de deber extraneus cómplice primario Acuerdo Plenario 2-2011/CJ-116 vinculación funcional caudales"
+   },
+   "chars": 8015
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado jefe de logística cómplice primario alcalde nota de crédito presupuestario evento no realizado deudas personales"
+   },
+   "chars": 8110
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2046,
+  "cache_creation_input_tokens": 18601,
+  "cache_read_input_tokens": 21667
+ },
+ "usd": 0.0713,
+ "latency_s": 15.9,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

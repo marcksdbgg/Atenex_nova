@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q04",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- La afirmación D es incorrecta por dos razones. El plazo de prescripción de la acción personal es de 10 años, según el Art. 2001 inc. 1 del Código Civil, y no de 5. Además, el mejor derecho de propiedad no es una acción personal. Se sustenta en un derecho real, la propiedad (Art. 923 CC), que no se extingue por el no uso.\n- Las demás afirmaciones son correctas:\n  - **A:** La acción es imprescriptible, igual que la reivindicatoria (Art. 927 CC). La propiedad no se pierde por prescripción extintiva.\n  - **B:** Por ser imprescriptible, no está sujeta a los plazos del Art. 2001 CC.\n  - **C:** La doctrina y la jurisprudencia la reconocen como una acción declarativa o de declaración de certeza, porque solo busca que se declare quién tiene el mejor título.\n  - **E:** Es correcta, porque en la reivindicación (Art. 923 y 927 CC) el juez debe comparar los títulos para determinar quién tiene el mejor derecho. Así lo ha sostenido la jurisprudencia, en particular el Pleno Casatorio Civil.",
+ "usage": {
+  "input_tokens": 310,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 856,
+  "output_tokens_details": {
+   "thinking_tokens": 424
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 424,
+ "stop_reason": "end_turn"
+}

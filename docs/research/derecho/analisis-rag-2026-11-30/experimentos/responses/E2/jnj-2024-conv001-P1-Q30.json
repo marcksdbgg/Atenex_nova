@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q30",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El enunciado A altera el texto del **artículo 139, inciso 1, de la Constitución Política del Perú**. Ese inciso dice: *\"La unidad y exclusividad de la función jurisdiccional. No existe ni puede establecerse jurisdicción alguna independiente, con excepción de la **militar y la arbitral**. No hay proceso judicial por comisión o delegación.\"* Las excepciones son la jurisdicción militar y la **arbitral**, no la electoral. Por eso el enunciado es incorrecto.\n\nLas demás alternativas reproducen correctamente el artículo 139:\n- **B)** Corresponde al inciso 3: debido proceso, tutela jurisdiccional y juez predeterminado por ley.\n- **C)** Corresponde al inciso 6: pluralidad de la instancia.\n- **D)** Corresponde al inciso 10: principio de no ser penado sin proceso judicial.",
+ "usage": {
+  "input_tokens": 431,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 489,
+  "output_tokens_details": {
+   "thinking_tokens": 160
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 160,
+ "stop_reason": "end_turn"
+}

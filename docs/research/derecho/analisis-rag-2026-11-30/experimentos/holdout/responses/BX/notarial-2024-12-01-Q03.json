@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q03",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl sistema español organiza el registro por folio real, con una hoja registral por cada finca. Su inscripción es en general declarativa o no convalidante, pues la propiedad se transmite por título y modo y la inscripción no es requisito para adquirir (la hipoteca es la excepción, ya que su inscripción es constitutiva). Por eso la afirmación C es correcta [conocimiento propio].\n\n- **A es incorrecta.** El sistema francés es de folio personal, no real. Además, su inscripción, por transcripción, es declarativa, no constitutiva [conocimiento propio].\n- **B es incorrecta.** El sistema alemán (Grundbuch) no se denomina Torrens; ese nombre corresponde al sistema australiano. El alemán es de inscripción constitutiva y de folio real, no declarativa [conocimiento propio].\n- **D es incorrecta,** porque A y B son falsas.\n\nLos TEXTOS aportados no traen esta clasificación de derecho comparado, así que respondo con conocimiento propio.",
+ "usage": {
+  "input_tokens": 12590,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 544,
+  "output_tokens_details": {
+   "thinking_tokens": 184
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 184,
+ "stop_reason": "end_turn"
+}

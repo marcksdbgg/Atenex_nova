@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q17",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** el artículo 165 del Código Tributario (TUO aprobado por D.S. N.º 133-2013-EF) establece que *\"la infracción será determinada en forma objetiva y sancionada administrativamente con penas pecuniarias, comiso de bienes, internamiento temporal de vehículos, cierre temporal de establecimiento u oficina de profesionales independientes y suspensión de licencias, permisos, concesiones o autorizaciones vigentes…\"*.\n\nComplementariamente, el artículo 164 define la infracción tributaria como toda acción u omisión que importe la violación de normas tributarias, siempre que esté tipificada en el Código o en otras leyes o decretos legislativos.\n\n**Por qué se descartan las demás opciones:**\n\n- **A, B y D:** para configurar la infracción no se evalúa la intencionalidad (dolo o fraude) ni el elemento subjetivo del infractor. Basta verificar que se cometió la conducta tipificada.\n- **E:** la pena privativa de libertad corresponde a los delitos tributarios, regulados por el D. Leg. N.º 813 (Ley Penal Tributaria) y previstos en el artículo 189 del Código Tributario. No corresponde a las infracciones, cuyas sanciones son solo administrativas.",
+ "usage": {
+  "input_tokens": 311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 619,
+  "output_tokens_details": {
+   "thinking_tokens": 165
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 165,
+ "stop_reason": "end_turn"
+}

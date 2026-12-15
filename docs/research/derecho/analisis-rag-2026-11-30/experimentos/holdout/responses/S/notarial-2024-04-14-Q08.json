@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q08",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Según la Ley de Títulos Valores (Ley 27287), el cheque contiene una orden de pago pura y simple. Esa orden la gira el librador contra una empresa del sistema financiero autorizada a recibir depósitos en cuenta corriente, y debe tener fondos disponibles en ella. Es lo que la ley denomina \"banco\" en sentido amplio. Cito de memoria los artículos del Título sobre el cheque (arts. 173 y ss., en especial el art. 173), sin haber verificado su numeración exacta.\n\n- **B es incorrecta.** El cheque es abstracto, pero la validez del título no depende de una relación de provisión válida. La falta de fondos no lo invalida, solo da lugar a consecuencias de rechazo, protesto o responsabilidad del girador.\n- **C es incorrecta.** El cheque no es un título cambiario como el pagaré. Es un instrumento de pago a la vista, sin función de crédito, y la ley lo regula con reglas propias. Solo en lo no previsto se aplican de forma supletoria normas de la letra de cambio.\n- **D es incorrecta,** porque A es correcta.",
+ "usage": {
+  "input_tokens": 422,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1201,
+  "output_tokens_details": {
+   "thinking_tokens": 793
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 793,
+ "stop_reason": "end_turn"
+}

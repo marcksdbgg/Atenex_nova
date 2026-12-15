@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q22",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nNo tengo los hechos completos del caso, así que supongo el planteamiento habitual: Carlos adquirió el departamento antes del matrimonio y compró la camioneta 4x4 durante la vigencia de la sociedad de gananciales. La respuesta depende de esa premisa.\n\n- **Departamento: bien propio.** El Código Civil, art. 302, inc. 1, establece que son bienes propios los que cada cónyuge aporta al iniciarse el régimen, es decir, los adquiridos antes del matrimonio.\n- **Frutos del departamento: bien social.** El art. 310 dispone que son bienes sociales los frutos de los bienes propios y del producto de los bienes sociales, incluidas las rentas del departamento.\n- **Camioneta 4x4: bien social.** Se adquirió a título oneroso durante el matrimonio. El art. 310 considera sociales los bienes no probados como propios, y el art. 311, inc. 1, presume sociales los bienes adquiridos durante el matrimonio salvo prueba en contrario.\n\nPor eso la secuencia correcta es propio – social – social.",
+ "usage": {
+  "input_tokens": 240,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 794,
+  "output_tokens_details": {
+   "thinking_tokens": 407
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 407,
+ "stop_reason": "end_turn"
+}

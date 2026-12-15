@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q27",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación.** El instrumento descrito es el **cheque**, regulado en la **Ley N.° 27287, Ley de Títulos Valores** (Sección Cuarta, arts. 172 y siguientes):\n\n- **Art. 172:** el cheque solo puede emitirse a cargo de un banco (empresa del sistema financiero autorizada), que actúa como girado.\n- **Art. 173:** para emitirlo se requiere que el emitente tenga fondos disponibles en una cuenta corriente con el banco girado, o autorización de sobregiro.\n- **Art. 174:** entre sus requisitos formales está la **orden pura y simple de pagar** una cantidad determinada de dinero, además del nombre del banco girado.\n\n**Descarte de las demás alternativas:**\n- **A) Pagaré (arts. 158 y ss.):** contiene una *promesa* de pago del emitente, no una orden dirigida a un tercero.\n- **C) Certificado bancario (arts. 237 y ss.):** lo emite el propio banco y acredita una obligación de este, no una orden del girador.\n- **D) Letra de cambio (arts. 119 y ss.):** contiene una orden de pago, pero el girado puede ser cualquier persona y no se exige una cuenta con fondos disponibles en una entidad financiera.",
+ "usage": {
+  "input_tokens": 354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 936,
+  "output_tokens_details": {
+   "thinking_tokens": 478
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 478,
+ "stop_reason": "end_turn"
+}

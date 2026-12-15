@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q30",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n\n- **Código Penal, artículo 28.** Clasifica las penas en privativas de libertad, **restrictivas de libertad**, limitativas de derechos y multa. La expulsión pertenece a las restrictivas de libertad, no a las limitativas de derechos. Por eso se descartan las alternativas A y D.\n\n- **Código Penal, artículo 30.** La pena restrictiva de libertad es la expulsión del país. Se aplica a extranjeros **después de cumplida la pena privativa de libertad** o de concedido un beneficio penitenciario, y queda prohibido su reingreso.\n\n- **Carácter accesorio.** La expulsión no se impone sola ni sustituye a la pena principal. Acompaña a la pena privativa de libertad que corresponde por el robo agravado (art. 189 del Código Penal) y se ejecuta después de ella. La doctrina nacional, por ejemplo Prado Saldarriaga, la califica como pena restrictiva de libertad de carácter accesorio. Esto descarta la alternativa B.\n\nA Mario, extranjero y coautor del robo agravado por su rol de contención, se le impone primero la pena privativa de libertad como pena principal. Luego corresponde la expulsión del país como pena restrictiva de libertad accesoria.",
+ "usage": {
+  "input_tokens": 644,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 849,
+  "output_tokens_details": {
+   "thinking_tokens": 395
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 395,
+ "stop_reason": "end_turn"
+}

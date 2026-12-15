@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q35",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\nLa alternativa C reproduce, en lo esencial, la finalidad del inventario que fija el **art. 763 del Código Procesal Civil**: *\"Cualquiera que tenga interés legítimo puede solicitar inventario, a fin de individualizar y establecer la existencia de bienes que se pretende asegurar\"*. El texto legal dice \"asegurar\" y la alternativa dice \"individualizar\", pero el núcleo coincide: individualizar y establecer la existencia de los bienes. Es la única opción que no contradice la norma.\n\nLas demás alternativas son incorrectas:\n\n- **A) Incorrecta.** El CPC no limita al solicitante el pedido de incluir bienes no señalados en la solicitud inicial. La inclusión o exclusión de bienes la puede promover cualquier interesado (arts. 767 y siguientes del CPC).\n- **B) Incorrecta.** El CPC sí prevé la valorización por peritos cuando se pide. Pero según mi lectura del art. 766, ese pedido se formula en la solicitud de inventario, no \"hasta antes de emitir la resolución final\". Conviene confirmar el texto exacto de ese artículo.\n- **D) Incorrecta.** La legitimación no se restringe a los familiares del propietario. El art. 763 la reconoce a *cualquiera que tenga interés legítimo*.",
+ "usage": {
+  "input_tokens": 366,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 833,
+  "output_tokens_details": {
+   "thinking_tokens": 360
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 360,
+ "stop_reason": "end_turn"
+}

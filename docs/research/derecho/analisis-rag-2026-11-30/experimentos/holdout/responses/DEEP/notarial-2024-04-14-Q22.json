@@ -1,0 +1,52 @@
+{
+ "case_id": "notarial-2024-04-14-Q22",
+ "text": "Respuesta: C\n\nNo pude identificar la sentencia en que se basa la pregunta. Elijo C por descarte y porque es la única alternativa que se apoya en el texto de la ley.\n\n**Fundamento de C.** El artículo 13 del TUO de la Ley 27806 dispone dos cosas:\n- La solicitud no obliga a la entidad a crear o producir información con la que no cuente o no tenga obligación de contar.\n- La ley no faculta a exigir que la entidad efectúe evaluaciones o análisis de la información que posee.\n\nEl pedido de José exige elaborar listados nuevos, clasificados por materia, por estado (en trámite o culminados) y por resultado (ganados o perdidos). También exige separar lo privado de lo público, lo que supone valorar la información. Esto puede verse como creación y análisis, no como entrega de documentos existentes.\n\n**Debilidad de C.** El mismo artículo 13 aclara que no es una limitación el procesamiento de datos preexistentes, salvo que implique recolectar o generar nuevos datos. El reglamento de 2017 (art. 16-A, D.S. 019-2017-JUS) lo condiciona a información en una base de datos electrónica o que la entidad deba gestionar en una. Si la Municipalidad tuviera esos datos en una base electrónica, la denegatoria sería discutible. Las cuatro alternativas afirman que la negativa no vulnera el derecho, de modo que la clave solo puede estar entre ellas.\n\n**Por qué descarto las otras:**\n- **A:** que la información esté disponible en otras webs no exime a la entidad que la posee de entregarla. Además, esas webs no ofrecen el listado clasificado que se pide.\n- **B:** el artículo 7 del TUO prohíbe exigir la expresión de causa. El derecho de acceso no exige \"relevancia pública decisiva\"; la información en poder de la entidad es pública salvo las excepciones de los artículos 15 a 17 (art. 13, inc. 2).\n- **D:** el costo administrativo no es causal de denegatoria. El solicitante solo asume el costo de reproducción (art. 13 y art. 20). El artículo 13 solo admite denegar por las excepciones de los artículos 15 a 17.\n\n**Fuente:** artículo 13 del TUO de la Ley 27806, modificado por el D. Leg. 1353.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Municipalidad de Piura relación de procesos judiciales ganados y perdidos acceso a la información pública hábeas data Tribunal Constitucional"
+   },
+   "chars": 7609
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "procesamiento de datos preexistentes no implica crear información artículo 13 Ley 27806 Tribunal Constitucional listado procesos judiciales"
+   },
+   "chars": 7983
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "solicitud relación de procesos judiciales iniciados por la municipalidad en trámite y culminados ganados y perdidos información pública no implica crear información"
+   },
+   "chars": 7559
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "STC hábeas data acceso información pública procuraduría municipal listado de procesos judiciales supresión información privada evaluaciones o análisis"
+   },
+   "chars": 7812
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L27806",
+    "numero": "13"
+   },
+   "chars": 2835
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3111,
+  "cache_creation_input_tokens": 33848,
+  "cache_read_input_tokens": 72822
+ },
+ "usd": 0.0652,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

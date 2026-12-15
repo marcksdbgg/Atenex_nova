@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q31",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl empleador es el responsable de declarar y pagar a la AFP, en la que está afiliado el trabajador, los aportes retenidos. Esto resulta del art. 34 del TUO de la Ley del SPP (D.S. 054-97-EF), cuyo texto recoge la Casación 3583-2009 [p3]. El pago hecho a la ONP no extingue la deuda frente a la AFP, porque se hizo a una entidad que no era la acreedora. La empresa debe pagar entonces a la AFP todos los conceptos que componen el aporte, y no solo las comisiones. Estos conceptos son el aporte al fondo, la prima de seguro y la comisión (art. 30 del D.L. 25897, citado en [p18]) [conocimiento propio]. A ello se suman los intereses moratorios y recargos por el pago tardío, que la norma prevé para los aportes no pagados en su oportunidad [conocimiento propio].\n\nLas demás alternativas fallan por estas razones:\n- **A:** limita la deuda a las comisiones, cuando la obligación comprende todos los conceptos del aporte.\n- **B:** la obligación frente a la AFP no depende de que la empresa acredite lo pagado a la ONP. Ese pago equivocado lo puede reclamar o regularizar la empresa con la ONP por su cuenta [conocimiento propio].\n- **D:** excluye los intereses por haberse pagado a la ONP, pero los intereses compensan la mora frente a la AFP, no frente a la ONP.\n\nLa sustentación de los intereses y de la devolución por la ONP proviene de mi conocimiento del régimen del SPP. Los textos recuperados solo respaldan la regla general de que el empleador debe pagar a la AFP del afiliado.",
+ "usage": {
+  "input_tokens": 12834,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1194,
+  "output_tokens_details": {
+   "thinking_tokens": 584
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 584,
+ "stop_reason": "end_turn"
+}

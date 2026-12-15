@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q32",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n- **D es correcta.** La Ley 27942, Ley de prevención y sanción del hostigamiento sexual, modificada por el D. Leg. 1410, regula las medidas de protección durante el procedimiento (art. 17). Su Reglamento, el D.S. 014-2019-MIMP, las desarrolla (art. 19). Entre ellas está la rotación o el cambio de lugar de trabajo de la persona denunciada, además de otras como la suspensión temporal con goce de haber. Por eso, ante una denuncia, sí se puede cambiar de lugar de trabajo a la persona denunciada.\n- **A es falsa.** El hostigamiento sexual sí es causal justificada de despido. Constituye falta grave conforme al art. 25 del T.U.O. del D. Leg. 728 (LPCL, D.S. 003-97-TR), y la Ley 27942 prevé el despido como sanción.\n- **B es falsa.** La normativa no exige que la autoridad de trabajo apruebe los procedimientos de investigación. El empleador los conduce mediante su comité de intervención, según la Ley 27942 y su Reglamento. La autoridad de trabajo solo fiscaliza.\n- **C es falsa.** La norma no ordena cambiar de lugar de trabajo a quien denuncia. Solo puede rotarse a la víctima si lo solicita o consiente, para evitar su revictimización.",
+ "usage": {
+  "input_tokens": 551,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1059,
+  "output_tokens_details": {
+   "thinking_tokens": 559
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 559,
+ "stop_reason": "end_turn"
+}

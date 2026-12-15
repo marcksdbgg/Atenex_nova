@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q08",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La independencia judicial tiene dos dimensiones, según la jurisprudencia del Tribunal Constitucional peruano (por ejemplo, STC Exp. N.° 0023-2003-AI/TC y STC Exp. N.° 2465-2004-AA/TC):\n\n- **Dimensión externa:** el juez es independiente frente a otros poderes del Estado o a actores externos (Ejecutivo, Legislativo, poderes privados, medios de comunicación, etc.).\n- **Dimensión interna:** la independencia se predica también frente a los propios órganos del Poder Judicial. Ningún órgano jerárquicamente superior, como la Corte Suprema, ni ningún otro órgano de la administración judicial puede influir en la decisión de un juez inferior en un caso concreto. Se exceptúa el control legítimo que ejercen las instancias superiores mediante los recursos impugnatorios, dentro del proceso.\n\n**Base normativa:**\n- Constitución Política del Perú, art. 139 inc. 2: ninguna autoridad puede avocarse a causas pendientes ante el órgano jurisdiccional ni interferir en el ejercicio de sus funciones.\n- Constitución Política del Perú, art. 146 inc. 1: garantiza la independencia de los magistrados en el ejercicio de su función.\n- Texto Único Ordenado de la Ley Orgánica del Poder Judicial, art. 16: ningún magistrado puede ser obligado a decidir en determinado sentido por sus superiores. Los superiores sólo pueden revisar sus resoluciones por la vía de los recursos.\n\nLas dimensiones \"objetiva\" y \"subjetiva\" corresponden a la imparcialidad judicial, no a la independencia. Por eso la respuesta es la **dimensión interna**.",
+ "usage": {
+  "input_tokens": 308,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 632,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

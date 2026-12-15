@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv001-P8-Q21",
+ "text": "Respuesta: B\n\n**Norma decisiva.** ESSALUD no demanda como administrado. Es la entidad que pide anular una resolución del Tribunal del Servicio Civil, que es un tribunal regido por ley especial y resuelve en última instancia administrativa. El art. 18.2 del TUO de la Ley 27584 (texto según el D. Leg. 1067) lo regula así: cuando la ley faculta a la entidad a iniciar el proceso contencioso administrativo, \"el plazo será el establecido en la Ley de Procedimiento Administrativo General, salvo disposición legal que establezca plazo distinto\".\n\nEse plazo está en el art. 202.5 de la Ley 27444, que hoy figura como 202.5 en el texto de la LPAG recuperado con la búsqueda (con la redacción del D. Leg. 1452). El apartado dice: \"También procede que el titular de la Entidad demande su nulidad en la vía de proceso contencioso administrativo, siempre que la demanda se interponga dentro de los tres años siguientes de notificada la resolución emitida por el consejo o tribunal.\" Por esa remisión, la regla de los tres meses del art. 18.1 no se aplica a la entidad. No pude comprobar el texto del art. 202.5 vigente en 2012. Mi recuerdo es que ya preveía los tres años desde el D. Leg. 1029, de 2008.\n\n**Aplicación al caso.** El TSC notificó su resolución el 31/07/2012 y la demanda se presentó el 14/12/2012. Han pasado menos de cinco meses, muy por debajo de los tres años, así que la demanda está en plazo.\n\n**Alternativas descartadas.**\n- **A:** aplica el plazo de tres meses, que es el del administrado.\n- **C:** sí existe un plazo, porque no hay excepción para este caso.\n- **D:** la ley no prevé un plazo de quince días.\n\n**Observación.** La alternativa B dice \"desde que se puso fin a la vía administrativa\". En rigor el plazo corre desde la notificación de la resolución del tribunal, pero B es la única compatible con la norma.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L27584",
+    "numero": "18"
+   },
+   "chars": 2213
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPAG",
+    "numero": "213"
+   },
+   "chars": 325
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "demanda contencioso administrativa entidad contra resolución Tribunal del Servicio Civil plazo tres años nulidad de oficio lesividad"
+   },
+   "chars": 7822
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3071,
+  "cache_creation_input_tokens": 22059,
+  "cache_read_input_tokens": 16038
+ },
+ "usd": 0.0445,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

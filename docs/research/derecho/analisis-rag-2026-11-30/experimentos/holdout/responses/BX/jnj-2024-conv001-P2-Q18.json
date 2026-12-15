@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q18",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- Sofía es hija de Erick y por tanto heredera forzosa, con derecho a la legítima [a1][a3].\n- La desheredación solo es válida si el testador expresa claramente la causal en el testamento. Si se dispone \"sin expresión de causa, o por causa no señalada en la ley, o sujeta a condición, no es válida\" [p5].\n- Solo la desheredación \"fundada en causa falsa es anulable\" [p5]. Aquí Erick no indicó ningún motivo, así que no hay causa falsa que discutir, y la anulabilidad (D) queda descartada. El vicio es de invalidez, es decir, nulidad, y no de anulabilidad.\n- La acción de petición de herencia (A) está pensada para el heredero que no posee los bienes y demanda a quien los posee a título sucesorio [a7]. La reivindicatoria (B) corresponde al propietario que reclama un bien determinado [a6]. Ninguna encaja como acción principal frente a una cláusula de desheredación inválida.\n- Sofía puede contradecir la desheredación, derecho que se extingue a los dos años desde la muerte del testador o desde que conoce el contenido del testamento [p3]. El testamento ológrafo solo produce efectos tras su comprobación judicial y protocolización [a5].\n- Por tanto, la acción que corresponde es la nulidad de la desheredación, que afecta el testamento en lo que priva a Sofía de su legítima. Es una lectura del examen, no una solución expresa del texto: estrictamente, la invalidez recae sobre la cláusula de desheredación y no sobre todo el testamento [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13983,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1270,
+  "output_tokens_details": {
+   "thinking_tokens": 697
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 697,
+ "stop_reason": "end_turn"
+}

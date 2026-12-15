@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q34",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma aplicable.** El artículo 129-A del Código Penal (incorporado por la Ley N.° 31146 de 2021, antes artículo 153) tipifica la trata mediante varias conductas alternativas: captar, transportar, trasladar, acoger, recibir o retener a la víctima. Cada verbo tiene un contenido propio.\n\n**Fundamento.** El Acuerdo Plenario N.° 06-2019/CJ-116 interpreta así esos verbos:\n- **Transportar**: desplazar físicamente a la víctima de un lugar a otro.\n- **Trasladar**: entregar o traspasar el control o dominio que se tiene sobre la víctima a otra persona. Esto es lo que afirma la alternativa D.\n\n**Por qué se descartan las demás:**\n- **A)** El Acuerdo Plenario N.° 3-2011/CJ-116 identificó como bien jurídico la **libertad personal**, no la dignidad. Fue el Acuerdo Plenario N.° 06-2019/CJ-116 el que reorientó la tutela hacia la dignidad humana.\n- **B)** Trasladar y transportar son modalidades típicas distintas, no sinónimos.\n- **C)** Atribuye al \"transporte\" el contenido que corresponde al \"traslado\". Transportar es desplazar físicamente a la víctima, no traspasar su control.",
+ "usage": {
+  "input_tokens": 731,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 779,
+  "output_tokens_details": {
+   "thinking_tokens": 299
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 299,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q12",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\n- **Qué describe el enunciado.** La participación obligatoria de dos o más sujetos como una misma parte es un litisconsorcio necesario. El artículo 93 del Código Procesal Civil lo regula así: cuando la decisión afecta de manera uniforme a todos los litisconsortes, solo será válida si todos comparecen o son emplazados, según se trate de litisconsorcio activo o pasivo. Las alternativas C y D quedan descartadas porque se refieren a otras instituciones: la acumulación objetiva (art. 83 CPC) y la denuncia civil (art. 102 CPC).\n\n- **Por qué pasivo y no activo.** Aquí hay cierta ambigüedad, porque el artículo 93 contempla ambas modalidades y el enunciado no indica si la parte es demandante o demandada. Elijo la A porque el litisconsorcio necesario pasivo es la manifestación típica de esa obligatoriedad:\n  - Nadie puede ser obligado a demandar. Por eso la doctrina discute la existencia real de un litisconsorcio necesario activo.\n  - En cambio, la demanda sí debe dirigirse obligatoriamente contra todos los codemandados cuya relación sustantiva es inescindible. Si falta alguno, el juez debe integrarlo emplazándolo de oficio (arts. 95 y 96 CPC). Si no lo hace, se produce la invalidez del proceso o la imposibilidad de un pronunciamiento válido sobre el fondo (art. 121 CPC).\n\nSi la clave oficial del examen admitiera las dos modalidades, la B también encajaría en la definición general. La A es la opción más consistente con la noción de participación obligatoria.",
+ "usage": {
+  "input_tokens": 257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1140,
+  "output_tokens_details": {
+   "thinking_tokens": 538
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 538,
+ "stop_reason": "end_turn"
+}

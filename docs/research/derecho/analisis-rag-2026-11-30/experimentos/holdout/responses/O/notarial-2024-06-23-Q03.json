@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q03",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Enunciado I (correcto).** El Reglamento del Registro de Sociedades (Res. N.° 200-2001-SUNARP/SN), en su artículo sobre aportes dinerarios (art. 32, según recuerdo la numeración), exige acreditar el aporte en dinero insertando en la escritura pública el documento expedido por una empresa bancaria o financiera del sistema financiero nacional. Ese documento debe constar el depósito o abono en una cuenta a nombre de la sociedad. Concuerda con el art. 25 de la Ley General de Sociedades (LGS).\n\n**Enunciado II (incorrecto).** Para bienes muebles no inscritos, el mismo Reglamento (art. 33, sobre aportes no dinerarios) exige que la escritura pública indique que el bien ha sido **entregado** a la sociedad. No basta decir que ha sido \"transferido\". En los muebles, la transferencia de propiedad se produce con la tradición (art. 947 del Código Civil), y lo que el Registro verifica es la efectividad de la entrega.\n\n**Enunciado III (incorrecto).** El Reglamento solo admite la constancia del gerente general de haber recibido el título endosado cuando se trata de títulos valores o documentos de crédito **a cargo de terceros**, en concordancia con el art. 30 de la LGS. Ese supuesto no comprende los títulos a cargo del propio aportante, que no generan una entrega efectiva de valor a la sociedad.\n\nPor tanto, solo el enunciado I es correcto. La numeración exacta de los artículos del Reglamento conviene verificarla, pero los criterios sustantivos son los expuestos.",
+ "usage": {
+  "input_tokens": 476,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2231,
+  "output_tokens_details": {
+   "thinking_tokens": 1650
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1650,
+ "stop_reason": "end_turn"
+}

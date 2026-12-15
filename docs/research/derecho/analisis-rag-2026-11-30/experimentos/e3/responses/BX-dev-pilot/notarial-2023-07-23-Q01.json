@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q01",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- Las partes pactaron expresamente que Carlos puede resolver si Antonio no paga una armada. Es una cláusula resolutoria expresa, que el art. 1430 del Código Civil permite cuando la prestación incumplida está \"establecida con toda precisión\" [a1].\n- Según el mismo art. 1430, la resolución opera de pleno derecho cuando la parte interesada comunica a la otra que quiere valerse de la cláusula [a1]. Carlos solo necesita comunicar a Antonio que resuelve en virtud de esa cláusula, sin demanda judicial. [a1]\n- La regla del art. 1561, que exige tres armadas impagas para pedir la resolución, es supletoria [p3]. Las partes pueden pactar otra cosa, así que no es un obstáculo. [conocimiento propio]\n- A es incorrecta. Con cláusula resolutoria expresa no se exige un incumplimiento \"grave\" aparte de lo pactado. La gravedad se evalúa en la resolución por incumplimiento del art. 1428, no aquí. [conocimiento propio]\n- B es incorrecta. La demanda judicial corresponde a la vía del art. 1428 [a2], y no es necesaria cuando hay cláusula resolutoria expresa. [a1]\n- D es incorrecta. La carta notarial con plazo de quince días corresponde a la resolución por intimación del art. 1429 [a3]. Es un mecanismo distinto del art. 1430. [a1]",
+ "usage": {
+  "input_tokens": 13613,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 734,
+  "output_tokens_details": {
+   "thinking_tokens": 215
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 215,
+ "stop_reason": "end_turn",
+ "latency_s": 5.5
+}

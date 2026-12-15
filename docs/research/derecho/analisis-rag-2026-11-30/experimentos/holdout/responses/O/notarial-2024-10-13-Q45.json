@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q45",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Norma aplicable:** Código Civil peruano, Libro de Sucesiones, título sobre las deudas de la herencia. Cito el **art. 879** según mi memoria del texto, por lo que conviene verificarlo en la edición oficial: *\"El heredero o legatario que fuera acreedor del causante, conserva los derechos derivados de su crédito, sin perjuicio de la consolidación que pueda operarse.\"*\n\n- **I. Correcta.** Es lo que dice la norma: el heredero o legatario acreedor conserva su crédito frente a la masa hereditaria. Puede cobrarlo como cualquier otro acreedor, con sus garantías y preferencias.\n\n- **II. Incorrecta.** La norma dice \"consolidación que *pueda* operarse\", lo que indica que no es automática. Mientras exista masa hereditaria separada, el patrimonio del causante no se confunde con el del heredero. Además, el heredero solo responde de las deudas hasta donde alcancen los bienes de la herencia (art. 661 C.C.). La consolidación de los arts. 1300-1301 C.C. requiere que confluyan efectivamente en una misma persona las calidades de acreedor y deudor, y eso no ocurre de pleno derecho por el solo hecho de heredar.\n\n- **III. Incorrecta.** Si el crédito se paga o asegura, la obligación se extingue por pago (o queda garantizada), no por consolidación. En el caso del aseguramiento ni siquiera hay extinción de la relación obligatoria original. El enunciado confunde los efectos del pago con los de la consolidación (art. 1301 C.C.) y presenta como efecto necesario algo que la norma solo admite como eventual.\n\nPor tanto, solo el enunciado I es correcto.",
+ "usage": {
+  "input_tokens": 311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1351,
+  "output_tokens_details": {
+   "thinking_tokens": 734
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 734,
+ "stop_reason": "end_turn"
+}

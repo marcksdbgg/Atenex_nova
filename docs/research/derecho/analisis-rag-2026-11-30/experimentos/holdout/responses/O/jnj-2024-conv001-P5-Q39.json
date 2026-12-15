@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q39",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación:**\n\n- **Constitución, art. 200 (último párrafo):** el ejercicio del hábeas corpus no se suspende durante los regímenes de excepción. Si se restringen derechos suspendidos, el juez examina la **razonabilidad y proporcionalidad** del acto restrictivo concreto. Por eso no cabe declarar improcedente la demanda (C).\n\n- **Código Procesal Constitucional (Ley 31307), art. 23:** reitera que los procesos constitucionales no se suspenden en estados de excepción y ordena el control de razonabilidad y proporcionalidad de las medidas aplicadas.\n\n- **Constitución, art. 137.1:** el estado de emergencia permite restringir o suspender la libertad y seguridad personales, la inviolabilidad de domicilio y la libertad de tránsito. Pero esa suspensión no ampara detenciones arbitrarias. En el caso:\n  - Juan fue detenido solo por \"estar presente\" en la zona allanada, sin indicios ni antecedentes, y no se halló prueba alguna.\n  - Estuvo retenido tres días, más allá del plazo de 48 horas del art. 2.24.f de la Constitución, sin ser puesto a disposición del juez.\n  - Se le negó el acceso a un abogado, en contra del derecho de defensa (art. 139.14 de la Constitución).\n  \n  La medida es irrazonable y desproporcionada. Por ello no procede declarar infundada la demanda (B).\n\n- **Convención Americana sobre Derechos Humanos, art. 27.2, y Opiniones Consultivas OC-8/87 y OC-9/87 de la Corte IDH:** las garantías judiciales indispensables, como el hábeas corpus y el control judicial de la detención, no pueden suspenderse ni siquiera en estados de excepción.\n\n- **Por qué no la D:** el juez de hábeas corpus controla el acto lesivo concreto, no la validez del decreto que declara la emergencia. La declaración es una decisión política del Ejecutivo según el art. 137 de la Constitución y su eventual cuestionamiento corresponde a otra vía, como la acción popular. Por eso no corresponde declarar inconstitucional el estado de emergencia.\n\nPor tanto, la demanda debe declararse **fundada** por vulneración de la libertad personal y de los derechos conexos de defensa y debido proceso.",
+ "usage": {
+  "input_tokens": 798,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1469,
+  "output_tokens_details": {
+   "thinking_tokens": 633
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 633,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2025-11-16-Q33",
+ "text": "Respuesta: D\n\n- **Norma decisiva:** el artículo 17, inciso a), del Decreto Legislativo del Notariado (D. Leg. 1049) prohíbe al notario autorizar instrumentos públicos en los que se concedan derechos o se impongan obligaciones a él, a su cónyuge, a sus ascendientes o descendientes, o a sus parientes consanguíneos o afines dentro del cuarto y segundo grado, respectivamente. Comprobé el texto con la herramienta. El artículo 27, que apareció primero, solo trata del deber de advertir los efectos legales, y no resuelve el caso.\n- **Cómputo del parentesco:** el Código Civil cuenta el parentesco colateral subiendo hasta el tronco común y bajando hasta el otro pariente. Del notario se sube a su padre y al abuelo común (2 grados) y se baja al tío y al primo (2 grados más). El primo hermano es, por tanto, pariente consanguíneo colateral en cuarto grado. Esta aplicación del Código Civil la tomé de mi conocimiento, porque no la verifiqué con la herramienta.\n- **Aplicación al caso:** en la compraventa el comprador adquiere la propiedad del bien, es decir, el instrumento le concede derechos. Como el comprador está dentro del cuarto grado de consanguinidad, el notario tenía prohibido autorizar la escritura.\n- **Alternativas descartadas:**\n  - A es incorrecta porque la prohibición no exige que el derecho se conceda al notario. Basta con que se conceda a un pariente dentro del grado.\n  - B es incorrecta porque el cuarto grado de consanguinidad sí está comprendido.\n  - C y E son incorrectas porque el primo hermano es pariente por consanguinidad, no por afinidad.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "17"
+   },
+   "chars": 2267
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notario impedido de ejercer la función notarial parientes dentro del cuarto grado de consanguinidad o segundo de afinidad"
+   },
+   "chars": 7705
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1130,
+  "cache_creation_input_tokens": 9902,
+  "cache_read_input_tokens": 5161
+ },
+ "usd": 0.0371,
+ "latency_s": 8.9,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

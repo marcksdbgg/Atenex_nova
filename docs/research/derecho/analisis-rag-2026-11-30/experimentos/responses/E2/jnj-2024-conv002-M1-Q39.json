@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q39",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El **artículo 425-A del Código Penal peruano** define, para efectos de la ley penal, quiénes son funcionarios o servidores públicos extranjeros. Fue incorporado por la Ley N.° 31591. Esa definición comprende a quienes ejercen un cargo o función pública para un Estado extranjero. También incluye expresamente a los **funcionarios o agentes de una organización internacional pública**, es decir, a quienes ejercen funciones o roles en organismos internacionales.\n\nPor ello, Juan, que trabaja en un organismo internacional humanitario, tiene la condición de **funcionario o servidor público extranjero**. Su conducta, recibir dinero de una empresa para actuar violando sus obligaciones, puede analizarse a la luz de los delitos de corrupción con alcance transnacional, como el cohecho activo transnacional del **art. 397-A del CP**.\n\nLas alternativas A, C y D quedan descartadas porque contradicen el texto expreso del art. 425-A.",
+ "usage": {
+  "input_tokens": 708,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 673,
+  "output_tokens_details": {
+   "thinking_tokens": 315
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 315,
+ "stop_reason": "end_turn"
+}

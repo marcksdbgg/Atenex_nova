@@ -1,0 +1,56 @@
+{
+ "case_id": "notarial-2024-12-01-Q06",
+ "text": "Respuesta: D\n\n- **Juez competente.** En materia sucesoria, el competente es el juez del último domicilio del causante en el país, y esa competencia es improrrogable (art. 19 CPC). Miguel vivía y murió en Chiclayo, así que el competente es el juez de Chiclayo. El domicilio de los hijos en Lima y su acuerdo no cambian la regla. Para eso habría hecho falta una competencia prorrogable, y esta no lo es.\n- **Por qué no es el art. 23 CPC.** Ese artículo fija la competencia por el domicilio de quien promueve el proceso no contencioso, pero lo hace \"salvo disposición legal en contrario\". El art. 19 es esa disposición especial.\n- **Consecuencia de la incompetencia.** La incompetencia territorial improrrogable se declara de oficio al calificar la demanda (art. 35 CPC, modificado por la Ley 30293). El texto recuperado de ese artículo no dice que el juez remita lo actuado. Que la consecuencia sea la remisión al órgano competente, y no el rechazo, lo tomo de mi conocimiento del CPC y no de una fuente que haya podido verificar.\n- **Por qué no A.** La incompetencia no figura entre las causales de inadmisibilidad. Además, el art. 831 CPC, que regula la admisibilidad de la solicitud de sucesión intestada, solo exige documentos y no menciona la competencia. Recuerdo que el art. 426 CPC es el que fija esas causales, pero no lo consulté.\n- **Por qué no C.** La legitimidad para obrar es un atributo de las partes, no del juez. Y desde la Ley 30293 la incompetencia ya no es causal de improcedencia (art. 427 CPC, texto recuperado).\n- **Por qué no B.** No se exige que soliciten todos los hijos. Cualquier heredero o interesado puede pedir la declaratoria de herederos. El art. 831 CPC no impone la presentación conjunta. Mi referencia a que basta \"cualquier interesado\" proviene de memoria y del análisis previo, no de una fuente verificada.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "19"
+   },
+   "chars": 230
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "427"
+   },
+   "chars": 1184
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "35"
+   },
+   "chars": 464
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "815"
+   },
+   "chars": 413
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "831"
+   },
+   "chars": 995
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 3190,
+  "cache_creation_input_tokens": 20220,
+  "cache_read_input_tokens": 35361
+ },
+ "usd": 0.0448,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

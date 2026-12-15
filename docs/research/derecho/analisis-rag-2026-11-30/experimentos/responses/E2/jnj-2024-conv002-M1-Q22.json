@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q22",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:**\n\n- **Código Procesal Penal (D. Leg. 957), art. 450.1:** \"La incoación de un proceso penal, en los supuestos del artículo 99 de la Constitución, sólo podrá tener lugar previa resolución acusatoria del Congreso\". Ese es el requisito de procedibilidad del proceso especial por delitos de función atribuidos a altos funcionarios.\n- **Constitución Política del Perú, arts. 99 y 100:** los congresistas están entre los altos funcionarios que gozan de antejuicio por infracción constitucional o delito cometido en el ejercicio de sus funciones. Si el Congreso declara que hay lugar a formación de causa, emite la resolución acusatoria. Con ella, el Fiscal de la Nación formula denuncia ante la Corte Suprema.\n- **Reglamento del Congreso, art. 89:** regula el procedimiento de acusación constitucional.\n\nEn el caso, Carmelo exige a sus trabajadores el 25% del sueldo y despide a Mario por dejar de pagar. Estos hechos pueden encuadrar en concusión u otro delito funcional cometido en el ejercicio del cargo. Por eso, primero se requiere la resolución acusatoria del Congreso.\n\n**Por qué se descartan las demás:**\n\n- **B)** No es necesario que el funcionario haya dejado el cargo. El antejuicio procede durante el mandato y hasta cinco años después de cesar (art. 99 de la Constitución).\n- **C)** Los indicios suficientes no bastan por sí solos para incoar el proceso. Siempre se exige la resolución acusatoria del Congreso.\n- **D)** La denuncia constitucional no es exclusiva del agraviado. Pueden presentarla los congresistas, el Fiscal de la Nación o cualquier persona directamente agraviada (art. 89 del Reglamento del Congreso).",
+ "usage": {
+  "input_tokens": 612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 800,
+  "output_tokens_details": {
+   "thinking_tokens": 133
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 133,
+ "stop_reason": "end_turn"
+}

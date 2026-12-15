@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 100 del Código Civil dispone que la fundación se constituye mediante escritura pública \"por una o varias personas naturales o jurídicas, indistintamente, o por testamento\" [a1 trae el art. 99; el art. 100 consta en p19]. Por tanto, basta un solo fundador, sea persona natural o jurídica.\n\nLas demás personas jurídicas civiles no tienen esa regla. La asociación es una \"organización estable de personas naturales o jurídicas\" (art. 80 CC) [a2], lo que exige pluralidad de miembros. La sociedad se constituye \"cuando menos por dos socios\" (art. 4 LGS) [p9].\n\n- **A** es incorrecta porque la fundación no exige pluralidad de fundadores.\n- **B** es incorrecta por el mismo motivo, y además el art. 100 admite expresamente a las personas jurídicas como fundadoras.\n- **D** es incorrecta porque contradice el art. 100, que permite constituirla por una sola persona.",
+ "usage": {
+  "input_tokens": 12159,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 565,
+  "output_tokens_details": {
+   "thinking_tokens": 212
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 212,
+ "stop_reason": "end_turn"
+}

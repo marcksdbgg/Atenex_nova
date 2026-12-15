@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q39",
+ "text": "Respuesta: A\n\nEl Fiscal de Prevención del Delito no debería continuar el procedimiento. La búsqueda en las fuentes no encontró una norma ni un criterio que decida directamente este caso. La respuesta se apoya en la Constitución, el Código Penal y el Código Civil.\n\n- **Matías es capaz y actúa con libertad.** Tiene 50 años y, según el art. 42 del Código Civil, toda persona mayor de dieciocho años tiene plena capacidad de ejercicio. Dejar el hogar conyugal es ejercicio de su libre desarrollo (Const., art. 2, inc. 1) y de su libertad de residencia. Por eso no hay base para evaluar su salud mental, lo que descarta B.\n- **No hay delito de exposición a peligro.** El art. 125 del Código Penal protege a menores de edad o a personas incapaces de valerse por sí mismas que estén bajo protección o cuidado del agente. Un adulto capaz que se va voluntariamente queda fuera de ese tipo, lo que descarta C.\n- **No hay riesgo que prevenir.** El Ministerio Público vela por la prevención del delito (Const., art. 159; LOMP, art. 1). Matías se presentó ante el Fiscal y confirmó que se fue por su voluntad, así que no hay desaparición ni hecho punible. El procedimiento preventivo pierde su objeto.\n\nSobre A frente a D: la objeción a A es que el abandono injustificado de la casa conyugal por más de dos años continuos sí es causal de separación de cuerpos (CC, art. 333, inc. 5). Pero esa consecuencia no se da aquí, porque no ha pasado ese plazo. Además, se discute en un proceso familiar y no ante la Fiscalía de Prevención. Es una responsabilidad civil futura y eventual. Frente a ese hecho, A es la alternativa que mejor se ajusta al caso, y D solo sería la clave si se leyera A de forma excesivamente literal. No pude contrastar esta elección con la clave oficial del examen.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscalía de Prevención del Delito procedimiento preventivo desaparición de personas mayor de edad voluntad"
+   },
+   "chars": 8022
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "333"
+   },
+   "chars": 1589
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscalías de Prevención del Delito funciones reglamento Ministerio Público personas desaparecidas"
+   },
+   "chars": 7810
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "persona mayor de edad capaz que abandona su hogar voluntariamente no constituye desaparición libertad de residencia"
+   },
+   "chars": 8100
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2055,
+  "cache_creation_input_tokens": 30000,
+  "cache_read_input_tokens": 41419
+ },
+ "usd": 0.0519,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

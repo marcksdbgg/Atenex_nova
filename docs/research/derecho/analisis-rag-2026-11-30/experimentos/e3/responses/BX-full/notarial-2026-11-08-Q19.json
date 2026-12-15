@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q19",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa situación descrita es una transacción extrajudicial: se celebra antes del proceso, para evitar el pleito que podría promoverse [a5].\n\n- **A es incorrecta.** El Código Civil solo exige que la transacción conste por escrito, bajo sanción de nulidad, o que se presente por petición al juez que conoce el litigio [a4]. La legalización de firmas ante secretario es un requisito de la transacción judicial, o de la extrajudicial que se presenta dentro de un proceso abierto [p14].\n- **C es incorrecta.** La homologación por el juez corresponde a la transacción judicial, que es la que pone fin a un proceso ya iniciado [p1]. Aquí no hay proceso.\n- **D es incorrecta.** El segundo párrafo del artículo 1302 permite que, con las concesiones recíprocas, se creen, regulen, modifiquen o extingan relaciones diversas de las que fueron objeto de la controversia [a5]. Esa restricción solo rige para la transacción judicial [p3][p15].\n- **B es correcta.** Transigir implica disponer de derechos patrimoniales [a1], y el poder general solo comprende actos de administración [a3]. Por eso quien actúa en nombre de la empresa necesita poder especial para transigir. Además, si la transacción supone disponer de bienes o gravarlos, el encargo debe constar en forma indubitable y por escritura pública, bajo sanción de nulidad [a2]. En el texto de los artículos 155 y 156 me baso para esta conclusión, pero no tengo a la vista el artículo del Código que regule expresamente el poder para transigir [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13535,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1586,
+  "output_tokens_details": {
+   "thinking_tokens": 1009
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1009,
+ "stop_reason": "end_turn"
+}

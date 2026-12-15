@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q27",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Por qué es ordinario (B).** Se aplica la Nueva Ley Procesal del Trabajo, Ley 29497. Su art. 2.2.a dispone que el proceso abreviado laboral procede para la reposición solo cuando se plantea como pretensión principal única. Aquí los trabajadores acumulan a la reposición una indemnización por daño moral, así que la reposición ya no es única. La demanda sigue entonces la regla general del art. 2.1, que remite a los juzgados especializados de trabajo en proceso ordinario laboral, y el art. 2.1.a comprende expresamente las pretensiones de impugnación de despido.\n\n- **Por qué no es C.** El proceso abreviado exige que la reposición sea la única pretensión principal. Con la acumulación del daño moral, esa condición no se cumple.\n\n- **Por qué no es A.** El despido fraudulento sí existe en el derecho peruano. Fue desarrollado por el Tribunal Constitucional en la STC Exp. 976-2001-AA/TC (Llanos Huasco) y reiterado en la STC Exp. 206-2005-PA/TC (Baylón). Procede cuando se imputan al trabajador hechos falsos o inexistentes, o se vulnera el debido procedimiento. La jurisprudencia laboral ordinaria también lo admite, y el art. 2.1 de la Ley 29497 permite su discusión en vía ordinaria, junto con el despido incausado y el nulo.\n\n- **Por qué no es D.** La conciliación extrajudicial previa no es requisito de la demanda laboral. La Ley 26872 (Ley de Conciliación) y su TUO excluyen las pretensiones laborales de la conciliación obligatoria. Además, la Ley 29497 no la exige para demandar.",
+ "usage": {
+  "input_tokens": 488,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1328,
+  "output_tokens_details": {
+   "thinking_tokens": 695
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 695,
+ "stop_reason": "end_turn"
+}

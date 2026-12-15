@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q35",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl caso es una demanda de alimentos de un hijo extramatrimonial no reconocido, es decir, de un \"hijo alimentista\" conforme al art. 415 del Código Civil. Este artículo permite reclamar pensión al que tuvo relaciones sexuales con la madre en la época de la concepción [a4]. La pretensión es solo de alimentos y no se propone accesoriamente a otra, como la filiación.\n\nEl art. 96 del Código de los Niños y Adolescentes (modificado por la Ley 29824) dice que el Juez de Paz Letrado es competente para conocer la demanda de fijación, aumento, reducción, extinción o prorrateo de alimentos. Lo es \"sin perjuicio de la cuantía de la pensión, la edad o la prueba sobre el vínculo familiar\" [a2].\n\nLas otras alternativas no corresponden:\n- **Juez de Paz (C):** solo es competente, a elección del demandante, cuando el entroncamiento está acreditado de manera indubitable. Aquí no lo está, pues Félix niega la paternidad y el hijo no ha sido reconocido ni declarado [a2].\n- **Juez de Familia (B):** conoce el caso solo en segundo grado, cuando el proceso fue de conocimiento del Juez de Paz Letrado [a2]. El art. 547 del Código Procesal Civil también atribuye a los Jueces de Paz Letrados los asuntos del inciso 1) del art. 546, que incluye alimentos [a1].\n- **Sala de Familia (D):** no es juez de primera instancia para este tipo de demanda [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 757,
+  "output_tokens_details": {
+   "thinking_tokens": 191
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 191,
+ "stop_reason": "end_turn"
+}

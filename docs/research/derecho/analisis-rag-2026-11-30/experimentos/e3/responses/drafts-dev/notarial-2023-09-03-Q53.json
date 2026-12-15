@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q53",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- El embargo inscrito no impide que el propietario transfiera el bien. La transferencia se inscribe y el adquirente asume el bien con la carga, porque el embargo sigue a la finca y es oponible a terceros. Así se desprende de los artículos 656 y siguientes del Código Procesal Civil (embargo en forma de inscripción) y de los efectos de la publicidad registral.\n- La omisión en la escritura de uno o varios embargos no es un defecto que impida la inscripción. El registrador califica la legalidad del título y la validez del acto, conforme al artículo 2011 del Código Civil y al artículo 32 del TUO del Reglamento General de los Registros Públicos. No debe observar ni tachar por una supuesta discrepancia entre el asiento y lo declarado por las partes sobre las cargas. Por eso no corresponden A ni B.\n- El artículo 2012 del Código Civil consagra el principio de publicidad material: se presume, sin admitir prueba en contrario, que toda persona tiene conocimiento del contenido de las inscripciones. El comprador no puede alegar desconocimiento de los embargos. Estos se mantienen vigentes aunque la escritura no los mencione.\n- No procede D. Los embargos solo se cancelan por mandato judicial o por las causales legales de cancelación (artículo 2020 y siguientes del Código Civil), no por la inscripción de la compraventa.",
+ "usage": {
+  "input_tokens": 483,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 904,
+  "output_tokens_details": {
+   "thinking_tokens": 404
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 404,
+ "stop_reason": "end_turn"
+}

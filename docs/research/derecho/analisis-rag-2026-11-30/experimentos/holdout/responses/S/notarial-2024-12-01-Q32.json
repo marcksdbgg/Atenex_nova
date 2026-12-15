@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q32",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nJustificación: el artículo 1627 del Código Civil peruano, ubicado en el contrato de mutuo, establece que \"el mutuatario adquiere la propiedad del bien materia del mutuo\", y por tanto asume los riesgos y las consecuencias que recaen sobre un propietario. Esa regla está en la línea de los artículos 1603 (mutuo: transferencia de propiedad del bien) y 1904 (la pérdida de un bien por caso fortuito recae sobre su dueño).\n\nAplicado a las alternativas:\n\n- A) Es correcta. El mutuatario es propietario del bien, de modo que la mejora le corresponde a él.\n- B) Es correcta. El deterioro sobreviniente es de cargo del mutuatario, quien ya es dueño.\n- D) Es correcta. La destrucción del bien (por ejemplo, por caso fortuito) la soporta el mutuatario, porque el riesgo se traslada con la propiedad (*res perit domino*). Su obligación de restituir un bien de la misma especie y calidad no se extingue por la pérdida.\n- C) Es incorrecta. Una vez entregado el bien, el mutuante deja de ser propietario y solo tiene un derecho de crédito a la restitución. Por eso no le corresponde la mejora sobreviniente.\n\nLa afirmación incorrecta es la C.",
+ "usage": {
+  "input_tokens": 313,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 471,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

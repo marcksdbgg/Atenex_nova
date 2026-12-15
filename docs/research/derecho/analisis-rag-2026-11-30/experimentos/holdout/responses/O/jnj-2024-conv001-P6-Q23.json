@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q23",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Transferencia por consentimiento (art. 949 del Código Civil).** La obligación de enajenar un inmueble determinado hace al acreedor propietario, salvo disposición legal o pacto distinto. Además, la compraventa es un contrato consensual (arts. 1352 y 1529 del CC): se perfecciona cuando las partes acuerdan sobre el bien y el precio. Mario adquirió la propiedad el 14 de julio de 1999, con el contrato privado, antes de casarse el 16 de agosto de 1999.\n\n- **La escritura pública no es constitutiva (arts. 1412 y 1549 del CC).** La compraventa de inmuebles no exige escritura bajo sanción de nulidad. Su otorgamiento solo formaliza un contrato que ya existía, por lo que su fecha (17 de setiembre de 1999) no determina cuándo se adquirió el bien. Por eso es incorrecta la alternativa A.\n\n- **El bien es propio (art. 302, incisos 1 y 2, del CC).** Son bienes propios los que cada cónyuge aporta al iniciarse la sociedad de gananciales. También lo son los adquiridos a título oneroso durante el régimen cuando la causa de la adquisición es anterior a este. Aquí la causa (el contrato privado) es anterior al matrimonio. Que parte del precio se pagara después no cambia la naturaleza del bien, por lo que la alternativa B es incorrecta (además, menciona a \"José\", que no es parte del caso). Como máximo, podría dar lugar a un reembolso a favor de la sociedad.\n\n- **La alternativa D es incorrecta.** La intervención o no de Adriana en la escritura no define si el bien es propio o social. Lo que lo define es el momento y la causa de la adquisición.\n\nPor tanto, el inmueble es bien propio de Mario.",
+ "usage": {
+  "input_tokens": 678,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 877,
+  "output_tokens_details": {
+   "thinking_tokens": 224
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 224,
+ "stop_reason": "end_turn"
+}

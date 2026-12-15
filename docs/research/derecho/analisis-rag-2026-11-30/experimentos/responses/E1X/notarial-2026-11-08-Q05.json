@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q05",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl poder fuera de registro es un instrumento extraprotocolar. El notario solo certifica la firma del otorgante o el acto, y no extiende una escritura pública en su protocolo. Por eso no existe una matriz archivada en el protocolo del notario original que haya que modificar o a la que haya que añadir una nota marginal. A diferencia de lo que ocurre con la escritura pública, no hay razón para que la renuncia pase por el mismo notario.\n\nLa renuncia es una declaración unilateral del apoderado, que se comunica al poderdante. Por eso cualquier notario puede certificarla y cursar la comunicación correspondiente.\n\nEsto se apoya en el Decreto Legislativo 1049, Ley del Notariado, en las disposiciones sobre el poder fuera de registro (art. 117 y siguientes) y su revocación o renuncia. No he podido verificar el número exacto del artículo que regula la renuncia, así que conviene confirmarlo en el texto vigente.\n\nLas demás alternativas son incorrectas:\n- **A:** la Ley del Notariado no establece una «competencia universal automática» para modificar registros de otras provincias.\n- **B:** no existe una «mutabilidad absoluta» que haga innecesaria toda certificación notarial.\n- **C:** los Colegios de Notarios no centralizan estos poderes en un registro único que extinga la competencia del notario que intervino.",
+ "usage": {
+  "input_tokens": 514,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1443,
+  "output_tokens_details": {
+   "thinking_tokens": 956
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 956,
+ "stop_reason": "end_turn"
+}

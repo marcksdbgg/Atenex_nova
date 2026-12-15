@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q25",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: B**\n\n**Sustento:**\n\n- **B (correcta).** La Ley 26662, Ley de Competencia Notarial en Asuntos No Contenciosos, incluye entre los asuntos de trámite notarial la convocatoria a junta obligatoria anual y a junta general. La Ley General de Sociedades (Ley 26887) regula la convocatoria en los arts. 117 y 119 para la S.A. Esas reglas se aplican por remisión a la junta de socios de la S.R.L. (LGS, arts. 286 y ss.). Por eso los socios de una S.R.L. pueden pedir la convocatoria ante notario. No pude verificar de memoria el número exacto del artículo de la Ley 26662 que lo sustenta.\n- **A (incorrecta).** No basta la mera solicitud. Hay que acreditar que el órgano encargado (directorio o gerencia) no convocó, ya sea por negativa o por no atender el pedido en el plazo legal (LGS, art. 119).\n- **C (incorrecta).** El requisito del 20% rige para la junta general solicitada a pedido de socios. Para la junta obligatoria anual basta la solicitud de cualquier accionista cuando no se convocó dentro del plazo (LGS, arts. 114 y 119).\n- **D (incorrecta).** Si hay oposición, el notario no la resuelve. Cesa su intervención y remite lo actuado al juez (Ley 26662, art. 6).",
+ "usage": {
+  "input_tokens": 398,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3345,
+  "output_tokens_details": {
+   "thinking_tokens": 2839
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2839,
+ "stop_reason": "end_turn"
+}

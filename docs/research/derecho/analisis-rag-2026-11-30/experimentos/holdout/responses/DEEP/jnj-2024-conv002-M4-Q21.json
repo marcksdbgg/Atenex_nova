@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M4-Q21",
+ "text": "Respuesta: B\n\n**Punto decisivo.** Hay que decidir si los hechos encajan en discriminación (art. 323 CP), tortura (art. 321 CP) o exposición a peligro de persona dependiente (art. 128 CP). La alternativa C cita ese delito por su nombre, y su texto lo sé de memoria; las fuentes consultadas no lo trajeron.\n\n- **B es la correcta.** El art. 323 CP sanciona al que realiza actos de distinción, exclusión o restricción que anulan o menoscaban el ejercicio de un derecho reconocido en la Constitución o en tratados. El motivo puede ser el sexo, la condición de salud «o cualquier otro motivo». Aquí a Sara se le negó primero la atención de emergencia y luego se la condicionó a un pago. Después se la insultó («asesina») y se la amenazó con denuncia por haber tenido un aborto. Eso restringe su derecho a la salud por su condición de mujer y su estado de salud. Quienes actúan son servidores públicos de un hospital del MINSA, lo que activa el segundo párrafo del art. 323 (pena de dos a cuatro años e inhabilitación). Es un juicio de subsunción: la clave no cita un criterio jurisprudencial vinculante que lo resuelva.\n- **A es incorrecta.** El art. 321 CP, tras el D. Leg. 1351, exige infligir «dolores o sufrimientos graves» o aplicar un método tendente a menoscabar la personalidad. Los insultos, el condicionamiento del pago y el aviso de una denuncia no alcanzan esa intensidad. Tampoco hay un acto de tormento dirigido a causar sufrimiento. La caída fue un accidente al intentar huir. Las agravantes de gestación y muerte del art. 321 solo operan si la tortura ya se configura.\n- **C es incorrecta.** El art. 128 CP exige una persona colocada bajo la autoridad, dependencia o vigilancia del agente, a la que se priva de cuidados indispensables o se somete a trabajos excesivos o inadecuados. Sara era una adulta capaz de valerse por sí misma y no estaba en una relación de dependencia. Que el personal solo observara su caída se acerca más a la omisión de auxilio del art. 127, que no se ofrece como alternativa.\n- **D es incorrecta,** porque ni A ni C se sostienen.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "discriminación artículo 323 Código Penal personal de salud negar atención emergencia obstétrica aborto espontáneo denuncia"
+   },
+   "chars": 7691
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tortura artículo 321 Código Penal dolores o sufrimientos graves elemento típico funcionario público trato cruel"
+   },
+   "chars": 7716
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2749,
+  "cache_creation_input_tokens": 24961,
+  "cache_read_input_tokens": 17764
+ },
+ "usd": 0.0467,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

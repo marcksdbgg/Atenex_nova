@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q13",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación (Código Civil peruano):**\n\n- **Artículo 700 (revocación del testamento cerrado).** El testamento cerrado queda revocado si el testador lo retira de la custodia del notario. En ese caso, la restitución debe constar en un **acta notarial extendida en el registro**, **con indicación de la foja donde corre**. El acta la firman el testador, dos testigos y el notario.\n- **Artículo 802.** Reitera que el testamento cerrado queda revocado cuando el testador lo retira del poder del notario.\n\n**Por qué se descartan las demás:**\n\n- **A es falsa:** el testamento cerrado sí puede revocarse, entre otras formas, retirándolo de la custodia notarial.\n- **B es falsa:** el acta de restitución es obligatoria.\n- **C es falsa:** la norma exige expresamente indicar la foja donde corre.",
+ "usage": {
+  "input_tokens": 342,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1124,
+  "output_tokens_details": {
+   "thinking_tokens": 815
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 815,
+ "stop_reason": "end_turn"
+}

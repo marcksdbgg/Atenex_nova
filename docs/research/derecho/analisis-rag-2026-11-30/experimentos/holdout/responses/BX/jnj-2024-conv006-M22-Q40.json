@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M22-Q40",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl Decreto Legislativo 1373 (extinción de dominio), en su artículo 33.2, dispone: «Contra esta sentencia sólo procede el recurso de apelación, que tendrá efecto suspensivo» [p13]. Por tanto, si se declara fundada la demanda contra Martina, ella solo puede apelar.\n\n- El Reglamento (DS 007-2019-JUS) refuerza esta regla: contra la sentencia de segunda instancia no procede recurso alguno y las resoluciones que resuelven apelación y reposición son inimpugnables [p17]. Con ello queda descartada la casación (B) contra lo resuelto en apelación.\n- La queja (A) no procede contra la sentencia de primera instancia, porque el recurso de apelación sí está previsto y no es declarado inadmisible [conocimiento propio].\n- La reposición (D) procede contra decretos, no contra sentencias [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13173,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 386,
+  "output_tokens_details": {
+   "thinking_tokens": 57
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 57,
+ "stop_reason": "end_turn"
+}

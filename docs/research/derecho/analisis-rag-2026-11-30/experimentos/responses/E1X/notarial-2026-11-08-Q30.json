@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q30",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La alternativa B es incorrecta porque el poder para enajenar o gravar bienes del poderdante no puede constar en simple carta poder con firma legalizada, sin importar la cuantía. El artículo 156 del Código Civil exige que ese encargo conste en forma indubitable y por **escritura pública**, bajo sanción de nulidad. La Ley del Notariado (Decreto Legislativo 1049, en sus normas sobre poderes) permite la carta poder con firma legalizada solo para actos que no requieren esa formalidad. Por eso no existe la excepción de \"media UIT\" que plantea la opción.\n\nLas demás alternativas son correctas según la Ley del Notariado (D. Leg. 1049), en el capítulo sobre poderes:\n- **A)** Ante notario se pueden otorgar poder en escritura pública, poder fuera de registro y carta poder con firma legalizada.\n- **C)** El notario lleva un índice cronológico de los poderes otorgados fuera de registro.\n- **D)** La modificación, sustitución o revocación del poder puede otorgarse ante otro notario, que debe comunicarlo al notario original.\n\nNo pude verificar con certeza los números exactos de artículo de la Ley del Notariado para A, C y D, pero el sustento de B, que es la opción incorrecta, es el artículo 156 del Código Civil.",
+ "usage": {
+  "input_tokens": 363,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1923,
+  "output_tokens_details": {
+   "thinking_tokens": 1445
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1445,
+ "stop_reason": "end_turn"
+}

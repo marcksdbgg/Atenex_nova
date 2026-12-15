@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q55",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El artículo 428 del Código Penal peruano sanciona al que inserta o hace insertar en un instrumento público declaraciones falsas sobre hechos que deben probarse con el documento, con el fin de emplearlo como si fueran verdaderas. En la primera modalidad, la de inserción, el delito se consuma con esa sola inserción. No exige que se produzca un perjuicio efectivo, y la finalidad de uso es un elemento subjetivo del tipo. La exigencia de que del uso \"pueda resultar algún perjuicio\" figura en el segundo párrafo del artículo, que regula a quien hace uso del documento. El bien jurídico protegido es la fe pública y la confianza social en la veracidad de lo que consta en los documentos públicos.\n\n**Por qué no son correctas las demás:**\n- **B)** La edad que declara una compradora en una escritura de compraventa no es un hecho que deba probarse con ese documento, es decir, no es un dato que el documento esté llamado a acreditar. Por eso no se configura el tipo.\n- **C)** Cambiar la fecha de nacimiento en una partida de nacimiento sí puede generar perjuicio, por lo que la afirmación de que no constituye delito es incorrecta.\n- **D)** La falsedad ideológica no afecta la autenticidad del documento, que es genuino y fue emitido por quien corresponde, sino la veracidad de su contenido. Afectar la autenticidad es propio de la falsedad material (art. 427 CP). Por eso esta alternativa es incorrecta.\n\nDejo una salvedad: la discusión doctrinal sobre el perjuicio en la primera modalidad del art. 428 no es del todo pacífica. Elijo A porque es la única que no contiene un error evidente.",
+ "usage": {
+  "input_tokens": 476,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1580,
+  "output_tokens_details": {
+   "thinking_tokens": 961
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 961,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q03",
+ "text": "Respuesta: D\n\n**A) Correcta.** El Primer Pleno Casatorio Civil (Cas. 1465-2007-Cajamarca) define la legitimidad para obrar activa como la «posición habilitante para formular una pretensión», que «surge de la afirmación de ser titular de un derecho». Al resolver la excepción, el juez no debe juzgar el fondo ni si el demandado es la persona obligada en la relación sustantiva. Esas cuestiones se resuelven en la sentencia. Leo «posesión» como un error de redacción por «posición». En el caso, la demandante afirma ser la nueva propietaria y pide la penalidad por la ocupación posterior al vencimiento. El art. 1708 del Código Civil regula justamente la situación del adquirente del bien arrendado. Que ella no haya suscrito el contrato no le quita legitimidad, de modo que el juzgado confundió legitimidad con prueba de la relación sustantiva.\n\n**B) Correcta.** El art. I del Título Preliminar del CPC garantiza la tutela jurisdiccional efectiva «con sujeción a un debido proceso». Su afectación se sanciona con nulidad conforme a los arts. 122 (última parte) y 171 del CPC. El Octavo Pleno Casatorio (Cas. 3006-2015-Junín) lo confirma al decir que la contravención de la debida motivación «causa la nulidad de la resolución».\n\n**C) Correcta.** El debido proceso incluye obtener una resolución fundada en derecho y motivada. Lo sustentan el art. 139 inc. 5 de la Constitución, el art. 12 del TUO de la LOPJ, el art. 50 inc. 6 del CPC y los arts. 122 incs. 3 y 4 del CPC.\n\nLas tres afirmaciones son correctas, por lo que corresponde D.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "legitimidad para obrar activa no es necesario ser titular del derecho posición habilitante para demandar excepción"
+   },
+   "chars": 8052
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "afectación del derecho a la tutela jurisdiccional efectiva y debido proceso causal de nulidad resolución motivada casación"
+   },
+   "chars": 8111
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1233,
+  "cache_creation_input_tokens": 15154,
+  "cache_read_input_tokens": 7904
+ },
+ "usd": 0.0518,
+ "latency_s": 10.0,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

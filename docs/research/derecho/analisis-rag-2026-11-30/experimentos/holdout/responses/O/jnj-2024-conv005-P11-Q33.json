@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q33",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\nLa consignación judicial de beneficios sociales es un asunto **no contencioso**. El empleador no demanda a nadie; solo busca liberarse válidamente de su obligación de pago poniendo los montos a disposición de los trabajadores en sede judicial.\n\n**Base normativa:**\n\n- **Ley N.° 29497, Nueva Ley Procesal del Trabajo, art. 1, numeral 3:** atribuye a los **juzgados de paz letrados** (laborales) la competencia para conocer los asuntos no contenciosos, **sin importar la cuantía**.\n- **Ley N.° 29497, capítulo del proceso no contencioso:** regula la tramitación de estos asuntos ante el juez de paz letrado y remite supletoriamente al Código Procesal Civil.\n- **Código Procesal Civil, arts. 802 y siguientes:** regulan el ofrecimiento de pago y la consignación como proceso no contencioso.\n- **Código Civil, arts. 1251 y siguientes:** establecen que el deudor se libera mediante el pago por consignación.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A)** El juzgado especializado de trabajo conoce procesos contenciosos (ordinario y abreviado de mayor cuantía, impugnación de laudos, etc.), no los no contenciosos.\n- **C)** Sunafil es una autoridad administrativa inspectiva y no tramita consignaciones judiciales.\n- **D)** El Banco de la Nación solo recibe el depósito judicial (certificado de consignación) que ordena el juzgado. No es la autoridad ante la que se tramita el procedimiento.",
+ "usage": {
+  "input_tokens": 557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1127,
+  "output_tokens_details": {
+   "thinking_tokens": 550
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 550,
+ "stop_reason": "end_turn"
+}

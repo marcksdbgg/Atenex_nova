@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q11",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 11.1 del TUO de la Ley de Represión de Conductas Anticompetitivas incluye entre las prácticas colusorias horizontales no solo los acuerdos y decisiones, sino también las «prácticas concertadas» entre competidores que tengan por objeto o efecto restringir, impedir o falsear la competencia [a1]. Por eso no se exige un contrato formal ni una declaración expresa de voluntad.\n\nLa norma no describe literalmente la presunción por paralelismo. Esa construcción viene de la doctrina y la práctica de Indecopi, donde el paralelismo de conducta por sí solo no prueba la concertación. Se exige además que ese comportamiento paralelo, consciente y coordinado, no tenga una explicación económica racional independiente, como la reacción a costos comunes o a condiciones del mercado [conocimiento propio].\n\nLas demás alternativas fallan:\n- **A)** La presencia de multinacionales es irrelevante para configurar la práctica [conocimiento propio].\n- **B)** La falta de innovación tecnológica no revela concertación por sí misma [conocimiento propio].\n- **D)** Una variación simultánea de precios puede deberse a factores comunes del mercado, como el costo de insumos o el tipo de cambio. Sin descartar esas explicaciones, no basta para configurar la práctica [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15148,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 632,
+  "output_tokens_details": {
+   "thinking_tokens": 152
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 152,
+ "stop_reason": "end_turn"
+}

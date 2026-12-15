@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q31",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Norma:** el peculado está en el **art. 387 del Código Penal**. Sanciona al funcionario o servidor público que se apropia o utiliza caudales o efectos cuya percepción, administración o custodia le están confiados por razón de su cargo. El texto vigente es el modificado por la Ley 31178 (2021).\n- **Por qué B es correcta:** el peculado es un delito especial de infracción de deber. La autoría no depende del dominio del hecho, sino de la vulneración del deber especial de lealtad y de correcta administración del patrimonio estatal. Ese deber surge de la relación funcional entre el funcionario y los caudales. Esta es la línea de la jurisprudencia suprema (Acuerdo Plenario 4-2005/CJ-116 y Acuerdo Plenario 3-2016/CIJ-116) y de la doctrina dominante, que sigue la teoría de los delitos de infracción de deber de Roxin.\n- **Por qué descarto A:** si el delito fuera de dominio de hecho, bastaría con controlar materialmente la sustracción. El tipo exige, en cambio, un deber especial del autor.\n- **Por qué descarto C:** el art. 387 exige que los caudales estén confiados al agente por razón de su cargo. Un funcionario sin esa relación funcional no responde como autor de peculado.\n- **Por qué descarto D:** quien solo presta auxilio o coopera, sin tener esa relación funcional con los caudales, no es autor. Responde como partícipe (cómplice o instigador) conforme a los **arts. 25 y 26 del Código Penal**. En el caso, es la regla que se aplicaría a quienes firmaron la nota de crédito sin tener a su cargo la administración de esos fondos.",
+ "usage": {
+  "input_tokens": 631,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1300,
+  "output_tokens_details": {
+   "thinking_tokens": 679
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 679,
+ "stop_reason": "end_turn"
+}

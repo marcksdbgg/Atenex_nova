@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q29",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El despido nulo es el que, según la legislación laboral peruana, produce como efecto la reposición del trabajador junto con el pago de las remuneraciones devengadas.\n\n- **TUO del D. Leg. 728, Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR), art. 29:** enumera las causales de despido nulo, como afiliación sindical, representación de trabajadores, discriminación, embarazo o represalia por reclamos.\n- **Art. 34, segundo párrafo:** si el despido es nulo, el trabajador tiene derecho al pago de la indemnización o a la reposición, según lo que corresponda.\n- **Art. 40:** reconoce el pago de las remuneraciones devengadas en caso de despido nulo.\n\nLos despidos incausado y fraudulento fueron desarrollados por el Tribunal Constitucional (Exp. 1124-2001-AA/TC y Exp. 976-2001-AA/TC). La reposición procede por la vía del amparo, pero esos pronunciamientos no los vinculan con el pago de remuneraciones devengadas como el art. 40 lo hace con el despido nulo. El despido indirecto (art. 35) y el injustificado dan lugar a indemnización (art. 38), no a reposición.",
+ "usage": {
+  "input_tokens": 227,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 864,
+  "output_tokens_details": {
+   "thinking_tokens": 410
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 410,
+ "stop_reason": "end_turn"
+}

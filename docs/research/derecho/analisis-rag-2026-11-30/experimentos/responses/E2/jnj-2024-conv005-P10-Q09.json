@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q09",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\nEl núcleo del conflicto es si Editorial Luna Llena sigue siendo titular de derechos patrimoniales exclusivos y vigentes sobre los poemas, o si estos ya están en dominio público, como alega Estrella Fugaz. Solo si la titularidad sigue vigente procede ordenar el cese y la indemnización. La regulación está en el Decreto Legislativo N.º 822, Ley sobre el Derecho de Autor:\n\n- **Derechos exclusivos (arts. 30 y 31):** el titular del derecho patrimonial tiene el derecho exclusivo de autorizar o prohibir la reproducción y distribución de la obra.\n- **Transferencia a la editorial (art. 88 y siguientes, incluido el contrato de edición):** los derechos patrimoniales pueden cederse por escrito. El juez debe verificar si el contrato con Cecilia Campos transfirió válidamente esos derechos a Luna Llena y con qué alcance.\n- **Duración (art. 52):** el derecho patrimonial dura toda la vida del autor y 70 años después de su muerte. Este plazo se cuenta desde el fallecimiento, no desde la publicación original.\n- **Dominio público (art. 57):** la obra solo pasa al dominio público al vencer ese plazo. Por eso el argumento de Estrella Fugaz basado en las fechas de publicación debe evaluarse frente a esta regla.\n- **Acciones del titular (art. 194 y siguientes):** permiten pedir el cese de la actividad ilícita y una indemnización por daños, pero solo a quien acredite la titularidad.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A:** la fecha de publicación es, a lo sumo, un dato accesorio. No define por sí sola la vigencia del derecho, que depende de la vida del autor más 70 años.\n- **C:** la popularidad de los poemas es jurídicamente irrelevante.\n- **D:** solo serviría como elemento parcial para analizar el alcance o la exclusividad de la cesión. No resuelve la controversia central, que es la titularidad vigente del derecho.",
+ "usage": {
+  "input_tokens": 600,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1426,
+  "output_tokens_details": {
+   "thinking_tokens": 682
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 682,
+ "stop_reason": "end_turn"
+}

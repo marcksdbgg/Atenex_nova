@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q14",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa norma aplicable es el **Código Penal peruano, Título XIX, Capítulo I (Falsificación de documentos), arts. 427 y siguientes**. El **art. 427** sanciona a quien hace, en todo o en parte, un documento falso o adultera uno verdadero, **siempre que de su uso pueda resultar perjuicio**. Esto abarca el caso planteado: un documento auténtico al que se incorpora información falsa es una adulteración (falsedad material), y su uso ante una entidad pública con fines de beneficio indebido encaja en el tipo.\n\nElementos clave:\n\n- **El bien jurídico es la fe pública**, es decir, la confianza en la autenticidad y veracidad de los documentos en el tráfico jurídico. Por eso lo central es que la alteración fraudulenta sea **idónea para afectar esa confianza y producir efectos jurídicos** (valor probatorio o relevancia jurídica del documento).\n- **El art. 427 exige solo la posibilidad de perjuicio**, no un perjuicio efectivo. Se trata de un delito de peligro, lo que descarta la alternativa B.\n- **Presentarlo ante una entidad pública (A)** no es lo determinante. Es una forma de uso del documento, y el delito puede configurarse también ante particulares. Si el documento fuera público, se aplicaría el agravante del segundo párrafo, pero no es el aspecto central.\n- **La firma de un funcionario (D)** no es un requisito del tipo. Lo que importa es la naturaleza del documento (público o privado) y su aptitud probatoria, no que lleve esa firma.\n\nPor tanto, el análisis esencial es la **idoneidad de la alteración para lesionar la fe pública y generar efectos jurídicos**, lo que corresponde a la alternativa C.",
+ "usage": {
+  "input_tokens": 355,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 638,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

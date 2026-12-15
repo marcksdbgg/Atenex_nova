@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q07",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** el artículo 15 de la Ley N.° 30364, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar, regula la denuncia. Su texto actual fue modificado, entre otras, por la Ley N.° 30862.\n\nSegún este artículo:\n- La denuncia puede presentarse por escrito o de forma verbal.\n- Puede interponerla la víctima o cualquier otra persona en su favor, sin necesidad de tener su representación.\n- **No se requiere firma de abogado, tasa ni ninguna otra formalidad.**\n- **No es exigible presentar resultados de exámenes físicos o psicológicos, pericias de cualquier naturaleza ni mostrar huellas visibles de violencia.**\n\nEsto responde al principio de sencillez y oralidad del artículo 2 de la misma ley, que busca facilitar el acceso a la justicia de las víctimas.\n\n**Por qué se descartan las demás alternativas:**\n- **A:** la ley dice expresamente que esos exámenes y pericias **no** son exigibles.\n- **C:** la ley excluye el pago de tasa.\n- **D:** la ley excluye la firma de abogado, por lo que no hay defensa cautiva.",
+ "usage": {
+  "input_tokens": 443,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 754,
+  "output_tokens_details": {
+   "thinking_tokens": 307
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 307,
+ "stop_reason": "end_turn"
+}

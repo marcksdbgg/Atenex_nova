@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q08",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Por qué C es falsa (Código Civil peruano):**\nEl **artículo 373** dispone que el hijo puede pedir que se declare su filiación y que **esta acción es imprescriptible**. Se dirige conjuntamente contra el padre y la madre, o contra sus herederos. Por tanto, no hay un límite de 23 años y la acción no se extingue con la muerte del progenitor, porque puede seguirse contra sus herederos.\n\n**Por qué las demás son ciertas:**\n- **A)** Reproduce el **artículo 371**: la maternidad puede impugnarse en casos de parto supuesto o de suplantación del hijo.\n- **B)** Reproduce el **artículo 367**: la acción para contestar la paternidad corresponde al marido. Sus herederos y ascendientes pueden iniciarla si él murió antes de vencer el plazo del artículo 364, o continuar el juicio que él inició.\n- **D)** Corresponde al **artículo 374**: la acción pasa a los herederos del hijo si este murió antes de cumplir 23 años sin haber demandado. En ese caso, los herederos tienen dos años para interponerla. Aquí sí aparece la edad de 23 años, pero solo para fijar cuándo la acción se transmite a los herederos, no como límite para el propio hijo.",
+ "usage": {
+  "input_tokens": 460,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 885,
+  "output_tokens_details": {
+   "thinking_tokens": 427
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 427,
+ "stop_reason": "end_turn"
+}

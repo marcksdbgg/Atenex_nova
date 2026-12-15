@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q07",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** Ley General de Sociedades, Ley N.° 26887, artículo 153: «El directorio es órgano colegiado elegido por la junta general». La elección corresponde al órgano supremo de la sociedad, la junta general de accionistas (art. 111).\n\nDos matices que no alteran la respuesta:\n- Si una clase de acciones tiene derecho a elegir directores, esa elección se hace en junta especial (art. 153), que sigue siendo una junta de accionistas.\n- Ante una vacancia sin suplentes, el propio directorio puede elegir al reemplazante (art. 157). Es una facultad excepcional y supletoria.\n\n**Por qué se descartan las demás:**\n- **A) Incorrecta.** El directorio es un órgano colegiado de gestión y representación (arts. 153 y 172). La ejecución de los acuerdos y la administración diaria corresponden a la gerencia (arts. 185 y 188).\n- **B) Incorrecta.** Los directores suplentes o alternos no deciden junto con los titulares. Solo actúan en su reemplazo, en caso de ausencia o impedimento (art. 156).\n- **D) Incorrecta.** A y B son falsas.",
+ "usage": {
+  "input_tokens": 234,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 793,
+  "output_tokens_details": {
+   "thinking_tokens": 369
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 369,
+ "stop_reason": "end_turn"
+}

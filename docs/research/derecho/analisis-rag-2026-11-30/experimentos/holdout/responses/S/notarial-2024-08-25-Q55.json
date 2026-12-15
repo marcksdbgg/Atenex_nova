@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q55",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nLa clasificación de los sistemas registrales, según la doctrina registral que se enseña en el Perú, se hace con distintos criterios:\n\n- **Por los efectos de las inscripciones (eficacia):** sistema declarativo, en el que la inscripción no es necesaria para la validez o transferencia del derecho, y sistema constitutivo, en el que la inscripción crea o constituye el derecho. Esta es la opción D.\n- **Por la técnica registral (organización de los asientos):** folio personal, folio real y, en algunas clasificaciones, el sistema de transcripción o inscripción. Por eso A y C son incorrectas, ya que mezclan criterios.\n- **Por los alcances de la calificación registral:** sistemas con calificación amplia o restringida. Por eso B es incorrecta.\n\n**Sustento normativo:**\n\n- El Perú sigue un sistema predominantemente declarativo en materia inmobiliaria. El **art. 949 del Código Civil** establece que la sola obligación de enajenar un inmueble determinado hace al acreedor propietario, sin necesidad de inscripción. La inscripción tiene efectos de oponibilidad y fe pública registral (**art. 2014 del Código Civil**, principio de buena fe pública registral, y **art. 2022**, oponibilidad de derechos).\n- Hay excepciones constitutivas, como la hipoteca (**art. 1099 inc. 3 del Código Civil**, que exige su inscripción) y la persona jurídica (**art. 77 del Código Civil**, cuya existencia se inicia con la inscripción).\n- Por la técnica, el Perú adopta el folio real (**Reglamento General de los Registros Públicos**, con partidas registrales por bien y no por persona).",
+ "usage": {
+  "input_tokens": 311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 612,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

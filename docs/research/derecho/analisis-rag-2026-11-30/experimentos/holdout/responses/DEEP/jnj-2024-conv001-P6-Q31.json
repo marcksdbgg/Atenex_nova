@@ -1,0 +1,47 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q31",
+ "text": "Respuesta: C\n\nEl punto decisivo es el artículo 198 del Código Civil, que dice: «No procede la declaración de ineficacia cuando se trata del cumplimiento de una deuda vencida, si ésta consta en documento de fecha cierta».\n\n- **Aplicación al caso:** Abraham Levy adjudicó el inmueble a Fischmann como dación en pago (art. 1265 CC) de una letra de cambio vencida. La letra fue protestada ante Notario, lo que le da fecha cierta, y esa fecha es anterior a la deuda con el Banco. El supuesto del art. 198 se cumple, así que la pauliana no puede prosperar y la demanda se declara infundada. Esto no depende de que el art. 195 exija o no mala fe del tercero.\n- **Por qué no A:** la anotación de la demanda es una medida cautelar. No crea una preferencia que haga fundada la pauliana. El art. 195 exige perjuicio y los demás requisitos, y el art. 198 excluye este acto.\n- **Por qué no B:** el acto sí fue oneroso, porque extinguió una deuda de 1.5 millones de soles. El art. 195, inc. 1, exige entonces requisitos adicionales, y de todos modos el art. 198 lo excluye.\n- **Por qué no D:** Fischmann es parte en el acto impugnado y, por tanto, tiene legitimidad pasiva. El defecto que existe es de fondo, no de legitimidad. Por eso el fallo es infundada y no improcedente.\n\nFuente: Código Civil, arts. 195, 198 y 1265. El texto del art. 198 lo verifiqué con la herramienta.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "196"
+   },
+   "chars": 278
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "198"
+   },
+   "chars": 210
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "199"
+   },
+   "chars": 494
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "acción pauliana dación en pago deuda vencida acreedor anterior fecha cierta improcedencia ineficacia"
+   },
+   "chars": 7700
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1818,
+  "cache_creation_input_tokens": 21562,
+  "cache_read_input_tokens": 16563
+ },
+ "usd": 0.0377,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

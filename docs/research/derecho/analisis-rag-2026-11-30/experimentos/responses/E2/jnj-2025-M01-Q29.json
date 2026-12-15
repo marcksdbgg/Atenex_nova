@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q29",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Norma:** Código de los Niños y Adolescentes (Ley N.º 27337), **artículo 88** («Las visitas»).\n\n**Fundamento:** El primer párrafo del artículo 88 dispone que los padres que no ejerzan la Patria Potestad tienen derecho a visitar a sus hijos, *\"para lo cual deberán acreditar con prueba suficiente el cumplimiento o la imposibilidad del cumplimiento de la obligación alimentaria\"*. La norma añade que, si alguno de los padres hubiera fallecido, se encontrara fuera del lugar de domicilio o se desconociera su paradero, pueden solicitar el régimen de visitas los parientes hasta el cuarto grado de consanguinidad. El juez fija el régimen atendiendo al interés superior del niño (art. IX del Título Preliminar del CNA). La jurisprudencia ha flexibilizado este requisito en atención a ese interés, pero el texto legal exige lo señalado en la alternativa B.\n\n**Descarte de las demás alternativas:**\n- **A:** La ley no admite el \"desconocimiento\" como justificación del incumplimiento. Solo acepta acreditar el cumplimiento o la imposibilidad de cumplir.\n- **C y D:** La prueba de ADN o la convivencia con la madre no son requisitos del régimen de visitas. La filiación se establece por reconocimiento o por sentencia, y su discusión corresponde a otro proceso (por ejemplo, la Ley N.º 28457 sobre filiación extramatrimonial).",
+ "usage": {
+  "input_tokens": 380,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 901,
+  "output_tokens_details": {
+   "thinking_tokens": 356
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 356,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q47",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** El Texto Único Ordenado de la Ley del Impuesto a la Renta (D.S. 179-2004-EF) grava las ganancias de capital por la enajenación de inmuebles de personas naturales. Lo hace en el art. 2 y en el régimen de rentas de capital de la primera categoría (arts. 23 y ss.). Quedan fuera del impuesto los supuestos exceptuados por la norma, entre ellos la enajenación de la casa-habitación.\n\nSegún recuerdo, el art. 2 de la Ley y el art. 1 de su Reglamento (D.S. 122-94-EF) delimitan ese concepto así: la casa-habitación es el predio que no está destinado exclusivamente a comercio, industria, oficina, almacén, cochera o actividades similares. Además, la persona natural debe haber sido propietaria de él por un plazo mínimo (dos años en el texto que recuerdo). No he podido verificar el texto exacto de esa remisión, por lo que conviene contrastarla con la norma vigente. La alternativa D coincide con esos requisitos.\n\n**Por qué las demás son incorrectas:**\n- **A)** Es incorrecta porque la enajenación de inmuebles por personas naturales sí puede generar impuesto a la renta. Es el caso de los inmuebles que no son casa-habitación o que se transfieren sin cumplir los requisitos para la exoneración.\n- **B)** Es incorrecta porque la norma no define la casa-habitación por la \"posesión pacífica por tres años\". Se exige propiedad, no mera posesión.\n- **C)** Es incorrecta porque no se pueden declarar múltiples casas-habitación con efecto inafectante. La exoneración opera solo respecto de un inmueble que cumpla las condiciones normativas.",
+ "usage": {
+  "input_tokens": 440,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1556,
+  "output_tokens_details": {
+   "thinking_tokens": 929
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 929,
+ "stop_reason": "end_turn"
+}

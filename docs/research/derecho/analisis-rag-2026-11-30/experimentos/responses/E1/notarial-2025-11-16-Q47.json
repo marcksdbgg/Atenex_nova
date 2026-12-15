@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q47",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: E\n\n**Justificación:** Según recuerdo, la inscripción de un testamento otorgado por escritura pública en el Registro de Sucesiones Testamentarias se hace con el **parte notarial** que remite el notario. El notario lo remite una vez acreditado el fallecimiento del testador, y no se usa el testimonio entregado al testador en vida (el \"Testimonio del Vivo\"). La base normativa que recuerdo es la siguiente:\n\n- El Decreto Legislativo 1049 (Ley del Notariado) regula los traslados notariales (testimonio, boleta y parte) y la obligación del notario de remitir el parte al Registro de Testamentos.\n- El Reglamento del Registro de Testamentos (Res. 156-2013-SUNARP/SN) establece el parte notarial como título para inscribir el testamento por escritura pública.\n\nNo he podido verificar los números exactos de los artículos, así que no los cito.\n\nLas demás opciones no se sostienen. Aunque el testimonio es un traslado notarial, no es el título que el Reglamento prevé para este asiento (A, B y C). Tampoco corresponde la copia certificada (D).\n\nLa redacción de E (\"único traslado válido\") es algo absoluta, pero es la opción que mejor coincide con la regla registral.",
+ "usage": {
+  "input_tokens": 463,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1580,
+  "output_tokens_details": {
+   "thinking_tokens": 1137
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1137,
+ "stop_reason": "end_turn"
+}

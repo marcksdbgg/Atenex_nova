@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q05",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** artículo 987 del Código Civil peruano, cuya redacción vigente fue modificada por el D. Leg. N.º 1384 (2018). Esa reforma sustituyó la referencia a \"incapaz\" por la de copropietario con capacidad de ejercicio restringida, pero mantuvo el mismo procedimiento.\n\nCuando alguno de los copropietarios es incapaz (capacidad de ejercicio restringida) o ha sido declarado ausente, la norma exige lo siguiente:\n\n1. **Aprobación judicial.** La partición convencional se somete a aprobación del juez.\n2. **Documentos que acompañan la solicitud:**\n   - la tasación de los bienes hecha por un tercero, con firma legalizada notarialmente;\n   - el documento que contenga el convenio particional, firmado por todos los interesados y sus representantes legales.\n3. **Excepción a la tasación.** Puede prescindirse de ella solo si los bienes cotizan en bolsa o mercado análogo, o tienen un valor determinado para efectos tributarios.\n4. **Trámite.** Se sigue un proceso no contencioso, con citación del Ministerio Público y del consejo de familia, si ya estuviera constituido.\n\n**Por qué se descartan las demás alternativas:**\n- **A:** la norma ordena expresamente citar al Ministerio Público y al consejo de familia; no se prescinde de ellos.\n- **C:** la tasación no se omite como regla general, solo en los supuestos excepcionales indicados.\n- **D:** la aprobación corresponde al juez, no al Ministerio Público, que solo interviene como citado en el proceso.",
+ "usage": {
+  "input_tokens": 473,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 919,
+  "output_tokens_details": {
+   "thinking_tokens": 340
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 340,
+ "stop_reason": "end_turn"
+}

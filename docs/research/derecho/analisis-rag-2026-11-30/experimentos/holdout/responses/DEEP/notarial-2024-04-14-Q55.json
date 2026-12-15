@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-04-14-Q55",
+ "text": "Respuesta: C\n\nNo pude verificar el texto de la Ley 30313 ni el de su Reglamento (D.S. 010-2016-JUS) con las herramientas. Las búsquedas solo devolvieron la Directiva DI-01-2022-SDNR-DTR de Sunarp, que cita la Ley 30313 como base legal, y el art. 36 del TUO del RGRP sobre la tacha por falsedad. La elección se apoya en mi conocimiento de la norma y en que las tres opciones restantes tienen defectos claros.\n\n- **C es correcta.** En la Ley 30313 y su Reglamento, la autoridad o funcionario legitimado para solicitar la oposición por suplantación de identidad o falsificación de documento es el notario, cónsul, juez, funcionario público o árbitro. La alternativa recoge esa definición casi literalmente.\n- **A es incorrecta.** La oposición debidamente sustentada no lleva a inscribir el título. Su efecto es impedir la inscripción, ya sea suspendiendo el procedimiento o con la tacha por falsedad documentaria (art. 36 del TUO del RGRP).\n- **B es incorrecta, con duda.** Mezcla la denuncia ante la PNP con una tacha por falsedad que el interesado \"solicitaría\". Esa descripción no corresponde a cómo la ley regula la oposición.\n- **D es incorrecta, con duda.** No recuerdo que la ley prevea ese plazo de cinco días hábiles para el notario ni esa consecuencia de denunciar ante el Ministerio Público.\n\nFuente: Ley 30313 y D.S. 010-2016-JUS, según mi conocimiento y sin contraste con el texto.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 oposición al procedimiento de inscripción registral en trámite suplantación de identidad falsificación de documentos"
+   },
+   "chars": 8288
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "autoridad o funcionario legitimado notario, cónsul, juez, funcionario público o árbitro oposición inscripción registral"
+   },
+   "chars": 8188
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "formulada la oposición debidamente sustentada, instancias registrales bajo responsabilidad previa calificación y verificación suspenden tachan título; denuncia Policía Nacional falsificación"
+   },
+   "chars": 8303
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Ley 30313 Decreto Supremo 010-2016-JUS oposición notario plazo cinco días hábiles denuncia Ministerio Público"
+   },
+   "chars": 7890
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "directiva prevención del fraude registral Sunarp oposición al procedimiento de inscripción en trámite legitimados formular oposición"
+   },
+   "chars": 8419
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3727,
+  "cache_creation_input_tokens": 34968,
+  "cache_read_input_tokens": 68988
+ },
+ "usd": 0.0693,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

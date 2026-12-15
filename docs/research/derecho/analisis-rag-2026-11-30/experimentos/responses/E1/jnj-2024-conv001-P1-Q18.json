@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q18",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El principio de fe pública registral está en el artículo 2014 del Código Civil. Protege al tercero que adquiere de buena fe y a título oneroso de quien aparece en el registro con facultades para otorgar el derecho, y mantiene su adquisición aunque después se anule el derecho del otorgante por causas que no constaban en el registro. Para ello se exige que el adquirente haya inscrito su derecho. La buena fe se presume, salvo que se pruebe que conocía la inexactitud del registro.\n\nEn el caso, Bernardo quiere oponer su posesión, basada en un arrendamiento celebrado con un titular cuyo derecho fue anulado, frente a la propietaria con título inscrito. Solo podría hacerlo si estuviera amparado en la fe registral. No lo está, porque conocía la nulidad, que además estaba anotada antes de la fecha cierta de su contrato (art. 245 CPC). Por eso carece de título que justifique su posesión y la demanda es fundada.\n\nLas otras alternativas son incorrectas por estas razones:\n- **A** no responde a la cuestión planteada, porque la posesión sí debe ampararse en la fe registral cuando se opone a un propietario con título inscrito.\n- **B** es errónea, porque la validez del documento privado no impide que sea inoponible al titular inscrito.\n- **D** es incompleta, porque la reivindicación (art. 923 CC) exige además que el demandado no tenga un título que legitime su posesión.",
+ "usage": {
+  "input_tokens": 669,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1186,
+  "output_tokens_details": {
+   "thinking_tokens": 665
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 665,
+ "stop_reason": "end_turn"
+}

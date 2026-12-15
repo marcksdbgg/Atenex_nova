@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q43",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\nJuana, como cónyuge, es heredera forzosa de Juan. El **art. 724 del Código Civil** dice: \"Son herederos forzosos los hijos y los demás descendientes, los padres y los demás ascendientes, el cónyuge…\".\n\nEl **art. 737 del Código Civil** limita la institución de herederos voluntarios: *\"El testador que no tiene herederos forzosos puede instituir uno o más herederos voluntarios y señalar la parte de la herencia que asigna a cada uno…\"*. Como Juan sí tiene una heredera forzosa, no puede instituir a su hermano Christian como heredero voluntario.\n\nLo que Juan sí puede hacer es favorecer a Christian mediante un **legado**, dentro de su porción de libre disposición (**art. 756 del Código Civil**). Esa porción es de **un tercio** de sus bienes, porque tiene cónyuge (**art. 725 del Código Civil**). Por tanto, no podría darle el 50%, sino como máximo un tercio, y a título de legatario.\n\nLas demás alternativas no son correctas:\n- **A)** La libre disposición de todo el patrimonio solo procede si no hay hijos, padres ni cónyuge (art. 727 del Código Civil).\n- **C)** Confunde la figura. Con heredera forzosa, la porción libre se asigna por legado, no instituyendo un heredero voluntario.\n- **D)** La ley no limita los beneficiarios a los parientes consanguíneos.",
+ "usage": {
+  "input_tokens": 477,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1224,
+  "output_tokens_details": {
+   "thinking_tokens": 702
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 702,
+ "stop_reason": "end_turn"
+}

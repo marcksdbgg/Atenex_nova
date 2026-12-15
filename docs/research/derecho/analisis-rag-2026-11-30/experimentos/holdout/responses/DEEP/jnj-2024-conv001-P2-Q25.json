@@ -1,0 +1,37 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q25",
+ "text": "Respuesta: A\n\n**Punto decisivo.** El abogado sostiene que sus medios de prueba son «prueba nueva». Eso no es correcto. Aun así, el CPP deja abierta la vía del artículo 385.2, de modo que B queda descartada por absoluta.\n\n**Por qué no es prueba nueva.** El art. 373.1 CPP solo admite al inicio del juicio los medios de prueba que las partes conocieron después de la audiencia de control de la acusación. El art. 373.2 permite además reiterar los que fueron inadmitidos en esa audiencia, con especial argumentación. Aquí los medios ya existían y la defensa anterior simplemente no los ofreció en la etapa intermedia (art. 350.1.f). La inactividad del abogado anterior no los vuelve «nuevos». Esto coincide con el Acuerdo Plenario 6-2010/CIJ-116, fundamentos 20-21.\n\n**Por qué B es incompleta.** El Acuerdo Plenario 03-2023/CIJ-112 (XII Pleno, sobre control de admisión de medios de prueba) es anterior al examen. Reconoce el principio de preclusión, pero precisa que el CPP permite postulaciones probatorias posteriores, cada vez con mayores exigencias. Las enumera así:\n- al inicio del juicio (art. 373);\n- durante el juicio (arts. 378.7, 378.10 y 382);\n- al final del debate, con una inspección o reconstrucción, o con nuevos medios «indispensables o manifiestamente útiles para esclarecer la verdad» (art. 385).\n\nEl mismo acuerdo advierte que no caben criterios rígidos que lesionen el derecho a la prueba. Por eso decir que la oportunidad precluyó, sin más, deja fuera la vía del art. 385.\n\n**Por qué A es la respuesta.** El art. 385.2 CPP faculta al juez a disponer, «excepcionalmente, una vez culminada la recepción de las pruebas», de oficio o a pedido de parte, la actuación de nuevos medios probatorios. Deben resultar indispensables o manifiestamente útiles, y el juez no debe reemplazar la actuación propia de las partes. Esa vía encaja con el alegato de indefensión y con el rol de garante del juez, y coincide con el texto de A: «luego del debate probatorio».\n\n**Otras alternativas.**\n- C es errónea: que la prueba ya exista es justamente lo que impide llamarla nueva.\n- D no responde a la admisibilidad de la prueba.\n- La omisión del especialista de formar el cuaderno de debate es una irregularidad que no habilita la admisión como prueba nueva. Esta última afirmación es conocimiento propio, no lo verifiqué en las fuentes.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "prueba nueva juicio oral artículo 373 CPP cambio de abogado defensor etapa intermedia preclusión prueba de oficio artículo 385"
+   },
+   "chars": 7856
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cuaderno de debate juicio oral prueba nueva indefensión defensa técnica ineficaz admisión de pruebas casación"
+   },
+   "chars": 7834
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 03-2023/CIJ-112 postulación probatoria preclusión criterios rígidos derecho a la prueba prueba de oficio artículo 385 juez garante"
+   },
+   "chars": 7812
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1946,
+  "cache_creation_input_tokens": 29587,
+  "cache_read_input_tokens": 44418
+ },
+ "usd": 0.0512,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

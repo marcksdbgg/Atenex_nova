@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv004-M17-Q21",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\nViviana ofrece cinco mil soles a una efectiva de la Policía Nacional, Tania Rodríguez, para que la libere de inmediato. Con ello busca que la policía omita un acto propio de su función: ejecutar la orden de captura vigente y poner a la detenida a disposición de la autoridad. Esa omisión viola sus obligaciones funcionales.\n\n- **Norma aplicable:** Código Penal peruano, **artículo 398-A, \"Cohecho activo en el ámbito de la función policial\"**, incorporado por la Ley N.º 30111. Sanciona a quien, bajo cualquier modalidad, *ofrece*, da o promete a un miembro de la Policía Nacional donativo, ventaja o beneficio para que realice u omita actos en violación de sus obligaciones derivadas de la función policial.\n- **Consumación:** es un delito de mera actividad. Se consuma con el solo ofrecimiento, aunque no haya acuerdo ni entrega del dinero. Que la policía pidiera diez mil soles y no llegaran a un trato no impide la consumación.\n\n**Descarte de las demás alternativas**\n\n- **A) Cohecho pasivo propio (art. 393 CP):** lo comete el funcionario que solicita o acepta el beneficio, no el particular que lo ofrece.\n- **B) Cohecho pasivo específico (art. 395 CP):** también lo comete el funcionario, en este caso magistrados, fiscales, árbitros y figuras análogas.\n- **C) Cohecho activo específico (art. 398 CP):** se dirige a magistrados, fiscales, peritos, árbitros y similares, no a policías.\n\nPor su parte, la solicitud de diez mil soles por la efectiva podría encuadrar en el cohecho pasivo en el ámbito de la función policial (art. 395-A CP). Esa responsabilidad sería de la policía, no de Viviana.",
+ "usage": {
+  "input_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1019,
+  "output_tokens_details": {
+   "thinking_tokens": 347
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 347,
+ "stop_reason": "end_turn"
+}

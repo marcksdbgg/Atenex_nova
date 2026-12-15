@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q15",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- **Ampliación sin imputación previa.** El Tribunal de Fiscalización Laboral, al resolver la apelación, incorporó un incumplimiento nuevo: el número de capacitaciones mensuales. Ese hecho no había sido imputado ni resuelto en primera instancia. La empresa no fue notificada de esa imputación ni pudo descargarse o ofrecer pruebas sobre ella. Esto vulnera el debido proceso y el derecho de defensa [a1: art. 139 incs. 3 y 14 de la Constitución]. También vulnera la regla del procedimiento sancionador, según la cual las partes deben poder exponer sus argumentos de defensa, ofrecer pruebas y obtener una decisión [p13: art. 44.a de la Ley General de Inspección del Trabajo].\n- **Agravamiento en la apelación.** El Tribunal declaró infundada la apelación y, aun así, elevó la multa de 300 a 1000 UIT. Con ello empeoró la situación de quien apeló (reformatio in peius), lo que está prohibido en la impugnación administrativa [conocimiento propio: TUO de la Ley 27444, prohibición de reformatio in peius].\n- **Descarte de A.** Sí hubo vulneración al principio de legalidad. La multa máxima por el total de infracciones detectadas es de 300 UIT [p6, p12: art. 39 de la Ley 28806], y 1000 UIT supera ese tope.\n- **Descarte de D.** Por lo anterior, la actuación de la administración no fue adecuada.\n- **Descarte de C.** La razonabilidad también resulta afectada. Sin embargo, la falla central es procedimental: se sancionó un hecho nuevo sin posibilidad de defensa. Por eso B es la alternativa más precisa.",
+ "usage": {
+  "input_tokens": 14815,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1440,
+  "output_tokens_details": {
+   "thinking_tokens": 806
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 806,
+ "stop_reason": "end_turn"
+}

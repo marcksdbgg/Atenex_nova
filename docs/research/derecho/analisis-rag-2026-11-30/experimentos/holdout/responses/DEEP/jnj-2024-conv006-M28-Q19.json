@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q19",
+ "text": "Respuesta: A\n\n**Norma decisiva.** El artículo 64, numeral 3, del TUO del Código Tributario habilita a SUNAT a usar directamente la base presunta cuando el deudor, requerido expresamente a presentar o exhibir libros, registros o documentos contables, no lo hace \"dentro del plazo señalado por la Administración en el requerimiento en el cual se hubieran solicitado por primera vez\". La herramienta de artículos no devolvió el texto del artículo 64, así que lo verifiqué en la búsqueda, que sí lo trajo (TUO del Código Tributario).\n\n**Aplicación al caso.**\n- **Causal:** SAPD EIRL no presentó la documentación contable dentro del plazo del primer requerimiento. Eso es exactamente lo que exige el artículo 64.3, y el Tribunal Fiscal confirmó la causal.\n- **Procedimiento:** el enunciado dice que el Tribunal Fiscal confirmó que se utilizó correctamente el procedimiento de determinación sobre base presunta por esa causal. Nadie cuestionó el requerimiento ni el plazo.\n- **Origen de la revocatoria:** el vicio no está en la habilitación para la base presunta. Está en que la presunción del artículo 70 (patrimonio no declarado) no se calculó como esa norma exige. Por eso el Tribunal Fiscal levantó el reparo. No pude traer el artículo 70 con la herramienta; su contenido es el que describe el propio enunciado.\n\nQuedan descartadas B, C y D, que niegan la causal, el procedimiento o ambos. Sí se acreditaron la causal y el procedimiento.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CT",
+    "numero": "64"
+   },
+   "chars": 61
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CT",
+    "numero": "70"
+   },
+   "chars": 61
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "determinación sobre base presunta artículo 64 numeral 3 no presentó documentos primer requerimiento segundo requerimiento Tribunal Fiscal nulidad"
+   },
+   "chars": 7524
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2364,
+  "cache_creation_input_tokens": 20542,
+  "cache_read_input_tokens": 15795
+ },
+ "usd": 0.0391,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

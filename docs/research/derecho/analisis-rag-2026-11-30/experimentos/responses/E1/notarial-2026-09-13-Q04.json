@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q04",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** el Código Penal peruano (Decreto Legislativo 635), artículo 20, inciso 8, declara exento de responsabilidad penal a quien obra por disposición de la ley, en cumplimiento de un deber o en el ejercicio legítimo de un derecho, oficio o cargo. La parte final de la alternativa (\"siempre que no se utilicen medios prohibidos por la ley\") no figura literalmente en el texto. Sin embargo, es coherente con la idea de ejercicio *legítimo*, que exige actuar dentro de los límites legales. Es la única alternativa que no contradice la ley.\n\n**Por qué las demás son incorrectas:**\n- **A)** La legítima defensa (art. 20, inc. 3) exige, entre sus requisitos, la *falta de provocación suficiente* de quien se defiende. La alternativa plantea lo contrario.\n- **B)** El estado de necesidad justificante (art. 20, inc. 4) requiere que el bien sacrificado sea de *menor* valor que el que se salva. No ampara un daño \"ostensiblemente mayor\". Tampoco coincide con el estado de necesidad exculpante del inciso 5.\n- **D)** El artículo 20 no regula la fuerza física irresistible como eximente. Tampoco se puede alegar una situación provocada por el propio agente antes del hecho. La figura más cercana es el miedo insuperable (art. 20, inc. 7), y no coincide con lo planteado.",
+ "usage": {
+  "input_tokens": 489,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1131,
+  "output_tokens_details": {
+   "thinking_tokens": 615
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 615,
+ "stop_reason": "end_turn"
+}

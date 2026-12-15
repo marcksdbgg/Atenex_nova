@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q02",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Decreto Legislativo 1106 regula el lavado de activos y sanciona el ocultamiento en su art. 2. Su art. 10 (\"Autonomía del delito y prueba indiciaria\") establece lo siguiente:\n- El delito es autónomo. No hace falta que la actividad criminal previa haya sido investigada, juzgada o sentenciada, ni que se pruebe un delito fuente específico con condena.\n- El conocimiento del origen ilícito, o su deber de presumirlo, puede inferirse de los indicios concurrentes.\n\nLa jurisprudencia vinculante (Acuerdo Plenario 3-2010/CIJ-116 y la jurisprudencia casatoria posterior) precisa que esta autonomía no elimina toda referencia al origen delictivo. Debe existir un punto de partida objetivo, es decir, indicios o elementos suficientes que permitan determinar, al menos en su naturaleza o género, la actividad criminal de la que proviene el dinero. En el caso, ese punto de partida sería la minería ilegal.\n\n**Descarte de las otras opciones:**\n- **A** es incorrecta por su formulación absoluta. El art. 10 solo exime de acreditar la investigación, el proceso o la condena del delito previo, pero sí exige que exista una actividad criminal de origen.\n- **B** es incorrecta. El art. 10 admite inferir el conocimiento por prueba indiciaria y no exige acreditar efectivamente el delito fuente.\n- **D** es incorrecta. El delito fuente puede precisarse o variar durante la investigación, siempre que se mantenga el punto de partida objetivo del origen criminal.",
+ "usage": {
+  "input_tokens": 674,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1645,
+  "output_tokens_details": {
+   "thinking_tokens": 1060
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1060,
+ "stop_reason": "end_turn"
+}

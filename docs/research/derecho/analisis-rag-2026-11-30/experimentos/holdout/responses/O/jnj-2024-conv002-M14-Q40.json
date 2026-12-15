@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q40",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación:** Según el Código Procesal Penal peruano (Decreto Legislativo N.° 957), en la redacción dada por el Decreto Legislativo N.° 1194, el **artículo 447, inciso 6** dispone que, una vez dictada la resolución que autoriza la incoación del proceso inmediato, el fiscal debe formular su acusación dentro de las **24 horas**, bajo responsabilidad.\n\nLuego, el Juez de la Investigación Preparatoria remite la acusación ese mismo día al Juez Penal competente. Este dicta, de forma acumulada, el auto de enjuiciamiento y el auto de citación a juicio (arts. 447.6 y 448 del CPP).\n\n**Por qué se descartan las demás alternativas:**\n\n- **B)** Las medidas coercitivas pueden pedirse junto con el requerimiento de proceso inmediato. No son el acto que la norma impone al fiscal tras la autorización.\n- **C)** Las observaciones formales se dirigen contra la acusación y corresponden a los demás sujetos procesales, no al fiscal respecto del auto de enjuiciamiento.\n- **D)** El orden es el inverso: primero el fiscal acusa y después el juez dicta el auto de enjuiciamiento.",
+ "usage": {
+  "input_tokens": 580,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1058,
+  "output_tokens_details": {
+   "thinking_tokens": 610
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 610,
+ "stop_reason": "end_turn"
+}

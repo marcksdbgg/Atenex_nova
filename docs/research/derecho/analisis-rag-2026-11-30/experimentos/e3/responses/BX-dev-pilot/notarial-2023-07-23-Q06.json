@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q06",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **A es falsa.** El art. 207 LGS reconoce el derecho en el aumento de capital «por nuevos aportes», sin limitarlo a los aportes dinerarios, de modo que alcanza también a los aportes no dinerarios [a1]. Además, otras normas lo extienden a casos distintos, como la capitalización de créditos en el procedimiento concursal (art. 68.1 de la Ley concursal) [p19].\n- **B es falsa.** El art. 211 LGS solo exime del aviso cuando el aumento se acordó en junta general universal y la sociedad no tiene acciones suscritas sin derecho a voto. Una decisión por mayoría absoluta de la junta no basta [p5]. El art. 67 del Reglamento del Registro de Sociedades repite la misma regla [p4].\n- **C es falsa.** El derecho de suscripción preferente opera en los aumentos por nuevos aportes [a1]. La capitalización de utilidades es otra modalidad de aumento (art. 202.3 LGS) [p2] y, por su naturaleza, no genera derecho de suscripción ni exige el aviso del art. 211 [conocimiento propio].\n- **D es verdadera.** Es un derecho de contenido patrimonial, libremente transferible mediante certificado de suscripción preferente o anotación en cuenta (arts. 207 y 209 LGS) [a1][p18]. Como derecho de interés particular, el accionista puede renunciar a él. La Ley concursal lo confirma al admitir la renuncia expresa en documento de fecha cierta (art. 68.2) [p19]. El art. 259 LGS también permite excluirlo en la sociedad anónima abierta cumpliendo ciertos requisitos [p6].",
+ "usage": {
+  "input_tokens": 12889,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 994,
+  "output_tokens_details": {
+   "thinking_tokens": 387
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 387,
+ "stop_reason": "end_turn",
+ "latency_s": 8.04
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q39",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento (Código Civil peruano):**\n- **Plazo:** el contrato de hospedaje (arts. 1713 y ss.) fija un plazo de caducidad de seis meses, contados desde que el huésped abandona el hotel, para el crédito del hospedante. Creo que la regla está en el art. 1722, pero no estoy seguro del número exacto. Holga salió el 29/12/2022, así que el plazo corre desde esa fecha.\n- **Cómputo:** según el art. 183 inc. 3, aplicable por remisión del art. 2007, el plazo fijado en meses vence el día equivalente del mes final. Seis meses desde el 29 de diciembre de 2022 llevan al 29 de junio de 2023.\n- **Promesas de pago:** el art. 2005 establece que la caducidad no se interrumpe ni se suspende, salvo imposibilidad de reclamar ante un tribunal peruano. Las promesas reiteradas de Holga no alteran el plazo, a diferencia de lo que ocurriría en la prescripción.\n- **Día feriado:** el 29 de junio es feriado, pero el art. 2007 dispone que la caducidad se produce transcurrido el último día del plazo, aunque sea inhábil. Por eso no se traslada al día siguiente.",
+ "usage": {
+  "input_tokens": 376,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1756,
+  "output_tokens_details": {
+   "thinking_tokens": 1302
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1302,
+ "stop_reason": "end_turn"
+}

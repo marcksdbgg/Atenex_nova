@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q26",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **A)** Es falsa. La Directiva exige una escritura pública que contenga el acto unilateral del propietario inscrito, pero no impone un notario de la provincia donde está el predio [p4]. La competencia territorial del notario no figura entre los requisitos [p4].\n- **B)** Es falsa. La inmovilización se solicita por el Diario y sigue el trámite registral ordinario de calificación, con el mismo procedimiento y plazos que cualquier título [p6]. No es un asunto no contencioso notarial. El notario solo interviene otorgando la escritura y respondiendo los oficios de comprobación de autenticidad [p9].\n- **D)** Es falsa. La inmovilización no es un acto de disposición, carga ni gravamen. Es una herramienta de publicidad que cierra voluntaria y temporalmente la partida para resguardar los derechos inscritos [p6]. Por eso no requiere necesariamente autorización judicial. Esa autorización se exige para enajenar o gravar bienes de menores, y esos son actos de disposición [a3].\n- **C)** Es la opción correcta. La inmovilización solo impide inscribir actos voluntarios posteriores. No transfiere ni grava el predio [p6]. Es un acto de protección y no de disposición. Encaja en el poder general, que comprende los actos de administración (art. 155 CC) [a2]. La forma indubitable y la escritura pública bajo nulidad se exigen solo para disponer o gravar (art. 156 CC) [a1]. Esta conclusión se apoya en el carácter no dispositivo del acto, y no encontré en los textos una norma que autorice expresamente al apoderado a solicitarla [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13643,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1328,
+  "output_tokens_details": {
+   "thinking_tokens": 733
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 733,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q13",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 927 del Código Civil peruano dispone que \"la acción reivindicatoria es imprescriptible. No procede contra aquel que adquirió el bien por prescripción\". La acción se dirige a recuperar la posesión de un bien del que el propietario fue privado. No puede prosperar contra quien ya se hizo dueño por usucapión (arts. 950 y ss. del Código Civil), porque ese poseedor tiene un título de propiedad que prevalece.\n\n**Por qué no son correctas las demás:**\n- **A)** Es una acción real, no mixta. Deriva del derecho de propiedad (art. 923 del Código Civil) y es oponible a cualquiera que posea el bien.\n- **B)** La ejerce el propietario que no posee, frente al poseedor que no es propietario. Tener solo derecho a poseer no basta. Esa situación corresponde a otras vías, como los interdictos o la acción posesoria.\n- **D)** La ley no exige que el bien esté inscrito. Lo que importa es acreditar la propiedad, que puede probarse por otros medios, y la inscripción registral no es requisito de procedencia.",
+ "usage": {
+  "input_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 657,
+  "output_tokens_details": {
+   "thinking_tokens": 251
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 251,
+ "stop_reason": "end_turn"
+}

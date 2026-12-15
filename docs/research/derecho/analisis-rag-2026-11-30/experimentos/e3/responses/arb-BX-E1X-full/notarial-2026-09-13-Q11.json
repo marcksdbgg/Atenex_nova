@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q11",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Norma aplicable.** Es el art. 1265 del Código Civil. Según su texto, el pago queda efectuado cuando el acreedor recibe, como cancelación total o parcial, una prestación diferente a la que debía cumplirse.\n\n**Por qué es dación en pago.** La deuda es de dar dinero (S/ 5,000). Se acuerda cancelarla con una prestación distinta, un servicio de asesoría legal. El dato decisivo es que la deuda se cancela *una vez que termine* el servicio. La extinción depende de que el acreedor reciba efectivamente la prestación distinta, y eso es lo que define la dación en pago. Mientras tanto, la obligación original subsiste: si el servicio no se completa, el acreedor conserva su crédito de S/ 5,000.\n\n**Por qué no es novación (descarta A y B).** El art. 1277 exige que la voluntad de novar se manifieste indubitablemente en la nueva obligación, o que la anterior sea incompatible con la nueva. El art. 1278 define la novación objetiva como la sustitución de la obligación primitiva por otra, con prestación distinta o a título diferente. En la novación la obligación antigua se extingue al nacer la nueva, no cuando esta se cumple. Aquí no hay sustitución inmediata ni ánimo de novar, sino una extinción condicionada a la ejecución del servicio.\n\n**Por qué no es un caso especial o mixto (descarta D).** No concurren dación en pago y novación a la vez. Además, el régimen especial del art. 1266, que remite a la compraventa cuando se fija la cantidad por la que se recibe un *bien*, no se aplica a un servicio.\n\n**Sobre el Análisis 2.** Sostiene que la dación en pago exige extinción inmediata, pero el art. 1265 no lo exige. Lo que exige es que el acreedor *reciba* la prestación diferente, y eso ocurrirá al terminar la asesoría, momento en que se produce la cancelación.",
+ "usage": {
+  "input_tokens": 14266,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1361,
+  "output_tokens_details": {
+   "thinking_tokens": 665
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 665,
+ "stop_reason": "end_turn"
+}

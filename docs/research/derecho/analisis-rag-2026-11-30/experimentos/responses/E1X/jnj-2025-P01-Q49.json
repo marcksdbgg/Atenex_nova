@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q49",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Tipo penal aplicable.** El art. 2 del Decreto Legislativo 1106 (Ley de lucha eficaz contra el lavado de activos), modificado por el D. Leg. 1249, sanciona los \"actos de ocultamiento y tenencia\". Castiga a quien adquiere, utiliza, posee, guarda, administra, custodia, recibe, oculta o mantiene en su poder dinero, bienes, efectos o ganancias cuyo origen ilícito conoce o debía presumir.\n- **Error de la defensa.** El delito no se limita a la conversión y la transferencia, que son los actos del art. 1. La tenencia es una modalidad autónoma. Javier recibió y mantuvo en su poder dinero que sabía procedente del tráfico ilícito de drogas, delito que es actividad criminal previa según el art. 10 del mismo decreto. Esa conducta ya cumple el tipo del art. 2, por lo que no depende de que llegara a depositar el dinero. El depósito frustrado en la cuenta de su pareja sería, en todo caso, un acto posterior de colocación u ocultamiento.\n- **Por qué no las otras opciones:**\n  - A es incorrecta. El delito no es incompatible con la tentativa (art. 16 del Código Penal), pero aquí ni siquiera hace falta recurrir a ella.\n  - B es incorrecta. La tentativa exige comienzo de ejecución, y no basta el dolo ni la intención.\n  - D es incorrecta. El art. 10 del D. Leg. 1106 establece que el lavado es un delito autónomo. No requiere que el delito fuente esté sentenciado ni que se pruebe con detalle, sino que se acredite el origen ilícito de los bienes.",
+ "usage": {
+  "input_tokens": 446,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1628,
+  "output_tokens_details": {
+   "thinking_tokens": 1007
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1007,
+ "stop_reason": "end_turn"
+}

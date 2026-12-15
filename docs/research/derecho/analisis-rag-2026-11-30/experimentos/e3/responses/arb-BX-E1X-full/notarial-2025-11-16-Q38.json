@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q38",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\nLa norma decisiva es el artículo 55 del D. Leg. 1049, Ley del Notariado, en el texto que le dio el artículo 1 del D. Leg. 1232 (2015) [p1][p2][p4][p6].\n\n- **B es la incorrecta.** El literal d) dice que, «excepcionalmente y por razón justificada, el notario podrá dar fe de conocimiento o de identidad sin necesidad de seguir los procedimientos señalados en los literales a) y b)». En ese caso, el notario responde conforme a ley si hay suplantación [p1.s2][p2.s2]. Por tanto, una falla del sistema biométrico no le impide de forma absoluta dar fe de conocimiento.\n- **A es correcta.** Reproduce el literal c) sobre extranjeros: se exige el documento oficial de identidad y se accede a la base de datos de carnés de extranjería, pasaportes y control migratorio [p6.s2][p4.s3].\n- **C es correcta.** Reproduce la facultad de recurrir adicionalmente a otros documentos y/o testigos [p4.s2][p6.s2].\n- **D es correcta.** Corresponde al literal b): DNI más consulta en línea de imágenes y datos de RENIEC cuando la biometría no es posible por causa no imputable al notario [p6.s1]. Es un mecanismo subsidiario, no derogado. Por eso el Análisis 2 se equivoca al descartarlo como un «esquema anterior».\n- **E es correcta.** Corresponde al literal a), la regla general: comparación biométrica de huellas dactilares mediante el servicio de RENIEC [p6.s1].",
+ "usage": {
+  "input_tokens": 16413,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 662,
+  "output_tokens_details": {
+   "thinking_tokens": 83
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 83,
+ "stop_reason": "end_turn"
+}

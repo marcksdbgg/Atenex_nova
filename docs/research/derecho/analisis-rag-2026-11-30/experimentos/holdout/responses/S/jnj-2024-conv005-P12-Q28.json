@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q28",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** el artículo 93 del Código de los Niños y Adolescentes (Ley N.° 27337) dispone que la obligación alimentaria corresponde primero a los padres. Si faltan los padres o se desconoce su paradero, los alimentos se prestan en este orden:\n\n1. Los hermanos mayores de edad.\n2. Los abuelos.\n3. Los parientes colaterales hasta el tercer grado.\n4. Otros responsables del niño o del adolescente.\n\nLas alternativas A y C omiten a \"otros responsables del niño o del adolescente\". Las alternativas C y D limitan a los colaterales al segundo grado, cuando la norma llega hasta el tercero.",
+ "usage": {
+  "input_tokens": 689,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 557,
+  "output_tokens_details": {
+   "thinking_tokens": 312
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 312,
+ "stop_reason": "end_turn"
+}

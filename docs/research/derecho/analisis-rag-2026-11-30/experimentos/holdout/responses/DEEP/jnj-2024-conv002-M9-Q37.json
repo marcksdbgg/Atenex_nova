@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv002-M9-Q37",
+ "text": "Respuesta: C\n\nNo pude contrastar el texto del artículo 8 del Decreto Ley 25475. El corpus consultado no lo contiene, así que la decisión se apoya en la estructura del tipo y en el análisis de las demás alternativas.\n\n- **Tipo penal.** La obstaculización de la acción de la justicia sanciona entorpecer o desviar el esclarecimiento de los hechos, por ejemplo afectando testigos, pruebas o la corroboración de la delación. La mera obtención, aunque sea ilegal, de las declaraciones de un colaborador no basta por sí sola. Hace falta un acto adicional dirigido a afectar la prueba. La alternativa C lo expresa: contactar a las personas nombradas en la delación para que cambien su versión.\n- **Alternativa A.** Es absoluta y, por eso, incorrecta. Las declaraciones del colaborador son reservadas, y el fiscal debe proteger su secreto y las identidades, bajo responsabilidad administrativa, civil y penal (art. 473 CPP y su Reglamento, según Ley 31990). Obtenerlas ilegalmente no es un acto neutro, y puede ser típico si se usa para obstaculizar.\n- **Alternativa B.** El tipo de revelación indebida (art. 409-B CP) sanciona a quien tiene el deber de reserva, no a quien obtiene la información. Tampoco excluye por sí mismo la aplicación del artículo 8.\n- **Alternativa D.** Niega de forma categórica toda relevancia penal. Además, usa el peligro procesal de obstaculización (art. 270 CPP) como si fuera la respuesta, cuando la pregunta es por la tipicidad del artículo 8.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Ley 25475 artículo 8 obstaculización de la acción de la justicia terrorismo"
+   },
+   "chars": 7829
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "colaborador eficaz revelación indebida de identidad artículo 409-B Código Penal obstaculización"
+   },
+   "chars": 7601
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "\"Artículo 8\" Obstaculización de la acción de la justicia \"será reprimido\" testigo colaborador amenaza terrorismo Ley 30610"
+   },
+   "chars": 7678
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30610 modifica Decreto Ley 25475 obstaculización acción de la justicia colaborador eficaz información reservada"
+   },
+   "chars": 7610
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2561,
+  "cache_creation_input_tokens": 32382,
+  "cache_read_input_tokens": 42766
+ },
+ "usd": 0.0576,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

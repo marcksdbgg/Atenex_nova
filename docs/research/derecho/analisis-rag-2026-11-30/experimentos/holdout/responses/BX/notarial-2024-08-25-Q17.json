@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q17",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa opción C reproduce casi textualmente el primer párrafo del artículo 65 del Reglamento de Inscripciones del Registro de Personas Jurídicas (Resolución 038-2013-SUNARP-SN). Ese artículo dice que los acuerdos no registrados en su oportunidad pueden acceder al Registro mediante su reconocimiento en asamblea general. El Registrador exige solo el acta de reconocimiento y los instrumentos relativos a ella que considere necesarios para calificar. No se requiere otra documentación sobre las asambleas anteriores, y si se presenta no se califica y se ordena su devolución [p10][p17].\n\nLas demás alternativas contradicen el texto:\n- **A:** el artículo 66 exige \"dos o más periodos eleccionarios vencidos\", no tres [p5][p7].\n- **B:** la convocatoria la hace el último presidente o integrante elegidos *no inscritos*, no inscritos y no \"inscritos\", y dentro de la vigencia de su periodo de funciones [p5][p7].\n- **D:** el artículo 65 dispone que la expresión usada para el reconocimiento no es obstáculo para la inscripción, siempre que permita verificar indubitablemente la voluntad de la asamblea [p6][p17].",
+ "usage": {
+  "input_tokens": 12017,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 554,
+  "output_tokens_details": {
+   "thinking_tokens": 109
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 109,
+ "stop_reason": "end_turn"
+}

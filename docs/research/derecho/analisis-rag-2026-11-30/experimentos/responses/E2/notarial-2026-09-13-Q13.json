@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q13",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 927 del Código Civil peruano establece: *\"La acción reivindicatoria es imprescriptible. No procede contra aquél que adquirió el bien por prescripción.\"* Quien cumple los requisitos de la prescripción adquisitiva (arts. 950 y 951 del CC) se convierte en propietario por el solo transcurso del plazo. La sentencia que la declara solo reconoce ese derecho. Por eso, el antiguo dueño ya no puede reivindicar frente a él.\n\n**Por qué las demás son incorrectas:**\n- **A)** La reivindicación es una acción real, no mixta. Protege el derecho de propiedad y se ejerce contra cualquier poseedor no propietario (art. 923 del CC).\n- **B)** La legitimidad activa corresponde al propietario no poseedor (art. 923 del CC: el propietario puede \"reivindicar el bien\"). Quien solo tiene derecho a poseer, sin ser propietario, no puede reivindicar. Su vía es otra, como el desalojo o los interdictos.\n- **D)** La ley no exige que el bien esté inscrito. Basta acreditar la propiedad por cualquier título válido. La inscripción registral es declarativa como regla general (art. 949 del CC para inmuebles).",
+ "usage": {
+  "input_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 561,
+  "output_tokens_details": {
+   "thinking_tokens": 107
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 107,
+ "stop_reason": "end_turn"
+}

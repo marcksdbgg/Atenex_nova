@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q05",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **A) Correcta.** El Código Penal peruano (D. Leg. 635) no define expresamente qué es \"documento\". Los delitos de falsificación (arts. 427 y ss.) distinguen entre documento público y privado y fijan penas distintas, pero no dan una definición legal. Por eso la doctrina y la jurisprudencia penal remiten a normas extrapenales, sobre todo al Código Procesal Civil. Esto lo diferencia, por ejemplo, del Código Penal español (art. 26), que sí lo define.\n- **B) Incorrecta.** El Código Procesal Civil define el documento en el art. 233 (\"todo escrito u objeto que sirve para acreditar un hecho\"). En el art. 235 define el documento público y en el art. 236 el privado.\n- **C) Incorrecta.** El Código Procesal Penal (D. Leg. 957), en su art. 185, señala qué son documentos: manuscritos, impresos, fotocopias, fax, disquetes, películas, fotografías, radiografías, grabaciones magnetofónicas y medios que contienen registro de sucesos, imágenes y voces, entre otros.\n- **D) Incorrecta.** La calificación de un documento como público o privado se determina con el Código Procesal Civil (arts. 235 y 236) y las leyes especiales, como la Ley del Notariado (D. Leg. 1049). No se determina con el Código Penal, que carece de esa definición.\n- **E) Incorrecta.** El Tribunal Constitucional no es la fuente que define esa distinción. La define la ley.",
+ "usage": {
+  "input_tokens": 300,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 866,
+  "output_tokens_details": {
+   "thinking_tokens": 310
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 310,
+ "stop_reason": "end_turn"
+}

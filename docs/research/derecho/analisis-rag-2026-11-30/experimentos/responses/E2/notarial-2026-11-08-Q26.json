@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q26",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Por qué B es la incorrecta.** La Ley General de Sociedades (Ley N.° 26887) no concede a los acreedores derecho de oposición frente a la transformación.\n\n- El art. 334 establece que la sociedad conserva su personalidad jurídica, por lo que sus deudas siguen siendo las mismas.\n- El art. 337 regula la responsabilidad de los socios según la nueva forma societaria.\n- El art. 338 otorga un derecho de separación, pero solo a los socios o accionistas, no a los acreedores.\n\nPor tanto, atribuir derecho de oposición al acreedor en la transformación es incorrecto.\n\n**Las demás alternativas sí son correctas:**\n\n- **A) Escisión:** el art. 383 de la LGS reconoce el derecho de oposición al acreedor de cualquiera de las sociedades participantes. Este derecho se rige por lo dispuesto en el art. 219.\n- **C) Fusión:** el art. 359 de la LGS otorga al acreedor de cualquiera de las sociedades participantes el derecho de oponerse si su crédito no está adecuadamente garantizado. Debe ejercerlo dentro de los 30 días siguientes a la última publicación del aviso.\n- **D) Reducción de capital:** el art. 219 de la LGS reconoce al acreedor el derecho de oponerse a la ejecución del acuerdo si su crédito no se encuentra adecuadamente garantizado.",
+ "usage": {
+  "input_tokens": 370,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 841,
+  "output_tokens_details": {
+   "thinking_tokens": 335
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 335,
+ "stop_reason": "end_turn"
+}

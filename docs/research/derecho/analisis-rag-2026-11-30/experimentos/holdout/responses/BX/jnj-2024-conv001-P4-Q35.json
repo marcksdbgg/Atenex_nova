@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q35",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- La jornada se mide por el tiempo en que el trabajador está a disposición del empleador, no solo por el tiempo de operación efectiva de las máquinas. El límite es de 8 horas diarias o 48 semanales, y los pactos que lo excedan no valen [a1][p6][p15].\n- El empleador fija el horario y las condiciones del centro de trabajo, y el uniforme es una condición que él impuso [p17]. Si exige cambiarse en el local, ese tiempo se emplea por orden y en interés de la empresa. Por eso el trabajador ya está a su disposición desde que ingresa, aunque todavía no opere las máquinas [conocimiento propio].\n- La ley solo excluye de la jornada el refrigerio [p4][p20]. No excluye el tiempo de cambio de ropa, así que la empresa no puede sacarlo de la jornada por decisión propia. Además, las medidas de seguridad y salud no pueden costearse con tiempo o dinero del trabajador [p2].\n- A es incorrecta porque la empresa no puede reducir unilateralmente la jornada computable. Tampoco sirve su argumento de que cambiarse no es la labor contratada, pues lo decisivo es que la exige el empleador.\n- B es incorrecta porque el criterio no es que \"se esté trabajando\" materialmente, sino que se esté a disposición del empleador.\n- C no es la respuesta porque parte de que el trabajador podría ir ya vestido. El caso trata de un cambio que la empresa exige hacer en el centro de trabajo, y ese tiempo es de disposición.\n\nNo encontré en los textos una norma expresa sobre el cambio de uniforme. La conclusión se apoya en los principios de jornada y subordinación, y en mi conocimiento de la jurisprudencia laboral sobre el tema.",
+ "usage": {
+  "input_tokens": 13307,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1490,
+  "output_tokens_details": {
+   "thinking_tokens": 858
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 858,
+ "stop_reason": "end_turn"
+}

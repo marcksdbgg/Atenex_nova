@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q52",
+ "text": "Respuesta: B\n\nEl artículo 127 de la Constitución de 1993 dice que \"no hay ministros interinos\". Permite al Presidente de la República encomendar a un ministro que, con retención de su cartera, se encargue de otra por impedimento de quien la sirve. El mismo artículo agrega que el encargo no puede \"prolongarse por más de treinta días ni trasmitirse a otros ministros\". Confirmé el texto con la herramienta de artículos.\n\nUn encargo de 45 días excede ese límite, así que la medida no es constitucional.\n\n- **A) Incorrecta.** La Constitución sí fija un tope temporal de treinta días.\n- **C) Incorrecta.** La facultad es del Presidente y la norma no exige autorización del Congreso.\n- **D) Incorrecta.** El artículo atribuye la facultad al Presidente de la República, no al Consejo de Ministros.\n\nNo consulté si alguna reforma posterior, como la de la Ley 31988 sobre la bicameralidad, tocó este artículo. El texto vigente que devolvió la herramienta es el citado y conserva el límite de treinta días.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CONST",
+    "numero": "127"
+   },
+   "chars": 374
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 515,
+  "cache_creation_input_tokens": 4853,
+  "cache_read_input_tokens": 4575
+ },
+ "usd": 0.0182,
+ "latency_s": 5.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

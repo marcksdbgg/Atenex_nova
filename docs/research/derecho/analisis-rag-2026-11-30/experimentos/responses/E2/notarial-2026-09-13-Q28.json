@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q28",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\nLa alternativa A recoge la distinción doctrinaria clásica entre **título material** (contenido) y **título formal** (continente):\n\n- **Título material o sustantivo:** es la causa o razón jurídica (acto o negocio) que origina la adquisición, modificación o extinción de un derecho real susceptible de inscripción. El enunciado dice \"extensión\" y \"punto de venta\", pero son erratas de \"extinción\" y \"punto de vista\".\n- **Título formal:** es el documento que contiene ese acto y le da autenticidad para acceder al Registro.\n\n**Sustento normativo:**\n\n1. **Código Civil, art. 2010:** la inscripción se hace en virtud de título que conste en instrumento público, salvo disposición en contrario. Aquí se ve la dualidad: el acto (contenido) debe constar en un documento (continente).\n2. **TUO del Reglamento General de los Registros Públicos (Res. N.° 126-2012-SUNARP-SN), art. 7:** define el título, para efectos de la inscripción, como \"el documento o documentos en que se fundamenta inmediata y directamente el derecho o acto inscribible\". Esos documentos deben acreditar por sí solos, de manera fehaciente e indubitable, su existencia.\n\n**Por qué se descartan las demás:**\n\n- **B:** confunde el título con el procedimiento registral. La calificación y la doble instancia ante el Tribunal Registral son el trámite que se sigue sobre el título, no el título en sí.\n- **C:** solo describe el aspecto formal (los documentos presentados) y omite la causa jurídica.\n- **D:** es incompleta. Reduce el título al documento público e ignora que la ley admite excepcionalmente documentos privados (art. 2010 CC, \"salvo disposición contraria\"). Además, tampoco considera el título material.",
+ "usage": {
+  "input_tokens": 524,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 887,
+  "output_tokens_details": {
+   "thinking_tokens": 250
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 250,
+ "stop_reason": "end_turn"
+}

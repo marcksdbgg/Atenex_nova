@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q53",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:**\n- El Código Civil, art. 2011, regula la calificación registral: legalidad de los documentos, capacidad de los otorgantes y validez del acto, según resulta de los títulos, sus antecedentes y los asientos registrales.\n- El TUO del Reglamento General de los Registros Públicos, art. 32, precisa su alcance. Respecto de las resoluciones judiciales, el registrador solo puede verificar la competencia, las formalidades extrínsecas y los obstáculos que surjan del Registro. No puede calificar el fundamento ni la adecuación a la ley del contenido de la resolución.\n- El art. 4 del TUO de la Ley Orgánica del Poder Judicial, junto con el art. 139 inc. 2 de la Constitución, impone que las resoluciones judiciales se cumplan y que ninguna autoridad modifique su contenido ni retarde su ejecución.\n\nAunque el art. 816 del Código Civil no incluye al yerno entre los herederos (los órdenes sucesorios son descendientes, ascendientes, cónyuge, y parientes colaterales hasta el cuarto grado), el registrador no puede revisar el fondo de la sentencia. Eso solo corresponde al órgano jurisdiccional, por los medios impugnatorios o procesales correspondientes.\n\nPor eso A, B y D son incorrectas: todas suponen que el registrador puede revisar el fondo de la sentencia.",
+ "usage": {
+  "input_tokens": 528,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1174,
+  "output_tokens_details": {
+   "thinking_tokens": 669
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 669,
+ "stop_reason": "end_turn"
+}

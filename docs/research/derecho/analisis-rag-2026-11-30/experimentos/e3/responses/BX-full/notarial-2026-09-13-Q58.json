@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q58",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa alternativa C describe una facultad que el tenedor legítimo no tiene.\n\n- **Por qué C es incorrecta:** las defensas y excepciones personales no las oponen los tenedores, sino que las propone el deudor demandado al contradecir (art. 19.2). La regla del art. 19.3 va en sentido contrario al de la alternativa. El demandado no puede oponer defensas fundadas en sus relaciones personales con los otros obligados, salvo que el demandante, al adquirir el título, haya obrado a sabiendas del daño del deudor [a1]. Esa colusión o mala fe del adquirente solo habilita al deudor para defenderse, no da al tenedor ninguna facultad de oponer excepciones personales al deudor principal [a1].\n- **A es correcta:** los títulos valores tienen mérito ejecutivo si reúnen los requisitos formales. El tenedor puede ejercitar la acción cambiaria sin acreditar la relación causal, que subsiste como acción distinta (art. 94.3) [a2][p9].\n- **B es correcta:** el tenedor legítimo tiene el derecho exclusivo a disponer del título, es decir, a transferirlo según su ley de circulación (art. 12) [p1]. El título con cláusula \"no negociable\" solo se transmite por cesión de derechos (art. 43.2) [p19].\n- **D es correcta:** el protesto o la formalidad sustitutoria es requisito para ejercitar las acciones cambiarias en los títulos sujetos a ello (art. 91.1 a y b). La cláusula \"sin protesto\" libera al tenedor de esa formalidad (art. 52) [a7][a6].",
+ "usage": {
+  "input_tokens": 16456,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 796,
+  "output_tokens_details": {
+   "thinking_tokens": 216
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 216,
+ "stop_reason": "end_turn"
+}

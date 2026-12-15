@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q17",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** En el Código Civil peruano, la desheredación es la forma en que el testador priva de la legítima a un heredero forzoso (art. 742 y ss.). Solo procede en testamento, por una causal prevista en la ley y con expresión de la causa (art. 746). Las causales de los descendientes son taxativas (art. 744).\n\nSofía es hija y heredera forzosa (art. 724). Erick la desheredó sin indicar el motivo, por lo que la cláusula de desheredación no cumple el requisito legal. La causa debe ser cierta y legal, y quien se beneficia con la desheredación debe probarla si el desheredado la niega (art. 750). Sin causa expresa, la desheredación es ineficaz, y Sofía conserva su derecho a la legítima.\n\nLas demás alternativas fallan por lo siguiente:\n- **A:** La voluntad unilateral del testador no basta. Debe respetar las legítimas (art. 723 y ss.).\n- **C:** La \"contradicción de testamento\" no es la figura aplicable.\n- **D:** Viviana ya falleció, por lo que no es heredera. No hay obligación de nombrarla.\n\nEn sentido estricto, el testamento no es nulo en su totalidad. Es la desheredación la que resulta ineficaz, y de ahí que la opción B sea la más correcta.",
+ "usage": {
+  "input_tokens": 619,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1760,
+  "output_tokens_details": {
+   "thinking_tokens": 1291
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1291,
+ "stop_reason": "end_turn"
+}

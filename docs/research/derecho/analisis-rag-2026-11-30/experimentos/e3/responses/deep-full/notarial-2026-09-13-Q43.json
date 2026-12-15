@@ -1,0 +1,41 @@
+{
+ "case_id": "notarial-2026-09-13-Q43",
+ "text": "Respuesta: B\n\nLo decisivo es la diferencia entre heredero voluntario y legatario.\n\n- **Juana es heredera forzosa.** El art. 724 CC incluye al cónyuge entre los herederos forzosos. Como Juan tiene cónyuge, solo puede disponer libremente de un tercio (art. 725 CC). Los otros dos tercios son legítima (art. 723 CC).\n- **El art. 737 CC solo permite instituir herederos voluntarios a quien no tiene herederos forzosos.** Dice: «El testador que no tenga herederos forzosos, puede instituir uno o más herederos voluntarios…». Juan sí tiene una heredera forzosa, así que no puede instituir a Christian como heredero voluntario.\n- **Lo que sí puede hacer Juan es dejarle un legado.** El art. 738 CC dice que el testador puede instituir legatarios «con la parte disponible si tiene herederos forzosos». Por eso Christian solo podría recibir un legado, y como máximo el tercio disponible. El 50% proyectado excedería ese límite (art. 725 CC y art. 1629 CC por analogía en la reducción).\n- **C es incorrecta.** Presenta como posible la institución de heredero voluntario siempre que se respete la legítima. Eso contradice el art. 737 CC, que la excluye mientras exista un heredero forzoso. El legado sí es posible, pero es otra figura, de título particular (art. 735 CC).\n- **A es incorrecta.** La libre disposición de todos los bienes solo existe si no hay cónyuge ni ascendientes ni descendientes (art. 727 CC).\n- **D es incorrecta.** Ninguna norma limita la institución a parientes consanguíneos. El art. 734 CC solo exige persona cierta e indubitable.\n\nEsta conclusión sigue el texto literal de los arts. 737 y 738 CC. No busqué jurisprudencia ni doctrina adicional.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "737"
+   },
+   "chars": 288
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "738"
+   },
+   "chars": 531
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "735"
+   },
+   "chars": 488
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1608,
+  "cache_creation_input_tokens": 7706,
+  "cache_read_input_tokens": 6479
+ },
+ "usd": 0.0367,
+ "latency_s": 11.8,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,30 @@
+{
+ "case_id": "notarial-2024-04-14-Q10",
+ "text": "Respuesta: C\n\nEl enunciado describe el principio de buena fe pública registral, regulado en el art. 2014 del Código Civil. Protege al tercero que adquiere de buena fe y a título oneroso de quien en el registro aparece con facultades para otorgar el derecho. Si inscribe, mantiene su adquisición aunque después se anule, rescinda, cancele o resuelva el título del otorgante por causas que no constan en los asientos ni en los títulos archivados.\n\n- **Fuente que decide:** el VIII Pleno Casatorio Civil (Cas. 3006-2015-Junín) usa casi las mismas palabras que la pregunta. Dice que la buena fe pública registral del art. 2014 es aquella «en virtud de la cual el tercero que adquiere con base en la legitimación dispositiva de un titular registral es mantenido en la adquisición non domino». También lo llama «principio de buena fe registral». Eso respalda la opción C, que usa esa denominación.\n- **A) Incorrecta.** El principio de legitimación (art. 2013 CC) solo presume cierto el contenido del asiento mientras no se rectifique o se declare su invalidez. No protege al tercero adquirente frente a la ineficacia del título del otorgante, y se vincula con la seguridad estática.\n- **B) Incorrecta.** El «tercero registral» es el sujeto protegido, no el principio.\n- **D) Incorrecta.** Sí hay una opción que identifica el principio. La omisión de la palabra «pública» en C no basta para descartarla, porque el propio Pleno Casatorio emplea esa denominación abreviada.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "principio de fe pública registral tercero registral de buena fe legitimación dispositiva inatacable"
+   },
+   "chars": 7797
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "buena fe registral versus buena fe pública registral artículo 2014 Código Civil denominación del principio"
+   },
+   "chars": 7840
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1265,
+  "cache_creation_input_tokens": 22933,
+  "cache_read_input_tokens": 15854
+ },
+ "usd": 0.0366,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

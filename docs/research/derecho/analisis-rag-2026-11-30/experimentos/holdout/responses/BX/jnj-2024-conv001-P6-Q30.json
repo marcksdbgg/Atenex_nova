@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- Pedro Paredes perdió el inmueble porque el Banco BBAA lo embargó y remató para cobrar un crédito de David Dongo. Ese crédito era anterior a la donación, y Dongo donó con la finalidad de frustrar el embargo. Es una conducta dolosa que causó un daño al donatario [conocimiento propio].\n- El art. 1969 CC dispone que quien por dolo o culpa causa un daño a otro está obligado a indemnizarlo, y que el descargo por falta de dolo o culpa corresponde a su autor [a5]. El art. 1321 CC fundamenta la indemnización de daños y perjuicios, que comprende daño emergente y lucro cesante, cuando hay dolo o culpa [a6]. Dongo ocultó o ignoró que el bien respondía por su deuda, por lo que debe resarcir a Pedro Paredes el valor del bien perdido [conocimiento propio].\n- A) La resolución del contrato no corresponde. Dongo no incumplió una prestación recíproca, y la donación es un contrato gratuito y unilateral [conocimiento propio].\n- B) La restitución del art. 1635 CC opera cuando se invalida la donación y beneficia al donante, no al donatario [a4]. Además, el art. 197 protege a los terceros subadquirentes de buena fe a título oneroso, y aquí el bien ya fue rematado por el acreedor [a3].\n- C) El enriquecimiento indebido (art. 1954) es una acción subsidiaria [a7]. Si existe otra vía, como la indemnización por dolo, no procede (art. 1955, por [conocimiento propio]).",
+ "usage": {
+  "input_tokens": 15093,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1304,
+  "output_tokens_details": {
+   "thinking_tokens": 727
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 727,
+ "stop_reason": "end_turn"
+}

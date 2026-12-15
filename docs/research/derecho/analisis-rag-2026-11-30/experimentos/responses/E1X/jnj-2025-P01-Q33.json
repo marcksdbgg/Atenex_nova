@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q33",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El GAFI (FATF) describe el lavado de activos en tres fases: **colocación** (introducir el dinero ilícito en el sistema), **ensombrecimiento** (también llamado estratificación, intercalación o transformación, que consiste en multiplicar operaciones para ocultar el origen) e **integración** (reinsertar los activos, ya con apariencia lícita, en la economía formal). Las alternativas A, B y C omiten la colocación, así que solo la D recoge las tres etapas.\n\n**Sustento normativo y jurisprudencial:** Las fases son un enfoque criminológico y no figuran como tales en un artículo de la ley. El Decreto Legislativo N.º 1106, de lucha eficaz contra el lavado de activos, tipifica en sus arts. 1, 2 y 3 las conductas de conversión, transferencia, ocultamiento, tenencia y transporte, que son los actos con los que se materializan esas fases. El **Acuerdo Plenario N.º 3-2010/CJ-116** (Corte Suprema) desarrolla esas etapas como colocación, intercalación o ensombrecimiento e integración. No he podido verificar el número exacto de sus fundamentos jurídicos.",
+ "usage": {
+  "input_tokens": 319,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 933,
+  "output_tokens_details": {
+   "thinking_tokens": 501
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 501,
+ "stop_reason": "end_turn"
+}

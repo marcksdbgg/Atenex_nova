@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q25",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Código Civil peruano, en el artículo 1403, primer párrafo, dispone que \"la obligación que es objeto del contrato debe ser lícita\". Este artículo debe leerse con el artículo 1402, según el cual el objeto del contrato consiste en crear, regular, modificar o extinguir obligaciones. Por eso lo que se exige que sea lícita es la obligación, mientras que la prestación y el bien deben ser posibles, y el bien además determinado o determinable (art. 1403, párrafos siguientes).\n\nLas demás opciones son incorrectas por estas razones:\n- **A) y B):** el contrato no puede tener cualquier obligación o prestación como objeto, porque la obligación debe ser lícita y la prestación posible.\n- **D):** las obligaciones naturales no son exigibles judicialmente y no son el objeto típico del contrato.",
+ "usage": {
+  "input_tokens": 219,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 484,
+  "output_tokens_details": {
+   "thinking_tokens": 175
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 175,
+ "stop_reason": "end_turn"
+}

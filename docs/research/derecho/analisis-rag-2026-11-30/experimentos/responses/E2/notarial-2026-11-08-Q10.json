@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q10",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\n- **Marco normativo.** La rectificación de partidas en sede notarial se rige por la Ley N.° 26662, Ley de Competencia Notarial en Asuntos No Contenciosos, Título I, artículos 15 y siguientes. El artículo 15 permite tramitar ante notario la corrección de errores u omisiones en nombres, apellidos, fechas y otros datos evidentes de las partidas de nacimiento, matrimonio y defunción. No he podido verificar con precisión qué artículo enumera a los legitimados. Mi referencia es el texto de la Ley 26662 sobre legitimación, concordado con la normativa registral del RENIEC (D.S. 015-98-PCM). Conviene contrastar esa cita con el texto vigente.\n\n- **Por qué A es correcta.** En las partidas de defunción, la legitimación corresponde a los parientes del fallecido dentro del cuarto grado de consanguinidad o segundo de afinidad. Es el criterio de parentesco limitado que usa la legislación peruana.\n\n- **Por qué no B.** En las partidas de matrimonio de cónyuges fallecidos no está legitimado \"cualquier pariente\" sin más. La legitimación es restringida (parientes en los grados que fija la ley o herederos).\n\n- **Por qué no C.** Es una fórmula excluyente (\"solo el mismo titular\"). El titular mayor de edad puede actuar también mediante representante o apoderado.\n\n- **Por qué no D.** La expresión \"sin limitación alguna\" contradice el régimen legal. Ante el fallecimiento del titular, la legitimación siempre está acotada por grados de parentesco.",
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1445,
+  "output_tokens_details": {
+   "thinking_tokens": 865
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 865,
+ "stop_reason": "end_turn"
+}

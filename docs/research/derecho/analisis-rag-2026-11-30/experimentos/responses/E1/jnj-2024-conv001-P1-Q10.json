@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q10",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** El Nuevo Código Procesal Constitucional (Ley 31307) regula el plazo de prescripción de la demanda de amparo en su **artículo 45** («Plazo de interposición de la demanda»). Esa norma fija **treinta días hábiles**. Para el amparo contra resoluciones judiciales, el plazo se cuenta desde el día siguiente a la notificación de la resolución firme que queda consentida o ejecutoriada. Esa resolución es la que agota la vía previa, y el plazo vence a los treinta días hábiles de notificada la resolución que ordena cumplir lo decidido.\n\nLas alternativas A y B son incorrectas porque señalan sesenta días. Ese era el plazo del Código de 2004 (Ley 28237), que además contaba días hábiles. La C es incorrecta porque el plazo vigente se cuenta en días hábiles y no en días calendario.",
+ "usage": {
+  "input_tokens": 761,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 832,
+  "output_tokens_details": {
+   "thinking_tokens": 511
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 511,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q48",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 231.1 de la Ley de Títulos Valores (Ley 27287) fija los efectos del endoso según el título que se endose [p13]:\n- Si se endosan juntos el Certificado de Depósito y el Warrant, se transfiere al endosatario la libre disposición de las mercaderías depositadas (inc. a). Esto coincide con la alternativa D [p13].\n- Si se endosa solo el Warrant, se confiere al endosatario el derecho de prenda por el valor total de las mercaderías, en garantía del crédito señalado en el título (inc. b) [p13].\n- Si se endosa solo el Certificado de Depósito, se transfiere la propiedad de las mercaderías, con el gravamen prendario a favor del tenedor del Warrant (inc. c) [p13].\n\nLas demás alternativas fallan así:\n- A es incorrecta. Atribuye al endoso del certificado separado los efectos del warrant, cuando ese endoso transfiere la propiedad gravada con prenda [p13].\n- B es incorrecta. Atribuye al warrant separado los efectos del certificado, cuando el endoso solo del warrant da el derecho de prenda y no la propiedad [p13].\n- C es incorrecta. Los endosos posteriores al primero no constituyen la prenda, que nace con el primer endoso registrado y certificado. Solo transmiten la prenda y el crédito ya constituidos, y en ellos el registro y la certificación son facultativos (art. 232.3) [p15].",
+ "usage": {
+  "input_tokens": 12764,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 784,
+  "output_tokens_details": {
+   "thinking_tokens": 261
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 261,
+ "stop_reason": "end_turn"
+}

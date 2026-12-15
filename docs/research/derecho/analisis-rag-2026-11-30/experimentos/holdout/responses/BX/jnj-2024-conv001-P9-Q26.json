@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q26",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nSi se decreta la separación de cuerpos, el régimen de sociedad de gananciales termina **por imperio de la ley**, sin necesidad de un pedido aparte de sustitución.\n\n- El art. 318 inc. 2 del Código Civil dice que la sociedad de gananciales fenece \"por separación de cuerpos\" [a1].\n- El art. 332 dispone que la separación de cuerpos \"pone fin al régimen patrimonial de sociedad de gananciales\", y deja subsistente el vínculo matrimonial [p2].\n- Las otras vías no corresponden a este supuesto:\n  - La sustitución convencional exige escritura pública e inscripción registral (art. 296) [a4].\n  - La sustitución judicial por abuso de facultades, dolo o culpa del otro cónyuge (arts. 297 y 329) es una vía distinta, que el cónyuge agraviado debe pedir al juez [a2][p1].\n  - La negligencia de Carlin en \"La Casita\" podría fundar esa acción judicial. Pero la pregunta parte de que ya se decretó la separación de cuerpos, y en ese caso el fin del régimen se produce de pleno derecho.",
+ "usage": {
+  "input_tokens": 13716,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 697,
+  "output_tokens_details": {
+   "thinking_tokens": 286
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 286,
+ "stop_reason": "end_turn"
+}

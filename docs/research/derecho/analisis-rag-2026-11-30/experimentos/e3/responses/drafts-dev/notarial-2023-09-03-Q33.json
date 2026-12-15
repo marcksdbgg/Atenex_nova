@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q33",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEs la alternativa que mejor se ajusta a la regulación, aunque no pude confirmar de memoria el texto literal de los artículos.\n\n- **Base normativa:** Código Procesal Civil, Sección Quinta (procesos no contenciosos), Título II, subcapítulo de \"Comprobación de testamento\" (arts. 829 y ss.). Allí se prevé el emplazamiento complementario, por el cual el Juez, si considera que hay otros sucesores o interesados no señalados en la solicitud, puede ordenar que se les emplace e incorporen al proceso. El número exacto del artículo es el punto que no he verificado.\n- **A) Incorrecta.** Participan los sucesores señalados en la solicitud y también quienes el Juez ordene emplazar de forma complementaria. Además, la excepción que menciona para el testamento cerrado no tiene sustento.\n- **B) Incorrecta.** Los edictos no se usan \"siempre\". Solo proceden cuando se ignora el domicilio o la identidad de la persona a emplazar.\n- **D) Incorrecta.** La solicitud exige el testamento y la partida de defunción, pero no un inventario de bienes del testador.",
+ "usage": {
+  "input_tokens": 361,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2048,
+  "output_tokens_details": {
+   "thinking_tokens": 1633
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1633,
+ "stop_reason": "end_turn"
+}

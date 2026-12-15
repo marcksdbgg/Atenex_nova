@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv001-P8-Q31",
+ "text": "Respuesta: B\n\n**Punto decisivo.** CHUYCHUY copió la imagen del negocio de MANANAKI y no hizo ninguna alusión comparativa a ella. Por eso el tipo aplicable es el acto de confusión, no la equiparación indebida.\n\n**Norma.** El D. Leg. 1044, art. 9.1, considera acto de confusión el que tiene como efecto, real o potencial, inducir a error sobre el origen empresarial de la actividad, el establecimiento, las prestaciones o los productos. Basta el efecto potencial. El art. 7 dispone que no hace falta acreditar intención ni daño efectivo (texto recuperado del art. 7).\n\n**Aplicación al caso.** CHUYCHUY reprodujo el establecimiento de MANANAKI: la misma decoración oriental, las mismas pinturas y lámparas y la misma tonalidad de luces. Usó los mismos nombres de plato, FURAI y ACEVICHADO, y se instaló en los mismos distritos: Santa Anita, Surco y San Borja. Ese conjunto de elementos puede llevar al consumidor a creer que ambos locales tienen el mismo origen empresarial o están vinculados. Por eso INDECOPI debió sancionar por confusión.\n\n**Por qué no las otras:**\n- **A)** El art. 12.1 exige una presentación comparativa o de adhesión a la oferta ajena, con una \"alusión inequívoca\" a esa oferta. CHUYCHUY no alude a MANANAKI; se le asemeja. Eso es confusión, no equiparación.\n- **C)** Es falsa porque la conducta encaja en los arts. 6.2 (cláusula general de buena fe empresarial) y 9.1.\n- **D)** Es falsa porque la conducta no es abuso de posición de dominio ni práctica colusoria, que son las que regula el D. Leg. 1034. Es un acto de concurrencia desleal.\n\n**Limitación.** El art. 9.1 y el art. 12.1 los verifiqué en el texto de la norma. Que los elementos copiados bastan para configurar confusión lo concluyo por criterio propio, sin apoyo en jurisprudencia de INDECOPI.\n\n**Duda abierta.** El art. 10 (explotación indebida de la reputación ajena, que incluye el riesgo de asociación) también podría encajar. No figura entre las opciones, y B es la más acorde con los hechos.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1044",
+    "numero": "9"
+   },
+   "chars": 689
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1044",
+    "numero": "14"
+   },
+   "chars": 2530
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "actos de confusión riesgo de asociación imitación de establecimiento decoración competencia desleal Indecopi"
+   },
+   "chars": 7374
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2417,
+  "cache_creation_input_tokens": 23475,
+  "cache_read_input_tokens": 17941
+ },
+ "usd": 0.0432,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

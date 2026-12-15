@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q49",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El artículo 746 del Código Civil establece que las causales de desheredación del cónyuge son las del artículo 333, incisos 1 a 6 [a3][p3].\n- El adulterio (inc. 1), la violencia física o psicológica (inc. 2) y el atentado contra la vida del cónyuge (inc. 3) están dentro de ese rango. Por eso A, C y D sí son causales [a1].\n- El inciso 5 exige que el abandono injustificado de la casa conyugal dure «más de dos años continuos», o que la suma de los períodos de abandono exceda ese plazo [a1]. Un abandono de solo un año continuo no cumple ese requisito, así que no constituye causal de desheredación (B).",
+ "usage": {
+  "input_tokens": 13185,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 345,
+  "output_tokens_details": {
+   "thinking_tokens": 90
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 90,
+ "stop_reason": "end_turn"
+}

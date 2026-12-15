@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q34",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El tráfico de influencias está tipificado en el **art. 400 del Código Penal peruano** y solo admite la modalidad dolosa. El **art. 12 del Código Penal** establece que los delitos culposos se sancionan únicamente cuando la ley lo prevé expresamente, y el art. 400 no lo prevé. El dolo exige conocimiento de los elementos objetivos del tipo y voluntad de realizarlos. Por eso el agente debe saber que su conducta, que consiste en invocar o tener influencias reales o simuladas y recibir o hacerse prometer un beneficio para interceder ante un funcionario, puede afectar el correcto funcionamiento de la administración pública. Ese es el bien jurídico protegido, y la alternativa C lo recoge.\n\nLas demás opciones son incorrectas:\n- **A)** El desconocimiento de la norma penal no es el elemento subjetivo del tipo. Como mucho podría dar lugar a un error de prohibición (art. 14, segundo párrafo), que no integra el dolo.\n- **B)** Generar confianza en las instituciones no es el elemento subjetivo del delito, sino lo contrario de lo que este protege.\n- **D)** La certeza de que el acto beneficiará al servidor público no es un requisito del tipo. El delito se consuma con la solicitud o recepción del beneficio con el fin de interceder, aunque la influencia sea simulada.",
+ "usage": {
+  "input_tokens": 343,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1159,
+  "output_tokens_details": {
+   "thinking_tokens": 658
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 658,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q21",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **A es incorrecta.** El D. Leg. 1106 no limita el objeto material al dinero. Los arts. 1 y 2 hablan de \"dinero, bienes, efectos o ganancias\" de origen ilícito [a2][a3]. Esa fórmula amplia no impide que un activo digital sea objeto de lavado, así que no es \"insostenible\" afirmarlo.\n- **B es incorrecta.** Ninguna disposición restringe el objeto material a la moneda extranjera [a2][a3].\n- **C es incorrecta.** El art. 3 comprende el transporte o traslado \"por cualquier medio\", y no solo el dinero físico. También incluye los \"instrumentos financieros negociables emitidos al portador\", y alcanza el traslado dentro del territorio nacional y el ingreso o salida del país [a1].\n- **D es la única que recoge una regla real.** La Ley N.° 28306 sí establece la obligación de declarar el ingreso o salida de dinero en efectivo o instrumentos financieros negociables al portador por sumas superiores a un monto fijado en dólares. Los fragmentos muestran el régimen de retención y de acreditación del origen lícito que se vincula con esa obligación [p14]. Según mi recuerdo, el umbral de declaración es de US$ 10,000 y no de US$ 8,000, y los textos recuperados no traen la cifra [conocimiento propio]. Por eso la cifra de la alternativa es dudosa, pero D es la única que identifica correctamente la obligación que crea esa ley. Las otras tres son claramente falsas, por lo que la elijo por descarte.",
+ "usage": {
+  "input_tokens": 14399,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 5735,
+  "output_tokens_details": {
+   "thinking_tokens": 5170
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 5170,
+ "stop_reason": "end_turn"
+}

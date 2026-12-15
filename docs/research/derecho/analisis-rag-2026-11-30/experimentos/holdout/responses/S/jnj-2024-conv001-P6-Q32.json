@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q32",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Acción pauliana (art. 195 y ss. del Código Civil).** La adjudicación en pago fue de una deuda cierta, vencida y anterior al crédito del Banco, pues la letra se protestó antes de que el deudor contrajera la deuda con el Banco. Pagar una deuda preexistente es cumplir una obligación exigible, y no un acto de disposición fraudulento. Por eso la pauliana no debería prosperar frente a Moisés Fischmann. Además, el art. 197 CC protege los derechos adquiridos a título oneroso por terceros de buena fe.\n\n- **Efecto sobre la medida cautelar.** La anotación de demanda (art. 673 del Código Procesal Civil) es una medida temporal e instrumental, que depende de que la demanda se declare fundada. Si la demanda se declara infundada, la medida deja de tener sustento y procede su levantamiento (art. 630 CPC y normas sobre medidas cautelares). Al concluir el proceso en ese sentido, Fischmann puede pedir que se cancele la anotación y que se inscriba a su favor la adjudicación, que ya figura en Registros Públicos desde 2022.\n\n- **Descarte de las otras alternativas.**\n  - **A:** no hay incumplimiento del transferente que justifique una demanda de daños.\n  - **B:** la novación por cambio de objeto no tiene relación con el caso.\n  - **D:** el Banco no discute la propiedad, sino la ineficacia del acto, así que no corresponde una acción de mejor derecho de propiedad.",
+ "usage": {
+  "input_tokens": 653,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1641,
+  "output_tokens_details": {
+   "thinking_tokens": 1088
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1088,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q41",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl principio de tracto sucesivo está recogido en el **artículo 2015 del Código Civil peruano**: *\"Ninguna inscripción, salvo la primera, se hace sin que esté inscrito o se inscriba el derecho de donde emane\"*. Lo desarrolla el **artículo VI del Título Preliminar del Reglamento General de los Registros Públicos** (TUO aprobado por Res. N.° 126-2012-SUNARP-SN).\n\n- **Significado:** quien pretende inscribir debe derivar su derecho de un titular registral previo. Así se forma una cadena continua de titularidades, sin saltos, en cada partida.\n- **Justificación:** el Registro refleja fielmente la historia jurídica de cada predio o derecho. Esto da a los terceros información completa y confiable, y sirve de base a la legitimación y a la fe pública registral.\n\n**Descarte de las demás alternativas:**\n- **A)** Describe el principio de **prioridad** (arts. 2016 y 2017 CC; arts. IX y X del T.P. del RGRP).\n- **B)** Describe el principio de **legitimación** (art. 2013 CC; art. VII del T.P. del RGRP).\n- **D)** Describe una versión del principio de **inoponibilidad / publicidad material** (art. 2022 CC). Además, está mal formulada, porque en el Perú lo no inscrito no es \"inexistente\": la inscripción no es constitutiva, salvo en casos como la hipoteca.",
+ "usage": {
+  "input_tokens": 532,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 527,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

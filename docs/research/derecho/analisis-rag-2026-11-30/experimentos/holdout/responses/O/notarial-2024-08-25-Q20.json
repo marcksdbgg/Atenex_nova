@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q20",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento (Código Civil peruano de 1984):**\n\n- **Solo por testamento.** El legado es una disposición testamentaria a título particular. Así lo regulan los arts. 756 y siguientes y el art. 686, que define el testamento como el acto por el cual una persona dispone de sus bienes para después de su muerte. Una escritura pública que no sea testamento no sirve para legar, por lo que la **alternativa D** es incorrecta.\n\n- **Con cargo a la cuota de libre disposición.** La legítima es intangible: el testador no puede privar de ella a sus herederos forzosos ni imponerle gravámenes (arts. 723 y 733). Por eso solo puede legar dentro de su porción disponible:\n  - un tercio, si tiene hijos, descendientes o cónyuge (art. 725);\n  - la mitad, si solo tiene padres u otros ascendientes (art. 726);\n  - la totalidad, si no tiene herederos forzosos (art. 727).\n\n  Afirmar en abstracto que lega \"a cargo de la mitad de sus bienes\" es incorrecto, porque esa cuota depende de los herederos que tenga. La **alternativa A** no es la correcta.\n\n- **Determinación de bienes y beneficiarios.** El testamento es un acto personalísimo. Sus disposiciones deben expresar directamente la voluntad del testador, y este no puede dejar su contenido al arbitrio de un tercero (art. 690). Los bienes legados y los legatarios deben quedar identificados (arts. 756 y ss.). No puede, por tanto, dejar sin señalar a dos de los beneficiarios, y la **alternativa C** es incorrecta.",
+ "usage": {
+  "input_tokens": 344,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 911,
+  "output_tokens_details": {
+   "thinking_tokens": 327
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 327,
+ "stop_reason": "end_turn"
+}

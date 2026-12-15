@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q12",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Es la alternativa más precisa, aunque el enunciado es ambiguo porque el litisconsorcio necesario puede darse en el lado activo o en el pasivo. Lo que describe el enunciado es un litisconsorcio necesario: varias personas que deben actuar obligatoriamente como una sola parte. El **Código Procesal Civil peruano, artículo 93**, lo regula así: cuando la decisión a recaer sobre el objeto del proceso alcance a varias personas, estas deben demandar o ser demandadas conjuntamente. El **artículo 94** regula, en contraste, el litisconsorcio facultativo.\n\nMe inclino por la forma pasiva porque, en rigor, solo en ella la participación es verdaderamente obligatoria. A nadie se le puede obligar a demandar, pero sí se le puede emplazar como demandado, y la demanda debe dirigirse contra todos los llamados por la relación material. Por eso el caso típico es el litisconsorcio necesario pasivo, y la omisión de alguno de ellos obliga a integrar la relación procesal.\n\nDescarto las otras dos opciones:\n- **C) Acumulación objetiva sucesiva:** se refiere a la reunión de pretensiones (arts. 83 y ss. CPC), no a la pluralidad de sujetos en una misma parte.\n- **D) Denuncia civil:** es una forma de intervención de terceros (arts. 102 y ss. CPC), no un caso de partes plurales obligatorias.",
+ "usage": {
+  "input_tokens": 257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2265,
+  "output_tokens_details": {
+   "thinking_tokens": 1737
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1737,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q56",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El artículo 126 de la Ley General de Sociedades (Ley 26887) exige quórum calificado para los acuerdos de la junta general sobre:\n- aumentar o disminuir el capital,\n- emitir obligaciones,\n- enajenar en un solo acto activos cuyo valor contable exceda el 50 % del capital de la sociedad,\n- transformación, fusión, escisión, reorganización y disolución,\n- cualquier modificación del estatuto.\n\nLos demás asuntos se rigen por el quórum simple del artículo 127.\n\nEl quórum calificado consiste en la concurrencia, en primera convocatoria, de al menos dos tercios de las acciones suscritas con derecho a voto. En segunda convocatoria basta con tres quintas partes.\n\n**Análisis de las alternativas:**\n- **A) Incorrecta.** Elegir directores y fijar su retribución no figura entre los supuestos del artículo 126. Corresponde al quórum simple del artículo 127 (véase también el artículo 114 sobre las atribuciones de la junta).\n- **B) Correcta.** La emisión de obligaciones, incluidas las convertibles en acciones, es un supuesto expreso del artículo 126.\n- **C) Incorrecta.** El artículo 126 menciona en general la disminución del capital. Sin embargo, descarté esta opción porque la reducción impuesta por una norma imperativa es el supuesto dudoso, y la opción B es la única segura. Esta parte del razonamiento no la he verificado en el texto de la ley.\n- **D) Incorrecta.** La alternativa A no requiere quórum calificado, así que no todos los asuntos lo exigen.",
+ "usage": {
+  "input_tokens": 295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1573,
+  "output_tokens_details": {
+   "thinking_tokens": 988
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 988,
+ "stop_reason": "end_turn"
+}

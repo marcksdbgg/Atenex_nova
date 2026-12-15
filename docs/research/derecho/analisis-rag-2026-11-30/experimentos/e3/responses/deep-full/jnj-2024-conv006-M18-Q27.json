@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q27",
+ "text": "Respuesta: A\n\n**Punto decisivo.** La Constitución (art. 2.9) exige autorización del titular o mandato judicial para entrar a un domicilio. Su excepción es el flagrante delito o el muy grave peligro de su perpetración. La habitación de hospedaje es \"recinto habitado temporalmente\" y queda protegida por esa regla (CPP, art. 214.1). Aquí los ocupantes negaron el ingreso y la Policía forzó la puerta en un operativo. No hubo orden judicial ni requerimiento fiscal. Solo se \"conocía\" que vendían droga.\n\n**Por qué no hay flagrancia (descarta B).**\n- El art. 259 CPP exige que el agente sea descubierto en la realización del hecho, o que acabe de cometerlo. La flagrancia requiere evidencia sensorial, inmediatez temporal y personal, y urgencia.\n- El Acuerdo Plenario Extraordinario 2-2016/CIJ-116, que encontré en la búsqueda, dice que la flagrancia, cuando se usa para excepcionar un derecho fundamental, debe interpretarse de forma restrictiva.\n- Una información previa sobre actividad de venta no equivale a flagrancia. Tampoco la sustituye el argumento de que la posesión de droga es un delito permanente, porque la Policía no percibió nada antes de entrar.\n\n**Por qué hay prueba ilícita (sustenta A).**\n- El ingreso violento sin mandato judicial vulneró la inviolabilidad del domicilio y la intimidad (Const., art. 2.9).\n- Además, a los imputados se les hizo firmar el acta sin intérprete. Eso infringe sus derechos de información y defensa (CPP, arts. 71.2 y 114.2–3).\n- Según el art. 159 CPP y el art. VIII.2 del Título Preliminar, el juez no puede usar, directa ni indirectamente, lo obtenido con vulneración de derechos fundamentales. Eso alcanza a las balanzas, los instrumentos y las pericias derivadas.\n\n**Descarte de C y D.**\n- C: la fuente independiente exige que la evidencia se haya obtenido por una vía autónoma y lícita. Aquí todo proviene del mismo ingreso ilegal.\n- D: contradice la presunción de inocencia (CPP, art. II del Título Preliminar), porque la carga de la prueba corresponde al Ministerio Público.\n\n**Reserva.** Los análisis previos A y B eligieron B, con el argumento de que el ingreso fue legítimo por flagrancia y que el defecto del idioma solo afectaría al acta. No lo comparto, porque los hechos no muestran una flagrancia percibida antes de entrar. Mi conclusión se apoya en el texto de los artículos citados y en el Acuerdo Plenario 2-2016. Es la lectura que mejor encaja con la pregunta, pero no encontré una fuente que resuelva este caso concreto.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "ingreso policial a habitación de hospedaje sin orden judicial flagrancia delito permanente tráfico ilícito de drogas prueba ilícita"
+   },
+   "chars": 7748
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "acta firmada sin intérprete extranjero no habla castellano nulidad acta de registro hallazgo droga prueba ilícita"
+   },
+   "chars": 7652
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "flagrancia requisitos inmediatez personal evidencia sensorial urgencia allanamiento sin orden judicial ingreso al domicilio por información previa"
+   },
+   "chars": 7734
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "excepciones a la prueba ilícita fuente independiente descubrimiento inevitable prueba derivada Tribunal Supremo doctrina Perú"
+   },
+   "chars": 7736
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3640,
+  "cache_creation_input_tokens": 26262,
+  "cache_read_input_tokens": 30243
+ },
+ "usd": 0.1081,
+ "latency_s": 31.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

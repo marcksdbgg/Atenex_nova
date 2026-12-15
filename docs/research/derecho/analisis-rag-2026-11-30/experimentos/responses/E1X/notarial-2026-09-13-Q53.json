@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q53",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La descripción corresponde a la teoría de la **equivalencia de condiciones** (*conditio sine qua non*). Según esta teoría, todas las condiciones que intervienen en la producción del daño tienen igual valor causal. Si se suprime mentalmente cualquiera de ellas, el daño no se produce, por lo que todas son causa.\n\nLas demás alternativas se distinguen así:\n- **Causa preponderante y causa eficiente:** seleccionan entre las condiciones la que pesa más o la que produce el resultado, y no las equiparan.\n- **Causa inmediata y mediata:** distingue entre causas próximas y remotas, y no sostiene que todas las condiciones sean equivalentes.\n\n**Base normativa (Código Civil peruano):** La teoría de la equivalencia de condiciones es doctrinal y el Código no la adopta como criterio de imputación. Este adopta otras teorías:\n- **Art. 1985 CC** (responsabilidad extracontractual): exige \"relación de causalidad adecuada entre el hecho y el daño\", es decir, la teoría de la causa adecuada.\n- **Art. 1321 CC** (inejecución de obligaciones): limita el resarcimiento al daño que sea \"consecuencia inmediata y directa\" de la inejecución, es decir, la teoría de la causa inmediata y directa.\n\nLa pregunta no indaga qué teoría acoge el Código, sino cómo se denomina la teoría descrita, y esa es la equivalencia de condiciones.",
+ "usage": {
+  "input_tokens": 247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 762,
+  "output_tokens_details": {
+   "thinking_tokens": 233
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 233,
+ "stop_reason": "end_turn"
+}

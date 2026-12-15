@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLos textos aportados no traen la regla exacta. Responde sobre todo con la normativa de cancelación de asientos por falsificación o suplantación (Ley 30313 y su reglamento), citada de memoria.\n\n- **B (elegida):** según la regla que recuerdo, cuando la falsificación recae sobre una resolución judicial o un acto administrativo, la cancelación la solicita de oficio el juez o funcionario ante la Oficina Registral. Esa solicitud se ingresa mediante el presentante acreditado ante el Registro. La referencia al presentante del Ministerio de Relaciones Exteriores parece una imprecisión del enunciado, pero es la única alternativa que conserva el núcleo correcto [conocimiento propio].\n- **A (descartada):** en los instrumentos consulares la solicitud no la puede presentar \"cualquier persona\". La legitimación la tiene la autoridad que supuestamente emitió el documento, es decir, la cancillería [conocimiento propio].\n- **C (descartada):** la competencia no se define por la sede principal del jefe de la Zona Registral. Los textos muestran que la Jefatura Zonal respectiva interviene en el procedimiento de bloqueo y anotación por presunta falsificación de documentos [p18][p20].\n- **D (descartada):** la limitación \"solo\" al Consejo de Arbitraje de la Cámara de Comercio es incorrecta. La legitimación para el laudo corresponde a los árbitros o a la institución arbitral, no a un único órgano de una sola cámara [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12251,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1875,
+  "output_tokens_details": {
+   "thinking_tokens": 1330
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1330,
+ "stop_reason": "end_turn"
+}

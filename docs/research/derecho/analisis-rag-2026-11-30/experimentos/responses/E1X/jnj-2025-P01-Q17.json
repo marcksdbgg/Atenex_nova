@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q17",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Cuando el juez enfrenta una colisión entre el deber estatal de persecución penal y un derecho fundamental como la dignidad del imputado, el método propio del Estado Constitucional es el principio de proporcionalidad, que opera mediante los subprincipios de idoneidad, necesidad y proporcionalidad en sentido estricto. La decisión de limitar el uso del proceso penal para evitar afectaciones innecesarias responde sobre todo al subprincipio de necesidad.\n\nNormas que lo sustentan:\n- **Constitución Política, art. 1:** la defensa de la persona humana y el respeto de su dignidad son el fin supremo de la sociedad y del Estado.\n- **Constitución Política, art. 200 (último párrafo):** recoge los criterios de razonabilidad y proporcionalidad para limitar derechos fundamentales. El Tribunal Constitucional los ha desarrollado como parámetro de ponderación.\n- **Código Procesal Penal (D. Leg. 957), art. 253.2:** la restricción de un derecho fundamental solo procede cuando sea indispensable, en la medida y por el tiempo estrictamente necesarios.\n- **Código Penal, art. VIII del Título Preliminar:** consagra la proporcionalidad de la sanción.\n\nLa mínima intervención (D) es un principio de política criminal que orienta el uso del derecho penal como *ultima ratio*. No es el criterio para resolver una colisión concreta entre un deber estatal y un derecho fundamental, que se resuelve por ponderación.",
+ "usage": {
+  "input_tokens": 305,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1088,
+  "output_tokens_details": {
+   "thinking_tokens": 541
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 541,
+ "stop_reason": "end_turn"
+}

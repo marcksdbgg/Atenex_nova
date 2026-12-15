@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q34",
+ "text": "Respuesta: C\n\n- **Plazo de pago.** Los beneficios del cese se pagan dentro de las 48 horas de producido el cese. El TUO de la Ley de CTS (D.S. 001-97-TR, art. 3) lo dispone para la CTS que se paga directamente al cese, y el art. 51 del TUO del D. Leg. 728 (D.S. 003-97-TR) usa el mismo plazo. Por eso B es incorrecta, porque la ley no exige el pago el último día de labores. No pude traer el art. 3 con la herramienta de artículos, pero el texto aparece en las fuentes recuperadas. Para las vacaciones y gratificaciones truncas apliqué el mismo plazo por mi conocimiento propio, sin norma recuperada.\n- **Intereses automáticos.** El art. 3 del D. Ley 25920 dice que el interés legal laboral corre desde el día siguiente al incumplimiento hasta el pago efectivo. Añade que ello ocurre «sin que sea necesario que el trabajador afectado exija, judicial o extrajudicialmente, el cumplimiento de la obligación al empleador o pruebe haber sufrido algún daño». Esto descarta D.\n- **Salvedad de utilidades.** El art. 6 del D. Leg. 892 prevé que, vencido el plazo de pago, la participación en utilidades genera interés moratorio solo «previo requerimiento de pago por escrito». La utilidad es entonces la excepción al devengo automático, lo que cuadra con el «salvo utilidades» de C.\n- **Falta grave.** El despido por falta grave no hace perder los beneficios ya devengados, así que A es incorrecta. Solo cabe compensar o retener la CTS por el perjuicio económico causado, si el empleador lo demanda (art. 51 del TUO de la Ley de CTS, citado por el análisis C, que no verifiqué con la herramienta).",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "beneficios sociales pago dentro de las 48 horas de producido el cese interés legal laboral"
+   },
+   "chars": 8131
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LCTS",
+    "numero": "3"
+   },
+   "chars": 62
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Ley 25920 interés legal laboral se devenga sin necesidad de requerimiento utilidades"
+   },
+   "chars": 7898
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1477,
+  "cache_creation_input_tokens": 22876,
+  "cache_read_input_tokens": 15424
+ },
+ "usd": 0.0375,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

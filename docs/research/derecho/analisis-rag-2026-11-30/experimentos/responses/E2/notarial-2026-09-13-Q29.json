@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q29",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma aplicable:** Decreto Legislativo N.° 1049, Decreto Legislativo del Notariado, artículo 4 (y concordantes, como los artículos 5 y 6).\n- **Lo que dice el artículo 4:** el ámbito territorial de la función notarial es **provincial**, aunque la ley fije la localización **distrital** del oficio notarial. Esto coincide con la alternativa C.\n\n**Por qué se descartan las demás:**\n\n- **A) Incorrecta.** La competencia notarial no es prorrogable de forma ilimitada. Hay actos con competencia territorial restringida. Por ejemplo, el artículo 123-A, incorporado por el D. Leg. 1232, exige que los actos de disposición o gravamen de inmuebles se otorguen ante notario de la provincia donde está el inmueble, bajo sanción de nulidad. Por tanto, no se puede acudir a cualquier notario \"al margen del acto\".\n- **B) Incorrecta.** El oficio notarial no es ambulatorio. El notario debe tener una sola oficina, ubicada en la provincia y distrito asignados por concurso.\n- **D) Incorrecta.** La competencia no es nacional, sino provincial. Además, el notario no puede tener varios oficios notariales, solo uno.",
+ "usage": {
+  "input_tokens": 388,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 761,
+  "output_tokens_details": {
+   "thinking_tokens": 298
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 298,
+ "stop_reason": "end_turn"
+}

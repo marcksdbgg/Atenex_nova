@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2024-06-23-Q02",
+ "text": "Respuesta: A\n\n- **A es correcta.** El art. 1299 del Código Civil dice: \"La devolución voluntaria de la prenda determina la condonación de la misma, pero no la de la deuda\". La alternativa aplica esa regla al bien dado en garantía. El Código habla de \"prenda\" y no de \"garantía mobiliaria\", pero la garantía mobiliaria es la figura que hoy reemplaza a la prenda. Por eso no creo que la diferencia de términos convierta la alternativa en incorrecta.\n- **B es incorrecta.** El art. 1288 dice que la compensación extingue las obligaciones \"desde que hayan sido opuestas la una a la otra\". No opera de pleno derecho ni de forma automática: alguien debe oponerla.\n- **C es incorrecta.** El art. 1289 admite la compensación convencional \"aun cuando no concurran los requisitos previstos por el artículo 1288\". Esos requisitos incluyen la fungibilidad y la homogeneidad, así que \"en ningún caso\" es falso.\n- **D es incorrecta,** porque A es correcta.\n\nLos análisis previos A y B citaron mal el artículo. El análisis A atribuyó la regla al art. 1297 y el B al art. 1298. Esos artículos tratan de la presunción de condonación de la deuda y de la prenda en poder del deudor. La regla de la alternativa A está en el art. 1299. La conclusión, A, no cambia.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1299"
+   },
+   "chars": 211
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1289"
+   },
+   "chars": 290
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1186,
+  "cache_creation_input_tokens": 16195,
+  "cache_read_input_tokens": 15570
+ },
+ "usd": 0.0277,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

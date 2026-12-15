@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q06",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: C**\n\n- **Naturaleza del delito.** El peculado doloso del art. 387 CP solo puede ser cometido por un \"funcionario o servidor público\" que se apropia o utiliza caudales o efectos cuya percepción, administración o custodia le están confiados por razón de su cargo [a1]. La jurisprudencia exige que el agente tenga vinculación funcional o disponibilidad jurídica sobre los bienes [p4][p9]. Por eso se lo trata como delito especial propio, de infracción de deber: la cualidad de funcionario fundamenta la tipicidad y no tiene un delito común equivalente en el Código Penal [conocimiento propio]. Esta clasificación es la dominante pero discutida, porque la apropiación ilícita del art. 190 [a2] podría verse como figura común paralela.\n- **Elemento subjetivo.** En el peculado doloso los verbos rectores son apropiarse o utilizar \"para sí o para otro\". Esto supone un ánimo de apropiación (*animus rem sibi habendi*), a diferencia del rehusamiento a la entrega de bienes, donde ese ánimo no existe [a1][p5][p8].\n- **Figura culposa.** El tercer párrafo del art. 387 sanciona al agente que \"por culpa, da ocasión a que se efectúe por otra persona la sustracción\". Es un comportamiento negligente por violación del deber de cuidado, sin ánimo de apropiación del agente [a1][p13][p16][p17]. Por tanto, el *animus rem sibi habendi* no alcanza a la figura culposa.\n\nEsto descarta B y D, que lo extienden a la figura culposa, y A, que lo califica de especial impropio.",
+ "usage": {
+  "input_tokens": 13841,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1092,
+  "output_tokens_details": {
+   "thinking_tokens": 499
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 499,
+ "stop_reason": "end_turn"
+}

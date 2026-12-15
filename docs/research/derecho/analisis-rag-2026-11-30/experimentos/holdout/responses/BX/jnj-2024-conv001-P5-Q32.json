@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q32",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- La demanda debe declararse fundada. El Sr. Ramírez es una persona adulta mayor, con neumonía grave y deterioro rápido de su salud, y espera sin cama en emergencia. Eso compromete su vida e integridad (art. 2.1 de la Constitución) y su dignidad (art. 1) [a4][a5].\n- El derecho a la salud (arts. 7 y 9 de la Constitución) no es una norma meramente programática. El Tribunal Constitucional lo reconoce como derecho fundamental que exige acciones positivas del Estado, y afirma que allí donde se reconoce, el Estado debe promover condiciones que lo garanticen de modo efectivo [a1][a2][p8][p12]. También ha señalado que cuando su vulneración compromete la vida o la integridad física, el derecho es tutelable vía amparo [p10][p16].\n- Los derechos sociales, y la realización progresiva que supone el PIDESC, no pueden entenderse como \"una mera declaración de buenas intenciones\". La obligación estatal es perentoria y debe cumplirse en plazos razonables y con acciones concretas [p18]. Esto descarta A y C, que tratan la salud como norma programática o que depende solo del legislador.\n- Las personas mayores son un grupo de protección reforzada, y se les debe un tratamiento preferente y un criterio reforzado de celeridad [p5][p1].\n- D es incorrecta porque afirma que la salud \"no es un derecho fundamental\". Esa premisa contradice la doctrina del Tribunal Constitucional [p8][p12].\n\n[conocimiento propio] La jurisprudencia del Tribunal Constitucional posterior a 2005 reconoce la salud como derecho fundamental autónomo, directamente exigible cuando la urgencia o gravedad del caso lo requiere.",
+ "usage": {
+  "input_tokens": 17099,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 887,
+  "output_tokens_details": {
+   "thinking_tokens": 249
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 249,
+ "stop_reason": "end_turn"
+}

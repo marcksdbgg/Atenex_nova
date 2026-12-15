@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q10",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El Código Procesal Civil (Sección Quinta, Proceso Único de Ejecución, Título V, \"Ejecución forzosa\") regula la ejecución forzada de obligaciones de dar suma de dinero. Esa regulación contempla dos formas de realización: el **remate** de los bienes (arts. 725 y ss.) y la **adjudicación** en pago al ejecutante (arts. 744 y ss.). No recuerdo con certeza el número exacto del artículo que enuncia esas dos formas, por lo que lo cito con esa reserva.\n\nLas demás alternativas son incorrectas:\n- **A)** Sí pueden intervenir terceros: los postores en el remate, el tercerista (tercería de propiedad o de derecho preferente, arts. 533 y ss.) y los acreedores con garantías sobre el bien.\n- **B)** La tasación es indispensable. Los bienes se rematan sobre la base del valor de tasación, que determina el precio base y las rebajas de las convocatorias sucesivas (arts. 725 y ss., en particular los referidos a la tasación y a la convocatoria).\n- **C)** La adjudicación no procede tras la primera convocatoria. Solo procede cuando el remate no tiene éxito, es decir, tras la frustración de las convocatorias, que son tres con rebaja del precio base, o cuando no hay postores (arts. 744 y ss.).",
+ "usage": {
+  "input_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1200,
+  "output_tokens_details": {
+   "thinking_tokens": 707
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 707,
+ "stop_reason": "end_turn"
+}

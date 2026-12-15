@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q21",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **B (correcta).** El proceso inmediato está regulado en el art. 446 del Código Procesal Penal (CPP), modificado por el D. Leg. 1194. Procede en tres supuestos: flagrancia, confesión y elementos de convicción evidentes. La \"prueba evidente\" corresponde al tercero (art. 446.1.b). El Acuerdo Plenario 2-2016/CIJ-116 la entiende como el caso simple, que no exige indagaciones dificultosas y cuyos actos de investigación son concluyentes o incontrovertibles.\n- **A (incorrecta).** La confesión es un supuesto autónomo del proceso inmediato (art. 446.1.b), distinto de la prueba evidente. Además, el proceso inmediato se orienta a casos simples, no complejos.\n- **C (incorrecta).** El art. 259 CPP exige, para la flagrancia y la cuasiflagrancia, que la detención ocurra de inmediato o dentro de las 24 horas de cometido el hecho. Aquí el imputado fue detenido a los dos días, por lo que no hay flagrancia.\n- **D (incorrecta).** La sola declaración de la víctima no basta para considerar el caso simple. La defensa alega consentimiento y una discusión previa, lo que vuelve controvertido el hecho. Se necesitan además otras pruebas, como pericias médico-legales y psicológicas, y testimonios de los vecinos. Para que la declaración de la víctima sirva como prueba, debe cumplir las garantías de certeza del Acuerdo Plenario 2-2005/CJ-116: ausencia de incredibilidad subjetiva, verosimilitud y persistencia en la incriminación.",
+ "usage": {
+  "input_tokens": 712,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1165,
+  "output_tokens_details": {
+   "thinking_tokens": 559
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 559,
+ "stop_reason": "end_turn"
+}

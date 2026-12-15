@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q34",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl acuerdo de confidencialidad (NDA) es un contrato atípico. Su objeto es crear la obligación de no divulgar ni usar, sin autorización, la información sensible o secreta que una parte entrega a otra, y de usarla solo para el fin pactado (aquí, evaluar la fusión).\n\n**Base normativa:**\n\n- **Código Civil, arts. 1351 y 1354:** definen el contrato como acuerdo para crear obligaciones patrimoniales y consagran la libertad contractual. Esto permite pactar obligaciones de reserva.\n- **Código Civil, art. 1362:** exige actuar de buena fe en la negociación, celebración y ejecución del contrato. Usar la información recibida en tratativas para otro fin vulnera este deber, aunque la fusión no se concrete.\n- **Código Civil, arts. 1321 y 1985:** sustentan la indemnización. El art. 1321 rige la responsabilidad por inejecución de obligaciones e incluye el daño emergente y el lucro cesante. El art. 1985, de responsabilidad extracontractual, sirve si se califica el caso como responsabilidad precontractual.\n- **Decisión 486 de la CAN, arts. 260 a 266:** protegen el secreto empresarial. El art. 260 lo define como información no divulgada con valor comercial por ser secreta. El art. 262 sanciona su uso o divulgación sin consentimiento, incluida la información obtenida bajo deber de reserva.\n- **D. Leg. 1044, Ley de Represión de la Competencia Desleal, art. 13:** califica como desleal la explotación de secretos empresariales ajenos obtenidos con deber de reserva. Esto respalda la pretensión de medidas para evitar futuras violaciones.\n\n**Descarte de las demás alternativas:**\n\n- **A** es lo contrario del objeto del acuerdo, que precisamente restringe el uso de la información.\n- **B** es demasiado amplia: la propiedad intelectual tiene regímenes propios (patentes, marcas, derechos de autor). El NDA protege información reservada concreta.\n- **D** confunde el NDA con el contrato de trabajo. Aunque puede haber cláusulas de confidencialidad laborales, ese no es su objeto general.",
+ "usage": {
+  "input_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 954,
+  "output_tokens_details": {
+   "thinking_tokens": 157
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 157,
+ "stop_reason": "end_turn"
+}

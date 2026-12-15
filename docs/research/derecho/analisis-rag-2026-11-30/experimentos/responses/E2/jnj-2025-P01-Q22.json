@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q22",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Convención de Viena de 1988, art. 1, literal q):** define \"bienes\" como los activos de cualquier tipo, corporales o incorporales, muebles o inmuebles, tangibles o intangibles. Incluye también los documentos o instrumentos legales que acrediten la propiedad u otros derechos sobre dichos activos.\n\n- **Decreto Legislativo N.° 1106, arts. 1 y 2:** sancionan los actos de conversión, transferencia, ocultamiento y tenencia de \"dinero, bienes, efectos o ganancias\" de origen ilícito. Esta fórmula amplia recoge el concepto convencional, que integra el derecho interno conforme al art. 55 de la Constitución.\n\n- **Acuerdo Plenario N.° 3-2010/CJ-116:** precisa que el objeto material del lavado comprende todo bien u objeto, material o inmaterial, que tenga valor económico y provenga de una actividad criminal.\n\n**Por qué se descartan las demás alternativas:**\n\n- **B)** Es insuficiente. No basta la posibilidad de incorporarse al tráfico comercial; el bien debe además ser susceptible de valoración económica y tener origen ilícito.\n- **C)** Es incorrecta. El concepto penal de bien es autónomo y más amplio que la clasificación del Código Civil (arts. 885 y 886), aunque esta pueda servir de referencia.\n- **D)** Es incorrecta. La norma especial no enumera los bienes taxativamente; utiliza fórmulas abiertas que pueden integrarse con otras ramas del derecho, como la societaria (por ejemplo, acciones y participaciones).",
+ "usage": {
+  "input_tokens": 402,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 726,
+  "output_tokens_details": {
+   "thinking_tokens": 137
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 137,
+ "stop_reason": "end_turn"
+}

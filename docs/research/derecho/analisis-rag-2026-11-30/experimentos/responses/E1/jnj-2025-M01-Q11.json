@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q11",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La norma aplicable es el Decreto Legislativo N.º 1034, Ley de Represión de Conductas Anticompetitivas (vigente a junio de 2025).\n\n- **Art. 11.1** define la colusión horizontal como todo acuerdo, decisión, recomendación o **práctica concertada** entre competidores que tenga por objeto o efecto restringir, impedir o falsear la libre competencia. Entre las conductas ilustrativas figuran la fijación concertada de precios, la limitación de producción, el reparto de mercado y las posturas concertadas en licitaciones.\n- **Art. 11.2** señala que la prohibición alcanza a los acuerdos o prácticas concertadas, sean formales o informales, escritos o verbales, expresos o tácitos. Por eso no se exige contrato ni declaración explícita de voluntad.\n- **Art. 2 (ámbito de aplicación)** y la jurisprudencia del Indecopi (Comisión y Sala de Defensa de la Competencia) admiten la prueba indirecta o indiciaria. El paralelismo de conductas por sí solo no basta para acreditar la concertación. Debe ser un paralelismo consciente que no tenga una explicación racional, económica y autónoma, es decir, que no se explique por el comportamiento normal del mercado. Además deben concurrir los llamados \"factores adicionales\" (*plus factors*), como la comunicación entre competidores, las condiciones del mercado que facilitan la colusión o la conducta contraria al interés individual si no existiera concertación.\n\n**Por qué las otras no son correctas:**\n- **A)** La presencia de multinacionales no es un elemento constitutivo de la conducta.\n- **B)** La falta de innovación tecnológica es irrelevante para configurar la colusión.\n- **D)** La variación simultánea de precios es solo un indicio. Puede responder a factores comunes del mercado, como costos o shocks de oferta, o a mercados oligopólicos transparentes. Sin descartar explicaciones independientes no hay colusión tácita.",
+ "usage": {
+  "input_tokens": 395,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 718,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

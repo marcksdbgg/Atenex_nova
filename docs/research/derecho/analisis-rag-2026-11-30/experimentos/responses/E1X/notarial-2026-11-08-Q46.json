@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q46",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **TUO de la Ley 27444, Ley del Procedimiento Administrativo General (D.S. 004-2019-JUS), art. IV, num. 1.2 del Título Preliminar:** reconoce el principio del debido procedimiento, que incluye el derecho a ser notificado, a exponer argumentos y a ofrecer y producir pruebas.\n- **Art. 248, num. 2 (principio de debido procedimiento sancionador):** no se pueden imponer sanciones sin tramitar el procedimiento respectivo, respetando sus garantías.\n- **Art. 254:** exige notificar a los administrados los hechos imputados, la calificación de la infracción y la sanción posible, y otorgarles un plazo para presentar descargos. Omitir estos pasos vicia el procedimiento.\n- **Art. 10, num. 1:** es causal de nulidad del acto administrativo la contravención a la Constitución, a las leyes o a las normas reglamentarias. Aquí se vulnera además el art. 139, inc. 3 de la Constitución, que protege el debido proceso y la tutela jurisdiccional.\n\nLas demás alternativas son irrelevantes para evaluar la validez del acto. Los ingresos de la municipalidad (A), el patrocinio de abogado (B), que en el procedimiento administrativo general no es obligatorio, y el lugar de la infracción (D) no son lo central aquí. Lo determinante es que se omitió la notificación de cargos y el derecho de defensa, lo que puede acarrear la nulidad de la sanción.",
+ "usage": {
+  "input_tokens": 378,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1089,
+  "output_tokens_details": {
+   "thinking_tokens": 540
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 540,
+ "stop_reason": "end_turn"
+}

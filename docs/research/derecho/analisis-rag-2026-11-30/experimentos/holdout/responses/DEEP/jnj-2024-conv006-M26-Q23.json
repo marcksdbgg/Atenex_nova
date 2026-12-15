@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q23",
+ "text": "Respuesta: B\n\nEsta elección se apoya en razonamiento y en mi recuerdo de la Ley General de Salud, porque las fuentes recuperadas no traen la definición de salud ambiental.\n\n- **Tipo penal:** el art. 304 del Código Penal exige que la emisión de ruido cause o pueda causar perjuicio, alteración o daño grave al ambiente, a la calidad ambiental o a la salud ambiental. Es una ley penal en blanco que no define esos conceptos, como reconoce el Acuerdo Plenario 02.B-2023/CIJ-112 (fundamentos 17 y 34).\n- **Ley General de Salud (Ley 26842):** no ofrece una definición expresa de \"salud ambiental\". La delimita de forma indirecta en su capítulo \"De la protección del ambiente para la salud\" (arts. 103 y ss.). Allí exige mantener el ambiente dentro de los estándares que preservan la salud de las personas y atribuye responsabilidad por el daño al ambiente y a la salud. Esto sustenta B.\n- **Alternativa A:** no recuerdo una norma administrativa que defina expresamente \"salud ambiental\" para efectos del tipo penal. Es la alternativa que más dudas deja, porque la Política Nacional de Salud Ambiental (DS 017-2012-SA) podría contener una noción. No pude verificarlo, y el texto de B (\"indirectamente\") parece reflejar el criterio que buscan los examinadores.\n- **Alternativa C:** es demasiado absoluta, porque sí hay referencias normativas.\n- **Alternativa D:** la \"Organización Mundial del Trabajo\" no existe, y la normativa aplicable es la nacional.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "definición de salud ambiental contaminación ambiental artículo 304 Código Penal ruido"
+   },
+   "chars": 7788
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 02-2023/CIJ-112 salud ambiental definición Ley General de Salud"
+   },
+   "chars": 7927
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "\"salud ambiental\" concepto no definido normativa Ley General de Salud 26842 protección del ambiente para la salud delito ambiental"
+   },
+   "chars": 7887
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 02.B-2023 la salud ambiental no ha sido definida normativamente; salud ambiental como bien jurídico"
+   },
+   "chars": 7784
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "salud ambiental definida como disciplina que comprende aspectos de la salud humana determinados por factores físicos, químicos, biológicos del ambiente"
+   },
+   "chars": 8204
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3112,
+  "cache_creation_input_tokens": 34947,
+  "cache_read_input_tokens": 69934
+ },
+ "usd": 0.0662,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

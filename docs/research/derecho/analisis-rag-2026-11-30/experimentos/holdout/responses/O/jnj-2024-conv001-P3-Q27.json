@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P3-Q27",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Norma aplicable.** El artículo 446.1 del Código Procesal Penal (D. Leg. 957, modificado por el D. Leg. 1194) prevé el proceso inmediato para tres supuestos:\n  - flagrancia;\n  - confesión;\n  - elementos de convicción acumulados en las diligencias preliminares que sean *evidentes*.\n\n  Por eso la alternativa B es incorrecta: la flagrancia no es el único supuesto.\n\n- **Exigencia de evidencia delictiva.** Esta vía simplificada solo procede cuando la evidencia es clara y no requiere mayor actividad probatoria. Así lo desarrolla el Acuerdo Plenario Extraordinario N.° 2-2016/CIJ-116, según mi recuerdo, en sus fundamentos sobre la \"evidencia delictiva\". Allí se exige que la imputación sea sólida y no necesite un debate probatorio complejo.\n\n- **Incompatibilidad con la prueba indiciaria.** La prueba indiciaria exige acreditar cada indicio y luego construir una inferencia razonada sobre ellos, conforme al artículo 158.3 del CPP. Esa actividad probatoria es extensa y no se ajusta a la naturaleza célere del proceso inmediato.\n\n- **Aplicación al caso.** Toda la evidencia material se perdió en el mar y solo quedan indicios. Por tanto, el fiscal no puede incoar el proceso inmediato únicamente sobre esa base; corresponde el proceso común.\n\n**Advertencia:** cito el fundamento del Acuerdo Plenario de memoria. Conviene verificar el texto exacto antes de usarlo como cita literal.",
+ "usage": {
+  "input_tokens": 641,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1397,
+  "output_tokens_details": {
+   "thinking_tokens": 794
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 794,
+ "stop_reason": "end_turn"
+}

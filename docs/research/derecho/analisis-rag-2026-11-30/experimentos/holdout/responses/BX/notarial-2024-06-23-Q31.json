@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q31",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa colación es la operación por la cual se lleva a la masa hereditaria lo que un heredero forzoso recibió del causante a título gratuito, para restablecer la igualdad entre los herederos.\n\n- El art. 831 del Código Civil dice que las donaciones u otras liberalidades que los herederos forzosos hayan recibido del causante \"se considerarán como anticipo de herencia para el efecto de colacionarse\", salvo dispensa [a1]. La alternativa A coincide con esa noción, y el art. 833 confirma que lo colacionable se valora al momento de la apertura de la sucesión [p1].\n- B es incorrecta porque limita la colación a la herencia testada. El art. 831 no hace esa distinción y la figura opera también en la sucesión intestada [a1].\n- C es incorrecta porque describe una reunión ficticia, que es otra figura. La colación es real: se hace devolviendo el bien o reintegrando su valor (art. 833) [p1].\n- D es incorrecta porque dice que se aporta \"la totalidad de la herencia\". Lo que se colaciona son las liberalidades recibidas, y no son colacionables los gastos de alimentos o de profesión (art. 837) ni el seguro de vida (art. 838) [p7].",
+ "usage": {
+  "input_tokens": 12294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 910,
+  "output_tokens_details": {
+   "thinking_tokens": 475
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 475,
+ "stop_reason": "end_turn"
+}

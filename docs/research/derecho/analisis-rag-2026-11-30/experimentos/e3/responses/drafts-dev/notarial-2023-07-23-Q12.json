@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q12",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** En el derecho peruano los tipos de persona jurídica los define la ley, y los particulares solo pueden elegir entre los tipos ya previstos. No pueden crear formas distintas por acuerdo. Esto es el sistema de *numerus clausus* o tipicidad.\n\n- El **art. 76 del Código Civil** dispone que la existencia, capacidad, régimen, derechos, obligaciones y fines de la persona jurídica se determinan por las disposiciones del propio Código o de las leyes respectivas. Es decir, el régimen viene dado por la ley y no por la voluntad de los miembros.\n- El Código Civil regula las formas típicas de persona jurídica no lucrativa: la asociación (art. 80 y ss.), la fundación (art. 99 y ss.) y el comité (art. 111 y ss.). Otras leyes especiales regulan los demás tipos, como la Ley General de Sociedades para las sociedades.\n- El **art. 2 inc. 13 de la Constitución** reconoce la libertad de asociación, pero \"con arreglo a ley\". La voluntad de los miembros opera dentro de los tipos legales y no los crea.\n\nPor eso descarto la C, porque la voluntad de los miembros no determina la clase de persona jurídica. Descarto también la A, porque el sistema no es abierto.\n\nEsta es la respuesta que me parece más probable. La pregunta admite cierta discusión doctrinal, ya que hay autores que sostienen una apertura mayor.",
+ "usage": {
+  "input_tokens": 242,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1288,
+  "output_tokens_details": {
+   "thinking_tokens": 765
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 765,
+ "stop_reason": "end_turn"
+}

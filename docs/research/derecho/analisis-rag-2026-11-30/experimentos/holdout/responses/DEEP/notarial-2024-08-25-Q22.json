@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-08-25-Q22",
+ "text": "Respuesta: A\n\nEsta respuesta se apoya en mi conocimiento de la Ley 30313 y su Reglamento (D.S. 010-2016-JUS). Las búsquedas no me devolvieron el texto de esos artículos, así que no puedo citar con certeza el número exacto de cada uno.\n\n- **A es correcta.** La Ley 30313 y su Reglamento regulan la oposición solo para el procedimiento de inscripción *en trámite*, es decir, con el título aún pendiente. Cuando el título ya está inscrito o anotado, la oposición no procede. El remedio es otro: la cancelación del asiento en sede administrativa por suplantación de identidad o falsedad documentaria. Esa cancelación está prevista en el art. 4 de la Ley 30313 y en el segundo párrafo del art. 2013 del Código Civil, modificado por esa misma ley.\n- **B es incorrecta.** La intervención del notario, cónsul, juez, funcionario público o árbitro no se limita a la suplantación de identidad, porque la ley también comprende la falsificación de documentación. La palabra «únicamente» la vuelve falsa.\n- **C es incorrecta.** La oposición se rige por la regulación especial de la Ley 30313 y su Reglamento, no por el silencio administrativo positivo de la LPAG. Esta afirmación también es de memoria; no localicé el artículo del Reglamento que lo excluye.\n- **D es incorrecta.** La ley menciona al «árbitro» sin distinguir entre arbitraje institucional y ad hoc, y donde la ley no distingue no cabe distinguir. Esto coincide con el art. 10-A del Reglamento de Inscripciones, que trata por igual el laudo del arbitraje institucional y del ad hoc.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 oposición procedimiento de inscripción registral en trámite suplantación de identidad notario cónsul juez árbitro"
+   },
+   "chars": 8092
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento D.S. 010-2016-JUS oposición no procede título inscrito o anotado silencio administrativo positivo"
+   },
+   "chars": 7811
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reglamento de la Ley 30313 oposición apersonamiento notario cónsul juez funcionario público árbitro tribunal arbitral no cabe oposición título inscrito"
+   },
+   "chars": 7763
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "formulación de la oposición procedimiento de inscripción registral en trámite árbitro arbitraje institucional ad hoc oposición improcedente"
+   },
+   "chars": 7682
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Supremo 010-2016-JUS reglamento Ley 30313 oposición \"solicitud de oposición\" Registrador improcedente título inscrito"
+   },
+   "chars": 8261
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2586,
+  "cache_creation_input_tokens": 33267,
+  "cache_read_input_tokens": 66698
+ },
+ "usd": 0.0612,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

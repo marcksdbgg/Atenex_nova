@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q11",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La práctica concertada está regulada en el **artículo 11 del Decreto Legislativo 1034, Ley de Represión de Conductas Anticompetitivas**, sobre prácticas colusorias horizontales. Ese artículo sanciona el acuerdo, la decisión, la recomendación o la práctica concertada entre competidores que tenga por objeto o efecto restringir, impedir o falsear la competencia. Por eso no se exige un contrato formal ni una declaración expresa de voluntad. La concertación puede probarse con indicios, es decir, con prueba indiciaria.\n\nEl paralelismo de conducta por sí solo no basta, porque en mercados concentrados o transparentes los competidores pueden reaccionar de forma parecida y legítima. Lo decisivo es que ese comportamiento paralelo y consciente no tenga una explicación económica racional independiente, como costos comunes, un choque de demanda o el comportamiento normal del mercado. Esa falta de explicación apunta a una coordinación previa, y es lo que recoge la alternativa C. Aquí no pude confirmar de memoria el numeral exacto que lo desarrolla, por lo que cito el artículo 11 en general.\n\nDescarto las demás alternativas por lo siguiente:\n- **A y B** son circunstancias del mercado que no son elementos de la colusión.\n- **D** describe solo un paralelismo aparente, que por sí mismo no prueba concertación si hay una explicación independiente.",
+ "usage": {
+  "input_tokens": 395,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1773,
+  "output_tokens_details": {
+   "thinking_tokens": 1257
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1257,
+ "stop_reason": "end_turn"
+}

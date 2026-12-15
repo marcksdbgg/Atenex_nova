@@ -1,0 +1,53 @@
+{
+ "case_id": "notarial-2025-11-16-Q02",
+ "text": "Respuesta: D\n\n**Norma decisiva.** D. Leg. 1049, art. 55, en el texto dado por el D. Leg. 1232.\n- El notario da fe de conocer a los otorgantes o de haberlos identificado. Debe exigir el DNI y verificar la identidad por comparación biométrica de huellas con RENIEC. Si eso no es posible, usa la consulta en línea de imágenes y datos. A los extranjeros los verifica además con la base de Migraciones.\n- Solo queda exento quien siguió esos procedimientos y fue inducido a error por la actuación maliciosa de los otorgantes o de terceros. Aun así, la exención es \"sin perjuicio de que se declare judicialmente la nulidad del instrumento\".\n- Si da fe de identidad sin seguir los procedimientos, aunque sea por una excepción justificada, \"incurre en las responsabilidades de ley cuando exista suplantación de la identidad\".\n\n**Por qué D.** Recoge esa regla: el deber primordial es verificar la identidad. Su incumplimiento por negligencia o dolo genera responsabilidad civil, penal y administrativa disciplinaria, que son independientes entre sí. En lo penal el delito típico es la falsedad (CP, arts. 427 y siguientes). La responsabilidad administrativa está en el Título IV del D. Leg. 1049 (infracciones y sanciones).\n\n**Por qué no las demás.**\n- **A y B** afirman de forma absoluta que el notario no incurre en responsabilidad. Esa exención es condicional. Además, la ley no le impone comunicar al suplantado (A) ni demandar la nulidad (B).\n- **B**, en particular, contradice la Sexta Disposición Complementaria, Transitoria y Final del D. Leg. 1049. Esa disposición solo faculta al notario a pedir al Registro una anotación preventiva por presunta suplantación. La demanda de nulidad corresponde a quienes tienen interés legítimo.\n- **C y E** reducen la responsabilidad a una sola vía (solo administrativa o solo penal). La alternativa C atribuye al Colegio de Notarios una facultad de declarar nulidades que no tiene. La alternativa E prevé una sanción verbal del Consejo del Notariado que no existe: el art. 150 prevé amonestación privada o pública, suspensión y destitución.\n\n**Incertidumbre.** La alternativa D describe el deber de verificar y la responsabilidad del notario, pero no menciona su actuar posterior, es decir, la anotación preventiva. Aun así, las alternativas A y B no se ajustan a la ley, así que D es la única que lo hace.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "suplantación de identidad escritura pública responsabilidad del notario comunicar inscripción título"
+   },
+   "chars": 7979
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "55"
+   },
+   "chars": 6062
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notario que advierta suplantación de identidad debe comunicar al Registro, Ministerio Público y al afectado; oposición Ley 30313"
+   },
+   "chars": 7962
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Decreto Legislativo 1049 suplantación de identidad notario responsabilidad nulidad escritura pública conducta del notario"
+   },
+   "chars": 7901
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Quinta disposición complementaria transitoria y final notario falsificación del instrumento notarial título en trámite comunicar al Registro anotación preventiva Sexta"
+   },
+   "chars": 8180
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2701,
+  "cache_creation_input_tokens": 27624,
+  "cache_read_input_tokens": 51120
+ },
+ "usd": 0.1063,
+ "latency_s": 22.2,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

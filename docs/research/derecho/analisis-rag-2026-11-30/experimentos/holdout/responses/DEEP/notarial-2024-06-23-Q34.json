@@ -1,0 +1,53 @@
+{
+ "case_id": "notarial-2024-06-23-Q34",
+ "text": "Respuesta: D\n\n**Fuente verificada:** art. 142 del D. Leg. 1049, en el texto dado por el art. 1 del D. Leg. 1232 (vigente a la fecha del examen).\n\n- **D:** el literal f) del art. 142 modificado dice «Establecer la política de inspecciones opinadas e inopinadas a los oficios notariales y colegios de notarios». La alternativa D lo reproduce literalmente. Esta es la atribución nueva que introdujo el D. Leg. 1232: el texto original decía «realizar visitas de inspección». Ahora el Consejo fija la política y es el Presidente del Consejo (art. 142-A) quien planifica y dispone las inspecciones.\n- **A y B:** son atribuciones de la Junta Directiva del Colegio de Notarios, no del Consejo. Corresponden a los literales p) y r) del art. 130 del D. Leg. 1049, modificado por el D. Leg. 1232: velar por los archivos y administrar los del notario cesado, y cerrar registros y designar notario encargado durante la suspensión.\n- **C:** también aparece en el art. 142, literal l), de modo que la elección entre C y D no es limpia. Mi decisión por D es un juicio, no una conclusión que los textos obliguen a tomar.\n\nElijo D porque es la atribución distintiva y propia de la reforma del D. Leg. 1232, y es la que más probablemente buscaba el examinador. C solo difiere en que antepone «debe», lo que lo hace menos fiel al texto.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "141"
+   },
+   "chars": 1217
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "142"
+   },
+   "chars": 6063
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Consejo del Notariado atribuciones artículo 142 velar integridad archivos notariales digitalización microformas"
+   },
+   "chars": 7912
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Consejo del Notariado supervisión del notariado Ministerio de Justicia atribuciones política de inspecciones quejas o denuncias"
+   },
+   "chars": 7928
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "modifica artículo 142 Decreto Legislativo 1049 atribuciones del Consejo del Notariado quejas denuncias política de inspecciones"
+   },
+   "chars": 7680
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 6351,
+  "cache_creation_input_tokens": 32529,
+  "cache_read_input_tokens": 59849
+ },
+ "usd": 0.0784,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

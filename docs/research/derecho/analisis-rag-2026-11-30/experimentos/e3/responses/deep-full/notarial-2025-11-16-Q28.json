@@ -1,0 +1,53 @@
+{
+ "case_id": "notarial-2025-11-16-Q28",
+ "text": "Respuesta: C\n\nNo encontré en las fuentes consultadas un texto expreso que enumere las tres intervenciones de la alternativa C. Mi decisión se apoya en el marco normativo y en descartar las demás alternativas.\n\n- **Marco normativo.** El art. 24 del D. Leg. 1049 dice que los instrumentos que el notario autoriza con tecnología de firmas y certificados digitales \"producen fe\". Es decir, el notario sí interviene en el ámbito digital.\n- **Alternativas A y E.** Ni la Ley 27269 ni la Ley del Notariado prohíben esa intervención, así que ambas son falsas.\n- **Alternativa B.** Dice \"sin restricción alguna\", y eso contradice la condición de estar facultado por ley.\n- **Alternativa D.** Reduce la intervención a una sola función. La autoría de una firma digital la acredita el certificado digital emitido dentro de la IOFE (Infraestructura Oficial de Firma Electrónica), no la fe notarial. Dar fe de que firmó quien aparece firmando corresponde a la certificación de firmas manuscritas (art. 106 D. Leg. 1049).\n- **Alternativa C.** Recoge las tres vías de intervención notarial que, según recuerdo, plantea la doctrina y los bancos de preguntas de este examen. Son la fe en la conservación mediante microformas (D. Leg. 681), los servicios a los Prestadores de Servicios de Valor Añadido y la intervención en transacciones electrónicas \"siempre que esté facultado por ley\". Esto último es conocimiento propio y no lo pude verificar.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notario intervención firmas digitales microformas Prestadores de Servicios de Valor Añadido transacciones electrónicas facultado por ley"
+   },
+   "chars": 8028
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "25"
+   },
+   "chars": 378
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notario dar fe documentos con firmas digitales hayan sido firmados por quienes aparecen firmando; servicios notariales a prestadores de servicios de valor añadido"
+   },
+   "chars": 7842
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley del Notariado función notarial puede intervenir transacciones electrónicas conservación microformas documentos con firma digital notario"
+   },
+   "chars": 7913
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "intervención del notario en la firma digital PSVA microarchivos Decreto Legislativo 681 notario fe conservación"
+   },
+   "chars": 8151
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 1747,
+  "cache_creation_input_tokens": 19755,
+  "cache_read_input_tokens": 29976
+ },
+ "usd": 0.0729,
+ "latency_s": 17.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

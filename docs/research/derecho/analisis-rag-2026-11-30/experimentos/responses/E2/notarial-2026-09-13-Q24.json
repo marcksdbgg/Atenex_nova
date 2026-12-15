@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q24",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa doctrina distingue dos tipos de inactividad de la Administración:\n\n- **Inactividad material:** la Administración no realiza una actuación física o prestacional a la que está obligada.\n- **Inactividad formal:** la Administración no emite ni notifica, dentro del plazo legal, la resolución que pone fin a un procedimiento iniciado por el administrado.\n\nEl silencio administrativo, sea positivo o negativo, opera sobre la **inactividad formal**. La ley presume un acto ficto ante la falta de pronunciamiento expreso en plazo. Así lo explica la doctrina nacional (Morón Urbina).\n\n**Sustento normativo:** TUO de la Ley N.° 27444, Ley del Procedimiento Administrativo General (D.S. N.° 004-2019-JUS):\n\n- **Art. 35:** regula los procedimientos de evaluación previa sujetos a silencio positivo.\n- **Art. 36:** regula la aprobación de petitorios mediante silencio positivo.\n- **Art. 199.1:** establece que los procedimientos sujetos a silencio positivo quedan automáticamente aprobados en los términos solicitados si, vencido el plazo, la entidad no notificó el pronunciamiento.\n- **Art. 199.2:** dispone que el silencio positivo tiene, para todos sus efectos, el carácter de resolución que pone fin al procedimiento.\n\nEs decir, el silencio sustituye la resolución omitida y no una actuación material.",
+ "usage": {
+  "input_tokens": 196,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 884,
+  "output_tokens_details": {
+   "thinking_tokens": 361
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 361,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q34",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Supuesto de la sucesión intestada:** el **artículo 815 del Código Civil** dispone que la herencia corresponde a los herederos legales cuando el causante muere sin dejar testamento. Es exactamente el caso planteado.\n- **Vía procesal:** el **artículo 749, inciso 6, del Código Procesal Civil** incluye la sucesión intestada entre los procesos no contenciosos. Los **artículos 830 a 836 del CPC** regulan su trámite. La resolución que declara herederos permite inscribir la sucesión en el Registro de Sucesiones Intestadas y luego transferir los bienes a nombre de los herederos.\n- **Vía notarial alternativa:** la **Ley N.° 26662** (art. 1 y arts. 38 a 44) permite tramitar la sucesión intestada ante notario cuando no hay controversia. Su finalidad es la misma.\n\n**Descarte de las demás alternativas**\n\n- **A) Comprobación de testamento cerrado:** supone que existe un testamento (arts. 817 y ss. del CPC). Aquí no lo hay.\n- **B) Inventario judicial:** solo determina los bienes de la masa hereditaria (arts. 763 y ss. del CPC). No declara herederos.\n- **D) Título supletorio:** sirve para formalizar la propiedad de un inmueble cuando faltan títulos (art. 504 del CPC). No reconoce la calidad de heredero.",
+ "usage": {
+  "input_tokens": 291,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 686,
+  "output_tokens_details": {
+   "thinking_tokens": 170
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 170,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q42",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- **A es incorrecta.** En la cesión de posición contractual, el cesionario asume derechos y obligaciones desde que se celebra la cesión (art. 1437 CC) [p11]. En el contrato por persona a nombrar, en cambio, la persona nombrada los asume \"con efecto desde el momento de la celebración\" del contrato (art. 1476) [a7]. No rige desde la declaración de nombramiento, así que la diferencia que describe la alternativa es falsa.\n- **B es la correcta.** En la promesa de la obligación o del hecho de un tercero (art. 1470), el promitente promete que un tercero asumirá la obligación o cumplirá el hecho, y queda obligado a indemnizar si ello no ocurre [a1]. En el contrato por persona a nombrar (art. 1473), una parte se reserva la facultad de nombrar a un tercero que asuma los derechos y obligaciones del mismo contrato [a4]. La diferencia que plantea la alternativa es la correcta. Es verdad que el Noveno Pleno Casatorio, citando a Forno Flórez, caracteriza el efecto principal de la promesa del hecho ajeno como una relación de garantía y no como una obligación en sentido estricto [p16]. Aun así, esa matización no desvirtúa la distinción general que recoge B.\n- **C es incorrecta.** El Código Civil no regula un \"contrato de opción con reserva de beneficiario\". En la opción, una parte queda vinculada a su declaración y la otra tiene el derecho exclusivo de celebrar o no el contrato definitivo (art. 1419) [a9]. No existe ahí una facultad de designar a un tercero como en el art. 1473.\n- **D es incorrecta**, porque B es correcta.",
+ "usage": {
+  "input_tokens": 13779,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1763,
+  "output_tokens_details": {
+   "thinking_tokens": 1152
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1152,
+ "stop_reason": "end_turn"
+}

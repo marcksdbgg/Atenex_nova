@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q55",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLos sistemas registrales se clasifican según varios criterios:\n\n- **Por los efectos de la inscripción:** sistema declarativo, en el que la inscripción no crea el derecho sino que lo publicita, y sistema constitutivo, en el que la inscripción es necesaria para que el derecho nazca. Esto corresponde a D [conocimiento propio].\n- **Por la técnica de organización:** folio real, que se organiza por cada predio o bien, y folio personal, que se organiza por cada titular. Por eso A y C son incorrectas: atribuyen a la técnica lo que corresponde a los efectos, y a los efectos lo que corresponde a la técnica [conocimiento propio].\n- **Por el alcance de la calificación:** la distinción es otra, por ejemplo calificación amplia o restringida. Folio real y folio personal no son una clasificación por este criterio, así que B es incorrecta [conocimiento propio].\n\nLos textos recuperados mencionan el folio real como técnica de organización de las partidas ([p6], [p3]), pero no traen la clasificación completa, por lo que la respuesta se apoya en conocimiento propio.",
+ "usage": {
+  "input_tokens": 13297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 486,
+  "output_tokens_details": {
+   "thinking_tokens": 87
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 87,
+ "stop_reason": "end_turn"
+}

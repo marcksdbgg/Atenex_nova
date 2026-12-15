@@ -1,0 +1,53 @@
+{
+ "case_id": "notarial-2025-11-16-Q27",
+ "text": "Respuesta: C\n\nNo pude contrastar con el texto vigente de la Ley 26662 que el D. Leg. 1384 le haya incorporado la designación de apoyos. Elijo C por descarte de las demás alternativas y por lo que recuerdo de la reforma.\n\n**Por qué C es la mejor opción**\n- El notario sí tiene competencia. El art. 45-B inc. 1 del Código Civil dice que las personas con discapacidad que manifiestan su voluntad pueden contar con apoyos y salvaguardias designados \"judicial o notarialmente\". El art. 659-D del Código Civil dice que el mayor de edad puede designar apoyo \"ante un notario o un juez competente\". El art. 659-F permite además la designación de apoyos a futuro ante notario.\n- La vía notarial es no contenciosa. Esto lo recuerdo de la reforma del D. Leg. 1384 y de la Ley 26662, que regula los asuntos no contenciosos de competencia notarial. El art. 749 inc. 13 del CPC (modificado por el D. Leg. 1384) incluye \"la designación de apoyos para personas con discapacidad\" entre los procesos no contenciosos. Eso confirma que se trata de un asunto no contencioso, pero no demuestra que el trámite notarial pase por la Ley 26662.\n- El art. 1 de la Ley 26662, tal como lo trae la herramienta, solo menciona el apoyo para adultos mayores pensionistas (num. 11, según el D. Leg. 1417). No hallé en las fuentes el título específico sobre designación de apoyos. Por eso mi seguridad no es total, aunque C sigue siendo la opción mejor sustentada.\n\n**Por qué descarto las otras**\n- A es incorrecta. Si la persona no puede manifestar su voluntad, solo el juez puede designar el apoyo (arts. 45-B inc. 2 y 659-E del Código Civil). La conformidad de los familiares no da competencia al notario.\n- B es incorrecta. El D. Leg. 1384 no creó un trámite autónomo fuera de la Ley 26662.\n- D y E son incorrectas. La competencia no es exclusiva del juez. Los arts. 45-B inc. 1 y 659-D del Código Civil reconocen la vía notarial.\n\nFuentes: Código Civil, arts. 45-B, 659-D, 659-E y 659-F; CPC, arts. 749 inc. 13 y 750; Ley 26662, art. 1.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "1"
+   },
+   "chars": 1661
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 26662 designación de apoyos y salvaguardias notario competencia asuntos no contenciosos Decreto Legislativo 1384"
+   },
+   "chars": 8011
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Título designación de apoyos y salvaguardias notario solicitud persona con discapacidad que manifiesta su voluntad Ley 26662 artículo"
+   },
+   "chars": 7482
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1384 disposición complementaria modificatoria Ley 26662 incorpora título designación de apoyos notario"
+   },
+   "chars": 7802
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notario designación de apoyos y salvaguardias personas con discapacidad solicitud ante notario escritura pública Decreto Legislativo 1384 disposiciones"
+   },
+   "chars": 7432
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3650,
+  "cache_creation_input_tokens": 23199,
+  "cache_read_input_tokens": 35364
+ },
+ "usd": 0.1016,
+ "latency_s": 29.8,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

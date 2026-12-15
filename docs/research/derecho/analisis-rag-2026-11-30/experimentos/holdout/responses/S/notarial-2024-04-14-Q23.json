@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\nLa facilidad circulatoria de un derecho incorporado en un título valor se ordena según los requisitos formales que exige cada mecanismo de transmisión:\n\n1. **Simple tradición (entrega)**: es el mecanismo más sencillo. Se usa en los títulos al portador y basta la entrega material del documento, sin formalidad adicional. Lo recoge la Ley de Títulos Valores (Ley 27287), art. 19 y ss. Los títulos al portador se transmiten por la mera entrega, y el art. 6 regula la circulación según la forma de emisión.\n\n2. **Endoso**: es el mecanismo propio de los títulos a la orden. Exige la firma del endosante en el título (o en hoja adherida) y la entrega, es decir, una formalidad adicional frente a la simple tradición. Su regulación está en los arts. 33 a 40 de la Ley 27287. El endoso, además, ofrece ventajas que la cesión no da: el endosatario adquiere un derecho autónomo y los obligados no pueden oponerle excepciones personales de los anteriores tenedores (art. 19.2).\n\n3. **Cesión de derechos**: es el mecanismo más difícil, ya que sigue las reglas del derecho común (Código Civil, arts. 1206 y ss.). El cesionario adquiere el derecho en la misma posición que el cedente, de modo que los obligados pueden oponerle todas las excepciones que tenían contra este. En los títulos valores se aplica a los títulos emitidos con cláusula \"no negociable\" o \"no a la orden\" (art. 1.2 y art. 2 de la Ley 27287) o cuando el endoso ya no es posible. Es un mecanismo menos seguro y exige notificación o aceptación del deudor para producir efectos frente a él.\n\nPor tanto, el orden de mayor a menor facilidad circulatoria es: **simple tradición – endoso – cesión de derechos**, que corresponde a la alternativa **A**.",
+ "usage": {
+  "input_tokens": 282,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 690,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

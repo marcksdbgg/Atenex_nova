@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q49",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Darling instituyó como herederos a Roberto y a los hijos que éste pudiera tener, que son personas aún no concebidas pero determinables por un hecho futuro (ser hijos de Roberto, persona viva). Según el Código Civil peruano, Libro IV (Sucesiones), la institución a favor de hijos futuros de una persona determinada y viva no es nula. La parte que les correspondería se mantiene en administración hasta que se conozca si hay descendencia. Sobre esto recuerdo el art. 856, aunque no tengo certeza plena de que sea el número exacto. Por eso hay que esperar a que Roberto tenga hijos.\n\nLas demás alternativas fallan por lo siguiente:\n- **A:** Roberto no es heredero universal, porque la institución también alcanza a sus futuros hijos.\n- **C:** No hay división por mitades, porque el testamento no fija cuotas y la parte de los hijos depende de que existan.\n- **D:** El fideicomiso bancario no tiene ninguna base en el supuesto planteado.",
+ "usage": {
+  "input_tokens": 349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2130,
+  "output_tokens_details": {
+   "thinking_tokens": 1755
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1755,
+ "stop_reason": "end_turn"
+}

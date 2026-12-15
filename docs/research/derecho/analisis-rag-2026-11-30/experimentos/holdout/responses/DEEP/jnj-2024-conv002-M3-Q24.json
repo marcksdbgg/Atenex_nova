@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q24",
+ "text": "Respuesta: A\n\n- **Norma aplicable.** El artículo 1 de la Ley N° 30424 ya incluye el art. 384 del Código Penal (colusión) entre los delitos por los que responden administrativamente las personas jurídicas. Lo incorporó el D. Leg. 1352 (enero de 2017), y la compilación de la Ley 30424 con su Reglamento (DS 002-2019-JUS) lo cita como \"colusión simple y agravada\". Los hechos son de abril a junio de 2021 y el art. 384 ya estaba en el catálogo, así que no hay problema de irretroactividad (art. 103 Const.; art. 6 CP). El Análisis A y el C dicen que la colusión entró al catálogo con la Ley 31740. Eso es incorrecto, y por eso su conclusión (opción C) no se sostiene.\n- **Régimen especial.** Como la colusión está en el catálogo, rige primero la ley especial. Los arts. 104, 105 y 105-A del CP solo se aplican cuando el delito no está comprendido en la Ley 30424.\n- **Tipo de sanción.** El art. 5 de la Ley 30424 se titula \"Medidas administrativas aplicables\". El juez, a requerimiento del Ministerio Público, puede imponer multa, inhabilitación, cancelación de licencias, clausura y disolución. Son \"medidas administrativas\" y no \"consecuencias accesorias\". Esa última denominación corresponde al art. 105 del CP, que aquí no es el marco principal.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30424",
+    "numero": "1"
+   },
+   "chars": 665
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30424 responsabilidad administrativa personas jurídicas colusión simple y agravada artículo 384 catálogo de delitos"
+   },
+   "chars": 7709
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30424",
+    "numero": "5"
+   },
+   "chars": 2717
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2473,
+  "cache_creation_input_tokens": 25535,
+  "cache_read_input_tokens": 42926
+ },
+ "usd": 0.0486,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

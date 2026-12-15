@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q02",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa alternativa incorrecta es la D. El artículo 246 del TUO del CPC dispone que \"No es necesario el reconocimiento, si no hay tacha\" [a4]. Por tanto, la fotocopia legalizada no necesita reconocimiento si el demandado no la tacha.\n\nLas demás alternativas son correctas:\n- **A)** El documento privado es el que no tiene las características del documento público, y su legalización o certificación no lo convierte en público (art. 236) [a2]. La fotocopia legalizada del contrato de compraventa sigue siendo un documento privado.\n- **B)** Se puede interponer tacha contra los documentos (art. 300) [p13].\n- **C)** Si se tacha o no se reconoce una copia o un documento privado original, puede procederse al cotejo de la copia con el original (art. 256) [p3].",
+ "usage": {
+  "input_tokens": 13272,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 294,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,45 @@
+{
+ "case_id": "notarial-2026-09-13-Q19",
+ "text": "Respuesta: A\n\n**Punto decisivo.** El artículo 1972 del Código Civil dice que, en los casos del artículo 1970, \"el autor no está obligado a la reparación\" cuando el daño fue consecuencia de caso fortuito o fuerza mayor, de hecho determinante de tercero o de imprudencia de la víctima. Estos supuestos suelen llamarse \"fracturas causales\". El Primer Pleno Casatorio Civil (Cas. 1465-2007) los trata como \"ruptura del nexo causal\" y como causales \"exoneratorias\". Su efecto es eximir al agente de la causa inicial por completo, no limitarle la responsabilidad.\n\nLa figura que reduce la indemnización es otra. Es la concausa o concurrencia de imprudencia de la víctima, que regula el artículo 1973: \"la indemnización será reducida por el juez, según las circunstancias\". Por eso A atribuye a la fractura causal un efecto que corresponde a otra figura, y es la alternativa incorrecta.\n\n**Las demás son correctas:**\n- **B:** la fractura supone una causa inicial, atribuida al presunto agente, y una causa ajena que produce el daño.\n- **C:** la lectura doctrinal que cita el Pleno (De Trazegnies) es que el daño pasa a atribuirse a la causa ajena. En el hecho determinante de tercero, el daño es imputable a esa tercera persona. Hay un matiz: en el caso fortuito la causa es un \"suceso anónimo\" y no hay autor a quien responsabilizar. Aun así, C no pierde su sentido doctrinal, y su defecto es menor que el de A.\n- **D:** la fractura es un problema del nexo causal, no del factor de atribución.\n\n**Límites de esta respuesta.** El corpus no trae el texto doctrinal exacto del que se tomó la pregunta, así que A se apoya en el texto del Código Civil y en el Pleno Casatorio. Los tres análisis previos coinciden en esto: A y B eligieron A, y C eligió C.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fractura del nexo causal causa inicial causa ajena responsabilidad"
+   },
+   "chars": 8073
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "ruptura del nexo causal hecho determinante de tercero artículo 1972 Código Civil exonera responsabilidad"
+   },
+   "chars": 7992
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fractura causal supone una causa inicial y una causa ajena que rompe la relación de causalidad, exime de responsabilidad al agente"
+   },
+   "chars": 8042
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "casación responsabilidad extracontractual fractura causal concausa imprudencia de la víctima hecho de tercero caso fortuito nexo causal"
+   },
+   "chars": 8080
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2957,
+  "cache_creation_input_tokens": 20181,
+  "cache_read_input_tokens": 17703
+ },
+ "usd": 0.0836,
+ "latency_s": 25.2,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q12",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl principio de identidad en el pago exige que el deudor ejecute exactamente la prestación debida, sin sustituirla por otra distinta, aunque esta sea de igual o mayor valor. El acreedor no está obligado a aceptar una prestación diferente. Esta regla se recoge en el **artículo 1132 del Código Civil peruano**: \"El acreedor de una prestación no puede ser obligado a recibir otra, aunque ésta sea de mayor valor\". El artículo 1220 se vincula con ella en cuanto al cumplimiento de la prestación debida.\n\nLas demás alternativas corresponden a otros principios:\n- **A y D** se refieren a la **integridad** del pago (art. 1220 CC: el pago se entiende efectuado solo cuando se ejecuta íntegramente la prestación) y a la indivisibilidad (art. 1221, primer párrafo CC).\n- **B** corresponde a la **oportunidad** del pago, que se rige por las reglas sobre tiempo del pago (arts. 1240 y ss. CC).\n- **E** reproduce la regla del **art. 1221, segundo párrafo CC**, según la cual el acreedor puede exigir la parte líquida sin esperar la liquidación de la ilíquida. No define el principio de identidad.",
+ "usage": {
+  "input_tokens": 299,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1129,
+  "output_tokens_details": {
+   "thinking_tokens": 683
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 683,
+ "stop_reason": "end_turn"
+}

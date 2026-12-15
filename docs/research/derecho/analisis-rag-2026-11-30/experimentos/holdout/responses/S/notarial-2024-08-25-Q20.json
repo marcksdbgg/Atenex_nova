@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q20",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nEl legado es una disposición de carácter patrimonial a título particular que solo puede hacerse por testamento (art. 756 y ss. del Código Civil peruano). Debe recaer sobre bienes determinados y con destinatarios identificados. Por eso:\n\n- **Art. 756 CC:** por el legado el testador dispone a título particular de uno o más de sus bienes, o de parte de ellos, y la disposición se hace en el testamento.\n- **Art. 757 CC:** el legado debe referirse a bienes determinados, propios del testador, y los bienes deben existir en el patrimonio de este al momento de su muerte. Esto exige certeza sobre el bien legado.\n- **Art. 725 y 723 CC:** el testador solo puede disponer libremente de la porción que no corresponde a los herederos forzosos (cuota de libre disposición). Los legados se imputan a esa porción, salvo que no haya herederos forzosos.\n- **Art. 686 CC:** la institución de testamento es el único medio para disponer de bienes para después de la muerte, con las formalidades de ley.\n\nLas otras alternativas son incorrectas:\n\n- **A)** No puede cargar los legados a \"la mitad de sus bienes\" sin más. Lo que cabe es imputarlos a la cuota de libre disposición, cuyo monto depende de los herederos forzosos (art. 725), y no siempre es la mitad.\n- **C)** Dejar sin señalar a los beneficiarios es inválido. El legatario debe estar determinado o ser determinable (art. 686 y ss., y arts. 735 y 756 CC sobre designación del instituido).\n- **D)** El legado no se otorga por escritura pública autónoma. Debe constar en testamento, que puede ser otorgado por escritura pública, pero solo como una de las formas testamentarias, no como un acto independiente.\n\nPor tanto, la alternativa correcta es la **B**.",
+ "usage": {
+  "input_tokens": 344,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 666,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

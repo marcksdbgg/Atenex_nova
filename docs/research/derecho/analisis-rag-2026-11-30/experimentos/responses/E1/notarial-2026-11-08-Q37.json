@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q37",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El artículo 1 del Texto Único Ordenado de la Ley del IGV e ISC (Decreto Supremo N.° 055-99-EF) establece que el IGV grava:\n- a) la venta en el país de bienes muebles;\n- b) la prestación o utilización de servicios en el país;\n- c) los contratos de construcción;\n- d) la primera venta de inmuebles que realicen los constructores de los mismos;\n- e) la importación de bienes.\n\nLa alternativa B recoge dos de estos supuestos, las importaciones (inciso e) y la primera venta de inmuebles realizada por los constructores (inciso d).\n\nLas demás alternativas son incorrectas por lo siguiente:\n- **A)** El IGV no grava \"todas\" las ventas de inmuebles, sino solo la primera venta hecha por el constructor. Las ventas posteriores de inmuebles no están gravadas, salvo que se trate de bienes muebles.\n- **C)** Los contratos de construcción sí están gravados (art. 1, inc. c), pero las exportaciones no. Están **no afectas en la práctica por su carácter de operación inafecta o exonerada**, pues el art. 33 de la Ley del IGV y el Apéndice V permiten recuperar el impuesto pagado en sus insumos (saldo a favor exportador), y no forman parte de las operaciones gravadas. Por ello C es incorrecta.\n- **D)** La transferencia de predios urbanos o rústicos no está gravada por regla general. Solo se grava la primera venta del constructor, y los predios rústicos no están afectos en esa forma.\n\nConviene verificar si, a la fecha del examen (08/11/2026), hubo modificaciones normativas posteriores a mi información, aunque la estructura del art. 1 se mantiene estable.",
+ "usage": {
+  "input_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 627,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

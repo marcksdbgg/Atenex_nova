@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q26",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 382 del Código Penal, modificado por el Decreto Legislativo 1243, castiga la concusión con tres sanciones unidas por «;» y «y»: pena privativa de libertad de dos a ocho años, inhabilitación conforme a los incisos 1, 2 y 8 del artículo 36, y ciento ochenta a trescientos sesenta y cinco días-multa [a1]. Son, por tanto, tres penas conminadas conjuntamente.\n\nLa inhabilitación es principal, no accesoria. Cuando el tipo penal la prevé expresamente como consecuencia jurídica, como aquí, la inhabilitación se impone de forma autónoma junto con la pena privativa de libertad o la multa. La accesoria, en cambio, solo acompaña a una pena principal y no figura en el tipo [p8][p13].\n\nLa jurisprudencia vinculante sobre «penas conjuntas» confirma que, cuando el delito conmina varias penas principales, la pena concreta debe incluirlas todas [p14][p18].\n\nSe descartan A y D porque omiten la multa, y C y D porque califican la inhabilitación como accesoria.",
+ "usage": {
+  "input_tokens": 12706,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 617,
+  "output_tokens_details": {
+   "thinking_tokens": 214
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 214,
+ "stop_reason": "end_turn"
+}

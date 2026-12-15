@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q49",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma:** artículo 7, literal b), de la Ley N.° 30364, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar.\n\nEl literal a) protege a las mujeres durante todo su ciclo de vida. El literal b) define a los integrantes del grupo familiar como:\n- cónyuges, excónyuges, convivientes y exconvivientes;\n- padrastros, madrastras, o quienes tengan hijas o hijos en común;\n- ascendientes y descendientes por consanguinidad, adopción o afinidad;\n- parientes colaterales hasta el cuarto grado de consanguinidad o adopción y segundo grado de afinidad;\n- quienes habiten en el mismo hogar, siempre que **no medien** relaciones contractuales o laborales al momento de producirse la violencia.\n\n**Por qué se descartan las demás alternativas:**\n- **A:** omite a los exconvivientes, padrastros, madrastras, a quienes tienen hijos en común y a los ascendientes y descendientes. Además, fija la afinidad en el cuarto grado, cuando la ley señala el segundo.\n- **B:** omite a los excónyuges y exconvivientes, y exige que \"medien\" relaciones contractuales o laborales, cuando la ley exige lo contrario.\n- **C:** omite a padrastros y madrastras, y también exige que \"medien\" dichas relaciones.",
+ "usage": {
+  "input_tokens": 814,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 742,
+  "output_tokens_details": {
+   "thinking_tokens": 239
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 239,
+ "stop_reason": "end_turn"
+}

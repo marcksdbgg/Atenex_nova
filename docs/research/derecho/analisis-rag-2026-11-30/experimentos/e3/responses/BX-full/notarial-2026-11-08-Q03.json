@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q03",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 190 del TUO del Código Procesal Civil dice que los medios probatorios \"deben referirse a los hechos y a la costumbre cuando ésta sustenta la pretensión\" [a1]. Esto respalda las alternativas A y B:\n- A: los hechos afirmados por las partes son el objeto principal de la prueba [a1][p5].\n- B: la costumbre, es decir, el derecho consuetudinario, también se prueba cuando sustenta la pretensión [a1].\n\nRespecto de C, el mismo artículo excluye la prueba del derecho nacional, que el juez aplica de oficio [a1][a2]. En cambio, para el derecho extranjero, \"la parte que lo invoque debe realizar actos destinados a acreditar la existencia de la norma extranjera y su sentido\" [a1]. Esa es la idea de C. Su redacción no es exacta, porque habla de \"plazo de vigencia\" en lugar de \"sentido\" y de \"Derecho Internacional\" en lugar de derecho extranjero.\n\nComo el examen no ofrece la opción \"A y B\", entiendo que C pretende recoger esa regla de manera aproximada. Por eso elijo D, \"todas las anteriores\". Esta elección es una inferencia sobre la intención de quien redactó la pregunta, no una lectura literal del artículo.",
+ "usage": {
+  "input_tokens": 13556,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1271,
+  "output_tokens_details": {
+   "thinking_tokens": 810
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 810,
+ "stop_reason": "end_turn"
+}

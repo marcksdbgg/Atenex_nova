@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q15",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\n1. **La posesión no basta para usucapir (art. 950 del Código Civil).**\n   - La prescripción corta (5 años) exige justo título y buena fe.\n   - La prescripción larga exige 10 años de posesión continua, pacífica, pública y como propietario.\n   - Luisa López solo poseyó unos 5 años (julio 2018 – agosto 2023). Carecía de justo título y su mala fe quedó probada.\n   - La mala fe se configura cuando el poseedor conoce, o debe conocer, la ilegitimidad de su título (art. 906 del Código Civil, interpretado a contrario). Aquí la Comunidad acreditó título de propiedad y pago de tributos. Además, la demandó por desalojo por ocupación precaria en agosto de 2020, lo que la hizo conocer formalmente la ilegitimidad de su posesión.\n   - Por tanto, no cumplía los requisitos de la prescripción corta ni el plazo de la larga.\n\n2. **Las tierras comunales son imprescriptibles (art. 89 de la Constitución).** Ese artículo declara imprescriptible la propiedad de las tierras de las Comunidades Campesinas, salvo abandono. Este es un fundamento adicional para negar la usucapión.\n\n3. **La acción reivindicatoria procede (art. 927 del Código Civil).** Esa acción es imprescriptible y la ejerce el propietario no poseedor contra el poseedor no propietario. La Comunidad acreditó su dominio, de modo que la demanda fue bien amparada y la apelada debe confirmarse.\n\n**Por qué se descartan las demás alternativas**\n\n- **B:** sería contraria a lo probado.\n- **C:** la Sala de un proceso de reivindicación no puede anular otro proceso distinto. La falta de emplazamiento se ventila mediante la nulidad de cosa juzgada fraudulenta (art. 178 del Código Procesal Civil).\n- **D:** no hay vicio que justifique la nulidad. El plazo aplicable (10 años, por la mala fe) evidentemente no se cumplió.",
+ "usage": {
+  "input_tokens": 730,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1584,
+  "output_tokens_details": {
+   "thinking_tokens": 848
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 848,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q24",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 315 del Código Civil peruano dispone que, para disponer de los bienes sociales o gravarlos, se requiere la intervención del marido y de la mujer. Por eso la venta del inmueble social exige que Juan y María manifiesten su voluntad, ya sea que firmen ambos o que uno actúe con poder especial del otro. Solo en los supuestos que el propio artículo prevé (interdicción, paradero ignorado, lugar remoto, abandono del hogar u otra causa de impedimento) puede un cónyuge representar plenamente a la sociedad.\n\nLas demás alternativas son incorrectas:\n\n- **A)** Un poder general de administración no basta para disponer. El artículo 156 del Código Civil exige poder especial para actos de disposición.\n- **B)** El artículo 240 regula los bienes reservados o propios en cuanto a la administración y no autoriza al juez a suplir la voluntad de un cónyuge que no quiere vender. La autorización judicial solo aplica en supuestos de impedimento, y no cuando el cónyuge simplemente se niega.\n- **D)** El artículo 314 trata de la administración de bienes propios y sociales. No exige autorización de los hijos, que no intervienen en la disposición de bienes sociales.",
+ "usage": {
+  "input_tokens": 458,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 854,
+  "output_tokens_details": {
+   "thinking_tokens": 405
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 405,
+ "stop_reason": "end_turn"
+}

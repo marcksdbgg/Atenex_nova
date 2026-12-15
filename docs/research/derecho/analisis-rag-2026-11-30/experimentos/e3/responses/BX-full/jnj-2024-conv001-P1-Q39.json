@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q39",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nSerafina Solís ocupa el inmueble porque el club le encargó su guardianía. Según el art. 897 del Código Civil, no es poseedor quien, en relación de dependencia respecto a otro, conserva la posesión en nombre de éste y en cumplimiento de sus órdenes e instrucciones [a1]. Es un servidor de la posesión, no un poseedor.\n\nPor eso no cumple el requisito del art. 950, que exige posesión continua, pacífica y pública «como propietario» [a2]. Los recibos de luz y agua y las constancias de felicitación por su labor no prueban posesión a título de dueña. Lo que muestran es el cumplimiento de su función de guardiana.\n\nHay un caso afín en el Segundo Pleno Casatorio. Allí se negó la usucapión a quien ocupaba el inmueble sin conducirse como propietario, por ser un servidor de la posesión o reconocer a otro como titular [p3][p11].\n\nTampoco se justifican las otras alternativas:\n- **A** es incorrecta: aun si hubiera pasado el plazo, no hay posesión «como propietario». Además, los casi 6 años no alcanzan el plazo de 10 años de la prescripción extraordinaria. La ordinaria de 5 años exige justo título y buena fe, y no hay justo título.\n- **C** es innecesaria: los hechos ya están acreditados y basta la calificación jurídica.\n- **D** es incorrecta: la falta de legitimidad es una cuestión de fondo, no una causal de improcedencia. Lo procedente es declarar infundada la demanda, no anular lo actuado.\n\nCorresponde, entonces, revocar la sentencia y declarar infundada la demanda por la relación de dependencia [a1][a2].",
+ "usage": {
+  "input_tokens": 13652,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 613,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q10",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El régimen disciplinario general del servicio civil está en la Ley N.° 30057, Ley del Servicio Civil, artículo 88. Ese artículo establece que las sanciones aplicables a los servidores son:\n\n- a) Amonestación verbal.\n- b) Amonestación escrita.\n- c) Suspensión sin goce de compensaciones, desde un día hasta por doce meses.\n- d) Destitución.\n\nLa multa pecuniaria no figura entre ellas, de modo que no es una sanción disciplinaria en este régimen. Las otras tres opciones (A, C y D) sí están previstas en el artículo 88. El Reglamento General de la Ley (D.S. N.° 040-2014-PCM) desarrolla este mismo catálogo en sus artículos 102 y siguientes.\n\n**Reserva:** Ley N.° 29944 (Reforma Magisterial) tiene su propio catálogo de sanciones y no me consta con certeza si incluye la multa. Por eso respondo con base en el régimen general de la Ley N.° 30057.",
+ "usage": {
+  "input_tokens": 248,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1079,
+  "output_tokens_details": {
+   "thinking_tokens": 704
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 704,
+ "stop_reason": "end_turn"
+}

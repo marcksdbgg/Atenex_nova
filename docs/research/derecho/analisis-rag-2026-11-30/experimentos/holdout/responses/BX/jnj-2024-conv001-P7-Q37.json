@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q37",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl contrato de suministro está regulado en el Código Civil peruano de 1984 (D. Leg. 295), en la sección de contratos nominados. Su artículo 1604 lo define así: \"Por el suministro, el suministrante se obliga a ejecutar en favor de otra persona prestaciones periódicas o continuadas de bienes\" [a1]. Las reglas sobre la cláusula de preferencia y su duración máxima de cinco años están en los artículos 1614 y 1615 del mismo Código [a2][a3].\n\nLas demás alternativas no corresponden:\n- No existe una \"Ley de Suministro General\" [conocimiento propio].\n- El Código de Comercio de 1902 no regula el suministro como contrato típico [conocimiento propio].\n- La Ley General de Sociedades regula la organización de las sociedades, no este contrato [conocimiento propio].\n\nEn el caso planteado, el incumplimiento de pago y de recepción por parte del suministrado se rige por el artículo 1428 del Código Civil. Este permite pedir el cumplimiento o la resolución del contrato y, en ambos casos, la indemnización de daños y perjuicios [a5].",
+ "usage": {
+  "input_tokens": 13321,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 404,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

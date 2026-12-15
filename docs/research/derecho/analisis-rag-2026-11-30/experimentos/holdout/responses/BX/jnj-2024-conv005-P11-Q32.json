@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q32",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa AFP debe seguir un proceso de ejecución.\n\n- La cobranza de aportes previsionales impagos por parte de una AFP se tramita como proceso de ejecución. Se basa en la liquidación para cobranza de aportes emitida por la AFP, que la ley laboral procesal reconoce como título ejecutivo [conocimiento propio].\n- La Ley 29903, al modificar el artículo 38 del TUO de la Ley del SPP, habla expresamente de \"procesos de ejecución seguidos por las AFP\". Prevé además la acumulación subjetiva de pretensiones contra un mismo empleador por uno o varios afiliados, lo que encaja con los cuatro afiliados del caso [p3].\n- La discusión de la empresa (haber pagado a la ONP por error) no cambia la vía procesal. Se plantea como contradicción dentro del proceso de ejecución, por inexistencia de vínculo laboral con el afiliado o error de hecho en el monto de la deuda. Esas causales solo operan en los procesos de cobranza de las AFP contra empleadores [p10].\n- La extinción de la deuda solo puede acreditarse con la planilla de pago de aportes debidamente cancelada, no con cualquier otro medio [p20].\n- Esto es coherente con el artículo 688 del CPC, que admite ejecución solo con títulos ejecutivos, incluidos \"otros títulos a los que la ley les da mérito ejecutivo\" (inc. 11) [a1]. También con el artículo 689, que exige una obligación cierta, expresa, exigible y líquida [a2].\n\nPor tanto, no corresponde un proceso ordinario, abreviado ni no contencioso.",
+ "usage": {
+  "input_tokens": 13060,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 861,
+  "output_tokens_details": {
+   "thinking_tokens": 274
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 274,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q44",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:**\n- El art. 58 del TUO de la Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR) permite el contrato por necesidad de mercado solo cuando hay un incremento coyuntural y temporal de la demanda, que no sea el de la actividad normal de la empresa. La causa objetiva debe constar por escrito en el contrato.\n- El art. 77 inc. d) de la misma norma dispone que, si el contrato modal se simula o se celebra con fraude a las normas de contratación temporal, se considera de duración indeterminada. Aquí no existió la causa objetiva, por lo que el contrato se desnaturaliza y la trabajadora pasa a ser trabajadora a plazo indeterminado.\n- Al ser indeterminado el contrato, el vencimiento del plazo no es una causa válida de extinción. La comunicación del empleador es entonces un despido sin imputación de causa justa (arts. 22 y 31 del mismo TUO). El Tribunal Constitucional lo ha calificado como despido incausado (STC Exp. 976-2001-AA/TC, Llanos Huasco, y la línea posterior sobre desnaturalización de contratos modales).\n- Se descartan las demás alternativas:\n  - A: el periodo de prueba es de 3 meses (art. 10) y no de 8.\n  - D: el vencimiento del contrato modal no opera como causa de extinción cuando el contrato está desnaturalizado.\n  - C: la calificación de \"arbitrario\" con indemnización (art. 34) es la tutela resarcitoria de la ley. En esta línea jurisprudencial, el despido por desnaturalización se califica como incausado, y la trabajadora puede demandar su reposición.",
+ "usage": {
+  "input_tokens": 400,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1483,
+  "output_tokens_details": {
+   "thinking_tokens": 874
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 874,
+ "stop_reason": "end_turn"
+}

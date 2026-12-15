@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q13",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Los hechos configuran el delito de **secuestro**, previsto en el **artículo 152 del Código Penal peruano**. Este artículo sanciona a quien, sin derecho, motivo ni facultad justificada, priva a otro de su libertad personal, **cualquiera sea el móvil, propósito, modalidad o circunstancia**. Eso incluye la venganza por una supuesta infidelidad.\n\n- **Privación de la libertad ambulatoria:** el agraviado fue interceptado con engaños, retenido violentamente, despojado de su celular, obligado a confesar ante una cámara y subido a una camioneta. Al día siguiente fue introducido en un bus y trasladado a otro departamento, siempre contra su voluntad y sin posibilidad de desplazarse libremente. Esa privación se prolongó durante horas y días.\n- **Concurso de agentes:** Dick Raphael y Elvis Gastón actuaron de común acuerdo, con reparto de roles y un plan de agredirlo, lo que agrava el hecho.\n- **Por qué no las otras opciones:**\n  - **Coacción (art. 151 CP):** es un tipo subsidiario. Se aplica cuando solo se compele a hacer lo que la ley no manda o a no hacer lo que ella permite. Aquí hubo una privación real y sostenida de la libertad, que desplaza a la coacción.\n  - **Tortura (art. 321 CP):** en 2008 exigía un agente estatal o que actuara con su consentimiento, y aquí los autores son particulares.\n  - **Extorsión (art. 200 CP):** no hubo intención de obtener una ventaja económica indebida; el móvil fue la venganza.",
+ "usage": {
+  "input_tokens": 657,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1009,
+  "output_tokens_details": {
+   "thinking_tokens": 412
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 412,
+ "stop_reason": "end_turn"
+}

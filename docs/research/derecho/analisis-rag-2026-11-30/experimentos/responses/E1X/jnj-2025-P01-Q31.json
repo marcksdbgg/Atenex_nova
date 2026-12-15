@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q31",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La alternativa B es la que mejor explica por qué no se puede equiparar el tráfico de influencias con un acto preparatorio de cohecho.\n\n- **Tráfico de influencias (art. 400 del Código Penal peruano):** sanciona a quien, invocando o teniendo influencias reales o simuladas, recibe, hace dar o prometer una donación, promesa, ventaja o beneficio, con el ofrecimiento de interceder ante un funcionario o servidor público que conozca, esté conociendo o haya conocido un caso judicial o administrativo. El delito se consuma con la recepción o promesa del beneficio y el ofrecimiento de intercesión. No hace falta que el traficante contacte realmente con el funcionario ni que exista un acuerdo con él. Basta incluso con que la influencia sea simulada. Por eso no puede verse como un simple acto preparatorio de cohecho, que supone un pacto o actuación con el funcionario.\n- **Cohecho (arts. 393 a 398 del Código Penal):** exige la participación del funcionario público, que acepta, solicita o recibe el beneficio, o a quien se lo ofrece o entrega, para actuar o no actuar en el ejercicio de sus funciones. Su estructura típica y su objeto de protección, el correcto funcionamiento de la administración pública y la imparcialidad del funcionario, son distintos de los del art. 400.\n\n**Descarte de las otras opciones:**\n- **A:** El origen administrativo de los delitos no es el fundamento de la distinción.\n- **C:** Es falsa, porque el cohecho activo (art. 397) lo comete un particular y el cohecho pasivo lo comete el funcionario.\n- **D:** Es falsa, porque el art. 400 habla de \"donación, promesa, ventaja o beneficio\", que puede no ser económico.",
+ "usage": {
+  "input_tokens": 348,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1184,
+  "output_tokens_details": {
+   "thinking_tokens": 540
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 540,
+ "stop_reason": "end_turn"
+}

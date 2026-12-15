@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** Alejandra y Lucas no estaban casados, por lo que el hijo sería extramatrimonial (art. 386 del Código Civil). En ese caso la filiación no se presume, como ocurre con el hijo matrimonial (art. 361 CC), sino que se establece por reconocimiento voluntario. El art. 388 CC dispone que el hijo extramatrimonial puede ser reconocido \"por el padre y la madre conjuntamente o por uno solo de ellos\". El art. 390 CC señala que el reconocimiento se hace en el registro de nacimiento, en escritura pública o en testamento. Para que la filiación quede establecida respecto de ambos, cada progenitor debe reconocer al hijo. Lo más directo es que ambos firmen el acta de nacimiento ante el registro civil (RENIEC), de acuerdo con la Ley 26497.\n\n**Por qué no las otras:**\n- **A) es incorrecta.** El reconocimiento de uno solo de los padres solo produce filiación respecto de quien reconoce (art. 388 CC), no respecto del otro.\n- **B) es incorrecta.** El proceso judicial de filiación solo es necesario si el presunto padre no reconoce voluntariamente (art. 402 CC y Ley 28457). Aquí Lucas aceptaba su paternidad, así que no hacía falta.\n- **D) es incorrecta,** porque C sí es válida.",
+ "usage": {
+  "input_tokens": 650,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 995,
+  "output_tokens_details": {
+   "thinking_tokens": 495
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 495,
+ "stop_reason": "end_turn"
+}

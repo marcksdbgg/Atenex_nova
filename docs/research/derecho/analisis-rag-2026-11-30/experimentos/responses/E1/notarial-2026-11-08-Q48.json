@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q48",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **No hay infracción tributaria.** El Código Tributario (TUO aprobado por D.S. 133-2013-EF) enumera las infracciones en numerus clausus (principio de tipicidad, art. 164 y ss.). El art. 178 sanciona no pagar dentro de plazo los tributos *retenidos o percibidos* (num. 4), pero no tipifica como infracción el simple impago de un tributo propio correctamente declarado. Por eso es incorrecta la alternativa B.\n\n- **No hay delito de defraudación tributaria.** El art. 1 del D. Leg. 813 (Ley Penal Tributaria) exige conducta dolosa, mediante engaño, astucia, ardid u otra forma fraudulenta, para dejar de pagar tributos. El mero impago de una deuda declarada, sin ocultamiento ni datos falsos, no cumple ese tipo penal. Quedan descartadas las alternativas A y C.\n\n- **Consecuencias del impago:**\n  - El deudor debe pagar el tributo más los **intereses moratorios**, que se devengan desde el día siguiente al vencimiento hasta el pago (art. 33 del Código Tributario).\n  - La SUNAT puede emitir una **orden de pago** sin necesidad de fiscalización previa por el tributo autoliquidado en la declaración (art. 78, num. 1).\n  - Una vez notificada la orden de pago, la deuda es exigible y procede la **cobranza coactiva** (art. 115, y D.S. 018-2008-JUS, TUO de la Ley de Procedimiento de Ejecución Coactiva).",
+ "usage": {
+  "input_tokens": 580,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1036,
+  "output_tokens_details": {
+   "thinking_tokens": 464
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 464,
+ "stop_reason": "end_turn"
+}

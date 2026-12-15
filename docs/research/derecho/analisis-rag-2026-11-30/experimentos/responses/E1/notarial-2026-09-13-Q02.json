@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q02",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El artículo 5 de la Ley N.° 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos) exige que la solicitud de inicio del trámite, y los escritos que se presenten después, lleven la firma y autorización de abogado. Que el asunto sea no contencioso no elimina esa exigencia. Por eso son incorrectas A y B. Cito el artículo de memoria, sin haber verificado el texto vigente.\n\nLa alternativa C tampoco es correcta. Según el régimen de oposición del artículo 6 de la misma ley, al formularse oposición cesa la intervención notarial y lo actuado se remite al juez. La alternativa C, en cambio, atribuye al notario la declaración de ineficacia de la escritura o acta, y su redacción es defectuosa.",
+ "usage": {
+  "input_tokens": 409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1118,
+  "output_tokens_details": {
+   "thinking_tokens": 827
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 827,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q36",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La alternativa A describe la nota común a todo sistema registral: dar publicidad de forma continua y organizada a situaciones jurídicas, de modo que cualquiera pueda conocerlas, y atribuirles efectos sustantivos en el derecho privado. Esos efectos son la presunción de conocimiento, la legitimación y la fe pública registral.\n\n- Su sustento normativo está en el Código Civil peruano, Libro IX (Registros Públicos), en particular los arts. 2012 (principio de publicidad, que presume que todos conocen el contenido de las inscripciones), 2013 (legitimación) y 2014 (fe pública registral).\n- También se apoya en la Ley 26366, que crea el Sistema Nacional de los Registros Públicos y la SUNARP, y en el TUO del Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP/SN), Título Preliminar, sobre publicidad registral.\n\nLas alternativas B y C no son correctas como características generales. Describen rasgos de modelos específicos, no de todos los sistemas registrales. B corresponde al sistema de folio real, que abre la partida por la unidad inmobiliaria. C corresponde al sistema de folio personal, que la abre por el nombre de la persona. En el Perú coexisten ambos, según el registro (por ejemplo, el de predios es de folio real y el de personas naturales es de folio personal). Por eso D tampoco es correcta.",
+ "usage": {
+  "input_tokens": 365,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 963,
+  "output_tokens_details": {
+   "thinking_tokens": 450
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 450,
+ "stop_reason": "end_turn"
+}

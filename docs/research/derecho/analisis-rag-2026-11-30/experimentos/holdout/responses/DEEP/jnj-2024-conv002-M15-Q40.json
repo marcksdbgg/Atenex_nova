@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv002-M15-Q40",
+ "text": "Respuesta: D\n\nNo pude confirmar el texto exacto del Reglamento de las Fiscalías de Prevención del Delito del Ministerio Público. Ninguna de las búsquedas lo recuperó, y no puedo citar su número de resolución ni su artículo. La respuesta se apoya en mi conocimiento de esa norma, no en una fuente verificada.\n\n- **A, B y C (derivación a la Fiscalía Común).** La Fiscalía de Prevención actúa solo mientras no hay delito consumado. Debe derivar el caso a la Fiscalía Común (Penal, de Familia o de turno) cuando tras pedir información preventiva advierte la ejecución de un hecho delictivo (A) o cuando le comunican la muerte de una persona (B). También debe derivarlo cuando advierte un hecho en agravio de un menor de edad (C). Esos tres son los supuestos típicos de derivación. Mi recuerdo es menos firme en C, por la palabra \"posibilidad\" de la alternativa.\n- **D (alternativa incorrecta).** Una solicitud de garantías personales no es un hecho delictivo ni una muerte. Su trámite corresponde a la autoridad política (Prefectura o Subprefectura del Ministerio del Interior), no a la Fiscalía Común. Por eso no es un supuesto de derivación a la Fiscalía Común.\n\nEl respaldo general es la función preventiva del Ministerio Público (art. 159 de la Constitución y art. 1 de la LOMP, D. Leg. 052) y el reglamento mencionado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscalía de Prevención del Delito derivar a Fiscalía Común muerte de una persona menor de edad solicitud de garantías"
+   },
+   "chars": 7847
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de las Fiscalías de Prevención del Delito derivación Fiscalía Penal hecho delictivo información preventiva"
+   },
+   "chars": 7891
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscalía de Prevención del Delito: remite a la Fiscalía Penal cuando advierta posible hecho en agravio de menor de edad; comunicación de muerte; garantías personales"
+   },
+   "chars": 7920
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Resolución de Fiscalía de la Nación 1412-2018-MP-FN Reglamento Fiscalías de Prevención del Delito"
+   },
+   "chars": 7574
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal de Prevención del Delito intervención preventiva remite a Fiscalía Penal o de Familia, garantías personales autoridad política"
+   },
+   "chars": 7842
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3630,
+  "cache_creation_input_tokens": 35251,
+  "cache_read_input_tokens": 68441
+ },
+ "usd": 0.0691,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

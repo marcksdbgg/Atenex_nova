@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q29",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl Banco BBAA es acreedor de David Dongo. Este, con una demanda de cobro en curso, transfirió gratuitamente su único inmueble a Pedro Paredes (donación) para evitar el embargo. La acción que corresponde es la de ineficacia por fraude, es decir, la acción pauliana o revocatoria del artículo 195 del Código Civil.\n\n- **Acto gratuito.** El acreedor puede pedir que se declaren ineficaces frente a él los actos gratuitos del deudor que disminuyan su patrimonio y perjudiquen el cobro del crédito. Basta que el crédito sea anterior; no se exige la mala fe del tercero [a1].\n- **Perjuicio presumido.** Se presume el perjuicio cuando del acto resulta la imposibilidad de pagar íntegramente la deuda o se dificulta el cobro. Aquí el deudor se desprendió de su único bien (US$ 300 mil) frente a una deuda de US$ 200 mil [a1].\n- **Inscripción registral.** La inscripción de la transferencia no impide la acción. La ineficacia no afecta los derechos adquiridos a título oneroso por subadquirentes de buena fe, pero aquí el adquirente directo recibió a título gratuito [a2].\n- **Trámite.** La ineficacia de los actos gratuitos se tramita como proceso sumarísimo y procede la medida cautelar para evitar un perjuicio irreparable [a3].\n- **Por qué no A ni B.** La nulidad (art. 219) y la anulabilidad (art. 221) atacan defectos del acto, como la falta de voluntad, el fin ilícito, la simulación o los vicios de la voluntad [a4][a5]. La acción pauliana, en cambio, deja el acto válido entre las partes y solo lo hace inoponible al acreedor. Por eso la alternativa D tampoco es correcta.\n\nLa referencia a una \"escritura de compraventa\" para una donación podría sugerir simulación relativa, que el art. 221.3 prevé como causal de anulabilidad [a5]. Aun así, la vía directa y adecuada para proteger el crédito es la ineficacia del art. 195.",
+ "usage": {
+  "input_tokens": 15016,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1013,
+  "output_tokens_details": {
+   "thinking_tokens": 251
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 251,
+ "stop_reason": "end_turn"
+}

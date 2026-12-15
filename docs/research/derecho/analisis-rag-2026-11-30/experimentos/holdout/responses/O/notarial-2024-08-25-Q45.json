@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q45",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma aplicable:** artículo 107 del TUO del Reglamento General de los Registros Públicos (Res. N.° 126-2012-SUNARP-SN). Según mi recuerdo del texto, dispone que, cancelado un asiento, se presume extinguido el derecho al que se refiere. Añade que la información de las inscripciones y anotaciones preventivas canceladas **no perjudica al tercero** en los términos del artículo 2014 del Código Civil (principio de buena fe pública registral). **Tampoco perjudica** a las inscripciones, anotaciones o títulos pendientes cuya prioridad registral sea **posterior** al asiento de cancelación.\n\n**Por qué D y no C:**\n- La protección alcanza solo a lo que ingresa al registro *después* de la cancelación.\n- Los títulos con prioridad **anterior** al asiento de cancelación sí se ven afectados por la información cancelada.\n- Esto es coherente con el principio de prioridad (art. 2016 CC): quien ingresó antes no puede beneficiarse de una cancelación posterior.\n\n**Descarte de las demás opciones:**\n- **A** es incorrecta porque afirma que lo cancelado perjudica al tercero del art. 2014, lo contrario de lo que dice la norma.\n- **B** omite la protección del tercero registral.\n- **C** atribuye la protección a los títulos de prioridad \"anterior\", cuando la norma la reserva a los de prioridad posterior.\n\n**Advertencia:** la respuesta depende de que el texto del art. 107 diga \"posterior\", lo que cito de memoria. Si la norma dijera \"anterior\", la respuesta correcta sería C. Conviene verificar la redacción exacta del artículo.",
+ "usage": {
+  "input_tokens": 573,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1435,
+  "output_tokens_details": {
+   "thinking_tokens": 833
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 833,
+ "stop_reason": "end_turn"
+}

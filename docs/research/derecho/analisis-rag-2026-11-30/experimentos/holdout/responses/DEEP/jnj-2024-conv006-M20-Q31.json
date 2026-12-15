@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q31",
+ "text": "Respuesta: A\n\nLa alternativa A (plagio, art. 219 CP) encaja mejor, aunque los hechos también cumplen el art. 217. Lo que decide es que Pedro se atribuyó la autoría. Elijo A por ese elemento, que es una inferencia mía: no encontré jurisprudencia vinculante que resuelva el concurso entre ambos tipos. La clave del examen podría haber optado por B si priorizó la reproducción y venta sin autorización.\n\n- **Plagio (art. 219 CP).** Sanciona a quien, respecto de una obra, la difunde como propia, en todo o en parte, copiándola o reproduciéndola textualmente, \"atribuyéndose o atribuyendo a otro, la autoría o titularidad ajena\". Pedro fotografió las obras, hizo réplicas y las ofreció en SHOPLACE \"atribuyéndose la autoría\". Esa atribución de autoría es el dato que el enunciado añade a propósito. Hace de este el tipo específico, con pena de 3 a 6 años.\n- **Art. 217 CP (alternativa B).** Se centra en reproducir, distribuir o comunicar la obra sin autorización escrita del titular. Esa conducta también se verifica, pero el tipo no exige ni recoge la falsa atribución de autoría. Es la figura general y queda absorbida o en concurso con el plagio.\n- **Art. 216 CP (alternativa C).** La rúbrica \"Copia o reproducción no autorizada\" encabeza el art. 216. Este sanciona a quien \"estando autorizado para publicar una obra\" lo hace de forma indebida, por ejemplo sin mencionar al autor. Pedro nunca tuvo autorización, así que no aplica.\n- **Alternativa D.** Las conductas están tipificadas en el Título VII del Código Penal, \"Delitos contra los derechos intelectuales\". La vía administrativa ante Indecopi es independiente de la penal.\n\nFuentes: Código Penal, arts. 216, 217 y 219. Verifiqué los textos vigentes, incluida la rúbrica del art. 216, y el art. 219 fue modificado por la Ley 32314 de 2025, posterior al examen. No cité el D. Leg. 822.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "216"
+   },
+   "chars": 1076
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito de plagio artículo 219 Código Penal atribuyéndose la autoría concurso con reproducción no autorizada artículo 217"
+   },
+   "chars": 7693
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3062,
+  "cache_creation_input_tokens": 21549,
+  "cache_read_input_tokens": 16428
+ },
+ "usd": 0.0439,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

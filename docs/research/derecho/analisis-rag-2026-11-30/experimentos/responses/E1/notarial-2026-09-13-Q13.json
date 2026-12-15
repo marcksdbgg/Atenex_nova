@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q13",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa acción reivindicatoria está regulada en el **artículo 923 del Código Civil** (la propiedad como poder jurídico) y en el **artículo 927**, que establece que \"la acción reivindicatoria es imprescriptible. No procede contra aquel que adquirió el bien por prescripción\".\n\nAnálisis de las alternativas:\n\n- **A) Incorrecta.** La acción reivindicatoria es una acción real, no mixta. Se ejerce en virtud del derecho de propiedad, y su efecto es recuperar el bien.\n- **B) Incorrecta.** La ejerce el propietario que no posee, contra el poseedor que no es propietario. Quien tiene solo derecho a poseer (por ejemplo, un arrendatario o usufructuario) cuenta con acciones posesorias o interdictos, no con la reivindicación, que corresponde al titular del dominio.\n- **C) Correcta.** El artículo 927 del Código Civil lo dice expresamente: la reivindicación no procede contra quien adquirió el bien por prescripción adquisitiva (artículo 950 y ss.). Se trata de una excepción a la imprescriptibilidad de la acción.\n- **D) Incorrecta.** No se exige la inscripción registral del bien para reivindicar. La propiedad inmueble se transfiere por el solo consentimiento (artículo 949) y la inscripción en el registro es declarativa, no constitutiva. Además, la reivindicación también procede sobre bienes muebles.",
+ "usage": {
+  "input_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 525,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

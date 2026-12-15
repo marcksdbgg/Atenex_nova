@@ -1,0 +1,54 @@
+{
+ "case_id": "notarial-2024-12-01-Q56",
+ "text": "Respuesta: A\n\nLa alternativa A es la única que coincide con el texto vigente del D. Leg. 1049. Las otras tres se contradicen con él.\n\n- **B es incorrecta.** El art. 154 dice que la acción disciplinaria prescribe a los cinco años «contados desde el día en que se cometió la presunta infracción», no desde que se tuvo conocimiento de ella. Los análisis previos A y B pasaron por alto esa diferencia.\n- **C es incorrecta.** El mismo art. 154 dispone que «el inicio del proceso disciplinario y/o la existencia de un proceso penal interrumpen el término de la prescripción».\n- **D es incorrecta.** El art. 156 solo dice que toda sanción se anota, una vez firme, en el legajo de antecedentes del notario. No fija ningún plazo de dos años para borrarla.\n- **A es correcta.** El Tribunal de Honor conoce el proceso en primera instancia (art. 132, modificado por el D. Leg. 1232). Según el art. 152, la investigación corre a cargo del Fiscal, que emite dictamen con motivación fáctica y jurídica sobre la absolución o no del procesado y, de ser el caso, propone la sanción. Luego devuelve lo actuado al Tribunal de Honor para su resolución. La segunda instancia le corresponde al Consejo del Notariado; esto lo tomo de mi conocimiento del régimen y no de un artículo que haya podido traer.\n\nEl enunciado habla de prescripción, pero A es la única alternativa que el texto legal respalda.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "154"
+   },
+   "chars": 365
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "156"
+   },
+   "chars": 181
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "152"
+   },
+   "chars": 3006
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1049 artículo 156 registro de sanciones legajo de antecedentes del notario se borrará transcurridos años"
+   },
+   "chars": 7817
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal de Honor primera instancia Consejo del Notariado segunda instancia proceso disciplinario notarios artículo 151"
+   },
+   "chars": 7895
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 1564,
+  "cache_creation_input_tokens": 25189,
+  "cache_read_input_tokens": 33548
+ },
+ "usd": 0.0427,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

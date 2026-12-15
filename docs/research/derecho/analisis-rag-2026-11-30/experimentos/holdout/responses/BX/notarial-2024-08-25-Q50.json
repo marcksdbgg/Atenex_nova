@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q50",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 206 exige que toda reforma constitucional sea ratificada mediante referéndum, y solo permite omitirlo si el Congreso la aprueba en dos legislaturas ordinarias sucesivas con más de dos tercios del número legal de congresistas [a1]. El artículo 32 inciso 1 incluye la reforma total o parcial de la Constitución entre las materias que pueden someterse a referéndum [a2]. Ambas normas se refieren, por tanto, al mismo mecanismo de consulta popular: el referéndum de ratificación de la reforma constitucional (C) [a1][a2].\n\nLas otras alternativas no se sostienen:\n- **A)** Ninguno de los dos artículos ordena convocar una asamblea constituyente [a1][a2].\n- **B)** El artículo 32 permite expresamente el referéndum para la reforma constitucional, y el artículo 206 lo exige como regla general [a1][a2].\n- **D)** La convocatoria no depende de una junta de portavoces. El referéndum es la regla general y solo se omite si se cumple el supuesto de las dos legislaturas con más de dos tercios [a1].\n\nLa reforma de la Ley 31988 cambia la composición del Congreso, que pasa a ser bicameral, pero no altera la lógica de la respuesta [a1][p7].",
+ "usage": {
+  "input_tokens": 13988,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 681,
+  "output_tokens_details": {
+   "thinking_tokens": 218
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 218,
+ "stop_reason": "end_turn"
+}

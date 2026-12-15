@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q28",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Base normativa.** El despido fraudulento no está definido en una ley. Lo creó la jurisprudencia del Tribunal Constitucional, en la STC 976-2001-AA/TC (Llanos Huasco, f. 15.c) y la STC 628-2001-AA/TC. Se configura cuando el empleador:\n  - imputa hechos inexistentes, falsos o imaginarios,\n  - atribuye una falta no prevista legalmente (vulnera la tipicidad), o\n  - extingue el vínculo con vicio de voluntad, mediante engaño o fraude.\n\n  La reposición por despido fraudulento se tramita por la vía de la Ley 29497 (NLPT), art. 2.2, junto con el despido nulo y el incausado. Las causas justas de despido están en el TUO del D. Leg. 728 (D.S. 003-97-TR), arts. 22 y 24, y la falta grave de buena fe laboral en el art. 25 y siguientes.\n\n- **Por qué A es correcta.** La demanda debe precisar cuál de los supuestos de fraude se alega y los hechos que lo sustentan. Así se fija el objeto del proceso y se delimita qué debe probarse. En este caso la auditoría respalda la imputación del empleador, por lo que la falsedad de los hechos será difícil de acreditar.\n\n- **Por qué las otras son incorrectas.**\n  - **B:** La jurisprudencia admite además el despido incausado y el fraudulento. No solo el arbitrario (indemnizatorio) y el nulo (art. 29 del TUO).\n  - **C:** La indemnización por daño moral derivada del despido se sustenta en la responsabilidad contractual (arts. 1321 y 1322 del Código Civil), porque el daño surge del incumplimiento de obligaciones dentro de una relación laboral existente. No procede por responsabilidad extracontractual.\n  - **D:** El despido fraudulento es una categoría autónoma. El despido nulo, en cambio, tiene causales taxativas (art. 29 del TUO del D.Leg. 728), entre ellas la discriminación.",
+ "usage": {
+  "input_tokens": 531,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1470,
+  "output_tokens_details": {
+   "thinking_tokens": 727
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 727,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q24",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación (Código Penal peruano):**\n\n- **Extorsión (art. 200 CP):** exige que el agente, mediante violencia o amenaza, obligue a la víctima a otorgarle una ventaja económica indebida. Los mensajes (\"la vas a pagar\", \"abusivo\") no piden dinero ni ningún beneficio patrimonial.\n\n- **Coacción (art. 151 CP):** requiere que, con violencia o amenaza, se obligue a la víctima a hacer lo que la ley no manda o se le impida hacer lo que la ley no prohíbe. Los mensajes son una advertencia o un insulto genérico. No imponen ni impiden ninguna conducta concreta.\n\n- **Acoso (art. 151-A CP):** exige una conducta reiterada, continua o habitual de vigilancia, persecución, hostigamiento o contacto, que altere el normal desarrollo de la vida cotidiana de la víctima. Aquí hay mensajes aislados, surgidos de un incidente puntual (el accidente y la riña) y recibidos en un solo momento. No se acredita habitualidad ni sistematicidad.\n\nLos hechos no encajan en ninguno de esos tipos. En todo caso, serían una amenaza o un hostigamiento ocasional, que no constituye por sí mismo ninguno de los delitos propuestos.",
+ "usage": {
+  "input_tokens": 565,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1136,
+  "output_tokens_details": {
+   "thinking_tokens": 666
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 666,
+ "stop_reason": "end_turn"
+}

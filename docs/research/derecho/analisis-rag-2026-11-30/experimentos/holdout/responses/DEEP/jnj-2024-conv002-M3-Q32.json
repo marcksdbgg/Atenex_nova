@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q32",
+ "text": "Respuesta: B\n\n- **Imputabilidad relativa.** El art. 22 del Código Penal permite reducir prudencialmente la pena cuando el agente tiene más de 65 años al momento del hecho. Mariano tenía 66 años en 2022. La lista de exclusiones vigente al 21/07/2024 no incluye los delitos funcionariales imputados: peculado por auxilio, y la resolución y el memorándum irregulares. Las exclusiones se refieren a organización criminal, delitos sexuales, sicariato, extorsión, secuestro, robo agravado, tráfico ilícito de drogas, terrorismo y delitos con pena de 25 años o más o cadena perpetua. El enunciado no dice que Mariano integre una organización criminal. La Ley 32330 (2025) es posterior al examen y no cambia este análisis. El Acuerdo Plenario 4-2016/CIJ-116 también trata el art. 22 como una eximente imperfecta basada en la edad.\n- **Prescripción.** El art. 81 del Código Penal reduce a la mitad los plazos cuando el agente tenía menos de 21 o más de 65 años al tiempo del hecho. Su texto no distingue por tipo de delito ni por la calidad de funcionario. La duplicación del art. 80, último párrafo, para funcionarios que lesionan el patrimonio del Estado (art. 41 de la Constitución) no es una excepción al art. 81. Las dos reglas se aplican de forma concurrente. La Casación 442-2015 del Santa aplica la reducción por edad con un fundamento material, no por tipo de delito: no hay necesidad social de conservar el plazo cuando el agente es mayor de 65 años.\n\nNo encontré en las fuentes un criterio expreso que resuelva la concurrencia de la duplicación del art. 80 con la reducción del art. 81, así que ese paso se apoya en el texto literal del art. 81. Por eso no se descarta del todo una lectura minoritaria, que llevaría a C.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "81"
+   },
+   "chars": 251
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 81 Código Penal reducción a la mitad prescripción mayor de 65 años funcionario público delito contra la administración pública duplicación artículo 80"
+   },
+   "chars": 7798
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "imputabilidad restringida artículo 22 Código Penal agente mayor de 65 años peculado exclusión"
+   },
+   "chars": 8009
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "prescripción delito de peculado funcionario mayor de 65 años plazo duplicado y reducido a la mitad artículo 81 aplicación concurrente"
+   },
+   "chars": 7748
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3721,
+  "cache_creation_input_tokens": 29729,
+  "cache_read_input_tokens": 42820
+ },
+ "usd": 0.0601,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

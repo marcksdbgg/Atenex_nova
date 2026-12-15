@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q21",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa regla está en el artículo 17 del Reglamento de Inscripciones del Registro de Predios (Res. 097-2013-SUNARP-SN), sobre inmatriculación en mérito a títulos con antigüedad de cinco años.\n\n- **A es incorrecta.** El literal a) dice que no se requiere pluralidad de títulos cuando el título tiene por sí solo la antigüedad requerida [p1][p4].\n- **B es correcta.** El literal a) dispone que, en la sucesión testamentaria, solo da mérito a inmatricular el título en el que se ha individualizado el predio transferido. Esa regla opera dentro del régimen de títulos con antigüedad de cinco años, de modo que la condición añadida en la alternativa es coherente con el artículo [p1][p4]. Coincide además con el artículo 2018 del Código Civil, que exige títulos por un período ininterrumpido de cinco años [a1].\n- **C es incorrecta.** El literal b) manda computar el plazo desde la fecha cierta del título, no desde la simple fecha del título. Un documento privado sin fecha cierta no sirve para ese cómputo [p1][p4].\n- **D es incorrecta.** Para el testamento, el plazo se cuenta desde la fecha del fallecimiento del testador, no desde la aceptación de la herencia [p1][p3].",
+ "usage": {
+  "input_tokens": 12572,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 687,
+  "output_tokens_details": {
+   "thinking_tokens": 215
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 215,
+ "stop_reason": "end_turn"
+}

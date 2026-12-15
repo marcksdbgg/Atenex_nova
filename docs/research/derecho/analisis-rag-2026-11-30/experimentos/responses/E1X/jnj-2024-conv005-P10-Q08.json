@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q08",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Cuando el juez modifica un régimen de visitas, debe resolver según el **interés superior del niño** (art. IX del Título Preliminar del Código de los Niños y Adolescentes, Ley 27337, y art. 3 de la Convención sobre los Derechos del Niño). Los arts. 88 y 90 del CNA lo facultan a fijar y variar el régimen de visitas con el fin de preservar el vínculo con el padre que no ejerce la tenencia. También le exigen cuidar la estabilidad de los hijos y tomar en cuenta su opinión (art. 85 CNA y art. 12 de la Convención).\n\nLa objeción de Sonia se refiere a la rutina de los niños y al riesgo de confusión y estrés. La medida que mejor responde a eso es una **transición gradual** al nuevo horario. Reduce el impacto del cambio sin sacrificar el tiempo de convivencia.\n\nLas demás alternativas no son adecuadas:\n- **A)** El período de prueba no mitiga por sí mismo el impacto en los niños. Además, el régimen de visitas ya es modificable cuando cambian las circunstancias.\n- **C)** La compensación económica a Sonia no tiene sustento en el CNA ni protege a los niños.\n- **D)** La terapia es una medida excesiva y no se justifica automáticamente por un simple cambio de horario.",
+ "usage": {
+  "input_tokens": 601,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1390,
+  "output_tokens_details": {
+   "thinking_tokens": 905
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 905,
+ "stop_reason": "end_turn"
+}

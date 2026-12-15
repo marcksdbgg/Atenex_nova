@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q17",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Reivindicación (arts. 923 y 927 del Código Civil).** La propiedad es el poder de poseer, y la acción reivindicatoria procede contra quien posee sin derecho. Ana probó su título inscrito, y el Código le atribuye a esa inscripción efecto de oponibilidad (art. 2022 CC). Basta entonces determinar si Bernardo tiene un título que justifique su posesión.\n\n- **El título de Bernardo no es oponible a Ana.** El arrendamiento deriva de un tercero cuyo derecho fue anulado por sentencia firme inscrita. Ese contrato es un derecho personal que no puede oponerse a la propietaria si el arrendador carecía de derecho.\n  - **Fecha cierta.** Frente a terceros, el contrato solo tiene eficacia desde su fecha cierta (art. 245 del Código Procesal Civil), no desde la fecha que consigna el documento. La anotación de la demanda de nulidad es anterior a esa fecha cierta, por lo que el contrato no puede invocarse contra el resultado del proceso.\n  - **Anotación de demanda.** Los efectos de la sentencia alcanzan a quien adquiere o contrata después de anotada la demanda (art. 673 CPC y reglas de publicidad registral, arts. 2012 y 2016 CC).\n  - **Mala fe.** Bernardo conocía la inexactitud del registro, así que no puede ampararse en la buena fe registral del art. 2014 CC.\n\n- **Las demás alternativas no proceden.**\n  - **B:** la demanda sí debe ampararse.\n  - **C:** la motivación es suficiente, porque el juez examinó la titularidad y la oponibilidad del contrato.\n  - **D:** el propietario puede elegir la reivindicación y no está obligado a demandar desalojo por ocupación precaria. El Cuarto Pleno Casatorio Civil se refiere al desalojo, no restringe la reivindicación.\n\nPor tanto, corresponde **confirmar la sentencia de primera instancia**.",
+ "usage": {
+  "input_tokens": 692,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1597,
+  "output_tokens_details": {
+   "thinking_tokens": 870
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 870,
+ "stop_reason": "end_turn"
+}

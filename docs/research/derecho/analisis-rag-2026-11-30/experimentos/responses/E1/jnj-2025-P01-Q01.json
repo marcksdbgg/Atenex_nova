@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q01",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** La Constitución Política del Perú, en su artículo 93 (con la redacción dada por las reformas de la Ley 31118 y, para el Congreso bicameral, la Ley 31988), establece que los delitos comunes cometidos por parlamentarios durante el ejercicio del mandato son de competencia de la Corte Suprema de Justicia. No lo recuerdo con la literalidad del texto, pero la regla es que ese fuero especial solo cubre los delitos cometidos durante el mandato.\n\nSi el delito se cometió antes de asumir el cargo, no hay fuero especial. El caso lo conoce el juez penal ordinario, conforme a las reglas generales de competencia del Código Procesal Penal. La condición de senador o diputado no cambia al juez natural de un hecho anterior al mandato.\n\nDescarto las demás alternativas:\n- **A** extendería el fuero a hechos ajenos al mandato.\n- **B** no tiene sustento constitucional.\n- **D** vulneraría la garantía del juez predeterminado por ley (art. 139.3 de la Constitución).",
+ "usage": {
+  "input_tokens": 341,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1368,
+  "output_tokens_details": {
+   "thinking_tokens": 983
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 983,
+ "stop_reason": "end_turn"
+}

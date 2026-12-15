@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q11",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Dación en pago (art. 1265 del Código Civil):** el pago queda efectuado cuando el acreedor *recibe* una prestación distinta de la debida. La dación en pago extingue la deuda de inmediato, al entregarse la prestación sustitutiva. En el caso, la deuda de S/ 5,000 solo se cancelará cuando termine el servicio, dentro de dos meses. Hoy no hay ninguna prestación recibida que extinga la deuda, así que no es una dación en pago simple (descarta C). Tampoco es una figura mixta (descarta D), porque la extinción no es inmediata.\n- **Novación objetiva (arts. 1277 y ss. del Código Civil):** hay novación cuando acreedor y deudor sustituyen una obligación por otra, con voluntad de novar manifiesta. Aquí la obligación de *dar una suma de dinero* se sustituye por una obligación de *hacer* (prestar asesoría legal en la compra de 5 predios). Cambia el objeto de la obligación, es decir, la prestación. Por eso es una novación objetiva por cambio de prestación.\n- **No es cambio de título (descarta A):** la novación por cambio de título altera la causa o fuente de la obligación manteniendo la misma prestación. Aquí lo que cambia es la prestación misma.\n\nNo pude verificar la numeración exacta de los arts. 1277 y ss. con el texto del Código a la vista; el art. 1265 sí lo recuerdo con certeza.",
+ "usage": {
+  "input_tokens": 378,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2891,
+  "output_tokens_details": {
+   "thinking_tokens": 2359
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2359,
+ "stop_reason": "end_turn"
+}

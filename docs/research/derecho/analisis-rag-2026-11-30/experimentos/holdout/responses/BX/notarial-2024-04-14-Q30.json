@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa controversia es una concurrencia de acreedores sobre un bien mueble cierto (el auto, identificado con chasis y placa). José se obligó a entregarlo a tres acreedores: Jorge (compraventa), Sandra (arrendamiento) y Marco (comodato). Rige el art. 1136 del Código Civil.\n\n- **Regla aplicable:** si el bien es mueble y lo reclaman varios acreedores a quienes el mismo deudor se obligó a entregarlo, se prefiere al acreedor de buena fe a quien el deudor hizo tradición, aunque su título sea de fecha posterior [a1].\n- **Orden de los títulos:** solo si no hubo tradición se prefiere al de título más antiguo, que conste en documento de fecha cierta [a1]. Aquí sí hubo tradición, por lo que ese criterio no se aplica y no favorece a Jorge, aunque su contrato sea el más antiguo (16/03/2022).\n- **Quién recibió el bien:** José entregó el auto a Sandra el 18/04/2022. Jorge aún no lo había recibido, porque la entrega estaba pactada para cinco meses después. Marco tampoco, porque la entrega se acordó para dos días después de la escritura del 16/07/2022. Solo Sandra recibió la tradición.\n- **Buena fe:** la ley presume la buena fe del poseedor mientras no haya prueba en contrario [a2]. El enunciado no dice que Sandra supiera de la venta a Jorge, y el bien no es inscrito, por lo que la excepción del art. 914 no opera.\n\nPor tanto, tiene preferencia Sandra.",
+ "usage": {
+  "input_tokens": 12442,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 784,
+  "output_tokens_details": {
+   "thinking_tokens": 207
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 207,
+ "stop_reason": "end_turn"
+}

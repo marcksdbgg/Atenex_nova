@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q54",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\nLa anotación preventiva de la solicitud judicial de sucesión intestada es la inscripción de una resolución judicial referida a un acto inscribible. Por ello está sujeta al plazo de caducidad de la **Ley N.º 26639**.\n\n- **Artículo 2 de la Ley N.º 26639**: las inscripciones de resoluciones judiciales que se refieren a actos o contratos inscribibles se extinguen a los 10 años desde la fecha de su inscripción, si no fueran renovadas.\n- **Artículo 625 del Código Procesal Civil**: regula la extinción y caducidad de las medidas cautelares y anotaciones preventivas, en concordancia con la ley anterior.\n- **Tribunal Registral (SUNARP)**: hasta donde recuerdo, existe un precedente de observancia obligatoria que establece que \"procede cancelar por caducidad una anotación de solicitud de sucesión intestada judicial\" con base en el artículo 625 del CPC y el artículo 2 de la Ley N.º 26639. Conviene verificar su número y fecha exactos.\n\n**Aplicación al caso:** el asiento de presentación es del 6/4/1993. El plazo de 10 años venció en abril de 2003 y no consta renovación. Por tanto, puede solicitarse directamente en sede registral la cancelación por caducidad de la anotación. Cancelado el asiento, se despeja el impedimento del **artículo 39 de la Ley N.º 26662** (Ley de Competencia Notarial en Asuntos No Contenciosos) y puede iniciarse la sucesión intestada notarial.\n\n**Por qué se descartan las demás alternativas:** A, C, D y E exigen acudir al Poder Judicial, ya sea con un nuevo proceso, el desarchivo del expediente o su rehechura. Esto es innecesario, porque la caducidad opera de pleno derecho y se declara en sede registral.",
+ "usage": {
+  "input_tokens": 657,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1013,
+  "output_tokens_details": {
+   "thinking_tokens": 342
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 342,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q11",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl caso es una dación en pago simple, no una novación.\n\n- **Dación en pago.** El art. 1265 del Código Civil dice que el pago queda efectuado cuando el acreedor recibe, como cancelación total o parcial, una prestación diferente a la debida [a1]. Aquí la deuda dineraria de S/ 5,000 se cancela cuando el deudor presta un servicio (obligación de hacer) distinto del dinero adeudado. La deuda original subsiste hasta que el servicio termine, y es esa ejecución la que la extingue [a1].\n\n- **No es novación.** El art. 1277 exige que la voluntad de novar se manifieste indubitablemente en la nueva obligación, o que la anterior sea incompatible con la nueva [a2]. En el caso no hay una nueva obligación que sustituya a la anterior con ánimo de novar. Hay un acuerdo para extinguir la deuda mediante una prestación diferente, lo que es la dación en pago. La doctrina recogida en los textos trata dación en pago y novación como acuerdos extintivos distintos [p20]. Por eso se descartan A y B.\n\n- **Es simple, no especial.** El art. 1266 aplica las reglas de la compraventa cuando se fija la cantidad por la que el acreedor recibe un bien en pago [p10]. Aquí se entrega un servicio, no un bien, y no se fija precio, de modo que no hay régimen especial. Por eso se descarta D.",
+ "usage": {
+  "input_tokens": 13389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2237,
+  "output_tokens_details": {
+   "thinking_tokens": 1728
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1728,
+ "stop_reason": "end_turn"
+}

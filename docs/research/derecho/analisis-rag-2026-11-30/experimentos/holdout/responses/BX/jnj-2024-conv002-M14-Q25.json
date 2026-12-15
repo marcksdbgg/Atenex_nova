@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 335 del Código Procesal Penal regula la prohibición de nueva denuncia. El archivo dispuesto conforme al artículo 334.1 impide que otro Fiscal promueva, o haga promover a su inferior, una Investigación Preparatoria por los mismos hechos [a1][p11]. La norma exceptúa esa regla \"si se aportan nuevos elementos de convicción\". En ese caso, el Fiscal que previno debe reexaminar los actuados [a1].\n\nEn el caso, los documentos contables hallados tras el robo y las declaraciones de quienes vieron a los contratados dirigirse a la empresa son elementos nuevos. La Fiscalía no los conocía cuando archivó por falta de prueba de que la quema fuera provocada. Por eso es posible reabrir la investigación.\n\n- **A** es incorrecta. Una nueva denuncia por los mismos hechos solo procede si hay nuevos elementos de convicción. La alternativa omite esa condición, que es la que exige el art. 335.2 [a1].\n- **C** es incorrecta. El archivo fiscal no es cosa juzgada, porque el propio art. 335.2 admite su reexamen [a1].\n- **D** es incorrecta. La reapertura no exige un Requerimiento ante el Juez de la Investigación Preparatoria. Corresponde al Fiscal que previno reexaminar los actuados [a1].",
+ "usage": {
+  "input_tokens": 12491,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 586,
+  "output_tokens_details": {
+   "thinking_tokens": 95
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 95,
+ "stop_reason": "end_turn"
+}

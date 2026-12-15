@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q40",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\nAnte el incumplimiento de un contrato con prestaciones recíprocas, el Código Civil peruano permite al acreedor perjudicado elegir entre exigir el cumplimiento o resolver el contrato, y en ambos casos reclamar la indemnización de daños. La alternativa C recoge exactamente esa opción.\n\n- **Art. 1428 C.C.:** si una parte no cumple, la otra puede solicitar el cumplimiento o la resolución del contrato, y en ambos casos la indemnización de daños y perjuicios.\n- **Art. 1783 C.C. (contrato de obra, aplicable al desarrollo de software a medida):** si la obra presenta vicios o diversidades, el comitente puede pedir que se eliminen a costa del contratista o que se reduzca el precio. Si los defectos hacen la obra inútil para su finalidad, puede resolver el contrato y exigir indemnización.\n- **Art. 1219, incisos 1 y 3, C.C.:** el acreedor puede emplear medidas legales para que el deudor le procure lo debido y obtener la indemnización correspondiente.\n- **Art. 1150 C.C. (obligaciones de hacer):** ante el incumplimiento, el acreedor puede exigir la ejecución forzada, que la prestación sea ejecutada por persona distinta a costa del deudor, o dejar sin efecto la obligación.\n- **Arts. 1321 y 1985 C.C.:** la indemnización comprende el daño emergente (por ejemplo, los costos adicionales) y el lucro cesante derivados de la inejecución.\n\n**Por qué se descartan las demás alternativas**\n\n- **A** es insuficiente, porque solo ofrece una revisión y omite la indemnización.\n- **B** es parcial, porque solo indemniza el tiempo perdido y no asegura que se obtenga el software pactado.\n- **D** vulnera la fuerza obligatoria del contrato (art. 1361 C.C.) y la identidad de la prestación (art. 1132 C.C.). El deudor no puede imponer unilateralmente una prestación distinta a la pactada.",
+ "usage": {
+  "input_tokens": 575,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1036,
+  "output_tokens_details": {
+   "thinking_tokens": 294
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 294,
+ "stop_reason": "end_turn"
+}

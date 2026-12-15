@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q06",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** En el régimen laboral de la actividad privada, el derecho a vacaciones (30 días calendario por año completo de servicios) se rige por el Decreto Legislativo 713 y su Reglamento. Si el vínculo laboral termina antes de cumplirse el año de servicios, el trabajador no pierde lo ya devengado: el art. 22 del D. Leg. 713 reconoce el pago de la **remuneración vacacional proporcional** por los meses y días laborados, es decir, el **récord trunco vacacional**. Esto se aplica siempre que el trabajador haya prestado al menos un mes de servicios.\n\n- Base legal: art. 22 del D. Leg. 713 (Consolidan la legislación sobre descansos remunerados), que establece el pago de la remuneración vacacional trunca en proporción de dozavos por mes computable y treintavos por día. Concuerda con el art. 23 del mismo decreto, que regula el cómputo del récord vacacional, y con el Convenio 132 de la OIT (art. 11), que reconoce vacaciones proporcionales al término de la relación laboral.\n- Aplicación al caso: Gonzalo laboró 5 meses (01.01.2023 al 31.05.2023), por lo que le corresponden 5/12 de la remuneración vacacional, pagados en su liquidación de beneficios sociales.\n\nLas demás alternativas son incorrectas:\n- B: no es un \"adelanto de vacaciones\", sino una remuneración vacacional trunca.\n- C: la ley sí reconoce el pago proporcional aunque no se haya completado el año.\n- D: los 30 días corresponden solo a un año completo de servicios.",
+ "usage": {
+  "input_tokens": 412,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 584,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

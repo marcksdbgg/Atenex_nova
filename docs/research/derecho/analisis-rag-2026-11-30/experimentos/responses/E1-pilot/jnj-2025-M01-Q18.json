@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q18",
+ "condition": "E1-pilot",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 32 de la Constitución Política del Perú de 1993 establece que pueden someterse a referéndum la reforma constitucional, las normas con rango de ley, las ordenanzas municipales y las materias de descentralización. Sin embargo, su párrafo final dispone que **no pueden someterse a referéndum** la supresión o disminución de derechos fundamentales, **las normas de carácter tributario y presupuestal** y los tratados internacionales en vigor.\n\nLa Ley 26300 (Ley de los Derechos de Participación y Control Ciudadanos) recoge la misma restricción. Por eso, una iniciativa para reducir el impuesto a la renta, que es una norma tributaria, no puede ser sometida a consulta popular. El rechazo es válido aunque las firmas cumplan los requisitos, y no se necesita el respaldo del Tribunal Constitucional.",
+ "usage": {
+  "input_tokens": 417,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 547,
+  "output_tokens_details": {
+   "thinking_tokens": 230
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 230,
+ "stop_reason": "end_turn"
+}

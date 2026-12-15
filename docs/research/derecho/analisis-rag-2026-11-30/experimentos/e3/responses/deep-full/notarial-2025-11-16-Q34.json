@@ -1,0 +1,41 @@
+{
+ "case_id": "notarial-2025-11-16-Q34",
+ "text": "Respuesta: A\n\n- **A es correcta.** El art. 193 de la LGS dice: «Cuando se designe gerente a una persona jurídica ésta debe nombrar a una persona natural que la represente». Por tanto, la ley admite que el gerente sea persona jurídica. El gerente general es uno de los gerentes designados según el art. 185, así que A le aplica.\n- **B es incorrecta.** Convocar a junta general es función del directorio (art. 113). El art. 191 hace responsable solidario al gerente solo si participa en actos que dan lugar a responsabilidad de los directores, o si los conoce y no informa al directorio o a la junta. El art. 190 no incluye la no convocatoria entre sus responsabilidades particulares del gerente.\n- **C es incorrecta.** El art. 187 permite remover al gerente «en cualquier momento» por el directorio o la junta general. Declara nula la cláusula que establezca la irrevocabilidad del cargo o exija para removerlo una mayoría superior a la absoluta. No se exige causa expresa.\n- **D y E se descartan**, porque A es correcta y B y C no lo son.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "193"
+   },
+   "chars": 392
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "187"
+   },
+   "chars": 451
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "191"
+   },
+   "chars": 361
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 946,
+  "cache_creation_input_tokens": 7430,
+  "cache_read_input_tokens": 6367
+ },
+ "usd": 0.0293,
+ "latency_s": 7.0,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

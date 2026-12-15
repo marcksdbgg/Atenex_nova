@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q34",
+ "text": "Respuesta: C\n\n**Punto decisivo:** el texto del artículo 381 del Código Penal vigente el 04/01/2023, antes de la Ley N° 31676.\n\n- **Texto vigente a la fecha del examen.** El artículo 381 vigente («nombra, designa, contrata o encarga…», dos a cuatro años de pena) fue modificado por la Ley N° 31676, publicada el 27/01/2023. Lo confirma la nota al pie del propio artículo [a1].\n- **Hechos de Miguel.** Ocurrieron el 04/01/2023, 23 días antes de esa publicación. El artículo II del Título Preliminar del Código Penal [a3] y el artículo 2.24.d de la Constitución [a2] exigen aplicar la ley vigente al momento de la comisión, y prohíben la analogía.\n- **Texto anterior.** No aparece en el corpus y lo cito de memoria. Decía: «El funcionario público que hace un nombramiento para cargo público a persona en quien no concurren los requisitos legales…» y «El que acepta el cargo sin contar con los requisitos legales será reprimido con las mismas penas». La pena era más leve.\n- **Pedro.** Su conducta fue «designar». Ese verbo se incorporó recién con la Ley 31676, junto con «contratar» y «encargar». Según el examen, su conducta era atípica el 04/01/2023 y no responde penalmente por ese hecho. Esa lectura asume que «designar» no queda cubierto por «hacer un nombramiento». Ese es el riesgo de esta alternativa.\n- **Miguel.** La figura de «aceptar el cargo sin contar con los requisitos legales» ya existía antes de la reforma. Aceptó a sabiendas de que no cumplía, por lo que su conducta era típica y responde.\n\n**Descarte de las demás:**\n- A y D suponen que Pedro responde.\n- B es incorrecta porque la aceptación sí estaba tipificada, de modo que Miguel responde.\n\nLos análisis A y B asumieron que «nombra o designa» ya estaba en el texto original. Es un error: el texto original solo decía «hace un nombramiento».",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 381 Código Penal nombramiento o aceptación indebida para cargo público \"hace un nombramiento\" Ley 31676"
+   },
+   "chars": 7648
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Nombramiento o aceptación indebida para cargo público: funcionario público que hace un nombramiento para cargo público a persona en quien no concurren los requisitos legales"
+   },
+   "chars": 7660
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1923,
+  "cache_creation_input_tokens": 25038,
+  "cache_read_input_tokens": 39603
+ },
+ "usd": 0.0449,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

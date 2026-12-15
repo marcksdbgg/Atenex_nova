@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M13-Q30",
+ "text": "Respuesta: C\n\nEl artículo II del Título Preliminar del D. Leg. 1373 (extinción de dominio) establece en su numeral 2.6, «Tutela Jurisdiccional y Debido Proceso», lo siguiente. En el proceso de extinción de dominio se observan los derechos reconocidos en el inciso 3 del artículo 139 de la Constitución, «así como los derechos a la defensa, a la prueba y a la **doble instancia** que forman parte del contenido del derecho al debido proceso».\n\nVerifiqué el texto del artículo con la herramienta. La norma usa literalmente «doble instancia», no la fórmula constitucional «pluralidad de la instancia» del art. 139 inc. 6. Los análisis A y C se apoyaron en esa fórmula, pero sin cotejar el decreto, y quedan refutados por el texto. «Multiplicidad» y «única instancia» no aparecen en la norma.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1373",
+    "numero": "II"
+   },
+   "chars": 2794
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 512,
+  "cache_creation_input_tokens": 18169,
+  "cache_read_input_tokens": 17001
+ },
+ "usd": 0.027,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

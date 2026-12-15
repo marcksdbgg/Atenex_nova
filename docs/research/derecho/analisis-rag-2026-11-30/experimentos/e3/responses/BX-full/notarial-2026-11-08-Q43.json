@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q43",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl Reglamento de Inscripciones del Registro de Derechos Mineros (art. 30) exige que el contrato de transferencia de derechos mineros contenga, como mínimo, \"el precio o la valorización en su caso, la forma y modo de pago por cada derecho minero\" [p2]. Si el contrato omite la forma de pago, el título tiene un defecto subsanable. El registrador no puede inscribirlo (A), porque no cumple el contenido mínimo exigido.\n\nTampoco puede anular el contrato (C). Su función es calificar, y el art. 2011 del Código Civil lo faculta a calificar la legalidad de los documentos y la validez del acto por lo que resulta de ellos [a1]. La nulidad de un acto corresponde al ámbito judicial o arbitral, no al registrador [conocimiento propio].\n\nLa tacha (y por tanto el archivo, D) procede solo en supuestos taxativos, como los de tacha especial, que son actos no inscribibles, oficina incompetente o falta del documento fundante [p14]. Una omisión de contenido que puede completarse no encaja en ellos. Lo que corresponde es observar el título para que se subsane, dentro del trámite de calificación registral [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13769,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 432,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

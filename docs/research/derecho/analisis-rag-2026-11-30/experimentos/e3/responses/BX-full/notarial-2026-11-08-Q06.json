@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q06",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa alternativa D es la incorrecta. El artículo 1489 permite a los contratantes ampliar, restringir o suprimir el saneamiento, pero exceptúa el caso del artículo 1528 [p15]. Según ese artículo, es nulo el pacto que pretende liberar o limitar el saneamiento por un hecho voluntario del transferente [a4]. Solo puede ser válida, a juicio del juez, la exoneración por hechos concretos cuya justificación conste en el contrato [a4].\n\nHay otros límites a la exclusión:\n- Si se pacta la renuncia al saneamiento por evicción, el transferente igual debe devolver la contraprestación, salvo renuncia expresa del adquirente a ella. Esa renuncia no vale si el transferente actuó con dolo o culpa inexcusable (art. 1497) [p7].\n- La renuncia al saneamiento por vicios ocultos es nula si el transferente actúa con dolo o culpa inexcusable (art. 1520) [p13].\n\nPor eso no puede afirmarse que el saneamiento sea excluible \"en todos los casos\" de compraventa.\n\nLas otras alternativas son aceptables:\n- B: el saneamiento procede en los contratos que transfieren propiedad, posesión o uso de un bien (art. 1484) [a1], y la donación transfiere propiedad. La referencia a la evicción es coherente con esa regla.\n- C: el arrendamiento transfiere el uso de un bien, de modo que el artículo 1484 lo alcanza [a1].\n- A: no está textualmente en los artículos citados. La leo como referida al límite del artículo 1528, que impide suprimir el saneamiento por hecho propio. Es la lectura más débil de las tres, pero no es la que el enunciado busca como incorrecta [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13952,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1115,
+  "output_tokens_details": {
+   "thinking_tokens": 484
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 484,
+ "stop_reason": "end_turn"
+}

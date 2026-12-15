@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q01",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** Las formalidades del testamento militar están en el Código Civil peruano, en los artículos 712 y 713. Según mi recuerdo del texto, el artículo 713 exige que el testamento:\n\n- conste por escrito;\n- esté firmado por el testador, por la persona ante quien se otorga y por los testigos.\n\nEsas exigencias corresponden a las alternativas B, C, D y E.\n\nLa alternativa A no figura entre esas formalidades. El Código no exige que cada página lleve la firma y la huella digital del testador y de un \"capitán del campamento\". Esa exigencia de huella en cada página se parece más a otras formas testamentarias, como el testamento en escritura pública o el ológrafo. Además, el artículo 712 no habla de un \"capitán del campamento\" como autoridad ante quien se otorga: menciona a un oficial, al jefe del destacamento, al médico o al comisario.",
+ "usage": {
+  "input_tokens": 299,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1243,
+  "output_tokens_details": {
+   "thinking_tokens": 926
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 926,
+ "stop_reason": "end_turn"
+}

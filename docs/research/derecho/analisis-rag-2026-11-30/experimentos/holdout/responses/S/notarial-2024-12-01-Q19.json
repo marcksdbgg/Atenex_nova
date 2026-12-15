@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q19",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 133 de la Constitución Política del Perú dice que el presidente del Consejo de Ministros puede plantear al Congreso una cuestión de confianza a nombre del Consejo. Añade que, si la confianza es rehusada, si es censurado, o si **renuncia** o es removido por el presidente de la República, se produce la crisis total del gabinete.\n\n**Por qué no las otras:**\n- **A)** La censura de dos o más ministros no genera crisis total. Según el artículo 132, la censura individual de un ministro solo obliga a ese ministro a renunciar.\n- **B)** La disolución del Congreso no está prevista como causal de crisis total en el artículo 133. El artículo 134 solo regula la disolución cuando el Congreso ha censurado o negado confianza a dos Consejos de Ministros.\n- **D)** Una denuncia constitucional (artículo 99) no provoca crisis total del gabinete.",
+ "usage": {
+  "input_tokens": 311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 530,
+  "output_tokens_details": {
+   "thinking_tokens": 198
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 198,
+ "stop_reason": "end_turn"
+}

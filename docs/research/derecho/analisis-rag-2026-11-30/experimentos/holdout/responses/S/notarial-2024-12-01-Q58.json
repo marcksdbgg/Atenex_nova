@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q58",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl señor García no puede reivindicar ni interponer el interdicto de recobrar, porque no cumple los requisitos de ninguna de las dos acciones.\n\n- **Acción reivindicatoria:** el art. 923 del Código Civil define la propiedad como poder jurídico, y el art. 927 concede la reivindicación al propietario. García es poseedor sin título, así que no es propietario y carece de legitimidad para reivindicar. Tampoco ha adquirido por prescripción: el art. 950 exige 10 años de posesión continua, pacífica y pública como propietario, y él solo lleva algo más de 9.\n\n- **Interdicto de recobrar:** el art. 921 del Código Civil permite al poseedor despojado recobrar el bien, y el art. 598 del Código Procesal Civil regula esta vía. Sin embargo, el art. 601 del Código Procesal Civil establece que las pretensiones interdictales caducan al año de producido el despojo. El despojo ocurrió el 24.12.2022 y la consulta es del 31.12.2023, es decir, una semana después de vencido el año, por lo que el plazo ya caducó.\n\n- **Interdicto de retener (alternativa B):** no procede, pues protege al poseedor perturbado que aún conserva la posesión, y García ya fue despojado.",
+ "usage": {
+  "input_tokens": 430,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1057,
+  "output_tokens_details": {
+   "thinking_tokens": 602
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 602,
+ "stop_reason": "end_turn"
+}

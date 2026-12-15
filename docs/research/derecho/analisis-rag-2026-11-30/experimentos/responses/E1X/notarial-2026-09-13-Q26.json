@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q26",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación (breve):**\n\n- **Por qué C es la correcta:** la inmovilización temporal de la partida registral es una medida de protección y conservación del registro frente a fraudes (suplantación, falsificación). No transfiere ni grava el predio, por lo que no es un acto de disposición. Al ser un acto de administración y protección, lo puede solicitar el representante voluntario con poder general vigente que comprenda facultades de administración. Esto se apoya en el art. 155 del Código Civil, según el cual el poder general solo comprende actos de administración. El art. 156 exige poder especial solo para actos de disposición o gravamen. La medida se otorga por escritura pública y se comunica al Registro, conforme al Decreto Legislativo 1049 (Ley del Notariado), en las disposiciones sobre inmovilización incorporadas por el D. Leg. 1232 y su regulación registral (SUNARP).\n\n- **Por qué descarto las demás:**\n  - **A:** no hay una regla que obligue a otorgar la escritura ante notario de la provincia donde está el predio. Que sea \"necesariamente\" así es lo que la hace incorrecta.\n  - **B:** no es un procedimiento notarial no contencioso en el que el notario \"declare\" si procede. Es un acto formalizado en escritura pública a solicitud del titular, sin decisión del notario sobre la procedencia.\n  - **D:** parte de que la inmovilización es \"en todos los casos\" un acto de disposición, lo cual es falso. Por eso no se exige autorización judicial como regla general, a diferencia de los arts. 447 y 448 del Código Civil, que la requieren para actos de disposición.\n\nNo pude verificar el texto exacto ni la numeración actual de los artículos del D. Leg. 1049 y de la directiva de SUNARP sobre inmovilización. Conviene confirmarlos en la norma vigente a la fecha del examen.",
+ "usage": {
+  "input_tokens": 419,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 6054,
+  "output_tokens_details": {
+   "thinking_tokens": 5392
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 5392,
+ "stop_reason": "end_turn"
+}

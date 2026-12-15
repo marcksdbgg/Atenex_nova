@@ -1,0 +1,52 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q29",
+ "text": "Respuesta: A\n\n**Norma:** el caso es un cohecho pasivo específico, previsto en el artículo 395 del Código Penal. El tipo alcanza al «Magistrado, Árbitro, Fiscal, Perito, Miembro de Tribunal Administrativo o cualquier otro análogo a los anteriores» que, bajo cualquier modalidad, solicita donativo, promesa o ventaja «con el fin de influir en la decisión de un asunto que esté sometido a su conocimiento». Lo verifiqué con el texto del artículo, que sigue la Ley 28355. La conducta de Ulises (solicitar S/ 50 para agregar dos días de incapacidad) corresponde al segundo párrafo del artículo, el de la modalidad de solicitar.\n\n**Criterio decisivo:** la cláusula «cualquier otro análogo» no es abierta ni indistinta, lo que descarta B y D. La analogía se mide con los sujetos que el tipo enumera: magistrado, fiscal, árbitro, perito y miembro de tribunal administrativo. Todos son funcionarios o personas que ejercen función pública y cuyo pronunciamiento decide, o incide de forma determinante en, la resolución de un asunto. Por eso no basta ser funcionario público, lo que descarta C. El médico legista, según su ROF y MOF, emite certificados médico-legales para coadyuvar a la administración de justicia. Su dictamen sobre los días de incapacidad pesa de forma decisiva en la calificación del hecho como falta o delito de lesiones.\n\n**Límites de esta verificación:** no encontré en el corpus una resolución concreta que desarrolle esta interpretación. La elección de A se apoya en el texto del artículo 395 y en la doctrina dominante sobre la cláusula analógica. Además, el perito aparece nombrado expresamente en el tipo, de modo que la conducta también encaja por esa vía directa.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cohecho pasivo específico artículo 395 perito médico legista \"cualquier otro análogo\" certificado médico legal"
+   },
+   "chars": 7519
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cohecho pasivo específico sujeto activo cualquier otro análogo funcionario público capacidad decisoria resolutiva"
+   },
+   "chars": 7777
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "395"
+   },
+   "chars": 1324
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "médico legista solicitó apoyo económico aumentar días de incapacidad certificado médico legal cohecho pasivo específico perito"
+   },
+   "chars": 7620
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cohecho pasivo específico perito análogo \"administración de justicia\" sujeto activo magistrado árbitro fiscal perito miembro de tribunal administrativo naturaleza análoga"
+   },
+   "chars": 7759
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 1852,
+  "cache_creation_input_tokens": 30785,
+  "cache_read_input_tokens": 40013
+ },
+ "usd": 0.0518,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

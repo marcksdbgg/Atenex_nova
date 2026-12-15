@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q35",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Por qué D es la incorrecta.** Altera la regla del X Pleno Casatorio Civil (Casación N.° 1242-2017-Lima Este) sobre el momento en que el juez puede ordenar prueba de oficio:\n\n- **Proceso escrito:** el juez la ordena en la etapa en que fija los puntos controvertidos y admite los medios probatorios (saneamiento probatorio). Solo excepcionalmente lo hace en la audiencia de pruebas. El proceso escrito no tiene una \"audiencia preliminar\" para ese fin.\n- **Procesos sujetos a oralidad:** la prueba de oficio se dispone en la audiencia preliminar y, excepcionalmente, en la audiencia de pruebas. No \"al terminar la práctica de las pruebas admitidas\" ni \"antes de la sentencia\".\n\nLa alternativa D desplaza estos momentos y amplía la oportunidad hasta antes de sentenciar. Eso contradice la regla de que la prueba de oficio se ordena en una sola oportunidad.\n\n**Las demás alternativas sí reproducen las reglas del Pleno:**\n\n- **A:** el art. 194 del CPC confiere al juez una facultad excepcional, no una obligación.\n- **B:** el juez debe fijar los puntos controvertidos con precisión y exhaustividad, sin limitarse a describir las pretensiones.\n- **C:** recoge los límites obligatorios: excepcionalidad, pertinencia, fuentes de prueba, motivación, contradictorio, no suplir a las partes y una sola oportunidad.\n\n**Norma que sustenta la respuesta:** el art. 194 del Código Procesal Civil, modificado por la Ley N.° 30293. Este artículo exige que la prueba de oficio sea excepcional y pertinente, que se ordene por resolución motivada e inimpugnable, que la fuente de prueba haya sido citada por las partes, que el juez no reemplace a las partes en su carga probatoria y que se garantice el contradictorio. El X Pleno Casatorio Civil desarrolla este artículo como precedente judicial vinculante conforme al art. 400 del CPC.",
+ "usage": {
+  "input_tokens": 626,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2128,
+  "output_tokens_details": {
+   "thinking_tokens": 1377
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1377,
+ "stop_reason": "end_turn"
+}

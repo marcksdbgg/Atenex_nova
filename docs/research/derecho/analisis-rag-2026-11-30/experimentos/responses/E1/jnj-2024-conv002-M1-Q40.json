@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q40",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El Código Penal peruano, en su **artículo 393-B**, tipifica el **soborno internacional pasivo**. Sanciona al funcionario o servidor público de otro Estado, o al funcionario de un organismo internacional público, que acepta o recibe, directa o indirectamente, un donativo, promesa u otra ventaja indebida para realizar u omitir actos en violación de sus obligaciones. El artículo 393-A tipifica la modalidad activa, es decir, la conducta de quien ofrece o entrega la ventaja. Ambos artículos fueron incorporados al Código Penal y luego modificados por el Decreto Legislativo 1243 (2016).\n\nEn el caso, Juan es funcionario de un organismo internacional público. Recibió dinero directamente de una empresa china para actuar violando sus obligaciones, y el organismo realiza, entre otras, labores de cooperación económica. Esto encaja en el artículo 393-B, que además exige que la conducta se vincule a una actividad económica, financiera o comercial.\n\nDescarto las demás alternativas:\n- **B y C (cohecho pasivo impropio y propio):** se refieren a funcionarios públicos nacionales (arts. 393 y 394).\n- **D (cohecho pasivo internacional):** no es una figura del Código Penal peruano. El delito se denomina \"soborno internacional pasivo\".\n\nNo he podido contrastar el texto vigente del artículo 393-B, así que cito su contenido de memoria.",
+ "usage": {
+  "input_tokens": 510,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1349,
+  "output_tokens_details": {
+   "thinking_tokens": 829
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 829,
+ "stop_reason": "end_turn"
+}

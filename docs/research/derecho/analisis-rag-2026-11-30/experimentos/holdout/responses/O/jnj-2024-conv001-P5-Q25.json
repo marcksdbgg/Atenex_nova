@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Hechos relevantes.** Marlem fue detenida por la PNP alegando flagrancia y permaneció privada de su libertad **tres días**. El literal f del inciso 24 del artículo 2 de la Constitución, que la propia policía invocó, permite la detención policial en flagrancia, pero obliga a poner al detenido a disposición del juzgado en un **máximo de 48 horas**, salvo en casos de terrorismo, espionaje, tráfico ilícito de drogas o crimen organizado. Ninguno de esos supuestos se presenta aquí. La detención inicial tuvo una apariencia de legitimidad, pero se **prolongó indebidamente** más allá del plazo constitucional.\n\n**Clasificación del Tribunal Constitucional.** En el Exp. N.° 2663-2003-HC/TC (caso Eleobina Aponte Chuquihuanca, fundamento 6), el TC define el **hábeas corpus traslativo** como el que se usa cuando se mantiene indebidamente la privación de libertad o se demora la decisión jurisdiccional sobre la situación del detenido. Es el caso de quien sigue detenido tras vencer el plazo legal sin ser puesto a disposición del juez.\n\n**Descarte de las demás opciones.**\n- **Clásico (A):** procede contra una detención arbitraria desde su origen, sin mandato judicial ni flagrancia. Aquí la policía invocó flagrancia, y el agravio central es la permanencia excesiva. Cabe advertir que parte de la doctrina podría encuadrar el caso como clásico, por la duda sobre la flagrancia, pero el énfasis del enunciado en los tres días apunta al traslativo.\n- **Preventivo (C):** exige una amenaza cierta e inminente, no una detención ya consumada.\n- **Conexo (D):** protege derechos vinculados a la libertad, no la libertad física en sí.\n\n**Normas de sustento.**\n- Constitución Política, art. 200, inciso 1 (procedencia del hábeas corpus) y art. 2, inciso 24, literal f (plazo de 48 horas).\n- Nuevo Código Procesal Constitucional (Ley N.° 31307), art. 33, que protege el derecho a ser puesto a disposición del juez dentro del plazo constitucional. La numeración corresponde a mi mejor recuerdo y conviene verificarla en el texto vigente.\n- STC Exp. N.° 2663-2003-HC/TC, fundamento 6.",
+ "usage": {
+  "input_tokens": 518,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1607,
+  "output_tokens_details": {
+   "thinking_tokens": 737
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 737,
+ "stop_reason": "end_turn"
+}

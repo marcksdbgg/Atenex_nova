@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q30",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** El artículo 474 del Código Civil peruano (Decreto Legislativo N.° 295) establece que se deben alimentos recíprocamente:\n\n1. Los cónyuges.\n2. Los ascendientes y descendientes.\n3. Los hermanos.\n\nLas alternativas A, B y C están incompletas. Solo la D recoge los tres supuestos de la norma.\n\n**Nota:** En la unión de hecho, el derecho alimentario entre convivientes no se funda en este artículo. Se rige por el artículo 326 del Código Civil, para el caso de abandono unilateral, y por la jurisprudencia sobre uniones de hecho reconocidas.",
+ "usage": {
+  "input_tokens": 282,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 459,
+  "output_tokens_details": {
+   "thinking_tokens": 219
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 219,
+ "stop_reason": "end_turn"
+}

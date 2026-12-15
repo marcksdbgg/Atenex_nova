@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q48",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 10 del D. Leg. 1106 declara que el lavado de activos es un delito autónomo. Para investigarlo, procesarlo y sancionarlo no hace falta que las actividades criminales que produjeron los bienes hayan sido descubiertas, estén sometidas a investigación o proceso judicial, ni hayan sido objeto de prueba o condena [a1]. Por eso la defensa se equivoca en dos puntos:\n\n- **Alternativa A (condena previa):** el propio artículo 10 descarta que el lavado dependa de una sentencia condenatoria por el delito fuente [a1][p7].\n- **Alternativas B y D (participación en el delito fuente):** la norma solo añade que también puede ser autor del lavado quien participó en las actividades criminales generadoras de los bienes [a1]. Esa es una posibilidad adicional y no un requisito. El tipo penal es un delito común que puede cometer cualquiera, no solo los autores o partícipes del delito fuente [p9].\n\nEl Pleno Casatorio Penal reconoce la autonomía sustantiva y procesal del lavado de activos. Señala que basta acreditar la actividad criminal de modo genérico, sin un precedente delictivo concreto con agentes individualizados [p17][p7].\n\nEn el caso, Luis transfiere dinero proveniente de minería ilegal, una actividad que el artículo 10 menciona expresamente como fuente [a1]. Esa conducta encaja en los actos de conversión y transferencia del artículo 1 [a2]. Su conocimiento del origen ilícito puede inferirse de indicios [a1]. Que no sea procesado por minería ilegal no impide imputarle el lavado [a1][p17].",
+ "usage": {
+  "input_tokens": 13784,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 597,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

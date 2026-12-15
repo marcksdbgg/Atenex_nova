@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q09",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El punto central del conflicto es si Editorial Luna Llena es titular vigente de derechos exclusivos sobre los poemas. De eso depende tanto la cesación de la publicación como la indemnización. Esto exige verificar dos cosas:\n\n1. **Si la obra sigue protegida o ya pasó al dominio público.** Es la defensa de Estrella Fugaz. Según el Decreto Legislativo 822 (Ley sobre el Derecho de Autor), art. 52, el plazo de protección patrimonial es, por regla general, la vida del autor más 70 años después de su muerte. Por tanto, la fecha de la primera publicación (alternativa A) no es el criterio determinante. Solo es relevante en supuestos especiales, como las obras colectivas, anónimas o de personas jurídicas.\n\n2. **Si el contrato con la autora transfirió válidamente los derechos de publicación a Luna Llena.** Esto se rige por las normas del mismo decreto sobre transferencia y cesión de derechos patrimoniales y contrato de edición, que exigen forma escrita y delimitan el alcance de la cesión. El registro (arts. 183 y ss.) tiene efecto declarativo y solo genera presunción de titularidad.\n\nLas demás alternativas no sirven:\n- **C:** la popularidad de los poemas es irrelevante jurídicamente.\n- **D:** una autorización previa a otra editorial solo importaría de forma tangencial, y no es lo que el juez debe determinar para resolver la pretensión.\n\nSi se confirma la titularidad vigente de Luna Llena, procederán la cesación y la indemnización. Esas medidas están previstas en el mismo decreto, en sus normas sobre acciones y medidas cautelares por infracción.",
+ "usage": {
+  "input_tokens": 600,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1338,
+  "output_tokens_details": {
+   "thinking_tokens": 721
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 721,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q53",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La calificación registral tiene un límite frente a las resoluciones judiciales. El registrador verifica la competencia del juez, la congruencia entre lo resuelto y la naturaleza del proceso, las formalidades del documento y los obstáculos que surgen de la partida registral. No puede calificar el fundamento ni la adecuación a la ley de lo resuelto.\n\n- **Código Civil, art. 2011 (principio de legalidad):** el registrador califica la legalidad de los documentos, la capacidad de los otorgantes y la validez del acto. Lo hace solo por lo que resulta de los títulos, de sus antecedentes y de los asientos registrales.\n- **TUO del Reglamento General de los Registros Públicos, art. 32:** al calificar resoluciones judiciales, el registrador no puede evaluar el fundamento ni la adecuación a la ley de lo resuelto.\n- **TUO de la Ley Orgánica del Poder Judicial, art. 4:** las resoluciones judiciales firmes deben cumplirse. Ninguna autoridad puede dejarlas sin efecto ni modificar su contenido.\n\nEl yerno no es heredero según el art. 816 del Código Civil, que no lo incluye entre los herederos forzosos ni entre los órdenes sucesorios. Pero ese defecto de fondo debe corregirse por la vía judicial, no con la tacha del registrador. Por eso la A y la D son incorrectas. La B también lo es, porque la calificación no se amplía por el carácter de la cosa juzgada de la sentencia.",
+ "usage": {
+  "input_tokens": 528,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1865,
+  "output_tokens_details": {
+   "thinking_tokens": 1317
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1317,
+ "stop_reason": "end_turn"
+}

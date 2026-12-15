@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q26",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl plazo para reclamar beneficios sociales es de cuatro años, contados desde el día siguiente al cese.\n\n- La Ley N° 27321 fija en cuatro años el plazo de prescripción de las acciones por derechos laborales. Ese plazo se cuenta desde el día siguiente a la extinción del vínculo laboral [conocimiento propio].\n- La Casación Laboral N° 6763-2017 confirma que el plazo de prescripción de los beneficios laborales se computa a partir del cese de la relación laboral [p10].\n- Los 30 días no aplican a los beneficios. El artículo 36 del TUO del D.Leg. 728 fija esa caducidad solo para las acciones de nulidad de despido, despido arbitrario y hostilidad. Además, son 30 días naturales, no hábiles, y la caducidad no perjudica el derecho a demandar otras sumas líquidas dentro del plazo de prescripción [p17].\n- Por eso se descartan A y C. La alternativa B (tres años) corresponde a una norma anterior a la Ley N° 27321 [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12595,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 595,
+  "output_tokens_details": {
+   "thinking_tokens": 207
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 207,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q03",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl hecho central es que una persona mayor de edad está encerrada por un particular (su madre) en un cuarto de 8 m², con rejas que le impiden salir y comunicarse con otros. Eso es una privación de la libertad física o ambulatoria (ius ambulandi), es decir, una afectación de la libertad personal o individual. Esta es la que protege el hábeas corpus.\n\n- El hábeas corpus procede contra el hecho u omisión de cualquier autoridad, funcionario *o persona* que vulnere o amenace la libertad individual o los derechos conexos [a2]. Por eso la demanda contra la madre es procedente.\n- La libertad personal se entiende como un derecho subjetivo por el cual nadie puede sufrir una limitación de su libertad física o ambulatoria, sea por detenciones, internamientos u otras restricciones arbitrarias [p2]. El encierro descrito encaja en este supuesto.\n- El Código Procesal Constitucional enumera, entre los derechos que conforman la libertad individual, la integridad personal y el derecho a no ser sometido a tratos inhumanos o humillantes [a3]. El encierro agrava la afectación pero no cambia el derecho central, que sigue siendo la libertad personal.\n- La libertad de tránsito (A y B se descartan por esto) se refiere al desplazamiento por vías públicas o dentro del territorio, como en los casos de rejas en calles [p6][p7]. Aquí no hay restricción de tránsito sino un confinamiento físico dentro de un ambiente cerrado.\n- La libertad de expresión (D) y el libre desarrollo de la personalidad (A) no son el núcleo del caso. La incomunicación es una consecuencia del encierro, no el derecho directamente vulnerado.\n\nEsta respuesta se apoya en [a2], [a3], [p2], [p6] y [p7], más mi conocimiento propio de la jurisprudencia del Tribunal Constitucional sobre hábeas corpus por confinamiento domiciliario de personas con discapacidad. No encontré en los textos recuperados la sentencia concreta de este caso.",
+ "usage": {
+  "input_tokens": 17036,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1061,
+  "output_tokens_details": {
+   "thinking_tokens": 325
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 325,
+ "stop_reason": "end_turn"
+}

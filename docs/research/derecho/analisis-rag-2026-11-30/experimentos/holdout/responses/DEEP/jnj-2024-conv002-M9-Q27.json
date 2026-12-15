@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M9-Q27",
+ "text": "Respuesta: C\n\n**Punto decisivo.** La conducta atribuida a Fernando no encaja en el art. 409-A del Código Penal (obstrucción de la justicia). Ese tipo exige que el agente impida u obstaculice un testimonio o la aportación de pruebas mediante fuerza física, amenaza, ofrecimiento o concesión de un beneficio indebido. En el caso no hay nada de eso. Por eso la alternativa A confunde el tipo aplicable.\n\n**Tipo aplicable.** Lo que describe el caso es el encubrimiento real del art. 405 CP: «El que dificulta la acción de la justicia procurando la desaparición de las huellas o prueba del delito u ocultando los efectos del mismo». Ese artículo no exige medios coactivos ni cohecho. Si el hecho se comete respecto de delitos del Decreto Ley 25475 (terrorismo), la pena sube a entre 7 y 10 años. Fernando recibe y guarda en su estudio las computadoras de su cliente justo después de que este le anuncia el allanamiento. Eso puede entenderse como ocultar elementos de prueba para sustraerlos de la diligencia. Esta subsunción es una valoración mía de los hechos, no algo que resuelva la norma por sí sola.\n\n**Tipo subjetivo.** Es un tipo doloso y basta el dolo eventual. Si el abogado sabe que los equipos pueden contener información vinculada al terrorismo y aun así los guarda, se cumple el elemento subjetivo. La alternativa C recoge exactamente esto. La doctrina jurisprudencial sobre el dolo eventual que aparece en las fuentes consultadas (VI Pleno Jurisdiccional 2010) es de lavado de activos. Aquí la uso solo como analogía.\n\n**Alternativas descartadas.**\n- **B:** no es un acto neutral. Custodiar evidencia del cliente está fuera de la defensa técnica, y el secreto profesional no autoriza a ocultar objetos o prueba del delito. La doctrina de las conductas neutras que aparece en las fuentes (VI Pleno Jurisdiccional 2010) se refiere a negocios estándar en el lavado de activos y no cubre este caso.\n- **D:** el art. 405 no exige un resultado concreto de frustración de la diligencia. Basta con dificultar la acción de la justicia.\n\nEsta elección descansa sobre todo en que el caso corresponde al art. 405 y no al 409-A. Es la lectura que me parece más probable de la intención de quien redactó la pregunta, pero no la puedo confirmar con una fuente que la fije.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "encubrimiento real artículo 405 abogado oculta pruebas dolo eventual conducta neutral"
+   },
+   "chars": 7810
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "obstrucción de la justicia 409-A medios fuerza amenaza ofrecimiento beneficio testimonio pruebas"
+   },
+   "chars": 7718
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2553,
+  "cache_creation_input_tokens": 24248,
+  "cache_read_input_tokens": 16464
+ },
+ "usd": 0.0447,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

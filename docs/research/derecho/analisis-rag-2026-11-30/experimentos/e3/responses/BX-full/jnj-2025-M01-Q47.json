@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-M01-Q47",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- La opción B es la única compatible con el marco normativo. El Ministerio Público defiende la legalidad y los intereses públicos tutelados, y representa a la sociedad en los procesos judiciales [a1]. En los asuntos de niños y adolescentes debe además considerar el interés superior del niño en toda medida que adopte [a2].\n- El Código Procesal Civil sanciona la conducta procesal temeraria o de mala fe, como alegar hechos contrarios a la realidad, usar el proceso con fines ilegales o dolosos, o entorpecer reiteradamente su desarrollo [a6]. También prevé responsabilidad patrimonial y multas [a4]. El Juez remite copias al Ministerio Público cuando el abogado actúa con temeridad [a5]. Identificar el litigio malicioso entre progenitores y proponer sanciones es coherente con esto. Las intervenciones psicosociales encajan en la función del Fiscal de Familia de velar por los derechos del niño mediante acciones judiciales o extrajudiciales [p11].\n- La opción A es incorrecta porque la conciliación no puede ser obligatoria \"sin excepción\". Hay materias no conciliables, como la violencia familiar y las no disponibles [p13]. Además, el Juez no puede citar a audiencia de conciliación en casos de violencia familiar [p19].\n- La opción C es incorrecta porque el niño tiene derecho a expresar su opinión libremente y a que se la tenga en cuenta según su edad y madurez [a8].\n- La opción D es incorrecta porque archivar automáticamente por la mera existencia de varias demandas contradice la función de promover la acción en defensa de la legalidad y del interés superior del niño [a1][a2]. Además, el archivo requiere una calificación del caso [p4].",
+ "usage": {
+  "input_tokens": 18012,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 783,
+  "output_tokens_details": {
+   "thinking_tokens": 157
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 157,
+ "stop_reason": "end_turn"
+}

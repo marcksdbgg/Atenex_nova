@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2024-10-13-Q35",
+ "text": "Respuesta: C\n\n- **Art. 763 CPC (procedencia):** \"cualquier interesado puede solicitar facción de inventario con el fin de individualizar y establecer la existencia de los bienes que pretende asegurar\". La alternativa C recoge esa finalidad. Dice \"individualizar\" donde la norma dice \"asegurar\", pero el contenido esencial es el mismo.\n- **A) Incorrecta.** El art. 765 CPC dice que \"cualquier interesado\" puede pedir la inclusión de bienes no señalados en la solicitud inicial. No lo limita al solicitante.\n- **B) Incorrecta.** El art. 767 CPC exige que la valorización por peritos se pida \"antes de concluida la audiencia\". No admite el pedido hasta antes de la resolución final.\n- **D) Incorrecta.** El art. 763 CPC legitima a \"cualquier interesado\", no solo a los familiares del propietario.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "763"
+   },
+   "chars": 293
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "765"
+   },
+   "chars": 322
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 483,
+  "cache_creation_input_tokens": 15997,
+  "cache_read_input_tokens": 15516
+ },
+ "usd": 0.024,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

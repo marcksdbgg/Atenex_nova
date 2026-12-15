@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q16",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl juez no aplica la norma de forma mecánica, que sería el razonamiento literal. Tampoco se limita a buscar su finalidad abstracta, que sería el teleológico. Corrige la generalidad de la norma atendiendo a las circunstancias concretas de cada grupo. Esto es razonar por equidad: tratar igual a los iguales y desigual a los desiguales para alcanzar la igualdad material.\n\n**Sustento normativo (Constitución Política del Perú de 1993):**\n\n- **Art. 2, inciso 2:** reconoce el derecho a la igualdad ante la ley y prohíbe la discriminación. El Tribunal Constitucional lo interpreta como igualdad material, que admite diferenciaciones objetivas y razonables.\n- **Art. 59:** dispone que el Estado \"brinda oportunidades de superación a los sectores que sufren cualquier desigualdad\". Esto respalda el trato favorable al grupo históricamente excluido.\n- **Art. 103:** permite leyes especiales cuando \"así lo exige la naturaleza de las cosas\". Esto legitima la diferenciación basada en condiciones estructuralmente distintas.\n- **Art. 139, inciso 8:** obliga al juez a no dejar de administrar justicia por defecto o deficiencia de la ley, aplicando los principios generales del derecho. En el mismo sentido se pronuncia el art. VIII del Título Preliminar del Código Civil.\n\n**Jurisprudencia:** el Tribunal Constitucional ha desarrollado la igualdad material y las acciones afirmativas, por ejemplo en las sentencias de los expedientes 0048-2004-PI/TC y 0606-2004-AA/TC. En ellas valida el trato diferenciado razonable y proporcional a favor de grupos en desventaja.",
+ "usage": {
+  "input_tokens": 294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1122,
+  "output_tokens_details": {
+   "thinking_tokens": 482
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 482,
+ "stop_reason": "end_turn"
+}

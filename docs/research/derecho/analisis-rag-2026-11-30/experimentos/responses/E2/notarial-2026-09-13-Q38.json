@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q38",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Según el **artículo 690-D del Código Procesal Civil**, el ejecutado puede contradecir la ejecución alegando, entre otras causales, la **nulidad formal o falsedad del título** (inciso 2).\n\nEl mismo artículo dispone que, si el mandato se sustenta en un **título de naturaleza judicial**, la contradicción solo procede cuando se alega el cumplimiento de lo ordenado o su extinción, acreditados con prueba instrumental. Por tanto, la nulidad formal del título solo puede alegarse frente a **títulos extrajudiciales**.\n\nLas demás alternativas no responden a la pregunta:\n- **B** corresponde a la extinción de la obligación (inciso 3).\n- **C** y **D** corresponden a supuestos de inexigibilidad de la obligación o a defensas distintas (inciso 1 y excepciones), no a la nulidad formal del título.",
+ "usage": {
+  "input_tokens": 312,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 627,
+  "output_tokens_details": {
+   "thinking_tokens": 302
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 302,
+ "stop_reason": "end_turn"
+}

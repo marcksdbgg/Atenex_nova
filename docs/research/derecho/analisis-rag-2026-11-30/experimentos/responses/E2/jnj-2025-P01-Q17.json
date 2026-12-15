@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q17",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación.** El caso plantea una colisión entre un deber constitucional (la persecución penal) y un derecho fundamental (la dignidad del imputado). En el Estado Constitucional, esa tensión se resuelve con el **principio de proporcionalidad**. Este principio tiene tres pasos: idoneidad, necesidad y ponderación en sentido estricto. El de necesidad es el que exige evitar afectaciones innecesarias, que es justo lo que hace el juez.\n\n**Sustento normativo:**\n- **Constitución, art. 1:** la defensa de la persona y el respeto de su dignidad son el fin supremo de la sociedad y del Estado.\n- **Constitución, art. 200, último párrafo:** recoge expresamente los principios de razonabilidad y proporcionalidad como parámetro de control de las medidas restrictivas de derechos.\n- **Código Procesal Penal (D. Leg. 957), Título Preliminar, art. VI:** las medidas que limitan derechos fundamentales deben imponerse respetando el principio de proporcionalidad.\n- **Código Procesal Penal (D. Leg. 957), art. 253.2–3:** la restricción de un derecho fundamental solo procede si es indispensable, en la medida y por el tiempo estrictamente necesarios.\n- **Tribunal Constitucional (p. ej., STC Exp. N.° 0012-2006-PI/TC y 0579-2008-PA/TC):** desarrolla el test de proporcionalidad como método para resolver conflictos entre derechos y bienes constitucionales.\n\n**Por qué no las demás:**\n- **D) Mínima intervención:** es un principio político-criminal (*ultima ratio*) dirigido sobre todo al legislador al decidir qué conductas criminalizar. No es el método para resolver una colisión concreta de derechos dentro del proceso.\n- **A) Eficacia del sistema penal:** favorecería la persecución penal, no su limitación.\n- **B) Estricta legalidad:** exige que delitos y penas estén previstos en la ley, pero no resuelve una tensión entre derechos.",
+ "usage": {
+  "input_tokens": 305,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1075,
+  "output_tokens_details": {
+   "thinking_tokens": 340
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 340,
+ "stop_reason": "end_turn"
+}

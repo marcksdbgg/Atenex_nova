@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q55",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** La tutela cautelar busca asegurar que la decisión definitiva del proceso pueda cumplirse en la práctica, es decir, proteger la eficacia de la futura sentencia. Se apoya en estas normas:\n\n- **Código Procesal Civil, art. 608:** el juez, a pedido de parte, puede dictar medidas cautelares antes del proceso o dentro de él, para evitar un perjuicio irreparable y asegurar la eficacia de la decisión definitiva.\n- **Código Procesal Civil, art. 611:** exige verosimilitud del derecho (*fumus boni iuris*), peligro en la demora (*periculum in mora*) y contracautela. Estos requisitos confirman que la medida es instrumental respecto de la sentencia futura.\n\n**Por qué no son las otras alternativas:**\n- **B)** La medida no protege la \"integridad económica\" de quien tiene la razón. Además, la razón solo se determina en la sentencia.\n- **C)** El laudo corresponde al arbitraje (D. Leg. 1071, art. 47). La pregunta se refiere a la tutela cautelar en general, cuya referencia natural es la sentencia.\n- **D)** Determinar el interés jurídico prevalente es función de la decisión de fondo, no de la finalidad de la tutela cautelar.",
+ "usage": {
+  "input_tokens": 284,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1119,
+  "output_tokens_details": {
+   "thinking_tokens": 654
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 654,
+ "stop_reason": "end_turn"
+}

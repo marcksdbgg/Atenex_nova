@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n- **Art. 949 del Código Civil:** en Perú la transferencia de propiedad de un inmueble determinado se produce por el solo consentimiento. A esto se suma el **art. 1529**, que define la compraventa como obligación de transferir la propiedad a cambio de un precio. La escritura pública es una formalidad que permite la inscripción y da certeza, pero no es lo que transfiere la propiedad.\n- **Art. 302 incs. 1 y 3 del Código Civil:** son bienes propios de cada cónyuge los que aporta al iniciarse el régimen de sociedad de gananciales y los que adquiere durante el régimen por una causa o título anterior a este.\n- **Aplicación al caso:** Mario adquirió el inmueble por contrato privado el 14/07/1999, antes de casarse el 16/08/1999. La escritura pública del 17/09/1999 solo formalizó una adquisición ya perfeccionada. Por tanto, el bien es propio de Mario y no social.\n- **Por qué no las otras:**\n  - A: la fecha de la escritura no determina cuándo se adquirió la propiedad.\n  - B: el pago parcial del precio después del matrimonio no cambia la calidad del bien, y la opción además menciona a \"José\", que no es parte del caso.\n  - D: la falta de intervención de Adriana no es el criterio de calificación del bien.",
+ "usage": {
+  "input_tokens": 678,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 979,
+  "output_tokens_details": {
+   "thinking_tokens": 490
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 490,
+ "stop_reason": "end_turn"
+}

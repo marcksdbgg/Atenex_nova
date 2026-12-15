@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q50",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Convenio de La Haya de 1980 sobre los Aspectos Civiles de la Sustracción Internacional de Menores** (aprobado por el Perú mediante Resolución Legislativa N.º 27302), **artículo 12, segundo párrafo**. Si el procedimiento se inicia después de un año desde el traslado o retención ilícitos, la autoridad ordenará la restitución, salvo que se demuestre que el menor ya quedó integrado en su nuevo medio. Esto es el \"arraigo\" que menciona la pregunta.\n- **Artículo 13** del mismo Convenio. La restitución no es absoluta. La autoridad puede negarla si existe grave riesgo de daño físico o psíquico o de situación intolerable para el menor, o si el menor, con edad y madurez suficientes, se opone a ella. También puede negarla si quien tenía la custodia consintió o aceptó posteriormente el traslado o la retención.\n- **Interés superior del niño:** Convención sobre los Derechos del Niño, art. 3; Código de los Niños y Adolescentes, art. IX del Título Preliminar; Ley N.º 30466 y su reglamento. Este principio orienta la aplicación del Convenio, que por regla general busca la restitución inmediata. El arraigo es una excepción que el juez debe evaluar y valorar con prueba en el caso concreto.\n\n**Por qué no son las otras opciones:**\n\n- **A)** Es incorrecta porque la restitución no procede \"de todas formas\". Los arts. 12 y 13 prevén excepciones.\n- **B)** El principio de reciprocidad no rige la decisión. Lo que prima es el interés superior del niño.\n- **D)** El traslado o la retención no hacen que el menor pierda su nacionalidad de origen.",
+ "usage": {
+  "input_tokens": 366,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1140,
+  "output_tokens_details": {
+   "thinking_tokens": 511
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 511,
+ "stop_reason": "end_turn"
+}

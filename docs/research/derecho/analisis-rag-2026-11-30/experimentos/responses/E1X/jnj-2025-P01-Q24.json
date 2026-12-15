@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q24",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El delito de colusión está regulado en el **artículo 384 del Código Penal peruano** (colusión simple y agravada, texto modificado por el Decreto Legislativo 1243 de 2016). El tipo penal sanciona al funcionario o servidor público que, interviniendo directa o indirectamente por razón de su cargo en cualquier etapa de una contratación pública, concesión u otra operación a cargo del Estado, **se concierta con los interesados para defraudar al Estado** o a una entidad u organismo estatal.\n\n- El elemento central es la **concertación dolosa** entre el funcionario y el particular, con finalidad defraudatoria. Es un delito doloso.\n- La modalidad simple, del primer párrafo, se consuma con la concertación defraudatoria, aunque el perjuicio sea solo potencial. La agravada, del segundo párrafo, exige que se defraude patrimonialmente al Estado, es decir, un perjuicio efectivo. Esto coincide con el enunciado de la pregunta, que habla de un perjuicio económico potencial o material.\n\nLas demás alternativas son incorrectas:\n- **A)** La transparencia en la gestión es lo contrario de lo que el tipo sanciona.\n- **B)** El desacuerdo con los superiores no es un elemento típico.\n- **D)** La omisión involuntaria de requisitos formales no constituye dolo ni concertación, y a lo sumo sería una infracción administrativa.",
+ "usage": {
+  "input_tokens": 302,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 998,
+  "output_tokens_details": {
+   "thinking_tokens": 487
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 487,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q16",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El artículo 19 del Decreto Ley 21621 dispone que en la EIRL \"sólo podrá aportarse dinero o bienes muebles e inmuebles\", y excluye los bienes que tengan carácter de inversión extranjera directa [p1]. Los servicios no son dinero ni bienes, así que el ítem II (servicios financieros) queda excluido [p1].\n- El ítem I (dinero) es admisible. El artículo 20 regula expresamente el aporte en dinero mediante depósito bancario [p1].\n- El ítem III (derecho de patente) es admisible. El artículo 886, inciso 6, del Código Civil considera bienes muebles las patentes de invención, los derechos de autor, las marcas y otros similares, de modo que encaja en la categoría de bienes muebles del artículo 19 [conocimiento propio].\n- El ítem IV (inmueble con hipoteca) es admisible. El artículo 19 permite aportar inmuebles sin distinguir si tienen gravámenes. La hipoteca es un gravamen que no impide la transferencia del bien, porque el inmueble sigue siendo del propietario y se transfiere con la carga [p1][conocimiento propio].\n\nPor tanto, pueden aportarse I, III y IV.",
+ "usage": {
+  "input_tokens": 12294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 748,
+  "output_tokens_details": {
+   "thinking_tokens": 308
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 308,
+ "stop_reason": "end_turn"
+}

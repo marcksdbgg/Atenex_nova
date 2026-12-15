@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa alternativa C es la incorrecta, porque el pagaré sí admite vencimiento por cuotas o armadas.\n\n- **Pagaré:** el art. 158.2 dice que el pago puede señalarse como pago único \"o en armadas o cuotas\". Si falta una cuota, el tenedor puede dar por vencidos todos los plazos o exigir las prestaciones pendientes [a1]. Por eso es falso que en ninguno de los dos títulos quepa el vencimiento por cuotas.\n- **Letra de cambio:** solo el pagaré prevé el pago en cuotas. La letra se gira a la vista, a plazo o a fecha fija (art. 121), sin vencimientos parciales [conocimiento propio].\n- **Alternativa A:** en el pagaré, el emitente es el obligado principal (art. 158.1 g) [a1]. En la letra girada a cargo del propio girador (art. 122 c), este no necesita firmar de nuevo como aceptante [p6], y por eso asume la posición de obligado principal [conocimiento propio]. Se puede objetar que el pagaré habla de \"emitente\" y no de \"girador\", pero la idea de fondo es correcta.\n- **Alternativa B:** en ambos títulos no hay un tercero girado, porque en el pagaré hay una promesa de pago y en la letra el girador se gira a sí mismo [a1][p6].\n- **Alternativa D:** en el pagaré no hay aceptación, y en la letra a cargo del propio girador no es necesario que vuelva a firmarla como aceptante [p6][a3]. Por eso no es necesario presentar el título para su aceptación en ninguno de los dos.",
+ "usage": {
+  "input_tokens": 14858,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 956,
+  "output_tokens_details": {
+   "thinking_tokens": 377
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 377,
+ "stop_reason": "end_turn"
+}

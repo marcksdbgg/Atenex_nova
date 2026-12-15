@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q21",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\nLa sucesión intestada notarial corresponde al notario del lugar del **último domicilio del causante en el país**, es decir, de su fuero sucesorio. No importa el lugar donde murió ni el domicilio de quien presenta la solicitud.\n\n- **Código Civil, art. 663:** el fuero sucesorio está en el lugar donde el causante tuvo su último domicilio en el país. Allí se tramitan los procedimientos no contenciosos y los juicios relativos a la sucesión.\n- **Ley 26662 (Competencia Notarial en Asuntos No Contenciosos), art. 39:** la solicitud se presenta \"ante el notario del lugar del último domicilio del causante\". El art. 1 de esta ley incluye la sucesión intestada entre los asuntos que pueden tramitarse ante notario.\n\n**Por qué se descartan las demás:**\n- **A)** El art. 663 no usa como criterio el lugar del fallecimiento, sino el del último domicilio.\n- **C)** El art. 14 del Código Procesal Civil regula la competencia por el domicilio del demandado. No rige la competencia notarial en sucesiones, que se determina por el último domicilio del causante.\n- **D)** El Reglamento del Registro de Sucesiones Intestadas es una norma registral. No otorga competencia a cualquier notario, y la competencia territorial está fijada por ley.\n\nEn el caso planteado, será competente el notario de la provincia donde la causante tuvo su último domicilio (por ejemplo, Sullana, si allí domiciliaba).",
+ "usage": {
+  "input_tokens": 395,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 996,
+  "output_tokens_details": {
+   "thinking_tokens": 456
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 456,
+ "stop_reason": "end_turn"
+}

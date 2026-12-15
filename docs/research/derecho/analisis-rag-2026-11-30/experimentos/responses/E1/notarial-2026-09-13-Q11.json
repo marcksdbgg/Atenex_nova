@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q11",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El deudor y el acreedor acuerdan que la deuda dineraria de S/ 5,000 se cancelará cuando el deudor cumpla una prestación distinta, que es el servicio de asesoría legal en la compra de 5 predios. El caso se ajusta a la dación en pago del **artículo 1265 del Código Civil peruano**: «el pago queda cumplido cuando el acreedor recibe voluntariamente una prestación diferente a la que es materia de la obligación».\n\nNo es una novación objetiva (arts. 1277 y ss. del Código Civil), por dos razones:\n\n- En la novación, la obligación primitiva se extingue desde el acuerdo y se sustituye por una obligación nueva. Aquí la deuda original sigue vigente y solo se cancela cuando se ejecuta la prestación sustitutiva, es decir, al terminar el servicio.\n- La novación exige una voluntad de novar manifestada indubitablemente y no se presume (art. 1279). Aquí no hay una declaración de ese tipo, sino un acuerdo para cumplir con una prestación diferente.\n\nLa dación en pago puede consistir en una prestación de hacer, como un servicio, y no solo en la entrega de un bien. Por eso se trata de una dación en pago simple y no de una figura mixta, lo que descarta la alternativa D.\n\nEsta es la lectura que me parece más sólida. El enunciado es ambiguo y la alternativa D puede haber sido pensada por quien lo redactó como la respuesta correcta.",
+ "usage": {
+  "input_tokens": 378,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1394,
+  "output_tokens_details": {
+   "thinking_tokens": 862
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 862,
+ "stop_reason": "end_turn"
+}

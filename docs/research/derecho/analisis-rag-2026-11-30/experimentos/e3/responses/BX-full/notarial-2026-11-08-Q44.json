@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q44",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa B es la incorrecta.\n\n- **A es correcta.** En la sociedad colectiva los socios responden en forma solidaria e ilimitada por las obligaciones sociales (art. 265 LGS) [a1].\n- **B es incorrecta.** La sociedad se constituye con al menos dos socios, que \"pueden ser personas naturales o jurídicas\" (art. 4 LGS) [p4]. La sociedad colectiva no tiene ninguna excepción a esa regla, de modo que la exclusividad de las personas naturales no existe [p4].\n- **D es correcta.** Ningún socio puede transmitir su participación sin el consentimiento de los demás (art. 271 LGS) [p16].\n\nLa alternativa C también se aparta del texto legal. Salvo régimen distinto en el pacto social, la administración corresponde \"separada e individualmente\" a cada socio, no conjuntamente (art. 270 LGS) [p16]. Además, el pacto en contrario se pone en el pacto social y no en el estatuto. Aun así, elijo B porque contradice de forma frontal y evidente el art. 4, mientras que el error de C es de matiz.",
+ "usage": {
+  "input_tokens": 13277,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2228,
+  "output_tokens_details": {
+   "thinking_tokens": 1825
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1825,
+ "stop_reason": "end_turn"
+}

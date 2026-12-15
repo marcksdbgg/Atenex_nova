@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q34",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Tracto sucesivo.** El artículo 2015 del Código Civil y el artículo VI del Título Preliminar del TUO del Reglamento General de los Registros Públicos exigen que esté inscrito el derecho del otorgante antes de inscribir el acto que este celebre. En principio, los herederos que venden deberían haber inscrito antes su derecho (la sucesión) en la partida del predio.\n\n- **Excepción aplicable.** La normativa registral peruana, en el Reglamento de Inscripciones del Registro de Predios, admite que, cuando la sucesión (intestada o testamentaria) ya consta inscrita en el Registro Personal (hoy Registro de Personas Naturales), se inscriba directamente la transferencia otorgada por los sucesores. No hace falta inscribir antes la sucesión en la partida del predio. El registrador verifica la inscripción de la sucesión en el Registro Personal y la inscribe en la partida del predio junto con la compraventa. Aquí no hay obstáculo por falta de tracto; opera una excepción a su aplicación estricta. No he podido confirmar de memoria el número exacto del artículo del Reglamento, por lo que conviene verificarlo en el texto vigente.\n\n- **Por qué no las demás:**\n  - A) La publicidad formal (artículos 127 y siguientes del TUO del RGRP) no es requisito para inscribir, y el Registro Personal es de acceso público.\n  - B) La fe pública registral (artículo 2014 del Código Civil) protege al tercero adquirente de buena fe y no impide la inscripción.\n  - D) La anotación preventiva no es un requisito para inscribir esta compraventa.",
+ "usage": {
+  "input_tokens": 364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2038,
+  "output_tokens_details": {
+   "thinking_tokens": 1445
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1445,
+ "stop_reason": "end_turn"
+}

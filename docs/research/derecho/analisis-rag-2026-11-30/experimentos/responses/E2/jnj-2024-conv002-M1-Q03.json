@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q03",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** el enunciado C es incorrecto porque altera el texto del artículo 146, numeral 2, de la Constitución Política del Perú de 1993. Este garantiza a los magistrados judiciales \"la inamovilidad en sus cargos. **No** pueden ser trasladados sin su consentimiento\". Decir que \"pueden ser trasladados sin su consentimiento\" contradice la propia garantía de inamovilidad.\n\nLas demás alternativas reproducen fielmente el artículo 146:\n- **A)** Numeral 3: permanencia en el servicio mientras observen conducta e idoneidad propias de su función.\n- **B)** Numeral 1: independencia; solo están sometidos a la Constitución y la ley.\n- **D)** Numeral 4: remuneración que les asegure un nivel de vida digno de su misión y jerarquía.",
+ "usage": {
+  "input_tokens": 345,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 467,
+  "output_tokens_details": {
+   "thinking_tokens": 166
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 166,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q10",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: D**\n\n**Justificación:** Los bienes de una organización criminal dedicada al tráfico ilícito de drogas y al lavado de activos son bienes de origen o destino ilícito. La vía prevista para ellos es el proceso autónomo de extinción de dominio, regulado por el **Decreto Legislativo N° 1373** (vigente desde 2018, con su Reglamento aprobado por D.S. N° 007-2019-JUS).\n\n- **Autonomía:** el Título Preliminar del D. Leg. 1373 establece que este proceso es autónomo e independiente del proceso penal. Por eso no requiere que exista un proceso penal ni que termine en condena, lo que descarta la A. Tampoco importa la defensa de Juan sobre los \"actos de conversión\": no se discute su responsabilidad penal, sino el origen ilícito de los bienes.\n- **Presupuestos:** el artículo 7 del D. Leg. 1373 señala que procede la extinción de dominio sobre bienes que sean objeto, instrumento, efectos o ganancias de actividades ilícitas. Entre ellas están el tráfico ilícito de drogas, el lavado de activos (D. Leg. 1106) y el crimen organizado.\n- **Descarte de las otras opciones:**\n  - La B es incorrecta porque la Ley contra el Crimen Organizado (Ley 30077) regula el proceso penal, no un proceso especial para resolver la situación de los bienes.\n  - La C es incorrecta porque el decomiso es una consecuencia accesoria del proceso penal y no prevalece sobre la extinción de dominio. Son mecanismos distintos, y el segundo opera de forma autónoma y real, sobre los bienes.",
+ "usage": {
+  "input_tokens": 717,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1582,
+  "output_tokens_details": {
+   "thinking_tokens": 985
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 985,
+ "stop_reason": "end_turn"
+}

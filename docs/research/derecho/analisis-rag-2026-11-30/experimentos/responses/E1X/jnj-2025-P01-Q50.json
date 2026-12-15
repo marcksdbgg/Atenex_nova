@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q50",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento normativo:**\n- **Decreto Legislativo N.° 1106** (Ley de lucha eficaz contra el lavado de activos y otros delitos relacionados con la minería ilegal y el crimen organizado), **artículos 1 y 2**. Sancionan al que convierte, transfiere, adquiere, posee, administra, oculta o mantiene en su poder dinero, bienes, efectos o ganancias \"cuyo origen ilícito **conoce o debía presumir**\". Depositar dinero en cuentas de terceros y comprar un inmueble son típicos actos de conversión, transferencia y ocultamiento.\n- **Artículo 10 del mismo decreto**: el conocimiento del origen ilícito, o la posibilidad de presumirlo, es un elemento subjetivo del tipo. Puede probarse por prueba indiciaria, y no se exige prueba del delito fuente específico. Bastan indicios como el pago en efectivo, el uso de cuentas de terceros, la actividad minera informal del cliente y la desproporción de la operación.\n\n**Por qué las demás son incorrectas:**\n- **A)** Falsa. El pago de honorarios no excluye la responsabilidad. Si el abogado conoce el origen ilícito o debía presumirlo, el delito se configura. Su condición profesional no lo exime.\n- **B)** Falsa. La mera imprudencia no basta, porque el lavado de activos es un delito doloso. La fórmula \"debía presumir\" se interpreta como dolo eventual, es decir, aceptar el riesgo de que el dinero sea ilícito, y no como culpa.\n- **C)** Falsa. No basta con que el origen ilícito sea objetivamente verificable. Se exige además el elemento subjetivo, conocimiento o posibilidad de presumirlo, y no cabe la responsabilidad objetiva (art. VII del Título Preliminar del Código Penal).\n- **D)** Correcta. Recoge el estándar del tipo penal: conocimiento, o deber de presumir, del origen ilícito.",
+ "usage": {
+  "input_tokens": 457,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1128,
+  "output_tokens_details": {
+   "thinking_tokens": 413
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 413,
+ "stop_reason": "end_turn"
+}

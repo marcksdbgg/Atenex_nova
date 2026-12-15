@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q04",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Los hechos describen un relato de las menores que no coincide con la denuncia de la madre. Agrega hechos nuevos, omite otros relevantes y se contradice en las circunstancias. Con esos datos no se puede descartar ninguna de las tres hipótesis. La coacción o instrucción de la madre (A), la fabricación o escalamiento intencional con ánimo de perjudicar al padre (B) y la llamada alienación parental o influencia sugestiva de un progenitor (C) son factores que pueden contaminar el testimonio de un menor. Por eso la alternativa D es la más completa.\n\n**Sustento normativo (cito de memoria, conviene verificar):**\n- **Código Procesal Penal (D. Leg. 957), art. 158.1:** el juez valora la prueba con sana crítica, según la lógica, la ciencia y las máximas de la experiencia. Esto exige evaluar la posible influencia de terceros en el testimonio del menor.\n- **Acuerdo Plenario N.º 2-2005/CJ-116, f. j. 10:** para dar valor a la declaración de la víctima se exige ausencia de incredibilidad subjetiva (por ejemplo, enemistad, resentimiento o móviles espurios), verosimilitud y persistencia en la incriminación. Las contradicciones y el entorno conflictivo entre los progenitores afectan estos criterios.\n- **Código Procesal Penal, art. 171.3 (y art. 170 por analogía), y Ley 30364, art. 19:** regulan la entrevista única en Cámara Gesell de menores, con peritos psicólogos que evalúan la credibilidad y posibles influencias externas.",
+ "usage": {
+  "input_tokens": 622,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1171,
+  "output_tokens_details": {
+   "thinking_tokens": 584
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 584,
+ "stop_reason": "end_turn"
+}

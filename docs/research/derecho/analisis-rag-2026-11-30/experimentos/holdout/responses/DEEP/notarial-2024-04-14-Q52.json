@@ -1,0 +1,30 @@
+{
+ "case_id": "notarial-2024-04-14-Q52",
+ "text": "Respuesta: D\n\nNo pude verificar el texto de la Ley 27269 en el corpus. Las búsquedas solo devolvieron directivas de SUNARP que la citan, y el artículo 141-A del Código Civil solo reconoce la firma por medios electrónicos. La conclusión descansa en mi conocimiento de esa ley.\n\n- **D es correcta.** La Ley 27269 (Ley de Firmas y Certificados Digitales) regula en su artículo 10 la revocación del certificado por la entidad de certificación. Esta debe revocarlo cuando la información del certificado sea inexacta o haya sido modificada, cuando el titular de la firma digital muera y cuando haya incumplimiento de la relación contractual. Recuerdo esa redacción con seguridad, pero no la comprobé contra el texto.\n- **A es incorrecta.** La firma digital creada dentro de la IOFE tiene la misma validez y eficacia que la manuscrita. Las directivas de SUNARP recuperadas lo reiteran. Por eso un documento no puede rechazarse solo por estar firmado digitalmente.\n- **B es incorrecta.** Afirma lo contrario del principio de equivalencia funcional de la Ley 27269 y del artículo 141-A del Código Civil. Según la Ley 27269, la firma electrónica tiene la misma validez y eficacia que la firma manuscrita u otra análoga que conlleve manifestación de voluntad.\n- **C es incorrecta.** La definición legal habla de «cualquier símbolo basado en medios electrónicos» utilizado o adoptado por una parte con la intención precisa de vincularse o autenticar un documento. No exige que el legislador lo haya establecido, y la palabra «sólo» restringe indebidamente el concepto. La directiva de SUNARP recuperada reproduce esa definición.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 27269 revocación del certificado digital por muerte del titular de la firma digital entidad de certificación"
+   },
+   "chars": 8251
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "firma electrónica cualquier símbolo basado en medios electrónicos utilizado o adoptado por una parte con la intención precisa de vincularse o autenticar un documento"
+   },
+   "chars": 8185
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1724,
+  "cache_creation_input_tokens": 23039,
+  "cache_read_input_tokens": 15431
+ },
+ "usd": 0.039,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

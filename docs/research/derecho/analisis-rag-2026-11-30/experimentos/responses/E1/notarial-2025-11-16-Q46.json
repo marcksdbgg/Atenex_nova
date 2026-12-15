@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q46",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación (resumida):**\n- La Ley 26481 regula el bloqueo registral. El notario lo solicita antes de extender la escritura pública, y con él se reserva la prioridad del acto proyectado. Esa reserva retrotrae los efectos del acto a la fecha de presentación del bloqueo.\n- Esa lógica sirve para los actos que ya existen con la minuta, como la compraventa, que es consensual.\n- La donación de inmueble es un acto solemne. El Código Civil (art. 1625) exige que conste en escritura pública bajo sanción de nulidad, y por eso el acto no existe antes de la escritura.\n- Por tanto, una copia certificada de la minuta no basta para sustentar el bloqueo. No hay un acto existente cuyos efectos puedan retrotraerse a la fecha de presentación del bloqueo.\n- El Reglamento General de los Registros Públicos (art. 42) prevé la tacha sustantiva cuando el acto o derecho es inexistente o no puede inscribirse. Aquí el defecto es de ese tipo.\n\nEsta elección se apoya en mi razonamiento sobre la solemnidad de la donación, no en un artículo que mencione expresamente la donación en la Ley 26481. No pude confirmar el texto exacto de esa ley, así que la respuesta C es la más coherente, pero no la tengo verificada con certeza.",
+ "usage": {
+  "input_tokens": 681,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1782,
+  "output_tokens_details": {
+   "thinking_tokens": 1297
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1297,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q06",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nLa distribución no autorizada de copias de un programa de ordenador es una infracción a los derechos de autor. En el Perú, el software está protegido como obra por el Decreto Legislativo 822 (Ley sobre el Derecho de Autor). El registro ante INDECOPI es declarativo, no constitutivo, pero sirve como prueba de la titularidad.\n\n- **Vía penal:** el Código Penal, en sus arts. 217 y 218, tipifica los delitos contra los derechos de autor. El art. 217 sanciona la reproducción, distribución o comunicación pública de una obra sin autorización. El art. 218 prevé agravantes, entre ellas la finalidad de lucro. Se persigue por denuncia ante el Ministerio Público, y la distribución con ánimo de lucro es un supuesto típico claro.\n- **Medidas cautelares:** el D. Leg. 822 (arts. 169 y ss., sobre medidas cautelares y acciones en vía civil y administrativa) y el Código Procesal Penal (arts. 202 y ss., medidas de coerción real, como incautación y secuestro) permiten ordenar el cese de la distribución y la incautación de las copias ilícitas. Así se detiene la comercialización mientras se tramita el proceso.\n\n**Por qué no las demás:**\n- **A:** dice \"solo\" el procedimiento administrativo. Pero el titular puede acudir además a la vía civil y a la penal, así que la vía no es exclusiva.\n- **B:** dice \"solo\" la vía penal y pretende condenar a todos los adquirentes. Esto es errado, porque los consumidores finales no son responsables y existen también vías civil y administrativa.\n- **C:** la demanda constitucional no es la vía para reclamar daños y perjuicios. Además, es absurdo permitir que la infracción continúe.",
+ "usage": {
+  "input_tokens": 783,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 645,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

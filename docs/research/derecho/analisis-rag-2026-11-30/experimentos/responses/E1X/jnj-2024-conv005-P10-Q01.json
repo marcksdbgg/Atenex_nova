@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q01",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación (Constitución Política del Perú de 1993):**\n\n- **C es correcta.** El art. 72 dispone que la ley puede, solo por razón expresa de seguridad nacional, establecer temporalmente restricciones y prohibiciones específicas para la adquisición, posesión, explotación y transferencia de determinados bienes. El enunciado omite la palabra \"expresa\", pero su contenido es el del artículo.\n\n- **A es incorrecta.** El art. 70 sí prevé la inviolabilidad de la propiedad y la expropiación por seguridad nacional o necesidad pública, con indemnización justipreciada previa. Pero añade que \"hay acción ante el Poder Judicial para contestar el valor de la propiedad\" fijado por el Estado. El enunciado dice lo contrario.\n\n- **B es incorrecta.** El art. 71 prohíbe a los extranjeros adquirir o poseer ciertos bienes dentro de los 50 km de las fronteras. Sin embargo, exceptúa el caso de necesidad pública expresamente declarada por decreto supremo aprobado por el Consejo de Ministros, conforme a ley. Por eso no es verdad que la prohibición opere \"sin excepción\".\n\n- **D es incorrecta.** El art. 73 establece que los bienes de dominio público son inalienables e imprescriptibles. Pero los bienes de uso público sí pueden ser concedidos a particulares, conforme a ley, para su aprovechamiento económico. El enunciado afirma que no pueden serlo.",
+ "usage": {
+  "input_tokens": 599,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1253,
+  "output_tokens_details": {
+   "thinking_tokens": 720
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 720,
+ "stop_reason": "end_turn"
+}

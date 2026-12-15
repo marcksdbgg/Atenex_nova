@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q13",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\nEl delito es **secuestro**, previsto en el **artículo 152 del Código Penal** (Delitos contra la Libertad Personal). Este artículo sanciona a quien, sin derecho, motivo ni facultad justificada, priva a otro de su libertad personal, cualquiera sea el móvil, el propósito, la modalidad o la circunstancia o el tiempo que el agraviado sufra la privación o restricción de su libertad.\n\nEn el caso concurren los elementos del tipo:\n\n- **Privación de la libertad ambulatoria.** Dick Raphael, mediante engaños, lleva al agraviado a \"La Chanchería\" y allí lo retiene violentamente. Luego lo suben a una camioneta, lo llevan a una casa y al día siguiente lo introducen en un bus rumbo a Cusco. La privación se prolonga en el tiempo.\n- **Irrelevancia del móvil.** La venganza por la presunta relación con la esposa de Elvis Gastón no excluye el delito, porque el art. 152 dice expresamente \"cualquiera sea el móvil\".\n- **Coautoría (art. 23 CP).** Dick Raphael y Elvis Gastón actúan con decisión común y reparto de roles: captación, traslado y retención.\n- **Agravantes.** Pueden concurrir las del propio art. 152, por ejemplo la pluralidad de agentes y el trato cruel o la afectación a la integridad del agraviado.\n\n**Descarte de las demás alternativas**\n\n- **B) Tortura (art. 321 CP):** exige que el sujeto activo sea funcionario o servidor público, o un particular con su consentimiento o aquiescencia. Aquí intervienen solo particulares.\n- **C) Extorsión (art. 200 CP):** requiere el propósito de obtener una ventaja económica indebida. La finalidad fue la venganza. La sustracción del celular es secundaria y no configura extorsión.\n- **D) Coacción (art. 151 CP):** consiste en obligar a otro a hacer lo que la ley no manda o impedirle hacer lo que no prohíbe. La confesión forzada queda absorbida por la privación prolongada de la libertad, que es el núcleo del injusto y encaja en el tipo específico y más grave del art. 152.",
+ "usage": {
+  "input_tokens": 657,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 795,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

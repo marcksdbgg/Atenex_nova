@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q26",
+ "text": "Respuesta: B\n\n**Punto decisivo.** El art. 307-A del Código Penal castiga a quien *realiza* actividad minera (exploración, extracción, explotación, beneficio u otra) sin autorización o fuera del proceso de formalización, y causa o puede causar daño ambiental. Comprar mineral ya extraído no es ninguna de esas conductas. El tipo penal no la incluye, y subsumirla en él violaría el principio de legalidad.\n\n**Las demás alternativas.**\n- **A** es incorrecta. El art. 307-C castiga a quien *financia* la comisión del delito de minería ilegal. Comprar mineral no es financiar, aunque la entrega de la draga y los demás bienes sí podría examinarse bajo ese artículo o bajo el 307-E. Esa entrega es otra conducta y no es lo que pregunta el enunciado.\n- **D** es incorrecta. El art. 307-B solo agrava el delito del 307-A (zonas prohibidas, uso de dragas, entre otros supuestos). Si el tipo base no se configura, no hay agravante que aplicar.\n- **C** es incorrecta. La complicidad secundaria requiere un aporte doloso al hecho ajeno. Una compra posterior a la extracción, y limitada a mineral cuyo origen lícito acredita el vendedor, no es ese aporte.\n\n**Sobre B.** La compra de mineral no es minería ilegal bajo el 307-A. En la fecha del examen (21/07/2024) no había un tipo autónomo para esa conducta: el tráfico de recursos minerales (307-F) se incorporó recién con el D. Leg. 1695 de enero de 2026. Con esa base, B es la única opción coherente con el texto literal de los tipos. No encontré en el corpus la ejecutoria suprema que cita la alternativa. Mantengo B por el texto de los tipos y por mi conocimiento del criterio de la Corte Suprema, que no pude verificar en las fuentes.\n\n**Fuentes:** Código Penal, arts. 307-A, 307-B, 307-C y 307-E (texto incorporado por el D. Leg. 1102).",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "compra de mineral informal atípica minería ilegal Corte Suprema 307-A comercialización"
+   },
+   "chars": 7711
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "financiamiento de minería ilegal 307-C entrega de bienes maquinaria no es capital"
+   },
+   "chars": 7596
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "adquisición de mineral de origen ilegal no constituye minería ilegal; comprador de oro; lavado de activos; acuerdo plenario"
+   },
+   "chars": 7867
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "casación minería ilegal 307-A sujeto activo quien compra mineral atípico"
+   },
+   "chars": 7711
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2766,
+  "cache_creation_input_tokens": 31619,
+  "cache_read_input_tokens": 40716
+ },
+ "usd": 0.0574,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

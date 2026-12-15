@@ -1,0 +1,40 @@
+{
+ "case_id": "notarial-2024-12-01-Q49",
+ "text": "Respuesta: C\n\n- **C es correcta.** El artículo 130 del D. Leg. 1049 enumera las atribuciones de los colegios de notarios. Su inciso k) (inciso m) en la numeración que citó el análisis C) les corresponde \"autorizar, en cada caso, el traslado de un notario a una provincia del mismo distrito notarial, con el objeto de autorizar instrumentos, por vacancia o ausencia de notario\". Es casi la redacción literal de la alternativa. No pude ver aquí el texto completo del artículo 130 tras la modificación del D. Leg. 1232, pero no recuerdo que cambiara esta atribución.\n- **A es incorrecta.** El artículo 128 dice que los distritos notariales son veintidós \"con la demarcación territorial establecida\", no veinticinco. Por eso no se corresponden con 24 departamentos más una provincia constitucional.\n- **B es incorrecta.** El artículo 127 define el distrito notarial como la demarcación en la que ejerce competencia un colegio de notarios, no una junta de decanos.\n- **D es incorrecta.** El artículo 130, inciso j), atribuye al colegio de notarios autorizar las vacaciones y licencias de sus miembros, no a la Junta de Decanos.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "127"
+   },
+   "chars": 217
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "128"
+   },
+   "chars": 247
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "130"
+   },
+   "chars": 6063
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 947,
+  "cache_creation_input_tokens": 19106,
+  "cache_read_input_tokens": 16150
+ },
+ "usd": 0.0302,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

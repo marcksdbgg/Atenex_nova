@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q40",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nJorge es hijo matrimonial de Nora y Francisco. Su vínculo con la madre se prueba con el título que dan las partidas de nacimiento y de matrimonio, es decir, con la filiación. El artículo 376 del Código Civil habla del \"título que dan las partidas de matrimonio y nacimiento\" a favor de la filiación matrimonial [a2].\n\nEl reconocimiento (alternativa B) es un medio de prueba de la filiación extramatrimonial, junto con la sentencia declaratoria (art. 387) [a1]. No aplica aquí, porque Jorge nació dentro del matrimonio.\n\nLa tutela y la patria potestad (C y D) no sirven para acreditar el vínculo hereditario. Además, Jorge es adulto y profesional [conocimiento propio].\n\nUna vez probada la filiación, Jorge es heredero del primer orden y concurre con sus descendientes en la herencia de su madre (arts. 724, 816 y 818) [a5][a7][a6]. La partida de nacimiento debe rectificarse para que el nombre de la madre coincida con sus documentos y se acredite ese vínculo ante el notario [p7].",
+ "usage": {
+  "input_tokens": 14391,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 534,
+  "output_tokens_details": {
+   "thinking_tokens": 127
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 127,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2024-06-23-Q20",
+ "text": "Respuesta: B\n\nEl artículo 154 del D. Leg. 1049 (Ley del Notariado), sobre el plazo de prescripción, dice que la acción disciplinaria prescribe a los cinco años, contados desde el día en que se cometió la presunta infracción. Añade que «el inicio del proceso disciplinario y/o la existencia de un proceso penal **interrumpen** el término de la prescripción». La alternativa B reproduce esa regla.\n\n- **D** copia el mismo texto pero dice «suspende». La norma habla de interrupción, no de suspensión, y ambas figuras tienen efectos distintos.\n- **A** copia casi literalmente el artículo 152 (texto del D. Leg. 1232), que regula los plazos del proceso y no la prescripción. Además cambia el destinatario del expediente: el artículo 152 dice que el Fiscal devuelve lo actuado «al Tribunal de Honor», no «al Consejo de Notariado».\n- **C** se refiere a un «recurso prescriptorio» y a una reanudación del plazo tras la absolución. Ninguna de las dos figuras existe en la norma.\n\nLa búsqueda solo me devolvió el texto original del artículo 154, sin modificatorias, y no encontré ninguna que lo cambie.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "154"
+   },
+   "chars": 365
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "152"
+   },
+   "chars": 3006
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 703,
+  "cache_creation_input_tokens": 17377,
+  "cache_read_input_tokens": 15777
+ },
+ "usd": 0.0268,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q38",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 690-D del Código Procesal Civil regula la contradicción en el proceso único de ejecución, que es el incidente cognitivo. Sus causales, según la naturaleza del título, son:\n1. Inexigibilidad o iliquidez de la obligación.\n2. Nulidad formal o falsedad del título, o título valor completado contra lo acordado.\n3. Extinción de la obligación exigida.\n\nDescarto las demás alternativas por estas razones:\n- **B)** Que la obligación ya esté cancelada es extinción de la obligación (inc. 3), no nulidad formal.\n- **D)** Que no se haya cumplido la condición o el plazo es inexigibilidad (inc. 1), no nulidad formal.\n- **A)** Que el título sea extrajudicial no es en sí una causal de nulidad. Solo determina qué causales se pueden invocar.\n\nQueda la alternativa C. La nulidad formal se refiere a defectos de los requisitos formales del título. Si el demandado no es la persona obligada que consta en el título, este no cumple su función frente a quien se ejecuta, y eso se alega como nulidad formal. Esta es la opción que mejor encaja por descarte, pues el texto del artículo no la enuncia expresamente.",
+ "usage": {
+  "input_tokens": 312,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 951,
+  "output_tokens_details": {
+   "thinking_tokens": 507
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 507,
+ "stop_reason": "end_turn"
+}

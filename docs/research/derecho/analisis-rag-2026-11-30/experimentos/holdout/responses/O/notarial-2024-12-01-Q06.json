@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q06",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n1. **El juez de Lima es incompetente.** El artículo 19 del Código Procesal Civil dispone que, en materia sucesoria, es competente el juez del lugar donde el causante tuvo su último domicilio en el país. Esa competencia es **improrrogable**. Miguel domiciliaba en Chiclayo, así que el juez competente es el de Chiclayo. El acuerdo de los hijos no puede trasladar la competencia a Lima.\n\n2. **Consecuencia: remisión al juez competente.** El artículo 35 del CPC, modificado por la Ley N.° 30293, ordena declarar de oficio la incompetencia territorial improrrogable al calificar la demanda. Al hacerlo, el juez **remite el proceso al órgano jurisdiccional que considere competente**. No corresponde rechazar la solicitud.\n\n3. **Por qué se descartan las demás alternativas:**\n   - **A:** la incompetencia no es causal de inadmisibilidad (art. 426 CPC).\n   - **C:** desde la Ley N.° 30293, la falta de competencia ya no figura entre las causales de improcedencia (art. 427 CPC).\n   - **B:** el artículo 831 del CPC permite que la solicitud la presente cualquier interesado, como uno solo de los herederos. No se exige que la presenten todos los hijos.",
+ "usage": {
+  "input_tokens": 492,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1086,
+  "output_tokens_details": {
+   "thinking_tokens": 614
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 614,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q49",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa afirmación del socio es incorrecta. La sociedad anónima, una vez constituida, es una persona jurídica distinta de sus socios y tiene un patrimonio propio y autónomo. Los bienes aportados salen del patrimonio personal del socio y pasan a ser propiedad de la sociedad. A cambio, el socio recibe acciones, que son su derecho de participación y sí integran su patrimonio personal.\n\n**Base normativa:**\n\n- **Ley General de Sociedades (Ley N.º 26887), art. 6:** la sociedad adquiere personalidad jurídica desde su inscripción en el Registro y la conserva hasta que se inscribe su extinción. Esa personalidad es distinta de la de sus socios.\n- **LGS, art. 51:** los bienes aportados se transfieren a la sociedad. Los aportes en bienes o derechos se transmiten a su favor, y el socio pasa a ser titular de acciones.\n- **LGS, art. 52:** regula el saneamiento y el riesgo de los bienes aportados, que corren a cargo de la sociedad una vez entregados.\n- **LGS, art. 78 y ss.:** la sociedad anónima tiene capital social aportado por los socios, quienes no responden personalmente por las deudas sociales.\n- **LGS, art. 31:** en la sociedad anónima, los socios no responden personalmente por las deudas sociales.\n\n**Descarte de las demás opciones:**\n\n- **A y B:** contradicen la transferencia de propiedad de los aportes a la sociedad. El socio conserva acciones, no la titularidad de los bienes.\n- **D:** es incorrecta porque condiciona la autonomía patrimonial solo a la inscripción. Aunque la personalidad jurídica plena nace con la inscripción (art. 6), la opción es más restrictiva e inexacta que C, que expresa el principio general de la personalidad jurídica societaria.",
+ "usage": {
+  "input_tokens": 418,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 672,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

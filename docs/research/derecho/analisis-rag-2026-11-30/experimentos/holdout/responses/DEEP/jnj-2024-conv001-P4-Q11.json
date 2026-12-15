@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q11",
+ "text": "Respuesta: B\n\n**Punto decisivo.** La pregunta es quiénes concurren a la herencia de Federico. Con tres herederos que reciben partes iguales, la cuota de Flavio es 1/3.\n\n- **Virginia sigue siendo cónyuge.** En 2010 hubo solo separación de hecho: no hay divorcio ni separación de cuerpos. El art. 318 CC solo hace fenecer la sociedad de gananciales por separación de cuerpos, divorcio, ausencia, muerte u otras causas judiciales. La excepción del art. 319 (fenece desde la separación de hecho en los casos de los incs. 5 y 12 del art. 333) opera cuando se declara el divorcio por esas causales, y aquí no hubo proceso. Tampoco hay sentencia que la prive de derechos hereditarios (art. 343 CC). Por eso Virginia es heredera y concurre con los hijos, con una parte igual a la de un hijo (art. 822 CC).\n- **Carola no hereda.** El art. 326 CC exige que la unión de hecho esté formada por personas \"libres de impedimento matrimonial\". Federico seguía casado, de modo que no existe unión de hecho propia y no se aplican los derechos sucesorios de la Ley 30007 (arts. 326 último párrafo y 816 CC). A Carola solo le quedaría, en su caso, la acción de enriquecimiento indebido (art. 326, último párrafo previo a la Ley 30007).\n- **Flavio y Carlita son herederos del primer orden.** Los hijos matrimoniales y extramatrimoniales tienen iguales derechos (art. 6 Const.; arts. 816 y 818 CC). Se asume que Carlita fue reconocida.\n- **El anticipo de La Molina no cambia las cuotas.** La casa dada a Carlita se colaciona como anticipo de herencia (arts. 831-832 CC). Esto altera lo que cada uno recibe en la partición, pero no la proporción de las cuotas. No consta dispensa de colación.\n\nResultado: Flavio, Carlita y Virginia heredan en partes iguales, y la cuota de Flavio es 1/3.\n\nLa búsqueda no encontró jurisprudencia vinculante que reconozca la unión de hecho de un conviviente casado y solo separado de hecho. El resto del razonamiento se apoya en el texto de los arts. 318, 319, 326, 816 y 822 CC.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "unión de hecho impropia impedimento matrimonial separación de hecho derechos sucesorios convivente casado"
+   },
+   "chars": 7347
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sociedad de gananciales subsiste separación de hecho cónyuge conserva derechos sucesorios artículo 343 404 pleno casatorio"
+   },
+   "chars": 7644
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2978,
+  "cache_creation_input_tokens": 26161,
+  "cache_read_input_tokens": 17739
+ },
+ "usd": 0.0494,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

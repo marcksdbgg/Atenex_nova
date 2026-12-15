@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q20",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** Decreto Legislativo N.° 1049, Decreto Legislativo del Notariado.\n\n- **Artículo 29:** la escritura pública se extiende en idioma castellano, o en el idioma que la ley permita. Por eso la escritura no puede redactarse íntegramente en inglés, lo que descarta la opción B.\n- **Artículo 30:** cuando algún otorgante ignora el idioma del instrumento, interviene un intérprete nombrado por el propio otorgante. El intérprete hace la traducción simultánea y declara, bajo su responsabilidad, en el instrumento que la traducción es conforme. Además, a solicitud expresa y escrita del otorgante, el notario puede hacer una de dos cosas:\n  - insertar en la escritura el texto en el idioma del otorgante; o\n  - adherir al instrumento original el texto en idioma extranjero, como copia legalizada notarialmente, dejando constancia de ello.\n\nEsto coincide con la opción C: la escritura y la minuta van en castellano, y el texto en inglés se inserta o se adhiere a pedido expreso y escrito de los otorgantes.\n\n**Por qué se descartan las demás:**\n- **A:** la ley exige un intérprete nombrado por el otorgante, no la intervención del cónsul para explicar la minuta.\n- **B:** la escritura no se extiende en inglés, y el notario no actúa como traductor.\n- **D:** el desconocimiento del castellano no impide otorgar la escritura ante notario peruano, porque la ley prevé precisamente el mecanismo del intérprete.",
+ "usage": {
+  "input_tokens": 549,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1204,
+  "output_tokens_details": {
+   "thinking_tokens": 648
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 648,
+ "stop_reason": "end_turn"
+}

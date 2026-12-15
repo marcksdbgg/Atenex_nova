@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2024-10-13-Q43",
+ "text": "Respuesta: B\n\n- **B es correcta.** El art. 52 de la LGS dice: «Para que se constituya la sociedad es necesario que tenga su capital suscrito totalmente y cada acción suscrita pagada por lo menos en una cuarta parte». La alternativa B reproduce casi literalmente ese texto, con la misma fórmula «es necesario que». Omite la precisión «cada acción», pero eso no la hace falsa. Si cada acción está pagada en al menos una cuarta parte, el capital también lo está. La alternativa enuncia por tanto una condición necesaria que sí exige la ley. Esta es la lectura más probable de los examinadores.\n- **A es incorrecta.** El art. 50 dice que, cuando la actividad solo puede ser desarrollada por sociedades anónimas, el uso de la indicación o de las siglas es *facultativo*, no obligatorio.\n- **C es incorrecta.** El art. 51 libera a los accionistas de responder personalmente por las *deudas sociales*. Frente a la sociedad siguen obligados a cumplir el aporte que se comprometieron a realizar. Esto no figura en los textos recuperados; lo tomo de mi conocimiento de la LGS (art. 22 sobre la obligación de aportar) y del art. 76 que sí aparece, el cual prevé consecuencias cuando el aporte vale menos de lo recibido.\n- **D es incorrecta,** porque B es correcta.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "52"
+   },
+   "chars": 311
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "51"
+   },
+   "chars": 344
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1289,
+  "cache_creation_input_tokens": 16301,
+  "cache_read_input_tokens": 15698
+ },
+ "usd": 0.0284,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

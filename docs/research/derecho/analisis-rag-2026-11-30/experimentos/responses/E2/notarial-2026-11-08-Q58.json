@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q58",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\nLa función integrativa de los principios generales del Derecho consiste en **llenar los vacíos o lagunas** del ordenamiento. Cuando no existe una norma aplicable al caso, o la existente es deficiente, el juez recurre a esos principios para resolver. Así se cumple el deber de no dejar de administrar justicia.\n\n**Sustento normativo:**\n\n- **Constitución Política del Perú, art. 139, inc. 8:** consagra el principio de no dejar de administrar justicia por vacío o deficiencia de la ley. En tal caso deben aplicarse los principios generales del derecho y el derecho consuetudinario.\n- **Código Procesal Civil, Título Preliminar, art. III (segundo párrafo):** en caso de vacío o defecto en las disposiciones del Código, se recurre a los principios generales del derecho procesal, a la doctrina y a la jurisprudencia correspondientes, atendiendo a las circunstancias del caso.\n- **Código Civil, Título Preliminar, art. VIII:** los jueces no pueden dejar de administrar justicia por defecto o deficiencia de la ley. En tales casos deben aplicar los principios generales del derecho y, preferentemente, los que inspiran el derecho peruano.\n\n**Por qué no las demás:**\n\n- **B)** La \"coincidencia\" entre normas no es una laguna, sino un posible problema de concurrencia o antinomia.\n- **C)** La creación de nuevos principios no es la función integrativa.\n- **D)** \"Fusionar\" principios procesales no corresponde a ninguna función reconocida (las funciones son informadora, interpretativa e integradora).",
+ "usage": {
+  "input_tokens": 261,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 802,
+  "output_tokens_details": {
+   "thinking_tokens": 234
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 234,
+ "stop_reason": "end_turn"
+}

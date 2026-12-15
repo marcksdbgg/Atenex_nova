@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q03",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 399 del Código Penal tipifica la negociación incompatible o aprovechamiento indebido de cargo. Sanciona al «funcionario o servidor público» que, indebidamente y por razón de su cargo, se interesa en provecho propio o de tercero por un contrato u operación en que interviene [a1].\n\n- **Especial propio:** solo puede ser autor quien tenga la condición de funcionario o servidor público. Esa condición es un elemento constitutivo del tipo y no una circunstancia que agrave la pena. No existe un delito común equivalente para el particular [a1] [p4].\n- **Infracción de deber:** el fundamento de la autoría es la infracción del deber especial de lealtad y probidad del funcionario frente a la Administración Pública. El dominio del hecho carece de relevancia, y el funcionario responde siempre como autor [p17] [p18] [p15]. Por eso se descartan B, C y D, que lo califican como común o de dominio del hecho.",
+ "usage": {
+  "input_tokens": 12463,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 468,
+  "output_tokens_details": {
+   "thinking_tokens": 125
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 125,
+ "stop_reason": "end_turn"
+}

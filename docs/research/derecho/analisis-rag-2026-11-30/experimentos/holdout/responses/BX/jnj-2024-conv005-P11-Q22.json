@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q22",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- **Alternativas A y D (incorrectas).** La Constitución prohíbe discriminar por \"cualquiera otra índole\" [a1] y consagra la igualdad de oportunidades sin discriminación en la relación laboral [a2]. La Ley 26772 y su reglamento (DS 002-98-TR) regulan expresamente la discriminación en las ofertas de empleo y en el acceso, es decir, antes de que exista contrato [p5][p7][p14]. Además, el art. 323 del Código Penal sanciona los actos de distinción o exclusión por identidad de género, sin exigir un contrato previo [a3]. La libertad de contratar no ampara decisiones discriminatorias.\n\n- **Alternativa B (correcta).** El Reglamento de la Ley 30709 distingue la discriminación directa, cuando una práctica excluye o da preferencia a alguien por un motivo prohibido, de la indirecta [p8]. Aquí la postulante sostiene que fue excluida por su identidad de género: la cuestionaron sobre ese punto en la última entrevista cuando pidió ser llamada Eme. Esos hechos encajan en la discriminación directa, y la expresión \"podríamos estar ante\" es adecuada porque el hecho debe probarse en el proceso. La defensa del estudio (el alemán) puede alegar una justificación objetiva ligada a las calificaciones del puesto [p14]. Pero habrá que verificar si es real o un pretexto, dado que la entrevista giró en torno a su identidad.\n\n- **Alternativa C (descartada).** La discriminación indirecta exige una medida aparentemente neutra que afecte de manera desproporcionada a un grupo protegido [p8]. Exigir alemán no perjudica en particular a las personas trans, así que esa figura no explica el caso planteado.",
+ "usage": {
+  "input_tokens": 16091,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1029,
+  "output_tokens_details": {
+   "thinking_tokens": 398
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 398,
+ "stop_reason": "end_turn"
+}

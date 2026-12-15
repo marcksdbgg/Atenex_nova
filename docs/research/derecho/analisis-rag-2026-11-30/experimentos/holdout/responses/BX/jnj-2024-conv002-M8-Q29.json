@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q29",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl supuesto corresponde al cohecho pasivo específico del art. 395 del Código Penal. Ese artículo sanciona al \"Magistrado, Árbitro, Fiscal, Perito, Miembro de Tribunal Administrativo o cualquier otro análogo a los anteriores\" que, bajo cualquier modalidad, solicita donativo, promesa u otra ventaja \"con el fin de influir en la decisión de un asunto que esté sometido a su conocimiento\" [a1][p2][p11].\n\nEl perito aparece nombrado expresamente en el tipo. Aun así, la pregunta lo vincula con la cláusula de cierre \"cualquier otro análogo\". Esa cláusula no es abierta ni indistinta. Por interpretación sistemática, los sujetos análogos son los que, como el magistrado, el fiscal o el árbitro, ejercen función pública con capacidad de decidir o resolver, o de incidir de forma determinante en la decisión de un asunto sometido a su conocimiento. Esto sigue la doctrina dominante, y por eso no elijo B ni D [conocimiento propio].\n\nEl médico legista que emite el certificado médico-legal, determinante para resolver el caso de agresión, encaja en ese perfil. La alternativa C es insuficiente, porque no basta ser funcionario público; se exige además esa capacidad decisoria y resolutiva [conocimiento propio].\n\nLa elección de A descansa en doctrina que recuerdo y no en un texto de los aportados; los textos recuperados solo confirman el tenor literal del art. 395.",
+ "usage": {
+  "input_tokens": 13044,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1250,
+  "output_tokens_details": {
+   "thinking_tokens": 706
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 706,
+ "stop_reason": "end_turn"
+}

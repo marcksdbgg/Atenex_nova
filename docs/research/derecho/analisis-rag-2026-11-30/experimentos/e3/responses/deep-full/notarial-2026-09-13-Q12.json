@@ -1,0 +1,38 @@
+{
+ "case_id": "notarial-2026-09-13-Q12",
+ "text": "Respuesta: A\n\nEl enunciado describe un litisconsorcio necesario: varias personas que deben actuar obligatoriamente como una sola parte. Las fuentes no deciden entre A y B, así que esa elección es una inferencia.\n\n- **Norma:** el art. 92 del TUO del CPC define el litisconsorcio como la litigación conjunta de dos o más personas, como demandantes o como demandados. El art. 93 regula el necesario: cuando la decisión afecta de manera uniforme a todos los litisconsortes, solo se expide válidamente si todos comparecen o son emplazados, «según se trate de litisconsorcio activo o pasivo».\n- **Jurisprudencia:** el Segundo Pleno Casatorio Civil (Cas. 2229-2008-Lambayeque, f. 48-49) describe el litisconsorcio necesario como la pluralidad de partes, activas o pasivas, cuya presencia exige la relación sustancial única. Tampoco distingue entre las dos modalidades.\n- **Por qué A y no B:** la «obligatoriedad» se ajusta mejor al lado pasivo. Allí la demanda debe dirigirse contra todos los llamados por la relación material, y el juez integra la relación procesal emplazando al omitido (art. 95 CPC). Nadie puede ser compelido a demandar, así que en el lado activo la comparecencia es más bien una carga de los demandantes. Este razonamiento viene de la doctrina general y de mi conocimiento, no de una fuente localizada.\n- **C:** la acumulación objetiva sucesiva se refiere a pluralidad de pretensiones, no de sujetos (art. 83 CPC).\n- **D:** la denuncia civil es una facultad del demandado para llamar a un tercero (art. 102 CPC), no la integración obligatoria de una misma parte.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "litisconsorcio necesario activo pasivo participación obligatoria de varios sujetos como una misma parte"
+   },
+   "chars": 7902
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "litisconsorcio necesario activo demandantes deben demandar conjuntamente artículo 93 Código Procesal Civil"
+   },
+   "chars": 7842
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "litisconsorcio necesario pasivo: nadie puede ser obligado a demandar; litisconsorcio activo necesario discutido"
+   },
+   "chars": 7900
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2009,
+  "cache_creation_input_tokens": 16734,
+  "cache_read_input_tokens": 17888
+ },
+ "usd": 0.0655,
+ "latency_s": 14.7,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q48",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl delito de lavado de activos es autónomo respecto del delito fuente. Así lo establece el **Decreto Legislativo N.º 1106** (Ley de lucha eficaz contra el lavado de activos y otros delitos relacionados a la minería ilegal y crimen organizado), en su **artículo 10**, que regula la autonomía del delito y su prueba:\n\n- El lavado de activos es un delito autónomo y no requiere que las actividades criminales que produjeron el dinero, los bienes, los efectos o las ganancias (en este caso, la minería ilegal) hayan sido descubiertas, estén sometidas a investigación, proceso judicial o hayan sido objeto de prueba o condena.\n- El sujeto activo puede ser cualquier persona, incluso quien no intervino en el delito fuente. El mismo artículo 10 prevé que también puede ser autor quien ha realizado o participado en la actividad criminal previa. Esto permite el autolavado, pero no lo exige.\n- Los actos de conversión, transferencia (arts. 1 y 2 del D. Leg. 1106) y ocultamiento pueden imputarse a un tercero. Aquí, las transferencias a una offshore constituida mediante testaferros encajan en la transferencia y ocultamiento.\n\nLa doctrina jurisprudencial lo respalda: el **Acuerdo Plenario N.º 3-2010/CJ-116** (que reconoce la autonomía del lavado y su carácter de delito pluriofensivo) y la **Casación N.º 92-2017/Puno** (que reitera que basta acreditar el delito fuente como un hecho típico y antijurídico, y que no se requiere condena ni identificar al autor).\n\n**Por qué descartar las demás:**\n- A) Falso: no se exige condena previa por el delito fuente (art. 10 D. Leg. 1106).\n- B) y D) Falsos: no se exige participación en el delito fuente. Pueden ser autores terceros ajenos a él.\n\nLa alegación de la defensa es, por tanto, improcedente. Luis puede ser procesado por lavado aunque no figure como procesado por minería ilegal.",
+ "usage": {
+  "input_tokens": 455,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 749,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

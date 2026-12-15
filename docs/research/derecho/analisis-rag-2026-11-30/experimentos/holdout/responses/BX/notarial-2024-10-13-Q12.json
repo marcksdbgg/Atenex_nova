@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q12",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl procedimiento disciplinario notarial tiene dos instancias. El Tribunal de Honor del colegio resuelve en primera instancia [p11] y el Consejo del Notariado en segunda, con un plazo de hasta 180 días hábiles [p14]. Las resoluciones del Consejo del Notariado agotan la vía administrativa [p10].\n\nSegún mi recuerdo del régimen del DL 1049 (modificado por el DL 1232) y de su Reglamento, la resolución del Tribunal de Honor solo admite recurso de apelación ante el Consejo del Notariado. No existe reconsideración ante el Tribunal de Honor [conocimiento propio]. Los textos recuperados no traen esa regla literal.\n\nLos textos de la JNJ y de otras entidades que prevén reconsideración son de otros regímenes y no se aplican a los notarios [p3][p5][p7].\n\nPor eso Iñigo no puede plantear ambos recursos. Descarto B porque supone una reconsideración que la ley no prevé. Descarto C y D porque la garantía del debido procedimiento y de la presunción de inocencia no habilita recursos que la norma no contempla.",
+ "usage": {
+  "input_tokens": 12603,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 883,
+  "output_tokens_details": {
+   "thinking_tokens": 474
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 474,
+ "stop_reason": "end_turn"
+}

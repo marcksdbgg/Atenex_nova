@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q22",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl enunciado no trae los hechos del caso, así que la clave depende de una premisa que asumo: Carlos compró el departamento antes del matrimonio y la camioneta durante la vigencia de la sociedad de gananciales.\n\n- **Departamento: propio.** El bien que se aporta al iniciarse el régimen, o cuya causa de adquisición es anterior a él, es propio según el art. 302 incs. 1 y 2 del Código Civil [a1].\n- **Frutos del departamento: sociales.** El art. 310 dispone que son bienes sociales \"los frutos y productos de todos los bienes propios y de la sociedad\". Las rentas del departamento propio son, por tanto, bien social, aunque el bien que las produce sea propio [a2]. Esto descarta las alternativas A y B.\n- **Camioneta 4x4: social.** No aparece en el catálogo cerrado de bienes propios del art. 302 [a1]. Si se adquirió a título oneroso durante el régimen, con ingresos del trabajo de los cónyuges, es social por el art. 310 [a2]. Además, el art. 311 inc. 1 presume sociales todos los bienes salvo prueba en contrario [a3].\n\nEsa premisa deja a C como la única alternativa coherente, porque D calificaría el departamento como social [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13546,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1299,
+  "output_tokens_details": {
+   "thinking_tokens": 836
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 836,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q40",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl contrato de desarrollo de software es un contrato con prestaciones recíprocas, y su incumplimiento se rige por el Código Civil peruano. Se discute si la naturaleza del contrato es de locación de servicios u obra, pero en ambos casos el remedio central es el mismo.\n\n- **Art. 1428 del Código Civil:** en los contratos con prestaciones recíprocas, cuando alguna de las partes incumple, la otra puede solicitar el cumplimiento o la resolución del contrato, y en ambos casos la indemnización de daños y perjuicios. La alternativa C reproduce esta estructura: exigir la corrección (cumplimiento exacto de lo pactado) o la terminación (resolución) con compensación (daños y perjuicios).\n- **Arts. 1150 y 1151 del Código Civil:** facultan al acreedor a exigir la ejecución forzada de la obligación, o a solicitar que se ejecute por persona distinta o que se le autorice a ello, además de la indemnización por incumplimiento.\n- **Arts. 1321 y 1322 del Código Civil:** la indemnización comprende daño emergente y lucro cesante, y también el daño moral cuando corresponda. Esto cubre los costos adicionales y los daños que reclama Soluciones Tech.\n- **Arts. 1207 a 1219 (no necesariamente aplicables).** En contratos de obra, los arts. 1774 y 1783 a 1786 prevén la garantía por vicios o defectos de la obra, que permite al comitente exigir la reparación o la reducción de la retribución. Estos refuerzan la posibilidad de ordenar la corrección.\n\n**Por qué no las otras:**\n- A) Una \"nueva revisión\" no garantiza el cumplimiento ni repara los daños.\n- B) Solo la compensación por tiempo perdido es incompleta: omite el cumplimiento o la resolución.\n- D) Reemplazar el proyecto por otro servicio supone una prestación distinta, que el acreedor no está obligado a aceptar (art. 1132 del Código Civil: el acreedor no puede ser obligado a recibir prestación distinta).\n\nPor tanto, la alternativa C es la que se ajusta al derecho peruano.",
+ "usage": {
+  "input_tokens": 575,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 784,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

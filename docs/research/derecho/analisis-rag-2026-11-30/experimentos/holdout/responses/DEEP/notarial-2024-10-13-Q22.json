@@ -1,0 +1,31 @@
+{
+ "case_id": "notarial-2024-10-13-Q22",
+ "text": "Respuesta: C\n\nEl artículo 12 de la Ley N.º 26366 (Ley de creación del Sistema Nacional y de la Superintendencia Nacional de los Registros Públicos) dice: «La Superintendencia está conformada por los órganos de la Alta Dirección, las Gerencias Legal y de Informática y la Oficina de Control Interno, cuyas funciones se especifican en el Estatuto». Eso coincide literalmente con la alternativa C. Verifiqué el texto del artículo con la herramienta.\n\n- **A** es incorrecta. El Tribunal Registral se regula aparte, en el Capítulo V del Título IV de la misma ley, y el artículo 12 no lo enumera.\n- **B** es incorrecta. El artículo 12 no menciona a un representante de los registradores públicos. Es un integrante del Directorio, que forma parte de la Alta Dirección, no un órgano distinto.\n- **D** es incorrecta, porque A y B no lo son.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26366",
+    "numero": "12"
+   },
+   "chars": 313
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 26366 Superintendencia Nacional de los Registros Públicos está conformada por órganos Alta Dirección Gerencias Legal y de Informática Oficina de Control Interno"
+   },
+   "chars": 7919
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 541,
+  "cache_creation_input_tokens": 18880,
+  "cache_read_input_tokens": 14720
+ },
+ "usd": 0.0278,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

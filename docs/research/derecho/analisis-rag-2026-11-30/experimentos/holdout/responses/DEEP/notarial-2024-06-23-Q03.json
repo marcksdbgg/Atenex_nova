@@ -1,0 +1,30 @@
+{
+ "case_id": "notarial-2024-06-23-Q03",
+ "text": "Respuesta: A\n\nLa norma que decide es el artículo 35 del Reglamento del Registro de Sociedades (Res. 200-2001-SUNARP/SN), sobre la efectividad de la entrega de los aportes en constitución, aumento de capital o pago de capital suscrito. Lo verifiqué con el texto del Reglamento tal como aparece en el Compendio de la SUNARP (2000-2022).\n\n- **I es correcto.** El art. 35 a) exige insertar en la escritura pública el documento expedido por una empresa del sistema financiero nacional donde conste el abono en una cuenta a nombre de la sociedad. Desde la Res. 095-2019 también admite ciertas cooperativas de ahorro y crédito. \"Banco o entidad financiera\" es una formulación abreviada, pero coincide en lo esencial.\n- **II es incorrecto.** El art. 35 d) permite que baste la indicación en la escritura de que el bien \"es transferido\" solo para bienes inmuebles no registrados. Para bienes muebles no registrados o cesión de derechos, el art. 35 e) exige la certificación del gerente general o del representante autorizado de haberlos recibido.\n- **III es incorrecto.** Cuando el título valor es a cargo del socio aportante, el art. 35 b) exige acreditar el abono de los fondos en la cuenta de la sociedad. La constancia del gerente de haber recibido el título transferido o endosado solo vale cuando el obligado principal no es el socio aportante. Esto concuerda con el art. 26 de la Ley General de Sociedades, según el cual el aporte con título a cargo del aportante no se considera efectuado hasta que el título sea íntegramente pagado.\n\nSolo el enunciado I es correcto.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento del Registro de Sociedades artículo 35 acreditación efectividad aportes aumento de capital bien mueble no registrado certificación gerente"
+   },
+   "chars": 7899
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "título valor a cargo del aportante aporte abono cuenta sociedad constancia gerente título endosado a favor de la sociedad Registro de Sociedades"
+   },
+   "chars": 7883
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 977,
+  "cache_creation_input_tokens": 21867,
+  "cache_read_input_tokens": 15287
+ },
+ "usd": 0.0338,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

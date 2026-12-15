@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- El matrimonio de Mariela y Luis se celebró válidamente. Los hechos no mencionan ningún impedimento ni vicio en su celebración, es decir, ninguna causal de nulidad (art. 274 del Código Civil) ni de anulabilidad (art. 277 del Código Civil). La infidelidad ocurrió 10 años después, durante el matrimonio, por lo que no afecta su validez.\n- El adulterio es una causal de **divorcio** (art. 333, inc. 1 del Código Civil), no de invalidez del matrimonio. El divorcio presupone un matrimonio válido y disuelve el vínculo (art. 348 del Código Civil). Por eso el matrimonio no es un acto nulo, anulable ni ineficaz.\n- Además, la demanda tendría problemas de fondo. Según el art. 336 del Código Civil, el adulterio no puede invocarse si el cónyuge ofendido lo perdonó. Según el art. 339, la acción por adulterio caduca a los 6 meses de conocida la causa, y Mariela demandó después de 7 meses. La demanda sería infundada, y el matrimonio seguiría vigente.\n\nNinguna de las opciones A, B o D describe correctamente el matrimonio, así que la respuesta es **C**.",
+ "usage": {
+  "input_tokens": 547,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 879,
+  "output_tokens_details": {
+   "thinking_tokens": 420
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 420,
+ "stop_reason": "end_turn"
+}

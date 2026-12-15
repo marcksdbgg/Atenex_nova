@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q01",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación:** El artículo 712 del Código Civil peruano establece las formalidades del testamento militar:\n\n> «Son formalidades del testamento militar que conste por escrito y que sea firmado por el testador, por la persona ante la cual se otorga y por dos testigos.»\n\nLas alternativas B, C, D y E corresponden a esas formalidades.\n\nLa alternativa A no está en la norma, por dos razones:\n\n- El Código no exige firma y huella digital en cada página.\n- Tampoco menciona al «capitán del campamento». Según el artículo 711, el testamento militar se otorga ante un oficial, el jefe del destacamento, puesto o comando, o el médico o capellán que asista al testador si está herido o enfermo.",
+ "usage": {
+  "input_tokens": 299,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 379,
+  "output_tokens_details": {
+   "thinking_tokens": 121
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 121,
+ "stop_reason": "end_turn"
+}

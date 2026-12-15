@@ -1,0 +1,8 @@
+{
+ "corpus": "../../corpus-ext/corpus-v2.pkl",
+ "passages": 99786,
+ "reranker": "BGE-FT",
+ "checkpoint_freeze_sha256": "24d0e7f093356599576577dec1ee723d9b1c29bfb30b73e2e0c5a4bd75ab0c48",
+ "policy": "Q5 RRF k=60 pool 100",
+ "over_cap_truncated": 1
+}

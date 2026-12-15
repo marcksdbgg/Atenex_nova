@@ -1,0 +1,32 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q22",
+ "text": "Respuesta: C\n\nWalter es asistente de juzgado, es decir, auxiliar jurisdiccional. Solicita S/ 1500 para agilizar un trámite. Esa conducta encaja en el art. 396 del Código Penal, que remite al art. 395 y sanciona al \"secretario judicial, relator, especialista, auxiliar jurisdiccional o cualquier otro análogo\".\n\n- **Art. 396 CP:** el propio tipo penal prevé la inhabilitación conforme a los incisos 1 y 2 del art. 36, junto con la pena privativa de libertad (5 a 8 años) y los días-multa. Como la ley la establece expresamente para el delito, es pena principal y conjunta (art. 37 CP: la inhabilitación puede ser principal o accesoria).\n- **Art. 426 CP (Ley 31178):** el segundo párrafo incluye expresamente el art. 396 entre los delitos con \"pena de inhabilitación principal\" de cinco a veinte años. Solo es perpetua en los tres supuestos agravantes que enumera: organización criminal, programas asistenciales o de inclusión social, y calamidad pública o defensa nacional. Ninguno ocurre en este caso, así que D no corresponde.\n- **Art. 39 CP:** la inhabilitación accesoria se impone cuando el delito no la contempla como pena propia. Aquí sí la contempla, así que A y B quedan descartadas.\n\nNo encontré nada que refute la respuesta C. El Análisis A confunde el régimen del art. 426. Ese artículo ya no trata la inhabilitación de estos delitos como accesoria. Lo que impone como accesoria es la del primer párrafo, para los delitos que no la contemplan.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "395"
+   },
+   "chars": 1324
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "37"
+   },
+   "chars": 167
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 947,
+  "cache_creation_input_tokens": 17382,
+  "cache_read_input_tokens": 16318
+ },
+ "usd": 0.0281,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

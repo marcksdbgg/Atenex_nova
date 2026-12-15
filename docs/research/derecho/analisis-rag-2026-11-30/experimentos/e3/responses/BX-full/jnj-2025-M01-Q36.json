@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-M01-Q36",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El Fiscal de Familia o Mixto interviene de oficio y desde la etapa inicial en los procedimientos policiales y judiciales para proteger los derechos del niño y del adolescente (art. 144.b CNA). No necesita denuncia escrita del menor, lo que descarta A [p6].\n- Tiene libre acceso a todo lugar donde se presuma la violación de derechos del niño, \"especialmente en los casos por riesgo o desprotección familiar\" (art. 143 CNA). Por eso no corresponde derivar el caso a la comisaría sin su intervención, lo que descarta B [p4][p6].\n- La falta de intervención fiscal en los casos previstos por la ley acarrea nulidad (art. 142 CNA) [p4].\n- La desprotección familiar implica una separación temporal y exige evaluar la situación socio-familiar. Para ello se usan informes y evaluaciones técnicas, como la Tabla de Valoración de Riesgo y el informe técnico [p3][p16].\n- El Juez, con apoyo del equipo técnico, puede pedir informe social y evaluación psicológica (art. 175 CNA). También dicta, en resolución fundamentada, las medidas temporales necesarias para proteger al niño, incluido el cese de actos de violencia física o psicológica (art. 177 CNA) [p9].\n- El interés superior del niño rige toda medida del Estado (art. IX del Título Preliminar CNA) [a1]. La separación familiar es excepcional, de modo que debe sustentarse en evaluaciones técnicas y no en una conciliación entre el menor y sus padres, lo que descarta C [p11][p15].\n\nPor lo tanto, lo que corresponde al fiscal es pedir evaluaciones psicosociales y solicitar al Juez de Familia las medidas de protección urgentes [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12820,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 765,
+  "output_tokens_details": {
+   "thinking_tokens": 119
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 119,
+ "stop_reason": "end_turn"
+}

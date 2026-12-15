@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El principio de contradicción, también llamado audiencia bilateral, es el que permite a ambas partes ser oídas, alegar y probar en igualdad de condiciones, de modo que puedan defender sus intereses. Las demás opciones (jerarquía, reserva, lentitud) no son principios procesales que garanticen esa igualdad de armas. La lentitud, además, contradice el principio de celeridad.\n\n**Sustento normativo:**\n- **Constitución Política, art. 139 incs. 3 y 14:** garantizan el debido proceso, la tutela jurisdiccional y el derecho de defensa, que no puede ser privado en ningún estado del proceso.\n- **Código Procesal Civil, Título Preliminar, art. I, y art. 2:** reconocen el derecho de contradicción como el derecho del demandado a ser oído y a oponerse a la pretensión. Se materializa en la contestación de la demanda (art. 442).\n- **Código Procesal Civil, Título Preliminar, art. VI:** el juez debe evitar desigualdades entre las partes (socialización del proceso).\n\nEn el caso planteado, el dictamen fiscal sostenía que no debió admitirse la contradicción de la demanda. Eso es incorrecto, porque la contradicción es un derecho esencial del demandado dentro del debido proceso.",
+ "usage": {
+  "input_tokens": 462,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 875,
+  "output_tokens_details": {
+   "thinking_tokens": 407
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 407,
+ "stop_reason": "end_turn"
+}

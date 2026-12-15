@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q32",
+ "text": "Respuesta: C\n\nEl punto decisivo es si el ingreso forzado queda justificado por el artículo 20 del Código Penal o si encaja en el delito de violencia contra la autoridad. La pregunta no precisa si hubo violencia contra el funcionario, así que la clave depende de leer «por la fuerza» como violencia o resistencia física frente al control migratorio. Es una lectura razonable, pero no cierta.\n\n- **A es incorrecta.** El estado de necesidad justificante del art. 20 inc. 4 CP exige un peligro actual e insuperable de otro modo para la vida, la integridad, la libertad u otro bien jurídico. Exige además que el bien protegido predomine sobre el dañado. El nacimiento de un hijo y la necesidad de regularizar la documentación no son ese peligro. Francisco tenía vías alternativas: la denuncia por pérdida del pasaporte, la gestión consular y el procedimiento migratorio ordinario. El inc. 5 (estado de necesidad exculpante) tampoco aplica, porque exige amenaza para la vida, la integridad o la libertad.\n- **B es incorrecta.** El art. 20 inc. 3 CP exige una agresión actual, ilegítima y real. Exigir pasaporte y denuncia en el control migratorio no es una agresión. El error del funcionario sobre los tratados no crea una causa de justificación. Los tratados en vigor sí forman parte del derecho nacional (art. 55 de la Constitución), pero el remedio era reclamar por vía administrativa o constitucional, no forzar el ingreso.\n- **C es la correcta.** El art. 365 CP castiga a quien, mediante violencia o amenaza, impide a un funcionario ejercer sus funciones o lo estorba en ellas (el art. 366 sanciona la violencia o intimidación contra el funcionario para impedir un acto de su legítimo ejercicio). Los arts. 365 a 367 están descritos en el Acuerdo Plenario Extraordinario 1-2024/CIJ-112. Forzar el paso frente al funcionario de migraciones es el supuesto típico, y el Estado puede denunciarlo.\n- **D es incorrecta.** Existe al menos una acción penal posible. El art. 303-C CP (ingreso ilegal) no sirve aquí, porque exige sentencia o sanción administrativa firme previa. La vía administrativa migratoria queda abierta, pero no hace falsa la alternativa C, porque la pregunta solo pide qué acciones podría tomar el Estado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "ingreso irregular de extranjero al territorio nacional sanción migratoria expulsión Decreto Legislativo 1350"
+   },
+   "chars": 7682
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "violencia contra la autoridad artículo 365 Código Penal violencia o amenaza contra funcionario control migratorio"
+   },
+   "chars": 7717
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Código Penal extranjero que ingrese al territorio nacional eludiendo control migratorio pena privativa de libertad no menor de 2 ni mayor de 4 años Decreto Legislativo 1573"
+   },
+   "chars": 7413
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "303-C"
+   },
+   "chars": 1260
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 5304,
+  "cache_creation_input_tokens": 32517,
+  "cache_read_input_tokens": 80372
+ },
+ "usd": 0.0752,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

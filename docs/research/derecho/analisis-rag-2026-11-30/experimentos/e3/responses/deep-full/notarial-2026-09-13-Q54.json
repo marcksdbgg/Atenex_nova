@@ -1,0 +1,55 @@
+{
+ "case_id": "notarial-2026-09-13-Q54",
+ "text": "Respuesta: A\n\n- **Sede notarial.** El art. 6 de la Ley 26662, modificado por la Ley 32377 (texto del 07/06/2025), exige el consentimiento unánime de los interesados. Si alguno manifiesta oposición en cualquier momento, el notario debe suspender de inmediato su actuación y remitir lo actuado al juez, bajo responsabilidad. Esa regla general sigue vigente para los inventarios (Título V, arts. 29 a 32). Con oposición, el notario no puede continuar la facción de inventarios.\n- **Sede judicial.** La facción de inventario (CPC, arts. 763 y ss.) se tramita ante el juez, que sí tiene competencia para resolver la controversia dentro del proceso. Por eso existe diferencia entre ambas sedes.\n- **Por qué B es incorrecta.** La reforma de la Ley 32377 solo creó un filtro documentario para la sucesión intestada. En ese caso la oposición debe acreditarse con los documentos del art. 834 del CPC y, si no se acredita, el notario la rechaza y continúa el trámite. No lo extiende a los inventarios, y el texto tampoco habla de «inadmisibilidad».\n- **Por qué C es incorrecta.** El art. 29 de la Ley 26662 dice lo contrario de la alternativa. Si los bienes están en distintos lugares, es competente el notario de cualquiera de ellos o ante quien se presentó la petición. Queda autorizado a ejercer fuera de los límites de su provincia.\n- **Por qué D es incorrecta.** Que ambos trámites sean no contenciosos no elimina las diferencias. Por ejemplo, el plazo para incluir bienes llega en sede notarial hasta la diligencia de inventario (art. 32 de la Ley 26662) y en sede judicial hasta el día de la audiencia (art. 765 del CPC).\n\nNo pude traer el art. 766 del CPC por el límite de llamadas. La elección de A se apoya en el art. 6 de la Ley 26662 y en los arts. 29 y 32, que sí verifiqué.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 32377 facción de inventarios notarial oposición notario"
+   },
+   "chars": 7773
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 26662 inventarios artículo 40 oposición notario remite al juez"
+   },
+   "chars": 7913
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "763"
+   },
+   "chars": 293
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "31"
+   },
+   "chars": 570
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "32"
+   },
+   "chars": 377
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 1864,
+  "cache_creation_input_tokens": 14862,
+  "cache_read_input_tokens": 20296
+ },
+ "usd": 0.0599,
+ "latency_s": 13.8,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

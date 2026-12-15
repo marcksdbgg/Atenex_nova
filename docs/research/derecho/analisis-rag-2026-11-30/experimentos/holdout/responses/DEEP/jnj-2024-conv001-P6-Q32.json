@@ -1,0 +1,52 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q32",
+ "text": "Respuesta: C\n\nEl enunciado habla de un «proceso de reivindicación», pero la acción planteada es la pauliana. La pregunta no precisa cómo terminó ese proceso. Respondo suponiendo que la demanda del Banco resultó infundada. Es una premisa mía, y de ella depende la elección de C.\n\n**Por qué C**\n- Fischmann recibió el inmueble en pago de una letra protestada ante notario antes de que existiera la deuda con el Banco. Es un acto oneroso para cancelar un crédito anterior, cierto y exigible. En ese caso la pauliana tiene poco sustento, porque el art. 195 CC exige para el acto oneroso la mala fe del tercero y el perjuicio. Esta valoración es mía; las fuentes consultadas no traen una regla expresa sobre el pago de deuda exigible.\n- La anotación de demanda no impide la transferencia del bien. Solo da prevalencia a quien obtuvo la medida (art. 673 CPC). Por eso la adjudicación de mayo de 2021 fue válida.\n- Si la demanda se declara infundada, la medida cautelar queda cancelada (art. 630 CPC). Su cancelación en el registro se hace con mandato judicial de cosa juzgada (art. 130 del Reglamento de Inscripciones del Registro de Predios). Concluido el proceso, Fischmann puede entonces pedir el levantamiento de la medida e inscribir la adjudicación a su favor.\n\n**Por qué no las otras**\n- **A:** el saneamiento por evicción (arts. 1491 y 1495 CC) exige que el adquirente haya sido privado del bien por resolución firme, y eso no se ha dado en este supuesto. Además, no tiene relación con la medida cautelar.\n- **B:** la novación por cambio de objeto no es un remedio frente a la medida y requiere voluntad de novar.\n- **D:** el Banco no disputa la propiedad. Es un acreedor con una anotación de demanda, así que no corresponde una acción de mejor derecho de propiedad.\n\n**Duda que queda:** si el Banco hubiera ganado, la anotación le daría prevalencia sobre Fischmann (art. 673 CPC). Entonces la vía sería A, no C. Elijo C porque es la única alternativa que se refiere directamente a la medida cautelar.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "acción pauliana dación en pago crédito anterior tercero adquirente anotación de demanda levantamiento de medida cautelar"
+   },
+   "chars": 7882
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "anotación de demanda prevalencia tercero adquirente inscrito después saneamiento por evicción"
+   },
+   "chars": 7757
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1265"
+   },
+   "chars": 288
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "acción pauliana pago de deuda vencida y exigible adjudicación en pago acreedor preferente no es fraude art. 195 Código Civil"
+   },
+   "chars": 7933
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cancelación de anotación de demanda mandato judicial sentencia infundada levantamiento medida cautelar tercero adquirente"
+   },
+   "chars": 8190
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 5225,
+  "cache_creation_input_tokens": 35469,
+  "cache_read_input_tokens": 43031
+ },
+ "usd": 0.0748,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q25",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación**\n\n**Artículo 13 del Código Penal (omisión impropia o comisión por omisión).** Responde penalmente quien omite impedir la realización de un hecho punible en dos supuestos:\n- cuando tiene el deber jurídico de impedirlo, o ha creado un peligro inminente apto para producirlo (posición de garante);\n- cuando su omisión equivale a la realización del tipo mediante un hacer (equivalencia).\n\nEn el sector público, ese deber jurídico nace de la ley, el reglamento o el MOF/ROF que asignan al funcionario la función de vigilar o proteger el bien jurídico, por ejemplo el patrimonio estatal. Si el funcionario garante ignora voluntariamente ese deber y no impide el resultado, puede responder en comisión por omisión. Un caso típico es el peculado por omisión del jefe que permite la sustracción de caudales a su cargo (art. 387 CP).\n\n**Artículos 11 y 12 del Código Penal (dolo).** Por regla general, los delitos contra la administración pública son dolosos. Por eso se exige que la omisión sea consciente y voluntaria. Solo se sanciona la culpa cuando la ley lo prevé expresamente, como el peculado culposo del art. 387.\n\n**Por qué se descartan las demás alternativas:**\n- **A)** El incumplimiento de una orden simple por un subordinado no implica, por sí mismo, posición de garante ni equivalencia con un hacer. A lo sumo encaja en tipos de omisión propia (art. 377, omisión de actos funcionales) o constituye una falta administrativa.\n- **C)** Sin un deber jurídico específico no existe posición de garante, que es el presupuesto del art. 13.\n- **D)** El error de procedimiento sin dolo carece de tipicidad subjetiva (arts. 11 y 12), salvo que exista un tipo culposo expreso.",
+ "usage": {
+  "input_tokens": 349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 877,
+  "output_tokens_details": {
+   "thinking_tokens": 210
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 210,
+ "stop_reason": "end_turn"
+}

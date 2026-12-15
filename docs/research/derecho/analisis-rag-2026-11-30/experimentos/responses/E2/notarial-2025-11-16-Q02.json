@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q02",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Justificación:**\n\n- **Deber de identificación (D. Leg. N.° 1049, Ley del Notariado, art. 55).** El notario debe dar fe de conocer a los otorgantes o de haberlos identificado. Para ello usa los mecanismos de verificación exigidos, como la comparación biométrica de huellas dactilares con la base de datos del RENIEC o la consulta en línea de la imagen del DNI. Solo queda exento de responsabilidad si cumplió esos procedimientos. Por eso el deber primordial es verificar rigurosamente la identidad.\n\n- **Régimen de responsabilidad.**\n  - *Disciplinaria:* el notario responde administrativamente por las faltas a sus deberes (D. Leg. 1049, art. 144 y siguientes).\n  - *Civil:* responde por los daños derivados del incumplimiento negligente o doloso de su función (Código Civil, art. 1969; D. Leg. 1049, art. 145).\n  - *Penal:* puede incurrir en delitos como la falsedad ideológica (Código Penal, art. 428).\n\n  Estas tres responsabilidades son independientes entre sí.\n\n- **Por qué se descartan las demás alternativas:**\n  - **A y B** afirman en términos absolutos que el notario no tiene responsabilidad. Eso contradice el art. 55, que solo lo exime cuando cumplió el procedimiento de identificación.\n  - **C y E** restringen indebidamente la responsabilidad a un solo tipo (solo administrativa o solo penal).\n  - **C** además atribuye al Colegio de Notarios una facultad de declarar la nulidad de escrituras que no tiene.\n  - **E** menciona una \"sanción verbal\" por el Consejo del Notariado que no existe como tal.\n\n- **Actuación ante la suplantación.** Si el notario detecta la suplantación, la Ley N.° 30313 le permite formular oposición a la inscripción en trámite o solicitar la anotación correspondiente ante SUNARP. Esto complementa su deber, pero no lo exime de responsabilidad si actuó con negligencia o dolo.",
+ "usage": {
+  "input_tokens": 637,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1111,
+  "output_tokens_details": {
+   "thinking_tokens": 371
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 371,
+ "stop_reason": "end_turn"
+}

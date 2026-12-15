@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q22",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl antejuicio constitucional es el procedimiento por el cual el Congreso acusa a los altos funcionarios del artículo 99 de la Constitución (entre ellos los congresistas) por delitos cometidos en el ejercicio de sus funciones. Solo después de esa acusación puede abrirse el proceso penal.\n\n- El artículo 100 de la Constitución dispone que, \"en caso de resolución acusatoria de contenido penal\", el Fiscal de la Nación formula denuncia ante la Corte Suprema en cinco días y el Vocal Supremo Penal abre la instrucción. Sin esa resolución del Congreso no se puede iniciar el proceso penal por delitos de función [a2].\n- El artículo 450.2 del NCPP desarrolla lo mismo: la resolución acusatoria del Congreso obliga al Fiscal de la Nación a formalizar la investigación preparatoria [p9].\n\nLas demás alternativas son incorrectas:\n- B) La prerrogativa subsiste hasta cinco años después de haber cesado en el cargo (art. 99), así que no se exige haberlo dejado [a1][p8].\n- C) Los indicios suficientes son un requisito del trámite ordinario de investigación, no del proceso contra un alto funcionario, que exige la resolución acusatoria [conocimiento propio].\n- D) La denuncia constitucional no la presenta \"exclusivamente\" el agraviado. También pueden hacerlo el Ministerio Público, los congresistas y los ciudadanos, según el Reglamento del Congreso (art. 89) [conocimiento propio].\n\nLa reforma bicameral de la Ley 31988 no estaba vigente en la fecha del examen, por lo que rige el texto de los artículos 99 y 100 vigente [a1].",
+ "usage": {
+  "input_tokens": 14284,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 800,
+  "output_tokens_details": {
+   "thinking_tokens": 183
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 183,
+ "stop_reason": "end_turn"
+}

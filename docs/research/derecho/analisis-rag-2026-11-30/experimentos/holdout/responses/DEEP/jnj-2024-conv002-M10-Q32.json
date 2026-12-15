@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M10-Q32",
+ "text": "Respuesta: D\n\n**Punto decisivo.** Hay dos preguntas: si El Pepe responde por el homicidio (sicariato) o solo por el secuestro, y a qué título.\n\n**Sicariato (descarta B y C).**\n- El art. 108-C CP castiga a quien mata «por orden, encargo o acuerdo» para obtener un beneficio. En su segundo párrafo castiga también a quien «ordena, encarga, acuerda el sicariato o actúa como intermediario».\n- La orden de El Pepe fue solo «capturar» al hijo de la empresaria. No hubo encargo ni acuerdo de matarlo.\n- El disparo lo decidió el ejecutor por su cuenta, a pedido de la víctima. Es un exceso del ejecutor.\n- Imputarle ese homicidio a El Pepe sería responsabilidad objetiva, proscrita por el art. VII del Título Preliminar del CP. Los arts. 11 y 12 CP exigen dolo respecto de cada resultado.\n\n**Secuestro.**\n- Dopar a la víctima, subirla a la moto y llevarla a un lugar desconocido es privarla de su libertad personal, es decir, secuestro (art. 152 CP).\n- El hecho se ejecutó con un plan previo y reparto de funciones. El Pepe decidió y ordenó el hecho; el «Chamo Carnicero» lo ejecutó materialmente.\n- El art. 23 CP sanciona con la pena del delito a quienes lo cometen «conjuntamente». Eso encaja en la coautoría por dominio funcional del hecho (D).\n\n**Por qué no A.** El Pepe no ejecutó personalmente la privación de libertad, así que no es autor inmediato.\n\n**Matiz.** Por la edad del ejecutor (17 años), también podría discutirse la autoría mediata, pero esa figura no figura entre las alternativas. De las cuatro, D es la que mejor describe la intervención de El Pepe.\n\nEsta conclusión se apoya en el texto de los arts. 152, 108-C, 23 y VII TP del CP, que verifiqué. La calificación como coautoría por dominio funcional es doctrina, que no contrasté con ninguna casación ni acuerdo plenario.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "108-C"
+   },
+   "chars": 1380
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sicariato 108-C quien ordena encarga acuerda; exceso del ejecutor secuestro coautoría"
+   },
+   "chars": 7759
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1894,
+  "cache_creation_input_tokens": 21807,
+  "cache_read_input_tokens": 17006
+ },
+ "usd": 0.0384,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

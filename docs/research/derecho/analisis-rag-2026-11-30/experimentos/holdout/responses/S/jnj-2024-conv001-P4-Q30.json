@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** Se aplica la Nueva Ley Procesal del Trabajo (Ley 29497), artículo 21, que regula la exhibición de planillas y otros documentos. Cito su contenido de memoria, sin haber verificado el texto. Según ese artículo, el demandante puede pedir la exhibición de documentos que estén en poder del empleador, como el registro de control de asistencia, y el juez la ordena para que se cumpla en la audiencia de juzgamiento. Quien la solicita debe precisar su finalidad. Por eso es incorrecta la alternativa D.\n\n- **A** es incorrecta porque la norma permite pedir la exhibición al demandado.\n- **B** es incorrecta porque la exhibición se cumple en la audiencia de juzgamiento, no en la de conciliación.\n- **D** es incorrecta porque debe sustentarse el fin de la exhibición.\n\n**Aplicación al caso:** El registro de asistencia es un documento que el empleador debe llevar. El Texto Único Ordenado del Decreto Legislativo 854 y su reglamento exigen registrar entrada y salida, y también el tiempo de refrigerio cuando este no forma parte de la jornada. Si el empleador no exhibe el registro, el juez puede extraer conclusiones en su contra, conforme al artículo 29 de la Ley 29497.",
+ "usage": {
+  "input_tokens": 590,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1327,
+  "output_tokens_details": {
+   "thinking_tokens": 854
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 854,
+ "stop_reason": "end_turn"
+}

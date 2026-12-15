@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q17",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** Constitución Política del Perú de 1993, artículo 36:\n\n> «El Estado reconoce el asilo político. Acepta la calificación del asilado que otorga el gobierno asilante. En caso de expulsión, no se entrega al asilado al país cuyo gobierno lo persigue.»\n\n- **A) Incorrecta.** El Perú reconoce el asilo político sin condicionarlo a una guerra exterior.\n- **B) Correcta.** Reproduce literalmente la segunda oración del artículo 36.\n- **C) Incorrecta.** Dice lo contrario de la norma, que prohíbe entregar al asilado al país que lo persigue aun en caso de expulsión. Esta regla refleja el principio de no devolución (*non-refoulement*).\n- **D) Incorrecta.** Solo la alternativa B es verdadera.",
+ "usage": {
+  "input_tokens": 288,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 400,
+  "output_tokens_details": {
+   "thinking_tokens": 96
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 96,
+ "stop_reason": "end_turn"
+}

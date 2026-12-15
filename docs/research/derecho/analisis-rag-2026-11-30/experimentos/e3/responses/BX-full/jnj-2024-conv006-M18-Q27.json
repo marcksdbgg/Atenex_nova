@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q27",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **Domicilio:** la habitación donde se hospedan los extranjeros está protegida por la inviolabilidad del domicilio. Nadie puede ingresar ni hacer registros sin autorización de quien lo habita o sin mandato judicial, salvo flagrante delito o muy grave peligro de su perpetración [a1]. En el caso, los ocupantes se negaron expresamente a dejar entrar a la Policía.\n- **Allanamiento:** el art. 214 CPP exige que el Fiscal solicite el allanamiento, fuera de los casos de flagrancia o peligro inminente. La solicitud debe precisar el lugar, la finalidad y las diligencias a practicar [a2]. En el caso la Policía forzó la puerta en un operativo, sin orden judicial y sin flagrancia, solo porque se \"conocía\" que vendían droga.\n- **Defensa:** el acta se firmó sin que entendieran el idioma ni contaran con intérprete. Esto afecta los derechos de información y defensa del art. 71 CPP [a5]. También se vulnera el derecho a usar el propio idioma mediante intérprete [p10].\n- **Prueba ilícita:** el juez no puede utilizar, directa ni indirectamente, pruebas obtenidas con vulneración del contenido esencial de los derechos fundamentales [a7]. Las pruebas así obtenidas carecen de efecto legal, y la inobservancia de una garantía constitucional no puede hacerse valer en perjuicio del procesado [a8]. Por eso lo hallado en el recinto no puede valorarse, lo que sustenta A.\n\nLas otras alternativas no proceden:\n- **B)** No hubo flagrancia. La flagrancia exige que el agente sea descubierto en la realización del hecho o que acabe de cometerlo (art. 259 CPP) [a3]. La Policía solo contaba con información previa.\n- **C)** No consta ninguna fuente independiente de la intervención ilegal. El hallazgo proviene directamente del ingreso ilícito.\n- **D)** Contradice la presunción de inocencia: toda persona es inocente mientras no se demuestre lo contrario con actividad probatoria de cargo obtenida con las debidas garantías [a9].",
+ "usage": {
+  "input_tokens": 18999,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1072,
+  "output_tokens_details": {
+   "thinking_tokens": 291
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 291,
+ "stop_reason": "end_turn"
+}

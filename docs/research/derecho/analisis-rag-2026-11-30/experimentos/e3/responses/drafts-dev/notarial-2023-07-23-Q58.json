@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q58",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Descarto A.** El impuesto a la renta grava las rentas de tercera categoría de toda empresa, incluidas las que explotan recursos naturales (TUO de la Ley del Impuesto a la Renta, D.S. 179-2004-EF, art. 1 y art. 28). No existe una exoneración general para denuncios mineros ni para aprovechamientos gasíferos. Además, la Ley Orgánica de Hidrocarburos (Ley 26221) y el régimen de los contratos de licencia o servicios someten al contratista al régimen tributario común. Por ejemplo, el art. 87 de la Ley 26221 regula el régimen del impuesto a la renta del contratista.\n\n- **Descarto B.** Las concesiones gasíferas (transporte y distribución de gas natural por ductos, D.S. 040-99-EM) no pagan \"regalías mineras no metálicas\". Esa regalía pertenece al régimen minero (Ley 29788). La retribución en hidrocarburos es la regalía contractual del art. 8 de la Ley 26221. Aun así, el operador sigue sujeto al impuesto a la renta, al IGV y a otros tributos, por lo que el notario sí debe pedir más documentación tributaria.\n\n- **Descarto C.** Las regalías mineras (Ley 29788, que modifica la Ley 28258) son deducibles como gasto para efectos del impuesto a la renta. Así lo dispone el art. 3 de la Ley 28258 y, en general, el principio de causalidad del art. 37 de la LIR. Además, presentar solo las regalías no basta para acreditar el cumplimiento tributario.\n\n- **Acepto D.** Quien aprovecha recursos naturales está sometido a la carga tributaria general. Esta incluye el impuesto a la renta (art. 1 y 28 de la LIR), las regalías propias del sector (Ley 28258 para minería; art. 8 de la Ley 26221 para hidrocarburos) y otros tributos, como el IGV (D.S. 055-99-EF). Por eso corresponde verificar cada tributo de manera específica. La diligencia del notario se apoya en el Decreto Legislativo 1049 (Ley del Notariado), que le exige verificar la legalidad del acto, y en las normas tributarias que rigen su actuación.",
+ "usage": {
+  "input_tokens": 645,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 811,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

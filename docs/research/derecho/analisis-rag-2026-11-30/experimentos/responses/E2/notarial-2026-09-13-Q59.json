@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q59",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\nLa alternativa C es incorrecta porque el plazo legal es de **quince (15) días útiles**, no de diez. Las demás alternativas sí se ajustan a la Ley N.° 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos).\n\n- **A) Correcta.** El art. 40 dispone que el notario mande publicar un extracto de la solicitud conforme al art. 13. Este último exige publicar una sola vez en el diario oficial y en otro de amplia circulación del lugar donde se realiza el trámite.\n- **B) Correcta.** La publicación da publicidad al procedimiento. Así, otros interesados con vocación hereditaria pueden apersonarse (art. 42) o formular oposición. Si hay oposición, el notario debe suspender el trámite y remitirlo al Poder Judicial (art. 6).\n- **C) Incorrecta.** Según el art. 43, el notario extiende el acta de declaración de herederos cuando han transcurrido **quince días útiles** desde la publicación del último aviso.\n- **D) Correcta.** El mismo art. 43 establece que ese plazo se computa desde la publicación del último aviso.",
+ "usage": {
+  "input_tokens": 425,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 830,
+  "output_tokens_details": {
+   "thinking_tokens": 418
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 418,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2026-09-13-Q34",
+ "text": "Respuesta: C\n\nNo hay obstáculo registral. La compraventa otorgada por los herederos se inscribe sin que antes se inscriba la sucesión en la partida del predio. Es el tracto sucesivo abreviado, que funciona como excepción a la aplicación estricta del principio.\n\n- **Regla general.** El art. 2015 del Código Civil exige que esté inscrito, \"o se inscriba\", el derecho de donde emana el acto. Basta entonces con que se inscriba en el mismo trámite.\n- **Norma que resuelve el caso.** El art. 104 del Reglamento de Inscripciones del Registro de Predios (Res. 097-2013-SUNARP/SN) trata la transferencia por sucesión. Solo exige verificar que la sucesión intestada, o la ampliación del asiento del testamento, esté inscrita en el Registro de Personas Naturales. Para ello basta indicar en la solicitud el número de partida y la oficina registral donde consta. La transferencia a los sucesores se inscribe en la partida del predio con ese asiento, sin pedir documentos adicionales. No hace falta inscripción previa de la sucesión en esa partida.\n- **Por qué no las demás.**\n  - A) No hay falta de publicidad formal. La sucesión sí consta inscrita en el Registro Personal.\n  - B) La fe pública registral (art. 2014 CC) protege al tercero adquirente de buena fe. No es un requisito de calificación ni un obstáculo para inscribir.\n  - D) La anotación preventiva no es requisito para inscribir esta compraventa.\n\nEsta conclusión se apoya en el texto del art. 104 y en mi conocimiento del tracto sucesivo abreviado. No encontré una disposición que use expresamente la palabra \"excepción\".",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "RIRP",
+    "numero": "104"
+   },
+   "chars": 64
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "transferencia otorgada por sucesores sucesión intestada inscrita Registro de Personas Naturales no requiere inscripción previa en partida del predio tracto sucesivo"
+   },
+   "chars": 8319
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1377,
+  "cache_creation_input_tokens": 9025,
+  "cache_read_input_tokens": 5434
+ },
+ "usd": 0.0374,
+ "latency_s": 10.7,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,56 @@
+{
+ "case_id": "notarial-2024-08-25-Q05",
+ "text": "Respuesta: C\n\n**Alternativa B (correcta).** El art. 58 LGS dice: «Sólo se podrá comunicar a terceros el programa una vez que se encuentre depositado en el Registro».\n\n**Alternativa D (correcta).** El art. 61 LGS fija el plazo de 18 meses desde el depósito del programa en el Registro. Lo dice para las ulteriores convocatorias de los fundadores, no con la redacción exacta de la alternativa. Es una paráfrasis aceptable.\n\n**Alternativa C (incorrecta).** El art. 59 LGS solo exige un certificado, extendido por duplicado y firmado por el representante de la empresa bancaria o financiera. Ese certificado acredita la suscripción y el pago, y un ejemplar se entrega al suscriptor. El artículo no lo califica como título valor ni como libremente negociable, y en esta fase no hay sociedad constituida ni acciones emitidas. Del art. 87, citado en uno de los análisis previos, solo recuerdo que regula los certificados provisionales de acciones. Esos certificados se transfieren por las reglas de la cesión de derechos, no como título valor. Por eso la afirmación de C es falsa.\n\n**Alternativa A (dudosa).** Aquí discrepo de los tres análisis previos, que no la verificaron. El art. 63 LGS exige, para adoptar todo acuerdo, la mayoría absoluta de las acciones *representadas*. Solo pide la mayoría absoluta de las acciones *suscritas* para modificar el programa de fundación. Tomada al pie de la letra, A también es inexacta, porque generaliza esa mayoría a todas las decisiones. Aun así, elijo C. Su falsedad es manifiesta, porque atribuye al certificado una naturaleza que ninguna norma le da. En A es más probable que el examinador haya leído mal el art. 63, que menciona literalmente «acciones suscritas». Es una conclusión de probabilidad, no certeza, y la discrepancia con A es el riesgo principal.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "59"
+   },
+   "chars": 859
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "60"
+   },
+   "chars": 386
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "58"
+   },
+   "chars": 448
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "63"
+   },
+   "chars": 1144
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "61"
+   },
+   "chars": 607
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 5149,
+  "cache_creation_input_tokens": 18717,
+  "cache_read_input_tokens": 34071
+ },
+ "usd": 0.0526,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

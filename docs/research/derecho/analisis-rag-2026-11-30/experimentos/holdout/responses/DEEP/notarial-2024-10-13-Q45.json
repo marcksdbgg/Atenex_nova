@@ -1,0 +1,54 @@
+{
+ "case_id": "notarial-2024-10-13-Q45",
+ "text": "Respuesta: A\n\n**Norma decisiva:** el art. 880 del Código Civil dice: «El heredero o legatario que fuere acreedor del causante, conserva los derechos derivados de su crédito, sin perjuicio de la consolidación que pudiera operar». Complementan el art. 1300, que admite la consolidación total o parcial, y el art. 1301, que regula el cese de la consolidación.\n\n- **I es correcta.** Repite el texto del art. 880: el heredero o legatario acreedor conserva los derechos derivados de su crédito.\n- **II es incorrecta.** El art. 880 habla de la consolidación «que pudiera operar», es decir, como una posibilidad. No la establece como efecto automático. Mientras la herencia siga indivisa, las deudas gravitan sobre la masa hereditaria (art. 871).\n- **III es incorrecta.** Ningún artículo dispone que, una vez pagado o asegurado el crédito, la relación original se extinga de forma definitiva y arrastre las garantías. El art. 1301 apunta en sentido contrario: si la consolidación cesa, la obligación extinguida renace con todos sus accesorios, sin perjuicio del derecho de terceros. Por eso la extinción no es «definitiva» como afirma el enunciado.\n\nSolo el enunciado I es correcto. Sobre III no hay norma expresa, así que mi conclusión descansa en lo que dice el art. 1301 y no en una regla que lo contradiga de forma literal.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "880"
+   },
+   "chars": 303
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1301"
+   },
+   "chars": 319
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "heredero o legatario acreedor del causante conserva los derechos derivados de su crédito consolidación"
+   },
+   "chars": 7479
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 880 Código Civil heredero acreedor del causante consolidación se pague o asegure el crédito extinción garantías"
+   },
+   "chars": 7388
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1300"
+   },
+   "chars": 179
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2401,
+  "cache_creation_input_tokens": 23666,
+  "cache_read_input_tokens": 34518
+ },
+ "usd": 0.045,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

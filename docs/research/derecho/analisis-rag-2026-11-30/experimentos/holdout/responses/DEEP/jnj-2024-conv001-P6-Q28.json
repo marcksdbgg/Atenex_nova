@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q28",
+ "text": "Respuesta: A\n\nLa obligación del mutuatario en el mutuo es una obligación de dar suma de dinero.\n\n- **Art. 1648 CC:** el mutuante entrega dinero o bienes consumibles \"a cambio de que se le devuelvan otros de la misma especie, calidad o cantidad\". Manuel Muro debe, entonces, restituir el capital de 1 millón de soles en 360 cuotas.\n- **Art. 1663 CC:** el mutuatario debe abonar intereses al mutuante, salvo pacto distinto. Los intereses son también una prestación de dar dinero.\n- **Hipoteca:** la garantía hipotecaria asegura precisamente esa obligación pecuniaria. El Pleno Casatorio sobre ejecución de garantías (Cas. 2402-2012-Lambayeque) señala que lo más frecuente es que la hipoteca garantice obligaciones de pago de sumas de dinero.\n\nLa cláusula de contratar un seguro es una prestación accesoria de hacer, impuesta por el banco como condición del crédito. No cambia la naturaleza de la obligación del mutuo, que la pregunta pide en singular. Por eso descarto D, y también B y C. Esta conclusión se apoya en los arts. 1648 y 1663 del Código Civil y en la doctrina de las obligaciones. No encontré jurisprudencia vinculante que trate este caso concreto.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "mutuo obligación del mutuatario restituir obligación de dar suma de dinero naturaleza"
+   },
+   "chars": 7703
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1663"
+   },
+   "chars": 145
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 956,
+  "cache_creation_input_tokens": 19333,
+  "cache_read_input_tokens": 15420
+ },
+ "usd": 0.0305,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

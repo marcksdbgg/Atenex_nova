@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q34",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **A es correcta.** El art. 193 de la LGS dispone que, cuando se designe gerente a una persona jurídica, esta debe nombrar a una persona natural que la represente. El texto recuperado de ese artículo está cortado ([p2]). Los fragmentos sobre liquidadores [p1] solo remiten a las responsabilidades del gerente de la sociedad anónima. Admitir como gerente a una persona jurídica es, por tanto, norma expresa. La pregunta habla del «gerente» designado conforme al art. 185, y el gerente general es uno de ellos ([a1]; art. 193 en [p2]).\n- **B es incorrecta.** El art. 191 hace responsable al gerente solidariamente con los directores solo si participa en actos que den lugar a su responsabilidad o si, conociéndolos, no informa al directorio o a la junta ([p2]). No existe una responsabilidad solidaria automática por la no convocatoria a junta general. El art. 113 asigna la convocatoria al directorio ([a2]), y el art. 190 enumera las responsabilidades propias del gerente ([a5]).\n- **C es incorrecta.** El art. 187 permite remover al gerente en cualquier momento, por el directorio o por la junta, sin exigir causa. Además declara nula la disposición que imponga irrevocabilidad o una mayoría superior a la absoluta ([p20]).\n- **D y E quedan descartadas,** porque A es correcta y B y C no lo son.",
+ "usage": {
+  "input_tokens": 14597,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 939,
+  "output_tokens_details": {
+   "thinking_tokens": 421
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 421,
+ "stop_reason": "end_turn"
+}

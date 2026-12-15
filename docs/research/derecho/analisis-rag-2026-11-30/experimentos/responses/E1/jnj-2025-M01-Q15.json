@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q15",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento normativo:** Código Procesal Civil peruano, artículo 85. Este artículo regula la acumulación objetiva originaria y establece como requisitos que las pretensiones sean de competencia del mismo juez, que no sean contrarias entre sí, salvo que sean propuestas en forma subordinada o alternativa, y que sean tramitables en la misma vía procedimental.\n\n**Justificación breve:**\n- El inciso 2 del artículo 85 del CPC dispone que las pretensiones no deben ser contrarias entre sí, salvo que se propongan en forma subordinada o alternativa. Esta es la excepción que consulta la pregunta.\n- En la acumulación subordinada, el juez solo examina la pretensión subordinada si desestima la principal. En la alternativa, el demandado elige cuál cumplir. En ambos casos no se pide que se amparen a la vez las pretensiones incompatibles, por lo que se permite su acumulación.\n- Las demás opciones no sirven. Plantear las pretensiones de forma simultánea (A) no elimina la incompatibilidad. Interponerlas en días distintos (B) no es una forma de acumulación. Renunciar a una de ellas (D) elimina la acumulación, no la hace posible.",
+ "usage": {
+  "input_tokens": 306,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 439,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

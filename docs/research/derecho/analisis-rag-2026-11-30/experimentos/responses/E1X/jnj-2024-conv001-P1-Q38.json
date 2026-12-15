@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q38",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación (Código Civil peruano de 1984):**\n\n- **B es correcta.** La prohibición de adquirir derechos reales por contrato, legado o subasta pública, directa o indirectamente o por persona interpuesta, a quienes por ley o acto de autoridad pública administran bienes ajenos respecto de esos bienes, corresponde al régimen general de los contratos. Creo que es el art. 1366, pero no estoy seguro del número. El texto de la alternativa coincide con esa regla.\n- **A es incorrecta.** El art. 1359 dispone que no hay contrato mientras las partes no estén conformes sobre todas sus estipulaciones, aunque la discrepancia sea secundaria. La discrepancia no se integra como condición suspensiva.\n- **C es incorrecta.** El art. 1372 establece que la rescisión se declara judicialmente, pero los efectos de la sentencia se retrotraen al momento de la celebración del contrato, no al de la demanda.\n- **D es incorrecta.** Según los arts. 1392 y 1393, las cláusulas generales de contratación las aprueba la autoridad administrativa, no el Congreso. Una vez aprobadas, se incorporan automáticamente a los contratos que se celebren con arreglo a ellas.",
+ "usage": {
+  "input_tokens": 392,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 7838,
+  "output_tokens_details": {
+   "thinking_tokens": 7392
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 7392,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q27",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El cheque es el título valor que contiene una orden de pago pura y simple. La emite el girador contra una empresa del sistema financiero autorizada, con fondos disponibles en una cuenta (de cuenta corriente) abierta a su nombre. Así lo regula la **Ley de Títulos Valores, Ley N.º 27287**, en el Libro Segundo, dedicado al cheque. Lo define en el **art. 171** y desarrolla sus requisitos formales y su emisión en los artículos siguientes. Según tengo entendido, la exigencia de una \"orden pura y simple de pagar una suma determinada de dinero\" figura entre esos requisitos, pero no puedo asegurar el número exacto de esos artículos.\n\nLas demás alternativas son incorrectas:\n- **A) Pagaré:** contiene una promesa de pago del emitente, no una orden dirigida a un tercero (Ley 27287, arts. 158 y ss.).\n- **C) Certificado bancario:** no es la figura que describe el enunciado, porque no es una orden de pago contra fondos en cuenta.\n- **D) Letra de cambio:** contiene un mandato de pago al girado, pero este no es necesariamente una entidad financiera y no exige fondos en cuenta (Ley 27287, arts. 117 y ss.).",
+ "usage": {
+  "input_tokens": 354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1816,
+  "output_tokens_details": {
+   "thinking_tokens": 1354
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1354,
+ "stop_reason": "end_turn"
+}

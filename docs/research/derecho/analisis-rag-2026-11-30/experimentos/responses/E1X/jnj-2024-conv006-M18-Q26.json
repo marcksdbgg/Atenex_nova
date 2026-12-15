@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q26",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El Acuerdo/Sentencia Plenaria N.° 1-2005/DJ-301-A, al interpretar el artículo 188 del Código Penal (robo: apoderarse ilegítimamente de un bien mueble total o parcialmente ajeno, sustrayéndolo del lugar donde se encuentra, mediante violencia o amenaza), adopta la **teoría de la ablatio**. Según esta teoría, el delito se consuma cuando el agente sustrae el bien y lo traslada fuera de la esfera de custodia de la víctima, con la posibilidad real de disponer de él, aunque sea potencialmente. No exige el apoderamiento definitivo (ilatio) ni basta el mero contacto con el bien (aprehensio) o su simple desplazamiento (amotio).\n\nEn el caso, los sujetos arrebataron el bolso y el celular bajo amenaza con un arma blanca (art. 188 y, por la pluralidad de agentes y el uso de arma, art. 189 CP), huyeron y salieron de la vista de Roxana. Con ello obtuvieron disponibilidad potencial sobre los bienes, de modo que el robo ya estaba consumado cuando fueron perseguidos y capturados unos 40 minutos después.\n\nCito de memoria el contenido de este plenario y no he podido verificar el texto del acuerdo.",
+ "usage": {
+  "input_tokens": 580,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1754,
+  "output_tokens_details": {
+   "thinking_tokens": 1274
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1274,
+ "stop_reason": "end_turn"
+}

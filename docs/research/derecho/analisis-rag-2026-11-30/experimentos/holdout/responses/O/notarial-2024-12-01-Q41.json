@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q41",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nLa Administración no ejerce control difuso, pero sí está vinculada por la interpretación constitucional del Tribunal Constitucional. Por eso puede dejar de aplicar una ley cuando el TC ya la inaplicó por inconstitucional en un caso sustancialmente igual.\n\n- **Constitución, art. 138 (segundo párrafo):** atribuye el control difuso (preferir la Constitución sobre la ley) solo a los jueces. La Administración no tiene esa competencia.\n- **STC Exp. N.° 04293-2012-PA/TC (caso Consorcio Requena, 2014):** dejó sin efecto el precedente del Exp. N.° 03741-2004-AA/TC (caso Salazar Yarlenque), que permitía a los tribunales administrativos ejercer control difuso. Esto descarta que la Administración pueda inaplicar leyes por su propia evaluación de inconstitucionalidad.\n- **Nuevo Código Procesal Constitucional (Ley 31307), art. VII del Título Preliminar:** dispone que jueces y poderes públicos interpretan y aplican las leyes según la interpretación del TC. Esta norma, que no menciona expresamente a la Administración, lo hace a través de los «poderes públicos». Además, la propia sentencia Consorcio Requena señala que la Administración debe aplicar la jurisprudencia del TC. De ahí la salvedad de la alternativa D: cuando el TC ya declaró inaplicable la ley en un caso sustancialmente igual, la Administración sigue esa decisión. No hace un control difuso propio.\n\nLas demás alternativas son incorrectas por estas razones:\n\n- **A:** la Administración sí interpreta la Constitución. Toda autoridad está sujeta a ella según el art. 51 de la Constitución y el principio de legalidad del art. IV.1.1 del TUO de la Ley 27444.\n- **B:** aplicar leyes constitucionales es precisamente su función ordinaria.\n- **C:** es absoluta, porque ignora el efecto vinculante de la jurisprudencia constitucional.",
+ "usage": {
+  "input_tokens": 301,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1421,
+  "output_tokens_details": {
+   "thinking_tokens": 689
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 689,
+ "stop_reason": "end_turn"
+}

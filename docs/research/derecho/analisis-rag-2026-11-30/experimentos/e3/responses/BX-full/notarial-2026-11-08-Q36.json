@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q36",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El artículo 1 de la Ley 25129 dispone que los trabajadores de la actividad privada cuyas remuneraciones no se regulan por negociación colectiva perciben el equivalente al 10% del ingreso mínimo legal por todo concepto de asignación familiar [p2][p6]. La Resolución Ministerial 091-92-TR sustituyó el ingreso mínimo legal por la Remuneración Mínima Vital, de modo que el monto es el 10% de la RMV [p12].\n- El artículo 2 de la Ley otorga el derecho a quien tenga a su cargo uno o más hijos menores de 18 años. Si el hijo, al llegar a la mayoría de edad, cursa estudios superiores o universitarios, el beneficio se extiende hasta que termine esos estudios, con un máximo de 6 años posteriores a los 18, es decir, hasta los 24 años [p6]. El artículo 6 del D.S. 035-90-TR repite esta regla [p3][p4].\n- B es incorrecta porque la base es el 10% de la RMV y no de la remuneración mensual [p2][p3].\n- C es incorrecta porque la asignación es un único monto del 10% de la RMV por trabajador, y ninguna de las normas citadas lo multiplica por el número de hijos [p2][p6].\n- D es incorrecta porque la Ley no distingue entre entidades públicas y privadas. Además, la extensión está limitada a 6 años después de la mayoría de edad [p6].",
+ "usage": {
+  "input_tokens": 13983,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 746,
+  "output_tokens_details": {
+   "thinking_tokens": 224
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 224,
+ "stop_reason": "end_turn"
+}

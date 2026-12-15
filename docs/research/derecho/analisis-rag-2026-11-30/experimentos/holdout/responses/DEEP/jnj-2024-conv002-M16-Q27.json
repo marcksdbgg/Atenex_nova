@@ -1,0 +1,52 @@
+{
+ "case_id": "jnj-2024-conv002-M16-Q27",
+ "text": "Respuesta: C\n\nEsta respuesta se apoya en el TUO de la Ley 30364 y en su Reglamento. No pude localizar el texto que diga literalmente que la omisión de la ficha no vicia lo actuado. Por eso elijo C en parte por descarte y en parte por conocimiento propio.\n\n- **Descarte de A.** La ficha no es optativa. El art. 17 del TUO dice que la fiscalía penal o de familia \"aplica la ficha de valoración de riesgo\". El art. 28.1 del Reglamento añade que la aplica \"bajo responsabilidad\". El art. 43 del TUO (art. 28 de la Ley 30364) impone la misma obligación a la PNP, al Ministerio Público y al Poder Judicial.\n- **Descarte de B.** El enunciado parte de que la omisión no vicia lo actuado, y el propio sistema lo confirma. El juzgado de familia también \"aplica la ficha de valoración de riesgo\" (art. 18 del TUO). Además, el art. 36.6 del Reglamento le permite resolver \"con ficha de valoración de riesgo o sin ella\". Por último, el art. 19.b del TUO prevé el caso en que no puede determinarse el riesgo: el juzgado resuelve en 48 horas. La falta de ficha genera responsabilidad funcional del fiscal, pero no anula la denuncia, las diligencias ni la remisión en 24 horas.\n- **Descarte de D.** El Fiscal no aplica la ficha \"una vez iniciado el proceso judicial\". La aplica al recibir la denuncia, antes de remitir los actuados al juzgado en 24 horas (arts. 17 del TUO y 28.1 del Reglamento).\n- **Por qué C.** Si el Ministerio Público no aplicó la ficha, la omisión se subsana en sede judicial. Es el Juzgado de Familia Especializado en Violencia el que dispone su aplicación, mediante resolución, y dicta las medidas de protección. Esto se apoya en que el juzgado también aplica la ficha (art. 18 del TUO), en que puede resolver con o sin ella (art. 36.6 del Reglamento) y en que debe agotar las acciones para otorgar las medidas (art. 32 del Reglamento).",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "ficha de valoración de riesgo omisión no invalida lo actuado Ley 30364 reglamento"
+   },
+   "chars": 8395
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "15"
+   },
+   "chars": 2044
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ministerio Público recibe la denuncia aplica ficha de valoración de riesgo remite al juzgado de familia 24 horas; la falta de ficha no invalida lo actuado"
+   },
+   "chars": 8357
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "juzgado de familia dicta medidas de protección con ficha de valoración de riesgo o sin ella; no aplicación de la ficha no vicia validez"
+   },
+   "chars": 8237
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Artículo 28 Actuación del Ministerio Público ante recepción de una denuncia 28.2 28.3 ficha de valoración no vicia"
+   },
+   "chars": 7952
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2906,
+  "cache_creation_input_tokens": 33250,
+  "cache_read_input_tokens": 66128
+ },
+ "usd": 0.0627,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

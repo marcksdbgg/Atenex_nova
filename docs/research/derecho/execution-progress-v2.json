@@ -5247,7 +5247,7 @@
     "claude_api_spend_usd": 0.921,
     "held_out": false
   },
-  "claude_api_spend_total_usd": 76.546,
+  "claude_api_spend_total_usd": 161.5376,
   "chat_vs_atenex_v2": {
     "status": "Verified",
     "root": "experiments/chat-vs-atenex-v2",
@@ -5291,7 +5291,7 @@
     "hardware_note": "qwen3:8b num_ctx 32768 offloads 46% to CPU on RTX 4060 8 GB (2 tok/s); 16384 used",
     "spend_usd": 1.949
   },
-  "claude_api_cap_usd": 85.0,
+  "claude_api_cap_usd": 170.0,
   "user_authorizations_2026_11_14": {
     "status": "Verified",
     "source": "user in chat, 2026-11-14",
@@ -5319,5 +5319,33 @@
     "results": "docs/research/derecho/resultados/40-examenes-oficiales.md",
     "headline": "ATX-SONNET 86.3% vs CHAT-GPT-0 94.3% and CHAT-CL-0 92.7% (424 items); ATX-SONNET - SONNET-0 +0.5 pp not shown",
     "freeze_answers_sha256": "be6a7719d4efa1d0c67e088e6f879cb83801b579b524b80a99faeb6359392ce3"
+  },
+  "rag_analysis_phase1_2026_12_15": {
+    "status": "Verified",
+    "date": "2026-12-15",
+    "spend_usd": 4.2989,
+    "spend_source": "docs/research/derecho/analisis-rag-2026-11-30/experimentos/ledger.json (usage reported by the API at batch/standard prices)",
+    "authorization": "user 2026-12-15: E1+E2+E4, ~USD 5",
+    "results": "docs/research/derecho/analisis-rag-2026-11-30/experimentos/README.md",
+    "headline": "Closed-book on the seeded half (212): Sonnet 5.5 effort high 94.8% (+7.1 pp vs SONNET-0, p=0.00027), Opus 5.5 medium 96.2%; citation error ATX 6.0% vs GPT 10.9% vs CL 24.3% (Haiku judge)"
+  },
+  "rag_analysis_phase2_e3_2026_12_15": {
+    "status": "Verified",
+    "date": "2026-12-15",
+    "spend_usd": 23.0639,
+    "spend_source": "docs/research/derecho/analisis-rag-2026-11-30/experimentos/e3/ledger.json (usage reported by the API at batch/standard prices)",
+    "authorization": "user 2026-12-15: «Amplía el presupuesto» (no amount); E3 cap set to USD 25 and recorded in e3.py",
+    "results": "docs/research/derecho/analisis-rag-2026-11-30/experimentos/e3/README.md",
+    "headline": "424 test items: E3-BX (Sonnet 5.5 xhigh + structural articles from draft + 12k pack + contract v3) 399/424 94.1% vs Sonnet high closed-book 389 (+2.4 pp, p=0.052); V2 vote (E1X+E2+E3-BX) 401 94.6% (+2.8 pp vs E1, 13/1, p=0.0018; +1.9 vs Claude.ai p=0.039; =ChatGPT 400); V3 = vote + deep path (Sonnet xhigh agent with corpus search tools on 72 key-free triggered items) 402/424 94.8% (deep path +3/-2 on triggered items, not significant; exploratory trigger)"
+  },
+  "rag_analysis_phase3_holdout_2026_12_15": {
+    "status": "Verified",
+    "date": "2026-12-15",
+    "spend_usd": 57.6287,
+    "spend_source": "docs/research/derecho/analisis-rag-2026-11-30/experimentos/holdout/ledger.json (usage reported by the API at batch prices)",
+    "authorization": "user 2026-12-15: «USD 50, los 1 030»; raised to 60 by the user («Yes, cap 60») for the deep path",
+    "results": "docs/research/derecho/analisis-rag-2026-11-30/experimentos/holdout/README.md",
+    "freeze_sha256": "bc463747787bed0ed68541465cfa7cab0947f2fe326ca41f7d71e9daef847fda",
+    "headline": "exams-holdout-v1, 1031 scorable unseen items, keys sealed until freeze: ATX (vote Sonnet high + Opus medium + BX, deep path on 319 uncertain items, expanded corpus v2) 862/1031 83.61% vs Sonnet high closed 811 78.66% (+4.95 pp, CI [3.0,7.0], 79/28, p=8.4e-7; cluster CI [2.9,7.0]); BX vs Sonnet +3.10 pp p=0.0041 (Holm sig.); ATX vs Opus medium closed 849 82.35% +1.26 pp p=0.18 (n.s.). Notarial 93.3% vs 85.5/90.2; JNJ 79.7% vs 75.9/79.2. Deep path run via Message Batches (one batch per turn), latency not measured."
   }
 }

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M13-Q31",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nLa alternativa D es la incorrecta porque la indagación patrimonial la dirige el **Fiscal Especializado**, no el Juez Especializado.\n\n- **Decreto Legislativo N.º 1373**, Ley de Extinción de Dominio, **artículo 12**: el proceso tiene **dos etapas**, la de **indagación patrimonial** y la **judicial**. Esto sustenta la alternativa A.\n- **Artículo 12.1 del D. Leg. 1373**, concordado con su **Reglamento (D.S. N.º 007-2019-JUS)**: la indagación patrimonial está a cargo del **Fiscal Especializado** en extinción de dominio. Él identifica los bienes, reúne los elementos de convicción y, de ser el caso, presenta la demanda. La Policía puede apoyarle, pero la dirección es fiscal. Esto sustenta la alternativa B y descarta la D.\n- **Artículo 12.2 del D. Leg. 1373**: la etapa judicial **inicia con la admisión a trámite de la demanda** por el **Juzgado Especializado**. Comprende la audiencia inicial, la audiencia de actuación de medios probatorios y la sentencia. Esto sustenta la alternativa C.\n\nEn este esquema, el juez solo interviene en la etapa de indagación para autorizar medidas cautelares o actos que limiten derechos, a pedido del fiscal (**artículo 15 del D. Leg. 1373**). No dirige la indagación.",
+ "usage": {
+  "input_tokens": 708,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 741,
+  "output_tokens_details": {
+   "thinking_tokens": 216
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 216,
+ "stop_reason": "end_turn"
+}

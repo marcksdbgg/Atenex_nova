@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q17",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl concepto descrito corresponde a la **partida registral**, que no figura entre las opciones A, B y C. Por eso la alternativa correcta es \"Ninguna de las opciones anteriores es correcta\".\n\n- **Fundamento:** el Reglamento General de los Registros Públicos (Resolución N.° 126-2012-SUNARP/SN) define la partida registral como la unidad de registro conformada por los asientos de inscripción, organizados sobre la base de la determinación del bien o de la persona susceptible de inscripción. Recuerdo que esta definición está en el artículo 7, pero no puedo confirmar con certeza el número.\n- **Por qué no son las otras opciones:**\n  - Los títulos conexos son títulos distintos que se relacionan con otro título pendiente de calificación.\n  - La escritura pública es un instrumento notarial que sirve de título para inscribir.\n  - El título archivado es el conjunto de documentos que sustentó una inscripción y que se conserva en el archivo registral.",
+ "usage": {
+  "input_tokens": 260,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 830,
+  "output_tokens_details": {
+   "thinking_tokens": 480
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 480,
+ "stop_reason": "end_turn"
+}

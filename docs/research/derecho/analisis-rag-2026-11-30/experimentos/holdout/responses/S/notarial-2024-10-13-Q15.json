@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q15",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:**\n\n- **A es correcta.** El juez del segundo proceso debe garantizar la tutela jurisdiccional efectiva de Graciela (art. I del Título Preliminar del CPC y art. 139.3 de la Constitución). Graciela tiene derecho a que se examine su pretensión de indemnización.\n\n- **B es correcta.** Probar que existe otro proceso en trámite es pertinente para evaluar una eventual litispendencia (arts. 188 y 190 del CPC). Por eso el juez puede admitir el medio probatorio. La exhibición de expedientes o documentos se rige por los arts. 260 y ss. del CPC.\n\n- **C es incorrecta.** Que un expediente esté en trámite no impide ofrecerlo ni exhibirlo como medio de prueba. No hay norma que lo prohíba, y se pueden obtener copias certificadas. Rechazar la prueba por ese motivo carece de sustento legal.\n\n- **D es correcta.** La litispendencia exige que haya dos procesos en trámite con las mismas partes, el mismo petitorio y el mismo interés para obrar (arts. 446.6 y 452 del CPC). El juez debe verificar esa triple identidad. Aquí el primer proceso reclama el pago de una suma por incumplimiento y el segundo reclama una indemnización de daños y perjuicios. Los petitorios son distintos, por lo que probablemente no hay litispendencia.",
+ "usage": {
+  "input_tokens": 726,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1812,
+  "output_tokens_details": {
+   "thinking_tokens": 1305
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1305,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q23",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El artículo 105 de la Constitución establece que tienen preferencia los proyectos enviados por el Poder Ejecutivo con carácter de urgencia. El Congreso no los aprueba automáticamente ni los exonera del trámite [a1][p10][p16].\n- El mismo artículo dispone que ningún proyecto puede sancionarse sin dictamen previo de la comisión dictaminadora, salvo excepción señalada en el reglamento [a1][p10].\n- Tras la reforma de la Ley N° 31988, el artículo 105 añade que toda ley debe ser votada en su respectiva cámara y que los proyectos se dictaminan en las comisiones respectivas [a1][p16]. Esa reforma entra en vigor a partir de las próximas elecciones generales [a1]. Las elecciones generales de 2026 son anteriores al 08/11/2026, así que a esa fecha rige el esquema bicameral. Esta última conclusión es inferencia mía, no consta en los textos [conocimiento propio].\n- A y C quedan descartadas porque la urgencia solo da preferencia en la agenda, no exime de debate ni de dictamen.\n- D es incorrecta porque el trámite no depende de ninguna mayoría del Consejo de Ministros. Al Consejo le corresponde aprobar los proyectos que el Presidente somete al Congreso, pero eso es previo a la remisión [p8].",
+ "usage": {
+  "input_tokens": 14706,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 592,
+  "output_tokens_details": {
+   "thinking_tokens": 100
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 100,
+ "stop_reason": "end_turn"
+}

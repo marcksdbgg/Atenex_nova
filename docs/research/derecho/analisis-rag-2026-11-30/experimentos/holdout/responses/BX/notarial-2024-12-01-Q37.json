@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q37",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **B es incorrecta.** El artículo 1300 dice que la consolidación puede producirse respecto de toda la obligación o de parte de ella [a1].\n- **A es incorrecta.** Según el artículo 1301, la obligación extinguida renace con todos sus accesorios. Eso se refiere a los accesorios que la consolidación había extinguido junto con la obligación. No abarca los que ya se habían extinguido antes de ella [a2].\n- **C es correcta.** El artículo 1301 establece que el renacimiento de la obligación opera «sin perjuicio del derecho de terceros». Por eso los derechos que los terceros adquirieron mientras duró la consolidación se mantienen inafectados [a2].\n- **D es incorrecta,** porque C sí es correcta.",
+ "usage": {
+  "input_tokens": 12564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 505,
+  "output_tokens_details": {
+   "thinking_tokens": 230
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 230,
+ "stop_reason": "end_turn"
+}

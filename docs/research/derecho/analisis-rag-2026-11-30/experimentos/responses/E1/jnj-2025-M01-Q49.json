@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q49",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nJustificación: El artículo 7, literal b) de la Ley N.° 30364 (Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar) define como sujetos de protección, además de las mujeres durante todo su ciclo de vida, a los integrantes del grupo familiar. El texto vigente (según el D. Leg. 1386) comprende a:\n\n- Cónyuges, excónyuges, convivientes y exconvivientes.\n- Padrastros y madrastras.\n- Quienes tengan hijas o hijos en común.\n- Ascendientes y descendientes por consanguinidad, adopción o afinidad.\n- Parientes colaterales hasta el cuarto grado de consanguinidad o adopción y segundo grado de afinidad.\n- Quienes habiten en el mismo hogar, siempre que no medien relaciones contractuales o laborales al momento de producirse la violencia.\n\nDescarto las demás opciones por estos errores:\n\n- A) Habla de afinidad hasta el cuarto grado (el máximo es el segundo) y omite varios supuestos.\n- B) y C) Dicen \"siempre que medien\" relaciones contractuales o laborales, cuando la norma exige que no medien. Además, B omite a los excónyuges y exconvivientes, y C omite a padrastros y madrastras.\n\nLa opción D reproduce fielmente el texto del artículo 7, literal b) de la Ley N.° 30364.",
+ "usage": {
+  "input_tokens": 814,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 511,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

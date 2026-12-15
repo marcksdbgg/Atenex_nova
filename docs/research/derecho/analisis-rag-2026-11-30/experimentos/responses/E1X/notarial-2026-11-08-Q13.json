@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q13",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: D**\n\n**Fundamento:** el TUO de la Ley del Procedimiento Administrativo General (Ley 27444), aprobado por D.S. 004-2019-JUS, regula el inicio del procedimiento en su Título IV, Capítulo I. Su art. 114 dispone que el procedimiento administrativo es promovido de oficio por el órgano competente o a instancia del administrado, salvo que por mandato legal expreso la iniciativa esté reservada a este último. Cito de memoria el número de artículo, que conviene verificar. La definición general de procedimiento administrativo está en el art. 29.\n\n- **A) Incorrecta.** El procedimiento no se inicia únicamente a pedido de parte, porque también puede iniciarse de oficio.\n- **B) Incorrecta.** La ley no exige en todos los casos publicar el inicio del procedimiento en el Diario Oficial El Peruano. Lo que se publica son, por ejemplo, las normas o los TUPA, no cada procedimiento que se inicia.\n- **C) Incorrecta.** Los procedimientos de gravamen, como el sancionador, se inician de oficio. Los clásicos a pedido de parte son los de petición o de prestación, es decir, los de aprobación automática y evaluación previa (arts. 31 y 32 TUO LPAG), que el administrado promueve en interés particular (art. 118).\n- **D) Correcta.** Ninguna de las anteriores es verdadera.",
+ "usage": {
+  "input_tokens": 266,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3756,
+  "output_tokens_details": {
+   "thinking_tokens": 3248
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 3248,
+ "stop_reason": "end_turn"
+}

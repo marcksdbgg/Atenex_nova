@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q19",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\nLa transacción es un acto de disposición. Para transigir no basta un poder general; quien represente a la empresa debe tener facultad especial o expresa para ello.\n\n- **Por qué B es correcta.** El art. 155 del Código Civil establece que el poder general solo comprende los actos de administración y que el poder especial comprende los actos para los que ha sido conferido. Por su naturaleza dispositiva, la transacción exige facultad especial. Así lo confirman el art. 167, inc. 3 del Código Civil (exige autorización expresa para celebrar transacciones) y el art. 75 del Código Procesal Civil (exige facultades especiales para transigir).\n\n- **Por qué A es incorrecta.** El art. 1304 del Código Civil solo exige que la transacción conste por escrito, bajo sanción de nulidad, o se presente en petición al juez. No requiere legalización notarial de firmas.\n\n- **Por qué C es incorrecta.** Aquí la transacción es extrajudicial y preventiva, porque el proceso aún no se ha iniciado. No necesita aprobación judicial. La homologación judicial solo procede cuando ya hay un proceso en trámite (arts. 334 a 337 del Código Procesal Civil).\n\n- **Por qué D es incorrecta.** El segundo párrafo del art. 1302 del Código Civil permite expresamente que, con las concesiones recíprocas, se creen, regulen, modifiquen o extingan relaciones distintas de las que fueron objeto de la controversia.",
+ "usage": {
+  "input_tokens": 389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1017,
+  "output_tokens_details": {
+   "thinking_tokens": 493
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 493,
+ "stop_reason": "end_turn"
+}

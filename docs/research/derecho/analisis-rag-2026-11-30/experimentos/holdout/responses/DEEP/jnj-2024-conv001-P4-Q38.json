@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q38",
+ "text": "Respuesta: A\n\nLas alternativas se distinguen por si la discriminación salarial se define en abstracto (C) o se determina con un análisis concreto de las circunstancias (A). Las fuentes consultadas respaldan el análisis concreto. No encontré una fuente que diga literalmente «caso por caso», así que esa expresión es mi síntesis del criterio.\n\n- **Constitución, arts. 2.2 y 26.1:** protegen la igualdad y la no discriminación, y la igualdad de oportunidades en la relación laboral. El Tribunal Constitucional reitera que no toda desigualdad es discriminación. Solo lo es el trato desigual sin justificación objetiva y razonable, y para saberlo hay que comparar dos situaciones concretas (tertium comparationis), como en las STC 00048-2004-PI/TC y 00419-2022-PA/TC.\n- **Pleno Jurisdiccional Nacional Laboral:** «No toda diferencia de trato remunerativo supone una discriminación salarial». Esta opera cuando la diferencia se basa en motivos prohibidos (Convenio 111 de la OIT, art. 1; Constitución, art. 2.2) o carece de justificación objetiva.\n- **Ley 30709 y su Reglamento (D.S. 002-2018-TR):** el art. 6 admite remuneraciones distintas dentro de una misma categoría cuando se justifican en criterios objetivos, como antigüedad, desempeño o negociación colectiva. Esto exige evaluar cada situación.\n\nDescarto las demás:\n- **B** es falsa. La comparación entre trabajadores de una misma empresa es el escenario típico de la discriminación salarial.\n- **D** es falsa. La Ley 30709 y su Reglamento rigen en el régimen laboral privado.\n- **C** describe el contenido del principio de igualdad, no a la discriminación. Discriminar es tratar desigual a los iguales sin justificación, así que como definición de discriminación salarial es inexacta.\n\nEl caso del enunciado (convenio de un sindicato minoritario extendido a no afiliados) se apoya en el VIII Pleno Jurisdiccional Supremo Laboral y en la Casación 12901-2014. Ese pleno permite que el empleador decida unilateralmente extender el convenio, siempre que se trate de beneficios más favorables. Esa conclusión no cambia la respuesta a esta pregunta.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "discriminación salarial trato igual a los iguales y desigual a los desiguales convenio colectivo sindicato minoritario extensión a no afiliados"
+   },
+   "chars": 7717
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "discriminación remunerativa Ley 30709 definición criterios objetivos caso por caso"
+   },
+   "chars": 8479
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "discriminación salarial en una misma empresa igual remuneración por trabajo de igual valor justificación objetiva y razonable casación laboral"
+   },
+   "chars": 7977
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Constitucional discriminación salarial tratar igual a los iguales y desigual a los desiguales remuneración"
+   },
+   "chars": 7694
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2110,
+  "cache_creation_input_tokens": 32080,
+  "cache_read_input_tokens": 42682
+ },
+ "usd": 0.0549,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

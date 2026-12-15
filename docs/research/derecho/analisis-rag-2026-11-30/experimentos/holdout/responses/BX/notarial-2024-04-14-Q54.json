@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q54",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- Mariana alega que el documento es falso y que ella no lo firmó. Eso es un cuestionamiento de autenticidad, que se canaliza mediante tacha. El artículo 242 prevé la tacha fundada por falsedad del documento [a1]. El artículo 256 permite el cotejo cuando \"se tacha o no se reconoce una copia o un documento privado original\" [p9]. Según el artículo 300 del CPC, la tacha procede contra testigos, documentos y medios probatorios atípicos, mientras que la oposición procede contra la exhibición, la pericia, la inspección judicial y los medios atípicos [conocimiento propio]. Por eso C es incorrecta.\n- B es incorrecta. El artículo 236 dispone que la legalización o certificación de un documento privado no lo convierte en público [p5]. Un contrato de mutuo es un documento privado, aunque su copia haya sido legalizada. El artículo 235 solo reconoce como públicos los documentos otorgados por funcionario público o ante o por notario, según la ley de la materia [a4].\n- A es incorrecta. Por la misma razón del artículo 236, la copia legalizada sigue siendo documento privado [p5].",
+ "usage": {
+  "input_tokens": 13565,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 692,
+  "output_tokens_details": {
+   "thinking_tokens": 273
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 273,
+ "stop_reason": "end_turn"
+}

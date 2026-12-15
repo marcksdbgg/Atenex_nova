@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q24",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl último párrafo del artículo 200 de la Constitución dispone que el hábeas corpus y el amparo no se suspenden durante los regímenes de excepción. En esos casos, el juez solo examina la razonabilidad y la proporcionalidad del acto restrictivo de los derechos afectados. Añade expresamente: «No corresponde al juez cuestionar la declaración del estado de emergencia ni de sitio» [a4][p3].\n\nPor eso, el juez constitucional no puede controlar la constitucionalidad del decreto supremo que declara el estado de emergencia. Sí podría evaluar, en un caso concreto, una restricción específica a la libertad personal o de tránsito.\n\nDescarto las otras alternativas:\n- **C:** el enunciado supone que los efectos del decreto no se suspendieron. Si siguen vigentes, no hay cese de la agresión ni sustracción de la materia (cf. art. 1 del Código Procesal Constitucional [a1]).\n- **A y B:** la razón de la improcedencia no es la ausencia de afectación en abstracto o en concreto. Es el límite expreso que fija el artículo 200 al control judicial de la declaratoria misma [a4].",
+ "usage": {
+  "input_tokens": 16167,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 705,
+  "output_tokens_details": {
+   "thinking_tokens": 288
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 288,
+ "stop_reason": "end_turn"
+}

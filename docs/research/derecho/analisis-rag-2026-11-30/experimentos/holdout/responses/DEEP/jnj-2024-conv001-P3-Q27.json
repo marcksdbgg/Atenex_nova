@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv001-P3-Q27",
+ "text": "Respuesta: C\n\n**Punto decisivo.** La pregunta es si el proceso inmediato exige prueba directa o si basta la prueba indiciaria. No pude verificar un criterio vinculante que lo resuelva de forma expresa, y mi elección descansa en el texto del CPP y en una lectura del Acuerdo Plenario.\n\n**Norma.** El art. 446.1 CPP prevé tres supuestos de incoación: a) flagrancia, b) confesión y c) elementos de convicción acumulados en las diligencias preliminares que, previo interrogatorio del imputado, sean \"evidentes\". Por eso la alternativa B es falsa: la flagrancia no es el único supuesto.\n\n**Prueba indirecta.** El art. 158.3 CPP regula la prueba por indicios como prueba válida. Exige que el indicio esté probado, que la inferencia se base en la lógica, la ciencia o la experiencia, y que los indicios contingentes sean plurales, concordantes y convergentes, sin contraindicios consistentes. Ni el art. 446 ni el art. 158 excluyen la prueba indirecta del proceso inmediato. Lo que exige el art. 446.1.c es que los elementos de convicción sean evidentes. Esa evidencia puede surgir de indicios que cumplan el art. 158.3.\n\n**Acuerdo Plenario Extraordinario 2-2016/CIJ-116.** Define la \"prueba evidente\" como la que muestra el hecho de modo seguro y rápido, a partir de \"uno o más elementos de convicción unívocos\". Según el Acuerdo, no requiere un laborioso proceso lógico. Esto impone un estándar alto, pero no exige que la prueba sea directa. Quedan los límites del art. 446.2 (complejidad que exija ulteriores actos de investigación) y el control del juez en la audiencia de incoación.\n\n**Alternativas.**\n- A es inexacta porque presenta como regla absoluta una incompatibilidad que la ley no establece. El Protocolo interinstitucional habla de \"evidencia delictiva (prueba directa)\", pero es un instrumento de gestión, no una norma ni un precedente vinculante.\n- D es vaga: no dice que el proceso inmediato admite prueba directa e indirecta.\n- C es la formulación más precisa.\n\nMi elección de C depende además de una lectura de cómo plantea el caso el examen. Sus hechos están armados con muchos indicios (contactos telefónicos, droga verificada en el vehículo), lo que sugiere que busca validar la prueba indiciaria y no descartarla.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "proceso inmediato prueba indiciaria evidencia delictiva elementos de convicción evidentes"
+   },
+   "chars": 7803
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 2-2016/CIJ-116 proceso inmediato delito evidente prueba directa indirecta indicios"
+   },
+   "chars": 7881
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "proceso inmediato admite prueba indiciaria indirecta, no es exclusiva la prueba directa"
+   },
+   "chars": 7871
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "incoación proceso inmediato basada en indicios, prueba por indicios, requerimiento fiscal delito evidente casación"
+   },
+   "chars": 7745
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "proceso inmediato \"prueba indiciaria\" actividad probatoria extensa no es propia del proceso inmediato"
+   },
+   "chars": 7842
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 4166,
+  "cache_creation_input_tokens": 34968,
+  "cache_read_input_tokens": 71628
+ },
+ "usd": 0.0717,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

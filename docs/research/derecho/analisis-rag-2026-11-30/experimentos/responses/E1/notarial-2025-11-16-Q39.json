@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q39",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl estado de necesidad es una causa de justificación que excluye la responsabilidad civil. Se trata de un daño lícito, autorizado por el ordenamiento, porque se causa para remover un peligro inminente. Lo regula el artículo 1971, inciso 3, del Código Civil peruano, que establece que no hay responsabilidad en la pérdida, destrucción o deterioro de un bien por la remoción de un peligro inminente, producido en estado de necesidad. Esa norma exige que el daño no exceda lo indispensable y que el bien salvado sea de valor manifiestamente mayor que el sacrificado. Además, el artículo 1972 permite fijar una indemnización equitativa a cargo del beneficiado, lo que confirma que es un daño permitido pero no del todo gratuito. Cito el artículo 1972 de memoria, por lo que conviene verificarlo en el texto del Código.\n\nLas demás alternativas fallan por estas razones:\n- **B)** No es ejercicio regular de un derecho. Ese supuesto está en el artículo 1971, inciso 1, y es distinto.\n- **C)** No es legítima defensa. Esta responde a una agresión ilegítima y está en el artículo 1971, inciso 2. En el estado de necesidad hay un peligro, no una agresión.\n- **D)** No exige paridad entre los bienes. Exige que el bien salvado sea de valor manifiestamente mayor que el dañado.\n- **E)** La carga de la prueba no recae en la víctima. Quien alega el estado de necesidad como eximente debe acreditarlo.",
+ "usage": {
+  "input_tokens": 294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1561,
+  "output_tokens_details": {
+   "thinking_tokens": 1010
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1010,
+ "stop_reason": "end_turn"
+}

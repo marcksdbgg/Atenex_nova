@@ -1,0 +1,53 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q10",
+ "text": "Respuesta: D\n\n**Norma decisiva.** El artículo 242.1 del CPP (D. Leg. 957, según el D. Leg. 1307) enumera los supuestos de prueba anticipada. Esa lista es la que rige a la fecha del examen y no ha cambiado.\n- a) La testimonial y el examen del perito, cuando hay urgencia o riesgo de que no puedan hacerse en el juicio oral.\n- b) El careo.\n- c) Los reconocimientos, inspecciones o reconstrucciones que sean actos definitivos e irreproducibles.\n- d) La declaración de niñas, niños y adolescentes agraviados de delitos de los artículos 153 y 153-A y de los Capítulos IX, X y XI (entre ellos, los de libertad sexual), en cámara Gesell.\n- e) La declaración, la testimonial y el examen de perito en criminalidad organizada y en delitos contra la administración pública.\n\n**Aplicación a las alternativas.**\n- **A) Informe pericial psicológico.** Lo que puede anticiparse es el examen del perito, y solo en el caso del literal a), con urgencia o riesgo. El informe pericial no es, por sí mismo, un supuesto del artículo 242. Se incorpora al juicio mediante el examen del perito.\n- **B) Examen médico a la víctima.** No está en el artículo 242. El supuesto del literal c) se limita a reconocimientos, inspecciones y reconstrucciones, que no incluyen el examen médico legal. Este se rige por las reglas de la pericia y por la Ley 30364 y su Reglamento (art. 58). El Análisis A lo asimiló al literal c) sin verificar el texto.\n- **C) Testimonio en juicio.** Es prueba que se actúa en el juicio oral, no antes. Lo anticipado es la declaración ante el Juez de la Investigación Preparatoria, y en el literal d) solo si el agraviado es niña, niño o adolescente.\n\nNinguna de las tres alternativas corresponde a un supuesto del artículo 242. La entrevista única de la Ley 30364 (art. 19) no cambia este resultado, porque ninguna alternativa la describe.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "242"
+   },
+   "chars": 2308
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "prueba anticipada víctima agresión sexual pericia psicológica examen médico prueba preconstituida"
+   },
+   "chars": 7994
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "243"
+   },
+   "chars": 1151
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "entrevista única víctima prueba anticipada artículo 19 Ley 30364 niñas niños adolescentes mujeres violencia sexual"
+   },
+   "chars": 8089
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "pericia psicológica prueba anticipada irreproducible artículo 242 CPP reconocimientos inspecciones"
+   },
+   "chars": 7856
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2301,
+  "cache_creation_input_tokens": 29028,
+  "cache_read_input_tokens": 37736
+ },
+ "usd": 0.0516,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

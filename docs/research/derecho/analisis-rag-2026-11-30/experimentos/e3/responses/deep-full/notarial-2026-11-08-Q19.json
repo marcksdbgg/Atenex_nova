@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2026-11-08-Q19",
+ "text": "Respuesta: B\n\nLa transacción descrita es extrajudicial y preventiva, porque busca evitar un pleito que todavía no se inicia (art. 1302 CC). Lo que decide el caso es quién puede transigir en nombre de la empresa.\n\n- **B es correcta.** Transigir implica disponer de derechos patrimoniales (art. 1305 CC). El poder general solo comprende actos de administración, y el poder especial comprende los actos para los que fue conferido (art. 155 CC). Por eso quien contrata con un apoderado de la empresa debe verificar que tenga poder especial para transigir. El art. 167 incs. 1 y 2 CC exige autorización expresa para transigir, pero está dirigido a los representantes legales y no a los voluntarios. El art. 75 CPC exige facultades especiales para transigir dentro del proceso. Ambos artículos refuerzan la misma lógica de la facultad especial, pero ninguno es el fundamento directo para un apoderado voluntario en una transacción extrajudicial.\n- **A es incorrecta.** El art. 1304 CC solo exige que la transacción conste por escrito, bajo sanción de nulidad, o que se haga por petición al juez que conoce el litigio. No exige legalización notarial de firmas.\n- **C es incorrecta.** La petición al juez corresponde a la transacción judicial, con un proceso en curso. La extrajudicial no requiere homologación y se ejecuta en la vía ejecutiva con el documento privado (art. 1312 CC y art. 693 inc. 5 CPC, según el Primer Pleno Casatorio Civil, Cas. 1465-2007-Cajamarca).\n- **D es incorrecta.** El segundo párrafo del art. 1302 CC permite que, con las concesiones recíprocas, se creen, regulen, modifiquen o extingan relaciones diversas de las que fueron objeto de la controversia. La limitación a lo que fue materia de la pretensión se discute solo para la transacción judicial (art. 337 CPC), según el mismo Pleno Casatorio.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "167"
+   },
+   "chars": 445
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "transacción extrajudicial poder especial para transigir apoderado artículo 75 Código Procesal Civil"
+   },
+   "chars": 7995
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1551,
+  "cache_creation_input_tokens": 9768,
+  "cache_read_input_tokens": 5463
+ },
+ "usd": 0.041,
+ "latency_s": 11.7,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

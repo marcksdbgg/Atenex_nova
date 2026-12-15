@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q51",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Código Civil peruano, artículo 1429 (resolución extrajudicial por intimación).\n\n- La parte perjudicada por el incumplimiento puede requerir a la otra, mediante carta por vía notarial, que cumpla en un plazo **no menor de quince días**, bajo apercibimiento de que, si no lo hace, el contrato quedará resuelto.\n- Si la prestación no se cumple dentro de ese plazo, **el contrato se resuelve de pleno derecho**. La indemnización de daños y perjuicios queda a cargo del deudor.\n\n**Aplicación al caso:** María cumplió todos los requisitos: hubo incumplimiento, envió carta notarial, otorgó un plazo de 15 días (el mínimo legal) y advirtió que resolvería el contrato. Al vencer el plazo sin entrega, el contrato quedó resuelto automáticamente, sin necesidad de intervención judicial.\n\n**Por qué se descartan las demás alternativas:**\n- **B y C:** la resolución judicial (art. 1428) es una vía alternativa, no obligatoria. El art. 1429 opera extrajudicialmente.\n- **D:** una vez resuelto el contrato, Juan ya no puede cumplir válidamente (art. 1428, segundo párrafo, aplicable por analogía). Además, responde por los daños y perjuicios.",
+ "usage": {
+  "input_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 594,
+  "output_tokens_details": {
+   "thinking_tokens": 112
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 112,
+ "stop_reason": "end_turn"
+}

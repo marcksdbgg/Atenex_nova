@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q14",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Declaración Universal de Derechos Humanos, art. 14.2.** El numeral 1 reconoce el derecho a buscar asilo y disfrutar de él en caso de persecución. El numeral 2 lo limita: «Este derecho no podrá ser invocado contra una acción judicial realmente originada por delitos comunes o por actos opuestos a los propósitos y principios de las Naciones Unidas». La alternativa C reproduce esa excepción.\n- **Aplicación en el Perú.** La Constitución de 1993, en su Cuarta Disposición Final y Transitoria, ordena interpretar los derechos y libertades conforme a la DUDH y a los tratados internacionales ratificados. El art. 36 de la Constitución reconoce el asilo político. Por eso la restricción del art. 14.2 de la DUDH se aplica en el ordenamiento peruano.\n\nLas otras alternativas no son causales de exclusión del art. 14.2. El ingreso irregular, la falta de documentos y los motivos económicos pueden afectar la evaluación de la solicitud. Sin embargo, no están previstos en la DUDH como supuestos que anulen el derecho. Los motivos económicos sí pueden impedir que la persona califique como perseguida, pero eso es un requisito de fondo y no la excepción del art. 14.2.",
+ "usage": {
+  "input_tokens": 329,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1146,
+  "output_tokens_details": {
+   "thinking_tokens": 673
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 673,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q39",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** Según el Decreto Legislativo N.º 1049 (Ley del Notariado), art. 58 y siguientes, la escritura pública se extiende en principio a partir de una minuta firmada por abogado. La ley exceptúa de esa exigencia varios actos, entre ellos:\n\n- la renuncia de nacionalidad (A);\n- el reconocimiento de hijos (B);\n- la constitución de micro y pequeñas empresas, por el régimen especial de la Ley MYPE y el D.Leg. 1086 (C).\n\nRecuerdo estas excepciones de memoria y no he podido contrastar el texto literal del artículo. Por eso la letra D la deduzco por descarte más que por cita textual: A, B y C son supuestos sin minuta. La aceptación expresa de la herencia también figura entre los actos que no requieren minuta, por lo que afirmar que la minuta \"sí es exigible\" en ese caso es incorrecto.",
+ "usage": {
+  "input_tokens": 309,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1335,
+  "output_tokens_details": {
+   "thinking_tokens": 1000
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1000,
+ "stop_reason": "end_turn"
+}

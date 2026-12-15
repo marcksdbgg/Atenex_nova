@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M4-Q21",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** Código Penal peruano, art. 321 (tortura y su forma agravada), con el art. 125 y el art. 323 descartados como alternativas.\n\n- **Tortura (art. 321 CP).** Sanciona al funcionario o servidor público que inflige dolores o sufrimientos graves, físicos o mentales, a una persona con el fin de castigarla, intimidarla, coaccionarla o con cualquier fin discriminatorio. Los médicos y enfermeras de un hospital público (el \"María Auxiliadora\" es del MINSA) son servidores públicos. Aquí se le negó la atención, se condicionó al pago y a la compra de insumos, se le insultó llamándola \"asesina\" y se la amenazó con denunciarla por aborto mientras atravesaba una emergencia obstétrica. Ese trato le causó un sufrimiento psíquico grave, con fin de castigo o intimidación y de discriminación por su condición de mujer. Ese sufrimiento la llevó a intentar escapar y le causó la muerte. Por eso se aplica la agravante del propio art. 321, que eleva la pena cuando resulta la muerte de la víctima y el agente pudo prever ese resultado.\n\n- **C es incorrecta.** El art. 125 CP (exposición a peligro de persona dependiente) castiga a quien expone a peligro de muerte o de grave daño en la salud a alguien bajo su autoridad, dependencia o vigilancia, privándola de cuidados indispensables o abusando de medios de corrección. Aquí la conducta posterior fue solo observar la caída, lo que encajaría mejor en la omisión de auxilio (art. 127 CP) que en este tipo penal. No era un deber de cuidado por dependencia.\n\n- **B es incorrecta.** La discriminación del art. 323 CP exige un móvil discriminatorio típico y no absorbe el mayor desvalor de la conducta, que fue infligir sufrimiento grave a la paciente.\n\n- **D es incorrecta,** porque C no es correcta.",
+ "usage": {
+  "input_tokens": 791,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2095,
+  "output_tokens_details": {
+   "thinking_tokens": 1387
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1387,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q30",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** el artículo 474 del Código Civil peruano (Decreto Legislativo 295, de 1984), en el Libro III de Derecho de Familia, sobre alimentos, dispone que se deben alimentos recíprocamente:\n\n1. Los cónyuges.\n2. Los ascendientes y descendientes.\n3. Los hermanos.\n\nLas alternativas A, B y C son incompletas, porque omiten a los hermanos o limitan indebidamente la reciprocidad. La D es la única que recoge los tres grupos del artículo 474.",
+ "usage": {
+  "input_tokens": 282,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 400,
+  "output_tokens_details": {
+   "thinking_tokens": 201
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 201,
+ "stop_reason": "end_turn"
+}

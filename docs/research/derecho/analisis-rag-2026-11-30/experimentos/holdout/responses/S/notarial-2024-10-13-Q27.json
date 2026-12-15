@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q27",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Código Procesal Civil peruano, Título VIII (Cuestiones probatorias), arts. 242 a 244 y siguientes. Cito de memoria y no confirmé la numeración exacta de cada artículo.\n\n- La tacha de documentos procede por nulidad o falsedad. Aquí Lucía alega falsedad, porque niega haber firmado, de modo que la tacha no es improcedente, lo que descarta la D.\n- Los medios probatorios cuestionados mediante tacha se actúan igualmente. La eficacia del documento se decide al resolver la tacha, que el juez resuelve en la sentencia o, según el caso, en la audiencia de saneamiento. La actuación no queda suspendida hasta entonces, lo que descarta la B y confirma la A.\n- Si la tacha se declara fundada, el documento solo pierde eficacia probatoria en ese proceso. No se declara su nulidad, y el art. 244 dispone que la declaración de fundada la tacha solo priva de valor al medio probatorio. Esto descarta la C.",
+ "usage": {
+  "input_tokens": 616,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1578,
+  "output_tokens_details": {
+   "thinking_tokens": 1203
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1203,
+ "stop_reason": "end_turn"
+}

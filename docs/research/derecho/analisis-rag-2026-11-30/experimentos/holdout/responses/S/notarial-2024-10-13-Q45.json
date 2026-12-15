@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q45",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** la respuesta se apoya en las reglas del Código Civil peruano sobre la confusión de derechos (Libro VI, arts. 1300 y ss.) y sobre la aceptación de la herencia con beneficio de inventario (Libro IV, arts. 660 y ss.). No pude verificar la numeración exacta del artículo que regula el caso del heredero o legatario acreedor del causante, por lo que cito esos conjuntos de normas y no un artículo único.\n\n- **I es correcta.** Cuando el heredero o legatario es acreedor del causante, conserva los derechos derivados de su crédito. La confusión no se produce de forma automática en perjuicio suyo, porque el patrimonio hereditario sigue respondiendo por las deudas del causante.\n- **II es incorrecta.** La consolidación (confusión) no opera automáticamente. El crédito se mantiene vigente mientras se liquida la masa hereditaria y se paga o asegura al acreedor.\n- **III es correcta.** Una vez pagado o asegurado el crédito, la obligación original se extingue de manera definitiva. Las garantías accesorias se extinguen con ella, conforme al principio de que lo accesorio sigue la suerte de lo principal.\n\nPor tanto, solo I y III son correctas.",
+ "usage": {
+  "input_tokens": 311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1853,
+  "output_tokens_details": {
+   "thinking_tokens": 1401
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1401,
+ "stop_reason": "end_turn"
+}

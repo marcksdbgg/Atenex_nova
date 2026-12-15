@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv004-M17-Q22",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** Tania Rodríguez es miembro de la Policía Nacional del Perú. Ante la detención de una persona con orden de captura vigente, solicitó diez mil soles a cambio de dejarla en libertad, es decir, de omitir un acto en violación de sus obligaciones. Esa conducta corresponde al **cohecho pasivo en el ejercicio de la función policial**, previsto en el **artículo 395-A del Código Penal** (citado de memoria, por lo que conviene verificar la numeración). Este tipo sanciona al policía que solicita, acepta o recibe donativo, promesa o ventaja para realizar u omitir un acto en violación de sus obligaciones.\n\nEl delito se consuma con la sola solicitud, de modo que no importa que no hubo acuerdo con Viviana ni que se haya entregado el dinero.\n\nLas demás alternativas no encajan, porque el tipo especial para policías desplaza al cohecho pasivo propio general del art. 393. El cohecho pasivo impropio (art. 394) exige un acto propio del cargo sin infracción de deberes. El cohecho pasivo específico (art. 395) se limita a magistrados, fiscales, peritos, árbitros y sujetos similares.",
+ "usage": {
+  "input_tokens": 582,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1128,
+  "output_tokens_details": {
+   "thinking_tokens": 695
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 695,
+ "stop_reason": "end_turn"
+}

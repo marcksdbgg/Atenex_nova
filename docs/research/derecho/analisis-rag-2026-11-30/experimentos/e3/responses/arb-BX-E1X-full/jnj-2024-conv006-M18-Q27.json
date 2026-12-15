@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q27",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n- **Norma decisiva (Constitución, art. 2 inc. 9):** el domicilio es inviolable, pero la propia norma exceptúa el flagrante delito o el muy grave peligro de su perpetración. En esos casos no se necesitan el consentimiento del morador ni el mandato judicial.\n- **Allanamiento sin orden (CPP, art. 214.1):** la solicitud fiscal de allanamiento solo se exige \"fuera de los casos de flagrante delito\". El ingreso forzado pese a la negativa de los ocupantes no es, por sí mismo, ilícito si hay flagrancia.\n- **Flagrancia en delitos permanentes (CPP, art. 259; CP, art. 296):** la posesión de PBC para su venta es un delito permanente. Mientras dura la tenencia, el hecho punible se sigue realizando. La jurisprudencia del TC exige un conocimiento fundado, directo e inmediato del delito [p20], y el operativo partía de información concreta sobre la venta en ese recinto. Este es el punto más discutible del caso; aun así, la opción que mejor encaja es B.\n- **Por qué no A:** la falta de intérprete vulnera los arts. 71 CPP y 2 inc. 19 de la Constitución. Esa vulneración afecta la validez del acta firmada, no el hallazgo, que se produjo antes y por otra vía. Las balanzas y la pericia positiva pueden acreditarse por sí mismas, sin pasar por el acta. Por eso los arts. 159 y VIII del Título Preliminar del CPP no excluyen lo encontrado.\n- **Por qué no C:** la excepción de fuente independiente presupone una prueba ilícita previa, y aquí no la hay respecto del hallazgo.\n- **Por qué no D:** contradice la presunción de inocencia (Constitución, art. 2 inc. 24.e; CPP, art. II del Título Preliminar). La carga de la prueba corresponde al Ministerio Público.",
+ "usage": {
+  "input_tokens": 20297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1365,
+  "output_tokens_details": {
+   "thinking_tokens": 665
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 665,
+ "stop_reason": "end_turn"
+}

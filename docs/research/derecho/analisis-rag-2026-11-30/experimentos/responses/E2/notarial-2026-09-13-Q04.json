@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q04",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** Código Penal peruano (Decreto Legislativo N.º 635), artículo 20.\n\n- **C) Correcta.** El inciso 8 exime de responsabilidad a quien obra por disposición de la ley, en cumplimiento de un deber o en el ejercicio legítimo de un derecho, oficio o cargo. La legitimidad exige actuar dentro de los límites del ordenamiento, lo que excluye el uso de medios prohibidos por la ley. Cabe precisar que el texto legal no incluye literalmente esa condición; la alternativa la añade como una exigencia implícita de la \"legitimidad\". Aun así, es la única opción compatible con la norma.\n- **A) Incorrecta.** La legítima defensa (inciso 3, literal c) exige la **falta** de provocación suficiente por parte de quien se defiende, no su existencia.\n- **B) Incorrecta.** El estado de necesidad justificante (inciso 4, literal a) exige que el bien protegido resulte **predominante** sobre el bien sacrificado. Causar un daño mayor que el que se quería evitar no justifica la conducta.\n- **D) Incorrecta.** La fuerza física irresistible (inciso 6) debe provenir de un tercero o de la naturaleza. No exime cuando el propio agente la ha provocado.",
+ "usage": {
+  "input_tokens": 489,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 803,
+  "output_tokens_details": {
+   "thinking_tokens": 338
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 338,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q54",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Por qué procede la tacha.** El artículo 300 del Código Procesal Civil dispone que se puede interponer tacha contra los testigos y los documentos. Mariana alega que el documento es falso y que no lo firmó, y eso es precisamente lo que se cuestiona con la tacha. Si se acredita la falsedad, el documento pierde eficacia probatoria, según los artículos 242 y 243 del mismo código.\n\n**Por qué no la oposición (C).** El mismo artículo 300 limita la oposición a la actuación de una declaración de parte, una exhibición, una pericia o una inspección judicial. No es la vía para cuestionar documentos.\n\n**Por qué no A ni B.** El contrato de mutuo es un documento privado. El artículo 236 del Código Procesal Civil establece que la legalización o certificación de un documento privado no lo convierte en público. Por tanto, la copia legalizada sí puede considerarse documento privado, lo que descarta A. Tampoco adquiere la calidad de documento público por haber pasado ante notario, lo que descarta B. El artículo 235 solo da a la copia certificada el mismo valor que el original cuando el original es un documento público, y aquí no lo es.",
+ "usage": {
+  "input_tokens": 535,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 978,
+  "output_tokens_details": {
+   "thinking_tokens": 556
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 556,
+ "stop_reason": "end_turn"
+}

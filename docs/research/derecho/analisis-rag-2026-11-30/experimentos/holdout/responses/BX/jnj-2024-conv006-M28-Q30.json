@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl enunciado atribuye al fiscal medidas que en rigor corresponden al juez, de modo que la opción A es la más coherente con la ley, aunque no es una respuesta limpia.\n\n- **Regla general.** Si los padres están separados, la tenencia compartida es la primera opción. El juez puede disponer excepcionalmente la tenencia exclusiva a uno de los padres, siempre que salvaguarde el interés superior del niño ([a2], [a1]).\n- **Efecto de la tenencia exclusiva.** Si se acredita que el entorno de la madre es inadecuado, lo coherente es que el padre asuma la tenencia. Al otorgarla de forma exclusiva, el juez debe señalar un régimen de visitas para quien no la obtiene, que aquí sería Laura ([p8], art. 84 CNA). Ese régimen se fija según el interés superior de la niña y puede variarse según las circunstancias ([a3]).\n- **Por qué descarto D.** El acogimiento familiar solo procede cuando la niña no puede vivir con su familia de origen ([p3]). Aquí existe un padre idóneo y dispuesto a asumir su cuidado, por lo que no hay desprotección familiar.\n- **Por qué descarto B y C.** La mediación no resuelve un caso en que se ha comprobado un entorno inadecuado. El asesoramiento parental es una medida de apoyo propia de los procedimientos por riesgo, no del proceso judicial de tenencia ([p9]).",
+ "usage": {
+  "input_tokens": 13830,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1315,
+  "output_tokens_details": {
+   "thinking_tokens": 791
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 791,
+ "stop_reason": "end_turn"
+}

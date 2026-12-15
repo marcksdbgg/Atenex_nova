@@ -1,0 +1,73 @@
+{
+ "assumptions": {
+  "tokens_per_char": 0.25,
+  "output_tokens_per_request": 300,
+  "price_in_per_M": 0.05,
+  "price_out_per_M": 0.25,
+  "model": "claude-haiku-5-5",
+  "max_tokens": 4000,
+  "effort": "low",
+  "cap_usd": 1.0,
+  "sampling_threshold_usd": 0.8
+ },
+ "full": {
+  "requests": 4841,
+  "input_tokens_est": 3348223,
+  "output_tokens_est": 1452300,
+  "usd_est": 0.5305
+ },
+ "selected": {
+  "requests": 4841,
+  "input_tokens_est": 3348223,
+  "output_tokens_est": 1452300,
+  "usd_est": 0.5305,
+  "by_system": {
+   "GPT": 1039,
+   "CL": 1649,
+   "ATX": 2153
+  }
+ },
+ "by_system": {
+  "ATX": {
+   "requests": 2153,
+   "input_tokens_est": 1572632,
+   "usd_est": 0.2401,
+   "truncated_sources": 34
+  },
+  "CL": {
+   "requests": 1649,
+   "input_tokens_est": 1095563,
+   "usd_est": 0.1785,
+   "truncated_sources": 62
+  },
+  "GPT": {
+   "requests": 1039,
+   "input_tokens_est": 680028,
+   "usd_est": 0.1119,
+   "truncated_sources": 42
+  }
+ },
+ "atx_source_kind": {
+  "pasaje": 1131,
+  "articulo": 1022
+ },
+ "chat_attribution": {
+  "GPT": {
+   "siguiente": 719,
+   "inferida": 227,
+   "anterior": 51,
+   "misma": 42
+  },
+  "CL": {
+   "inferida": 575,
+   "anterior": 285,
+   "siguiente": 776,
+   "misma": 11,
+   "abreviatura": 2
+  }
+ },
+ "chat_vacio": {
+  "GPT": 2,
+  "CL": 11
+ }
+}

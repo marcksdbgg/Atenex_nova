@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2024-10-13-Q32",
+ "text": "Respuesta: B\n\nLa alternativa B reproduce el artículo 130, inciso e), del D. Leg. 1049 (Ley del Notariado), en el texto modificado por el D. Leg. 1232. Ese inciso obliga a los colegios a llevar un registro actualizado de sus miembros. El registro incluye la información del artículo 14, los principales datos del notario, de su oficio notarial y de las licencias concedidas, y cualquier otra información que disponga el Consejo del Notariado. No pude contrastar el contenido del artículo 14 (firma, rúbrica, signo y sellos) con su texto. Lo tomo de la remisión del inciso y de mi conocimiento.\n\nLas otras alternativas no corresponden a los colegios de notarios:\n- **A:** «Ejercer la vigilancia de la función notarial, con arreglo a esta ley y normas reglamentarias o conexas» es el artículo 142, inciso b), del D. Leg. 1049, atribución del Consejo del Notariado. A los colegios les corresponde, según el artículo 130, inciso a), vigilar directamente el cumplimiento de las leyes y reglamentos que regulan la función notarial.\n- **C:** Supervisar el uso del papel seriado y del papel notarial es el artículo 142, inciso p), atribución del Consejo del Notariado. Además, en ese texto el papel lo administran los colegios, no los notarios.\n- **D:** El artículo 130, inciso g), dice que los colegios «emiten los lineamientos» y verifican y establecen los estándares de infraestructura mínima. No dice que los «recomienden».\n\nLas dos primeras consultas bastaron para decidir y no hice más.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "130"
+   },
+   "chars": 6063
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "142"
+   },
+   "chars": 6063
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 870,
+  "cache_creation_input_tokens": 20210,
+  "cache_read_input_tokens": 14965
+ },
+ "usd": 0.0311,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

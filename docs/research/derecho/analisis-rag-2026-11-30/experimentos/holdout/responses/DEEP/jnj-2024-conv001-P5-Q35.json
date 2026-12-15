@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q35",
+ "text": "Respuesta: B\n\n**Punto decisivo.** El artículo 60 del Nuevo Código Procesal Constitucional (Ley 31307) regula la etapa precontenciosa del hábeas data. Su último párrafo dice que «el agraviado puede prescindir de la etapa precontenciosa si considera que existe peligro de daño irreparable en el goce y ejercicio de sus derechos fundamentales». El texto no exige que el demandante acredite ese peligro. La redacción vigente difiere de la del artículo 62 del código anterior (Ley 28237), que sí exigía acreditar un «inminente peligro de sufrir un daño irreparable». La opción A parte del régimen antiguo y por eso no se sostiene.\n\n**Por qué no A.** Sofía optó por prescindir de la etapa precontenciosa, y el artículo 60 lo permite. Además, el apartado b) del mismo artículo exige para el artículo 2 inciso 6 un reclamo por documento de fecha cierta, no una vía administrativa de agotamiento obligatorio. Aquí la red social ya había denegado el acceso a la información completa.\n\n**Por qué no C ni D.** La pretensión es conocer los datos personales que una entidad privada almacena sobre ella. Eso es autodeterminación informativa. Se tutela con el hábeas data conforme al artículo 59, numerales 2 y 3, del Nuevo Código Procesal Constitucional, y al artículo 2 inciso 6 de la Constitución. No es acceso a información pública del artículo 2 inciso 5, porque no se pide información a una entidad estatal. Los bancos de datos privados también pueden ser demandados (artículo 53).\n\n**Conclusión.** No concurre ninguna causal de improcedencia del artículo 7. Corresponde declarar procedente la demanda y resolver el fondo, es decir, si la privacidad de otros usuarios justifica restringir o anonimizar la entrega de la información.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NCPCO",
+    "numero": "60"
+   },
+   "chars": 1415
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hábeas data requisito especial prescindir etapa precontenciosa daño irreparable Nuevo Código Procesal Constitucional"
+   },
+   "chars": 7609
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1607,
+  "cache_creation_input_tokens": 23773,
+  "cache_read_input_tokens": 19450
+ },
+ "usd": 0.0397,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

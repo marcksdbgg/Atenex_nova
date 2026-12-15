@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q04",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El Libro X del Código Civil peruano (Derecho Internacional Privado), en el Título sobre la ley aplicable a las personas naturales, dispone en el **artículo 2068** que el principio y el fin de la persona natural se rigen por la ley de su domicilio. Esto confirma que el Código Civil de 1984 adopta el domicilio, y no la nacionalidad, como criterio de conexión para la existencia de la persona. La misma regla se aplica al estado y la capacidad, que se rigen igualmente por la ley del domicilio.\n\nLas demás alternativas no corresponden. La *lex fori* es la ley del juez que conoce el caso, y la *lex causae* es la ley que resulta aplicable al fondo del asunto, sin ser un criterio de conexión específico. La ley de la nacionalidad no es el criterio que adopta el Código peruano para esta materia.",
+ "usage": {
+  "input_tokens": 230,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 856,
+  "output_tokens_details": {
+   "thinking_tokens": 541
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 541,
+ "stop_reason": "end_turn"
+}

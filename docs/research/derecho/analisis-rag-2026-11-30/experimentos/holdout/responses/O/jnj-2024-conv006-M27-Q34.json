@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q34",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n1. **Función preventiva del Ministerio Público.** El artículo 1 de la Ley Orgánica del Ministerio Público (Decreto Legislativo N.° 052) le encarga \"velar por la prevención y persecución del delito\". La prevención actúa *antes* de que el delito se cometa, para evitar su realización.\n\n2. **Límite de las Fiscalías de Prevención del Delito.** Su reglamento, aprobado por Resolución de la Fiscalía de la Nación (no preciso aquí el número ni el artículo exactos), les permite intervenir solo ante situaciones de riesgo o peligro de comisión de un delito. Si el hecho ya se consumó, el fiscal de prevención no despliega actuación preventiva. Debe remitir lo actuado a la Fiscalía Provincial Penal competente, que asume la persecución conforme a los artículos IV del Título Preliminar, 60 y 329 del Código Procesal Penal (D. Leg. N.° 957).\n\n3. **El delito ya está consumado.** La invasión del terreno configura usurpación (artículo 202 del Código Penal), que se consuma con el despojo de la posesión. Corresponde, por tanto, la investigación penal y no la prevención. Si interviene una organización criminal, también la Ley N.° 30077.\n\n4. **Por qué se descartan las otras alternativas.** El Código Procesal Penal no exige un proceso administrativo previo (B) ni un proceso civil de desalojo previo (C) para actuar. Además, aun si el hecho no estuviera consumado, la competencia territorial correspondería a las fiscalías de Piura y no a las de Lima.",
+ "usage": {
+  "input_tokens": 512,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1311,
+  "output_tokens_details": {
+   "thinking_tokens": 730
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 730,
+ "stop_reason": "end_turn"
+}

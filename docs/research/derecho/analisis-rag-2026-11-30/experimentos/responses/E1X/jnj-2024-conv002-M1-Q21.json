@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q21",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** Carmelo Mesías es funcionario público, pues es congresista. Abusó de su cargo, porque condicionó el puesto de trabajo a que sus contratados le entregaran el 25% de su sueldo. Cuando Mario dejó de pagar, lo amenazó con despedirlo y luego lo despidió. Con ello obligó o indujo a otros a dar un beneficio patrimonial indebido para sí. Esa conducta es el delito de **concusión**, previsto en el **artículo 382 del Código Penal peruano** (Decreto Legislativo 635, delitos contra la administración pública, cometidos por funcionarios públicos). Este artículo sanciona al funcionario o servidor público que, abusando de su cargo, obliga o induce a una persona a dar o prometer indebidamente, para sí o para otro, un bien o beneficio patrimonial. La pena fue modificada por el Decreto Legislativo 1243.\n\n**Por qué no las otras opciones:**\n- **Cobro indebido (art. 383 CP):** exige que el funcionario exija o haga pagar contribuciones o tasas indebidas, o superiores a la tarifa legal. Aquí no se trata de tasas ni de contribuciones.\n- **Cohecho activo genérico (art. 397 CP):** lo comete quien ofrece o entrega un beneficio a un funcionario. Carmelo es el funcionario que exige, no quien ofrece.\n- **Abuso de autoridad (art. 376 CP):** es un tipo residual y genérico. Se desplaza porque el hecho encaja en el tipo específico de concusión, que además protege el patrimonio de la víctima.",
+ "usage": {
+  "input_tokens": 555,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1257,
+  "output_tokens_details": {
+   "thinking_tokens": 675
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 675,
+ "stop_reason": "end_turn"
+}

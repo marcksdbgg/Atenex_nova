@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q60",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa Boleta de una Escritura Pública es un traslado notarial.\n\n- El Decreto Legislativo del Notariado (D. Leg. 1049) trata los traslados en la Sección Quinta, \"Del Archivo Notarial y de los Traslados\". Su artículo 82 dice que el notario expide \"testimonio, boleta y partes\" de los instrumentos públicos que haya autorizado [p2]. El artículo 86 se titula \"Expedición de Traslados Notariales\" y menciona el testimonio, la boleta y el parte [p16]. Por tanto, la boleta es uno de los tres traslados notariales.\n- La minuta (A) no es un traslado. Es el documento previo del que el notario puede expedir copias certificadas, y esas copias se distinguen de los traslados [p2].\n- El parte judicial (C) lo expide un órgano jurisdiccional, no un notario. Se define como el oficio dirigido al registrador con copia certificada de la resolución judicial [p1].\n- El acta notarial de sucesión intestada (D) es un instrumento notarial protocolar de asuntos no contenciosos. Del registro donde se incorpora pueden expedirse traslados, pero el acta en sí no lo es [p14].",
+ "usage": {
+  "input_tokens": 12478,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 471,
+  "output_tokens_details": {
+   "thinking_tokens": 45
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 45,
+ "stop_reason": "end_turn"
+}

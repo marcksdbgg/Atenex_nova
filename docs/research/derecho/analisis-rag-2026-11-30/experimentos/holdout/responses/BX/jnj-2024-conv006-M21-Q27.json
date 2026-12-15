@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q27",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- Carlos es fiscal adjunto y solicitó dinero para influir en la decisión de un asunto sometido a su conocimiento. Esto corresponde al cohecho pasivo específico del artículo 395 del Código Penal. El segundo párrafo de ese artículo sanciona al Fiscal que \"solicite... donativo, promesa o cualquier otra ventaja... con el fin de influir en la decisión de un asunto\", y lo castiga con inhabilitación conforme a los incisos 1 y 2 del artículo 36 [p5][p17].\n- El último párrafo del artículo 57 del Código Penal declara inaplicable la suspensión de la ejecución de la pena a los funcionarios o servidores públicos condenados por delitos dolosos de los artículos 384, 387, 389 (segundo párrafo), 395, 396, 399 y 401 [a2]. El artículo 395 figura en esa lista. El texto de [a2] corresponde a la modificatoria del Decreto Legislativo 1695 de enero de 2026, posterior al examen. Sin embargo, la prohibición para los artículos 395 y 396 ya figuraba en el artículo 57 vigente en julio de 2024 [conocimiento propio]. Por eso el juez no debió suspender la ejecución de la pena.\n- B es incorrecta, porque sí existe prohibición expresa para el artículo 395.\n- C es incorrecta, porque el límite del artículo 57 para la suspensión es de cinco años de pena privativa de libertad, no cuatro. La pena de 5 años no la excluía por su cuantía [a2].\n- D es incorrecta, porque la prohibición no alcanza a todos los delitos de cohecho. Por ejemplo, el cohecho pasivo propio del artículo 393 no figura en la lista, y tampoco el cohecho activo genérico del artículo 397 [a2].",
+ "usage": {
+  "input_tokens": 16202,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1387,
+  "output_tokens_details": {
+   "thinking_tokens": 736
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 736,
+ "stop_reason": "end_turn"
+}

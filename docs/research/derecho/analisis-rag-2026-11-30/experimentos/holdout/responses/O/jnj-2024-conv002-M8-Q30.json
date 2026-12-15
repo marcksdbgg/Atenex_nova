@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q30",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Norma aplicable:** artículo 395 del Código Penal peruano (cohecho pasivo específico), modificado por el Decreto Legislativo N.° 1243.\n\n**Fundamento:**\n\n1. **Sujeto activo cualificado.** El artículo 395 sanciona al \"Magistrado, Árbitro, Fiscal, **Perito**, Miembro de Tribunal Administrativo o cualquier otro análogo\". Ulises actúa como perito médico legista, y según el ROF y el MOF le compete expedir certificados médico-legales para coadyuvar con la administración de justicia. Encaja en este círculo específico de autores.\n\n2. **Conducta típica.** El segundo párrafo del artículo 395 sanciona a quien \"**solicita**, directa o indirectamente, donativo, promesa o cualquier otra ventaja o beneficio, con el fin de influir en la decisión de un asunto que esté sometido a su conocimiento\". Ulises pidió S/ 50.00 a Miguel para aumentar los días de incapacidad del certificado médico legal, de 8 a 10. Ese pronunciamiento es determinante en la calificación jurídica de la agresión física sometida a su conocimiento. El delito se consuma con la sola solicitud, sin necesidad de que se entregue el dinero.\n\n**Descarte de las demás alternativas:**\n\n- **A) Corrupción en programas de apoyo (art. 397-A).** Sanciona el uso o condicionamiento de programas de apoyo o desarrollo social con fines electorales o personales. No guarda relación con el caso.\n- **B) Cohecho pasivo genérico (art. 393).** Se aplica a cualquier funcionario o servidor público. Por el principio de especialidad, cede ante el artículo 395 cuando el autor es un perito o magistrado que actúa sobre un asunto sometido a su conocimiento.\n- **D) Cohecho pasivo impropio (art. 394).** Supone una ventaja para realizar un acto propio del cargo sin faltar a la obligación, o como consecuencia de haberlo realizado. Aquí se pide el beneficio para alterar indebidamente el contenido del certificado, lo que vulnera los deberes del cargo. Además, la calidad de perito hace aplicable el tipo específico.",
+ "usage": {
+  "input_tokens": 554,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1053,
+  "output_tokens_details": {
+   "thinking_tokens": 259
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 259,
+ "stop_reason": "end_turn"
+}

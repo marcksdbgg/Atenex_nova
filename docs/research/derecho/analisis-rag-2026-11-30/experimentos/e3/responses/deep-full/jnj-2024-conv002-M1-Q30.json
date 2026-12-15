@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q30",
+ "text": "Respuesta: B\n\nLa norma decisiva es el artículo 11 del TUO de la Ley 27584, aprobado por D.S. N.° 011-2019-JUS, en el texto que le dio el D. Leg. 1158. Lo verifiqué trayendo el artículo oficial.\n\n- **Regla general:** el Juez Especializado conoce el proceso en primera instancia y la Sala Especializada en segunda.\n- **Excepción:** cuando la demanda versa sobre actuaciones del BCR, la SMV, la SBS o la Superintendencia Nacional de Salud, la primera instancia corresponde a la Sala Especializada en lo Contencioso Administrativo de la Corte Superior. En ese caso, la Sala Civil de la Corte Suprema resuelve la apelación y la Sala Constitucional y Social resuelve la casación.\n- **Medida cautelar:** el texto dice que \"es competente para conocer la solicitud de medida cautelar la Sala Especializada en lo Contencioso Administrativo de la Corte Superior\".\n\nLa alternativa A es la regla general, que no se aplica a la SBS. Las alternativas C y D corresponden a la apelación y a la casación, no a la medida cautelar. El análisis A se equivoca al decir que la reforma eliminó esta competencia de la Sala, porque el texto vigente la mantiene.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L27584",
+    "numero": "11"
+   },
+   "chars": 1267
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 637,
+  "cache_creation_input_tokens": 5841,
+  "cache_read_input_tokens": 5140
+ },
+ "usd": 0.022,
+ "latency_s": 5.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

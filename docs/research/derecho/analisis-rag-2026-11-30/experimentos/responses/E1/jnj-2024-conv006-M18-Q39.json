@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q39",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El delito de agresiones psicológicas contra la mujer o integrantes del grupo familiar está en el **artículo 122-B del Código Penal**, incorporado por el D. Leg. 1323 (2017). Sanciona a quien causa \"algún tipo de afectación psicológica, cognitiva o conductual que no califique como daño psíquico\". Lo que exige el tipo es la afectación psicológica. Los términos \"cognitiva o conductual\" funcionan como modalidades alternativas, no como un requisito de clasificación. La pericia que concluye \"indicadores de afectación psicológica compatibles con violencia familiar y/o maltrato psicológico\" basta para acreditar el elemento típico, aunque no precise la clase. Por eso no corresponde el sobreseimiento por ese motivo.\n\nLas demás alternativas son incorrectas:\n- **A y B:** el tipo no obliga a precisar la clase de afectación, de modo que su omisión no vulnera el principio de legalidad (art. II del Título Preliminar del CP).\n- **D:** no se exige gravedad. Si la afectación fuera de nivel grave o muy grave, se trataría de daño psíquico, que corresponde a otro tipo (art. 121-B, lesiones graves). El art. 124-B solo regula cómo se determina el nivel del daño psíquico, mediante el instrumento técnico oficial de valoración pericial.",
+ "usage": {
+  "input_tokens": 640,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1147,
+  "output_tokens_details": {
+   "thinking_tokens": 655
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 655,
+ "stop_reason": "end_turn"
+}

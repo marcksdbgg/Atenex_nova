@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q04",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- En el contrato de trabajo, el empleador promete a José que una compañía de seguros pagará una renta vitalicia a Graciela. Es una promesa del hecho de un tercero (art. 1470 CC), porque el empleador no paga él mismo sino que ofrece que otro cumpla. Si la aseguradora no lo hace, el empleador debe indemnizar, y esa indemnización es prestación sustitutoria (art. 1471) [p8].\n- En el contrato entre el empleador y la aseguradora, esta se obliga frente al empleador (estipulante) a pagar una prestación en beneficio de Graciela, que es una tercera persona. Es un contrato en favor de tercero (art. 1457 CC). El empleador tiene interés propio, pues cumple así lo prometido a José [p17].\n- No hay contrato por persona a nombrar (art. 1473), porque nadie se reserva la facultad de nombrar luego a un tercero que asuma la posición contractual [p8]. Esto descarta las alternativas A y C.\n- Entre la promesa de la obligación y la promesa del hecho de un tercero, elijo la del hecho: lo prometido es que la aseguradora pague. Esta distinción es una interpretación mía; el texto del art. 1470 solo la enuncia, y el planteamiento admite duda razonable [conocimiento propio].",
+ "usage": {
+  "input_tokens": 17752,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 966,
+  "output_tokens_details": {
+   "thinking_tokens": 496
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 496,
+ "stop_reason": "end_turn",
+ "latency_s": 7.81
+}

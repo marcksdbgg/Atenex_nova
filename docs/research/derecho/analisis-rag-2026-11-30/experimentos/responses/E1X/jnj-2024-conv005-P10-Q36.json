@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q36",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Código Civil, art. 923:** la propiedad confiere a su titular los poderes de usar, disfrutar, disponer y **reivindicar**. María acreditó su título y los límites del terreno con el levantamiento topográfico. Si se confirma la invasión, lo principal es que se le restituya la parte ocupada.\n- **Código Civil, art. 927:** la acción reivindicatoria es imprescriptible y procede contra quien posee sin derecho. Su efecto directo es la restitución del bien. Jorge no ha invocado título ni usucapión, así que el remedio es devolver los 2 m² y respetar el lindero.\n- **Código Civil, art. 1969 (y arts. 1985 y ss.):** quien causa un daño por dolo o culpa debe indemnizar. Por eso la restitución puede ir acompañada de una compensación por los daños, como la limitación del uso y disfrute del terreno. La demolición de la parte invasora sería la forma de ejecutar esa restitución, no una medida independiente.\n\n**Por qué no las otras alternativas**\n\n- **A** es solo un medio de ejecución y no cubre la indemnización. Además, los arts. 941 y 943 del Código Civil regulan la edificación en terreno ajeno según la buena o mala fe del edificante. Si Jorge hubiera edificado de buena fe y sin oposición, el art. 941 limitaría la reclamación al valor del terreno ocupado y a la indemnización. Los hechos no establecen esa buena fe.\n- **B** supone una venta forzosa del terreno, que solo opera en los supuestos del art. 941 y no es la regla general frente a una invasión.\n- **D** no tiene sustento legal. Darle a María un derecho de uso sobre la obra de Jorge no repara la lesión a su propiedad.",
+ "usage": {
+  "input_tokens": 571,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2391,
+  "output_tokens_details": {
+   "thinking_tokens": 1757
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1757,
+ "stop_reason": "end_turn"
+}

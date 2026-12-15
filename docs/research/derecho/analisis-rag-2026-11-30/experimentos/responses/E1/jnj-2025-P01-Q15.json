@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q15",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Código Procesal Civil peruano regula la acumulación objetiva en el artículo 85. Su inciso 1 exige que las pretensiones sean tramitables en una misma vía procedimental. Su inciso 2 exige que sean de competencia del mismo juez. Su inciso 3 exige que no sean contrarias entre sí, \"salvo que sean propuestas en forma subordinada o alternativa\".\n\nPor eso, la excepción a la regla de no contrariedad se da cuando las pretensiones incompatibles se plantean de forma subordinada o alternativa. El artículo 87 del mismo Código regula la acumulación subordinada (la pretensión subordinada se tramita solo si se desestima la principal) y la alternativa (el demandado elige la prestación a cumplir).\n\nLas otras opciones no tienen sustento normativo. Plantear las pretensiones simultáneamente no elimina la incompatibilidad. Interponerlas en días distintos no es acumulación en la misma demanda. La renuncia a una de ellas no es una excepción, sino que elimina la acumulación.",
+ "usage": {
+  "input_tokens": 305,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 383,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

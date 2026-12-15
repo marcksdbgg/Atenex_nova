@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** José se obligó a entregar el mismo bien mueble determinado a tres acreedores distintos: Jorge (compraventa), Sandra (arrendamiento) y Marco (comodato). Se trata de una concurrencia de acreedores de bien mueble, regulada por el **artículo 1136 del Código Civil**. Esta norma prefiere al acreedor de buena fe a quien el deudor ha hecho tradición (entrega) del bien, aunque su título sea de fecha posterior. Solo si el deudor no ha entregado el bien a nadie, se prefiere al acreedor cuyo título conste en documento de fecha cierta más antigua.\n\n**Aplicación al caso:**\n- José entregó el auto a Sandra el 18/04/2022, por lo que ella tiene la posesión efectiva y se presume de buena fe (art. 914).\n- Jorge tiene el título más antiguo, pero su contrato es un documento privado y no se le ha entregado el auto. Su título pierde frente a quien ya recibió la tradición.\n- Marco tiene escritura pública, pero su título es posterior y el auto aún no se le entregó.\n\nPor tanto, tiene preferencia Sandra.",
+ "usage": {
+  "input_tokens": 466,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1213,
+  "output_tokens_details": {
+   "thinking_tokens": 792
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 792,
+ "stop_reason": "end_turn"
+}

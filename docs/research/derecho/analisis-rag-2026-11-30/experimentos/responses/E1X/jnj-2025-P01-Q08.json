@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q08",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Art. 81 del Código de los Niños y Adolescentes (Ley 27337), modificado por la Ley 31590 (2022).** Los padres separados fijan la tenencia de común acuerdo. Si no hay acuerdo, o si el acuerdo perjudica al niño, decide el juez, y la ley le da preferencia a la tenencia compartida. El juez puede excluirla cuando no convenga al menor, por ejemplo por violencia familiar o riesgo para su integridad. Por eso la tenencia compartida puede imponerse judicialmente aunque los padres no la pidan ni la acuerden.\n- **Art. IX del Título Preliminar del CNA y art. 3 de la Convención sobre los Derechos del Niño.** El interés superior del niño es el criterio rector. El juez debe valorar la idoneidad de cada progenitor, la coparentalidad efectiva, el vínculo con ambos padres, la opinión del menor y su bienestar integral. Esto es coherente con la doctrina del Tribunal Constitucional y de la Corte Suprema sobre el derecho del niño a mantener relaciones con ambos padres.\n\n**Por qué descarto las demás:**\n\n- **A** es incorrecta porque la ley no exige que ambos padres lo soliciten.\n- **B** es incorrecta porque el conflicto entre los padres no prohíbe la tenencia compartida \"sin excepción\". Solo la excluyen circunstancias como la violencia o el riesgo para el niño, y el juez las evalúa caso por caso.\n- **C** es incorrecta porque el juez sí debe valorar la idoneidad de los progenitores, sobre todo cuando no hay acuerdo.",
+ "usage": {
+  "input_tokens": 466,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1415,
+  "output_tokens_details": {
+   "thinking_tokens": 819
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 819,
+ "stop_reason": "end_turn"
+}

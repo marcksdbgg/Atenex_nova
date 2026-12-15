@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q28",
+ "text": "Respuesta: B\n\nEl acto que autoriza físicamente la remoción de la cobertura forestal es la autorización de desbosque. La alternativa B la nombra como «permiso de desbosque», que no es el término formal. No pude consultar el texto de la Ley 29763 en el corpus, así que esto se apoya en la CAS 389-2014 San Martín y en mi conocimiento de la norma. Esto último es lo que deja un margen de duda, sobre todo por la reforma de 2024.\n\n- **Casación 389-2014 San Martín (Sala Penal Permanente), fundamentos 27 y 28.** Distingue la autorización de desbosque, hoy regulada por el art. 36 de la Ley 29763 (antes art. 17 de la Ley 27308), de la autorización de cambio de uso de tierras con aptitud agropecuaria, prevista en el art. 38 de la misma ley. Son actos administrativos distintos e independientes.\n- **Quien tiene adjudicación y cambio de uso.** La misma casación dice que, aun así, «debe poseerse asimismo un título que faculte el desbosque». Es decir, el cambio de uso por sí solo no habilita retirar la cobertura.\n- **Artículo 310 del Código Penal.** Sanciona destruir, quemar, dañar o talar bosques sin «permiso, licencia, autorización o concesión» de la autoridad competente. Para quien retira cobertura boscosa sin esa autorización, el título habilitante omitido es el de desbosque.\n- **Ley 29316, art. 25.** Para tierras privadas con aptitud agrícola, dispone que la eliminación de la cobertura vegetal debe ser autorizada por la autoridad forestal. Esto confirma que el retiro de cobertura en predio privado requiere autorización forestal específica.\n\nDescarte de las demás:\n- **A:** el cambio de uso define el destino agrícola de la tierra y se vincula con el art. 311 del Código Penal. No es el acto que autoriza el retiro de la cobertura. Es la alternativa más discutible, porque el fin agrícola del caso la hace tentadora y la Ley 31973 (2024) pudo alterar su alcance. No pude verificar esa reforma.\n- **C:** el estudio de impacto ambiental es un instrumento de gestión ambiental, no la autorización de retiro de cobertura.\n- **D:** el plan maestro corresponde a las áreas naturales protegidas y no aplica a un fundo privado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "desbosque autorización remoción cobertura forestal terreno privado Ley 29763 artículo 36"
+   },
+   "chars": 8024
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cambio de uso actual de la tierra autorización predio privado cobertura boscosa agropecuario Ley Forestal"
+   },
+   "chars": 8015
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31973 modifica Ley 29763 cambio de uso actual de las tierras fines agropecuarios artículo 38"
+   },
+   "chars": 7909
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "desbosque remoción de la cobertura forestal definición reglamento gestión forestal autorización de desbosque predios privados"
+   },
+   "chars": 8168
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31973 Ley Forestal y de Fauna Silvestre cambio de uso predios privados cobertura boscosa"
+   },
+   "chars": 8074
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 6816,
+  "cache_creation_input_tokens": 38290,
+  "cache_read_input_tokens": 71734
+ },
+ "usd": 0.0891,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

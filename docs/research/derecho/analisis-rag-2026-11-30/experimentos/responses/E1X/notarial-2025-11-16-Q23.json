@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q23",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La doctrina distingue tres funciones de los principios generales del Derecho:\n\n- **Informadora o creativa**: inspiran al legislador en la creación de normas. Corresponde a la alternativa D.\n- **Interpretativa**: sirven de guía y criterio orientador para determinar el sentido y alcance de las normas. Corresponde a la alternativa A.\n- **Integradora**: llenan los vacíos o deficiencias de la ley.\n\nLas alternativas B y C no describen ninguna función reconocida de los principios.\n\n**Base normativa:** Ningún artículo define expresamente la \"función interpretativa\". Esta función se deduce del reconocimiento de los principios como parte del ordenamiento en:\n\n- el art. 139 inc. 8 de la Constitución Política del Perú, que manda aplicar los principios generales del derecho ante vacío o deficiencia de la ley, y\n- el art. VIII del Título Preliminar del Código Civil, que prevé su aplicación, preferentemente los que inspiran el derecho peruano, cuando hay defecto o deficiencia de la ley.\n\nEstos artículos sustentan directamente la función integradora. La función interpretativa se apoya en que los principios forman parte del ordenamiento y orientan la lectura de las normas.",
+ "usage": {
+  "input_tokens": 295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 864,
+  "output_tokens_details": {
+   "thinking_tokens": 419
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 419,
+ "stop_reason": "end_turn"
+}

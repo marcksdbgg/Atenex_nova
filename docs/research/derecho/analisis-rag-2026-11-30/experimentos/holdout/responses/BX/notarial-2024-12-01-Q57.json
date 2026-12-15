@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q57",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 10 del TUO del D. Leg. 728 (DS 003-97-TR) fija directamente por ley un período de prueba de tres meses, tras el cual el trabajador alcanza protección contra el despido arbitrario [a1][p2]. Ese plazo legal rige aunque el contrato no diga nada.\n\nLa norma solo exige que conste por escrito la ampliación del período. Las partes pueden pactarla hasta un máximo de seis meses en total para trabajadores calificados o de confianza, y hasta un año para personal de dirección [a1][p3]. Como en este caso no hubo pacto de ampliación, no corresponde el plazo de seis meses (descarta B). Seis meses es un tope máximo para la ampliación escrita, no un período que se aplique automáticamente por ser personal de confianza.\n\n- **A** es incorrecta: el período de prueba legal opera por ley y no depende de que se pacte expresamente [a1].\n- **D** es incorrecta: el personal de confianza no está excluido del período de prueba. Al contrario, la propia norma y el Pleno Jurisdiccional prevén para él una posible mayor extensión de hasta seis meses [a1][p10].",
+ "usage": {
+  "input_tokens": 12489,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 518,
+  "output_tokens_details": {
+   "thinking_tokens": 103
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 103,
+ "stop_reason": "end_turn"
+}

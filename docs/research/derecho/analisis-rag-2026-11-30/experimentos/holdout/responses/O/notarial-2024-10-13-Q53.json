@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q53",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nSegún el Código Civil peruano (Decreto Legislativo N.° 295), ninguna de las otras alternativas es correcta:\n\n- **A) Incorrecta.** El art. 1796, inc. 4, obliga al mandante a indemnizar al mandatario solo por los daños y perjuicios sufridos *como consecuencia del mandato*. No cubre todos los daños sufridos durante su vigencia.\n- **B) Incorrecta.** El art. 1802 dispone que son válidos los actos que el mandatario realiza antes de conocer la extinción del mandato. Por tanto, el desconocimiento de la extinción preserva la validez del acto.\n- **C) Incorrecta.** El art. 1804 establece lo contrario: si hay varios mandatarios obligados a actuar conjuntamente, el mandato se extingue para todos aunque la causal concierna a uno solo, salvo pacto en contrario. La muerte es causal de extinción según el art. 1801, inc. 1.",
+ "usage": {
+  "input_tokens": 382,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 663,
+  "output_tokens_details": {
+   "thinking_tokens": 316
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 316,
+ "stop_reason": "end_turn"
+}

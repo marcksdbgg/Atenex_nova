@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q04",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\nLas tres alternativas son hipótesis que el fiscal o el juez deben contrastar para valorar la fiabilidad del testimonio de las menores. Ninguna se presume.\n\n1. **Valoración de la declaración de la víctima.** El Acuerdo Plenario N.° 2-2005/CJ-116 (fundamento 10) exige verificar tres garantías de certeza:\n   - **Ausencia de incredibilidad subjetiva.** Supone descartar relaciones de odio, resentimiento, enemistad u otras que generen parcialidad. Aquí entran la coacción materna (A), la instrumentalización para perjudicar al padre (B) y la influencia o manipulación de la madre (C).\n   - **Verosimilitud.** Los hechos nuevos, la omisión de hechos relevantes y las contradicciones sobre las circunstancias afectan la coherencia del relato.\n   - **Persistencia en la incriminación.** El Acuerdo Plenario N.° 1-2011/CJ-116 precisa cómo valorar las variaciones y la posible influencia del entorno familiar, especialmente cuando se trata de menores.\n\n2. **Valoración conforme a la sana crítica.** El Código Procesal Penal, art. 158.1, obliga al juez a apreciar la prueba según las reglas de la lógica, la ciencia y las máximas de la experiencia. El art. 393.2 exige un examen individual y luego conjunto de la prueba. Ello obliga a contrastar el Acta y el Informe de Cámara Gesell con la denuncia inicial de la madre.\n\n3. **Marco de la entrevista única.**\n   - La Ley N.° 30364, arts. 19 y 26, y su Reglamento (D.S. N.° 009-2016-MIMP) regulan la declaración en Cámara Gesell como prueba preconstituida.\n   - El CPP, art. 242.1.d, la trata como prueba anticipada.\n   - Por tratarse de una declaración única, es indispensable descartar factores de contaminación o sugestión externa.\n\n4. **Interés superior del niño.** El Código de los Niños y Adolescentes, art. IX del Título Preliminar, también impone verificar que las menores no estén siendo instrumentalizadas en el conflicto entre sus progenitores.\n\n**Precisión sobre la alternativa C:** la \"alienación parental\" como síndrome no tiene aval científico consolidado. No puede usarse para descalificar de plano el relato de las menores, porque ello las revictimizaría y aplicaría estereotipos prohibidos por la Ley N.° 30364. Sí es legítimo evaluar, mediante pericia psicológica, una posible influencia o manipulación del entorno, que es lo que la pregunta plantea como situación posible.",
+ "usage": {
+  "input_tokens": 622,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1683,
+  "output_tokens_details": {
+   "thinking_tokens": 721
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 721,
+ "stop_reason": "end_turn"
+}

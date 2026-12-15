@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q35",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** La prueba de oficio está regulada en el artículo 385, inciso 2, del Código Procesal Penal de 2004 (D. Leg. 957). Esa norma dice que el juez, excepcionalmente y una vez culminada la recepción de las pruebas, puede disponer de oficio o a pedido de parte la actuación de nuevos medios de prueba. Para ello, la necesidad de esa prueba debe haber surgido en el curso del debate y debe resultar indispensable o manifiestamente útil para esclarecer la verdad. Además, el juez limita la prueba a los hechos nuevos que justifican su decisión.\n\n**Por qué las demás no son correctas:**\n- **A)** Es falsa, porque la prueba de oficio es excepcional, no de uso común.\n- **B)** Es falsa, porque el artículo 385.2 la configura como una facultad del juez, no como un deber.\n- **C)** Es falsa, porque no puede suplir la carga probatoria de las partes. Hacerlo afectaría la imparcialidad del juez y el principio acusatorio (art. I y IV del Título Preliminar del CPP).\n\nEn el caso, la Fiscalía no pudo acceder a la partida o DNI a tiempo. Eso no es un hecho nuevo surgido del debate, sino una omisión de la parte, y la prueba de oficio no puede usarse para subsanarla.",
+ "usage": {
+  "input_tokens": 558,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 977,
+  "output_tokens_details": {
+   "thinking_tokens": 489
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 489,
+ "stop_reason": "end_turn"
+}

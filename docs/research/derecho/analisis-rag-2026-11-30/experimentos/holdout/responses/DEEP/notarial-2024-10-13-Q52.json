@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-10-13-Q52",
+ "text": "Respuesta: A\n\nEsta conclusión se apoya en lo que recuerdo de la Ley 30313 y su reglamento. No pude confirmar el texto literal de esos artículos con las herramientas, pero las demás alternativas sí tienen defectos claros.\n\n- **A es correcta.** El régimen de cancelación administrativa por suplantación o falsificación (Ley 30313, que modificó los arts. 2013 y 2014 del Código Civil) admite la cancelación aunque el titular registral actual sea un tercero distinto de quien adquirió sobre el asiento irregular. Ese tercero queda protegido si reúne los requisitos del art. 2014 del Código Civil. Estos son: adquisición onerosa, buena fe, adquisición de quien figura en el registro con facultades, derecho inscrito, y causas de la inexactitud que no consten en los asientos ni en los títulos archivados. La misma lógica aparece en la Quinta y Sexta Disposición Complementaria del D. Leg. 1049, en el texto que me devolvió la búsqueda: la anotación preventiva procede «aunque el actual titular registral sea un tercero distinto».\n- **B es incorrecta.** El art. 97 del Reglamento General de los Registros Públicos, que sí pude leer, dice que la cancelación «tampoco perjudicará la inscripción de los títulos pendientes cuya prioridad registral sea **anterior** al asiento cancelatorio». La alternativa invierte el criterio al decir «posterior».\n- **C es incorrecta.** El art. 20 del D. Leg. 1049 regula el encargo del oficio en vacaciones o licencia. El colegio de notarios designa a un notario de la misma provincia, propuesto por el titular. No habilita a «cualquier notario del distrito notarial».\n- **D es incorrecta.** Cuando el instrumento falsificado o suplantado es notarial, la solicitud la presenta el notario ante quien se otorgó o al que se atribuye la actuación, bajo responsabilidad (Quinta y Sexta Disposición Complementaria del D. Leg. 1049, según la Ley 30313). No la presenta directamente el interesado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 cancelación del asiento registral suplantación de identidad falsificación notario vacaciones licencia otro notario del distrito notarial"
+   },
+   "chars": 8120
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cancelación asiento registral en sede administrativa no perjudica títulos pendientes prioridad anterior tercero titular registral actual artículo 2014"
+   },
+   "chars": 7910
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Directiva cancelación del asiento registral por suplantación de identidad o falsificación de documentación; solicitud presentada por notario; titular registral actual tercero distinto; títulos pendientes"
+   },
+   "chars": 8273
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 artículo 4 solicitud de cancelación notario ausencia vacaciones licencia notario que lo reemplaza denuncia"
+   },
+   "chars": 7833
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Ley 30313 Decreto Supremo 010-2016-JUS cancelación asiento registral irregular notario solicitud cancelación vacaciones licencia"
+   },
+   "chars": 7858
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2882,
+  "cache_creation_input_tokens": 34416,
+  "cache_read_input_tokens": 69007
+ },
+ "usd": 0.0643,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

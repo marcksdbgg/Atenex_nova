@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q01",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El TUO de la Ley del Procedimiento Administrativo General (Ley 27444), aprobado por D.S. 004-2019-JUS, regula los principios de la potestad sancionadora en su **artículo 248**. El numeral 10 (**culpabilidad**) establece que la responsabilidad administrativa es **subjetiva**, salvo los casos en que por ley o decreto legislativo se disponga la responsabilidad administrativa objetiva. La alternativa B invierte la regla y la excepción, por lo que es la incorrecta.\n\nLas demás alternativas reproducen correctamente el artículo 248:\n- **A)** Es correcta según el numeral 6 (concurso de infracciones): se aplica la sanción de la infracción de mayor gravedad.\n- **C)** Es correcta según el numeral 11 (non bis in idem): no pueden imponerse sucesiva o simultáneamente una pena y una sanción administrativa por el mismo hecho cuando hay identidad de sujeto, hecho y fundamento.\n- **D)** Es correcta según el numeral 5 (irretroactividad): rigen las disposiciones vigentes al momento de la conducta, salvo que las posteriores sean más favorables.",
+ "usage": {
+  "input_tokens": 422,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 781,
+  "output_tokens_details": {
+   "thinking_tokens": 351
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 351,
+ "stop_reason": "end_turn"
+}

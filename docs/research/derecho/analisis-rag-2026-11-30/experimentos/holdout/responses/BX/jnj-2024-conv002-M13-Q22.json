@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M13-Q22",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa Convención de Belém do Pará (Convención Interamericana para Prevenir, Sancionar y Erradicar la Violencia contra la Mujer) trata de violencia de género. No contiene regímenes de decomiso ni de recuperación de activos, así que no se vincula con la extinción de dominio [conocimiento propio].\n\nLas otras tres sí se relacionan con la materia:\n- La Convención de Viena (1988) se refiere al tráfico ilícito de drogas y a su decomiso. Es la más cercana al caso de la marihuana [p5].\n- La Convención de Palermo se refiere al crimen organizado transnacional, con decomiso e incautación [p5][p11].\n- La Convención de Mérida se refiere a la corrupción y a su decomiso [p5].\n\nEstas tres introdujeron regímenes de decomiso de bienes vinculados a esos delitos y a sus formas de lavado de activos [p5]. Sirven de marco internacional al Decreto Legislativo 1373, cuyo ámbito alcanza el tráfico ilícito de drogas, el lavado de activos, la corrupción y la criminalidad organizada (art. I) [p15].",
+ "usage": {
+  "input_tokens": 12641,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 515,
+  "output_tokens_details": {
+   "thinking_tokens": 108
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 108,
+ "stop_reason": "end_turn"
+}

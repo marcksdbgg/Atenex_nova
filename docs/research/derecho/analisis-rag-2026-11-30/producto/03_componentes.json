@@ -1,0 +1,171 @@
+{
+ "troceado": {
+  "EX-JUR-TC-PV-TOMO1-F02:A": {
+   "titulo": "Precedentes Vinculantes emitidos por el Tribunal Constitucional, Tomo ",
+   "articulos": 56,
+   "trozos": 536,
+   "chars_p50": 3174.0,
+   "chars_max": 3203,
+   "articulos_por_trozo_p50": 1.0,
+   "trozos_con_varios_articulos": 14,
+   "articulos_partidos_entre_trozos": 17,
+   "encabezados_presentes_en_texto_de_algun_trozo": 56,
+   "ms": 72.8
+  },
+  "EX-JUR-TC-PV-TOMO1-F02:B": {
+   "titulo": "Precedentes Vinculantes emitidos por el Tribunal Constitucional, Tomo ",
+   "articulos": 56,
+   "trozos": 536,
+   "chars_p50": 3174.0,
+   "chars_max": 3203,
+   "articulos_por_trozo_p50": 1.0,
+   "trozos_con_varios_articulos": 14,
+   "articulos_partidos_entre_trozos": 17,
+   "encabezados_presentes_en_texto_de_algun_trozo": 3,
+   "ms": 77.4
+  },
+  "MINJUS-CPP-2024:A": {
+   "titulo": "Código Procesal Penal octava edición oficial diciembre 2024",
+   "articulos": 846,
+   "trozos": 413,
+   "chars_p50": 2739,
+   "chars_max": 3203,
+   "articulos_por_trozo_p50": 2,
+   "trozos_con_varios_articulos": 226,
+   "articulos_partidos_entre_trozos": 124,
+   "encabezados_presentes_en_texto_de_algun_trozo": 846,
+   "ms": 15.1
+  },
+  "MINJUS-CPP-2024:B": {
+   "titulo": "Código Procesal Penal octava edición oficial diciembre 2024",
+   "articulos": 846,
+   "trozos": 407,
+   "chars_p50": 2742,
+   "chars_max": 3202,
+   "articulos_por_trozo_p50": 2,
+   "trozos_con_varios_articulos": 221,
+   "articulos_partidos_entre_trozos": 123,
+   "encabezados_presentes_en_texto_de_algun_trozo": 0,
+   "ms": 16.3
+  },
+  "MINJUS-CRPA-2018:A": {
+   "titulo": "Código de Responsabilidad Penal de Adolescentes segunda edición y regl",
+   "articulos": 424,
+   "trozos": 200,
+   "chars_p50": 2929.0,
+   "chars_max": 3203,
+   "articulos_por_trozo_p50": 2.0,
+   "trozos_con_varios_articulos": 122,
+   "articulos_partidos_entre_trozos": 169,
+   "encabezados_presentes_en_texto_de_algun_trozo": 424,
+   "ms": 14.1
+  },
+  "MINJUS-CRPA-2018:B": {
+   "titulo": "Código de Responsabilidad Penal de Adolescentes segunda edición y regl",
+   "articulos": 424,
+   "trozos": 199,
+   "chars_p50": 2909,
+   "chars_max": 3203,
+   "articulos_por_trozo_p50": 2,
+   "trozos_con_varios_articulos": 119,
+   "articulos_partidos_entre_trozos": 169,
+   "encabezados_presentes_en_texto_de_algun_trozo": 8,
+   "ms": 12.4
+  }
+ },
+ "tokenize": {
+  "artículo 20 inciso 2 del CP": [
+   "articulo",
+   "inciso",
+   "del"
+  ],
+  "art. 927 del CC": [
+   "art",
+   "927",
+   "del"
+  ],
+  "Ley N.° 30364, art. 15": [
+   "ley",
+   "30364",
+   "art"
+  ],
+  "D. Leg. 1049 art. 2": [
+   "leg",
+   "1049",
+   "art"
+  ],
+  "TUO de la LPAG, numeral 4.1": [
+   "tuo",
+   "lpag",
+   "numeral"
+  ],
+  "CPC 190 y CC 2051": [
+   "cpc",
+   "190",
+   "2051"
+  ]
+ },
+ "contradiccion_subcadena": {
+  "pasajes": 85662,
+  "marcados": 11365,
+  "marcados_solo_por_subcadena_but": 7241,
+  "palabras_mas_frecuentes": [
+   [
+    "tributaria",
+    6081
+   ],
+   [
+    "tributario",
+    3677
+   ],
+   [
+    "tributarias",
+    1529
+   ],
+   [
+    "tributos",
+    1288
+   ],
+   [
+    "tributo",
+    974
+   ],
+   [
+    "tributación",
+    833
+   ],
+   [
+    "tributarios",
+    813
+   ],
+   [
+    "códigotributario",
+    323
+   ]
+  ]
+ },
+ "tokens": {
+  "muestras_3200c": 240,
+  "splade_tokens_p50": 1043.5,
+  "splade_max": 1258,
+  "splade_frac_sobre_512": 1.0,
+  "splade_frac_texto_perdido_media": 0.51,
+  "reranker_pregunta_tokens_p50": 255.0,
+  "reranker_pregunta_max": 641,
+  "reranker_pasaje3200_tokens_p50": 760.0,
+  "reranker_frac_pares_sobre_1024": 0.644
+ },
+ "contrato": {
+  "pasajes_empaquetados": 100,
+  "tokens_chars3": 44319,
+  "prompt_chars": 135310,
+  "oraciones": 496,
+  "ms_empaquetado": 23.9,
+  "ms_prompt": 9.9,
+  "ms_respuesta_y_verificacion": 2.0,
+  "decision_verificacion_falsa": "qualified",
+  "motivos": [
+   "unanchored_claims"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q24",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\nAunque el inmueble sea bien propio de Mario, los alquileres que produzca son bienes sociales y pertenecen a ambos cónyuges.\n\n**1. El inmueble es bien propio de Mario.** Según el **artículo 302, inciso 2, del Código Civil**, son bienes propios los adquiridos a título oneroso durante el matrimonio cuando la causa de adquisición es anterior a este. Aquí la causa es el contrato privado del 14/07/1999, anterior al matrimonio del 16/08/1999. La compraventa es consensual (**artículos 949 y 1529 del Código Civil**), por lo que la escritura pública del 17/09/1999 solo formaliza una adquisición ya ocurrida.\n\n**2. Los frutos de ese bien propio son sociales.** El **artículo 310 del Código Civil** dispone que son bienes sociales «los frutos y productos de todos los bienes propios y de la sociedad». Las rentas del alquiler son frutos civiles (**artículo 891 del Código Civil**). Por tanto, integran el patrimonio social y corresponden a ambos cónyuges.\n\n**3. Por qué se descartan las demás opciones:**\n- **A y C** son incorrectas porque el artículo 310 es una regla especial que deja de lado el principio de que lo accesorio sigue a lo principal en cuanto a los frutos.\n- **D** es incorrecta porque, al ser bienes sociales, disponer de esas rentas requiere la intervención de ambos cónyuges (**artículo 315 del Código Civil**), salvo poder especial de uno al otro.",
+ "usage": {
+  "input_tokens": 683,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 819,
+  "output_tokens_details": {
+   "thinking_tokens": 261
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 261,
+ "stop_reason": "end_turn"
+}

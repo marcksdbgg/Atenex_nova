@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q50",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La anotación de demanda es una medida cautelar sobre bienes registrados, prevista en el Código Procesal Civil (arts. 673 y 656 y ss., sobre medidas para futura ejecución forzada y su inscripción registral). Se inscribe en virtud de un **parte judicial**. Este está formado por el **oficio cursado por el juez** y las **copias certificadas** (por el secretario judicial) de la demanda, del auto admisorio y de la resolución que concede la medida cautelar. Esa exigencia se recoge en el Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP/SN), en las normas sobre títulos judiciales y partes judiciales. No recuerdo con certeza el número exacto del artículo del Reglamento y no lo he podido verificar.\n\nSi solo se presenta una copia simple, sin certificación del secretario y sin el oficio del juez, el título es incompleto y formalmente inidóneo, y corresponde observarlo. Por eso:\n\n- B es incorrecta, porque las copias simples no bastan y el oficio no lo suscribe un \"secretario cursor\".\n- D es incorrecta, porque el oficio solo, sin las copias certificadas, no basta.\n- A describe casi los mismos documentos, pero C es la que usa el concepto técnico de \"parte judicial\", que es el título formal exigido por la norma registral.",
+ "usage": {
+  "input_tokens": 490,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3547,
+  "output_tokens_details": {
+   "thinking_tokens": 3059
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 3059,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El Impuesto de Alcabala grava las transferencias de propiedad de inmuebles urbanos o rústicos \"a título oneroso o gratuito, cualquiera sea su forma o modalidad\" (art. 21 del TUO de la Ley de Tributación Municipal, D. Leg. 776) [p3][p20]. La donación de un inmueble, aunque sea gratuita, está por tanto afecta.\n- El contribuyente es el adquirente, es decir, el donatario (art. 23) [p3]. La tasa es 3 % (art. 25) [p1].\n- Las inafectaciones del art. 27 son taxativas. Entre ellas está el anticipo de legítima (inciso a) [p1]. Es una transferencia entre ascendiente y heredero forzoso. Una donación a una persona sin vínculo familiar no encaja en ese supuesto ni en otro de ese artículo [conocimiento propio].\n\nLas demás alternativas son incorrectas:\n- A es falsa, porque la ley grava también las transferencias a título gratuito [p20].\n- B es falsa, porque solo el tramo de las primeras 10 UIT del valor del inmueble no está afecto. El exceso sí tributa (art. 25) [p1].\n- D es falsa, porque la actividad del constructor no determina la inafectación. Solo se exceptúa, y únicamente en la parte que no corresponde al terreno, la primera venta de inmuebles por empresas constructoras (art. 22), y aquí la transferencia es una donación recibida, no esa venta [p3].",
+ "usage": {
+  "input_tokens": 12730,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 885,
+  "output_tokens_details": {
+   "thinking_tokens": 347
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 347,
+ "stop_reason": "end_turn"
+}

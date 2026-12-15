@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q48",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **No hay delito.** El artículo 1 de la Ley Penal Tributaria exige dejar de pagar \"valiéndose de cualquier artificio, engaño, astucia, ardid u otra forma fraudulenta\" [a1]. La mera falta de pago de un tributo correctamente declarado no cumple ese elemento. El enunciado descarta además datos falsos, ocultamiento de ingresos y maniobras fraudulentas. Las modalidades del artículo 2 tampoco aplican, porque la de no entregar retenciones o percepciones se refiere a tributos de terceros [p1]. Quedan así descartadas A y C.\n- **No hay infracción por la sola falta de pago.** La infracción del artículo 178 numeral 4 del Código Tributario, con sanción del 50 % del tributo no pagado, sanciona no pagar tributos *retenidos o percibidos* [p13]. El impuesto a la renta propio de DELTA no es un tributo retenido ni percibido, y los fragmentos recuperados no traen otra infracción que sancione no pagar un tributo propio autoliquidado. Esto último lo afirmo sobre todo por mi conocimiento del Código, no por esos fragmentos. Por eso B (\"necesariamente\") es incorrecta [p13] [conocimiento propio].\n- **Consecuencias que sí existen.**\n  - El tributo no pagado dentro de los plazos del artículo 29 devenga intereses moratorios (TIM), que se aplican diariamente desde el día siguiente al vencimiento hasta la fecha de pago inclusive [a2].\n  - La Administración puede emitir una Orden de Pago sin Resolución de Determinación previa, porque se trata de un tributo autoliquidado por el deudor (art. 78 num. 1) [a3].\n  - Si la deuda no se paga, puede seguirse la cobranza coactiva. El plazo de pago que da la Resolución de Ejecución Coactiva es de siete días hábiles [p17] [p7].",
+ "usage": {
+  "input_tokens": 16283,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1037,
+  "output_tokens_details": {
+   "thinking_tokens": 340
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 340,
+ "stop_reason": "end_turn"
+}

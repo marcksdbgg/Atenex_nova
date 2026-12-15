@@ -1,0 +1,52 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q02",
+ "text": "Respuesta: C\n\n**Punto decisivo.** El delito de lavado de activos es autónomo, pero eso no elimina toda referencia al origen delictivo de los activos. Lo que distingue a A de C es esto: A afirma que no hace falta acreditar un delito previo. C exige un punto de partida objetivo sobre el origen criminal. Las fuentes avalan C.\n\n**Fuentes.**\n- **Art. 10 del D. Leg. 1106 (modificado por el D. Leg. 1249).** Para investigar, procesar y sancionar el lavado no es necesario que la actividad criminal previa haya sido descubierta, investigada, juzgada o condenada. El origen ilícito puede inferirse de los indicios concurrentes. La minería ilegal figura expresamente entre las actividades criminales generadoras de ganancias.\n- **Acuerdo Plenario 3-2010/CIJ-116.** El delito fuente es un elemento objetivo del tipo, debe ser abarcado por el dolo y su prueba es condición de tipicidad. No se exige una demostración acabada de un acto delictivo específico. Sí debe constatarse algún vínculo o conexión con actividades delictivas graves.\n- **Sentencia Plenaria Casatoria 1-2017/CIJ-433.** Entre los elementos del tipo está \"una actividad criminal previa idónea para generar determinados activos\". Basta acreditarla de modo genérico, sin identificar el delito concreto. Debe haber relación con actividades delictivas y exclusión de otros orígenes posibles, según los indicios disponibles. Los elementos del delito no se pueden \"presumir\" para condenar.\n\n**Descarte de las otras opciones.**\n- **A** es inexacta por su formulación absoluta. El art. 10 solo exime de la investigación, el proceso o la condena previos. La actividad criminal previa sigue siendo un elemento objetivo que hay que acreditar, aunque sea de forma genérica.\n- **B** es incorrecta. No se exige acreditar efectivamente el delito fuente para imputar el conocimiento. Basta la prueba indiciaria, según el art. 10 y el Pleno.\n- **D** es incorrecta. La autonomía y el carácter genérico de la actividad previa permiten precisar o ajustar el delito fuente durante la investigación. No encontré una fuente que prohíba esa variación. Esto último se apoya en mi conocimiento y en el carácter genérico que admite el Pleno, no en un texto que lo diga expresamente.\n\n**Reserva.** No encontré el texto exacto de la expresión \"punto de partida objetivo\". Elijo C por coincidir con el estándar de los Plenos, no por una cita literal. La alternativa más plausible era A, por su cercanía a la letra del art. 10.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "lavado de activos delito fuente punto de partida objetivo naturaleza del ilícito que produjo el dinero"
+   },
+   "chars": 8029
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Sentencia Plenaria Casatoria 1-2017/CIJ-433 delito fuente actividad criminal previa acreditación genérica"
+   },
+   "chars": 7827
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "casación lavado de activos gerente general banco posición de garante ocultamiento minería ilegal delito fuente"
+   },
+   "chars": 8020
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito fuente lavado de activos variación modificación durante la investigación no vulnera principio de congruencia"
+   },
+   "chars": 7966
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "\"punto de partida objetivo\" origen ilícito activos lavado de activos actividad criminal previa"
+   },
+   "chars": 8147
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2781,
+  "cache_creation_input_tokens": 23976,
+  "cache_read_input_tokens": 39334
+ },
+ "usd": 0.0956,
+ "latency_s": 58.6,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

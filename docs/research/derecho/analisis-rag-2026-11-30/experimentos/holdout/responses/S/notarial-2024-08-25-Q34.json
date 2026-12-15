@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q34",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El Código Procesal Civil peruano regula la tacha contra documentos en el artículo 242. Según esa norma, procede cuando el documento adolece de falsedad o carece de una formalidad esencial que la ley prescribe bajo sanción de nulidad. Esto concuerda con el artículo 230 del mismo código, que permite interponer tachas contra testigos, documentos y medios probatorios atípicos.\n\nMariana niega haber firmado el contrato y sostiene que la firma de la copia legalizada no es suya, es decir, alega falsedad del documento. Ese es un supuesto de tacha, por lo que la tacha es procedente.\n\nLas demás alternativas son incorrectas por estas razones:\n- **B y C:** limitan la tacha a la nulidad o a la anulabilidad, y la ley también la admite por falsedad.\n- **D:** afirma que la tacha no cabe contra documentos, lo que contradice los artículos 230 y 242.\n\nQue la tacha sea procedente no significa que vaya a ser fundada, porque eso depende de la prueba de la falsedad. Además, la tacha se resuelve en la sentencia o en la oportunidad que fija el código.",
+ "usage": {
+  "input_tokens": 655,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 915,
+  "output_tokens_details": {
+   "thinking_tokens": 497
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 497,
+ "stop_reason": "end_turn"
+}

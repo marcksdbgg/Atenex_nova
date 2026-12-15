@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q04",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa alternativa A es la incorrecta. El Código Civil no da al comprador la resolución por cualquier diferencia de cabida. Si el vendedor no puede entregar la cantidad indicada, la consecuencia ordinaria es el ajuste del precio: el comprador paga lo que se halle de más y el vendedor devuelve el precio de lo que se halle de menos [a1]. Solo cuando el exceso o la falta supera un décimo de la cabida indicada, el comprador puede optar por la rescisión, que es una figura distinta de la resolución [a2]. Además, el derecho a pedir la rescisión caduca a los seis meses de la recepción del bien [p3].\n\nLas otras alternativas son correctas:\n- **B** reproduce el artículo 1574: pago de lo que se halle de más y devolución del precio de lo que se halle de menos [a1].\n- **C** recoge el artículo 1575: si la diferencia supera un décimo, el comprador puede optar por la rescisión [a2]. Su redacción es algo confusa, pero no contradice la norma.\n- **D** coincide con el artículo 1576: si el comprador no puede pagar de inmediato el exceso, el vendedor debe concederle un plazo no menor de treinta días [a3].",
+ "usage": {
+  "input_tokens": 12930,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 766,
+  "output_tokens_details": {
+   "thinking_tokens": 331
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 331,
+ "stop_reason": "end_turn"
+}

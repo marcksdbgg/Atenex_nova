@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q08",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Constitución Política del Perú, art. 139, inc. 2:** consagra como principio de la función jurisdiccional la independencia en su ejercicio. Ninguna autoridad puede avocarse a causas pendientes ante el órgano jurisdiccional ni interferir en el ejercicio de sus funciones.\n- **Constitución, art. 146, inc. 1:** el Estado garantiza a los magistrados judiciales su independencia, y estos solo están sometidos a la Constitución y la ley.\n- **TUO de la Ley Orgánica del Poder Judicial (D.S. 017-93-JUS), art. 16:** los magistrados son independientes en su actuación jurisdiccional dentro de su competencia.\n\nEl Tribunal Constitucional, en la STC 0004-2006-PI/TC y la STC 0023-2003-AI/TC, distingue dos dimensiones de este principio:\n\n- **Dimensión externa:** protege al juez frente a presiones de otros poderes públicos, partidos políticos, medios de comunicación o particulares.\n- **Dimensión interna:** protege al juez frente a los propios órganos del Poder Judicial. Ninguna instancia superior, incluida la Corte Suprema, ni ningún órgano de gobierno o administración judicial puede dar órdenes o influir en cómo el juez resuelve un caso concreto. Los órganos superiores solo pueden revisar sus decisiones mediante los recursos previstos por ley.\n\nEl supuesto de la pregunta, en el que la Corte Suprema no puede subordinar a un juez de primera instancia, corresponde a la **dimensión interna**.",
+ "usage": {
+  "input_tokens": 308,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 995,
+  "output_tokens_details": {
+   "thinking_tokens": 420
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 420,
+ "stop_reason": "end_turn"
+}

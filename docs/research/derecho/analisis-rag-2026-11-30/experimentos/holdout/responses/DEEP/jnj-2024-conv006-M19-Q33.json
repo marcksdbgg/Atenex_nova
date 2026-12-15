@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q33",
+ "text": "Respuesta: C\n\n- **A es incorrecta.** El art. 196-A del Código Penal, en su texto vigente en julio de 2024, no tiene una agravante por actuar «como integrante de una organización criminal». Sus incisos son:\n  - Inciso 1: víctimas vulnerables.\n  - Inciso 2: participación de dos o más personas.\n  - Inciso 3: pluralidad de víctimas.\n  - Inciso 4: compraventa de vehículos o inmuebles.\n  - Inciso 5: datos de tarjetas.\n  - Inciso 6: aprovechamiento de la vulnerabilidad de la víctima.\n  - El inciso 7, sobre inteligencia artificial, lo añadió la Ley 32314 en 2025, es decir, después del examen.\n- **B es incorrecta.** El inciso 2 exige «dos o más personas», no «tres o más».\n- **D es incorrecta y C es la correcta.** El AP 8-2007/CJ-116 (fj. 8) y el AP 8-2019/CIJ-116 excluyen el concurso con el art. 317 solo cuando el delito-fin lleva la agravante específica de organización criminal, como en el robo (art. 189), por la doble valoración del mismo factor. El AP 8-2019 (fj. 24.2) aplica la regla contraria a los delitos comunes en los que no existe esa agravante: allí hay concurso real (art. 50 CP). El art. 317 es un delito autónomo de peligro abstracto, distinto de la lesión patrimonial de cada estafa, y no hay una única acción que realice ambos tipos, por lo que no cabe concurso ideal (art. 48 CP). Como el art. 196-A no tiene esa agravante, las estafas concurren realmente con el art. 317.\n\nBase: arts. 50, 196-A y 317 del Código Penal; AP 8-2007/CJ-116 y AP 8-2019/CIJ-116.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 8-2019/CIJ-116 organización criminal concurso real delito fin agravante"
+   },
+   "chars": 7878
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "196-A"
+   },
+   "chars": 1229
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito de organización criminal artículo 317 concurso real con delitos cometidos por la organización estafa; no hay agravante específica de organización criminal"
+   },
+   "chars": 7969
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2599,
+  "cache_creation_input_tokens": 26291,
+  "cache_read_input_tokens": 38747
+ },
+ "usd": 0.0497,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

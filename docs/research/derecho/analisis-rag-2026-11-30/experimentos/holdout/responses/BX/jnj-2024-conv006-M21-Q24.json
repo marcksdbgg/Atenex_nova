@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q24",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Tipificación.** Miguel entregó S/. 20 dentro de su libreta a una policía para que no le impusiera una papeleta. Ese hecho encaja en el cohecho activo genérico del art. 397 del Código Penal. Quien ofrece, da o promete a un funcionario o servidor público un donativo o ventaja para que omita un acto, comete el delito. La sanción incluye pena privativa de libertad e inhabilitación conforme a los incisos 1, 2 y 8 del art. 36. El segundo párrafo del art. 397 (actos propios del cargo, sin faltar a la obligación) también prevé inhabilitación [a1].\n\n**Por qué no es la A.** El tipo penal sanciona al particular que corrompe, y la condición de funcionario o servidor público corresponde al sujeto receptor, no a Miguel. El art. 397 sí contempla inhabilitación para él [a1][p5].\n\n**Naturaleza y duración.** El art. 426 incluye expresamente el art. 397 entre los delitos cuya inhabilitación principal es de cinco a veinte años. Es una pena temporal, impuesta junto con la privativa de libertad [a2]. El art. 38 confirma que los supuestos del art. 426 quedan fuera del tope general de seis meses a diez años [a4].\n\n**Por qué no es la C.** La inhabilitación solo sería perpetua si concurriera alguno de los supuestos del art. 426: organización criminal, programas sociales o asistenciales, o calamidad pública y defensa nacional. Ninguno aparece en el caso de Miguel [a2].\n\n**Por qué no es la B.** La inhabilitación sí es aplicable, porque está prevista expresamente y no depende de una supuesta \"mayor gravedad\" del hecho [a1][a2].",
+ "usage": {
+  "input_tokens": 16015,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 909,
+  "output_tokens_details": {
+   "thinking_tokens": 285
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 285,
+ "stop_reason": "end_turn"
+}

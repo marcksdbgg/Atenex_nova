@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El artículo 128 del Código Penal peruano (exposición o abandono en peligro de persona dependiente) sanciona a quien expone a peligro de muerte o de grave e inminente daño a la salud, o abandona en iguales circunstancias, a un menor de edad o a una persona incapaz de valerse por sí misma. Esa persona debe estar legalmente bajo su protección o hallarse de hecho bajo su cuidado.\n\nEl tipo es un delito especial, porque exige una posición de garante: un deber legal o fáctico de protección o cuidado del autor sobre la víctima. En el caso:\n\n- El propietario del departamento que desalojó a los ciudadanos chinos no tenía ese deber de protección o cuidado sobre ellos. Una relación de arrendador y arrendatario es una relación contractual patrimonial y no genera dependencia en el sentido del tipo.\n- Ser extranjero no crea dependencia (descarta B).\n- La vulnerabilidad de las mujeres gestantes, o el hecho de haberlas dejado sin casa, no sustituye el deber de cuidado exigido (descarta C). Además, el tipo exige que la víctima sea un menor o una persona incapaz de valerse por sí misma, y las mujeres gestantes adultas no lo son por ese solo hecho.\n\nPor tanto, no se configura el delito del artículo 128. Los hechos podrían examinarse en otras vías, como un desalojo arbitrario, coacción o usurpación, pero no como este delito.",
+ "usage": {
+  "input_tokens": 612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1062,
+  "output_tokens_details": {
+   "thinking_tokens": 533
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 533,
+ "stop_reason": "end_turn"
+}

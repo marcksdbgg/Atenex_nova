@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q18",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nLa Ley de Títulos Valores (Ley N° 27287) regula el protesto y sus efectos en los artículos 52 y siguientes. Según el art. 52, el protesto o la formalidad sustitutoria es necesaria para ejercer la acción cambiaria de regreso. Los artículos relevantes son los siguientes:\n\n- **Art. 56 (protesto por falta de pago):** el protesto por falta de pago debe realizarse dentro de los 15 días posteriores al vencimiento. Si el tenedor no lo hace en ese plazo, pierde la acción cambiaria de regreso.\n- **Art. 91 (acción cambiaria):** la acción cambiaria directa se dirige contra el aceptante, el obligado principal y su avalista. La acción de regreso se dirige contra los obligados indirectos (girador, endosantes y sus avalistas).\n- **Art. 95 (caducidad de la acción cambiaria de regreso):** la omisión del protesto o de la formalidad sustitutoria dentro del plazo causa la caducidad de la acción de regreso. Esto afecta a los endosantes, al girador y a sus avalistas.\n- **Art. 52.3 / art. 54:** el protesto no es necesario contra el aceptante para ejercer la acción directa, porque el aceptante es el obligado principal. Contra él la acción cambiaria directa subsiste y solo prescribe en el plazo legal de tres años (art. 96).\n\nPor tanto, omitir el protesto no anula el título (descarta A), no extingue las acciones contra el obligado principal (descarta C) y no activa automáticamente una acción de enriquecimiento sin causa (descarta D). Lo que ocurre es la pérdida de la acción de regreso contra endosantes y sus avalistas, con la acción directa contra el aceptante y su avalista intacta.\n\nNota: cito los números de artículo de memoria y no los he verificado contra el texto vigente, así que conviene confirmarlos. El contenido de la regla (el protesto condiciona la acción de regreso, no la directa) es lo que sustenta la respuesta B.",
+ "usage": {
+  "input_tokens": 429,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 736,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

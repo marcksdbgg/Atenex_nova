@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q40",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 950 del Código Civil distingue dos plazos para adquirir un inmueble por prescripción. El plazo general es de diez años de posesión continua, pacífica y pública como propietario. Se reduce a cinco años \"cuando median justo título y buena fe\" [a1]. Por eso, el plazo de la prescripción adquisitiva de buena fe es de 5 años. Esta usucapión corta o \"ordinaria\" exige además justo título [p4].\n\nLos plazos de 20 y 30 años no aparecen en el artículo 950 [a1]. Los dos años del artículo 951 corresponden a bienes muebles con buena fe [p12].\n\nEl caso tiene un problema aparte, que esta pregunta no plantea. Serafina recibió el inmueble para su guardianía y actúa en relación de dependencia y bajo órdenes del club. Según el artículo 897 no sería poseedora, sino servidora de la posesión [a2]. Esa condición impediría usucapir aunque hubieran transcurrido casi seis años.",
+ "usage": {
+  "input_tokens": 13165,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 669,
+  "output_tokens_details": {
+   "thinking_tokens": 310
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 310,
+ "stop_reason": "end_turn"
+}

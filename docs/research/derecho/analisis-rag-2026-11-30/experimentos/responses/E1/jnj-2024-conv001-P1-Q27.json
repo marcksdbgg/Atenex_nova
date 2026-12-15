@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q27",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Cuando en un mismo ámbito coexisten varios sindicatos, el TUO de la Ley de Relaciones Colectivas de Trabajo (D.S. 010-2003-TR) regula quién representa a los trabajadores en la negociación. Su **art. 9** dispone que, si hay un sindicato que afilia a la mayoría absoluta de los trabajadores del ámbito, a él le corresponde la representación de todos. Los sindicatos minoritarios solo pueden negociar si se unen o negocian conjuntamente cuando ninguno alcanza esa mayoría. Esto desarrolla el derecho a la negociación colectiva del **art. 28 de la Constitución**.\n\nPor tanto:\n\n- Los dos sindicatos minoritarios no tenían legitimación para negociar y firmar convenios por separado para ese ámbito. Esos convenios son nulos por falta de representación válida.\n- La empresa, al negociar con ellos mientras el mayoritario tenía su pliego pendiente, vulnera la libertad sindical y puede incurrir en actos antisindicales.\n\nLas demás alternativas son incorrectas:\n\n- **B** es falsa porque sí existe norma que reserva la representación al sindicato mayoritario (art. 9).\n- **C** es falsa porque no hay un conflicto de normas. La condición más favorable es un principio de aplicación de normas laborales en el tiempo y no resuelve este caso.\n- **D** es falsa porque la fuerza vinculante del convenio (art. 42 del TUO y art. 28.2 de la Constitución) no impide que el juez declare su nulidad cuando hay defecto de legitimación o representación.\n\nNo pude confirmar con certeza el texto literal del art. 9 del TUO, así que conviene verificarlo antes de citarlo en el examen.",
+ "usage": {
+  "input_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1495,
+  "output_tokens_details": {
+   "thinking_tokens": 862
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 862,
+ "stop_reason": "end_turn"
+}

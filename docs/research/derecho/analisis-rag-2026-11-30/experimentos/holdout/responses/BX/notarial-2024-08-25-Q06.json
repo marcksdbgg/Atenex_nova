@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q06",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl TUO de la Ley 27444 enumera los recursos administrativos en su artículo 207 (art. 218 en el TUO de 2019, DS 004-2019-JUS). Son el recurso de reconsideración y el recurso de apelación [p1]. Solo cuando una ley o un decreto legislativo lo establezca expresamente cabe además el recurso de revisión [p1].\n\n- **A) Reconsideración:** está previsto. Se interpone ante el mismo órgano que dictó el acto y se sustenta en nueva prueba [p15].\n- **C) Apelación:** está previsto. Procede por diferente interpretación de las pruebas o por cuestiones de puro derecho [p15].\n- **D) Revisión:** el TUO lo contempla, aunque de forma excepcional, si una ley o decreto legislativo lo crea expresamente [p1].\n- **B) Alzada:** el TUO no lo regula. La apelación, que se eleva al superior jerárquico, es el recurso que cumple esa función [conocimiento propio].\n\nPor tanto, el recurso que no figura en el TUO es el de alzada.",
+ "usage": {
+  "input_tokens": 12720,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 774,
+  "output_tokens_details": {
+   "thinking_tokens": 385
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 385,
+ "stop_reason": "end_turn"
+}

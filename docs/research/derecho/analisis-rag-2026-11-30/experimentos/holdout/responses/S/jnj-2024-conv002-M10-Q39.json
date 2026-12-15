@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M10-Q39",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Hecho típico:** Juan despojó a una mujer de su cartera mediante violencia (forcejeo), lo que configura robo (art. 188 del Código Penal), no agravado en principio. El fiscal debe elegir la medida coercitiva menos gravosa que resulte proporcional.\n\n- **Convenio 169 de la OIT, art. 10:** \n  1. Cuando se impongan sanciones penales previstas por la legislación general a miembros de pueblos indígenas, deben tenerse en cuenta sus características económicas, sociales y culturales.\n  2. Debe darse preferencia a tipos de sanción distintos del encarcelamiento.\n  \n  Esto respalda una medida no privativa de libertad, como la comparecencia con restricciones (art. 286 del Código Procesal Penal), y no la prisión preventiva.\n\n- **Por qué no la prisión preventiva (A):** El art. 268 del CPP exige una prognosis de pena superior a cinco años, y peligro de fuga u obstaculización. La Convención de Palermo (delincuencia organizada transnacional) no es aplicable a este hecho. Además, Juan fue detenido en flagrancia y tiene una causa que justifica su estancia en Lima (salud). Aun así, su arraigo en la comunidad y su situación de vulnerabilidad aconsejan una medida menos gravosa.\n\n- **Por qué no la B:** La Convención de Belém do Pará (violencia contra la mujer), art. 1, define la violencia de género. El robo común no es un hecho de violencia de género. La suspensión preventiva de derechos (art. 297 del CPP) requiere además delitos específicos y cumplir otros requisitos.\n\n- **Por qué no la D:** El Convenio de Budapest trata sobre ciberdelincuencia y no tiene relación con los hechos. El impedimento de salida del país (art. 295 del CPP) tampoco procede, pues Juan no pretende salir del país.\n\n**Conclusión:** La medida adecuada es la comparecencia con restricciones (art. 286 y ss. del CPP), conforme al art. 10 del Convenio 169 de la OIT.",
+ "usage": {
+  "input_tokens": 539,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 753,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

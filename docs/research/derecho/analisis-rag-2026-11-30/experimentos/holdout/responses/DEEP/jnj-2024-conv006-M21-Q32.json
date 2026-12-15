@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q32",
+ "text": "Respuesta: D\n\n**Punto decisivo.** El artículo 387 del Código Penal tipifica al funcionario que «se apropia o utiliza, en cualquier forma, para sí o para otro» caudales o efectos que tiene a su cargo. El tipo no incluye ningún elemento subjetivo especial. No hay una finalidad de lucro ni una exigencia de hacerse dueño del bien. El peculado es un delito doloso. Basta el dolo de apropiarse o utilizar los caudales, y el artículo 387 no pide nada más.\n\n**Por qué no son A, B ni C.**\n- **Peculado de uso.** La pregunta habla de «los delitos de peculado» en general. La modalidad de «utilizar» no implica hacer propio el bien de forma definitiva. Por eso no se puede exigir un *animus rem sibi habendi* en todos los peculados.\n- **Animus lucrandi.** La fórmula «para sí o para otro» permite que el beneficiario sea un tercero. Tampoco se exige un ánimo de lucro en el propio agente.\n- **Animus apropiandi.** No es una categoría técnica reconocida.\n\n**Fuentes y límite de la verificación.**\n- El Acuerdo Plenario 4-2005/CJ-116 define la estructura típica del peculado. Entiende «apropiar» como hacer suyos los caudales y «utilizar» como aprovecharse de ellos sin consumirlos. Lo que pude consultar no menciona ningún *animus* como exigencia típica.\n- El R.N. 4500-2005-Junín, sobre la complicidad en el peculado, exige únicamente dolo, citando el artículo 387.\n- Para Violeta, el artículo 25 del Código Penal la hace responder en referencia al hecho principal, y su dolo debe abarcar ese hecho.\n- Algunas obras de doctrina y ejecutorias hablan de *animus rem sibi habendi* para el peculado por apropiación. No encontré en las fuentes que pude consultar una jurisprudencia vinculante que lo exija como elemento del tipo. Esa duda es la que sostiene la opción C, y es el riesgo de mi respuesta.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado animus rem sibi habendi elemento subjetivo dolo apropiación caudales"
+   },
+   "chars": 7855
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 4-2005/CJ-116 peculado apropiación ánimo"
+   },
+   "chars": 7925
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado por apropiación \"animus rem sibi habendi\" funcionario dispone como dueño"
+   },
+   "chars": 7896
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado no se exige ánimo de lucro especial elemento subjetivo dolo conocimiento y voluntad de apropiarse"
+   },
+   "chars": 7907
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "OCIFAP fondo para pagos en efectivo peculado cómplice primario Fuerza Aérea"
+   },
+   "chars": 7846
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 4514,
+  "cache_creation_input_tokens": 36006,
+  "cache_read_input_tokens": 72853
+ },
+ "usd": 0.0749,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

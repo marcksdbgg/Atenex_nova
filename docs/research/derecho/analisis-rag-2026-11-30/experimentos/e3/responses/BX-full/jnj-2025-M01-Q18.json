@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-M01-Q18",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 32 de la Constitución dice que pueden someterse a referéndum la reforma constitucional, las normas con rango de ley, las ordenanzas municipales y las materias de descentralización. Añade que no pueden someterse a referéndum \"la supresión o la disminución de los derechos fundamentales de la persona, ni las normas de carácter tributario y presupuestal, ni los tratados internacionales en vigor\" [a1][p1.s9].\n\nLa propuesta busca modificar las leyes tributarias para reducir el impuesto a la renta. Eso es una norma de carácter tributario y queda excluida del referéndum, de modo que el rechazo es válido.\n\nLas demás alternativas no se sostienen:\n- B: la prohibición es de fondo, así que cumplir los requisitos de las firmas no la subsana [a1].\n- C: el derecho a someter normas a referéndum tiene excepciones expresas en el mismo artículo 32 [a1].\n- D: la Constitución no condiciona la prohibición a ningún respaldo del Tribunal Constitucional [a1].",
+ "usage": {
+  "input_tokens": 13749,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 434,
+  "output_tokens_details": {
+   "thinking_tokens": 60
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 60,
+ "stop_reason": "end_turn"
+}

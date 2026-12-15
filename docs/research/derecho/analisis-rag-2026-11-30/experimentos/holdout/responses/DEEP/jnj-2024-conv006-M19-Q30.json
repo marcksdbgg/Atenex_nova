@@ -1,0 +1,46 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q30",
+ "text": "Respuesta: C\n\n- **Naturaleza de la expulsión.** El artículo 28 del Código Penal clasifica las penas en privativas de libertad, restrictivas de libertad, limitativas de derechos y multa. El artículo 30 dice que «la pena restrictiva de libertad es la de expulsión del país» y que se aplica a extranjeros una vez cumplida la pena privativa de libertad. Por eso la expulsión es restrictiva de libertad y no limitativa de derechos, lo que descarta A y D. El artículo 31 confirma que las limitativas son solo la prestación de servicios a la comunidad, la limitación de días libres y la inhabilitación.\n- **Carácter accesorio.** El artículo 30-A lleva el epígrafe «Aplicación de la pena restrictiva de libertad como pena accesoria». Dispone que la expulsión del artículo 30 «se aplica como pena accesoria» en los delitos que enumera, entre ellos el artículo 189 (robo agravado). Esto descarta B.\n- **Aplicación al caso.** El hecho es un robo agravado por el que se investiga a Mario, extranjero y coautor en rol de contención. Le corresponde la expulsión como pena restrictiva de libertad accesoria, tras cumplir la pena privativa de libertad principal.\n- **Vigencia.** La Ley 32372 (7 de junio de 2025) modificó los artículos 30 y 30-A después de la fecha del examen (21/07/2024). Solo pude verificar el texto vigente tras esa reforma, no el anterior. Sin embargo, el criterio de que la expulsión se impone como accesoria a una pena privativa de libertad principal ya era el de la doctrina nacional y de los análisis previos. Por eso mantengo C.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "31"
+   },
+   "chars": 208
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "pena restrictiva de libertad expulsión del país extranjeros pena accesoria artículo 30 Código Penal"
+   },
+   "chars": 7685
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "30-A"
+   },
+   "chars": 1299
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "\"Aplicación de la pena restrictiva de libertad como pena accesoria\" expulsión se aplica como pena accesoria extranjero"
+   },
+   "chars": 7588
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2650,
+  "cache_creation_input_tokens": 25997,
+  "cache_read_input_tokens": 38030
+ },
+ "usd": 0.0496,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

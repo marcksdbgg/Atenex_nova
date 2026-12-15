@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q46",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **I es incorrecto.** El art. 95.4 reconoce el derecho de preferencia a las acciones con voto [a1]. El art. 96.5 también se lo reconoce, como derecho mínimo, a las acciones sin voto: pueden suscribir acciones con voto o sin voto a prorrata, y también obligaciones convertibles [a3].\n- **II es incorrecto.** El art. 209 establece que el certificado es libremente transferible, total o parcialmente. La restricción solo procede por acuerdo de la totalidad de los accionistas, por disposición estatutaria o por convenio entre accionistas debidamente registrado [a5]. No basta un acuerdo de junta por mayoría calificada.\n- **III es correcto.** El art. 209 dice que el derecho de suscripción preferente se incorpora en un certificado de suscripción preferente \"o mediante anotación en cuenta\" [a5].\n\nSolo III es correcto.",
+ "usage": {
+  "input_tokens": 15581,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 513,
+  "output_tokens_details": {
+   "thinking_tokens": 185
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 185,
+ "stop_reason": "end_turn"
+}

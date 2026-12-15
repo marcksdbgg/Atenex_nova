@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q06",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n- **Competencia:** el juez competente para la sucesión intestada es el del último domicilio del causante (art. 23 del Código Procesal Civil, y art. 33 del Código Civil sobre el domicilio). Miguel falleció y vivía en Chiclayo. El domicilio de los hijos en Lima no cambia esa regla. Por tanto, el juez de Lima no es competente por razón de territorio.\n- **Consecuencia de la incompetencia:** si el juez advierte su incompetencia territorial al calificar la solicitud, no la declara improcedente ni inadmisible. Declara su incompetencia y remite lo actuado al juez competente (art. 35 del Código Procesal Civil). Esta cita la recuerdo con menos certeza que las demás.\n- **Descarte de B:** no hace falta que soliciten todos los hijos. Cualquiera de los herederos puede pedir la declaratoria de herederos, porque tiene legitimidad (arts. 815 y 664 y ss. del Código Civil, y art. 664 del Código Procesal Civil, que habilitan a quien invoque derecho sucesorio).\n- **Descarte de A y C:** el defecto es de competencia territorial, que se corrige con la remisión. No es un defecto subsanable que haga inadmisible la solicitud. Además, la legitimidad es un atributo de las partes, no del juez.",
+ "usage": {
+  "input_tokens": 492,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1566,
+  "output_tokens_details": {
+   "thinking_tokens": 1080
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1080,
+ "stop_reason": "end_turn"
+}

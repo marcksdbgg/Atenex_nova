@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q18",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación:** Según la Ley N° 27287, Ley de Títulos Valores, omitir el protesto obligatorio por falta de pago produce la **caducidad de las acciones cambiarias de regreso**. Es decir, se pierden las acciones contra los endosantes y sus garantes (avalistas). No afecta a los obligados principales.\n\n- **Art. 96 (inciso 96.1):** el incumplimiento del protesto, o de su formalidad sustitutoria, en los títulos sujetos a ella origina la caducidad de las acciones cambiarias de regreso.\n- **Art. 91:** la acción cambiaria directa se dirige contra el obligado principal y sus garantes. En la letra de cambio, ese obligado es el aceptante y su avalista. Esta acción **no requiere protesto**, por lo que se conserva aunque el protesto se omita.\n- **Art. 52:** confirma que el protesto es requisito para ejercer las acciones cambiarias, salvo que exista la cláusula \"sin protesto\" (cláusula liberatoria).\n\n**Por qué se descartan las otras alternativas:**\n- **A:** la falta de protesto no causa nulidad del título. Este conserva su mérito ejecutivo frente a los obligados principales.\n- **C:** no caducan todas las acciones. Subsisten la acción directa y la acción causal (art. 94).\n- **D:** la acción de enriquecimiento sin causa (art. 99) es subsidiaria. Solo procede cuando el tenedor carece de acción cambiaria contra todos los obligados y de acción causal, y nunca opera de forma automática.",
+ "usage": {
+  "input_tokens": 429,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 831,
+  "output_tokens_details": {
+   "thinking_tokens": 267
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 267,
+ "stop_reason": "end_turn"
+}

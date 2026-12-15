@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q32",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 425, inciso 2 del Código Procesal Penal (Decreto Legislativo 957) dispone que la Sala Penal Superior solo valora de forma independiente la prueba actuada en la audiencia de apelación, así como la pericial, documental, preconstituida y anticipada. Añade que no puede otorgar un valor distinto a la prueba personal que el juez de primera instancia percibió con inmediación, salvo que esa valoración sea cuestionada por una prueba actuada en segunda instancia.\n\nLa jurisprudencia de la Corte Suprema, por ejemplo la Casación N.° 385-2013-San Martín, interpreta esta norma con la distinción entre \"zonas opacas\" y \"zonas abiertas\":\n\n- **Zonas opacas:** son lo que depende directamente de la inmediación, como la credibilidad del testigo, su gestualidad o su espontaneidad. El tribunal de apelación no puede revisarlas.\n- **Zonas abiertas:** son lo que se puede verificar objetivamente. Incluyen la coherencia y lógica interna de la valoración, el respeto a las reglas de la sana crítica, a las máximas de la experiencia y a la ciencia, y si lo que el juez dice que declaró el testigo corresponde a lo que realmente declaró. El *ad quem* sí puede controlarlas.\n\n**Por qué las otras alternativas son incorrectas:**\n- **A** es incorrecta porque lo que está cubierto por la inmediación no puede ser revisado por el Tribunal Superior.\n- **B** es incorrecta porque el Tribunal sí puede examinar si la traslación de la prueba es fiel al medio de prueba.\n- **D** es incorrecta porque el Tribunal sí puede analizar si el razonamiento probatorio es coherente, lógico y racional.",
+ "usage": {
+  "input_tokens": 712,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 998,
+  "output_tokens_details": {
+   "thinking_tokens": 357
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 357,
+ "stop_reason": "end_turn"
+}

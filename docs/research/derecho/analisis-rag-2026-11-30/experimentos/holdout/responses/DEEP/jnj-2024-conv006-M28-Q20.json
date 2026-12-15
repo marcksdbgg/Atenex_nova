@@ -1,0 +1,53 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q20",
+ "text": "Respuesta: B\n\nEsta respuesta se apoya en el texto de los artículos 64 y 70 del Código Tributario y en el criterio del Tribunal Fiscal, que recuerdo pero no pude verificar en una resolución concreta. Ninguna alternativa es perfecta, y B es la que mejor se sostiene.\n\n- **Dos niveles distintos.** El artículo 64, numeral 3, solo habilita a SUNAT a determinar sobre base presunta. Aquí se configuró porque SAPD EIRL no exhibió los documentos en el plazo del primer requerimiento. Después, la presunción concreta debe cumplir sus propios presupuestos.\n- **El artículo 70 exige un hecho base.** La presunción opera «cuando el patrimonio real del deudor tributario […] fuera superior al declarado o registrado». SUNAT debe entonces acreditar el patrimonio real, es decir, que los S/ 156,000 integraban el patrimonio de SAPD EIRL. Reconoce que aplicó mal la presunción, así que el reparo quedó sin sustento.\n- **Revocar y no anular.** El defecto es de fondo y no un vicio formal. La nulidad solo serviría para que SUNAT rehaga y mejore su cálculo. Por eso la revocación está bien en este caso, y las alternativas A y C quedan descartadas.\n- **D es incorrecta.** Su «solo si» limita la revocación al caso en que no se configura la causal del artículo 64. El reparo también se levanta cuando se aplica mal la presunción.\n- **Sobre la redacción de B.** La fórmula «bajo el control» es imprecisa, pero equivale a la carga de probar el patrimonio real que exige el artículo 70.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CT",
+    "numero": "70"
+   },
+   "chars": 61
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CT",
+    "numero": "64"
+   },
+   "chars": 61
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Fiscal revocar reparo presunción artículo 70 Código Tributario patrimonio no declarado; nulidad vs revocación; causal artículo 64 base presunta"
+   },
+   "chars": 7422
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "presunción de ventas o ingresos omitidos por patrimonio no declarado: Administración debe acreditar patrimonio real; Tribunal Fiscal revoca reparo no procede nulidad para subsanar"
+   },
+   "chars": 7412
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "SUNAT demanda contencioso administrativa nulidad resolución Tribunal Fiscal determinación sobre base presunta presunción aplicada incorrectamente no corresponde nulidad sino revocación"
+   },
+   "chars": 7571
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2958,
+  "cache_creation_input_tokens": 29408,
+  "cache_read_input_tokens": 39247
+ },
+ "usd": 0.0555,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q33",
+ "text": "Respuesta: C\n\nEl artículo 39, numeral 1, de la Ley 30483 (Ley de la Carrera Fiscal) prohíbe a los fiscales «defender o asesorar, pública o privadamente, salvo en causa propia, a su cónyuge o conviviente, a sus padres e hijos». Lo verifiqué con el texto del artículo. La Ley 29277 (Ley de la Carrera Judicial) usa la misma fórmula para los jueces en su artículo 40.1.\n\nLa regla general es la prohibición. Las únicas excepciones son la causa propia y la defensa del cónyuge o conviviente, de los padres y de los hijos.\n\nEl adolescente del caso no es ninguna de esas personas. El fiscal no puede patrocinarlo en una demanda privada. Debe actuar institucionalmente como fiscal de familia, con las acciones propias de su cargo (artículo 3 de la LOMP, D. Leg. 052).\n\nDescarto las demás alternativas:\n- **A** es incompleta, porque omite a los familiares que la norma permite.\n- **B** agrega a los hermanos y condiciones (carácter privado, no remunerado, sin trascendencia pública) que el artículo 39.1 no contiene.\n- **D** crea una excepción por urgencia o vulnerabilidad que la ley no prevé.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de la Carrera Fiscal prohibiciones fiscales defender o asesorar pública o privadamente salvo en causa propia cónyuge conviviente padres hijos"
+   },
+   "chars": 7725
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30483",
+    "numero": "39"
+   },
+   "chars": 4021
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fiscal ejercer defensa judicial causa propia cónyuge conviviente padres hijos hermanos carácter privado no remunerado no trascienda públicamente"
+   },
+   "chars": 7671
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1165,
+  "cache_creation_input_tokens": 24519,
+  "cache_read_input_tokens": 36280
+ },
+ "usd": 0.0401,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

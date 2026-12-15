@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q10",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La legitimidad para pedir la rectificación de partidas se regula en el Reglamento de las Inscripciones del RENIEC (D.S. 015-98-PCM), en los artículos sobre rectificación administrativa (en torno al art. 77 y siguientes). La vía notarial de la Ley 26662 sigue la misma lógica. No pude confirmar el número exacto del artículo, así que conviene verificarlo en el texto vigente. La regla es que la solicitud corresponde al titular o a quien tiene un vínculo familiar acotado con él. En las partidas de defunción, el titular ya no puede pedirla, así que la formulan sus parientes dentro del cuarto grado de consanguinidad o segundo de afinidad. Eso corresponde a la alternativa A.\n\nDescarto las demás:\n- **B** es incorrecta porque no basta ser \"cualquier pariente\". En matrimonios de cónyuges fallecidos la legitimación se limita a parientes con vínculo cercano, como los hijos.\n- **C** es incorrecta porque, aunque el titular mayor de edad es quien normalmente la pide, no es el único legitimado. También puede hacerlo un apoderado con poder especial, y en caso de fallecimiento sus parientes.\n- **D** es incorrecta porque la legitimación nunca es \"sin limitación alguna\". Está restringida por grado de parentesco.",
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3097,
+  "output_tokens_details": {
+   "thinking_tokens": 2609
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2609,
+ "stop_reason": "end_turn"
+}

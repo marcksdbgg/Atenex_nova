@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q09",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El artículo 7, inciso 1, del Código Procesal Constitucional (Ley 31307, vigente desde 2021) dispone que no proceden los procesos constitucionales cuando los hechos y el petitorio de la demanda no están referidos en forma directa al contenido constitucionalmente protegido del derecho invocado.\n\n- **Descarta la A.** El amparo sí cabe contra resoluciones judiciales, pero solo si son firmes y vulneran de modo manifiesto la tutela procesal efectiva (art. 9 del CPCo). No es cierto, por tanto, que nunca proceda.\n- **Descarta la C.** El amparo contra resoluciones judiciales no exige agotar \"vías previas\" administrativas. Lo que exige el art. 9 es que la resolución sea firme, es decir, que se hayan agotado los recursos dentro del proceso.\n- **Descarta la D.** Edward fue parte en el proceso contencioso-administrativo, de modo que tiene legitimidad activa.\n- **Por qué es la B.** Las dos instancias resolvieron con motivación suficiente que el Decreto de Urgencia 001 nunca entró en vigencia. Edward no cuestiona un vicio de debido proceso ni de motivación. Lo que cuestiona es la interpretación y aplicación de la ley que hicieron los jueces ordinarios, y pretende que el juez constitucional actúe como una instancia adicional.\n  - Sin una norma vigente que lo reconozca, no existe un derecho a la remuneración o pensión pensionable que forme parte del contenido constitucionalmente protegido.\n  - La igualdad y la tutela procesal efectiva tampoco resultan afectadas, porque hubo un proceso regular y una decisión motivada.\n\nPor ello correspondería declarar la improcedencia de la demanda.",
+ "usage": {
+  "input_tokens": 715,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1144,
+  "output_tokens_details": {
+   "thinking_tokens": 499
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 499,
+ "stop_reason": "end_turn"
+}

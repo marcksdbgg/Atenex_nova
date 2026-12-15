@@ -1,0 +1,53 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q33",
+ "text": "Respuesta: A\n\nEl caso se resuelve por descarte. Ninguna fuente que consulté decide el punto de forma expresa, así que A es la alternativa más defendible y no una certeza.\n\n- **Alternativa C.** El artículo 43 del Nuevo Código Procesal Constitucional exige agotar las vías previas, pero exceptúa el caso en que la vía previa \"no se encuentra expresamente regulada\". En la STC 04968-2014-PHC/TC (precedente vinculante), el TC afirma que los actos de las comisiones del Congreso no tienen una vía procesal específica para controlarlos. Dice que el amparo es procedente contra actos parlamentarios que violen derechos fundamentales. Tampoco encontré ninguna vía previa formal que la congresista haya omitido.\n- **Alternativa B.** El libre desarrollo de la personalidad y la igualdad tienen contenido constitucional directo. Por eso el artículo 7, inciso 1, no sirve de fundamento.\n- **Alternativa D.** La congresista denunciada es la directamente afectada, así que no falta legitimidad activa.\n- **Alternativa A.** La resolución de la Comisión de Ética solo declara procedente la denuncia y la cita a ejercer su defensa. Es un acto intermedio dentro de un procedimiento abierto. La sanción de suspensión por 120 días no se ha impuesto y la decide el Pleno, según mi conocimiento del procedimiento parlamentario, que no pude verificar en las fuentes. Mientras no exista una decisión definitiva, la afectación no se ha consumado. Además, el solo trámite de una denuncia no es en sí un agravio cierto. El artículo 9 de la Ley 31307 (amparo solo contra \"resoluciones firmes\") se redactó para resoluciones judiciales. Aplicarlo a la Comisión de Ética es una extensión por analogía, que es el punto débil de esta respuesta. Aun así, la falta de una resolución definitiva es la razón que mejor encaja con el caso.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "amparo contra Comisión de Ética del Congreso denuncia procedente improcedente no es resolución definitiva"
+   },
+   "chars": 7663
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "amparo contra actos del procedimiento parlamentario resolución firme agotamiento vía previa Congreso"
+   },
+   "chars": 7789
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NCPCO",
+    "numero": "2"
+   },
+   "chars": 1351
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Constitucional congresista sanción Comisión de Ética Pleno amparo suspensión procedimiento en trámite amenaza cierta e inminente"
+   },
+   "chars": 7727
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Código de Ética Parlamentaria Comisión de Ética resolución procedente denuncia recurso de reconsideración impugnable"
+   },
+   "chars": 7350
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 6018,
+  "cache_creation_input_tokens": 24621,
+  "cache_read_input_tokens": 21523
+ },
+ "usd": 0.1261,
+ "latency_s": 50.4,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

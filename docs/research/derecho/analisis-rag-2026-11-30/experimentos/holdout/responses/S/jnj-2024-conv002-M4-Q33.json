@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M4-Q33",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** La conducta de Juan está amparada por el **aborto terapéutico**, regulado en el **art. 119 del Código Penal peruano**. Esta norma dispone que no es punible el aborto practicado por un médico, con el consentimiento de la gestante o sin él, cuando es el único medio para salvar la vida de la gestante o evitar un mal grave y permanente en su salud.\n\nAquí hay un conflicto entre dos vidas (la de Romina y la del feto) y el médico, tras evaluar el estado de ambos, opta por salvar a la madre. También cabría sustentarlo en el **estado de necesidad justificante (art. 20 inc. 4 del Código Penal)**, que exime de responsabilidad cuando se sacrifica un bien de menor valor o igual para salvar otro de mayor valor.\n\nLas demás alternativas no proceden:\n- **A)** El infanticidio (art. 110) solo lo comete la madre, bajo influencia del estado puerperal, y no el médico.\n- **B)** El aborto preterintencional (art. 118) supone causar el aborto con violencia sin haber querido ese resultado. No es el caso, pues hay una actuación médica necesaria.\n- **C)** El homicidio piadoso (art. 112) exige un enfermo incurable que pide la muerte, lo cual no ocurre aquí.\n\nPor tanto, Juan no debe ser investigado penalmente.",
+ "usage": {
+  "input_tokens": 412,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 762,
+  "output_tokens_details": {
+   "thinking_tokens": 267
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 267,
+ "stop_reason": "end_turn"
+}

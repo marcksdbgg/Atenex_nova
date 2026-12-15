@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q14",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 427 del Código Penal sanciona a quien hace en todo o en parte un documento falso, o adultera uno verdadero, \"que pueda dar origen a derecho u obligación o servir para probar un hecho\", con el propósito de utilizarlo. Exige además que de su uso \"pueda resultar algún perjuicio\" [a1][p4]. Lo central es, por tanto, que la alteración fraudulenta sea idónea para afectar la fe pública y producir efectos jurídicos. Esa idoneidad es la que permite que el documento dé origen a derechos u obligaciones o sirva como prueba [a1].\n\nLas demás alternativas son incorrectas:\n- A) Presentarlo ante una entidad pública no es un elemento del tipo. El delito se configura al falsificar o adulterar el documento con el propósito de utilizarlo, y el uso es una modalidad distinta [a1].\n- B) El tipo exige solo que del uso \"pueda resultar algún perjuicio\", es decir, un perjuicio potencial. No exige un perjuicio económico efectivo [a1].\n- D) La firma de un funcionario público no es requisito. La norma distingue entre documento público y privado solo para efectos de la pena [a1].\n\nEl caso describe además una adulteración, no una falsedad ideológica. Un documento auténtico al que se le incorpora información falsa se adultera en su materialidad, y la falsedad ideológica es otro supuesto (art. 428 CP) [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13176,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 516,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q33",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 26 de la Ley 26662 dispone que, en la constitución de patrimonio familiar, el notario manda publicar un extracto de la solicitud conforme al artículo 13 de la misma ley [p2]. Ese artículo 13 no figura en los textos recuperados. Por mi recuerdo de la norma, ordena una sola publicación en el diario oficial El Peruano y en otro diario de amplia circulación del lugar donde se tramita [conocimiento propio]. La referencia del artículo 27 al \"último aviso\" encaja con esa doble publicación en dos diarios [p2].\n\nDescarto las demás alternativas:\n- **B** es incorrecta, porque el artículo 26 sí exige publicación [p2].\n- **C** es incorrecta, porque la ley no exige que las publicaciones sean simultáneas ni en la misma fecha [conocimiento propio].\n- **D** es incorrecta, porque no basta El Peruano: hace falta además otro diario de amplia circulación [conocimiento propio].\n\nMi seguridad en A es moderada. No pude contrastar el texto literal del artículo 13, y mi duda es si fija una sola vez o varias; por eliminación, A es la única compatible con la regla.",
+ "usage": {
+  "input_tokens": 12917,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1841,
+  "output_tokens_details": {
+   "thinking_tokens": 1413
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1413,
+ "stop_reason": "end_turn"
+}

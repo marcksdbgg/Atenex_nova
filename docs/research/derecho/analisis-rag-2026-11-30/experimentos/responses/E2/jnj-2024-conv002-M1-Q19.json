@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q19",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl juez de paz solo interviene en el **proceso de hábeas corpus**, y lo hace como auxiliar del juez constitucional competente.\n\n- **Norma aplicable:** el Nuevo Código Procesal Constitucional (Ley 31307, de 2021), en la disposición sobre competencia del hábeas corpus. Creo que es el artículo 29, aunque no estoy seguro de la numeración y conviene verificarla. La regla ya existía en el artículo 28 del Código derogado (Ley 28237).\n- **Contenido de la regla:** la afectación de la libertad individual puede producirse en un lugar distinto, lejano o de difícil acceso respecto de la sede del juzgado que recibió la demanda. En ese caso, el juez ordena de forma inmediata al **juez de paz del distrito donde se encuentra el detenido o afectado** que, en el mismo día y bajo responsabilidad, verifique los hechos y dicte las medidas necesarias para que cese la afectación.\n\n**Por qué se descartan las demás alternativas:**\n\n- **Amparo y hábeas data (A y B):** son de competencia del juez constitucional, o en su defecto del juez civil o mixto.\n- **Inconstitucionalidad (D):** la conoce en instancia única el Tribunal Constitucional, según el artículo 202, inciso 1, de la Constitución.",
+ "usage": {
+  "input_tokens": 208,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1760,
+  "output_tokens_details": {
+   "thinking_tokens": 1278
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1278,
+ "stop_reason": "end_turn"
+}

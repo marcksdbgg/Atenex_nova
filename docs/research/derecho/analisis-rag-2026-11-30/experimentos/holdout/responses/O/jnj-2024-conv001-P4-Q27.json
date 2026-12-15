@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q27",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento**\n\n- **Por qué es proceso ordinario (B).** La Nueva Ley Procesal del Trabajo, Ley N.° 29497, en su **artículo 2, inciso 2**, reserva el **proceso abreviado laboral** para la reposición solo cuando se plantea como **pretensión principal única**. Aquí los trabajadores piden reposición por despido fraudulento **y además** indemnización por daño moral, una pretensión autónoma. Por tanto, la reposición ya no es pretensión única y la demanda corresponde al **proceso ordinario laboral** (art. 2, inciso 1). Así lo precisó el **I Pleno Jurisdiccional Supremo en materia Laboral (2012)**.\n\n- **Por qué no la A.** El despido fraudulento no figura expresamente en el D.S. 003-97-TR, pero es una categoría reconocida por el Tribunal Constitucional (Exp. N.° 976-2001-AA/TC, caso Llanos Huasco). Los plenos supremos admiten su tutela con reposición en la vía ordinaria laboral. La demanda no es improcedente por esa razón.\n\n- **Por qué no la C.** La vía abreviada solo procede cuando la reposición es la única pretensión principal, lo que no ocurre en este caso (art. 2, inciso 2 de la Ley 29497).\n\n- **Por qué no la D.** La Ley 29497 no exige la conciliación administrativa previa como requisito de procedencia. Es facultativa.",
+ "usage": {
+  "input_tokens": 488,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1080,
+  "output_tokens_details": {
+   "thinking_tokens": 552
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 552,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q14",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 14 de la Declaración Universal de Derechos Humanos (DUDH) reconoce el derecho de toda persona a buscar asilo y a disfrutar de él en cualquier país, en caso de persecución. Su numeral 2 establece el límite: este derecho **no podrá ser invocado** cuando la persona sea realmente buscada por **delitos comunes** (acción judicial realmente originada por delitos de derecho común) o por **actos opuestos a los propósitos y principios de las Naciones Unidas**. La alternativa C reproduce ese supuesto.\n\n**Descarte de las demás:**\n- A) El ingreso irregular no anula el asilo. El artículo 31 de la Convención de 1951 sobre el Estatuto de los Refugiados prohíbe sancionar por ello a quien llega directamente de un territorio donde su vida o libertad estaban amenazadas.\n- B) Los motivos económicos no encajan en la definición de persecución, por lo que no configuran asilo ni refugio. Pero esto no es la excepción expresa del art. 14.2 DUDH, que es lo que pregunta el enunciado.\n- D) La falta de documentos no es causal de exclusión.\n\n**Marco peruano:** La Ley N.º 27891, Ley del Refugiado, y su reglamento (D.S. 119-2003-RE) recogen la misma lógica en las cláusulas de exclusión. El artículo 3 de la Ley 27891 excluye a quien haya cometido delitos comunes graves o actos contrarios a los fines y principios de la ONU. La Constitución (art. 36) reconoce el asilo político, y el Perú es parte de la Convención de 1951 y de su Protocolo de 1967.",
+ "usage": {
+  "input_tokens": 330,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 605,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

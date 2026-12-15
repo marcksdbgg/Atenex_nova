@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q39",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación (Código Civil peruano, art. 1971, inc. 3):**\n\n- **A (correcta).** El art. 1971 enumera los supuestos en que \"no hay responsabilidad\": ejercicio regular de un derecho, legítima defensa y estado de necesidad. La doctrina nacional (por ejemplo, Taboada Córdova y Espinoza Espinoza) los califica como daños justificados o autorizados. El ordenamiento permite causar el daño, por lo que desaparece la antijuricidad. El inc. 3 autoriza la pérdida, destrucción o deterioro de un bien para remover un peligro inminente.\n\n- **B (incorrecta).** El ejercicio regular de un derecho es otro supuesto, el del inc. 1 del mismo artículo.\n\n- **C (incorrecta).** La legítima defensa también es un supuesto distinto (inc. 2). El \"medio racional\" es un requisito propio de la legítima defensa, no del estado de necesidad.\n\n- **D (incorrecta).** El inc. 3 no exige paridad. Exige que haya \"notoria diferencia entre el bien sacrificado y el bien salvado\", y que el daño no exceda lo indispensable para conjurar el peligro.\n\n- **E (incorrecta).** La parte final del inc. 3 dispone que la prueba de la pérdida, destrucción o deterioro del bien es de cargo del liberado del peligro, no de la víctima.",
+ "usage": {
+  "input_tokens": 294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 886,
+  "output_tokens_details": {
+   "thinking_tokens": 387
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 387,
+ "stop_reason": "end_turn"
+}

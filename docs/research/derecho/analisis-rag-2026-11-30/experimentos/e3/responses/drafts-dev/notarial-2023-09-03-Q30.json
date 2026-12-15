@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q30",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La alternativa A reproduce la regla del Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP/SN), en sus artículos sobre anotaciones preventivas (arts. 64 y ss.; no puedo precisar de memoria el número exacto del artículo). Según esa regla, una anotación preventiva es un asiento provisional y no bloquea la partida. Por eso no impide extender otros asientos sobre los actos y derechos publicitados, salvo que la propia anotación o una norma disponga expresamente lo contrario.\n\nLas demás alternativas son incorrectas por estas razones:\n- **B:** Que la resolución judicial haya sido impugnada no impide extender la anotación. El registrador no califica el fondo de la resolución, y la anotación procede salvo que el juez disponga otra cosa.\n- **C:** La anotación preventiva debe indicar su plazo de vigencia, porque es un asiento temporal.\n- **D:** Una vez inscrito el acto o derecho cuya prioridad se cautela, sus efectos se retrotraen a la fecha del asiento de presentación de la anotación preventiva. Esto es lo contrario de lo que afirma la alternativa.",
+ "usage": {
+  "input_tokens": 409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1071,
+  "output_tokens_details": {
+   "thinking_tokens": 643
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 643,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación (con reserva):** la elección se apoya en mi recuerdo de la normativa sobre el registro de asistencia, que no he podido verificar. Por eso la dejo como la opción más probable y no como una certeza.\n\n- **Norma aplicable:** el Decreto Supremo N.º 004-2006-TR regula el registro de control de asistencia (en particular su art. 5, sobre el contenido del registro). Fue modificado por el D.S. N.º 008-2019-TR, que, según recuerdo, exige consignar también el tiempo de refrigerio cuando este no forma parte de la jornada. En lo demás, el régimen de jornada está en el D. Leg. 854 y el D.S. 007-2002-TR.\n- **Por qué A:** el refrigerio se excluye de la jornada solo si está registrado. Si el empleador no lo consigna, el registro no prueba esa interrupción. Como además es el empleador quien debe llevar y exhibir el registro (art. 23.4 de la Ley 29497, Nueva Ley Procesal del Trabajo), esa omisión le perjudica. El tiempo no registrado se tiene entonces como laborado. Lo que \"leyeron en LinkedIn\" no sustituye a la norma.\n- **Por qué no B:** es incorrecta, pues el registro debe incluir el refrigerio aunque no sea parte de la jornada.\n- **Por qué no C:** el refrigerio mínimo legal es de 45 minutos, no de 30 (art. 7 del D.S. 007-2002-TR, Reglamento del TUO del D. Leg. 854).\n- **Por qué no D:** aunque la afirmación es tradicional, aquí no corresponde. El empleador tiene la carga de exhibir el registro y de probar el cumplimiento de las normas legales (art. 23.4 de la Ley 29497), por lo que la omisión en el registro opera en su contra.",
+ "usage": {
+  "input_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2504,
+  "output_tokens_details": {
+   "thinking_tokens": 1841
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1841,
+ "stop_reason": "end_turn"
+}

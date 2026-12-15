@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q52",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl patrimonio familiar está regulado en los artículos 487 y siguientes del Código Civil peruano. Sus normas sobre los acreedores, que son los artículos 492 y 493 si no recuerdo mal su numeración, establecen que su constitución no puede perjudicar a los acreedores anteriores. Si existen deudas pendientes, la constitución solo es viable cuando no hay riesgo de impago ni fraude. En ese caso los acreedores no tienen base para impugnarla.\n\nEn el caso, Juana y Fernando cumplen sus préstamos sin atraso. Por eso no hay riesgo para los acreedores y pueden constituir el patrimonio familiar sobre el inmueble.\n\n- La A es incorrecta, porque supone un riesgo de impago que el caso descarta.\n- La B es incorrecta en su fundamento. Lo que importa no es si las deudas son sobre bienes propios o sociales, sino que no se perjudique a los acreedores.\n- La D es incorrecta, porque la hipoteca no impide por sí sola constituir el patrimonio familiar. La garantía del acreedor hipotecario se mantiene, y por eso no se le perjudica.\n\nTengo dudas sobre la numeración exacta de los artículos que cité, aunque no sobre la regla ni sobre la respuesta.",
+ "usage": {
+  "input_tokens": 514,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1579,
+  "output_tokens_details": {
+   "thinking_tokens": 1120
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1120,
+ "stop_reason": "end_turn"
+}

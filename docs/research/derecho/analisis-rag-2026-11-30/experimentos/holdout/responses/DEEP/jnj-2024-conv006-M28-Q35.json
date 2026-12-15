@@ -1,0 +1,54 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q35",
+ "text": "Respuesta: A\n\nEl Código de los Niños y Adolescentes (Ley 27337) sí autoriza y regula el trabajo doméstico de adolescentes. Lo hace en su Capítulo IV, «Régimen para el adolescente trabajador». No pude verificar si la Ley 31047 (trabajadoras y trabajadores del hogar) fijó los 18 años como edad mínima ni si modificó estos artículos. El texto actualizado del Código que consulté sigue incluyendo las normas siguientes:\n\n- **Art. 48:** ampara a los adolescentes que trabajan por cuenta ajena e incluye expresamente a «los que realizan trabajo doméstico y trabajo familiar no remunerado».\n- **Art. 51, inc. 2:** fija la edad mínima en 14 años para las demás modalidades de trabajo. Por excepción permite autorizar desde los 12 años, si las labores no perjudican la salud o el desarrollo ni limitan la asistencia a la escuela.\n- **Art. 63:** reconoce al adolescente que trabaja en el servicio doméstico un descanso de 12 horas diarias continuas. Obliga a empleadores, patronos y parientes a facilitar su asistencia regular a la escuela. Además, atribuye al Juez especializado el control del trabajo de adolescentes que se realiza en domicilios.\n- **Arts. 55 a 57:** regulan el examen médico gratuito para trabajadores domésticos, la jornada máxima y la prohibición del trabajo nocturno, salvo autorización judicial.\n\nLa alternativa B es incorrecta, porque el Código sí regula expresamente este trabajo. Las alternativas C y D hablan de la O.I.T. y de las normas laborales, que no son lo que pregunta el enunciado: qué dispone el Código de los Niños y Adolescentes.\n\nLa situación de la niña (sin descanso, sin escuela, con alimentación discriminatoria) viola ese régimen. Es explotación y no un trabajo autorizado.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "48"
+   },
+   "chars": 518
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "51"
+   },
+   "chars": 1150
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31047 trabajadoras y trabajadores del hogar edad mínima 18 años prohibición menores trabajo del hogar Código de los Niños y Adolescentes"
+   },
+   "chars": 7643
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "63"
+   },
+   "chars": 593
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de las trabajadoras y trabajadores del hogar 31047 menores de dieciocho años no pueden ser contratados trabajo del hogar"
+   },
+   "chars": 7756
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2219,
+  "cache_creation_input_tokens": 24569,
+  "cache_read_input_tokens": 35900
+ },
+ "usd": 0.0454,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

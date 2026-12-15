@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q55",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Elijo la A porque el criterio del Reglamento de Inscripciones del Registro de Predios (Res. 097-2013-SUNARP/SN), sobre los actos sujetos a modalidad, es que el acto sujeto a condición se inscribe cuando el cumplimiento de la condición modifica la situación jurídica real del inmueble. No recuerdo con certeza el número del artículo, así que no lo cito. Esta regla se apoya en el principio de especialidad y en el artículo 2019 del Código Civil, que enumera los actos inscribibles en el Registro de Predios.\n\n- La B es incorrecta porque no basta cualquier hecho futuro e incierto. La condición debe tener relevancia jurídico-real.\n- La C es incorrecta porque el acto sujeto a condición sí es inscribible.\n- La D es incorrecta como respuesta a esta pregunta. Se refiere a la inscripción del cumplimiento de la condición, no al criterio para decidir si el acto condicionado es inscribible.",
+ "usage": {
+  "input_tokens": 372,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1429,
+  "output_tokens_details": {
+   "thinking_tokens": 1067
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1067,
+ "stop_reason": "end_turn"
+}

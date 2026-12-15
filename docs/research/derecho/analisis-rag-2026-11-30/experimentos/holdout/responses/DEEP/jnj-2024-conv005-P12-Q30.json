@@ -1,0 +1,54 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q30",
+ "text": "Respuesta: B\n\nLa sentencia que reduce la pensión alimenticia surte efectos desde el día siguiente de la notificación de la demanda. Esto se apoya en dos artículos del TUO del Código Procesal Civil, aunque ninguno dice expresamente que la reducción sea retroactiva.\n\n- **Art. 568.** El punto de partida de la liquidación de pensiones devengadas y de intereses es «el día siguiente de la notificación de la demanda».\n- **Art. 571.** Las normas del subcapítulo de alimentos se aplican a los procesos de «aumento, reducción, cambio en la forma de prestarla, prorrateo, exoneración y extinción de pensión de alimentos, en cuanto sean pertinentes». Por eso la regla del art. 568 alcanza a la reducción.\n\nEsto se complementa con el art. 482 del Código Civil, que permite reducir la pensión cuando disminuyen las posibilidades del obligado. Es el caso de Alfred, que perdió su empleo y tiene nuevas cargas familiares.\n\nLas otras alternativas no tienen sustento. Ni el día siguiente de la sentencia (A) ni la notificación de la contestación (C) figuran como punto de partida en la norma. La D tampoco procede, porque sí existe una alternativa válida.\n\nUna advertencia: parte de la jurisprudencia discute la retroactividad y sostiene que la reducción rige solo desde que la sentencia queda firme. No lo pude verificar en las fuentes consultadas. Sigo el criterio de la clave de estos exámenes, que es el texto literal de los arts. 568 y 571.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "571"
+   },
+   "chars": 300
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "568"
+   },
+   "chars": 642
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reducción de alimentos sentencia surte efectos desde el día siguiente de la notificación de la demanda"
+   },
+   "chars": 7845
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "567"
+   },
+   "chars": 555
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "exoneración de alimentos efectos retroactivos desde la notificación de la demanda; reducción de pensión; devolución de lo pagado"
+   },
+   "chars": 7741
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2237,
+  "cache_creation_input_tokens": 24811,
+  "cache_read_input_tokens": 36301
+ },
+ "usd": 0.0458,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

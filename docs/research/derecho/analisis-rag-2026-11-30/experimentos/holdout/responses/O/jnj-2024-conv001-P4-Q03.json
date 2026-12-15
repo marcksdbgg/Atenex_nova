@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q03",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl encierro de la hija en una habitación enrejada, de la que solo puede salir cuando la madre lo decide, es una privación de la libertad física. Por eso el derecho afectado es la **libertad personal**, no la libertad de tránsito. Esta última protege el desplazamiento por el territorio y las vías públicas; aquí no hay un límite a ese desplazamiento, sino un confinamiento material de la persona. Que lo cometa un particular (la madre) no cambia esta conclusión.\n\n- **Constitución Política del Perú, art. 2, inc. 24**: reconoce el derecho a la libertad y seguridad personales. Su literal b) prohíbe toda restricción de la libertad personal salvo en los casos previstos por la ley.\n- **Constitución, art. 200, inc. 1**: el hábeas corpus procede ante la acción u omisión de cualquier autoridad, funcionario **o persona** que vulnere o amenace la libertad individual o los derechos conexos. Por eso cabe contra la madre.\n- **Código Procesal Constitucional (Ley 31307), art. 33**: enumera los derechos que protege el hábeas corpus, entre ellos la libertad personal frente a privaciones arbitrarias.\n- Como medida accesoria, el aislamiento que le impide comunicarse con su padre y con terceros puede tutelarse como derecho conexo, en particular el derecho a no ser incomunicado. Esto encaja en la modalidad de hábeas corpus correctivo, por las condiciones del encierro.\n\nRecuerdo que el Tribunal Constitucional resolvió un caso con estos hechos y lo trató como afectación de la libertad personal, pero no puedo precisar con certeza el número de expediente.",
+ "usage": {
+  "input_tokens": 451,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1085,
+  "output_tokens_details": {
+   "thinking_tokens": 477
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 477,
+ "stop_reason": "end_turn"
+}

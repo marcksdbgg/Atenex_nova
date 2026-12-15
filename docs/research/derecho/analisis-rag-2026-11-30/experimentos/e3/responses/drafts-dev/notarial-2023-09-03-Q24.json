@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q24",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El inventario judicial es un proceso no contencioso regulado en los artículos 765 a 768 del Código Procesal Civil. Procede a solicitud de quien tiene legítimo interés, como el heredero, y sirve para relacionar y describir los bienes, incluso con ayuda de peritos que precisen su naturaleza y valor. Esa finalidad responde a lo que Andrea necesita, que es identificar qué objetos de la herencia son obras de arte.\n\n- La **A** es incorrecta porque el inventario no declara propiedad, ya que en los procesos no contenciosos no hay declaración de derechos en ese sentido.\n- La **C** es incorrecta porque el inventario sí sirve para ese fin de identificación.\n- La **D** no es la opción adecuada porque, aunque Andrea tiene legitimidad como heredera (art. 660 del Código Civil), la pregunta busca la vía concreta, que es el inventario.\n\nEsta respuesta es mi mejor lectura de la norma, pero no la he podido contrastar con la clave oficial del examen.",
+ "usage": {
+  "input_tokens": 467,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1243,
+  "output_tokens_details": {
+   "thinking_tokens": 865
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 865,
+ "stop_reason": "end_turn"
+}

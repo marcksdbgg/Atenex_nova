@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n- La Ley N° 30424 regula la responsabilidad administrativa de las personas jurídicas solo por los delitos de su catálogo. La colusión (art. 384 CP) se incorporó a ese catálogo con la Ley N° 31740, vigente desde 2024.\n- Los hechos ocurrieron entre el 30 de abril y el 4 de junio de 2021, cuando la colusión aún no estaba en el catálogo de la Ley N° 30424. Por el principio de legalidad e irretroactividad (art. 103 de la Constitución y art. 6 del CP), esa ley no puede aplicarse a estos hechos.\n- Corresponde entonces el Código Penal. Las personas jurídicas que intervinieron en el delito reciben las consecuencias accesorias del art. 105 del CP, que incluyen la clausura, la disolución, la suspensión, la prohibición de actividades y la multa. Estas se complementan con el art. 104 sobre privación de beneficios y el art. 105-A sobre los criterios para aplicarlas.\n- Las medidas del art. 105 son consecuencias accesorias, no \"medidas administrativas\". Por eso se descartan A, B y D.\n\nEsta conclusión parte de que el examen busca aplicar la ley vigente al momento de los hechos (2021) y no la del momento de la condena (2024).",
+ "usage": {
+  "input_tokens": 763,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1055,
+  "output_tokens_details": {
+   "thinking_tokens": 579
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 579,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q02",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Según el Código Civil peruano, el Registro de Testamentos (parte del Registro Personal) es el que recoge los testamentos otorgados por escritura pública y los testamentos cerrados. Cito de memoria el art. 2039 del Código Civil, que regula los actos inscribibles en este registro, y no he podido verificar su texto exacto. Esta regla es coherente con el régimen de las formas testamentarias del Libro de Sucesiones, arts. 696 y ss., y con el Reglamento del Registro de Testamentos de SUNARP.\n\nEl testamento ológrafo, en cambio, no se otorga ante notario. Solo accede a los registros públicos después de su comprobación y protocolización judicial (arts. 707 y 708 del Código Civil). Por eso las opciones A, C y D son incorrectas.",
+ "usage": {
+  "input_tokens": 267,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 959,
+  "output_tokens_details": {
+   "thinking_tokens": 664
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 664,
+ "stop_reason": "end_turn"
+}

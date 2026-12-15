@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- **Suspensión de la ejecución (art. 57 CP):** la reforma amplió la suspensión a penas privativas de libertad no mayores de cinco años. Sin embargo, el último párrafo la declara inaplicable a los funcionarios o servidores públicos condenados por los delitos dolosos del artículo 384, entre otros. Como Juan fue condenado por colusión simple, esa vía queda cerrada [a2].\n- **Conversión de la pena (art. 52 CP):** cuando no procede la condena condicional, el juez puede convertir la pena privativa de libertad no mayor de cinco años en prestación de servicios a la comunidad o limitación de días libres. Esa prohibición del artículo 57 no alcanza al artículo 52. Las únicas prohibiciones de conversión que recoge el artículo 52 son para la expulsión, y no incluyen el artículo 384 [a3]. El texto citado es el de la reforma de 2025, y su límite de cinco años coincide con el supuesto del enunciado; que ya rigiera igual el 21/07/2024 lo asumo por [conocimiento propio]. La conversión es residual y opera cuando se descarta la suspensión o la reserva del fallo [p3][p7].\n- **Descarte de las demás alternativas:**\n  - **A:** es incorrecta porque la pena efectiva no es la única opción; la conversión sigue disponible.\n  - **C:** la exención de pena (art. 68) solo procede cuando el delito está sancionado con pena privativa de libertad no mayor de dos años, y la colusión simple se castiga con tres a seis años [a4].\n  - **D:** la \"reconversión de penas\" no existe como figura en el Código Penal [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15967,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1267,
+  "output_tokens_details": {
+   "thinking_tokens": 666
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 666,
+ "stop_reason": "end_turn"
+}

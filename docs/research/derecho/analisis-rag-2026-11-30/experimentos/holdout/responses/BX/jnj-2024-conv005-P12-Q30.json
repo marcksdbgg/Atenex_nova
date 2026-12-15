@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa sentencia que reduce la pensión de alimentos produce efectos desde el día siguiente de la notificación de la demanda.\n\n- Los alimentos se rigen por una regla procesal de retroactividad: las pensiones, y sus eventuales reajustes, se computan desde el día siguiente de la notificación de la demanda. El art. 568 del TUO del CPC aplica ese mismo punto de partida a la liquidación de pensiones devengadas y de intereses [a1].\n- El art. 482 del Código Civil admite que la pensión se incremente o se reduzca según varíen las necesidades del alimentista y las posibilidades del obligado [a2]. Aquí Alfred perdió su empleo, ahora gana menos, tiene nuevas cargas familiares y sus hijos son mayores de edad.\n- La demanda de reducción es una de las pretensiones a las que el CPC aplica esta regla. Los TEXTOS recuperados no traen la norma que fija expresamente los efectos de la sentencia de reducción. Por eso me apoyo en el art. 568 [a1] y en mi conocimiento del tema [conocimiento propio].\n- Las demás alternativas no tienen sustento. La sentencia no rige solo desde el día siguiente de dictada. Tampoco rige desde la notificación de la contestación [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13079,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1290,
+  "output_tokens_details": {
+   "thinking_tokens": 826
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 826,
+ "stop_reason": "end_turn"
+}

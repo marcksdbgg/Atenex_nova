@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q24",
+ "text": "Respuesta: D\n\nEl punto decisivo es el último párrafo del art. 200 de la Constitución. Allí se dice que el hábeas corpus y el amparo no se suspenden durante los regímenes de excepción. Cuando se interponen sobre derechos restringidos o suspendidos, el juez examina solo la razonabilidad y proporcionalidad del acto restrictivo. Y añade: «No corresponde al juez cuestionar la declaración del estado de emergencia ni de sitio». El art. 10 del Nuevo Código Procesal Constitucional (Ley 31307) reproduce ese mismo control limitado al acto restrictivo.\n\nJuana impugna la declaratoria misma, es decir, el decreto supremo que declara el estado de emergencia. Eso queda fuera de lo que puede controlar el juez en un hábeas corpus. Podría controlar un acto concreto de restricción de su libertad personal o de tránsito, pero no la declaratoria.\n\nDescarto las demás alternativas:\n- **C:** la pregunta parte de que los efectos del decreto no se suspendieron. Sin cese de la agresión no hay sustracción de la materia (art. 1 del Código Procesal Constitucional). El segundo decreto emitido dos días después es un distractor.\n- **A y B:** la afectación «en abstracto» o «en concreto» no es el fundamento que da la norma. Con B hay algo de verdad, porque el hábeas corpus exige un acto concreto. Pero la cláusula expresa del art. 200 es el fundamento directo y literal que suele usar la clave, y por eso me quedo con D.\n\nEs la alternativa que más se ajusta al texto literal de la Constitución, aunque B no es descartable del todo.\n\nFuentes: Constitución, art. 200 (último párrafo) y art. 137; Ley 31307, arts. 1 y 10.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hábeas corpus estado de emergencia no corresponde al juez cuestionar la declaración razonabilidad proporcionalidad del acto restrictivo"
+   },
+   "chars": 7556
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Código Procesal Constitucional régimen de excepción demanda hábeas corpus amparo no se suspende artículo"
+   },
+   "chars": 7588
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NCPCO",
+    "numero": "10"
+   },
+   "chars": 1224
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1736,
+  "cache_creation_input_tokens": 26961,
+  "cache_read_input_tokens": 45645
+ },
+ "usd": 0.047,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

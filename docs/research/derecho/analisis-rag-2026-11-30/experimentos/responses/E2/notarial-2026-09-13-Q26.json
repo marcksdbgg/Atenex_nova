@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q26",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Por qué A es correcta.** La inmovilización temporal de partidas de predios la regula SUNARP. Su origen es la Directiva N.º 08-2013-SUNARP-SN (Res. N.º 314-2013-SUNARP/SN), numeral 5.1, y la normativa SUNARP posterior mantiene la misma regla. La inmovilización se pide mediante una declaración unilateral del titular registral. Esa declaración debe constar en escritura pública otorgada ante un notario de la provincia donde está ubicado el predio. La regla es coherente con el criterio de competencia territorial notarial para actos sobre inmuebles del art. 123-A de la Ley del Notariado (D. Leg. 1049), introducido por la Ley 30313.\n\nNo tengo certeza del número exacto de la directiva vigente al 13/09/2026, así que conviene verificar la versión actual del numeral citado.\n\n**Por qué las demás son incorrectas:**\n- **B:** No es un procedimiento notarial no contencioso de la Ley 26662. Es una declaración unilateral contenida en escritura pública. La evalúa el registrador, y el notario no \"declara\" si procede la inmovilización.\n- **C:** Para un acto de esta naturaleza no basta un poder general con facultades de administración. Se exige un poder por escritura pública con facultad expresa y específica para solicitar la inmovilización.\n- **D:** No es \"en todos los casos\" un acto de disposición. Además, la exigencia absoluta de autorización judicial no está prevista en esos términos.",
+ "usage": {
+  "input_tokens": 419,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1413,
+  "output_tokens_details": {
+   "thinking_tokens": 876
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 876,
+ "stop_reason": "end_turn"
+}

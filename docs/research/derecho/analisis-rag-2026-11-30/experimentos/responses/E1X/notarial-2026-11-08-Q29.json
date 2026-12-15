@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q29",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** El artículo 43, inciso 1, del Código Civil peruano (modificado por el Decreto Legislativo N.º 1384 de 2018) establece que son absolutamente incapaces los menores de dieciséis años, salvo para los actos determinados por la ley. Esa reforma derogó los demás supuestos que antes figuraban en ese artículo, como la privación de discernimiento y los sordomudos, ciegosordos y ciegomudos que no pudieran expresar su voluntad.\n\nLas otras alternativas corresponden a la incapacidad relativa del artículo 44 del Código Civil: quienes incurren en mala gestión (B), los ebrios habituales (C) y los toxicómanos (D). Por eso no son absolutamente incapaces.",
+ "usage": {
+  "input_tokens": 236,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 849,
+  "output_tokens_details": {
+   "thinking_tokens": 578
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 578,
+ "stop_reason": "end_turn"
+}

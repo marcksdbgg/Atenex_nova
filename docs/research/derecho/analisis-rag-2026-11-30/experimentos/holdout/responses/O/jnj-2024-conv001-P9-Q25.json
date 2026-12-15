@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación (Código Civil peruano):**\n\n- **Art. 329:** si uno de los cónyuges abusa de las facultades que le corresponden o actúa con dolo o culpa, el otro puede pedir que el régimen de sociedad de gananciales se sustituya por el de separación de patrimonios. La demanda se tramita como proceso abreviado.\n- **Art. 297:** estando vigente la sociedad de gananciales, cualquiera de los cónyuges puede acudir al juez para sustituir ese régimen por el de separación en los casos del art. 329.\n\n**Aplicación al caso:** Carlin administra negligentemente (con culpa) el negocio \"La Casita\", que es un bien social, y causa detrimento al patrimonio familiar. Liz, como cónyuge agraviada, puede pedir la sustitución del régimen. Como no hay acuerdo entre ambos, la vía es **judicial**.\n\n**Descarte de las demás alternativas:**\n- **B):** la sustitución convencional exige el acuerdo de ambos cónyuges mediante escritura pública inscrita (arts. 295–296), lo que no ocurre en el caso.\n- **C):** la sustitución por imperio de la ley se da, por ejemplo, con la declaración de inicio del procedimiento concursal de uno de los cónyuges (art. 330), supuesto ajeno al caso.\n- **D):** sí procede la sustitución, por lo antes expuesto.",
+ "usage": {
+  "input_tokens": 585,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1037,
+  "output_tokens_details": {
+   "thinking_tokens": 535
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 535,
+ "stop_reason": "end_turn"
+}

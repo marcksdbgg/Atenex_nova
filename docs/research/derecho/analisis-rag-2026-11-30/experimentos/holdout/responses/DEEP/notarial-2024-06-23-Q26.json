@@ -1,0 +1,30 @@
+{
+ "case_id": "notarial-2024-06-23-Q26",
+ "text": "Respuesta: D\n\nEl artículo 44 del TUO de la Ley 30225 (D.S. 082-2019-EF) enumera los casos en que, después de celebrado el contrato, la Entidad puede declarar su nulidad de oficio. En el TUO esa lista está en el numeral 44.3. El numeral 44.2 solo regula la nulidad de los actos del procedimiento de selección hasta antes del perfeccionamiento del contrato. El texto del TUO que recuperé con la búsqueda trae los literales c) y d) completos. El literal b) lo cito de memoria, apoyado en los análisis previos, y el literal a) no importa para esta pregunta.\n\n- **I es correcto.** El literal b) prevé la transgresión del principio de presunción de veracidad durante el procedimiento de selección o para el perfeccionamiento del contrato, previo descargo. El enunciado dice «presunción de verdad», pero se refiere a ese principio.\n- **II es correcto.** El literal c) prevé que se haya suscrito el contrato «no obstante encontrarse en trámite un recurso de apelación».\n- **III es correcto.** El literal d) dice, en lo pertinente: «Cuando no se utilice los métodos de contratación previstos en la presente norma, pese a que la contratación se encuentra bajo su ámbito de aplicación; o cuando se emplee un método de contratación distinto del que corresponde». Esto refuta los análisis A y C, que descartaron el ítem III. El análisis C buscó en el literal g) una causal de contratar sin procedimiento de selección, y esa causal no es la que decide aquí.\n\nA la fecha del examen (23/06/2024) seguía vigente el TUO. La Ley 32069, que lo reemplaza, se publicó recién el 24/06/2024. No verifiqué que ninguna modificación posterior haya cambiado el literal d).\n\nPor lo tanto, los tres enunciados son correctos.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de Contrataciones del Estado artículo 44.2 después de celebrados los contratos la Entidad puede declarar la nulidad de oficio"
+   },
+   "chars": 7472
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "nulidad de oficio del contrato no se haya utilizado los métodos de contratación previstos en la Ley pese a que la contratación se encontraba bajo su ámbito"
+   },
+   "chars": 7841
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2173,
+  "cache_creation_input_tokens": 22191,
+  "cache_read_input_tokens": 14815
+ },
+ "usd": 0.0401,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

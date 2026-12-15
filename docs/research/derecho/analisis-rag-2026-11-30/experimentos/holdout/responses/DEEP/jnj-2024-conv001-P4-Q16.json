@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q16",
+ "text": "Respuesta: B\n\n**Criterio decisivo.** El artículo 1390 del Código Civil define el contrato por adhesión así: una parte, «colocada en la alternativa de aceptar o rechazar íntegramente las estipulaciones fijadas por la otra parte, declara su voluntad de aceptar». Esa definición supone que no hay negociación. El adherente no discute ni modifica el contenido: solo acepta o rechaza en bloque. Por eso el rasgo de ser «negocial», entendido como negociado, es lo contrario de la figura.\n\n**Las otras alternativas sí se asocian a la figura:**\n- **D (preredactado):** las estipulaciones las fija previa y unilateralmente el predisponente. Es la base del artículo 1390 y, en las cláusulas generales de contratación, del artículo 1392.\n- **C (al público en general):** es la nota doctrinal de la contratación en masa, con oferta uniforme a una generalidad de destinatarios. El artículo 1390 no la exige, así que es la alternativa que más duda deja.\n- **A (oneroso):** es lo habitual en la contratación masiva de bienes y servicios. Tampoco es un rasgo definitorio, pero nadie lo presenta como ajeno a la figura.\n\n**Fuentes.** Las búsquedas solo confirmaron el texto de los artículos 1390 y 1392 y las normas de protección contra estipulaciones inválidas (artículos 1398 y 1399 del Código Civil y artículos 45 a 48 del Código de Protección y Defensa del Consumidor). No encontré jurisprudencia ni doctrina que defina estas «características». La elección de B se apoya en el artículo 1390 y en la doctrina general del contrato por adhesión.\n\n**Reserva.** Si «negocial» se leyera como «de naturaleza de negocio jurídico», B sería falsa. La lectura «negociado» es la que mejor encaja con la pregunta.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "contrato por adhesión características preredactado oneroso oferta al público en general no negociado"
+   },
+   "chars": 7463
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "diferencia contrato por adhesión y cláusulas generales de contratación artículo 1390 1392 oferta a persona determinada"
+   },
+   "chars": 7498
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1884,
+  "cache_creation_input_tokens": 22220,
+  "cache_read_input_tokens": 15207
+ },
+ "usd": 0.0387,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q05",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\nEl artículo 427 del Código Penal peruano (Falsificación de documentos) contiene dos modalidades en sus dos párrafos:\n\n- **Falsedad propia:** \"el que hace, en todo o en parte, un documento falso o adultera uno verdadero…\".\n- **Falsedad impropia:** \"el que hace uso de un documento falso o falsificado, como si fuese legítimo…\".\n\nCuando el mismo sujeto falsifica el documento privado y luego lo usa, no hay pluralidad de delitos. Hay una sola lesión del bien jurídico (la fe pública y la seguridad del tráfico jurídico) dentro de un mismo tipo penal. Por eso se trata de un **concurso aparente de leyes penales**, que se resuelve por el **principio de consunción**:\n\n- El uso posterior es un **acto copenado** (o la falsificación previa se considera un acto preparatorio absorbido).\n- Responde por un solo delito del art. 427, sin sumar penas.\n\nLas demás alternativas no encajan:\n\n- **Concurso ideal (art. 48 CP):** exige una sola acción que encaje en varios tipos. Aquí no hay pluralidad de tipos realmente aplicables.\n- **Concurso real (art. 50 CP):** exige varias acciones independientes constitutivas de delitos autónomos. Aquí la segunda conducta queda absorbida.\n- **Delito continuado (art. 49 CP):** exige varias violaciones de la misma ley en momentos diversos con idéntica resolución criminal. Aquí no hay reiteración, sino la progresión de un único injusto.",
+ "usage": {
+  "input_tokens": 348,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 779,
+  "output_tokens_details": {
+   "thinking_tokens": 214
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 214,
+ "stop_reason": "end_turn"
+}

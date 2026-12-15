@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q29",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl proceso de inventario está regulado en el Código Procesal Civil, en el Subcapítulo sobre Inventario (arts. 764 a 768). Cito de memoria, así que la numeración exacta de cada artículo puede variar.\n\n- **A) Correcta.** El inventario judicial solo tiene por objeto relacionar y describir los bienes. No sirve para pedir el beneficio de inventario, que es una figura sucesoria del Código Civil (art. 661).\n- **B) Correcta.** El Código admite la intervención de terceros con interés, por ejemplo acreedores o copropietarios, para pedir que se incluyan bienes en el inventario.\n- **C) Incorrecta.** Un tercero que pide excluir un bien debe anexar prueba de su derecho, como su título de propiedad. Pero el Código no le exige acudir a un proceso autónomo de tercería excluyente de propiedad. La oposición se resuelve dentro del mismo proceso de inventario, por la vía incidental. La afirmación de que \"deberá hacerlo vía tercería excluyente\" es la errónea.\n- **D) Correcta.** El Código prevé que los bienes inventariados puedan ser valorizados, es decir, tasados.",
+ "usage": {
+  "input_tokens": 321,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1185,
+  "output_tokens_details": {
+   "thinking_tokens": 759
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 759,
+ "stop_reason": "end_turn"
+}

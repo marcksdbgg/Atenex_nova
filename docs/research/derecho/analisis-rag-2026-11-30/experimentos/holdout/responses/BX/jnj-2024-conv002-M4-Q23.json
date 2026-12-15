@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M4-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl hecho ocurre a bordo de un crucero peruano, nave nacional privada, en el océano Atlántico, es decir, en alta mar. El artículo 1 del Código Penal está bajo el epígrafe «Principio de Territorialidad». Su inciso 2 extiende la ley penal peruana a los hechos punibles cometidos en «las naves o aeronaves nacionales privadas, que se encuentren en alta mar» [a1][p1]. Esa extensión se conoce como territorialidad ficta o principio del pabellón, y es una manifestación del principio de territorialidad, no una excepción a él.\n\nLas demás alternativas no corresponden:\n- **B y D (principio real o de defensa):** el artículo 2, incisos 2 y 3, los aplica a delitos cometidos en el extranjero que agravian al Estado, la defensa nacional, los Poderes del Estado o el orden monetario [a2]. Aquí se trata de un homicidio común contra un particular, que no afecta esos bienes.\n- **C (extraterritorialidad):** el artículo 2 regula los delitos cometidos «en el extranjero» [a2]. Un crucero peruano en alta mar se asimila al territorio nacional, por lo que no se está ante un delito cometido en el extranjero.",
+ "usage": {
+  "input_tokens": 13747,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 606,
+  "output_tokens_details": {
+   "thinking_tokens": 161
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 161,
+ "stop_reason": "end_turn"
+}

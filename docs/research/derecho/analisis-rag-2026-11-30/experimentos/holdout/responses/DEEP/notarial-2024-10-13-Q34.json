@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2024-10-13-Q34",
+ "text": "Respuesta: D\n\nLa alternativa D es la incorrecta, porque ubica en el cuerpo de la escritura un contenido que la ley asigna a la conclusión. Lo verifiqué en el texto de los artículos 57 y 59 del D. Leg. 1049 (Ley del Notariado).\n\n- **D (incorrecta):** el art. 59 inc. b) dice que la conclusión expresará \"la ratificación, modificación o indicaciones que los otorgantes hicieren, las que también serán leídas\". El art. 57, que enumera el contenido del cuerpo en sus incisos a) a e), no incluye ese contenido.\n- **A (correcta):** el art. 59 inc. h) incluye en la conclusión \"la corrección de algún error u omisión que el notario o los otorgantes adviertan en el instrumento\".\n- **B (correcta):** el art. 54 inc. a) dispone que la introducción expresa el lugar y la fecha de extensión del instrumento.\n- **C (correcta):** el art. 57 inc. a) dice que el cuerpo contiene \"la declaración de voluntad de los otorgantes, contenida en minuta autorizada por letrado, la que se insertará literalmente\".\n\nEl análisis A se equivocó al decir que la corrección de errores corresponde al cuerpo. El art. 59 inc. h) la sitúa en la conclusión.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "57"
+   },
+   "chars": 610
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "59"
+   },
+   "chars": 3649
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 632,
+  "cache_creation_input_tokens": 17862,
+  "cache_read_input_tokens": 15969
+ },
+ "usd": 0.0271,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

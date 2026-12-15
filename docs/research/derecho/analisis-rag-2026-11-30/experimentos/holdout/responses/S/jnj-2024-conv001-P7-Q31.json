@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q31",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Prueba de oficio.** El art. 194 del Código Procesal Civil permite al juez ordenar, de manera excepcional, los medios probatorios adicionales que considere necesarios cuando los ofrecidos son insuficientes para formar convicción. La controversia gira en torno a la presunta manipulación de datos de ensayos clínicos. Es un asunto técnico-científico, por lo que corresponde una pericia independiente (arts. 262 y ss. CPC) antes de decidir el fondo.\n- **B es prematura.** Ordenar el retiro global y crear un fondo de compensación sin acreditar el hecho vulnera el debido proceso y la motivación de las resoluciones (art. 139, incs. 3 y 5 de la Constitución). Un juez peruano tampoco tiene competencia para ordenar un retiro \"global\". Su jurisdicción se limita al territorio nacional, y la regulación sanitaria corresponde a DIGEMID y la ANM según la Ley 29459. Si hubiera riesgo urgente, lo adecuado sería una medida cautelar (art. 608 CPC), que requiere verosimilitud del derecho y peligro en la demora. No es una decisión definitiva sobre el fondo.\n- **C es incoherente.** Multar y permitir la venta de productos presuntamente riesgosos contradice el deber de protección de la salud (art. 9 de la Constitución) y el derecho del consumidor a la protección de su salud y seguridad (Ley 29571, Código de Protección y Defensa del Consumidor, art. 1.1.a). Además, la sanción administrativa corresponde a Indecopi y a la autoridad sanitaria.\n- **D es improcedente.** Una nueva evaluación presentada por la propia demandada no extingue la controversia ni da lugar a desestimar la demanda. Solo sería un medio de prueba más.\n\nPor tanto, la opción más ajustada al derecho peruano es **A**: ordenar primero una revisión técnica independiente y luego resolver el fondo.",
+ "usage": {
+  "input_tokens": 632,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1123,
+  "output_tokens_details": {
+   "thinking_tokens": 410
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 410,
+ "stop_reason": "end_turn"
+}

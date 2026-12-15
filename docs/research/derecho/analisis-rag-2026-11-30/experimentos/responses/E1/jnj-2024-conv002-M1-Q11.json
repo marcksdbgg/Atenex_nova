@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q11",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** La negociación incompatible está prevista en el **art. 399 del Código Penal** (Título XVIII, Delitos contra la Administración Pública, Capítulo II, delitos cometidos por funcionarios públicos). Sanciona al **funcionario o servidor público** que indebidamente, de forma directa, indirecta o por acto simulado, se interesa en provecho propio o de tercero por cualquier contrato u operación en que interviene por razón de su cargo.\n\n- **Es un delito especial propio.** Solo puede cometerlo quien tiene la cualidad de funcionario o servidor público y, además, interviene por razón de su cargo en el contrato u operación. No existe un delito común equivalente del que este sea una forma agravada. Si faltara la cualidad especial, la conducta quedaría impune y no se reconduciría a otro tipo común. Por eso no es especial impropio, lo que descarta B y C.\n- **Es un delito de infracción de deber.** Lo que fundamenta la autoría es la infracción del deber positivo de imparcialidad y de velar por los intereses de la Administración, no el dominio del hecho. En el caso, los imputados desatendieron la Directiva de Tesorería y actuaron movidos por un interés ajeno al de la Municipalidad, y esa es la lesión del deber del cargo. Esto descarta D.\n\nPor tanto, el delito es **especial propio y de infracción de deber**, como sostienen la doctrina y la jurisprudencia de la Corte Suprema.",
+ "usage": {
+  "input_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 861,
+  "output_tokens_details": {
+   "thinking_tokens": 333
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 333,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q35",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación**\n\n- **Pretensión central.** Se trata de una invasión de suelo ajeno mediante construcción. El Código Civil la regula en el **art. 943** (invasión de buena fe) y en el **art. 944** (invasión de mala fe, que permite exigir la demolición de lo edificado y la reposición del terreno a su estado anterior, con indemnización). Ambas normas presuponen lo mismo: **que la invasión exista y esté acreditada**. Ese es el hecho que el juez debe determinar primero. Solo después podrá valorar la buena o mala fe para decidir la consecuencia (demolición o pago del valor del terreno).\n\n- **Derecho protegido.** El **art. 923 CC** define la propiedad como el poder de usar, disfrutar, disponer y reivindicar un bien. El **art. 927 CC** consagra la acción reivindicatoria. La restitución del área invadida exige verificar la superposición sobre los linderos del título de María.\n\n- **Prueba.** Según el **art. 196 del Código Procesal Civil**, la carga de probar corresponde a quien afirma los hechos. El **art. 262 CPC** regula la pericia como medio probatorio idóneo cuando se requieren conocimientos técnicos, como la topografía. Por eso el juez debe valorar si el levantamiento topográfico, contrastado con el título, confirma la invasión.\n\n**Por qué no las otras alternativas**\n\n- **A)** Una licencia municipal de construcción no autoriza a edificar sobre suelo ajeno ni convalida la invasión.\n- **C)** El tiempo de posesión de Jorge sobre su propio predio es irrelevante. Además, la acción reivindicatoria es imprescriptible (art. 927 CC).\n- **D)** El impacto en el valor del inmueble solo importaría para cuantificar una eventual indemnización. No es la cuestión determinante de la pretensión de demolición y restitución.",
+ "usage": {
+  "input_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 958,
+  "output_tokens_details": {
+   "thinking_tokens": 285
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 285,
+ "stop_reason": "end_turn"
+}

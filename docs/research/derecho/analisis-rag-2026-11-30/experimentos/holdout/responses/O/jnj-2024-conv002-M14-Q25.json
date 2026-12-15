@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** el artículo 335 del Código Procesal Penal (D. Leg. 957) regula la prohibición de nueva denuncia y su excepción.\n\n- **Regla (art. 335.1):** la disposición de archivo del artículo 334.1 impide que otro fiscal promueva u ordene investigación por los mismos hechos.\n- **Excepción (art. 335.2):** la investigación puede reabrirse si se aportan nuevos elementos de convicción no conocidos antes. En ese caso, el fiscal que previno debe reexaminar los actuados. Si se demuestra que la denuncia anterior no fue debidamente investigada, el Fiscal Superior designa a otro Fiscal Provincial.\n\nEn el caso, los documentos sobre la contratación del equipo y la compra de materiales para quemar el bosque, y los testigos que vieron a los contratados dirigirse a la empresa, son elementos nuevos que permiten la reapertura.\n\n**Por qué se descartan las demás:**\n- **A)** Una nueva denuncia sobre los mismos hechos, sin elementos nuevos, está prohibida por el art. 335.1.\n- **C)** El archivo fiscal no produce cosa juzgada. Es una decisión del Ministerio Público que puede reexaminarse en el supuesto del art. 335.2.\n- **D)** La reapertura la dispone el propio fiscal, no el Juez de la Investigación Preparatoria.\n\n**Advertencia:** parte de las pruebas provienen del robo de los libros contables. Su admisibilidad podría discutirse luego como prueba prohibida (art. VIII del Título Preliminar y art. 159 del CPP). Eso no cambia que el mecanismo de reapertura sea el del art. 335.2.",
+ "usage": {
+  "input_tokens": 644,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 873,
+  "output_tokens_details": {
+   "thinking_tokens": 261
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 261,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q05",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Competencia del juez laboral (alternativa C).** La Nueva Ley Procesal del Trabajo, Ley N.º 29497, art. 2, inciso 1, atribuye a los juzgados especializados de trabajo, en proceso ordinario laboral, las pretensiones sobre:\n  - **literal b):** \"la responsabilidad por daño patrimonial o extrapatrimonial, incurrida por cualquiera de las partes involucradas en la prestación personal de servicios\". El daño moral es un daño extrapatrimonial.\n  - **literal e):** \"las enfermedades profesionales y los accidentes de trabajo\".\n\n  Por eso la excepción de incompetencia de la empresa no prospera. La indemnización por daño moral derivada de un posible contagio en el trabajo es materia laboral, aunque su fundamento sea la responsabilidad civil contractual (arts. 1321 y 1322 del Código Civil). Esto lo complementa el deber de prevención del empleador previsto en la Ley N.º 29783, Ley de Seguridad y Salud en el Trabajo (art. 53). Si la empresa no logra liberarse de responsabilidad, la discusión sobre dónde se produjo el contagio es un asunto de fondo y de prueba, no de competencia.\n\n- **La alternativa A es falsa.** La Ley 29497, arts. 6 a 8, admite la comparecencia mediante representante con poder, y en este caso existe un poder general inscrito.\n\n- **La alternativa B es falsa.** El art. 2.1.b de la Ley 29497 atribuye expresamente al juez laboral la responsabilidad por daños, sea patrimonial o extrapatrimonial.\n\n- **La alternativa D es falsa.** Según el art. 1 de la Ley 29497, el juez de paz letrado laboral solo conoce pretensiones patrimoniales de cuantía no mayor a 50 URP. No conoce demandas de indemnización por daño moral vinculadas a una enfermedad profesional, que corresponden al juez especializado de trabajo.",
+ "usage": {
+  "input_tokens": 549,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1158,
+  "output_tokens_details": {
+   "thinking_tokens": 436
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 436,
+ "stop_reason": "end_turn"
+}

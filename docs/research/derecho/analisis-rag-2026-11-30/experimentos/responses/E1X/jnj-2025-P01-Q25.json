@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q25",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Norma:** el artículo 13 del Código Penal peruano regula la comisión por omisión (omisión impropia). Sanciona a quien omite impedir la realización del hecho punible cuando tiene el deber jurídico de impedirlo, o cuando ha creado un peligro inminente que producía el resultado. Exige además que la omisión equivalga a la realización del tipo penal mediante un hacer. El artículo 11 del mismo Código reconoce como delitos las acciones u omisiones dolosas o culposas penadas por la ley.\n- **Aplicación a los delitos contra la administración pública (Título XVIII, Libro Segundo):** el funcionario o jefe con deber de custodia, control o supervisión del patrimonio o de la función pública ocupa una posición de garante. Si conoce su deber y lo desatiende voluntariamente, de modo que se produce el resultado lesivo (por ejemplo, peculado por omisión o colusión por omisión), responde por comisión por omisión. La doctrina y la jurisprudencia nacionales han desarrollado este criterio.\n- **Por qué las otras opciones no son correctas:**\n  - A) El simple incumplimiento de una orden por un subordinado no implica posición de garante.\n  - C) Sin una obligación jurídica específica no hay deber de garante, que es el presupuesto del artículo 13.\n  - D) Un error de procedimiento sin dolo no configura el tipo doloso, y los delitos contra la administración pública son en general dolosos.",
+ "usage": {
+  "input_tokens": 349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 978,
+  "output_tokens_details": {
+   "thinking_tokens": 448
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 448,
+ "stop_reason": "end_turn"
+}

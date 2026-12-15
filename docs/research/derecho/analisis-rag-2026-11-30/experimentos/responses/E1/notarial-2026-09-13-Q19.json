@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q19",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La fractura causal es la interrupción del nexo causal por una causa ajena a la causa inicial. Está prevista en el art. 1972 del Código Civil peruano, que remite a los casos del art. 1970. Según ese artículo, el autor no está obligado a reparar cuando el daño fue consecuencia de caso fortuito o fuerza mayor, de hecho determinante de tercero o de la imprudencia de quien padece el daño.\n\n- **A) Correcta.** La fractura recorta o excluye la responsabilidad del agente de la causa inicial, porque el daño ya no le es imputable. Admito que \"limita\" es una palabra imprecisa, ya que en la fractura la exoneración suele ser total y la reducción parcial corresponde a la concausa del art. 1973. Aun así, el sentido de la alternativa es compatible con el art. 1972.\n- **B) Correcta.** Se necesita una causa inicial y otra ajena que rompe la cadena causal.\n- **C) Incorrecta.** La fractura causal solo libera al agente inicial y no atribuye por sí misma responsabilidad a nadie. La causa ajena puede ser caso fortuito o fuerza mayor, que no tienen autor, o la conducta de la propia víctima. Cuando se trata de un tercero, su responsabilidad depende de que se cumplan los requisitos de la responsabilidad civil, y no es un efecto de la fractura.\n- **D) Correcta.** La fractura es un factor que afecta la relación de causalidad, que es uno de los elementos de la responsabilidad civil.",
+ "usage": {
+  "input_tokens": 254,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1291,
+  "output_tokens_details": {
+   "thinking_tokens": 739
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 739,
+ "stop_reason": "end_turn"
+}

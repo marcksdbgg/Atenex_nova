@@ -4,3 +4,26 @@
 __pycache__/
 dump-*.txt
 master.json
+# Cachés de las ablaciones forenses (13-16); regenerables
+forense/ablation_pools.json
+forense/query-vectors-ablation.json
+forense/rerank-ablation-scores.json
+forense/rerank_ablation.json
+# E4: derivados regenerables con 01-05_*.py; el resultado pagado se versiona comprimido (results.jsonl.gz)
+experimentos/e4/index_texts.json
+experimentos/e4/index.json
+experimentos/e4/requests.jsonl
+experimentos/e4/requests_map.jsonl
+experimentos/e4/resolved_chats.jsonl
+experimentos/e4/citations_chats.jsonl
+experimentos/e4/runs/results.jsonl
+experimentos/e4/runs/verdicts.jsonl
+# results.jsonl (11 MB, salida cruda pagada) se conserva solo en local
+# E3: prompts regenerables con `e3.py build VAR SPLIT` (38 MB); se versionan map.json, batch.json y responses/
+experimentos/e3/runs/*/prompts.json
+# Conjunto reservado: prompts BX regenerables con `hx.py bx build` (35 MB, texto de examen); estado intermedio del agente
+# (conversaciones completas, regenerable a partir de los lotes); los lotes crudos se versionan comprimidos (turn*.jsonl.gz)
+experimentos/holdout/runs/BX/prompts.json
+experimentos/holdout/runs/DEEP/state/
+experimentos/holdout/runs/DEEP/pending.json
+experimentos/holdout/runs/DEEP/turn*.jsonl

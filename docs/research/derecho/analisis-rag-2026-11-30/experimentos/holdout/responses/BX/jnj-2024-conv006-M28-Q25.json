@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- Los hechos alegados son amenazas y ocultamiento de antecedentes penales. El Código Civil trata estos vicios del consentimiento como causales de anulabilidad del matrimonio, no de nulidad [a2].\n- El art. 277 inc. 6 hace anulable el matrimonio de quien lo contrae bajo amenaza de un mal grave e inminente, capaz de producir un estado de temor sin el cual no lo habría contraído. El juez aprecia las circunstancias, sobre todo si la amenaza iba dirigida contra terceras personas, como la familia de Ana. La acción corresponde al cónyuge perjudicado y caduca a los dos años de celebrado el matrimonio [a2].\n- El art. 277 inc. 5 se refiere al error o a la ignorancia de un defecto sustancial del otro contrayente. Entre esos defectos figura la condena por delito doloso a más de dos años de pena privativa de la libertad. También exige que el defecto haga insoportable la vida común. La acción corresponde al cónyuge perjudicado y caduca a los dos años [a2].\n- Por ello, lo que el Fiscal debe evaluar es si hay prueba de las amenazas y los engaños que viciaron el consentimiento de Ana. Para eso sirven los mensajes, los testimonios y los registros judiciales presentados. También debe verificar que la acción se haya interpuesto dentro del plazo de caducidad [a2].\n- La duración del matrimonio, la situación económica de los cónyuges y la relación de Ana con su familia no son requisitos de las causales de invalidez. La relación con la familia solo sería relevante, como contexto, para valorar la amenaza [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15386,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 673,
+  "output_tokens_details": {
+   "thinking_tokens": 78
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 78,
+ "stop_reason": "end_turn"
+}

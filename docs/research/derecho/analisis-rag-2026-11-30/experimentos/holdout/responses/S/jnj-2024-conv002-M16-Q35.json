@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M16-Q35",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El Fuero Militar Policial solo es competente para juzgar delitos de función, es decir, los que afectan bienes jurídicos propios de las Fuerzas Armadas o de la Policía Nacional. Así lo establece el artículo 173 de la Constitución Política del Perú: «En caso de delito de función, los miembros de las Fuerzas Armadas y de la Policía Nacional están sometidos al fuero respectivo y al Código de Justicia Militar».\n\nEl artículo 173 se complementa con el artículo 139, inciso 1, que establece la unidad y exclusividad de la función jurisdiccional y admite solo la excepción de la jurisdicción militar. Como excepción, se interpreta de forma restrictiva.\n\nLa bigamia está tipificada en el artículo 139 del Código Penal, dentro de los delitos contra la familia. Es un delito común y no afecta bienes jurídicos castrenses. Por eso la competencia corresponde al Poder Judicial, aunque el autor sea un oficial en actividad.\n\nEl Código Penal Militar Policial (Decreto Legislativo 1094, artículo 1 del Título Preliminar y artículo II) exige que el delito de función afecte bienes jurídicos vinculados a la misión y funciones de las Fuerzas Armadas y la Policía Nacional. Esto coincide con la jurisprudencia del Tribunal Constitucional (por ejemplo, STC 0012-2006-PI/TC), que exige que el delito afecte bienes jurídicos castrenses. La condición de militar en actividad (A), el destaque a una zona militar (C) o el lugar de comisión (D) no bastan para convertir un delito común en delito de función.",
+ "usage": {
+  "input_tokens": 579,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 593,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

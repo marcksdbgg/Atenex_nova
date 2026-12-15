@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q18",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **Marco.** La Guía UNODC distingue dos grupos. Las salidas alternativas en sentido estricto son el principio de oportunidad y los acuerdos reparatorios (art. 2 NCPP). Los mecanismos de simplificación procesal son la acusación directa, el proceso inmediato, la terminación anticipada, la conclusión anticipada y la colaboración eficaz [p10][p12]. Como la pregunta pide un \"mecanismo de simplificación\", la alternativa A queda fuera de ese grupo, aunque el art. 2 NCPP sí permite aplicar el principio de oportunidad desde las diligencias preliminares [a1][p10].\n- **B (conclusión anticipada).** Opera en el juicio oral, cuando el juez pregunta al acusado si admite los cargos (art. 372 NCPP). No es una figura de la etapa preliminar [a2][p5].\n- **D (terminación anticipada).** Según el art. 468.1 NCPP, solo procede una vez expedida la disposición fiscal del art. 336, es decir, ya formalizada la investigación preparatoria, y antes del auto de enjuiciamiento (la redacción vigente al examen exigía ese momento) [a3]. No cabe en diligencias preliminares [a3][p3].\n- **C (colaboración eficaz).** Es un proceso especial de justicia negociada (art. 472 y ss. NCPP). El Ministerio Público puede celebrar el convenio con quien esté o no sometido a proceso, por lo que puede iniciarse desde las diligencias preliminares. Esto es lo que permite aplicarla en la etapa preliminar [p1][conocimiento propio].\n\nLa elección de C depende de leer la pregunta como referida solo a los mecanismos de simplificación. Si el examen consideró el principio de oportunidad como mecanismo de simplificación, la clave sería A.",
+ "usage": {
+  "input_tokens": 17846,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1752,
+  "output_tokens_details": {
+   "thinking_tokens": 1096
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1096,
+ "stop_reason": "end_turn"
+}

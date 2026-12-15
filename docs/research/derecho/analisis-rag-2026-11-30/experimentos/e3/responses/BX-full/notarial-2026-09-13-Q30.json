@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q30",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Bien propio por subrogación real.** El artículo 302 del Código Civil declara propios los bienes que cada cónyuge adquiere a título gratuito durante el régimen, como la herencia (inc. 3) [a1]. Los bienes sociales son los no comprendidos en el artículo 302, y todos se presumen sociales salvo prueba en contrario (arts. 310 y 311 inc. 1) [a2][p1].\n\nEl inmueble se compró a título oneroso, pero con dinero que era propio por provenir de una herencia. El artículo 311 incs. 2 y 3 dispone que los bienes sustituidos o subrogados a otros propios conservan su condición de propios. Para ello se debe probar el origen del dinero y, en la adquisición de un bien con el producto de otro propio, declararlo en el documento [conocimiento propio].\n\nLas demás alternativas fallan por lo siguiente:\n- **A** se apoya solo en la presunción de socialidad, que admite prueba en contrario [p1].\n- **C** exige un pacto inscrito, que no es requisito para la subrogación de bienes propios (el registro personal solo opera para el cambio de régimen, art. 295) [a3].\n- **D** carece de base legal, porque el destino a vivienda familiar no determina la calidad del bien [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13715,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 823,
+  "output_tokens_details": {
+   "thinking_tokens": 364
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 364,
+ "stop_reason": "end_turn"
+}

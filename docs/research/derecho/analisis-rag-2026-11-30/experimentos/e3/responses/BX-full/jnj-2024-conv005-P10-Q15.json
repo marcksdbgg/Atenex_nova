@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q15",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- Los hechos son: el practicante hizo horas extras en informática y entrenó al equipo de fútbol del estudio. Ambas tareas son ajenas a su formación en Derecho.\n- El artículo 51 de la Ley 28518 dispone que se desnaturalizan las modalidades formativas, y se entiende que existe una relación laboral común, cuando hay «falta de capacitación en la ocupación específica y/o el desarrollo de actividades del beneficiario ajenas a la de los estudios técnicos o profesionales establecidos en el convenio» [p16].\n- Los practicantes no pueden exceder las jornadas específicas fijadas por la Ley 28518 ni realizar horas extraordinarias. Vulnerar esto es un supuesto de fraude tipificado en el artículo 51 [p19].\n- B es incorrecta porque la ley prohíbe las horas extraordinarias de los practicantes, incluso eventuales [p19].\n- C es incorrecta porque las labores de informática y de entrenador deportivo no guardan relación con la carrera de Derecho. Esa falta de relación es precisamente lo que desnaturaliza el convenio [p16].\n- D es incorrecta porque la terminación del convenio por vencimiento del plazo o por las causales previstas en la ley no exige que el estudio justifique la decisión [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13547,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 806,
+  "output_tokens_details": {
+   "thinking_tokens": 334
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 334,
+ "stop_reason": "end_turn"
+}

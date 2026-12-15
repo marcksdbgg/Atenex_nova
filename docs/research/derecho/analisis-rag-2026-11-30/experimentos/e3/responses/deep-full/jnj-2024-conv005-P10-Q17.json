@@ -1,0 +1,40 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q17",
+ "text": "Respuesta: D\n\nEl punto que decide el caso es la competencia, no el fondo.\n\n- **Competencia.** El art. 96 del Código de los Niños y Adolescentes (CNA) limita al Juez de Paz Letrado a los procesos de alimentos: fijación, aumento, reducción, extinción o prorrateo. La tenencia es una pretensión de la sociedad paterno-filial. Por eso el art. 53 de la Ley Orgánica del Poder Judicial (LOPJ) y el art. 137 del CNA la asignan al Juzgado de Familia.\n- **Trámite.** El art. 35 del Código Procesal Civil (CPC), modificado por la Ley 30293, ordena declarar de oficio la incompetencia por materia \"al calificar la demanda\". Como el Juez de Paz Letrado no puede pronunciarse sobre el fondo, descarto A y B. Los videos, las declaraciones de los vecinos y las constataciones policiales solo importan ante el juez competente.\n- **Inadmisibilidad.** El art. 426 del CPC la reserva para defectos subsanables: requisitos, anexos, petitorio impreciso o indebida acumulación de pretensiones. La incompetencia por materia no se corrige dentro de un plazo, así que descarto C.\n- **Improcedencia.** El enunciado tampoco menciona un acta de conciliación extrajudicial previa, que la tenencia exige. Si falta, el art. 6 de la Ley 26872 manda declarar la demanda improcedente por manifiesta falta de interés para obrar, en línea con el art. 427, inc. 2, del CPC. Esto refuerza la respuesta D.\n\nHay una duda. Desde la Ley 30293, el art. 427 del CPC ya no menciona la incompetencia entre las causales de improcedencia, y el art. 35 no dice expresamente qué hacer. Aun así, entre las cuatro alternativas, D es la que mejor se ajusta a la pregunta.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "35"
+   },
+   "chars": 464
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26872",
+    "numero": "6"
+   },
+   "chars": 553
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Juez de Paz Letrado competencia tenencia demanda improcedente incompetencia por razón de materia Juez de Familia"
+   },
+   "chars": 7861
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2283,
+  "cache_creation_input_tokens": 13766,
+  "cache_read_input_tokens": 8774
+ },
+ "usd": 0.059,
+ "latency_s": 16.8,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q09",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Código Civil peruano regula el mandato con representación y sin representación. Según el art. 1790, el mandatario se obliga a realizar actos jurídicos por cuenta y en interés del mandante, sin que el poder de representación sea un requisito esencial. Por eso la alternativa A es incorrecta.\n\nEl art. 1806 y siguientes regulan el mandato sin representación. Si el mandatario actúa en nombre propio, adquiere los derechos y asume las obligaciones frente al tercero, aunque este conozca el mandato. Felipe puede entonces comprar la máquina en nombre propio.\n\nLuego, en cumplimiento del mismo mandato, Felipe debe transferir a Ricardo los bienes adquiridos (art. 1809, que recuerdo de memoria y no he verificado). No hace falta un nuevo contrato de compraventa, por lo que la alternativa B es incorrecta. La transferencia es un deber que nace del mandato y se cumple con la entrega o transferencia del bien al mandante.",
+ "usage": {
+  "input_tokens": 650,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1166,
+  "output_tokens_details": {
+   "thinking_tokens": 802
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 802,
+ "stop_reason": "end_turn"
+}

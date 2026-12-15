@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q20",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Por qué la III es correcta.** El artículo 7 del TUO de la Ley de Tributación Municipal (D.S. N.° 156-2004-EF, que recoge el D. Leg. N.° 776) obliga a notarios y registradores a exigir que se acredite el pago de los impuestos municipales antes de formalizar o inscribir la transferencia de un bien gravado. En un predio urbano esos impuestos son:\n\n- **Impuesto Predial** (arts. 8 y ss.): se exige solo el del año en que se realiza el acto.\n- **Impuesto de Alcabala** (arts. 21 y ss.): se exige salvo los supuestos de inafectación del art. 27 (por ejemplo, anticipo de legítima o transferencias por causa de muerte) y el tramo exonerado de 10 UIT del art. 25.\n\nPor eso, antes de elevar la escritura pública, el notario debe pedir al usuario los comprobantes de pago efectivo de ambos impuestos.\n\n**Por qué la I es incorrecta.** No basta revisar la Ley de Tributación Municipal. El notario también debe considerar otras normas, entre ellas:\n\n- **Ley del Impuesto a la Renta** (TUO, D.S. N.° 179-2004-EF), art. 84-A y su reglamento: el notario debe verificar el pago del impuesto por ganancia de capital del enajenante persona natural, o su declaración jurada de no estar obligado, e informarlo a la SUNAT.\n- **Ley N.° 28194, art. 7 (bancarización)**: el notario debe dejar constancia en la escritura del medio de pago utilizado.\n\n**Por qué la II es incorrecta.** La solución no está \"exclusivamente\" en el Código Tributario (D.S. N.° 133-2013-EF), que solo contiene normas generales. Las obligaciones concretas del notario están en las leyes especiales citadas.\n\nEn consecuencia, solo la actuación III es correcta.",
+ "usage": {
+  "input_tokens": 562,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1248,
+  "output_tokens_details": {
+   "thinking_tokens": 564
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 564,
+ "stop_reason": "end_turn"
+}

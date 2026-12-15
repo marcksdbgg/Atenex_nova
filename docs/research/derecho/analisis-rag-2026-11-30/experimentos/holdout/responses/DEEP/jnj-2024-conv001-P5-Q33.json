@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q33",
+ "text": "Respuesta: A\n\nLa demanda no cuestiona un vicio de motivación. Pide que el juez constitucional vuelva a valorar los elementos de convicción y el peligro de fuga que ya apreciaron el juez penal y la sala de apelación. Eso es revisar el fondo de una decisión judicial, y el hábeas corpus no es una suprainstancia.\n\n- **Libertad individual en juego.** La prisión preventiva sí afecta la libertad individual, protegida por el art. 200.1 de la Constitución y el art. 33 del Código Procesal Constitucional (Ley 31307). Por eso no corresponde la alternativa B.\n- **Control de resoluciones firmes.** El art. 9 de la Ley 31307 permite el hábeas corpus contra una resolución firme solo si vulnera \"en forma manifiesta\" la libertad individual y la tutela procesal efectiva. Aquí no se alega ausencia de motivación ni motivación aparente. Se alega que el Ministerio Público no acreditó los \"fundados y graves elementos de convicción\" del art. 268 a) del CPP, y que la edad de Pedro excluye el peligro de fuga (art. 268 c). Ambos son juicios de valoración de la judicatura ordinaria.\n- **Causal de improcedencia.** Por esa razón se configura el art. 7.1 de la Ley 31307: los hechos y el petitorio no se refieren de forma directa al contenido constitucionalmente protegido del derecho. Su inciso 2, que exceptúa al hábeas corpus de la regla sobre vías específicas, no cambia esto.\n- **Jurisprudencia.** Es criterio reiterado del Tribunal Constitucional que la valoración de los elementos de convicción y del peligro procesal corresponde al juez penal. Lo recuerdo de la jurisprudencia del TC; la búsqueda no trajo una sentencia específica sobre prisión preventiva que lo confirme. Esa jurisprudencia lleva a rechazar C.\n- **Inadmisibilidad.** No se advierte ningún defecto formal subsanable, así que tampoco corresponde D.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hábeas corpus prisión preventiva improcedente valoración de elementos de convicción no corresponde al juez constitucional suprainstancia"
+   },
+   "chars": 7509
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NCPCO",
+    "numero": "7"
+   },
+   "chars": 1394
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1683,
+  "cache_creation_input_tokens": 24516,
+  "cache_read_input_tokens": 20081
+ },
+ "usd": 0.0411,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

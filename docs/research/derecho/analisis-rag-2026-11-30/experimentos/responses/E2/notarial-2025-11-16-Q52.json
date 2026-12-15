@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q52",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\nLa capitalización de resultados acumulados, utilidades, reservas o primas de capital es la única alternativa en la que **no ingresan nuevos accionistas**. Según el art. 202, inc. 3, y el art. 208 de la Ley General de Sociedades (Ley 26887), este aumento da derecho a los accionistas existentes a recibir acciones liberadas en proporción a su participación, o a que se incremente el valor nominal de sus acciones. No hay aporte externo, por lo que la estructura accionaria se mantiene.\n\nLas demás alternativas sí implican el ingreso de terceros:\n\n- **A) Nuevos aportes por oferta pública.** Los arts. 202, inc. 1, y 204 LGS regulan el aumento por nuevos aportes. En la oferta pública de acciones con derecho a voto puede no haber derecho de suscripción preferente (art. 259 LGS), lo que permite que nuevos inversionistas suscriban acciones.\n- **B) Capitalización de créditos de terceros.** El art. 202, inc. 2, y el art. 214 LGS establecen que los acreedores que capitalizan sus créditos pasan a ser accionistas.\n- **D) Fusión por absorción.** Según los arts. 344 y 345 LGS, los socios de la sociedad absorbida reciben acciones de la absorbente y se incorporan a ella.\n- **E) Conversión de obligaciones en acciones.** El art. 202, inc. 2, y los arts. 316 y 317 LGS regulan la conversión. Los obligacionistas, que son acreedores, se convierten en accionistas.",
+ "usage": {
+  "input_tokens": 343,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 946,
+  "output_tokens_details": {
+   "thinking_tokens": 385
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 385,
+ "stop_reason": "end_turn"
+}

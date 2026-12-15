@@ -1,0 +1,21 @@
+{
+ "frozen_at": "2026-12-15T18:21:57Z",
+ "items": "exams-holdout-v1/inputs/items-holdout.json (1 035 ítems; 1 030 puntuables)",
+ "conditions": {
+  "S": "claude-sonnet-5-5 effort high, libro cerrado, prompt del ítem tal cual",
+  "O": "claude-opus-5-5 effort medium, libro cerrado, prompt del ítem tal cual",
+  "BX": "claude-sonnet-5-5 effort xhigh; TEXTOS = artículos [aN] resueltos con el índice estructural v2 a partir de las citas de la pregunta y de la respuesta S (máx. 12, 5 000 caracteres cada uno) + pasajes [pN] del orden BGE-FT recortados a 12 000 tokens (2,3 caracteres/token); instrucción V3 de experimentos/e3/e3.py; pregunta al final",
+  "V": "mayoría de letras S, O, BX; si los tres discrepan, O",
+  "ATX": "V salvo en los ítems disparados (S, O y BX no dan la misma letra, o BX con >= 700 tokens de pensamiento), donde vale la letra de la ruta profunda: deep.py (Sonnet xhigh, herramientas buscar sobre el corpus ampliado e articulo sobre el índice v2, máx. 5 llamadas) con los análisis de S, O y BX"
+ },
+ "retrieval": "BM25 + embeddinggemma 768-d sobre pregunta tecleada y reformulación legal-pe (Sonnet low), RRF k=60, pool 100, reordenado BGE-FT frente a la pregunta tecleada; corpus = unión actual + corpus-ext-2026-12",
+ "letter_parser": "R1/R2 de exams-benchmark-v1/code/analyse.py (copia en closed_book.py)",
+ "primary": "ATX frente a S: McNemar exacto bilateral pareado; diferencia con IC bootstrap pareado 10 000 remuestreos, semilla 20261114",
+ "secondary_holm": [
+  "BX frente a S",
+  "ATX frente a O"
+ ],
+ "sensitivity": "bootstrap por conglomerado de caso JNJ (ítems que comparten contexto)",
+ "exclusions": "ítems anulados o sin clave única según sealed-keys/holdout.key.json; respuestas sin letra cuentan como fallo",
+ "keys_rule": "las claves no se leen hasta que todas las respuestas estén congeladas con hash (freeze-answers.json)"
+}

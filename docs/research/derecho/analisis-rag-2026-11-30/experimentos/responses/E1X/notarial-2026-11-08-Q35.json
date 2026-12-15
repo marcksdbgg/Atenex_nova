@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q35",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El artículo 78 del Código Penal establece que la acción penal se extingue:\n- **Inciso 1:** por muerte del imputado, **prescripción**, amnistía y derecho de gracia.\n- **Inciso 2:** por autoridad de cosa juzgada.\n- **Inciso 3:** en los casos de acción privada, por desistimiento o transacción.\n\nLos artículos 80 y siguientes del mismo Código regulan los plazos y el cómputo de la prescripción.\n\n**Por qué no las demás:**\n- **A)** La conciliación no extingue la acción penal en toda clase de delitos. Solo puede tener efectos en supuestos específicos, como el principio de oportunidad o un acuerdo reparatorio del art. 2 del Código Procesal Penal, y esos supuestos no figuran en el art. 78 del Código Penal.\n- **C)** El pago de la reparación civil no es una causal del art. 78. Solo puede operar dentro de esos mecanismos procesales o como condición para ciertos beneficios.\n- **D)** El desistimiento extingue la acción únicamente en los delitos de acción privada (art. 78 inc. 3), no en los de acción pública.",
+ "usage": {
+  "input_tokens": 245,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 877,
+  "output_tokens_details": {
+   "thinking_tokens": 457
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 457,
+ "stop_reason": "end_turn"
+}

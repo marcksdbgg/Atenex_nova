@@ -1,0 +1,32 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q14",
+ "text": "Respuesta: B\n\n**Punto decisivo.** El artículo 384, tercer párrafo, inciso 2, del Código Penal (modificado por la Ley 31178) eleva la colusión agravada a 15–20 años de pena privativa de libertad e inhabilitación perpetua. Lo hace cuando la conducta recae sobre programas asistenciales, de apoyo, inclusión social o desarrollo, \"siempre que el valor del dinero, bienes, efectos o ganancias involucrados supere las diez UIT\".\n\nEl artículo 426, en su segundo párrafo, inciso 2, también declara perpetua la inhabilitación para esos programas, pero sin ese umbral. Para los bienes de Marcos, que no superaban las 10 UIT, los dos artículos dan resultados opuestos. Ese es el conflicto normativo que plantea la pregunta.\n\n**Cómo se resuelve.** Las fuentes que consulté no traen ninguna regla expresa para esta antinomia. Se resuelve con principios generales:\n- Debe prevalecer el artículo 384. Es el tipo penal específico, y es el que define y delimita la agravante con el umbral de 10 UIT.\n- Es también la norma más favorable al procesado. Lo exigen el artículo 139, inciso 11, de la Constitución (ley más favorable en caso de duda o conflicto entre leyes penales) y el artículo 139, inciso 9 (prohibición de analogía).\n- Lo exigen igualmente el artículo II del Título Preliminar del Código Penal (legalidad) y la prohibición de interpretar en contra del reo.\n- Por eso no se impone la inhabilitación perpetua del artículo 426. Corresponde la inhabilitación temporal de 5 a 20 años que ese mismo artículo prevé para los delitos del artículo 384.\n\n**Por qué no las otras.**\n- A elige el artículo 426, que es la norma más gravosa.\n- C deja el caso sin norma aplicable, lo que contradice el artículo 139, inciso 8, de la Constitución (no dejar de administrar justicia por vacío o deficiencia de la ley).\n- D llama \"disposición común\" al artículo 384, que es el tipo específico. Además dice \"lo segundo (artículo 384)\", pero el 384 es el primero de los dos artículos.\n\n**Límite de esta respuesta.** La razón de \"ubicación sistemática\" que da B es la parte más débil de la alternativa, porque el artículo 426 también es una disposición común. B sigue siendo la mejor opción porque las otras tres tienen defectos más graves.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "colusión agravada artículo 384 y 426 Código Penal inhabilitación perpetua programas asistenciales diez UIT contradicción Ley 31178"
+   },
+   "chars": 7429
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "426"
+   },
+   "chars": 1156
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1681,
+  "cache_creation_input_tokens": 13587,
+  "cache_read_input_tokens": 9261
+ },
+ "usd": 0.0526,
+ "latency_s": 14.3,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

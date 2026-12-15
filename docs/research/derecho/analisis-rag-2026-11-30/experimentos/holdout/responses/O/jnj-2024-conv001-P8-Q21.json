@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P8-Q21",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n1. **El acto impugnado.** ESSALUD no demanda un acto propio. Demanda la nulidad de una resolución del Tribunal del Servicio Civil, que agota la vía administrativa en materia de servicio civil (D. Leg. 1023, art. 17). Por eso no se aplican los plazos generales de la vía contenciosa.\n\n2. **Norma aplicable.** El TUO de la Ley 27584 (D.S. 011-2019-JUS), en su art. 19.2, remite al plazo de la LPAG cuando la entidad impugna en sede judicial. El TUO de la Ley 27444 (D.S. 004-2019-JUS), en su art. 213.5, regula los actos de tribunales o consejos regidos por leyes especiales que resuelven en última instancia administrativa, como el TSC. Esa norma permite al titular de la entidad demandar su nulidad en proceso contencioso administrativo dentro de los **tres años siguientes a la notificación** de la resolución del tribunal.\n\n3. **Cómputo en el caso.** La resolución del TSC se notificó el 31/07/2012 y la demanda se presentó el 14/12/2012. Han pasado menos de cinco meses, muy por debajo de los tres años, así que la demanda está en plazo.\n\n**Por qué se descartan las demás:**\n- **A)** El plazo de tres meses (art. 19.1 del TUO de la Ley 27584) es para los administrados, no para la entidad que demanda la nulidad de un acto del TSC.\n- **C)** La única excepción al plazo es la del art. 19, último párrafo, del TUO de la Ley 27584: la inactividad material, que puede demandarse mientras subsista. No es el caso de ESSALUD.\n- **D)** La ley no prevé un plazo de quince días para que las entidades públicas demanden.",
+ "usage": {
+  "input_tokens": 818,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1416,
+  "output_tokens_details": {
+   "thinking_tokens": 771
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 771,
+ "stop_reason": "end_turn"
+}

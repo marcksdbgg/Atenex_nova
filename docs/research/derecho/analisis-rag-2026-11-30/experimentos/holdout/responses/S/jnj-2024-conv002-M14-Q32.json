@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q32",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 105 del Código Penal (modificado por el D. Leg. 1351) enumera de forma cerrada las medidas aplicables a las personas jurídicas cuando el delito se cometió en el ejercicio de su actividad, o con su favorecimiento o encubrimiento. Estas son:\n- La clausura temporal o definitiva de locales o establecimientos (alternativa A).\n- La disolución y liquidación de la persona jurídica (alternativa B).\n- La suspensión de actividades.\n- La prohibición de realizar en el futuro actividades de la clase de aquellas en cuyo ejercicio se cometió, favoreció o encubrió el delito (alternativa D).\n\nEl embargo de bienes muebles no figura entre ellas. Es una medida cautelar de carácter real, regulada en el Código Procesal Penal (arts. 302 y ss.), cuyo fin es asegurar el pago de la reparación civil y otras responsabilidades pecuniarias. No es una consecuencia accesoria del art. 105 CP. Por eso no puede imponerse como tal a la persona jurídica.",
+ "usage": {
+  "input_tokens": 632,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1014,
+  "output_tokens_details": {
+   "thinking_tokens": 622
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 622,
+ "stop_reason": "end_turn"
+}

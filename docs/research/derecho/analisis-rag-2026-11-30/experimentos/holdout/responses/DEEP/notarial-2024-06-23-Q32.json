@@ -1,0 +1,44 @@
+{
+ "case_id": "notarial-2024-06-23-Q32",
+ "text": "Respuesta: A\n\nEl punto decisivo es el artículo 5 del D. Leg. 1400, «Bienes excluidos del régimen de garantías mobiliarias». Lo verifiqué con el texto del decreto que devolvió la búsqueda. La lista excluye:\n1. Los bienes muebles inembargables.\n2. Los intangibles excluidos expresamente por ley.\n3. Las naves y embarcaciones establecidas en las leyes y convenciones internacionales aplicables.\n4. Los títulos valores o valores representados mediante anotaciones en cuenta en una ICLV.\n5. Los warrants y los certificados de depósito con warrants.\n6. Las remuneraciones y la CTS, salvo excepciones de leyes especiales.\n7. El encaje bancario.\n\n- **A) Correcta.** Es literalmente el numeral 4 del artículo 5. La alternativa omite la precisión «en una ICLV», pero describe un bien excluido. Estos valores se rigen por la ley de la materia y la normativa de la ICLV. El D. Leg. 1400 solo se aplica de forma supletoria.\n- **B) Incorrecta.** Afirma que las naves y embarcaciones «sí están incluidas», pero el artículo 5.3 las excluye.\n- **C) Incorrecta.** Las aeronaves no figuran entre los excluidos del artículo 5. El propio régimen las trata como bienes muebles inscribibles en el Registro Jurídico de Bienes, como muestra el artículo 47.2 del Reglamento de la garantía mobiliaria, que las menciona al regular la transferencia en la ejecución. Dos análisis previos (A y B) dieron C citando de memoria un «artículo 4» y reconocieron que no lo habían verificado. El texto del artículo 5 los contradice.\n- **D) Incorrecta.** Afirma que los warrants «sí están incluidos», pero el artículo 5.5 los excluye.\n\nLa respuesta es A porque es la única alternativa que enuncia un bien realmente excluido, sin negar ni invertir lo que dice la norma.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1400 garantía mobiliaria bienes excluidos artículo 5 naves aeronaves warrants títulos valores"
+   },
+   "chars": 7388
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de la Garantía Mobiliaria excluye aeronaves, naves y artefactos navales, anotaciones en cuenta"
+   },
+   "chars": 7907
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Artículo 5 Bienes excluidos del régimen de garantías mobiliarias warrants certificados de depósito remuneraciones CTS Decreto Legislativo 1400"
+   },
+   "chars": 7395
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Artículo 4 Bienes objeto de garantía mobiliaria aeronaves locomotoras vagones pontones plataformas Decreto Legislativo 1400"
+   },
+   "chars": 7382
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2096,
+  "cache_creation_input_tokens": 29070,
+  "cache_read_input_tokens": 36884
+ },
+ "usd": 0.0505,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

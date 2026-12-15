@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q22",
+ "text": "Respuesta: B\n\n**Norma decisiva.** El art. 156.2 del CPP dice textualmente: «No son objeto de prueba las máximas de la experiencia, las Leyes naturales, la norma jurídica interna vigente, aquello que es objeto de cosa juzgada, lo imposible y lo notorio». Verifiqué el texto con la herramienta. La alternativa B reproduce esa regla. El Acuerdo Plenario 03-2023/CIJ-112 la recoge al tratar el control de admisión de medios de prueba. Lo describe como una categoría de prueba no admisible por la ley (art. 156.2 CPP) y define las máximas como juicios generales de la experiencia, no como hechos.\n\n**Por qué no las otras:**\n- **A** es incorrecta. El art. 158.1 y el art. 393.2 del CPP las ubican en la libre valoración razonada, es decir, la sana crítica. Así lo reitera el Acuerdo Plenario 1-2011/CJ-116, §28. No pertenecen a un sistema de prueba tasada.\n- **D** es incorrecta. Son generalizaciones objetivas, «determinadas desde parámetros objetivos» según ese mismo acuerdo plenario. No son conocimientos privados del juez.\n- **C** no se apoya en el texto del CPP. El art. 158.1 solo exige que el juez exponga los resultados obtenidos y los criterios adoptados. Eso es un deber general de motivación (art. 139.5 de la Constitución), no un requisito de «respaldo» propio de las máximas.\n\n**Duda que queda.** El caso muestra al tribunal usando estereotipos como si fueran máximas, y eso encajaría temáticamente con C. Aun así, la alternativa B es la única que coincide con el texto literal del CPP. Además, un redactor que buscara C difícilmente habría incluido como distractor una proposición que el art. 156.2 confirma literalmente.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "156"
+   },
+   "chars": 639
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "máximas de la experiencia no son objeto de prueba, deben ser justificadas, estereotipos, violación sexual"
+   },
+   "chars": 7960
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "máximas de la experiencia requieren respaldo y justificación, no son objeto de prueba, artículo 156.2 CPP, estereotipos de género motivación"
+   },
+   "chars": 7868
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 03-2023/CIJ-112 máximas de la experiencia no son objeto de prueba fundamento jurídico"
+   },
+   "chars": 7850
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 3316,
+  "cache_creation_input_tokens": 30565,
+  "cache_read_input_tokens": 66543
+ },
+ "usd": 0.0615,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q11",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 399 del Código Penal (negociación incompatible) sanciona al «funcionario o servidor público» que, indebidamente y por razón de su cargo, se interesa en provecho propio o de tercero por un contrato u operación en que interviene [a1].\n\n- **Delito especial propio:** solo puede cometerlo quien ostenta la calidad de funcionario o servidor público. No existe un delito común equivalente, porque la conducta de «interesarse» en un contrato por razón del cargo carece de correlato en la esfera de los particulares. Por eso es propio y no impropio [conocimiento propio].\n- **Delito de infracción de deber:** el fundamento de la autoría es la infracción del deber especial de lealtad, probidad e imparcialidad en el ejercicio de la función pública, con independencia del dominio del hecho. Así lo reconoce la jurisprudencia suprema sobre los delitos contra la Administración Pública [p11] [p7]. El caso describe esa infracción: los imputados prefirieron un interés ajeno al de la Administración y omitieron aplicar la Directiva de Tesorería y los deberes de control y seguimiento [conocimiento propio].\n\nLas alternativas B y C quedan descartadas porque califican el delito como impropio. La D queda descartada porque niega que sea de infracción de deber.",
+ "usage": {
+  "input_tokens": 13185,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 672,
+  "output_tokens_details": {
+   "thinking_tokens": 211
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 211,
+ "stop_reason": "end_turn"
+}

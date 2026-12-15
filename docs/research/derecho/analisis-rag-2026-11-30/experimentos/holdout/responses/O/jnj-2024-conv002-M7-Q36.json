@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q36",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Base técnica.** En la litigación oral, el contrainterrogatorio busca restar credibilidad al testigo o a su relato, o extraer datos puntuales favorables. Para ello, quien litiga debe **mantener el control del testigo**. Eso se logra con preguntas **cerradas, cortas y de una sola idea**, que admitan respuestas como \"sí\" o \"no\", y cuya respuesta ya se conozca. Así no se permite que el testigo explique, amplíe o repita su versión. La palabra \"siempre\" es absoluta, pero recoge la regla técnica que el examen espera.\n\n- **Base normativa (Código Procesal Penal, D. Leg. 957).**\n  - **Art. 378** regula el examen de testigos y peritos. Primero interroga quien lo ofreció y luego las demás partes. Su **inciso 4** obliga al juez a moderar el interrogatorio, a evitar preguntas capciosas, sugestivas o impertinentes, y a impedir presiones indebidas u ofensas a la dignidad del declarante.\n  - **Art. 170.6** también exige respeto en el interrogatorio de testigos.\n  - Por eso la actuación del fiscal fue indebida. Insultó al testigo (\"mentiroso y detestable\", \"infame imputado\") y lo amenazó con un juicio por \"perjurio\". Además, la figura aplicable en Perú es el falso testimonio del **art. 409 del Código Penal**, no el perjurio.\n  - La doctrina y la práctica judicial bajo el modelo acusatorio admiten preguntas cerradas e incluso sugestivas en el contraexamen. Lo prohibido son las preguntas capciosas, las agresivas y las que ofenden la dignidad.\n\n**Por qué se descartan las otras alternativas**\n\n- **A)** Leer las preguntas al testigo resta naturalidad y control. Además, Maximiliano Mucho ya fue contraexaminado.\n- **B)** Preparar el contraexamen es necesario, pero recitar una lista rígida impide adaptarse a lo que surgió en el examen directo.\n- **C)** Es lo contrario de la técnica correcta: el litigante nunca debe ceder el control al testigo.",
+ "usage": {
+  "input_tokens": 828,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1484,
+  "output_tokens_details": {
+   "thinking_tokens": 709
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 709,
+ "stop_reason": "end_turn"
+}

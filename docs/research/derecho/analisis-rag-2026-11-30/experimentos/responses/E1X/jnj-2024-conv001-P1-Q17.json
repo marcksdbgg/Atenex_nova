@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q17",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Reivindicación procedente.** Los arts. 923 y 927 del Código Civil reconocen al propietario el derecho de reivindicar el bien de quien lo posee sin derecho. Ana prueba su propiedad con título inscrito (art. 2013 CC: el contenido del asiento registral se presume exacto y válido). La reivindicación no exige que se acuda al desalojo por precario. Por eso la alternativa D es incorrecta. El Cuarto Pleno Casatorio Civil (Cas. 2195-2011-Ucayali) regula el desalojo por ocupación precaria, pero no impide demandar reivindicación.\n\n- **El arrendamiento no justifica la posesión.** El título del arrendador fue anulado por sentencia firme e inscrita, de modo que su título quedó sin efecto. Por eso el demandado carece de título que justifique su posesión (art. 911 CC: precario es quien posee sin título o con título fenecido).\n\n- **El demandado no es tercero protegido.** El art. 2014 CC protege al tercero que adquiere de buena fe y a título oneroso de quien figura en el registro con facultades para otorgar el derecho. Esa buena fe se pierde si el tercero conocía la inexactitud del registro, y aquí el demandado conocía la anulación. Además, la demanda de nulidad estaba anotada antes de la fecha cierta del contrato, y la anotación de demanda hace oponible la sentencia a quien adquiere después (art. 673 CPC; prioridad registral, arts. 2016 y 2022 CC). La fecha cierta se determina conforme al art. 245 CPC, no por la fecha que figura en el documento, y es posterior a la anotación.\n\n- **Motivación suficiente.** La sentencia explica por qué el demandado carece de título, por lo que no hay vicio de motivación (descarta C). Tampoco procede declarar infundada la demanda (descarta B). Corresponde confirmar la sentencia.",
+ "usage": {
+  "input_tokens": 692,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1966,
+  "output_tokens_details": {
+   "thinking_tokens": 1276
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1276,
+ "stop_reason": "end_turn"
+}

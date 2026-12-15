@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q02",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **A (correcta):** el art. 1299 del Código Civil dispone que la devolución voluntaria de la prenda determina la condonación de la garantía, pero no la de la deuda [p10]. La alternativa traslada esa regla al bien dado en garantía. Reconozco que el texto del Código habla de \"prenda\" y no de \"garantía mobiliaria\", y que la garantía mobiliaria puede quedar en posesión del deudor [p18]. Aun así, es la única alternativa que recoge una regla del Código.\n- **B (incorrecta):** el art. 1288 dice que la compensación extingue las obligaciones \"desde que hayan sido opuestas la una a la otra\" [a3]. No opera de pleno derecho ni automáticamente; hay que oponerla.\n- **C (incorrecta):** la afirmación \"en ningún caso\" es demasiado absoluta. El art. 1288 reconoce la autonomía de las partes, pues permite excluir la compensación de común acuerdo [a3]. La doctrina admite también la compensación convencional entre prestaciones no fungibles ni homogéneas [conocimiento propio].\n- **D (incorrecta):** no procede, porque A es correcta.",
+ "usage": {
+  "input_tokens": 13299,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2637,
+  "output_tokens_details": {
+   "thinking_tokens": 2220
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2220,
+ "stop_reason": "end_turn"
+}

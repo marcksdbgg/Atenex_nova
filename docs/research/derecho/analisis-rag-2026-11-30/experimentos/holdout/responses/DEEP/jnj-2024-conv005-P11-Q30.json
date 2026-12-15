@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q30",
+ "text": "Respuesta: C\n\n- **Días de descanso.** El trabajador está en una pequeña empresa registrada, así que le aplica el régimen laboral especial MYPE, no el régimen general. El TUO de la Ley MYPE (D.S. 013-2013-PRODUCE, régimen laboral de la pequeña empresa) reconoce 15 días calendario de descanso vacacional por año. Los 30 días del art. 10 del D. Leg. 713 son del régimen general, que es el que gozan sus parientes. Esto descarta A y B. No pude traer el texto del TUO MYPE con las herramientas, así que este punto se apoya en mi conocimiento de la norma.\n\n- **Indemnización.** El art. 23 del D. Leg. 713 dispone que, si el descanso no se goza «dentro del año siguiente a aquél en el que adquieren el derecho», se pagan tres conceptos: la remuneración por el trabajo realizado, la remuneración por el descanso adquirido y no gozado, y una indemnización de una remuneración. Con cuatro años de servicios, los récords de los años 1, 2 y 3 ya superaron ese año adicional. El del año 4 todavía está dentro de su plazo de goce. Por eso la indemnización corresponde por tres años y no por cuatro. Este art. 23 se aplica a la pequeña empresa porque el régimen MYPE no lo excluye, algo que tampoco pude confirmar con las herramientas.\n\n- **Alternativa D.** Un acuerdo no extingue el pago, porque los derechos laborales son irrenunciables (Constitución, art. 26.2). Además, el D. Leg. 713 solo permite acuerdos escritos para fraccionar, acumular o reducir el descanso con compensación. Y en este caso el trabajador siempre pidió salir de vacaciones, de modo que no hubo acuerdo.\n\n- **Las otras objeciones.** La acción por beneficios sociales prescribe a los 4 años desde el cese (Ley 27321), con el vínculo vigente no ha prescrito y no se limita al último año. La conciliación extrajudicial previa no es requisito para demandar en materia laboral.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "régimen laboral especial pequeña empresa descanso vacacional 15 días calendario TUO Ley MYPE"
+   },
+   "chars": 8057
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPCL",
+    "numero": "23"
+   },
+   "chars": 1393
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Supremo 013-2013-PRODUCE pequeña empresa derechos laborales descanso vacacional quince días indemnización vacacional"
+   },
+   "chars": 8489
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2283,
+  "cache_creation_input_tokens": 24973,
+  "cache_read_input_tokens": 36704
+ },
+ "usd": 0.0463,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q11",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Dación en pago (art. 1265 del Código Civil).** El pago queda efectuado cuando el acreedor recibe, como cancelación total o parcial, una prestación diferente a la que debía cumplirse. Aquí, en lugar de los S/ 5,000 (obligación de dar dinero), el acreedor acepta una prestación de hacer: el asesoramiento legal en la compra de 5 predios. La deuda se cancela solo cuando ese servicio termina, es decir, cuando el acreedor efectivamente recibe la prestación sustitutoria. Eso es dación en pago simple: un acuerdo solutorio que extingue la obligación al ejecutarse la prestación diversa. Según el art. 1266, se le aplican en lo pertinente las normas de la compraventa, o las de otro contrato según la naturaleza de la prestación.\n\n- **No hay novación objetiva (arts. 1277 y 1278 CC).** La novación exige la voluntad de novar (*animus novandi*, art. 1277). Además, exige que la obligación primitiva se extinga en el acto y sea reemplazada por una nueva, con prestación distinta o a título diferente (art. 1278). En el caso, la deuda original no se extingue con el acuerdo: subsiste hasta que concluya el servicio. Si el servicio no se presta, el acreedor puede seguir exigiendo los S/ 5,000. Por eso se descartan las alternativas A y B.\n\n- **La alternativa D es un distractor.** El Código no regula una figura mixta de \"dación en pago y novación\". Ambas instituciones se excluyen en cuanto a su efecto extintivo: la dación extingue la deuda al ejecutarse la prestación; la novación la extingue al crearse la nueva obligación.\n\nCabe precisar que parte de la doctrina (Osterling y Castillo Freyre) sostiene que, cuando la prestación sustitutoria queda diferida en el tiempo, podría haber novación. Esa lectura no se ajusta a este caso, porque las partes condicionan la cancelación a la ejecución completa del servicio y no pactan una nueva obligación que reemplace de inmediato a la anterior.",
+ "usage": {
+  "input_tokens": 378,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1438,
+  "output_tokens_details": {
+   "thinking_tokens": 679
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 679,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P3-Q27",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 446.1 del Código Procesal Penal (Decreto Legislativo 957), modificado por el D. Leg. 1194, permite al fiscal solicitar el proceso inmediato en tres supuestos:\n- a) flagrancia;\n- b) confesión;\n- c) cuando los elementos de convicción acumulados en las diligencias preliminares, previo interrogatorio del imputado, sean \"evidentes\".\n\nPor tanto, la flagrancia no es el único supuesto, lo que descarta la B. El proceso inmediato no exige un tipo de prueba determinado. Basta que los elementos de convicción sean suficientes y evidentes, sean directos o indiciarios. La prueba indiciaria es válida si se ajusta a los requisitos del artículo 158.3 del CPP: indicios probados, plurales, concordantes y convergentes, y sin contraindicios. Esto descarta la A, porque la prueba indiciaria no exige una actividad probatoria extensa incompatible con la celeridad del proceso. La D es imprecisa, porque habla de \"desarrollar actividad probatoria\" y no de que el proceso inmediato admita la prueba directa e indirecta.\n\nAdemás, aquí hay flagrancia por persecución, ya que la policía verificó la droga y siguió al imputado. Sin embargo, el fundamento central de la respuesta es que el proceso inmediato admite tanto prueba directa como indirecta.\n\nDebe tenerse presente que el artículo 446.4 CPP excluye ciertos casos, como los de criminalidad organizada o los complejos. Esto exigiría verificar que el caso no encaje en esas exclusiones, pero no altera la respuesta a la pregunta planteada.",
+ "usage": {
+  "input_tokens": 641,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1230,
+  "output_tokens_details": {
+   "thinking_tokens": 628
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 628,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q34",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEn los delitos contra la administración pública, como la colusión del art. 384 CP, el acuerdo o concertación con los interesados rara vez se documenta ni se admite abiertamente. Por eso se prueba normalmente por **prueba indirecta, indiciaria o circunstancial**, no por prueba directa.\n\n- El art. 158.3 CPP regula la prueba por indicios. Exige que el indicio esté probado, que la inferencia se base en la lógica, la ciencia o la experiencia, y que los indicios contingentes sean plurales, concordantes y convergentes, sin contraindicios consistentes [a2].\n- En el caso, los hechos acreditables son la amistad cercana, el trato desigual en los requisitos, las adendas que extendieron plazos y el perjuicio económico. De ellos se infiere la concertación [a1].\n- La jurisprudencia vinculante señala que, en delitos propios de la criminalidad organizada y de corrupción, no es habitual la prueba directa y la prueba indiciaria suple esa carencia [p16].\n- La prueba directa es la que se basta a sí misma y no exige razonamiento inferencial, lo que no suele darse en estos delitos [p20].\n- La prueba testimonial (A) es un medio de prueba, no un tipo de prueba [conocimiento propio]. La \"prueba plena\" (D) es una categoría de valoración [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14321,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 585,
+  "output_tokens_details": {
+   "thinking_tokens": 98
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 98,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q46",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl beneficio de excusión lo concede la ley al fiador, no al acreedor ni al deudor. Según el art. 1879 del Código Civil, el fiador no puede ser compelido a pagar al acreedor sin que antes se haga excusión de los bienes del deudor [a2][p17]. Es decir, el fiador puede exigir que el acreedor persiga primero el patrimonio del deudor.\n\nEl art. 1880 añade que el fiador debe oponer el beneficio al acreedor una vez que este le requiera el pago, y acreditar la existencia de bienes realizables del deudor, suficientes para cubrir la obligación [p17]. Por eso la excusión implica el agotamiento de la cobranza contra el deudor. Los arts. 1881 y 1884 sancionan al acreedor negligente en esa excusión [p17][p8].\n\nContraste de las alternativas:\n- A es incorrecta: el beneficio no favorece al acreedor, sino al fiador [a2].\n- B es incorrecta: quien lo opone es el fiador, no el deudor [p17].\n- D es incorrecta, porque A y B son falsas.\n- C es correcta: describe el beneficio como un derecho del fiador a exigir que el acreedor agote la cobranza contra el deudor [a2][p17].",
+ "usage": {
+  "input_tokens": 12536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 447,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q32",
+ "text": "Respuesta: D\n\n**Norma aplicable.** El caso se rige por la Ley 27942, modificada por el D. Leg. 1410, y por su Reglamento, el D.S. 014-2019-MIMP. Las dos búsquedas me devolvieron solo la exposición de motivos del D. Leg. 1410 y el texto del reglamento antiguo. No obtuve el texto vigente del art. 4 ni del reglamento de 2019, así que esos puntos los sostengo con mi conocimiento de la norma.\n\n**Por qué D es correcta.**\n- El art. 4 de la Ley 27942 (texto del D. Leg. 1410) define el hostigamiento sexual como una forma de violencia. Se configura con una conducta de naturaleza o connotación sexual o sexista, no deseada por la persona contra la que se dirige, que \"puede crear un ambiente intimidatorio, hostil o humillante\" o afectar su situación laboral.\n- La Ley 29430 (modificatoria anterior de la Ley 27942) distingue el hostigamiento típico o chantaje sexual del hostigamiento sexual ambiental. Este último consiste en una conducta de carácter sexual o sexista \"con prescindencia de jerarquía… creando un clima de intimidación, humillación u hostilidad\". El reglamento vigente mantiene esa distinción.\n- El fotomontaje con alusión sexual, difundido en el chat de compañeros, humilla a la jefa y crea un ambiente hostil. Eso es hostigamiento ambiental, y no hay chantaje a cambio de un beneficio.\n\n**Por qué no las otras.**\n- **A** es falsa. La norma no exige que el autor busque un fin sexual. Basta una conducta de connotación sexual no deseada, aunque se presente como broma.\n- **B** es falsa. El art. 4 prevé que la conducta se configura \"independientemente de la jerarquía\" del hostigador y de la víctima, de modo que cabe también el hostigamiento de subordinado a jefe.\n- **C** tiene una primera parte cierta, pero su ejemplo es erróneo. Aquí el autor es subordinado y la víctima es su jefa, así que el hostigamiento es vertical (ascendente) y no horizontal. Por eso \"como en este caso\" hace falsa la alternativa.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 27942 hostigamiento sexual ambiental chantaje sexual definición artículo 4 reglamento"
+   },
+   "chars": 8234
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hostigamiento sexual vertical ascendente subordinado a superior jerárquico horizontal despido"
+   },
+   "chars": 8511
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1951,
+  "cache_creation_input_tokens": 23473,
+  "cache_read_input_tokens": 15753
+ },
+ "usd": 0.0407,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

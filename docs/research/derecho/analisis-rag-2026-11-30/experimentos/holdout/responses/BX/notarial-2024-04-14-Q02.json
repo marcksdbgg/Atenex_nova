@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q02",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa B es la incorrecta. El art. 822 del TUO del Código Procesal Civil dispone que las contradicciones que conciernan a la validez del contenido del testamento serán declaradas **improcedentes**, no inadmisibles [p1][p9].\n\nLas demás alternativas son correctas:\n- **A:** El art. 817 enumera a los legitimados para solicitar la comprobación: quien tenga el testamento en su poder, quien se considere heredero forzoso o legal, quien se considere heredero voluntario o legatario, y el acreedor del testador o del presunto sucesor. El testigo del testamento no figura como tal en esa lista [p2][p4].\n- **C:** El art. 817 prevé expresamente la comprobación del testamento cerrado, ológrafo, militar, marítimo o aéreo [p2][p4].\n- **D:** El art. 817, inc. 3, legitima a quien se considere instituido heredero voluntario o legatario [p2].",
+ "usage": {
+  "input_tokens": 12744,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 493,
+  "output_tokens_details": {
+   "thinking_tokens": 153
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 153,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q26",
+ "text": "Respuesta: C\n\nLa norma que decide es el artículo 58 del TUO de la Ley Orgánica del Poder Judicial, que confirmé con la herramienta. Dice que los Juzgados de Paz Letrados «cuya sede se encuentra a más de diez kilómetros de distancia del lugar de residencia de un Notario Público, o donde por vacancia no lo hubiera, o en ausencia del Notario por más de quince días continuos» tienen funciones notariales. Esas funciones son las escrituras imperfectas, los protestos y las legalizaciones, entre otras.\n\n- A es incorrecta porque la función es excepcional y depende de esos supuestos, no de que el juez lo desee.\n- B es incorrecta porque el artículo 58 sí le reconoce esas atribuciones.\n- D es incorrecta porque el umbral de quince que aparece en el artículo es de días continuos de ausencia del notario. La distancia es de diez kilómetros.\n\nEl Compendio de Reglamentos y Directivas de la SUNARP, que recoge la evolución de la norma, cita ese artículo 58 y la distancia de 10 km. Los análisis previos citaron además el artículo 17 de la Ley 29824 (Ley de Justicia de Paz). No localicé ese texto, así que no lo uso como sustento.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Juez de Paz Letrado funciones notariales distancia kilómetros notaría más cercana"
+   },
+   "chars": 7994
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOPJ",
+    "numero": "58"
+   },
+   "chars": 2125
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "4"
+   },
+   "chars": 3309
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de Justicia de Paz artículo 17 competencia notarial juez de paz letrado diez kilómetros"
+   },
+   "chars": 7827
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1674,
+  "cache_creation_input_tokens": 25339,
+  "cache_read_input_tokens": 36426
+ },
+ "usd": 0.0437,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

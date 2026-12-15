@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q16",
+ "text": "Respuesta: C\n\nLa norma decisiva es la Ley 28518, Ley sobre Modalidades Formativas Laborales. Su artículo 1 las define como «tipos especiales de convenios» que relacionan aprendizaje teórico y práctico. Su artículo 3 dispone que «no están sujetas a la normatividad laboral» del régimen de la actividad privada y que solo gozan de los derechos y beneficios que la propia ley prevé. El artículo 4 del Reglamento (D.S. 007-2005-TR) dice lo mismo: se rigen por la Ley, el Reglamento, la Ley General de Educación y las normas de promoción y formación profesional. La ley no crea un régimen laboral propio, y el artículo 3 las deja fuera del régimen laboral común. Por eso encaja la categoría de régimen excluido. El artículo 3 solo lo tengo en el extracto de la búsqueda, que aparece cortado. La calificación como «régimen excluido» es la lectura doctrinal habitual y no un texto literal de la ley.\n\nDescarto las demás alternativas:\n- **A** es incorrecta. Los regímenes laborales especiales (agrario, construcción civil, MYPE, entre otros) son regímenes laborales propiamente dichos. Las modalidades formativas son convenios formativos con subvención económica, no remuneración.\n- **B** es incorrecta. El artículo 3 de la Ley 28518 y el artículo 4 del Reglamento excluyen expresamente la normatividad laboral común.\n- **D** es incorrecta. Los artículos 1 y 2 de la Ley 28518 comprenden también el aprendizaje, la práctica profesional, la capacitación laboral juvenil, la pasantía y la reinserción laboral. Las prácticas pre profesionales alcanzan además a estudiantes de institutos y centros de formación técnica, no solo universitarios.\n\nEn el caso del estudiante, el artículo 51 de la Ley 28518 prevé la desnaturalización cuando hay actividades ajenas a los estudios o se exceden las jornadas. Con ello se entiende que existe una relación laboral común. El D.S. 003-2008-TR (arts. 1 y 2) fija la jornada máxima de 6 horas diarias o 30 semanales para prácticas de Derecho y prohíbe las horas extraordinarias. Esta consecuencia no cambia la naturaleza de la modalidad formativa en sí.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 28518 modalidades formativas no están sujetas a la normatividad laboral régimen de la actividad privada"
+   },
+   "chars": 8501
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "modalidades formativas laborales régimen laboral excluido o especial practicantes naturaleza jurídica"
+   },
+   "chars": 8462
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1403,
+  "cache_creation_input_tokens": 12749,
+  "cache_read_input_tokens": 5013
+ },
+ "usd": 0.0469,
+ "latency_s": 10.5,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

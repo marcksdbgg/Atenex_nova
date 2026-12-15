@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q50",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 6 del Código Penal establece como regla que \"la Ley Penal aplicable es la vigente en el momento de la comisión del hecho punible\" [a1][p1]. La aplicación de la ley más favorable al reo es la excepción (\"no obstante…\"), que opera cuando hay conflicto de leyes penales en el tiempo [a1].\n\nLa Constitución, en su artículo 103, también prohíbe la retroactividad de la ley, salvo en materia penal cuando favorece al reo [a2]. La doctrina plenaria de la Corte Suprema confirma que el principio *tempus regit actum* es la regla general y que la retroactividad benigna es la excepción [p17][p5].\n\nLa alternativa B describe la excepción, no la regla. La C (ley derogada) y la D (ley penal en blanco) no son reglas de aplicación temporal [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15057,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 353,
+  "output_tokens_details": {
+   "thinking_tokens": 46
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 46,
+ "stop_reason": "end_turn"
+}

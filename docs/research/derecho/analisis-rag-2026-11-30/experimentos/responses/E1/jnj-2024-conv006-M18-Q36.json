@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q36",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La prueba de oficio es excepcional según el art. 385 inc. 2 del Código Procesal Penal de 2004 (D. Leg. 957). El juez solo puede ordenarla una vez culminada la recepción de las pruebas, y únicamente si las actuadas resultan manifiestamente insuficientes. La norma añade que el juez \"cuidará de no reemplazar su actuación a la actividad propia de las partes\".\n\nEn el caso, el juicio recién comienza y no se ha actuado prueba alguna. Además, la edad de la agraviada es un elemento objetivo del tipo (art. 173 del Código Penal), cuya acreditación corresponde a la Fiscalía como titular de la carga de la prueba (art. IV del Título Preliminar y art. 65 del CPP). Si el juez suple esa omisión de la Fiscalía, pierde imparcialidad y rompe el principio acusatorio y la igualdad de armas (art. I y art. IV del Título Preliminar del CPP).\n\nLas demás alternativas no se sostienen:\n- **B** invoca la \"búsqueda de la verdad\", que no habilita al juez a suplir la omisión probatoria de la Fiscalía.\n- **C** sustituye la prueba por la mera percepción del juez, lo que no acredita la edad.\n- **D** es incorrecta porque la edad sí es un hecho debatible: es un elemento del tipo y la defensa invoca un posible error de tipo (art. 14 del Código Penal).\n\nEsta es la alternativa que mejor se ajusta al art. 385 inc. 2 del CPP. Mi lectura es que la Fiscalía debió ofrecer la prueba en la etapa intermedia (art. 349 y 350 del CPP).",
+ "usage": {
+  "input_tokens": 638,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1106,
+  "output_tokens_details": {
+   "thinking_tokens": 497
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 497,
+ "stop_reason": "end_turn"
+}

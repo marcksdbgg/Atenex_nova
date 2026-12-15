@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q41",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: C**\n\n**Fundamento:** El principio de tracto sucesivo está recogido en el **artículo 2015 del Código Civil**: «Ninguna inscripción, salvo la primera, se hará sin que esté inscrito o se inscriba el derecho de donde emane». Lo desarrolla el **Título Preliminar del TUO del Reglamento General de los Registros Públicos** (Res. 126-2012-SUNARP/SN), que, si no recuerdo mal, lo ubica en el artículo X.\n\nEl principio exige que quien pide inscribir un derecho derive de un titular registral previo. Así la partida muestra la cadena de transmisiones sin interrupciones y refleja la historia jurídica del bien. Su justificación es dar a los terceros información completa y fiable al consultar el Registro, y por eso la alternativa C es la correcta.\n\n**Por qué no son las otras:**\n- **A** describe el principio de prioridad (*prior in tempore, potior in iure*), regulado en el artículo 2016 del Código Civil.\n- **B** describe el principio de legitimación (artículo 2013 del Código Civil).\n- **D** se parece al principio de oponibilidad o de inexactitud registral. Tampoco corresponde al tracto sucesivo, porque en el Perú el Registro no es constitutivo de derechos con carácter general.",
+ "usage": {
+  "input_tokens": 532,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1394,
+  "output_tokens_details": {
+   "thinking_tokens": 930
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 930,
+ "stop_reason": "end_turn"
+}

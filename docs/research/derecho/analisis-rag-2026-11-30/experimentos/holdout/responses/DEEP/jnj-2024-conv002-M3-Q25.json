@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q25",
+ "text": "Respuesta: C\n\n**Tipo penal.** Juan, docente de una universidad nacional, es funcionario público según el art. 425 inc. 3 del Código Penal. Mediante Pedro solicitó S/ 250 a cada alumno desaprobado para aprobarlo. Aprobar a quien no alcanzó la nota exige quebrantar el deber funcional. Eso corresponde al cohecho pasivo propio del art. 393 CP, que sanciona al funcionario que solicita, directa o indirectamente, o que condiciona su conducta funcional. El art. 394 exige un acto propio del cargo realizado «sin faltar a su obligación», así que se descartan B y D.\n\n**Concurso real homogéneo (art. 50 CP).** Hay cuatro acciones independientes, con cuatro sujetos distintos (Roger, Armando, Miguel y Peter) y fechas distintas (1, 4, 8 y 12 de agosto de 2022). Todas infringen el mismo tipo, el art. 393.\n\n**Habitualidad (art. 46-C CP).** Es delincuente habitual quien comete por lo menos tres hechos punibles dolosos en un lapso no mayor de cinco años. Aquí hay cuatro cohechos dolosos, de igual naturaleza, cometidos en pocos días. El Acuerdo Plenario 1-2008/CJ-116 precisa que la habitualidad se configura con tres delitos dolosos de igual naturaleza en cinco años, sin que medie condena sobre alguno de ellos. Los análisis previos que exigían condenas o cumplimientos de pena previos confunden la habitualidad con la reincidencia (art. 46-B), que sí exige cumplimiento previo de pena. La habitualidad opera como agravante cualificada dentro del concurso real, de modo que A queda incompleta y la respuesta correcta es C.\n\nLa elección de C se apoya en el texto del art. 46-C y en lo que dice el Acuerdo Plenario sobre la habitualidad. Que el enunciado plantee cuatro hechos, cuando bastaban dos para el concurso real, refuerza esa lectura, pero es solo un indicio sobre la intención del examinador.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "46-C"
+   },
+   "chars": 1650
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delincuente habitual artículo 46-C concurso real de delitos tres hechos punibles sin condena previa acuerdo plenario"
+   },
+   "chars": 7669
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 1-2008 habitualidad concurso real de delitos dolosos tres hechos punibles no requiere condena previa fundamento"
+   },
+   "chars": 7820
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3006,
+  "cache_creation_input_tokens": 26889,
+  "cache_read_input_tokens": 39927
+ },
+ "usd": 0.0526,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

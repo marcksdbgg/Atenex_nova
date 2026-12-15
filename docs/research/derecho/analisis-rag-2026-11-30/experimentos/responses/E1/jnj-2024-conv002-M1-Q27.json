@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q27",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El Código Procesal Penal de 2004, en su art. 454 (proceso por delitos de función contra altos funcionarios del art. 99 de la Constitución), dispone que la resolución acusatoria del Congreso delimita los **hechos** imputados. Esos hechos vinculan al Ministerio Público y al juez. Cito el contenido de memoria, por lo que conviene verificar el inciso exacto.\n\nLa **calificación jurídica** no queda fijada por el Congreso. Por eso el Fiscal puede recalificar el tipo penal, aquí de patrocinio ilegal a cohecho, sin nueva intervención del Congreso, siempre que no cambie los hechos. Así lo permiten:\n\n- el art. 349.2 CPP, que habilita al Fiscal a plantear una calificación alternativa o subsidiaria;\n- el art. 374 CPP, que regula la desvinculación o correcta tipificación jurídica, respetando el principio de congruencia fáctica.\n\n**Descarte de las otras alternativas:**\n- A es incorrecta porque nuevos hechos sí exigen un nuevo procedimiento de acusación constitucional.\n- B es incorrecta porque el Congreso no debe intervenir por un mero cambio de tipificación.\n- D es incorrecta porque la recalificación jurídica sí es posible; lo que no se puede es ampliar los hechos sin el Congreso.",
+ "usage": {
+  "input_tokens": 754,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1433,
+  "output_tokens_details": {
+   "thinking_tokens": 938
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 938,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q40",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\nEl hecho encaja en el delito de **soborno internacional pasivo**, previsto en el **artículo 393-A del Código Penal peruano**. Este artículo fue incorporado por la Ley N.º 29703 y modificado por la Ley N.º 30111.\n\nLa norma sanciona al funcionario o servidor público de otro Estado, o al **funcionario de un organismo internacional público**, que acepta, recibe o solicita, directa o indirectamente, un donativo, promesa u otra ventaja. Esto debe hacerse **para realizar u omitir un acto en el ejercicio de sus funciones oficiales, en violación de sus obligaciones**, con el fin de obtener o retener un negocio u otra ventaja indebida en **actividades económicas internacionales**.\n\nEn el caso, los elementos coinciden:\n- **Sujeto activo especial:** Juan es funcionario de un organismo internacional, no funcionario público peruano.\n- **Conducta:** recibió directamente dinero de una empresa china.\n- **Finalidad:** realizar actos propios de su cargo violando sus obligaciones.\n- **Contexto:** el organismo realiza, entre otras, labores de cooperación económica internacional.\n\nPor eso se descartan las demás alternativas:\n- **B y C (cohecho pasivo impropio y propio, arts. 394 y 393 del Código Penal):** exigen que el sujeto activo sea funcionario o servidor público nacional.\n- **D (\"cohecho pasivo internacional\"):** no es el nomen iuris que emplea el Código Penal.",
+ "usage": {
+  "input_tokens": 510,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 940,
+  "output_tokens_details": {
+   "thinking_tokens": 397
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 397,
+ "stop_reason": "end_turn"
+}

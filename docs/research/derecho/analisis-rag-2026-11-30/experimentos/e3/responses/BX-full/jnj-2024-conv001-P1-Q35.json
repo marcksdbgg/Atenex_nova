@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q35",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa alternativa D invierte la quinta regla del X Pleno Casatorio Civil.\n\n- **Lo que dice la quinta regla.** En primera instancia, si el proceso es escrito, la prueba de oficio se ordena al terminar la actuación de las pruebas admitidas y, excepcionalmente, antes de emitir sentencia. En los procesos orales se ordena en la audiencia preliminar y, de forma excepcional, en la audiencia de pruebas. Los comentarios al Pleno lo confirman: lo correcto es después de concluida la actuación de la prueba y, excepcionalmente, antes de la sentencia, y en los procesos orales, en la audiencia preliminar y excepcionalmente en la de pruebas [p10], [p14], [p12].\n- **Por qué D es incorrecta.** Atribuye al proceso escrito el momento de la audiencia preliminar y al proceso oral el momento posterior a la actuación de las pruebas. Es la inversa de lo que establece la regla [p10], [p14].\n- **Por qué A es correcta.** Reproduce la primera regla: facultad excepcional y no obligación, dentro de los límites legales [p6].\n- **Por qué B es correcta.** Reproduce la segunda regla sobre la fijación precisa y exhaustiva de los puntos controvertidos [p6].\n- **Por qué C es correcta.** Reproduce la tercera regla y sus siete límites, de la excepcionalidad a la actuación en una sola oportunidad [p6].",
+ "usage": {
+  "input_tokens": 13511,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 806,
+  "output_tokens_details": {
+   "thinking_tokens": 280
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 280,
+ "stop_reason": "end_turn"
+}

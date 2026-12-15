@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q40",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\nLa minuta es un documento privado. Que el notario expida una copia certificada no la convierte en instrumento público: solo acredita que la copia coincide con el original. Lo que da mérito a la inscripción de la compraventa es el parte notarial de la escritura pública a la que se elevó la minuta.\n\n**Base legal:**\n- **Código Civil, art. 2010:** \"La inscripción se hace en virtud de título que conste en instrumento público, salvo disposición contraria.\"\n- **TUO del Reglamento General de los Registros Públicos (Res. N.° 126-2012-SUNARP-SN), Título Preliminar, art. III (principio de titulación auténtica):** los asientos registrales se extienden en virtud de títulos que consten en instrumento público, salvo disposición en contrario.\n\n**Por qué se descartan las demás:**\n- **A)** El problema no es la fecha cierta. Aunque la minuta la tuviera, seguiría siendo un documento privado sin mérito inscriptorio.\n- **C)** Presentar la minuta original tampoco serviría, porque el defecto está en la naturaleza del documento, no en que sea copia.\n- **D)** La rogatoria no exige que la pidan directamente los intervinientes. Según el art. 11 del RGRP, se presume que el presentante actúa en representación del adquirente del derecho o del directamente beneficiado con la inscripción.",
+ "usage": {
+  "input_tokens": 412,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 685,
+  "output_tokens_details": {
+   "thinking_tokens": 203
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 203,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q59",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El concepto corresponde a la **partida registral**. El Reglamento General de los Registros Públicos (Resolución del Superintendente Nacional de los Registros Públicos N.º 126-2012-SUNARP/SN) la define en su artículo 7, inciso a), cuando regula la organización del Registro. Según esa norma, la partida registral es la unidad de registro conformada por los asientos de inscripción organizados sobre la base de la determinación del bien o de la persona susceptible de inscripción. No consigno el número exacto del artículo con certeza, y hay que verificarlo en el texto del reglamento.\n\nLas otras opciones no encajan:\n- Los títulos conexos son los títulos referidos a una misma partida o relacionados entre sí, no la unidad de registro.\n- El título archivado es el documento que sirvió de base a la inscripción y que se conserva en el archivo registral, no los asientos que forman la partida.",
+ "usage": {
+  "input_tokens": 250,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 327,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

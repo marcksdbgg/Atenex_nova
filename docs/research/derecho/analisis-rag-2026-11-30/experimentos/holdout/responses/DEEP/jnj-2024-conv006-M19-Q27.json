@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q27",
+ "text": "Respuesta: C\n\n**Punto decisivo.** El Acuerdo Plenario N° 3-2008/CJ-116 establece como doctrina legal, en sus fundamentos 7 al 10, que el «correo de drogas» solo interviene en el transporte. Es ajeno al núcleo de personas, integradas o no a una organización criminal, que lo captaron. Es coautor del delito base del art. 296 CP. No se le aplica la agravante del art. 297.6 CP (tres o más personas) por el solo hecho de que concurran tres o más personas en el transporte.\n\nLa agravante solo procede en dos supuestos:\n- Cuando en el acto de transporte intervienen, **mediando concierto, tres o más «burriers»** (fund. 11).\n- Cuando el agente tiene un **nexo más intenso** con los titulares de la droga. Eso exige haber participado en otras fases distintas del transporte: obtención de la droga, ubicación de los receptores, intermediación, guarda previa o aporte de personas o bienes.\n\nEsta doctrina se apoya en el AP 3-2005/CJ-116, que exige concierto y conocimiento recíproco de la intervención de al menos tres personas.\n\n**Aplicación al caso.**\n- Solo hay dos correos, Luis Miguel y José. Fueron captados por separado, viajaban en asientos distantes y negaron conocerse. A José lo contactaron en el último instante.\n- No hay concierto de tres burriers con conocimiento recíproco, así que no se configura la primera modalidad de la agravante.\n- Cada uno solo transportó la droga por dinero, sin intervenir en otras fases. No consta un vínculo más intenso, ni que sean integrantes de la facción de Juan. Tampoco se configura la modalidad de organización criminal.\n- Por tanto, A y B afirman la agravante y son incorrectas.\n\n**Entre C y D.** D añade «sino más bien un concierto criminal». El Acuerdo no usa esa categoría para este supuesto, y un concierto de tres es justamente lo que activaría la agravante, lo que contradice la conclusión de D. La correcta es C. Esta conclusión se refiere solo a los correos; no se analizó la situación de Juan.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 3-2008/CJ-116 correo de drogas agravante artículo 297.6 tres o más personas organización"
+   },
+   "chars": 7869
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "correo de drogas concierto de tres o más personas conocimiento recíproco agravante 297 inciso 6 acuerdo plenario"
+   },
+   "chars": 7825
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "correo de drogas sólo interviene en el transporte; es ajeno al núcleo de personas, integradas o no a una organización criminal, que lo captaron; vínculo más intenso agravante"
+   },
+   "chars": 8109
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 3-2008/CJ-116 correo de drogas autor coautor concierto criminal organización criminal integrante agravante inciso 6 segundo extremo"
+   },
+   "chars": 7862
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2989,
+  "cache_creation_input_tokens": 33863,
+  "cache_read_input_tokens": 72131
+ },
+ "usd": 0.0645,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

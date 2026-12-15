@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M4-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El artículo 1 del Código Penal peruano consagra el principio de territorialidad. Dispone que la ley penal peruana se aplica a quien comete un hecho punible en el territorio de la República. También se aplica a los hechos cometidos en naves o aeronaves nacionales públicas, donde quiera que se encuentren (inc. 1). Y a los cometidos en naves o aeronaves nacionales privadas que se hallen en altamar o en espacio aéreo donde ningún Estado ejerza soberanía (inc. 2).\n\nEl crucero es peruano, es decir, una nave nacional privada. Se encontraba en el océano Atlántico, en altamar, cuando Jorge mató a Jaime. Por eso el homicidio se considera cometido en territorio peruano por extensión o ficción (principio de pabellón o bandera, que el Código incluye dentro de la territorialidad), y se aplica la ley penal peruana.\n\n**Descarte de las demás opciones:**\n- **B y D:** El principio real o de defensa está en el artículo 2, inc. 1, del Código Penal. Se aplica a delitos cometidos en el extranjero que lesionan bienes jurídicos del Estado, y aquí no es el caso.\n- **C:** La extraterritorialidad opera cuando el hecho ocurre fuera del territorio, incluido el ficticio, y no cuando ocurre en una nave peruana en altamar.",
+ "usage": {
+  "input_tokens": 513,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 832,
+  "output_tokens_details": {
+   "thinking_tokens": 333
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 333,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q45",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El Reglamento General de los Registros Públicos (Resolución N.º 126-2012-SUNARP/SN), en su artículo sobre los efectos de la cancelación de asientos, establece dos reglas:\n\n- La información de las inscripciones y anotaciones preventivas canceladas no perjudica al tercero en los términos del artículo 2014 del Código Civil, que regula la fe pública registral. El tercero que confía en lo que publica el Registro no se ve afectado por un asiento ya cancelado.\n- Esa información sí perjudica a las inscripciones, anotaciones o títulos pendientes cuya prioridad registral sea anterior al asiento de cancelación. La cancelación no es retroactiva, y esos títulos ingresaron cuando el asiento aún estaba vigente. Esto se apoya en el principio de prioridad (artículo 2016 del Código Civil).\n\nNo recuerdo con certeza el número exacto del artículo del Reglamento que contiene esta regla (creo que está en el capítulo sobre cancelación de asientos), pero el contenido corresponde a la opción D.",
+ "usage": {
+  "input_tokens": 573,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1166,
+  "output_tokens_details": {
+   "thinking_tokens": 778
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 778,
+ "stop_reason": "end_turn"
+}

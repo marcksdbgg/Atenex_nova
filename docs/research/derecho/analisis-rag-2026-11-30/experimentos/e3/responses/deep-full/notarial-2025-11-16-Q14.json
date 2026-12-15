@@ -1,0 +1,38 @@
+{
+ "case_id": "notarial-2025-11-16-Q14",
+ "text": "Respuesta: D\n\nLa vía correcta contra un certificado compendioso poco claro es pedir primero su aclaración. La apelación directa no cabe, y el Tribunal Registral la declara improcedente.\n\n- **Aclaración previa:** el Reglamento del Servicio de Publicidad Registral (Res. 281-2015-SUNARP/SN) regula la aclaración del certificado compendioso en su art. 73. Esta se pide ante la oficina registral, mediante formato. El art. 74 fija en 3 días el plazo para aclarar o denegar. El art. 136 del TUO del RGRP dice lo mismo: el interesado disconforme \"podrá solicitar la aclaración respectiva en el caso del certificado compendioso\".\n- **Qué se puede apelar:** el art. 114 del Reglamento admite la apelación contra la \"denegatoria de expedición o aclaración del certificado compendioso, literal u otro\". Se apela la decisión del registrador o certificador sobre una aclaración ya pedida. No se apela el certificado en sí. Si no hubo solicitud previa, no hay decisión que impugnar, y por eso la apelación es improcedente.\n- **Derivación al certificador:** la fuentes que consulté no traen un artículo que ordene derivar el escrito. Es una inferencia. Se apoya en el informalismo de la LPAG, que permite tratar el escrito como solicitud de aclaración. La práctica del Tribunal Registral lo confirma, según mi conocimiento.\n\nDescarto las demás:\n- A y B: no puede haber apelación fundada sin una decisión previa del certificador. Además, el Tribunal no aclara certificados.\n- C: la apelación no es procedente.\n- E: no hay cosa decidida administrativa, porque la vía registral no se ha agotado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento del Servicio de Publicidad Registral aclaración certificado compendioso apelación improcedente derivar al certificador"
+   },
+   "chars": 8408
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Registral apelación contra certificado compendioso sin solicitar aclaración previa"
+   },
+   "chars": 8416
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Artículo 74 Reglamento del Servicio de Publicidad Registral aclaración certificado compendioso recurso de apelación improcedente remite escrito al certificador"
+   },
+   "chars": 8409
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1095,
+  "cache_creation_input_tokens": 16013,
+  "cache_read_input_tokens": 17819
+ },
+ "usd": 0.0546,
+ "latency_s": 13.0,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

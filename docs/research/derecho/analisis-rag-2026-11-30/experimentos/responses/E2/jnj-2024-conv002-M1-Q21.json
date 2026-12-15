@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q21",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Norma aplicable:** artículo 382 del Código Penal peruano (Concusión), modificado por la Ley N.° 30111. Sanciona al *\"funcionario o servidor público que, abusando de su cargo, obliga o induce a una persona a dar o prometer indebidamente, para sí o para un tercero, un bien o un beneficio patrimonial\"*. La pena es privativa de libertad de 2 a 8 años, más inhabilitación (art. 36, incs. 1 y 2) y multa.\n\n**Subsunción del caso:**\n- **Sujeto activo cualificado:** Carmelo es congresista, es decir, funcionario público (art. 425 CP).\n- **Abuso del cargo:** usa su facultad de contratar y despedir al personal de su despacho para exigir dinero.\n- **Inducción y luego obligación:** primero condiciona el puesto al depósito del 25% del sueldo \"como agradecimiento\". Después, ante la negativa de Mario, lo amenaza con despedirlo y finalmente lo despide. Es el típico supuesto de los \"mochasueldos\", que la jurisprudencia nacional ha calificado como concusión.\n- **Beneficio patrimonial indebido:** se trata de parte de la remuneración de los trabajadores, entregada para sí.\n\n**Descarte de las otras alternativas:**\n- **A) Cobro indebido (art. 383 CP):** exige cobrar contribuciones, emolumentos o tasas no debidas o en monto mayor al legal. Supone un cobro con apariencia de legalidad, propio de la función, lo que no ocurre aquí.\n- **B) Cohecho activo genérico (art. 397 CP):** lo comete quien ofrece o da un donativo al funcionario. No corresponde imputarlo al funcionario que exige.\n- **D) Abuso de autoridad (art. 376 CP):** es un tipo subsidiario que no requiere obtener un beneficio patrimonial. Queda desplazado por la concusión, que es más específica.",
+ "usage": {
+  "input_tokens": 555,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 911,
+  "output_tokens_details": {
+   "thinking_tokens": 213
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 213,
+ "stop_reason": "end_turn"
+}

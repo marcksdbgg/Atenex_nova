@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q24",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El delito de acoso está previsto en el **artículo 151-A del Código Penal peruano**, incorporado por el **Decreto Legislativo N.° 1410** (2018). Sanciona a quien, **de forma reiterada, continua o habitual y por cualquier medio**, incluidos los mensajes y medios tecnológicos, **vigila, persigue, hostiga, asedia o busca establecer contacto** con una persona sin su consentimiento, de modo que pueda alterar el normal desarrollo de su vida cotidiana.\n\nMauricio recibió varios mensajes hostiles e intimidatorios («la vas a pagar», «abusivo», etc.) sin su consentimiento. Esto encaja en el hostigamiento por cualquier medio que describe el tipo. A ello se suma el contexto de amedrentamiento previo en la comisaría.\n\n**Descarte de las otras alternativas:**\n- **A) Extorsión (art. 200 CP):** exige violencia o amenaza para obtener una ventaja económica indebida o de otra índole. Los mensajes no piden ningún beneficio.\n- **B) Coacción (art. 151 CP):** exige obligar a otro, mediante amenaza o violencia, a hacer lo que la ley no manda o impedirle hacer lo que ella no prohíbe. Los mensajes no imponen ni impiden conducta alguna.\n- **D) Ninguno:** la conducta sí encuadra en el art. 151-A.\n\n**Matiz:** el tipo exige reiteración, continuidad o habitualidad. Los hechos hablan de varios mensajes, pero si solo hubiera habido un episodio aislado, podría discutirse la tipicidad. Aun así, entre las alternativas planteadas, la C es la más adecuada.",
+ "usage": {
+  "input_tokens": 565,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1063,
+  "output_tokens_details": {
+   "thinking_tokens": 440
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 440,
+ "stop_reason": "end_turn"
+}

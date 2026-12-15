@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M29-Q38",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** el artículo 284 del Código Civil peruano regula el matrimonio putativo. Dispone que el matrimonio invalidado produce sus efectos civiles respecto de los cónyuges e hijos si se contrajo de buena fe, \"como si fuese un matrimonio válido disuelto por divorcio\". Por eso, aunque el matrimonio se declare inválido, sus efectos se tratan como los de un divorcio cuando los contrayentes actuaron de buena fe. La alternativa B es incorrecta porque la declaración de nulidad no excluye esos efectos. La C es incorrecta porque la buena fe es justamente el requisito que decide si se aplican.\n\n**Observaciones sobre el caso:**\n- La incompetencia del funcionario que celebra el matrimonio no es en realidad causal de nulidad, sino de anulabilidad, según el artículo 277 inciso 9 del Código Civil. Esa causal no opera si al menos uno de los contrayentes actuó de buena fe y el celebrante ejercía públicamente sus funciones. Además, la anulabilidad solo la pueden invocar los cónyuges, no un tercero.\n- La alternativa D no es la correcta. Es discutible, pero en los procesos sobre validez del matrimonio sí interviene el Ministerio Público.",
+ "usage": {
+  "input_tokens": 625,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1272,
+  "output_tokens_details": {
+   "thinking_tokens": 812
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 812,
+ "stop_reason": "end_turn"
+}

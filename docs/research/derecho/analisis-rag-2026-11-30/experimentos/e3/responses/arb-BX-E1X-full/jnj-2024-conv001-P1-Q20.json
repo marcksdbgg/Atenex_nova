@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q20",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Norma aplicable.** El caso se rige por el saneamiento por vicios ocultos del Código Civil, arts. 1503 y siguientes. Según el art. 1503 [a1], el transferente responde por los vicios ocultos que existían al momento de la transferencia. Esta obligación rige en todo contrato que transfiere la propiedad de un bien (art. 1484 [a2]), lo que incluye la venta en un remate privado. Un motor severamente dañado en una camioneta ofrecida «en buen estado» es un vicio oculto típico.\n\n**Acciones disponibles.** Frente a ese vicio, el adquirente puede elegir entre dos acciones:\n- la **redhibitoria** (art. 1511), que deja sin efecto el contrato;\n- la **estimatoria o *quanti minoris*** (art. 1513 [p9]), que reclama lo que el bien vale de menos.\n\nEn ambos casos puede sumar la indemnización si hubo dolo o culpa. Para un bien mueble, ambas caducan a los tres meses desde la recepción (art. 1514 [p9]).\n\n**La cláusula «donde están y como están» no las impide.** Está en un contrato por adhesión. En esos contratos no son válidas las exoneraciones o limitaciones de responsabilidad a favor de quien redactó el formulario (art. 1398 [a6]). Además, es nulo el pacto que libera o limita el saneamiento por un hecho voluntario del transferente (art. 1528 [p8]).\n\n**Por qué no la D.** Es cierto que el vehículo entregado era distinto del adjudicado, lo que permitiría también una resolución por incumplimiento (art. 1428). Pero eso no excluye las acciones de saneamiento por el daño del motor. La pregunta pide «otra acción» frente a la nulidad mal planteada, y las dos alternativas A y B son vías válidas.",
+ "usage": {
+  "input_tokens": 15958,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1120,
+  "output_tokens_details": {
+   "thinking_tokens": 465
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 465,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q21",
+ "text": "Respuesta: A\n\n**Decisión.** Es competente el juez especializado de trabajo.\n\n**Fundamento.**\n- **Norma decisiva:** el art. 2 de la Nueva Ley Procesal del Trabajo (Ley 29497) atribuye a los juzgados especializados, en proceso ordinario laboral, las pretensiones sobre derechos originados en la prestación de servicios \"de naturaleza laboral, formativa o cooperativista\". Esto alcanza también a los aspectos \"incluso previos\" a la prestación efectiva, como la postulación a unas prácticas.\n- **Materia:** el art. 2.1, lit. c) incluye expresamente \"los actos de discriminación en el acceso, ejecución y extinción de la relación laboral\". El lit. b) incluye la responsabilidad por daño patrimonial o extrapatrimonial. La demanda encaja en ambos.\n- **Fecha del examen:** la Ley 32155 es del 7/11/2024, posterior al examen. No cambia el resultado, porque sus modificaciones no tocan los lit. b) y c) del art. 2.1. Hasta esa ley, el art. 2.1 asignaba al juez especializado \"todas las pretensiones\" sobre protección de derechos individuales. Eso incluye la discriminación.\n- **Descarte de D (juez de paz letrado):** el art. 1 solo le asigna obligaciones de dar sumas de dinero hasta 50 URP (el tope era de 50 URP al momento del examen; desde la Ley 32155 es de 70), títulos ejecutivos y asuntos no contenciosos. Antes de la reforma, los juzgados de paz letrados no conocían de materias del art. 2. Es cierto que S/ 15,000 es una cuantía menor, pero la pretensión es declarar un acto discriminatorio. La indemnización es consecuencia de esa declaración. Esa materia está reservada por el art. 2.1.c al juez especializado. El II Pleno Jurisdiccional Supremo Laboral (acuerdo 5.2) y el IX Pleno confirman que los juzgados de paz letrados solo conocen las materias expresamente señaladas en el art. 1 y las no cuantificables que no sean de competencia del art. 2.\n- **Descarte de B y C:** la autoridad administrativa de trabajo y Sunafil ejercen inspección y sanción administrativa. No resuelven demandas ni fijan indemnizaciones, que es función jurisdiccional. El art. 2.4.c solo prevé la impugnación judicial de sus actuaciones por la vía contencioso-administrativa.\n\n**Alcance de la verificación.** Comprobé el texto actual del art. 2 y del art. 1 de la Ley 29497, pero no el texto del art. 2.1 vigente en julio de 2024. Lo reconstruí con la versión compilada de 2019 y con la forma en que describe el IX Pleno Jurisdiccional Supremo Laboral el reparto entre juzgados.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NLPT",
+    "numero": "1"
+   },
+   "chars": 3365
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "competencia juzgado de paz letrado laboral discriminación indemnización cuantía URP Nueva Ley Procesal del Trabajo"
+   },
+   "chars": 7872
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3490,
+  "cache_creation_input_tokens": 25913,
+  "cache_read_input_tokens": 19157
+ },
+ "usd": 0.0518,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

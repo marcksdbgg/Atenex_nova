@@ -1,0 +1,54 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q15",
+ "text": "Respuesta: B\n\nEl punto decisivo es que el Tribunal de Fiscalización Laboral, al resolver la apelación, incorporó un hecho que la primera instancia no había imputado ni resuelto (el número de capacitaciones mensuales). Además elevó la multa de 300 a 1000 UIT. No pude contrastar estas reglas con el texto oficial en la numeración actual. Las busqué en el corpus y solo encontré la numeración antigua (arts. 237.1 y 237.3 de la Ley 27444), que hoy corresponde al art. 258 del TUO.\n\n- **Hechos no determinados en el procedimiento.** El art. 237.1 (hoy 258.1 del TUO) dice que la resolución final no puede aceptar hechos distintos de los determinados en el curso del procedimiento. La empresa nunca fue notificada de esa imputación, no pudo presentar descargos ni ofrecer pruebas, y la sanción se decidió en la última instancia administrativa. Eso afecta el debido procedimiento y el derecho de defensa (art. 248.2 del TUO y art. 139 incisos 3 y 14 de la Constitución). La doctrina del TC, citada en STC 3741-2004-AA/TC, aplica el derecho de defensa del art. 139.14 frente al poder sancionador de la administración.\n- **Reformatio in peius.** El art. 237.3 (hoy 258.3 del TUO) dispone que, si el sancionado recurre, la resolución del recurso no puede imponerle sanciones más graves. Aquí el Tribunal declaró infundada la apelación y aun así agravó la multa. Esta prohibición se asocia a las garantías de la impugnación y al derecho de defensa.\n- **Por qué no las otras.**\n  - **A** es incorrecta: también se afecta la legalidad y la tipicidad al sancionar un hecho no imputado.\n  - **D** es incorrecta: la actuación fue irregular.\n  - **C** apunta a un vicio posible, la desproporción de la multa, pero el defecto central es procedimental. Se sancionó sin imputación previa y sin oportunidad de defensa, por lo que B es la alternativa más precisa.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPAG",
+    "numero": "267"
+   },
+   "chars": 64
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reformatio in peius procedimiento administrativo sancionador recurso apelación agravar sanción derecho de defensa"
+   },
+   "chars": 7795
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPAG",
+    "numero": "258"
+   },
+   "chars": 64
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPAG",
+    "numero": "227"
+   },
+   "chars": 1445
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 27444 resolución que resuelve recurso no podrá imponer sanciones más graves para el infractor; no podrán aceptarse hechos distintos de los determinados en el curso del procedimiento"
+   },
+   "chars": 7712
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2445,
+  "cache_creation_input_tokens": 26585,
+  "cache_read_input_tokens": 63320
+ },
+ "usd": 0.0518,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

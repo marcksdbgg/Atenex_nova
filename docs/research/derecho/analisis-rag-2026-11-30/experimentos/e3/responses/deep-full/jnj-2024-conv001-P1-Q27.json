@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q27",
+ "text": "Respuesta: B\n\n**Punto decisivo.** La disputa es entre A y B: si el art. 9 del TUO de la LRCT (DS 010-2003-TR) prohíbe que los sindicatos minoritarios negocien y firmen convenios cuando existe uno mayoritario.\n\n- **El art. 9 atribuye representación, no prohíbe negociar.** Dice que el sindicato que afilia a la mayoría absoluta asume la representación de la totalidad de los trabajadores \"en materia de negociación colectiva\". No contiene ninguna prohibición expresa para que los minoritarios presenten pliegos, negocien o firmen convenios. Tampoco fija una prioridad por la fecha de presentación del pliego. El art. 34 del Reglamento (DS 011-92-TR) sigue la misma lógica: si ningún sindicato alcanza la mayoría, cada uno representa solo a sus afiliados.\n- **El VIII Pleno Jurisdiccional Supremo Laboral y Previsional (2019) trata esos convenios como válidos.** Acordó por unanimidad que no se pueden extender los efectos del convenio de un sindicato minoritario a los trabajadores no afiliados o no sindicalizados. Hay dos excepciones: que el propio convenio lo disponga expresamente, o que el empleador decida extenderlo unilateralmente. El remedio frente a una extensión indebida es limitar sus efectos, no anular el convenio. Esto presupone que el convenio del minoritario es válido para sus afiliados.\n- **Falta una causal de nulidad.** El art. 28 de la Constitución protege la libertad sindical y la negociación colectiva también de los minoritarios. No hay base normativa para anular los convenios solo porque el mayoritario no haya firmado el suyo. Por eso A es incorrecta.\n\n**Descarte de las otras alternativas.**\n- **C:** no hay conflicto de normas ni sucesión de normas en el tiempo. La condición más favorable no resuelve este caso.\n- **D:** el art. 28.2 de la Constitución da al convenio fuerza vinculante \"en el ámbito de lo concertado\". Eso no lo hace inimpugnable, y la vía judicial de nulidad sigue abierta.\n\nEsta decisión se apoya sobre todo en el VIII Pleno, que solo pude contrastar en su acuerdo resumido y no en sus fundamentos. Los análisis previos A y B no citaron ninguna norma que prohíba negociar a los minoritarios. El análisis A tampoco citó ninguna que ordene anular sus convenios. El análisis B citó el art. 9 y el Código Civil, pero el art. 9 atribuye representación y no prohíbe.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sindicato minoritario negociación colectiva convenio colectivo sindicato mayoritario representación afiliados Pleno Jurisdiccional"
+   },
+   "chars": 8252
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "nulidad de convenio colectivo celebrado por sindicato minoritario existiendo sindicato mayoritario"
+   },
+   "chars": 7848
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "VIII Pleno Jurisdiccional Supremo laboral efectos del convenio colectivo celebrado por sindicatos minoritarios fundamentos artículo 9 mayoría absoluta"
+   },
+   "chars": 7898
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sindicato minoritario puede negociar colectivamente aun existiendo sindicato mayoritario representación exclusiva Tribunal Constitucional libertad sindical"
+   },
+   "chars": 7844
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3410,
+  "cache_creation_input_tokens": 22017,
+  "cache_read_input_tokens": 20216
+ },
+ "usd": 0.0932,
+ "latency_s": 26.6,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

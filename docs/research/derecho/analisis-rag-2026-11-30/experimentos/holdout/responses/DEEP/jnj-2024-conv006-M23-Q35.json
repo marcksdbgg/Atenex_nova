@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv006-M23-Q35",
+ "text": "Respuesta: D\n\n**Criterio decisivo.** La agravante del art. 297 inc. 5 CP sanciona al agente que «emplea a una persona inimputable» en la venta de drogas. Es una circunstancia dolosa, y el art. 14 CP excluye la agravación cuando hay error invencible sobre una circunstancia que agrava la pena. El art. VII del Título Preliminar del CP prohíbe además la responsabilidad objetiva.\n\n**Fuente jurisprudencial.** La R.N. 104-2005 (Ayacucho) es el precedente más cercano al caso. Allí el hermano utilizó a otro hermano con enfermedad mental, al que le puso paquetes de pasta básica en las pantorrillas. La Corte Suprema dijo que, para aplicar el inc. 5, «se debe apreciar si conocía la condición de inimputable» de la persona utilizada. Añadió que para ello no se requiere resolución judicial previa sobre ese estado. Aplicó la agravante porque el agente conocía la enfermedad. El Acuerdo Plenario 3-2005/CJ-116 aplica la misma lógica al inc. 6: sin conocimiento del dato agravante no hay agravante.\n\n**Aplicación al caso.**\n- El trastorno de Josías nunca se había evaluado. Su propia madre solo lo «creía» enfermo, y la inimputabilidad recién se conoció en el juicio.\n- Los hechos no dicen que Lucas supiera de ella. Lucas no pudo representarse que empleaba a un inimputable, así que responde solo por el tipo base del art. 296 primer párrafo.\n\n**Descarte de las alternativas.**\n- A es incorrecta. Llevar a Josías a vender no basta, porque falta el conocimiento de su inimputabilidad.\n- B y C no importan para la agravante. Ni la voluntariedad de Josías ni la sugerencia de Otilia tienen peso en el tipo del art. 297 inc. 5.\n- D es la única que lleva a excluir la agravante. Está formulada de forma imprecisa, porque la jurisprudencia no exige una declaración judicial previa. Aun así, el dato de que la inimputabilidad solo se conoció en el juicio equivale a que Lucas no pudo conocerla.\n\nEsta es una elección por descarte y no descansa en un precedente que respalde la letra de D. La alternativa A solo sería la clave si el examinador diera por conocida la inimputabilidad, y los hechos no lo permiten.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 297 inciso 5 emplea a una persona inimputable tráfico ilícito de drogas conocimiento del agente"
+   },
+   "chars": 7759
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "agravante utiliza para la venta a menores o inimputables dolo error de tipo circunstancia agravante tráfico de drogas ejecutoria suprema"
+   },
+   "chars": 7886
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "R.N. 104-2005 Ayacucho inimputable agravante tráfico ilícito de drogas utiliza menores o inimputables"
+   },
+   "chars": 7796
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "\"emplea a una persona inimputable\" conocer la condición de inimputable del sujeto utilizado, no requiere declaración judicial previa"
+   },
+   "chars": 7897
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2914,
+  "cache_creation_input_tokens": 32164,
+  "cache_read_input_tokens": 42762
+ },
+ "usd": 0.0591,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

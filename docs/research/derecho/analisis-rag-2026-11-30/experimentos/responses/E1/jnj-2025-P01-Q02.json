@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q02",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa distinción entre derechos fundamentales generales y especiales proviene de la teoría de los derechos fundamentales (Alexy, Bernal Pulido), y el Tribunal Constitucional peruano la ha recogido. Los derechos generales, como el libre desarrollo de la personalidad, funcionan como cláusulas residuales o subsidiarias. Protegen toda acción o conducta que no esté amparada por un derecho específico. Por eso se aplican solo cuando ningún derecho especial cubre la conducta.\n\n- **Norma:** el artículo 2, inciso 1 de la Constitución Política del Perú de 1993 reconoce el derecho de toda persona \"a la vida, a su identidad, a su integridad moral, psíquica y física y a su libre desarrollo y bienestar\". El libre desarrollo se entiende como la libertad general de actuación del individuo, que es el derecho general de libertad.\n- **Jurisprudencia:** el Tribunal Constitucional ha reconocido el libre desarrollo de la personalidad como un derecho de carácter residual o general de libertad, por ejemplo en la STC Exp. N.° 2868-2004-AA/TC y en la STC Exp. N.° 0032-2010-PI/TC. Su fundamento se halla en el artículo 2.1 de la Constitución y en la dignidad de la persona (art. 1).\n\nLas demás alternativas son derechos especiales, con un objeto de protección específico y autónomo:\n- **A)** La integridad personal protege la integridad física, psíquica y moral (art. 2.1).\n- **B)** La identidad protege los rasgos y atributos propios de la persona (art. 2.1).\n- **D)** La vida protege la existencia misma (art. 2.1).",
+ "usage": {
+  "input_tokens": 294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 612,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

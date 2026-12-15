@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q52",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa Ley General de Sociedades (Ley 26887) regula las modalidades de aumento de capital en el art. 202. Estas son: nuevos aportes, capitalización de créditos contra la sociedad, capitalización de utilidades, de reservas o de primas de capital, y conversión de obligaciones en acciones.\n\n- **C) Es la falsa.** En la capitalización de resultados acumulados, reservas o primas de capital (art. 202 LGS), el aumento se hace con cargo a recursos que ya forman parte del patrimonio de la sociedad. Las acciones nuevas o el mayor valor nominal se atribuyen a los accionistas existentes en proporción a su participación. No ingresan nuevos accionistas y la estructura accionaria se mantiene.\n\n- **A) Es verdadera.** En la oferta pública de acciones con derecho a voto pueden suscribir terceros. Los accionistas tienen derecho de suscripción preferente (art. 207), pero ese derecho puede no ejercerse o no aplicar según el caso. La oferta pública está dirigida al público, por lo que pueden ingresar nuevos accionistas.\n\n- **B) Es verdadera.** Al capitalizar créditos de terceros (art. 206), el acreedor puede convertirse en accionista. El art. 207 prevé el derecho de preferencia de los accionistas, pero el acreedor puede ingresar.\n\n- **D) Es verdadera.** En la fusión por absorción (arts. 344 y ss.), la absorbente emite acciones a favor de los socios de la sociedad absorbida. Estos ingresan como nuevos accionistas de la absorbente.\n\n- **E) Es verdadera.** En la conversión de obligaciones en acciones (art. 202 y art. 316 y ss. sobre obligaciones), los obligacionistas, que son terceros, pasan a ser accionistas.\n\nPor tanto, la alternativa falsa es la **C**.",
+ "usage": {
+  "input_tokens": 343,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 677,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q35",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Norma aplicable:** artículo 78 del Código Penal peruano (Decreto Legislativo N.° 635). Según este artículo, la acción penal se extingue:\n\n1. Por muerte del imputado, **prescripción**, amnistía y derecho de gracia.\n2. Por autoridad de cosa juzgada.\n3. En los casos en que solo procede la acción privada, además por desistimiento o transacción.\n\nLos artículos 80 y siguientes del mismo Código regulan los plazos de la prescripción.\n\n**Por qué se descartan las demás alternativas:**\n- **A)** El Código no prevé la conciliación como causa de extinción en toda clase de delitos. Los mecanismos consensuados, como el principio de oportunidad del art. 2 del Código Procesal Penal, solo proceden en supuestos específicos.\n- **C)** El pago de la reparación civil no extingue por sí mismo la acción penal. Puede ser requisito de otras figuras, como el principio de oportunidad o la rehabilitación, pero no figura en el art. 78.\n- **D)** El desistimiento extingue la acción solo en los delitos de **acción privada** (art. 78, inc. 3), no en los de acción pública.",
+ "usage": {
+  "input_tokens": 245,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 557,
+  "output_tokens_details": {
+   "thinking_tokens": 135
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 135,
+ "stop_reason": "end_turn"
+}

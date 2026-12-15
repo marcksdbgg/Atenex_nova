@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q03",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación (con reservas):** Mi respuesta se apoya en el Código Procesal Civil, art. 190, y no pude verificar la redacción exacta de la alternativa C.\n\n- El art. 190 del Código Procesal Civil dice que los medios probatorios deben referirse a los hechos y a la costumbre cuando esta sustenta la pretensión. Eso respalda las alternativas A y B, es decir, los hechos afirmados y el Derecho consuetudinario afirmado.\n- Para la alternativa C, el Código Civil, art. 2051, permite probar la existencia y el contenido del Derecho extranjero. Esa lógica se extiende a la norma de Derecho Internacional y a su vigencia. No encontré en el Código Procesal Civil un texto que mencione expresamente \"Derecho Internacional\" ni \"plazo de vigencia\".\n- Como A y B son correctas y C responde a esa lógica, la alternativa que las reúne es D, \"Todas las anteriores\". Elegí D porque ninguna otra opción combina A y B.",
+ "usage": {
+  "input_tokens": 253,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1942,
+  "output_tokens_details": {
+   "thinking_tokens": 1574
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1574,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q52",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa alternativa falsa es la C. En la capitalización de resultados acumulados (utilidades), reservas o primas de capital no entra ningún aporte externo. Solo se transforma patrimonio ya existente de la sociedad en capital social. Las acciones nuevas, o el mayor valor nominal de las existentes, se atribuyen a los accionistas actuales en proporción a su participación. La estructura accionaria no cambia y no ingresan nuevos accionistas. Esto se desprende del régimen de aumento de capital de la Ley General de Sociedades (Ley 26887), en particular de sus arts. 201 y ss., entre ellos el art. 202 sobre modalidades de aumento. Cito de memoria y sin verificar el texto, así que conviene confirmar la numeración exacta.\n\nLas demás alternativas sí pueden traer nuevos accionistas:\n\n- **A)** En el aumento por nuevos aportes mediante oferta pública, terceros suscriben las acciones nuevas (LGS, arts. 202 y ss., sobre aumento por nuevos aportes y suscripción preferente). La oferta pública además se rige por la Ley del Mercado de Valores.\n- **B)** En la capitalización de créditos, los acreedores terceros se convierten en accionistas (LGS, régimen de aumento por capitalización de créditos, arts. 202 y ss.).\n- **D)** En la fusión por absorción, los accionistas de la sociedad absorbida pasan a ser accionistas de la absorbente, que emite acciones en canje (LGS, arts. 344 y ss.).\n- **E)** En la conversión de obligaciones en acciones, los obligacionistas pasan a ser accionistas (LGS, arts. 202 y ss. sobre aumento de capital por conversión de obligaciones, y arts. 304 y ss. sobre obligaciones convertibles).",
+ "usage": {
+  "input_tokens": 343,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2549,
+  "output_tokens_details": {
+   "thinking_tokens": 1894
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1894,
+ "stop_reason": "end_turn"
+}

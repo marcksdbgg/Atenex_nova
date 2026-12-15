@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** En el Código Civil peruano de 1984, el mutuo se rige por la libertad de forma (art. 143 CC), de modo que no exige escritura pública ni una solemnidad para su validez. El art. 1649 (forma del mutuo) dispone que, cuando el valor del bien exceda de 5 UIT, el contrato debe constar por escrito. Esa exigencia opera como forma *ad probationem*, es decir, como medio de prueba y no como requisito de validez. Esta cita del art. 1649 la hago de memoria y conviene verificarla en el texto del Código.\n\nPor eso son incorrectas las alternativas A y C, que exigen escritura pública o solemnidad. La D es inexacta, porque sí se privilegia la prueba escrita para montos mayores.",
+ "usage": {
+  "input_tokens": 273,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1942,
+  "output_tokens_details": {
+   "thinking_tokens": 1663
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1663,
+ "stop_reason": "end_turn"
+}

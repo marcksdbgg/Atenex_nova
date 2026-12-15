@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q22",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nElegí A por memoria, sin haber verificado el texto exacto del reglamento, así que conviene confirmarlo. El Fiscal de Prevención del Delito actúa conforme al art. 159 de la Constitución y a la Ley Orgánica del Ministerio Público (D. Leg. 052). Su función preventiva se rige por el Reglamento de las Fiscalías de Prevención del Delito, aprobado por el Ministerio Público.\n\nSegún recuerdo, ese reglamento establece que, si el fiscal archiva la acción preventiva, la decisión se notifica a los interesados. Estos pueden cuestionarla con un recurso de elevación de actuados dentro de 3 días hábiles, y el superior jerárquico resuelve si confirma el archivo u ordena continuar la acción.\n\nDescarto B porque el plazo de 5 días corresponde a la queja de elevación de actuados del proceso penal (art. 334.5 del Código Procesal Penal). La acción preventiva no es una investigación penal, así que esa norma no le aplica. Descarto C porque presentar una nueva denuncia no es un medio impugnatorio.",
+ "usage": {
+  "input_tokens": 551,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1258,
+  "output_tokens_details": {
+   "thinking_tokens": 860
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 860,
+ "stop_reason": "end_turn"
+}

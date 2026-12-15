@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q06",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El feminicidio está regulado en el artículo 108-B del Código Penal, modificado por el D. Leg. 1323 y la Ley 30819. Sanciona a quien \"mata a una mujer **por su condición de tal**\" en contextos de violencia familiar, coacción, hostigamiento o acoso sexual, abuso de poder o confianza, o cualquier forma de discriminación contra la mujer. Esto es así con independencia de que exista o haya existido relación conyugal o de convivencia con el agente.\n\nEl Acuerdo Plenario N.º 001-2016/CJ-116 de la Corte Suprema precisa que lo que distingue al feminicidio del homicidio (art. 106) y del parricidio (art. 107) no es solo que la víctima sea mujer (B) ni que exista un vínculo sentimental (C). Lo central es que la muerte se produzca como manifestación de violencia de género, es decir, en un contexto de dominación, discriminación o subordinación de la mujer, que es el grupo especialmente protegido. Por eso la alternativa A es la correcta. La D no corresponde al tipo penal.\n\nEn el caso propuesto, además, Fabricio retuvo a su esposa para proteger a la prima y la muerte fue accidental. No hay dolo ni violencia de género, por lo que no se configura feminicidio.",
+ "usage": {
+  "input_tokens": 588,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 894,
+  "output_tokens_details": {
+   "thinking_tokens": 425
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 425,
+ "stop_reason": "end_turn"
+}

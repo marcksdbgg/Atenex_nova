@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q54",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **Oposición ante notario.** El artículo 6 de la Ley 26662, modificado por la Ley 32377, exige el consentimiento unánime de los interesados. Si alguno manifiesta oposición en cualquier momento, el notario debe suspender inmediatamente su actuación y remitir lo actuado al juez, bajo responsabilidad [a2][p5]. Por eso el notario no puede continuar la facción de inventarios y la oposición queda para el juez. En el proceso judicial, en cambio, el trámite sigue ante el juez, que puede resolver la contradicción [p16]. Esa es la diferencia que afirma A.\n- **Por qué B es falsa.** La exigencia de acreditar la oposición con los documentos del artículo 834 del Código Procesal Civil se refiere solo a la sucesión intestada [a2]. Además, el notario no declara inadmisibilidades en los inventarios: ante oposición debe remitir lo actuado.\n- **Por qué C es falsa.** En sede notarial, si los bienes están en distintos lugares, es competente el notario del lugar de cualquiera de ellos o ante quien se presentó la petición. Queda autorizado para ejercer función fuera de los límites de su provincia [p4]. Por tanto, la competencia territorial no es igual en ambas sedes [conocimiento propio].\n- **Por qué D es falsa.** Que ambos procedimientos sean no contenciosos no significa que no haya diferencias. Por ejemplo, el plazo para incluir bienes en sede notarial llega hasta la diligencia de inventario [p10], y en sede judicial hasta el día de la audiencia [a3].",
+ "usage": {
+  "input_tokens": 13861,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 919,
+  "output_tokens_details": {
+   "thinking_tokens": 342
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 342,
+ "stop_reason": "end_turn"
+}

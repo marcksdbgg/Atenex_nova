@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q04",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Por qué A es la afirmación incorrecta.** En la compraventa por extensión o cabida, que la cantidad real sea menor que la indicada no se trata como incumplimiento que permita resolver el contrato. El Código Civil prevé dos remedios propios:\n\n- **Ajuste del precio (art. 1574):** el vendedor devuelve el precio de lo que falta.\n- **Rescisión (art. 1575):** si la diferencia supera un décimo de lo indicado en el contrato, el comprador puede rescindirlo.\n\nLa rescisión (art. 1370) supone una causa existente al celebrar el contrato. La resolución (art. 1371) supone una causa sobreviniente, como el incumplimiento. Aquí la diferencia de cabida existía desde la celebración, por eso el remedio es la rescisión y no la resolución.\n\n**Las demás alternativas son correctas:**\n\n- **B:** reproduce el art. 1574. El comprador paga lo que se halle de más y el vendedor devuelve el precio de lo que se halle de menos.\n- **C:** corresponde al art. 1575, aunque su redacción es imprecisa. Si la diferencia excede un décimo, el comprador puede elegir entre ajustar el precio o rescindir el contrato.\n- **D:** reproduce el art. 1576. Si el comprador no puede pagar de inmediato el exceso, el vendedor debe darle un plazo no menor de treinta días.",
+ "usage": {
+  "input_tokens": 558,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1018,
+  "output_tokens_details": {
+   "thinking_tokens": 519
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 519,
+ "stop_reason": "end_turn"
+}

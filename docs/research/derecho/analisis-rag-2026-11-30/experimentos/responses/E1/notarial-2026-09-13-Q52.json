@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q52",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Según la Constitución Política del Perú (art. 127, segundo párrafo, que cito de memoria), el Presidente de la República puede encargar a otro ministro la cartera de un ministro que está impedido temporalmente, por ejemplo por enfermedad. Ese encargo es temporal y no puede pasar de 30 días.\n\nUn encargo de 45 días excede ese plazo y por eso no es constitucional.\n\nLas demás alternativas no corresponden:\n- **A)** Falla porque sí existe un límite de tiempo.\n- **C)** Falla porque el encargo no requiere autorización del Congreso.\n- **D)** Falla porque la facultad de encargar la ejerce el Presidente de la República, no el Consejo de Ministros.\n\nNo pude verificar el texto exacto del artículo, así que conviene contrastarlo con la Constitución antes del examen.",
+ "usage": {
+  "input_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1552,
+  "output_tokens_details": {
+   "thinking_tokens": 1243
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1243,
+ "stop_reason": "end_turn"
+}

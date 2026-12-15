@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q18",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El artículo 2014 del Código Civil protege al tercero que adquiere a título oneroso, de buena fe, de quien aparece en el registro con facultades para otorgar el derecho. Su derecho se mantiene aunque después se anule el del otorgante por causas que no consten en los asientos registrales [a1].\n- Ana tiene un título de propiedad inscrito y el demandado pretende oponerle un derecho de posesión derivado de un arrendamiento otorgado por otro titular registral. Para que ese derecho prevalezca frente al propietario inscrito, el demandado tiene que ampararse en la fe pública registral. De lo contrario, su documento privado no desplaza al título inscrito [a1][conocimiento propio: doctrina del IX Pleno Casatorio sobre reivindicación].\n- Esa protección no le alcanza. La buena fe se presume solo mientras no se pruebe que conocía la inexactitud del registro [a1]. Aquí quedó acreditado que sabía que el derecho de su arrendador había sido anulado, y la demanda de nulidad estaba anotada antes de la fecha cierta de su contrato. Un documento privado solo adquiere fecha cierta y eficacia en el proceso conforme al art. 245 del TUO del CPC [a2].\n- A es incorrecta: si el poseedor quiere oponer su posesión a un propietario con título inscrito, sí debe ampararse en la fe registral.\n- B es incorrecta: la validez de un documento privado no basta frente a un título inscrito ni frente a la fe registral.\n- D es incorrecta: la reivindicación supone el poder jurídico de reivindicar un bien del que es dueño (art. 923) [a3]. Pero el resultado depende también de si el demandado puede oponer un título protegido por la fe registral, de modo que no basta el título inscrito por sí solo.",
+ "usage": {
+  "input_tokens": 13669,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1654,
+  "output_tokens_details": {
+   "thinking_tokens": 1009
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1009,
+ "stop_reason": "end_turn"
+}

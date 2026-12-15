@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q13",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa pregunta alude a los «dos apartados» del **artículo 11 de la Declaración Universal de los Derechos Humanos (1948)**:\n\n- **Art. 11.1 – Presunción de inocencia:** toda persona acusada de delito tiene derecho a que se presuma su inocencia mientras no se pruebe su culpabilidad, conforme a ley y en juicio público con todas las garantías necesarias para su defensa.\n- **Art. 11.2 – Legalidad penal:** nadie será condenado por actos u omisiones que no eran delictivos según el derecho nacional o internacional al momento de cometerse. Tampoco se impondrá una pena más grave que la aplicable entonces (*nullum crimen, nulla poena sine lege*, con irretroactividad de la ley penal desfavorable).\n\n**Correspondencia en el derecho peruano:**\n\n- **Constitución Política del Perú, art. 2, inc. 24, literal e):** presunción de inocencia.\n- **Constitución, art. 2, inc. 24, literal d):** legalidad penal.\n- **Código Penal, art. II del Título Preliminar:** legalidad.\n- **Código Procesal Penal, art. II del Título Preliminar:** presunción de inocencia.\n- **Cuarta Disposición Final y Transitoria de la Constitución:** los derechos fundamentales se interpretan conforme a la DUDH.\n\n**Descarte de las demás alternativas:**\n\n- **A)** La publicidad registral es un principio del derecho registral, no una garantía penal.\n- **B)** La retroactividad benigna no figura en el art. 11 DUDH. Está en el art. 15 del PIDCP y en el art. 103 de la Constitución.\n- **D)** La oralidad no aparece en el art. 11, y la discrecionalidad judicial no es un límite al poder punitivo.",
+ "usage": {
+  "input_tokens": 298,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 795,
+  "output_tokens_details": {
+   "thinking_tokens": 146
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 146,
+ "stop_reason": "end_turn"
+}

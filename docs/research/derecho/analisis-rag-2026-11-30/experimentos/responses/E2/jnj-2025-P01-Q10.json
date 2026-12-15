@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q10",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación (Código Civil peruano):**\n\n- **Art. 926 CC:** las restricciones a la propiedad establecidas por pacto son válidas. Para que surtan efecto frente a terceros, deben inscribirse en el registro respectivo. Por eso el pacto de no destinar el inmueble a restaurante obliga a Pablo como parte del contrato. Si Juan quiere oponerlo a un futuro comprador del bien, debe inscribirlo en el Registro de Predios.\n\n- **Art. 1361 CC:** los contratos son obligatorios en cuanto se haya expresado en ellos. Esto refuerza que Pablo queda vinculado. Por ello la alternativa **D** es incorrecta: la falta de inscripción solo impide oponer el pacto a terceros, no lo vuelve ineficaz entre las partes.\n\n- **Art. 882 CC:** no puede establecerse por acto jurídico la prohibición de enajenar o gravar, salvo que la ley lo permita. Por eso la alternativa **B** es incorrecta, ya que no podría pactarse que el bien no sea vendido posteriormente.\n\n- **Art. 923 CC:** el derecho de propiedad se ejerce dentro de los límites de la ley, y el art. 926 admite expresamente las limitaciones convencionales. Esta restricción es parcial, temporal (20 años) y responde a un interés legítimo. No vacía el contenido del derecho de propiedad, por lo que no resulta inconstitucional, y la alternativa **A** es incorrecta.",
+ "usage": {
+  "input_tokens": 560,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 671,
+  "output_tokens_details": {
+   "thinking_tokens": 132
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 132,
+ "stop_reason": "end_turn"
+}

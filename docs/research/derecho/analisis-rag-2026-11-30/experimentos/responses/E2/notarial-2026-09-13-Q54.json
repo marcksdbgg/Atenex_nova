@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q54",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación:**\n\n- **Sede notarial (Ley 26662, Ley de Competencia Notarial en Asuntos No Contenciosos).** El art. 6 exige el consentimiento unánime de los interesados. Si alguno se opone en cualquier momento del trámite, el notario debe suspender de inmediato su actuación y remitir lo actuado al juez competente, bajo responsabilidad. La facción de inventarios notarial está sujeta a esta regla. Por tanto, si hay oposición, el notario no puede continuar.\n\n- **Sede judicial (Código Procesal Civil, arts. 763 y siguientes, proceso no contencioso).** La oposición no obliga al juez a abandonar el inventario. Las controversias, como la exclusión de bienes, se resuelven dentro del propio proceso o en la vía que la ley establece, porque el juez tiene jurisdicción para resolverlas.\n\n**Por qué se descartan las demás alternativas:**\n\n- **B:** Atribuye al notario la facultad de valorar la documentación del opositor y declarar la inadmisibilidad. Eso es una función jurisdiccional que el notario no tiene. No me consta que la Ley 32377 haya eliminado la regla de suspensión por oposición del art. 6 de la Ley 26662, por lo que conviene verificar su texto.\n- **C:** Plantea una limitación territorial común que no constituye la diferencia relevante.\n- **D:** Es cierto que ambos trámites son no contenciosos, pero eso no los iguala: difieren precisamente en cómo se trata la oposición.",
+ "usage": {
+  "input_tokens": 447,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1346,
+  "output_tokens_details": {
+   "thinking_tokens": 794
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 794,
+ "stop_reason": "end_turn"
+}

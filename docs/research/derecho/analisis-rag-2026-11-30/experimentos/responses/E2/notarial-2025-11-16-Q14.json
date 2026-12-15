@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q14",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\nCuando un certificado compendioso es oscuro o impreciso, el defecto no se corrige primero en apelación. Antes debe pedirse su **aclaración al mismo servidor o certificador que lo expidió**. Solo si esa aclaración se deniega o resulta insatisfactoria, queda habilitado el recurso de apelación ante el Tribunal Registral.\n\nSi el usuario apela directamente, sin haber pedido antes la aclaración, el Tribunal Registral declara **improcedente** la apelación. Además, deriva el escrito al certificador para que lo trate como solicitud de aclaración y se pronuncie sobre ella, en aplicación del principio de informalismo.\n\n**Sustento normativo**\n\n- **Reglamento del Servicio de Publicidad Registral** (Resolución N.° 281-2015-SUNARP/SN). Regula la aclaración previa de los certificados como requisito para recurrir. Por la temática, la regulación se ubicaría en la zona de los artículos 132 a 135, pero no tengo certeza de la numeración exacta; conviene verificar el artículo preciso en el texto del reglamento.\n- **Criterio reiterado del Tribunal Registral** en sus Plenos sobre publicidad formal: es improcedente la apelación contra un certificado compendioso sin aclaración previa, y el escrito se deriva al certificador. No puedo citar con seguridad el número del Pleno ni del precedente.\n- **TUO de la Ley N.° 27444** (D.S. 004-2019-JUS), de aplicación supletoria: principio de informalismo (art. IV, num. 1.6, del Título Preliminar) y reconducción del escrito según su verdadero carácter (art. 223), que justifican derivar el escrito en lugar de rechazarlo sin más.\n\n**Por qué se descartan las demás**\n\n- **A y B:** la apelación no puede ser fundada porque falta el requisito previo de la aclaración.\n- **C:** no corresponde declarar procedente la apelación.\n- **E:** no existe cosa decidida que obligue a acudir al proceso contencioso-administrativo, pues la vía administrativa aún no está agotada.",
+ "usage": {
+  "input_tokens": 630,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1291,
+  "output_tokens_details": {
+   "thinking_tokens": 534
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 534,
+ "stop_reason": "end_turn"
+}

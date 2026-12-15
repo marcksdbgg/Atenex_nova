@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q20",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: B**\n\nLa alternativa B es incorrecta porque altera el último enunciado del **artículo 36 de la Constitución Política del Perú de 1993**. Este dispone: «El Estado reconoce el asilo político. Acepta la calificación del asilado que otorga el gobierno asilante. En caso de expulsión, **no se entrega** al asilado al país cuyo gobierno lo persigue». La alternativa dice «se entrega», lo cual contradice el texto constitucional y el principio de no devolución.\n\nLas demás alternativas reproducen correctamente la Constitución:\n\n- **A)** Es el **artículo 32**, que enumera las materias que pueden someterse a referéndum y las que no.\n- **C)** Es el **artículo 35**, cuyo último párrafo fue incorporado por la Ley 30905 (2019). Dispone que el financiamiento de las organizaciones políticas puede ser público y privado, y que se rige por ley conforme a criterios de transparencia y rendición de cuentas.\n- **D)** Es el **artículo 37**, que regula la extradición: la concede el Poder Ejecutivo previo informe de la Corte Suprema, conforme a la ley, los tratados y el principio de reciprocidad.",
+ "usage": {
+  "input_tokens": 525,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1111,
+  "output_tokens_details": {
+   "thinking_tokens": 686
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 686,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q22",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación (Código Procesal Civil peruano):**\n\n- **B es correcta.** El **art. 235 del CPC** define como documento público:\n  1. el otorgado por funcionario público en ejercicio de sus atribuciones;\n  2. la escritura pública y demás documentos otorgados ante o por notario público, según la ley de la materia.\n\n  La alternativa añade los documentos a los que una ley especial atribuye esa condición. Esto es coherente con el propio artículo y con su desarrollo legislativo. No he podido confirmar el texto exacto del inciso que contempla ese supuesto.\n\n- **A es incorrecta.** Según el **art. 245 del CPC**, el documento privado no tiene fecha cierta desde su elaboración. Solo produce eficacia jurídica como tal en el proceso desde que ocurre alguno de estos supuestos:\n  - la muerte del otorgante;\n  - su presentación ante funcionario público;\n  - su presentación ante notario para certificar la fecha o legitimar las firmas;\n  - la difusión a través de un medio público de fecha determinada;\n  - otros casos análogos.\n\n- **C es incorrecta.** El reconocimiento recae sobre **documentos privados** (**arts. 252 y siguientes del CPC**). El documento público goza de presunción de autenticidad y no requiere reconocimiento.\n\n- **D es incorrecta.** El **art. 236 del CPC** define el documento privado precisamente como el que no tiene las características del público. Su eficacia probatoria plena puede requerir reconocimiento u otras actuaciones procesales. Además, la legalización o certificación de un documento privado no lo convierte en público.",
+ "usage": {
+  "input_tokens": 370,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 812,
+  "output_tokens_details": {
+   "thinking_tokens": 235
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 235,
+ "stop_reason": "end_turn"
+}

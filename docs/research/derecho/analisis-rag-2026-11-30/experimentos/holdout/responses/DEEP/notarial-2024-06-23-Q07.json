@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-06-23-Q07",
+ "text": "Respuesta: D\n\n**Punto decisivo.** El artículo 58 de la Constitución enumera como áreas separadas de actuación estatal «promoción de empleo, salud, educación, seguridad, servicios públicos e infraestructura». La educación y los «servicios públicos» aparecen como categorías distintas. Si la educación ya fuera un servicio público, nombrarla aparte sería redundante, y la interpretación útil descarta esa lectura. La pregunta pide lo que «debe entenderse» desde esa segunda oración, y esa lectura conduce a D.\n\n**Por qué no A, B ni C.**\n- Nada en el artículo 58 hace depender la calificación de que el Estado preste el servicio (B) o lo regule (C). El texto citado no contiene esos criterios.\n- Los artículos 13 y 15 tratan la educación como derecho y como libertad de enseñanza. Reconocen el derecho de toda persona a promover y conducir instituciones educativas. No la tratan como servicio público en sentido estricto.\n\n**Reserva.** Esta es la parte más débil de la respuesta. La Ley General de Educación (Ley 28044) y la Ley 28988 llaman «servicio público» a la educación, y el Tribunal Constitucional ha usado esa expresión en algunas sentencias. No pude verificar en las fuentes el texto del artículo 4 de la Ley 28044, así que esos datos vienen de mi memoria. La clave oficial podría haberse apoyado en esa calificación legal. Aun así, la pregunta se limita al texto del artículo 58, y esa lectura sustenta D.\n\n**Fuente:** Constitución, artículos 58, 13 y 15, interpretados de forma literal y sistemática.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "educación servicio público artículo 58 Constitución economía social de mercado Estado actúa principalmente educación servicios públicos"
+   },
+   "chars": 7712
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Constitucional educación es un servicio público prestado por el Estado o particulares Ley General de Educación 28044 artículo 4"
+   },
+   "chars": 7603
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "la educación no es un servicio público sino servicio de interés público; actividad de libre iniciativa privada, artículo 58 Constitución"
+   },
+   "chars": 7920
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "STC educación servicio público libertad de enseñanza libertad de empresa instituciones educativas privadas fines de lucro"
+   },
+   "chars": 7958
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 28044 Artículo 4 Gratuidad de la educación \"La educación es un servicio público\" cuando lo provee el Estado es gratuita"
+   },
+   "chars": 7588
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3528,
+  "cache_creation_input_tokens": 34341,
+  "cache_read_input_tokens": 69570
+ },
+ "usd": 0.0675,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

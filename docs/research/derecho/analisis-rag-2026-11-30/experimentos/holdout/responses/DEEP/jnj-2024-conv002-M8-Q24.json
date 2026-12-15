@@ -1,0 +1,32 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q24",
+ "text": "Respuesta: C\n\nEl hecho es cohecho pasivo propio en el ejercicio de la función policial. Un policía solicita S/ 200 para omitir un acto contrario a sus obligaciones, que es no intervenir al conductor ni a su vehículo. Eso encaja en el segundo párrafo del art. 395-A del Código Penal, que prevé pena de 6 a 10 años «e inhabilitación conforme a los incisos 1, 2 y 8 del artículo 36». El texto vigente al 21/07/2024 tenía la misma redacción en este punto. El D. Leg. 1688 (octubre de 2024) solo lo reformó después.\n\n- **Es principal, no accesoria.** El propio tipo penal conmina la inhabilitación junto con la pena privativa de libertad. La accesoria del art. 39 solo opera cuando el tipo no la prevé, así que se descartan B y D.\n- **Es temporal, no definitiva.** El art. 38, modificado por la Ley 31178, fija la inhabilitación principal de 6 meses a 10 años. Solo exceptúa la incapacidad definitiva de los numerales 6, 7 y 9 del art. 36, y los supuestos del art. 426, del art. 4-A del D. Ley 25475 y de los arts. 1 a 4 del D. Leg. 1106. Los incisos 1, 2 y 8 del art. 36, que son los del art. 395-A, no están entre esos numerales.\n- **El art. 426 no lo vuelve definitivo.** Su segundo párrafo eleva la inhabilitación principal a 5-20 años para los arts. 382 a 401. La lista enumera el 395 pero no el 395-A. Aun si se aplicara por analogía, ese tramo sigue siendo temporal. La perpetuidad exige agravantes que el caso no presenta: organización criminal, programas sociales o de apoyo, calamidad pública o afectación de la defensa nacional.\n\nPor tanto, a Romano le corresponde una inhabilitación principal temporal (arts. 36, 38, 395-A y 426 del Código Penal).",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "426"
+   },
+   "chars": 1156
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "395-A"
+   },
+   "chars": 1592
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1672,
+  "cache_creation_input_tokens": 21388,
+  "cache_read_input_tokens": 19527
+ },
+ "usd": 0.0371,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

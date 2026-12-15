@@ -1,0 +1,40 @@
+{
+ "case_id": "notarial-2024-10-13-Q37",
+ "text": "Respuesta: D\n\n- **D es correcta.** El art. 45-B del Código Civil (incorporado por el D. Leg. 1384), numeral 4, dispone que las personas con capacidad de ejercicio restringida del numeral 9 del art. 44 contarán con los apoyos y salvaguardias establecidos judicialmente, conforme al art. 659-E. Ese numeral 9 comprende a quienes están en estado de coma y no designaron apoyo con anterioridad. El numeral 3 del art. 45-B regula aparte a quienes sí lo designaron antes: mantienen el apoyo ya designado. No contrasté el texto del art. 44 numeral 9; lo cito por conocimiento propio y por los análisis previos.\n- **A es incorrecta.** El art. 659-B establece que el apoyo no tiene facultades de representación, salvo que la persona o el juez (en el caso del 659-E) las establezca expresamente. Por eso no actúa sin más como representante legal.\n- **B es incorrecta.** El art. 659-C permite que los apoyos recaigan en una o más personas naturales, en instituciones públicas o en personas jurídicas sin fines de lucro, especializadas y registradas. La designación no se limita a personas naturales.\n- **C es incorrecta.** El art. 659-G atribuye esa definición a las salvaguardias, es decir, las medidas para garantizar el respeto de los derechos, la voluntad y las preferencias de la persona. El art. 659-B define los apoyos como formas de asistencia para facilitar el ejercicio de derechos.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "45-B"
+   },
+   "chars": 963
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "659-C"
+   },
+   "chars": 375
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "659-G"
+   },
+   "chars": 820
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1330,
+  "cache_creation_input_tokens": 17829,
+  "cache_read_input_tokens": 16275
+ },
+ "usd": 0.0306,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

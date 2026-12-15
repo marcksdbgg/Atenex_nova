@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q37",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El Perú no proscribe la condena al absuelto (queda descartada la A). Cuando la Sala Superior revoca una absolución y condena por primera vez, el Código Procesal Penal (art. 425, en la redacción dada por el Decreto Legislativo 1604, de diciembre de 2023) permite impugnar esa condena mediante recurso de apelación ante la Sala Penal de la Corte Suprema. Cito esta redacción de memoria y no he podido contrastar el texto exacto del inciso.\n\nCon ello se protege el derecho a recurrir el fallo ante juez o tribunal superior (art. 8.2.h de la Convención Americana sobre Derechos Humanos, caso *Mohamed vs. Argentina*, y art. 139.6 de la Constitución, sobre la pluralidad de instancia). Así, el condenado no queda limitado a una casación que solo revisa cuestiones formales, que es justo lo que alega la defensa.\n\nLas demás alternativas son incorrectas:\n- **B:** limita al condenado a la casación, que no revisa los hechos ni la prueba.\n- **C:** la queja procede contra la denegatoria de un recurso, y aquí no hay denegatoria.",
+ "usage": {
+  "input_tokens": 621,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1078,
+  "output_tokens_details": {
+   "thinking_tokens": 650
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 650,
+ "stop_reason": "end_turn"
+}

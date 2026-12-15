@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q12",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa Ley N° 31112 establece el control previo de operaciones de concentración empresarial. Las operaciones que superan los umbrales deben notificarse y no pueden ejecutarse hasta que la Comisión las autorice (efecto suspensivo). Ejecutarlas sin esa autorización (*gun jumping*) es una infracción muy grave. La sanción es una multa (hasta 1000 UIT, con tope porcentual sobre los ingresos). Además, la Comisión puede dictar medidas correctivas, entre ellas ordenar revertir la operación o la desconcentración. [conocimiento propio]\n\nLas demás alternativas no corresponden:\n- **A)** La ley no prevé la nulidad absoluta como consecuencia. Los fragmentos sobre nulidad por orden público (art. 219.8 CC) se refieren al VIII Pleno Casatorio Civil sobre bienes conyugales y no tienen relación con esta materia. [p1], [p4]\n- **B)** La sanción la impone la autoridad administrativa de competencia, no un juez que suspenda los efectos. [conocimiento propio]\n- **D)** La derivación penal no es la consecuencia directa de realizar la operación sin autorización. El delito de abuso del poder económico, modificado por la Ley N° 31775, es una figura distinta. [p2]\n\nLos textos recuperados solo mencionan las leyes N° 31112 y N° 31775 como contexto y no traen el artículo sancionador. [p2]",
+ "usage": {
+  "input_tokens": 12988,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1022,
+  "output_tokens_details": {
+   "thinking_tokens": 504
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 504,
+ "stop_reason": "end_turn"
+}

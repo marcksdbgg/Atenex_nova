@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q38",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El artículo 200.2 de la Constitución dice que el amparo \"no procede contra normas legales\" [a1]. El Tribunal Constitucional no lo aplica de forma absoluta. En la STC 4677-2004-PA/TC (precedente vinculante) sostiene que la improcedencia se limita a las normas heteroaplicativas, cuya eficacia depende de un acto posterior de aplicación [p10].\n- Esa misma sentencia admite el amparo contra normas autoaplicativas, que afectan derechos desde su sola vigencia. En ese caso, previo control difuso, se declara la inaplicación de la norma al caso concreto [p14].\n- La restricción del artículo 200.2 debe leerse con criterio *pro actione*, para que nadie quede indefenso frente a una norma autoaplicativa [p14].\n- El control difuso permite preferir la Constitución sobre la norma inferior incompatible, solo para el caso concreto [a3][a4].\n\nDescarte de las demás alternativas:\n- A y D son falsas porque afirman una prohibición absoluta, que la jurisprudencia vinculante descarta para las normas autoaplicativas [p10][p14].\n- B es falsa porque la procedencia del amparo no es \"siempre y en todo caso\". Además, la ilegalidad de una norma se controla por la acción popular, no por el amparo [a1].",
+ "usage": {
+  "input_tokens": 13991,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 664,
+  "output_tokens_details": {
+   "thinking_tokens": 188
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 188,
+ "stop_reason": "end_turn"
+}

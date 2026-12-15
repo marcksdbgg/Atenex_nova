@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q18",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nNinguna alternativa refleja del todo el texto vigente, pero B es la menos incorrecta.\n\n- **Regla general:** el art. 91.1.a exige haber realizado el protesto para ejercitar las acciones cambiarias del art. 90 en los títulos sujetos a protesto. La falta de protesto es una causal de contradicción (art. 19.1.d) [a3][p17]. La consecuencia principal es entonces la pérdida de la vía cambiaria, no la nulidad del título.\n- **Matiz que contradice a B:** el art. 91.2 permite subsanar esa falta dentro de los plazos de prescripción del art. 96, mediante el reconocimiento judicial, expreso o ficto, del contenido y la firma del título [a3]. Además, el art. 91 se aplica a todas las acciones cambiarias del art. 90, de modo que la omisión no deja intacta la acción directa contra el aceptante. B refleja más bien la doctrina clásica y la lógica del art. 71.4, según la cual el protesto contra el obligado principal libera de hacerlo contra los demás [p16]. Por eso lo elijo solo como la alternativa más cercana.\n- **A es incorrecta:** el título no pierde su condición de título valor. Lo que se afecta es el ejercicio de la acción cambiaria, y esto se puede subsanar [a3].\n- **C es incorrecta:** la acción causal subsiste (art. 94.3) [p10]. Los plazos de prescripción son los del art. 96 y no hay una caducidad inmediata [a6].\n- **D es incorrecta:** el enriquecimiento sin causa solo procede cuando ya se extinguieron las acciones derivadas del título valor y no existe acción causal (art. 20), y no se inicia de forma automática [p11].",
+ "usage": {
+  "input_tokens": 15975,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1135,
+  "output_tokens_details": {
+   "thinking_tokens": 511
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 511,
+ "stop_reason": "end_turn"
+}

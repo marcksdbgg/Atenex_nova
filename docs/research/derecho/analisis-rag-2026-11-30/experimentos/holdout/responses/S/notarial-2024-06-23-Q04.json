@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q04",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento (Código Civil peruano, arts. 1574 a 1576, compraventa por extensión o cabida):**\n\n- **Art. 1574:** El vendedor debe entregar la cantidad indicada en el contrato. Si ello no es posible, el comprador paga lo que se halle de más y el vendedor devuelve el precio correspondiente a lo que se halle de menos. Esto confirma la alternativa B. También muestra que A es incorrecta: la consecuencia de la falta de cabida es un ajuste del precio, no la resolución del contrato.\n- **Art. 1575:** Si la diferencia entre la cantidad real y la indicada es mayor que un décimo, el comprador puede optar por pagar el mayor precio o por la rescisión, no por la resolución. Esto es lo que recoge C, con una redacción algo imprecisa pero sustancialmente conforme. Además, si el comprador no puede pagar de inmediato el precio del exceso, el vendedor debe concederle un plazo no menor de treinta días, como dice D.\n\n**Conclusión:** En A, el vendedor no incumple de modo resolutorio por entregar menos cabida. Lo que procede es la devolución del precio de lo faltante o, si la diferencia excede de un décimo, la rescisión según el art. 1575. Por eso A es la afirmación incorrecta.\n\nCito de memoria la numeración y el texto de los artículos. Conviene confirmarlos en el texto vigente del Código Civil.",
+ "usage": {
+  "input_tokens": 558,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2059,
+  "output_tokens_details": {
+   "thinking_tokens": 1545
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1545,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q17",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación (Código Civil peruano):**\n\n- **Forma del testamento.** El testamento ológrafo cumple las formalidades del **art. 707**: está escrito, fechado y firmado de puño y letra por el testador. El problema no está en la forma, sino en el contenido.\n\n- **Desheredación sin causal.** El **art. 746** define la desheredación como la privación de la legítima a un heredero forzoso, pero solo por las causales que establece la ley (**arts. 742 a 745**; para descendientes, **art. 744**). Además, el **art. 747** exige que el testador exprese la causal en el testamento o en otro instrumento público. Erick no indicó ninguna causal, por lo que la desheredación de Sofía carece de validez. Sofía, como hija, es heredera forzosa (**arts. 724 y 816**) y conserva su legítima. Esto afecta también la disposición de dejar todo a Juana, porque los bienes deben repartirse respetando la legítima de ambas hijas.\n\n**Por qué no las otras alternativas:**\n\n- **A)** Que el testamento sea un acto unilateral no permite al testador apartarse de las exigencias legales sobre la legítima y la desheredación.\n- **C)** El remedio para el heredero desheredado es la contradicción de la desheredación (**art. 750**). Esta acción presupone el problema de fondo, que es la falta de causal, señalado en B.\n- **D)** Viviana ya falleció, por lo que no es heredera y no tiene por qué figurar en el testamento.\n\nFanny, hija solo de Viviana, no es heredera de Erick, así que no altera el análisis.",
+ "usage": {
+  "input_tokens": 619,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1157,
+  "output_tokens_details": {
+   "thinking_tokens": 591
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 591,
+ "stop_reason": "end_turn"
+}

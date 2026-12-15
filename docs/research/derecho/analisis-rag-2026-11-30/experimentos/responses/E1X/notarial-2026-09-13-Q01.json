@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q01",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Constitución Política del Perú de 1993, art. 1:** la defensa de la persona humana y el respeto de su dignidad son el fin supremo de la sociedad y del Estado. De ahí viene el carácter inviolable de los derechos fundamentales.\n- **Art. 2:** reconoce los derechos a \"toda persona\", sin distinción de edad ni de ciudadanía. Esto sustenta su universalidad y descarta la B.\n- **Art. 3:** la enumeración de derechos no excluye otros de naturaleza análoga o fundados en la dignidad humana.\n- **Art. 44:** es deber primordial del Estado garantizar la plena vigencia de los derechos humanos.\n- **Art. 200:** el hábeas corpus y el amparo, que se tramitan ante el Poder Judicial (art. 138) y el Tribunal Constitucional (art. 202), son las garantías para protegerlos.\n\n**Por qué las otras son incorrectas:**\n\n- **A:** la Constitución es norma jurídica vinculante, no una sugerencia (arts. 38 y 51, y art. 1 del Título Preliminar del Código Procesal Constitucional, Ley 31307). Los derechos obligan a todos los órganos del Estado.\n- **B:** el art. 2 protege a \"toda persona\", incluidos menores de edad y extranjeros. Solo ciertos derechos políticos, como el sufragio, se vinculan a la ciudadanía (art. 30).\n- **D:** el art. 137 permite al Presidente decretar estados de excepción solo con acuerdo del Consejo de Ministros, por plazo determinado y dando cuenta al Congreso. Además, solo pueden restringirse o suspenderse los derechos que el propio artículo enumera. El art. 200 establece que el hábeas corpus y el amparo no se suspenden durante esos regímenes, de modo que subsiste el control judicial.",
+ "usage": {
+  "input_tokens": 335,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1365,
+  "output_tokens_details": {
+   "thinking_tokens": 694
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 694,
+ "stop_reason": "end_turn"
+}

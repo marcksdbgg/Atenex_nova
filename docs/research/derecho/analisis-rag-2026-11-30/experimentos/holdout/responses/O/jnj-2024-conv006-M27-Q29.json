@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q29",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\nEl delito de exposición de persona dependiente a peligro está en el **artículo 128 del Código Penal peruano** (Decreto Legislativo N.º 635, con sus modificatorias). Es un delito especial. Sanciona a quien expone a peligro la vida o la salud de una persona **colocada bajo su autoridad, dependencia, tutela, curatela o vigilancia**. Las modalidades son privarla de alimentos o cuidados indispensables, someterla a trabajos excesivos o inadecuados, abusar de los medios de corrección o disciplina, o cualquier acto análogo.\n\nSu elemento central es un **vínculo previo de sujeción o dependencia** entre autor y víctima, que coloca al autor en posición de garante de la vida o la salud de esta. En el caso no existe tal vínculo:\n\n- **La relación de arrendamiento no basta.** Entre arrendador y arrendatarios hay un vínculo contractual de naturaleza civil (artículos 1666 y siguientes del Código Civil), no de autoridad, dependencia ni vigilancia. La condición de extranjeros de los ocupantes no crea esa dependencia. Por eso se descarta la alternativa B.\n- **La vulnerabilidad no sustituye el vínculo.** Que cinco mujeres estén en avanzado estado de gestación las hace vulnerables, pero eso no suple la falta de relación de dependencia con el autor, que exige el tipo. Por eso se descarta la alternativa C.\n\nPor el principio de legalidad y la prohibición de analogía en materia penal (artículo II del Título Preliminar del Código Penal y artículo 2, inciso 24, literal d, de la Constitución), la conducta no puede subsumirse en el artículo 128. El desalojo podría analizarse en otros ámbitos, como un eventual desalojo irregular o una usurpación por vía de hecho, o en el plano civil, pero no configura este delito.",
+ "usage": {
+  "input_tokens": 612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 904,
+  "output_tokens_details": {
+   "thinking_tokens": 233
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 233,
+ "stop_reason": "end_turn"
+}

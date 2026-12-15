@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q18",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Si la tenencia de Ana se otorga a Alejandro, él puede pedir ante el Juzgado de Paz Letrado que Sandra contribuya con una pensión de alimentos. Esto es así por lo siguiente:\n\n- **Obligación alimentaria de ambos padres:** el Código de los Niños y Adolescentes (art. 93) y el Código Civil (arts. 235 y 474) establecen que ambos progenitores deben alimentar a sus hijos. Esa obligación subsiste aunque la tenencia la ejerza solo uno de ellos. El padre que ejerce la tenencia puede reclamar al otro su parte (CNA, arts. 92 y 160).\n- **Competencia del Juzgado de Paz Letrado:** el Código Procesal Civil (art. 547) le atribuye los procesos de alimentos cuando existe prueba indubitable del vínculo familiar. Aquí esa prueba es la partida de nacimiento de Ana.\n\n**Por qué no son correctas las otras opciones:**\n\n- **Opciones A y B:** la pérdida y la suspensión de la patria potestad (CNA, arts. 75 y 77, y Código Civil, arts. 462 y 463) son procesos propios del Juzgado de Familia, no del Juzgado de Paz Letrado.\n- **Opción D:** no puede ser correcta, porque incluye A y B.",
+ "usage": {
+  "input_tokens": 615,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2107,
+  "output_tokens_details": {
+   "thinking_tokens": 1619
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1619,
+ "stop_reason": "end_turn"
+}

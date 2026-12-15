@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv001-P8-Q29",
+ "text": "Respuesta: A\n\nNo pude recuperar el texto del D. Leg. 1192 con las herramientas, así que esta respuesta se apoya en el artículo 70 de la Constitución y en mi recuerdo de ese decreto.\n\n- **Constitución, art. 70:** el último párrafo dice que «hay acción ante el Poder Judicial para contestar el valor de la propiedad que el Estado haya señalado en el procedimiento expropiatorio». La vía judicial sirve, por tanto, para impugnar la tasación y el justiprecio.\n- **D. Leg. 1192 (Ley Marco de Adquisición y Expropiación de Inmuebles), según mi recuerdo del texto:** el sujeto pasivo solo puede cuestionar el valor de la tasación, ya sea en la vía arbitral o en el proceso contencioso administrativo. Aquí la MML excluyó de la tasación unos 5,000 m² por considerarlos derecho de vía. La Universidad puede discutir ese cálculo y la valorización de los 16,901.32 m² en ese proceso. Eso corresponde a la alternativa A.\n\nDescarto las demás:\n\n- **B:** la necesidad pública y la finalidad de la expropiación las declara una ley, conforme al art. 70 de la Constitución. Esa declaración no se discute en este proceso. Que el predio se destine a una obra ejecutada por un concesionario no vuelve irregular la expropiación.\n- **C:** según mi recuerdo del art. 20 del D. Leg. 1192, los gobiernos locales aprueban la ejecución de la expropiación por acuerdo de concejo. Así lo aprobó la MML con el Acuerdo de Concejo 249-MML. Además, la idoneidad de ese medio no forma parte del objeto limitado a la tasación. Los arts. 94 y 95 de la Ley Orgánica de Municipalidades confirman que el concejo acuerda el requerimiento de expropiación, pero no resuelven por sí solos qué instrumento aprueba la ejecución.\n- **D:** no hace falta pedir antes la desafectación del derecho de vía. La Universidad puede reclamar directamente en la impugnación de la tasación que se valoren todos los terrenos.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1192 expropiación proceso contencioso administrativo solo valor de tasación sujeto pasivo"
+   },
+   "chars": 8124
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "expropiación Universidad San Bautista Municipalidad Metropolitana de Lima derecho de vía Acuerdo de Concejo concesión"
+   },
+   "chars": 7503
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "expropiación Ley Marco de Adquisición y Expropiación de Inmuebles el sujeto pasivo puede cuestionar únicamente el valor de la tasación vía arbitral o judicial"
+   },
+   "chars": 7708
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "casación expropiación derecho de vía ordenanza 341-MML justiprecio contencioso administrativo universidad"
+   },
+   "chars": 7656
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "ejecución de la expropiación se aprueba por resolución ministerial, resolución del gobernador regional o acuerdo de concejo municipal; controversia valor de tasación proceso contencioso administrativo"
+   },
+   "chars": 7795
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2962,
+  "cache_creation_input_tokens": 35596,
+  "cache_read_input_tokens": 71556
+ },
+ "usd": 0.0665,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

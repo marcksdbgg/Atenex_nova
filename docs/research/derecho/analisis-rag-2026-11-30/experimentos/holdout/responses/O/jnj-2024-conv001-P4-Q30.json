@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q30",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Por qué C es correcta:** En la Nueva Ley Procesal del Trabajo (Ley N.° 29497), las pruebas se actúan en la audiencia de juzgamiento.\n  - El **art. 21** dispone que las partes concurren a la audiencia de actuación con los documentos que corresponda exhibir.\n  - El **art. 46** regula la etapa de actuación probatoria dentro de la audiencia de juzgamiento.\n  - En la audiencia de conciliación (**art. 43**) solo se busca el acuerdo, se precisan las pretensiones y se recibe la contestación. No se actúan pruebas.\n  - Por tanto, la exhibición del registro de control de asistencia que pide el trabajador se cumple en la audiencia de juzgamiento. Si la empresa no exhibe ese registro, o este no refleja el refrigerio, el juez puede extraer conclusiones en su contra (**arts. 29 y 23.4 NLPT**).\n\n- **Por qué A es incorrecta:** El demandante sí puede pedir la exhibición de documentos en poder del demandado. Lo permiten el **art. 21 NLPT** y el **art. 260 del Código Procesal Civil**, de aplicación supletoria.\n\n- **Por qué B es incorrecta:** La audiencia de conciliación no es la etapa en que se actúan las pruebas (**art. 43 NLPT**).\n\n- **Por qué D es incorrecta:** Quien pide una exhibición debe precisar el documento y el hecho que quiere acreditar con él. Así lo exige el **art. 260 del CPC**, aplicable supletoriamente.",
+ "usage": {
+  "input_tokens": 590,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1169,
+  "output_tokens_details": {
+   "thinking_tokens": 591
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 591,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q40",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **A es incorrecta.** El art. 393 CP no exige que el funcionario reciba dinero. Sanciona a quien acepta o recibe, a quien solicita directa o indirectamente, y a quien condiciona su conducta funcional a la entrega o promesa de ventaja (tercer párrafo) [a1]. El cohecho pasivo propio se consuma con la aceptación, la solicitud o el condicionamiento. La jurisprudencia lo explica con el verbo rector \"aceptar\", que es la conducta típica del cohecho pasivo [p3]. Por eso, que no haya recibido dinero ni firmado resolución alguna no descarta el tipo.\n- **B es incorrecta.** El tipo no exige \"formalizar el cobro\" [a1].\n- **C es incorrecta.** El art. 317.2 CP define la organización criminal como un grupo de tres o más personas, con carácter permanente, que se reparten roles de forma concertada para cometer delitos sancionados con pena mínima de cinco años o más [a2]. El cohecho pasivo propio cumple ese umbral de pena [a1]. La norma no exige pluralidad de delitos ya ejecutados. Basta que el grupo esté orientado a cometerlos.\n- **D es correcta.** El acusado no cobró, pero organizaba las visitas técnicas y daba instrucciones para condicionar los pagos. La cuestión es si ese rol dentro de la estructura le hace responsable como coautor, es decir, si realizó el hecho \"conjuntamente\" con los demás (art. 23 CP) [a3]. También hay que ver si su aporte funcional encaja en la conducta de condicionar o solicitar indirectamente del art. 393 [a1]. En la organización criminal importa el reparto de roles correlacionados dentro de la estructura [a2]. Esa es la valoración que debe hacer la Sala, porque la defensa solo alega que no recibió dinero ni firmó resolución, y eso no basta para excluir su responsabilidad.",
+ "usage": {
+  "input_tokens": 14634,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 896,
+  "output_tokens_details": {
+   "thinking_tokens": 199
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 199,
+ "stop_reason": "end_turn"
+}

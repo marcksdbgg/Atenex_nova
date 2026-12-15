@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q24",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La doctrina distingue entre la inactividad material (la administración no realiza una actuación fáctica o prestación) y la inactividad formal o procedimental (la administración no resuelve, dentro del plazo, un procedimiento que debía decidir). El silencio administrativo, ya sea positivo o negativo, es la técnica jurídica que responde a esta inactividad formal, porque la omisión consiste en no emitir el pronunciamiento expreso dentro del plazo.\n\nLa base normativa es el **TUO de la Ley 27444, Ley del Procedimiento Administrativo General (D.S. 004-2019-JUS)**:\n- **Art. 35:** regula los procedimientos de evaluación previa con silencio positivo. Vencido el plazo sin pronunciamiento, la solicitud se considera aprobada.\n- **Art. 38:** regula el silencio negativo, que opera como excepción.\n- **Art. 199:** establece los efectos del silencio administrativo. El silencio positivo tiene para todos los efectos el carácter de resolución que pone fin al procedimiento.\n\nNo recoge esta lógica la «omisión material», que corresponde a la inactividad material. Tampoco lo hacen la «inactividad procesal» ni la «inercia», que no son categorías propias del silencio administrativo.",
+ "usage": {
+  "input_tokens": 196,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1145,
+  "output_tokens_details": {
+   "thinking_tokens": 688
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 688,
+ "stop_reason": "end_turn"
+}

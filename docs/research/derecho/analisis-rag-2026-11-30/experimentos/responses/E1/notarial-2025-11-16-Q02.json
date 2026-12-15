@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q02",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Según el Decreto Legislativo 1049 (Ley del Notariado), el notario debe verificar la identidad de los otorgantes. Esta obligación está en el art. 54 inc. b), sobre el contenido de la escritura pública, y en el art. 55, sobre la comprobación de la identidad. La Ley 30313 reforzó el control con la verificación biométrica. El art. 4 establece que el notario responde por el ejercicio de su función en los planos civil, penal y administrativo, y el Título de régimen disciplinario (art. 123 y ss.) tipifica como infracción la inobservancia de estos deberes.\n\nLas alternativas A, B, C y E son incorrectas porque eximen al notario de responsabilidad o la limitan a un solo ámbito, lo que contradice la norma. Si la suplantación se debe a negligencia o dolo del notario, por no verificar con rigor la identidad, este responde civilmente (art. 2 y 4 de la Ley del Notariado y Código Civil), penalmente (por ejemplo, falsedad, arts. 427 y ss. del Código Penal) y administrativamente.\n\nNo pude confirmar de memoria el artículo exacto de la Ley 30313 sobre este supuesto, por lo que mi elección de D se apoya en el art. 4 del DL 1049 y en la lógica general del régimen de responsabilidad.",
+ "usage": {
+  "input_tokens": 637,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1271,
+  "output_tokens_details": {
+   "thinking_tokens": 789
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 789,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q30",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n1. **Constitución Política del Perú, art. 2, inciso 9 (inviolabilidad de domicilio).** Nadie puede ingresar a un domicilio ni efectuar registros sin autorización de quien lo habita o sin mandato judicial. Las únicas excepciones son el flagrante delito y el muy grave peligro de su perpetración. La protección alcanza a los espacios cerrados donde la persona ejerce su intimidad o su actividad, como los almacenes de Iván.\n\n2. **Código Procesal Penal (D. Leg. 957), arts. 214 y siguientes (allanamiento).** Fuera de los casos de flagrancia o peligro inminente, el allanamiento de un inmueble cerrado lo solicita el fiscal y lo autoriza el juez de la investigación preparatoria mediante resolución motivada.\n\n3. **Código Procesal Penal, art. 218 (incautación).** La incautación de bienes vinculados al delito también requiere orden judicial. La Policía solo puede incautar sin ella en flagrancia o peligro inminente, y luego debe pedir la confirmación judicial.\n\n4. **Aplicación al caso.** Iván no estaba cometiendo delito alguno en sus almacenes. La actividad ilícita la realizaba Gustavo, fuera del local, y fue descubierta con posterioridad, por lo que no había flagrancia ni urgencia. Romper el portón e incautar los vehículos sin mandato judicial vulnera la inviolabilidad del domicilio. Además, la prueba así obtenida sería prueba prohibida según el art. VIII del Título Preliminar del CPP.\n\n**Por qué se descartan las demás alternativas:**\n- **A y B:** que la investigación sea útil o que los bienes estén vinculados al delito no sustituye la orden judicial.\n- **D:** los vehículos sí pueden ser objetos o instrumentos del delito y, por tanto, ser incautados, pero siempre con autorización judicial.",
+ "usage": {
+  "input_tokens": 602,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 905,
+  "output_tokens_details": {
+   "thinking_tokens": 208
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 208,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q23",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La función consultiva de la Corte IDH se basa en el artículo 64.1 de la Convención Americana sobre Derechos Humanos. Esta norma permite a los Estados miembros de la OEA, y a los órganos de la OEA en lo que les compete, consultar a la Corte sobre la interpretación de la Convención o de otros tratados de derechos humanos en los Estados americanos. El artículo 70.1 del Reglamento de la Corte IDH exige que la solicitud formule con precisión las preguntas específicas sobre las que se busca la opinión de la Corte. La alternativa B reproduce esa descripción.\n\nLas demás alternativas son incorrectas por estas razones:\n- **A y D:** las opiniones consultivas no son sentencias. No resuelven un caso contencioso, que corresponde a la función contenciosa de los artículos 61 y 62 de la Convención. Tampoco generan las obligaciones propias de un fallo, como las del artículo 68.1.\n- **C:** la opinión sobre la compatibilidad de las leyes internas con los tratados de derechos humanos está prevista en el artículo 64.2 de la Convención. La emite la Corte IDH, no la Comisión Interamericana (CIDH).",
+ "usage": {
+  "input_tokens": 385,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 974,
+  "output_tokens_details": {
+   "thinking_tokens": 539
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 539,
+ "stop_reason": "end_turn"
+}

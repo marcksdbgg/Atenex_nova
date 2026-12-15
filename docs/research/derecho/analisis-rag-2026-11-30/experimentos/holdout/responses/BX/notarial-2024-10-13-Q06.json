@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q06",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl caso se rige por el impuesto de Alcabala de la Ley de Tributación Municipal (TUO, DS 156-2004-EF, arts. 21 a 29).\n\n- **Base imponible (art. 24):** es el valor de transferencia, que no puede ser menor al valor de autovalúo del predio del ejercicio, ajustado por el IPM de Lima Metropolitana [p8][p20]. Esto respalda la alternativa II.\n- **Tasa (art. 25):** es 3 %, a cargo exclusivo del comprador. No está afecto el tramo de las primeras 10 UIT del valor del inmueble, calculado conforme al artículo precedente, es decir, sobre esa base imponible [p20]. Esto respalda la alternativa III.\n- **Alternativa I:** es incorrecta, porque afirma que no hay inafectaciones ni descuentos, y el art. 25 sí reconoce el tramo de 10 UIT.\n- **Que sea la tercera transferencia:** es irrelevante. Solo la primera venta de inmuebles de empresas constructoras está inafecta, salvo el valor del terreno (art. 22) [p8].\n\nLas alternativas II y III, aplicadas juntas, determinan el impuesto: 3 % sobre la base imponible (valor de transferencia, no menor al autovalúo) una vez deducidas las primeras 10 UIT. La alternativa II, tomada sola, resulta incompleta porque omite esa deducción. La alternativa III es algo imprecisa al decir que las 10 UIT se calculan \"conforme al valor del autovalúo\", pero el autovalúo solo opera como piso de la base imponible. Por eso elijo la D, que recoge ambas.",
+ "usage": {
+  "input_tokens": 13078,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1304,
+  "output_tokens_details": {
+   "thinking_tokens": 708
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 708,
+ "stop_reason": "end_turn"
+}

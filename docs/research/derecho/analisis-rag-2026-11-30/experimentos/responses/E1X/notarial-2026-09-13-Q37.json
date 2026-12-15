@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q37",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** el art. 407 inc. 4 de la Ley General de Sociedades (Ley 26887) establece como causal de disolución las pérdidas que reduzcan el patrimonio neto a una cantidad **inferior a la tercera parte del capital pagado**. La causal no opera si las pérdidas se resarcen o si el capital pagado se aumenta o se reduce en cuantía suficiente. Según el art. 409, la junta general debe adoptar el acuerdo de disolución o las medidas correctivas, y los directores deben convocarla cuando se advierta la causal.\n\n**Por qué A es la correcta:** describe el supuesto del art. 407 inc. 4. La junta no adopta ninguna medida de saneamiento (aportes, aumento o reducción de capital) y deja que las pérdidas sigan erosionando el patrimonio por debajo del límite legal. Ese es el escenario que activa la causal.\n\n**Por qué las otras son incorrectas:**\n- **D:** el umbral legal no es el 50% sino un tercio del capital pagado. Con un patrimonio de S/ 40,000 sobre un capital de S/ 100,000 (40%), la sociedad aún está por encima de S/ 33,333. La ley no exige disolución inmediata en ese punto.\n- **B:** las pérdidas contables continuas no son causal de disolución por sí solas. Lo que importa es el efecto sobre el patrimonio neto frente al umbral del tercio.\n- **C:** un informe unilateral de la gerencia sobre la inviabilidad del negocio no es causal. La imposibilidad de conseguir el fin social (art. 407 inc. 2) debe ser declarada por la junta general. Una declaración de la gerencia no la sustituye.",
+ "usage": {
+  "input_tokens": 613,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2219,
+  "output_tokens_details": {
+   "thinking_tokens": 1609
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1609,
+ "stop_reason": "end_turn"
+}

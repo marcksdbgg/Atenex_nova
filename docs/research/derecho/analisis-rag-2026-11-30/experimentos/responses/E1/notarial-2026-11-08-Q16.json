@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q16",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nLa Ley de Títulos Valores (Ley N.º 27287) regula la letra de cambio en sus artículos 117 y siguientes. El artículo 119 enumera los requisitos esenciales, entre ellos la firma del girador (art. 119.7, según la numeración de la ley), y el artículo 117 establece que la letra debe contener los requisitos formales de ley. Además, el artículo 3 dispone que el título valor que carece de los requisitos formales esenciales no tiene carácter de título valor, salvo que la ley la supla.\n\nLa consecuencia de la omisión es que el documento no produce efectos como letra de cambio. No hay título valor, no hay acción cambiaria y, por tanto, no hay mérito ejecutivo cambiario.\n\nLas demás alternativas son incorrectas por estos motivos:\n\n- **A:** la firma del aceptante no suple la del girador. La ley no establece esa presunción, y cada firmante se obliga de manera autónoma según su propia firma (art. 4 de la Ley N.º 27287, sobre la autonomía de las obligaciones cambiarias).\n- **C:** el título en blanco (art. 10) permite completar menciones omitidas conforme a los acuerdos previos. La firma del girador no es una mención que el tenedor pueda estampar, porque es el acto de creación del título y no puede ser suplida por un tercero.\n- **D:** no existe conversión de pleno derecho de una letra en pagaré. Los requisitos de ambos títulos son distintos, y la ley no prevé esa transformación automática.\n\nAun así, el documento podría tener valor como prueba de una obligación en la vía causal u ordinaria, pero no como título valor. Por ello, la alternativa B es la correcta.",
+ "usage": {
+  "input_tokens": 534,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 606,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

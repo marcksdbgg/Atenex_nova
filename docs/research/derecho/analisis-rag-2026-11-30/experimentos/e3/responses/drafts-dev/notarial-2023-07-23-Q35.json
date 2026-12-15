@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q35",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:**\n- La Constitución Política (art. 84) y la Ley Orgánica del BCRP, Decreto Ley 26123 (art. 3), enumeran las funciones del Banco Central de Reserva. Son:\n  1. Regular la cantidad de dinero en la economía (alternativa A).\n  2. Administrar las reservas internacionales a su cargo (alternativa D).\n  3. Emitir billetes y monedas.\n  4. Informar sobre las finanzas nacionales (alternativa B).\n- Planear los asuntos de financiación y endeudamiento del Estado no figura entre esas funciones. Corresponde al Poder Ejecutivo, a través del Ministerio de Economía y Finanzas, y no al BCRP.\n- Además, el BCRP tiene prohibido financiar al Estado, salvo las excepciones legales (Constitución, art. 84; Ley Orgánica, art. 77 y ss.), lo que confirma que esa tarea no le compete.",
+ "usage": {
+  "input_tokens": 257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 880,
+  "output_tokens_details": {
+   "thinking_tokens": 533
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 533,
+ "stop_reason": "end_turn"
+}

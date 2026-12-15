@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q26",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Artículo 33 del Código Procesal Civil:** regula la competencia para dictar medidas cautelares antes de iniciado el proceso. Establece que el juez competente es *\"el que se encuentra habilitado para conocer de la demanda\"*. Es decir, la competencia cautelar sigue a la competencia sobre el fondo.\n\n- **Artículo 608 del Código Procesal Civil:** confirma este criterio. Señala que el juez competente para dictar medidas cautelares es aquel habilitado para conocer las pretensiones de la demanda, y que puede dictarlas a pedido de parte antes de iniciado el proceso o dentro de él.\n\n**Por qué se descartan las demás alternativas:**\n\n- **B:** la ley no habilita a cualquier juez \"del mismo rango\", sino específicamente al competente para la demanda de fondo.\n- **C:** no existe en el CPC un \"juez especializado en lo cautelar\" con competencia fijada por el domicilio del demandado.\n- **D:** la cuantía puede intervenir para determinar quién conocerá el fondo, pero la regla cautelar no se formula así. Se remite al juez que conocerá la demanda.\n- **E:** no procede, porque la alternativa A es correcta.",
+ "usage": {
+  "input_tokens": 350,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 751,
+  "output_tokens_details": {
+   "thinking_tokens": 311
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 311,
+ "stop_reason": "end_turn"
+}

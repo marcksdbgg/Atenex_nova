@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q30",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n- El artículo 26 de la Ley N.° 30364 (texto modificado por el D. Leg. 1386) reconoce valor probatorio a los certificados e informes de salud física y mental emitidos por entidades públicas, entre ellas los Centros de Emergencia Mujer (CEM). Esto descarta la alternativa B.\n- La norma no exige que el informe precise si la afectación es cognitiva, conductual o emocional para tener valor. Por eso no son correctas la A ni la D.\n- La clasificación de la afectación (emocional, cognitiva o conductual) aparece en la definición de violencia psicológica del artículo 8 de la Ley y en el artículo 124-B del Código Penal. Allí sirve para graduar el nivel del daño, pero no es un requisito de validez del informe.\n- En el caso, el informe describe una \"afectación psicológica de tipo emocional compatible con hechos de violencia\", con ansiedad, angustia, llanto y miedo. Aunque no precise más, el juez puede valorarlo en conjunto con la declaración de la agraviada y el resto de la prueba, según la sana crítica.\n\nNo tengo a mano el texto exacto del artículo 26, así que la cita de ese artículo puede requerir verificación.",
+ "usage": {
+  "input_tokens": 678,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1123,
+  "output_tokens_details": {
+   "thinking_tokens": 681
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 681,
+ "stop_reason": "end_turn"
+}

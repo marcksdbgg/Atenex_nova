@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q26",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** El artículo 44.2 del TUO de la Ley de Contrataciones del Estado (D.S. 082-2019-EF) permite a la Entidad declarar de oficio la nulidad del contrato ya celebrado solo en casos taxativos. Entre ellos están:\n- Haberse perfeccionado el contrato contraviniendo el artículo 11 (impedimentos).\n- Haberse transgredido el principio de presunción de veracidad durante el procedimiento de selección o para el perfeccionamiento del contrato (enunciado I).\n- Haberse suscrito el contrato pese a existir un recurso de apelación en trámite (enunciado II).\n- Haberse acreditado que el contratista, sus accionistas, socios o representantes incurrieron en prácticas corruptas.\n\nEmplear un método de contratación distinto del que corresponde (enunciado III) no figura entre esas causales. Es un vicio del procedimiento de selección que se sanea con la nulidad del procedimiento, y esa nulidad solo puede declararse hasta antes del perfeccionamiento del contrato. Por eso solo son correctos I y II.\n\nCito esta lista de memoria, así que conviene contrastar el texto exacto del artículo 44.2.",
+ "usage": {
+  "input_tokens": 338,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1286,
+  "output_tokens_details": {
+   "thinking_tokens": 851
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 851,
+ "stop_reason": "end_turn"
+}

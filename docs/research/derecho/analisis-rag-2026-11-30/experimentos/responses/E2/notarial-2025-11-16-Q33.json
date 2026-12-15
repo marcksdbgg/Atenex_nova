@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q33",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Norma aplicable.** El Decreto Legislativo N.° 1049, Decreto Legislativo del Notariado, en su **artículo 17, inciso b)**, prohíbe al notario autorizar instrumentos públicos en los que se concedan derechos o se impongan obligaciones a él, a su cónyuge o conviviente, a sus ascendientes y descendientes, y a sus parientes colaterales hasta el **cuarto grado de consanguinidad** y el segundo de afinidad.\n\n- **Cómputo del parentesco.** El **artículo 236 del Código Civil** regula el parentesco en línea colateral: se sube hasta el tronco común y luego se baja hasta el otro pariente. Del notario se sube a su padre (1) y a su abuelo, que es el tronco común (2). Luego se baja al tío (3) y al primo hermano (4). Por tanto, el primo hermano es **pariente consanguíneo en cuarto grado colateral**.\n\n- **Aplicación al caso.** En la compraventa, el comprador adquiere el derecho de propiedad sobre el bien. El instrumento le concede derechos a un pariente dentro del grado prohibido, así que el notario estaba impedido de autorizarlo.\n\n**Descarte de las demás alternativas**\n\n- **A** es incorrecta porque la prohibición no exige que el notario reciba algún derecho. Basta con que se concedan derechos al pariente.\n- **B** y **C** son incorrectas porque el primo hermano sí es consanguíneo de cuarto grado, y la afinidad no es relevante en este caso.\n- **E** es incorrecta porque el parentesco es por consanguinidad, no por afinidad.",
+ "usage": {
+  "input_tokens": 475,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 996,
+  "output_tokens_details": {
+   "thinking_tokens": 403
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 403,
+ "stop_reason": "end_turn"
+}

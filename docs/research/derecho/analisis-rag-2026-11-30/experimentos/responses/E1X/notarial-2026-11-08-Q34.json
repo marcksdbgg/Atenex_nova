@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q34",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Sucesión intestada (declaratoria de herederos).** Es el proceso idóneo cuando el causante falleció sin testamento. El Código Civil, art. 815 inc. 1, establece que la sucesión legal o intestada procede cuando no hay testamento. Los arts. 816 y ss. fijan los órdenes sucesorios. El art. 660 dispone que, desde la muerte, los bienes, derechos y obligaciones se transmiten a los sucesores. La declaratoria de herederos da el reconocimiento formal de esa calidad. Con ella se inscribe en el Registro de Sucesión Intestada (SUNARP) y luego se transfieren o disponen los bienes.\n- **Vía de tramitación.** Es un asunto no contencioso. Puede tramitarse ante notario conforme a la Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos), arts. 37 y 38 a 39. También puede tramitarse ante el juez, según las normas del Código Procesal Civil sobre sucesión intestada.\n\n**Por qué no las demás:**\n\n- **A) Comprobación de testamento cerrado:** presupone que existe un testamento, lo que aquí no ocurre.\n- **B) Inventario judicial:** sirve para relacionar y valorar bienes. No declara quiénes son herederos.\n- **D) Título supletorio:** sirve para acreditar la propiedad de un inmueble que carece de título. No acredita la condición de heredero.",
+ "usage": {
+  "input_tokens": 291,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2143,
+  "output_tokens_details": {
+   "thinking_tokens": 1613
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1613,
+ "stop_reason": "end_turn"
+}

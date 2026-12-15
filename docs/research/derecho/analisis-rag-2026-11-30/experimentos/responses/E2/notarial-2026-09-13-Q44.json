@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q44",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Desnaturalización del contrato**\n- El contrato por necesidades del mercado solo es válido si hay un incremento coyuntural e imprevisible de la producción originado por variaciones de la demanda (art. 58 del TUO del D. Leg. 728, Ley de Productividad y Competitividad Laboral, D.S. 003-97-TR).\n- La causa objetiva no existía. Por eso hubo simulación o fraude a las normas laborales. Según el art. 77, inc. d), el contrato se considera de duración indeterminada.\n\n**Calificación del cese**\n- Como la relación era indeterminada, la trabajadora solo podía ser despedida por una causa justa relacionada con su capacidad o conducta, comprobada y expresada por escrito (arts. 22 y 31 de la LPCL).\n- Invocar el \"vencimiento del contrato\" no es una causa válida. Se trata de un despido sin expresión de causa, es decir, un **despido incausado**. Así lo establece el Tribunal Constitucional (STC Exp. 1124-2001-AA/TC, Sindicato Telefónica; STC Exp. 976-2001-AA/TC, Llanos Huasco), con base en el art. 27 de la Constitución.\n- Este despido permite pedir la reposición en la vía constitucional o en la laboral, conforme al I y II Pleno Jurisdiccional Supremo Laboral (2012 y 2014) y la Ley 29497.\n\n**Por qué se descartan las demás**\n- **A:** El periodo de prueba general es de 3 meses (art. 10 de la LPCL), no de ocho. Además, el fraude contractual impide ampararse en él.\n- **C:** La indemnización del art. 38 es solo una opción de la trabajadora. Por la desnaturalización, el supuesto se califica como despido incausado con derecho a reposición.\n- **D:** El contrato modal desnaturalizado no puede extinguirse válidamente por vencimiento del plazo.",
+ "usage": {
+  "input_tokens": 400,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 981,
+  "output_tokens_details": {
+   "thinking_tokens": 297
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 297,
+ "stop_reason": "end_turn"
+}

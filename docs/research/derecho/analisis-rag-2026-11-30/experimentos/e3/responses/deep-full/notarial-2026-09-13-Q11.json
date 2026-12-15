@@ -1,0 +1,54 @@
+{
+ "case_id": "notarial-2026-09-13-Q11",
+ "text": "Respuesta: C\n\n**Punto decisivo.** La diferencia entre dación en pago y novación está en cuándo se extingue la deuda primitiva.\n\n- **Dación en pago (art. 1265 CC).** «El pago queda efectuado cuando el acreedor *recibe* como cancelación total o parcial una prestación diferente a la que debía cumplirse». La deuda de S/ 5,000 es de dar dinero. Se cancelaría con una prestación distinta, una obligación de hacer: el asesoramiento legal. Esa prestación no puede ser nueva ni sustituir de inmediato a la anterior. Solo extingue la deuda cuando se ejecuta y el acreedor la recibe. En el caso, la cancelación ocurre «una vez que termine» el servicio. Hasta entonces, el crédito primitivo sigue vigente.\n- **No es novación (arts. 1277 y 1278 CC).** La novación exige *animus novandi* indubitable, o incompatibilidad entre la obligación antigua y la nueva. Además, sustituye la obligación primitiva por otra y la extingue en ese momento. El enunciado no dice que las partes quieran sustituir la deuda por una obligación nueva. Dice que la deuda se cancela al terminar el servicio. Por eso se descartan A y B. Si se discutiera una novación sujeta a condición suspensiva, el art. 1284 CC solo la daría por producida si la condición se cumple, salvo pacto en contrario.\n- **Por qué «simple» y no D.** El art. 1266 CC prevé un régimen especial solo cuando se fija la cantidad por la que el acreedor recibe un *bien* en pago, y entonces se aplican las reglas de la compraventa. Aquí lo que se da es un servicio y no se fija precio. Tampoco existe en el Código una figura mixta de dación en pago y novación convencional, así que D es un distractor.\n\n**Fuentes y límites.** Los arts. 1265, 1266, 1277, 1278 y 1279 los verifiqué con el texto del Código Civil. El art. 1284 lo cité a partir del fragmento recuperado, que aparece cortado. El criterio de que la extinción al ejecutarse la prestación indica dación y la extinción inmediata por sustitución indica novación es doctrina de Osterling y Castillo Freyre. Lo cito de memoria, porque las búsquedas no devolvieron esa doctrina. Es la lectura que me parece más probable de la clave, no una certeza.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "dación en pago y novación objetiva diferencia prestación de hacer servicio cancelar deuda"
+   },
+   "chars": 7887
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1266"
+   },
+   "chars": 284
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1278"
+   },
+   "chars": 235
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "dación en pago acuerdo extintivo prestación diferente novación objetiva por cambio de prestación pleno casatorio"
+   },
+   "chars": 7648
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "dación en pago obligación de hacer servicios en lugar de dinero novación Osterling Castillo Freyre"
+   },
+   "chars": 8055
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2811,
+  "cache_creation_input_tokens": 16780,
+  "cache_read_input_tokens": 15244
+ },
+ "usd": 0.0731,
+ "latency_s": 22.9,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q46",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Las alternativas A y D se contradicen. A fija el tope de la carta poder con firma legalizada en media UIT, y D lo fija en 1 UIT. Solo una puede ser correcta, y la escala que sigue el examen es la siguiente:\n\n- Hasta media UIT: poder por carta con firma legalizada (A).\n- Más de media UIT y hasta 3 UIT: poder fuera de registro (B).\n- Más de 3 UIT: escritura pública (C).\n\nPor eso D es la alternativa incorrecta: amplía a 1 UIT el tope de la carta poder, que es de media UIT.\n\nNo pude confirmar con certeza la norma que contiene esta escala de cuantías. El sustento general es el Código Civil, arts. 145 a 156, sobre representación y poder, y en particular el art. 156, que exige poder por escritura pública para disposición o gravamen de bienes. La escala por UIT corresponde al criterio de formalidad de los poderes según la cuantía del acto, que recuerdo de la normativa notarial y registral, aunque no puedo citar su artículo exacto.",
+ "usage": {
+  "input_tokens": 268,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1199,
+  "output_tokens_details": {
+   "thinking_tokens": 809
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 809,
+ "stop_reason": "end_turn"
+}

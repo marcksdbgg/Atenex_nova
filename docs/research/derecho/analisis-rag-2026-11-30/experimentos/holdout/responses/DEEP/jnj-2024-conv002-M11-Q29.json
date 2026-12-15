@@ -1,0 +1,37 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q29",
+ "text": "Respuesta: D\n\nEl punto decisivo es qué institución de la imputación objetiva encaja con los hechos de Lucía. Ninguna fuente del corpus resuelve la cuestión, así que la elección se apoya en la doctrina y en cómo se aplican esas instituciones.\n\n- **Norma aplicable.** Los arts. 1, 2 y 3 del D. Leg. 1106 exigen que el agente conozca o deba presumir el origen ilícito de los bienes. El Acuerdo Plenario 3-2010 lo trata como delito doloso. El art. VII del Título Preliminar del Código Penal proscribe la responsabilidad objetiva, y los arts. 11 y 12 limitan la pena al agente de infracción dolosa. Por eso no basta que los bienes figuren a nombre de Lucía.\n- **Institución elegida.** La Casación 23-2016 Ica y la Casación 912-2016 San Martín enumeran las cuatro instituciones de la imputación objetiva: riesgo permitido, principio de confianza, prohibición de regreso e imputación a la víctima. Según la Casación 23-2016, el principio de confianza permite a quien actúa dentro de su rol confiar en que los demás con quienes interactúa obrarán lícitamente.\n- **Aplicación al caso.** Lucía vive en el extranjero desde hace veinte años y nunca regresó, y los incrementos patrimoniales fueron de agosto a diciembre de 2014, antes de la firma de 2015. Lo único que hizo fue firmar un papel en blanco por un pedido de su madre, con un pretexto electoral aparentemente lícito. Su defensa es que confió legítimamente en esa explicación, sin indicios de lo contrario, y que el uso ilícito de su firma es obra de Shantal.\n- **Por qué no A.** La prohibición de regreso se aplica sobre todo a aportes neutrales o estereotipados de un rol cotidiano o profesional (el negocio estándar que menciona el Acuerdo Plenario 3-2010, fundamentos 23-24). Firmar un papel en blanco a pedido de la madre no encaja bien en ese esquema. Es la alternativa más plausible frente a D, y la elección entre ambas es una cuestión de criterio doctrinal, no un texto expreso.\n- **Por qué no B.** El riesgo no permitido es lo que la acusación debe acreditar, no una tesis de defensa.\n- **Por qué no C.** No hay una víctima que se haya puesto en riesgo con su propia conducta.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "lavado de activos prohibición de regreso principio de confianza familiar titular de bienes a su nombre"
+   },
+   "chars": 7837
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "prohibición de regreso conductas neutrales imputación objetiva lavado de activos testaferro"
+   },
+   "chars": 7901
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "principio de confianza imputación objetiva institutos: riesgo permitido, prohibición de regreso, competencia de la víctima"
+   },
+   "chars": 7724
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 4297,
+  "cache_creation_input_tokens": 29347,
+  "cache_read_input_tokens": 42299
+ },
+ "usd": 0.0624,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

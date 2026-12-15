@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **Porcentaje mínimo.** Para solicitar notarialmente la convocatoria a junta general basta con accionistas que representen al menos el 20% de las acciones suscritas con derecho a voto ([a1]). Silvia tiene exactamente el 20%, por lo que sí reúne el mínimo y B es falsa. Al ser una S.A.C. no rige el 5% del art. 255, que es solo para la sociedad anónima abierta ([a2]).\n- **Sociedad sin directorio.** Como Inversiones Erre S.A.C. no tiene directorio, la administración, es decir el gerente general, es quien debe convocar ([a4], [p8]). El art. 117 se aplica en lo pertinente. Si el gerente rechaza la solicitud o no convoca en 15 días, el accionista puede acudir al notario o al juez ([a1]).\n- **Representación.** Todo accionista puede hacerse representar en la junta, y el estatuto puede limitar esa facultad ([a5]). En la S.A.C. el art. 243 restringe la representación a otro accionista, cónyuge o parientes en primer grado, pero permite que el estatuto la extienda a otras personas ([p3]). El enunciado dice que el estatuto permitía dar poder a personas ajenas al círculo familiar, así que C es falsa. Además, el poder consta en escritura pública, forma que dispensa del poder especial para cada junta ([a5]).\n- **Facultades expresas.** El poder faculta expresamente a Felipe para pedir la convocatoria a junta, con cualquier asunto, y para acudir a la vía judicial o notarial si el gerente se niega. Solicitar la convocatoria y votar en la junta son actos distintos. La falta de facultad para votar la remoción no le quita la de pedir que se convoque, de modo que la objeción de Óscar carece de sustento. D es falsa porque aquí las facultades sí están conferidas de forma explícita [conocimiento propio].\n\nPor tanto, Felipe puede solicitar la convocatoria, aunque no pueda votar a favor de la remoción en la junta.",
+ "usage": {
+  "input_tokens": 15130,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 908,
+  "output_tokens_details": {
+   "thinking_tokens": 177
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 177,
+ "stop_reason": "end_turn"
+}

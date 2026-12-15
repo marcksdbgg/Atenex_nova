@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q10",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 242.1 del CPP enumera de forma cerrada los supuestos de prueba anticipada [a1]:\n- a) la testimonial y el examen del perito, cuando hay urgencia o riesgo de que no se pueda hacer en juicio;\n- b) el careo;\n- c) los reconocimientos, inspecciones y reconstrucciones irreproducibles;\n- d) la declaración de niñas, niños y adolescentes agraviados de ciertos delitos, en cámara Gesell;\n- e) la declaración, testimonial y examen de perito en criminalidad organizada y delitos contra la administración pública.\n\nNinguna de las tres alternativas encaja:\n- **A) Informe pericial psicológico.** Lo que se anticipa es el *examen del perito* en los casos del literal a). El informe pericial en sí no figura como supuesto. La evaluación psicológica de la víctima es un medio de corroboración y apoyo de su declaración [p5][p3].\n- **B) Examen médico a la víctima.** Se rige por los artículos 199.2 del CPP y 58 del Reglamento de la Ley 30364, y no está previsto en el artículo 242 [p13][p5].\n- **C) Testimonio en juicio.** Es prueba producida en el juicio oral, no anticipada. La anticipada se actúa antes, ante el Juez de la Investigación Preparatoria [a1].\n\nAdemás, la prueba anticipada de la víctima de agresión sexual solo procede, en el caso del literal d), si es niña, niño o adolescente. La alternativa C habla de una víctima sin esa precisión y, sobre todo, de un testimonio rendido en juicio [a1][p8].",
+ "usage": {
+  "input_tokens": 12862,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 916,
+  "output_tokens_details": {
+   "thinking_tokens": 331
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 331,
+ "stop_reason": "end_turn"
+}

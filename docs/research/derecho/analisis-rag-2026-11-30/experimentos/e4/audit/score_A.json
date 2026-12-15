@@ -1,0 +1,66 @@
+{
+ "sample": "A",
+ "extractor": "02_extract.py",
+ "by_system": {
+  "CHAT-GPT-0": {
+   "responses": 20,
+   "gold": 61,
+   "extracted": 61,
+   "tp": 60,
+   "precision": 0.984,
+   "recall": 0.984
+  },
+  "CHAT-CL-0": {
+   "responses": 20,
+   "gold": 88,
+   "extracted": 88,
+   "tp": 83,
+   "precision": 0.943,
+   "recall": 0.943
+  }
+ },
+ "errors": [
+  {
+   "cond": "CHAT-GPT-0",
+   "item": "jnj-2024-conv002-M1-Q29",
+   "sobran": {
+    "LPAG 5": 1
+   },
+   "faltan": {
+    "L27584 5": 1
+   }
+  },
+  {
+   "cond": "CHAT-CL-0",
+   "item": "jnj-2024-conv006-M18-Q20",
+   "sobran": {
+    "CNA 20": 2
+   },
+   "faltan": {
+    "CP 20": 2
+   }
+  },
+  {
+   "cond": "CHAT-CL-0",
+   "item": "notarial-2025-11-16-Q17",
+   "sobran": {
+    "DL813 165": 1,
+    "DL813 189": 1
+   },
+   "faltan": {
+    "CT 165": 1,
+    "CT 189": 1
+   }
+  },
+  {
+   "cond": "CHAT-CL-0",
+   "item": "notarial-2026-11-08-Q56",
+   "sobran": {
+    "RES 257": 1
+   },
+   "faltan": {
+    "LPAG 257": 1
+   }
+  }
+ ]
+}

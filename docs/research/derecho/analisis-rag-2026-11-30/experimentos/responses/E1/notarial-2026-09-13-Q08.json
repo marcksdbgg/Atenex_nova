@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q08",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La E.I.R.L. se rige por el Decreto Ley 21621 (Ley de la Empresa Individual de Responsabilidad Limitada). Esta norma la define como persona jurídica de derecho privado constituida por voluntad unipersonal, y su titular solo puede ser una **persona natural** (arts. 1 y 4). Entre sus órganos están el Titular y la Gerencia (art. 11), y el propio titular puede asumir la gerencia, es decir, ejercer los actos de administración (arts. 11 y ss.). De ahí la figura del \"titular-gerente\". No cito el número exacto de cada artículo con certeza, así que conviene verificarlo en el texto de la ley.\n\n- **A es incorrecta**, porque una persona jurídica no puede constituir una E.I.R.L.\n- **C es incorrecta**, porque la gestión por el titular es una facultad y no una obligación: el titular puede designar otros gerentes.\n- **D es incorrecta**, porque A y C no son correctas.",
+ "usage": {
+  "input_tokens": 274,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 899,
+  "output_tokens_details": {
+   "thinking_tokens": 539
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 539,
+ "stop_reason": "end_turn"
+}

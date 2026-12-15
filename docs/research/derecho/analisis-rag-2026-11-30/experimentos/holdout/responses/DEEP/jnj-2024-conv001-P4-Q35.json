@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q35",
+ "text": "Respuesta: D\n\nNinguna fuente que consulté resuelve el caso del cambio de uniforme de forma expresa. Mi conclusión se apoya en el régimen general de la jornada y en el criterio de la disposición del empleador, que no pude contrastar con un pronunciamiento concreto.\n\n- **Jornada máxima.** El art. 25 de la Constitución y el art. 1 del TUO del D. Leg. 854 (D.S. 007-2002-TR) fijan la jornada ordinaria en 8 horas diarias o 48 semanales. El empleador la organiza con facultades de dirección (art. 2 del mismo TUO y art. 9 del TUO del D. Leg. 728), pero no puede excluir por decisión propia tiempo en que el trabajador está subordinado y a su disposición.\n- **Exclusiones legales.** La única exclusión expresa de la jornada es el refrigerio (art. 7 del TUO del D. Leg. 854). El cambio de ropa no figura entre las exclusiones.\n- **El uniforme lo exige la empresa.** El sindicato sostiene que el uniforme es una condición impuesta por la empresa y no un EPP, porque los EPP son solo guantes y casco. Entonces el cambio se hace por orden e interés del empleador, dentro de su centro y bajo su control. Ese tiempo es de disposición y subordinación, no de libre disposición del trabajador. La «jornada medida por tiempo efectivo» de la empresa confunde trabajo material con tiempo a disposición.\n- **Presunción reglamentaria.** El art. 7 del Reglamento (D.S. 008-2002-TR) presume que la permanencia en el centro antes de la hora de ingreso o después de la de salida es tiempo en que el empleador dispuso la labor. Esto refuerza que el trabajador está a disposición desde que entra a la empresa.\n- **Irrenunciabilidad.** El art. 26.2 de la Constitución, sobre el carácter irrenunciable de los derechos laborales, impide que una decisión unilateral de la empresa reduzca la jornada computable.\n\n**Descarte de las otras alternativas:**\n- **A** es incorrecta porque la empresa no puede excluir unilateralmente ese tiempo de la jornada. Que cambiarse no sea la función contratada no importa, porque lo que cuenta es que lo exige el empleador.\n- **B** es incorrecta porque el criterio es la disposición hacia el empleador, no que se esté trabajando materialmente.\n- **C** es incorrecta porque parte de que el trabajador podría llegar ya vestido. El caso trata de un cambio que la empresa impone hacer en sus instalaciones.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tiempo de cambio de ropa uniforme jornada de trabajo tiempo a disposición del empleador"
+   },
+   "chars": 8506
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "jornada de trabajo efectivo tiempo de cambio de vestuario ingreso al centro de trabajo casación laboral"
+   },
+   "chars": 7915
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Casación Laboral 14847-2015 Del Santa cambio de ropa uniforme tiempo sobretiempo"
+   },
+   "chars": 7667
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tiempo empleado en colocarse uniforme o equipos de protección personal antes del inicio de labores forma parte de la jornada de trabajo"
+   },
+   "chars": 7894
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "jornada de trabajo tiempo de trabajo efectivo y tiempo de presencia o disposición Toyama doctrina"
+   },
+   "chars": 7889
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2689,
+  "cache_creation_input_tokens": 35366,
+  "cache_read_input_tokens": 68655
+ },
+ "usd": 0.0645,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

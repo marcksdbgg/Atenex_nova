@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q57",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** el artículo 10 del TUO del Decreto Legislativo 728, Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR), establece que el período de prueba es de tres meses, y al término de ese plazo el trabajador adquiere protección contra el despido arbitrario. Es un plazo legal que opera por mandato de la norma, aunque el contrato no lo mencione.\n\n- Las partes solo pueden pactar un plazo mayor por escrito. Según el mismo artículo 10, ese plazo no puede exceder de seis meses para trabajadores calificados o de confianza, ni de un año para personal de dirección.\n- Como en el contrato de Roberto no se pactó nada, no hay ampliación a seis meses (descarta B). Tampoco se excluye el período de prueba (descartan A y D), porque la ley no exime al personal de confianza de este período. Por eso se aplica el plazo legal de tres meses.",
+ "usage": {
+  "input_tokens": 417,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 676,
+  "output_tokens_details": {
+   "thinking_tokens": 339
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 339,
+ "stop_reason": "end_turn"
+}

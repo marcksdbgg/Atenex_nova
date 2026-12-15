@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q22",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa B reproduce el artículo 235 del TUO del Código Procesal Civil. Según este artículo, es documento público:\n- el otorgado por funcionario público en ejercicio de sus atribuciones;\n- la escritura pública y los demás documentos otorgados ante o por notario público, según la ley de la materia;\n- todo aquel al que las leyes especiales le otorguen dicha condición [a1].\n\nLas otras alternativas son incorrectas:\n- **A:** el documento privado adquiere fecha cierta solo en los supuestos del artículo 245. Estos son la muerte del otorgante, la presentación ante funcionario público, la presentación ante notario para certificar la fecha o legalizar firmas, la difusión en un medio público de fecha determinable y otros casos análogos [a2]. No la tiene desde su elaboración.\n- **C:** el reconocimiento se regula sobre todo respecto del documento privado (art. 246) [p2]. Además, los documentos no escritos y los impresos también se reconocen por sus autores (arts. 251 y 252) [p14]. No es exclusivo de los documentos públicos.\n- **D:** el documento privado no equivale automáticamente al público. El artículo 236 dispone que el privado es el que no tiene las características del público, y que su legalización o certificación no lo convierte en público [p17]. Su valor depende del reconocimiento, de la ausencia de tacha y de la apreciación del Juez (art. 246) [p2].",
+ "usage": {
+  "input_tokens": 13508,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 509,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

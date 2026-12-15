@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q14",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 14 de la Declaración Universal de Derechos Humanos (DUDH) reconoce el derecho de toda persona a buscar asilo y a disfrutar de él en cualquier país, en caso de persecución. El numeral 2 del mismo artículo establece la limitación: este derecho **no podrá ser invocado** cuando la persona sea buscada realmente por delitos comunes (acción judicial originada por delitos de derecho común) o por actos opuestos a los propósitos y principios de las Naciones Unidas.\n\nLas demás alternativas no figuran como causales de exclusión en el art. 14.2 de la DUDH:\n- **A)** El ingreso irregular no anula el derecho. El art. 31 de la Convención de 1951 sobre el Estatuto de los Refugiados prohíbe sancionar por ingreso ilegal a quien huye de persecución.\n- **B)** Las razones puramente económicas no configuran persecución. Esto puede llevar a que la solicitud no prospere, pero no es la causal de exclusión que prevé la DUDH.\n- **D)** La falta de documentos de identidad no es causal de exclusión, pues es habitual en quienes huyen de persecución.\n\n**Marco peruano:** La Constitución (art. 36) reconoce el asilo político y la Ley N.º 27891, Ley del Refugiado (art. 3 y ss.), recoge las cláusulas de exclusión de la Convención de 1951, entre ellas los delitos comunes graves y los actos contrarios a los fines y principios de la ONU. Esto es coherente con la alternativa C.",
+ "usage": {
+  "input_tokens": 329,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 561,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

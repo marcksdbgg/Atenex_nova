@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q17",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa desheredación hecha por Erick sin expresar causa no es válida, por lo que el testamento no puede surtir efectos tal como fue redactado.\n\n- Sofía es hija y descendiente de Erick, por lo que es heredera forzosa [a4]. Solo se la puede privar de la legítima por desheredación, y esta exige una causal prevista en la ley [a1].\n- El artículo 743 del Código Civil dice que la causal debe expresarse claramente en el testamento. Añade que la desheredación dispuesta sin expresión de causa, o por causa no señalada en la ley, o sujeta a condición, no es válida [p4]. Erick desheredó a Sofía \"sin haber indicado el motivo\", así que esa cláusula es inválida.\n- La opción A es incorrecta. Aunque el testamento sea un acto unilateral, la ley exige expresar la causal para desheredar [p4].\n- La opción C es incorrecta. El derecho de contradecir la desheredación corresponde al desheredado y se extingue a los dos años [a5], pero opera frente a una desheredación formalmente válida. Aquí la cláusula es nula de pleno derecho por falta de causa [p4].\n- La opción D es incorrecta. Viviana ya falleció y no es heredera de Erick, por lo que su omisión no afecta la validez del testamento [conocimiento propio].\n- El testamento ológrafo cumple las formalidades de estar escrito, fechado y firmado por el testador [p9]. El defecto está en la desheredación, no en la forma.",
+ "usage": {
+  "input_tokens": 13402,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 657,
+  "output_tokens_details": {
+   "thinking_tokens": 124
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 124,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q09",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación**\n\n- **Base normativa.** El artículo 202, inciso 3, de la Constitución atribuye al Tribunal Constitucional conocer los conflictos de competencia o atribuciones asignadas por la Constitución. El Nuevo Código Procesal Constitucional (Ley N.° 31307), en sus artículos 108 y 109, regula el proceso competencial. Precisa que el conflicto surge cuando un poder o entidad adopta decisiones o rehúye deliberadamente actuaciones, y con ello afecta competencias o atribuciones que la Constitución y las leyes orgánicas confieren a otro.\n\n- **Desarrollo jurisprudencial.** El Tribunal Constitucional, en la STC N.° 0006-2006-CC/TC y otras posteriores, clasificó los conflictos por menoscabo de atribuciones:\n  1. **Menoscabo en sentido estricto:** cada entidad tiene su competencia delimitada, pero una la ejerce de manera indebida y afecta el ejercicio de la otra.\n  2. **Menoscabo de interferencia:** las competencias de dos o más entidades están tan entrelazadas que una o ninguna puede ejercerlas debidamente sin la cooperación de la otra. Esta es exactamente la definición del enunciado.\n  3. **Menoscabo de omisión:** una entidad omite un acto obligatorio y con ello impide o afecta el ejercicio de las competencias de otra.\n\n- **Descarte de las demás alternativas.** Los conflictos negativos (C y E) se presentan cuando dos o más entidades se declaran incompetentes para ejercer una misma atribución. La alternativa A no exige interdependencia entre competencias. La alternativa D se refiere a la omisión de un acto obligatorio.",
+ "usage": {
+  "input_tokens": 333,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1054,
+  "output_tokens_details": {
+   "thinking_tokens": 430
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 430,
+ "stop_reason": "end_turn"
+}

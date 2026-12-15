@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q36",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación:**\n\n- **Norma aplicable:** el artículo 49 del Código Penal peruano regula el **delito continuado**. Se da cuando varias violaciones de la misma ley penal, o de una de igual naturaleza, se cometen en momentos diversos mediante actos ejecutivos de la misma resolución criminal. En ese caso se consideran un solo delito continuado.\n\n- **Aplicación al caso:** los agentes entregaron la dádiva de US$ 25,000 **de manera fraccionada**, entre mayo y julio de 2021. Cada entrega se hizo a través del intermediario Juan. Todas las entregas responden a **un mismo designio criminal**: obtener los fallos favorables de hábeas corpus para los integrantes de la organización \"Clave 1\".\n  - Cada entrega lesiona el mismo bien jurídico, que es el correcto funcionamiento de la administración de justicia.\n  - Todas encajan en el mismo tipo penal: **cohecho activo específico** (art. 398 del Código Penal), que sanciona ofrecer, dar o corromper a magistrados para influir en la decisión de un asunto sometido a su conocimiento.\n  - Por tanto, no hay delitos autónomos independientes, sino una **unidad jurídica de acción** en el iter criminis.\n\n- **Descarte de las demás alternativas:**\n  - **B y C (concurso real, art. 50 del Código Penal):** el concurso real exige pluralidad de acciones independientes, cada una con su propia resolución delictiva. Aquí existe una única resolución criminal.\n  - **D (concurso ideal, art. 48 del Código Penal):** el concurso ideal supone una sola acción que encaja en varios tipos penales. Aquí hay varias acciones fraccionadas que encajan en un mismo tipo.",
+ "usage": {
+  "input_tokens": 536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 931,
+  "output_tokens_details": {
+   "thinking_tokens": 296
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 296,
+ "stop_reason": "end_turn"
+}

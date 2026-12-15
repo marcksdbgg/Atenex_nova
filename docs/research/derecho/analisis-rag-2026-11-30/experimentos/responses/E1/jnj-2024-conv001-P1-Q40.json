@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q40",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** el artículo 950 del Código Civil peruano regula la prescripción adquisitiva de dominio de bienes inmuebles. La regla general exige posesión continua, pacífica y pública como propietario durante 10 años. El mismo artículo establece que el plazo se reduce a **5 años cuando median justo título y buena fe**, que es la llamada prescripción corta o ordinaria. Por eso, para quien invoca buena fe, el plazo es de 5 años.\n\n**Observación sobre el caso:** Serafina Solís recibió el inmueble para su guardianía. Según el artículo 897 del Código Civil, quien conserva la posesión en relación de dependencia o subordinación respecto de otro es un servidor de la posesión y no se le considera poseedor. No posee como propietaria, ni tiene justo título, ni buena fe. Por tanto, aunque haya transcurrido el plazo de 5 años, la demanda debería ser desestimada en apelación.",
+ "usage": {
+  "input_tokens": 510,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 737,
+  "output_tokens_details": {
+   "thinking_tokens": 395
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 395,
+ "stop_reason": "end_turn"
+}

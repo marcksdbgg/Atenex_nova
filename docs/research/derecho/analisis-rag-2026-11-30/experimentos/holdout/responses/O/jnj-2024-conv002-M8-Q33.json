@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q33",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\nIván realizó **tres hechos punibles independientes** (Casos 1, 2 y 3), cada uno con su propia acción y resolución criminal. No hay unidad de acción, por lo que se descartan el concurso ideal (art. 48 CP) y el delito continuado (art. 49 CP). Se configura un **concurso real de delitos**, regulado en el **artículo 50 del Código Penal** (modificado por la Ley N° 28730).\n\n- **Es heterogéneo**, no homogéneo, porque los delitos son de distinta naturaleza: dos cohechos pasivos específicos (art. 395 CP) y un tráfico de influencias (art. 400 CP). Por eso se descarta la alternativa B.\n- **Consecuencia jurídica (art. 50 CP):** se suman las penas privativas de libertad fijadas para cada delito. El total no puede exceder el doble de la pena del delito más grave ni los 35 años. Como ninguno de los delitos está sancionado con cadena perpetua, no se aplica esa excepción.\n- **Procedimiento:** el juez debe fijar primero una pena concreta para cada delito y luego sumarlas. Así lo establece el Acuerdo Plenario N° 4-2009/CJ-116 y lo complementa el art. 45-A CP. Al imponer una pena global sin ese procedimiento, la determinación judicial de la pena resulta deficiente, como sostiene la Fiscal. Por ello la alternativa C es incorrecta.\n- **Delito continuado (art. 49 CP):** exige violaciones de la misma ley penal o de una de igual o semejante naturaleza, cometidas en el mismo momento o en momentos diversos con actos ejecutivos de la misma resolución criminal. Aquí no concurre esa resolución unitaria. Además, aun en ese supuesto, la sanción no sería simplemente \"la pena del delito más grave\", sino la del delito más grave con la regulación agravada que prevé el propio artículo. Por ello la alternativa D también es incorrecta.",
+ "usage": {
+  "input_tokens": 788,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 827,
+  "output_tokens_details": {
+   "thinking_tokens": 113
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 113,
+ "stop_reason": "end_turn"
+}

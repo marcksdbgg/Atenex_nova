@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q36",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl caso ilustra errores típicos de contraexamen. La defensa hizo preguntas abiertas a Maximiliano (\"¿cuál es su relación…?\"). El fiscal, por su parte, hizo preguntas que buscan coaccionar al testigo y ofenderlo (\"¿por qué miente tan descaradamente…?\", \"mentiroso y detestable\", la amenaza de perjurio).\n\n- La Guía operativa sostiene que el contraexamen es un ejercicio de control permanente del litigante sobre el testigo. Por eso se usan preguntas sugestivas, \"cerradas de un punto\", y no se usan preguntas abiertas [p3][p5].\n- La regla general es utilizar preguntas sugestivas, cerradas y de un solo punto. Las excepciones son limitadas, por ejemplo las preguntas introductorias o de transición [p11][p12].\n- La sugestividad está permitida en el contrainterrogatorio, según el art. 170.6 del CPP, que sólo prohíbe las preguntas capciosas e impertinentes y las sugestivas fuera del contraexamen [a3][p9]. El art. 378.4 obliga al juez a evitar las presiones indebidas y las ofensas a la dignidad de las personas [a1]. Las preguntas que coaccionan son objetables [p1].\n\nLas demás alternativas son incorrectas:\n- A) No existe ninguna regla que ordene leer las preguntas al testigo. Lo que sí se lee, para refrescar memoria o confrontar, son sus declaraciones previas, y sólo en los supuestos del art. 378.6 y 378.8 [a1].\n- B) Preparar la lista de preguntas es una buena práctica, pero la guía no exige \"decirlas\" tal cual. El contraexamen exige flexibilidad ante las respuestas del testigo [p21]. No es la regla técnica que busca la pregunta.\n- C) Es lo contrario de lo correcto: el litigante debe mantener el control del testigo [p3].\n\nLa opción D es la que mejor recoge la regla técnica de la guía, aunque la guía admite excepciones a ese \"siempre\" [p11].",
+ "usage": {
+  "input_tokens": 15230,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1262,
+  "output_tokens_details": {
+   "thinking_tokens": 518
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 518,
+ "stop_reason": "end_turn"
+}

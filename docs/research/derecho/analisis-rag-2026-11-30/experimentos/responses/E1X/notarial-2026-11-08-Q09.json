@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q09",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La alternativa C recoge la distinción del Código Civil peruano de 1984 (D. Leg. 295), Libro II, Título IX, \"Nulidad del acto jurídico\".\n\n- **Nulidad (arts. 219 y 220 CC):** el acto tiene un defecto grave, como falta de manifestación de voluntad, incapacidad absoluta, objeto o fin ilícito, simulación absoluta, falta de forma solemne o contrariedad a normas imperativas. El acto es inválido desde su origen. La nulidad puede ser alegada por quienes tengan interés o por el Ministerio Público, el juez puede declararla de oficio cuando es manifiesta, y el acto no es susceptible de confirmación. Protege el orden público.\n\n- **Anulabilidad (arts. 221 y 222 CC):** se funda en causales como la incapacidad relativa, los vicios de la voluntad (error, dolo, violencia, intimidación) y la simulación relativa, que perjudica a terceros, o la que la ley señale. El acto produce efectos mientras no se impugne y solo es \"nulo desde su celebración\" por efecto de la sentencia que lo declara (art. 222). Solo puede pedirla la parte en cuyo beneficio la establece la ley, no puede declararse de oficio y es confirmable (art. 230 CC). Protege intereses particulares.\n\n**Por qué las demás son incorrectas:**\n- A) Ambas instituciones se aplican a los actos jurídicos en general, no solo a los contratos o a los actos unilaterales.\n- B) Está invertida: la nulidad protege el orden público y la anulabilidad, intereses particulares.\n- D) Sí hay diferencias de causales, legitimación, confirmación y plazos de prescripción (art. 2001 incs. 1 y 4 CC: 10 años para la nulidad y 2 años para la anulabilidad).\n\nHasta donde tengo conocimiento, estos artículos no han sido modificados en lo sustancial. Conviene verificar que no haya habido reformas posteriores a mi información.",
+ "usage": {
+  "input_tokens": 333,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1131,
+  "output_tokens_details": {
+   "thinking_tokens": 409
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 409,
+ "stop_reason": "end_turn"
+}

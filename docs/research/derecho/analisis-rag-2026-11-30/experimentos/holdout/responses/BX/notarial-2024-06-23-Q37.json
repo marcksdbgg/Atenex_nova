@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q37",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 206 solo permite omitir el referéndum cuando el Congreso aprueba la reforma en \"dos legislaturas ordinarias sucesivas\", con una votación favorable superior a los dos tercios del número legal en cada una [a1][p1]. Las tres afirmaciones describen supuestos que no cumplen esa exigencia:\n\n- **I.** Una legislatura ordinaria desdoblada en dos sigue siendo una sola legislatura, y la norma exige dos distintas y sucesivas. Por eso no sirve.\n- **II.** Una de las dos legislaturas sería extraordinaria, y el texto exige que ambas sean ordinarias.\n- **III.** Dos legislaturas extraordinarias tampoco cumplen, porque ninguna de las dos es ordinaria.\n\nEl texto vigente a la fecha del examen es el que cita la pregunta (aprobación \"por el Congreso\"). La Ley N° 31988 reformó el artículo 206 (referencia a cada cámara), pero esa reforma entra en vigor desde las próximas elecciones generales, y además mantiene la exigencia de legislaturas ordinarias sucesivas [a1][p4].\n\nLas tres afirmaciones son verdaderas.",
+ "usage": {
+  "input_tokens": 13728,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 935,
+  "output_tokens_details": {
+   "thinking_tokens": 505
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 505,
+ "stop_reason": "end_turn"
+}

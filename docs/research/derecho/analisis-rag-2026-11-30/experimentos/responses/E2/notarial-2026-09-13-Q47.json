@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q47",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma:** artículo 7 del Texto Único Ordenado del Reglamento General de los Registros Públicos (Resolución N.° 126-2012-SUNARP-SN). Define el título, a efectos de la inscripción, como *\"el documento o documentos en que se fundamenta inmediata y directamente el derecho o acto inscribible y que, por sí solos, acrediten fehaciente e indubitablemente su existencia\"*. La alternativa A reproduce esa definición.\n\nEste artículo concuerda con el **artículo 2010 del Código Civil**, que exige que la inscripción se haga en virtud de un título que conste en instrumento público, salvo disposición contraria.\n\n**Por qué se descartan las demás:**\n- **B:** el título registral no es el acto material o causal (título en sentido sustantivo), sino el documento que lo acredita.\n- **C:** mezcla el acto o contrato con el documento. La definición legal se centra solo en el documento.\n- **D:** el título no se limita a un expediente administrativo. Puede ser notarial, judicial o administrativo.\n\n**Advertencia:** cito el TUO de 2012 porque no me consta que haya sido reemplazado. Conviene verificar que siga vigente a la fecha del examen.",
+ "usage": {
+  "input_tokens": 335,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 649,
+  "output_tokens_details": {
+   "thinking_tokens": 216
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 216,
+ "stop_reason": "end_turn"
+}

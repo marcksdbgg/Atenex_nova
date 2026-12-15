@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q19",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\nLa afirmación incorrecta es la B. El notario no puede tramitar la adopción de menores de edad. Su competencia se limita a la **adopción de personas capaces**, es decir, mayores de edad.\n\n**Norma aplicable:** Ley N.° 26662, Ley de Competencia Notarial en Asuntos No Contenciosos.\n\n- **Art. 1:** enumera los asuntos que pueden tramitarse ante notario. Entre ellos están:\n  - la rectificación de partidas (inciso 1), por lo que **A es correcta**;\n  - la adopción de personas capaces (inciso 2);\n  - el inventario (inciso 4), por lo que **C es correcta**;\n  - la sucesión intestada (inciso 6), por lo que **D es correcta**.\n- **Art. 21 y siguientes:** regulan la adopción notarial y la limitan a mayores de edad con capacidad de ejercicio.\n\n**Por qué el notario no interviene en la adopción de menores:**\n\n- Si el menor ha sido declarado en desprotección familiar, la adopción es administrativa. Corresponde a la autoridad competente del MIMP (Dirección General de Adopciones), según el D. Leg. N.° 1297 y su reglamento.\n- En los supuestos de excepción del art. 128 del Código de los Niños y Adolescentes, la adopción es judicial.",
+ "usage": {
+  "input_tokens": 269,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 629,
+  "output_tokens_details": {
+   "thinking_tokens": 155
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 155,
+ "stop_reason": "end_turn"
+}

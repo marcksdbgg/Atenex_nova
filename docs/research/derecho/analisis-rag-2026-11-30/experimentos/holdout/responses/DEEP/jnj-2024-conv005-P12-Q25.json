@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q25",
+ "text": "Respuesta: A\n\n**Punto decisivo.** La autorización judicial de viaje no es la vía que corresponde cuando el hijo está reconocido por un solo progenitor.\n\n**Normas.**\n- El art. 111 del CNA exige la autorización de ambos padres con certificación notarial para que el menor viaje al exterior. Pero si el hijo está \"reconocido por uno solo de ellos, bastará el consentimiento del [...] que efectuó el reconocimiento\". En el permiso notarial debe constar que el notario tuvo a la vista la partida de nacimiento.\n- La Ley 32191 modificó el art. 111 el 13/12/2024, después del examen (21/07/2024). Esa regla, sin embargo, ya estaba en el texto anterior y no cambia.\n- El art. 112 del CNA reserva la vía judicial a los casos de ausencia o disentimiento de uno de los padres.\n\n**Aplicación al caso.**\n- En la partida de nacimiento de Pedro solo consta el reconocimiento y la firma de Luz. De Luis figura únicamente el nombre, lo que no es reconocimiento.\n- La demanda de filiación extramatrimonial en trámite no establece la paternidad. Mientras no haya sentencia firme, no hay padre determinado cuyo consentimiento se exija ni que pueda disentir.\n- Luz puede otorgar sola el permiso notarial, y puede hacerlo para un viaje sin retorno. No necesita tutela judicial, de modo que carece manifiestamente de interés para obrar.\n- Esto conduce a declarar la demanda improcedente de plano, conforme al art. 427 inc. 2 del CPC [a4].\n\n**Alternativas descartadas.**\n- B: no hay un defecto subsanable, y un juzgado no puede derivar la causa al juzgado de la filiación mediante una inadmisibilidad.\n- C: la infundada exige un pronunciamiento de fondo, que aquí no procede.\n- D: no corresponde conceder una autorización judicial que la ley no exige.\n\n**Observación adicional.** El art. 112 del CNA atribuye la autorización judicial al \"juez especializado\" y no al Juez de Paz Letrado. Eso refuerza la improcedencia, pero no es el fundamento principal.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "112"
+   },
+   "chars": 687
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "autorización de viaje al exterior menor reconocido por un solo padre madre basta consentimiento notarial sin autorización judicial interés para obrar"
+   },
+   "chars": 7787
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1708,
+  "cache_creation_input_tokens": 22212,
+  "cache_read_input_tokens": 18083
+ },
+ "usd": 0.0381,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q05",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nEl poder fuera de registro es un **instrumento extraprotocolar**. No se extiende en el protocolo notarial, así que no existe una matriz en el archivo del notario que lo autorizó que tenga que ser anotada o modificada. Por eso la renuncia, que es una declaración unilateral del apoderado, puede formalizarse con firma certificada ante cualquier notario, no necesariamente el que intervino en el otorgamiento.\n\n**Sustento normativo:**\n- **D. Leg. N.° 1049, Ley del Notariado, art. 26:** define los instrumentos extraprotocolares como actas y certificaciones que no se incorporan al protocolo.\n- **D. Leg. N.° 1049, normas sobre poderes (aprox. arts. 117‑120):** regulan el poder fuera de registro como modalidad extraprotocolar, distinta del poder por escritura pública, que sí tiene matriz protocolar. Conviene verificar el número exacto del artículo en el texto vigente.\n- **Código Civil, art. 154:** permite al representante renunciar a la representación mediante comunicación al representado. Es un acto unilateral que no exige la intervención del notario original.\n\n**Por qué se descartan las demás:**\n- **A:** la ley no establece ninguna \"prórroga automática de competencia universal\".\n- **B:** el principio de \"mutabilidad absoluta\" no existe.\n- **C:** no hay un registro informático único que extinga la competencia del notario.",
+ "usage": {
+  "input_tokens": 514,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1292,
+  "output_tokens_details": {
+   "thinking_tokens": 781
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 781,
+ "stop_reason": "end_turn"
+}

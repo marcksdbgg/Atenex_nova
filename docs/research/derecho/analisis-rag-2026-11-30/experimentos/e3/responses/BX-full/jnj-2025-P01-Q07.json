@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q07",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 15 del TUO de la Ley 30364 dice que en la denuncia \"no se requiere firma de abogado, tasa o alguna otra formalidad\" [a1]. El mismo artículo agrega que \"para interponer una denuncia no es exigible presentar resultados de exámenes físicos, psicológicos, pericias de cualquier naturaleza o mostrar huellas visibles de violencia\" [a1][p10].\n\nLas demás alternativas fallan por lo siguiente:\n- A es incorrecta porque afirma que sí es exigible presentar esos resultados o mostrar huellas visibles, lo que contradice el texto [a1].\n- C es incorrecta porque la norma excluye expresamente la tasa [a1].\n- D es incorrecta porque la norma excluye expresamente la firma de abogado [a1].",
+ "usage": {
+  "input_tokens": 15036,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 289,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

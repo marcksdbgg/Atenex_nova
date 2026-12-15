@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q18",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El artículo 32 de la Constitución Política del Perú dispone que no pueden someterse a referéndum la supresión o disminución de los derechos fundamentales de la persona, las normas de carácter tributario y presupuestal, ni los tratados internacionales en vigor. La Ley 26300, de Derechos de Participación y Control Ciudadanos, reitera esta restricción para el referéndum (art. 39).\n\nReducir el impuesto a la renta es una modificación de normas tributarias, así que la materia está excluida expresamente del referéndum. Por eso el rechazo es válido, aunque las firmas cumplan los requisitos.\n\nLas demás alternativas son incorrectas:\n- **B y C** parten de que la materia sí podría someterse a referéndum, lo que contradice el art. 32.\n- **D** exige un respaldo del Tribunal Constitucional que la Constitución no prevé, pues la prohibición opera directamente desde el texto constitucional.",
+ "usage": {
+  "input_tokens": 417,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 604,
+  "output_tokens_details": {
+   "thinking_tokens": 261
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 261,
+ "stop_reason": "end_turn"
+}

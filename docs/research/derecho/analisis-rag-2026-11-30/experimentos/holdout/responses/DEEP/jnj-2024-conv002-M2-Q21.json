@@ -1,0 +1,37 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q21",
+ "text": "Respuesta: B\n\n**Punto decisivo.** Los hechos describen una banda criminal, no una organización criminal. El Acuerdo Plenario 8-2019/CIJ-116 (§20.2) caracteriza a la banda como una estructura de menor complejidad y \"de despojo mayormente artesanal y violento\". Dice que su número de integrantes puede ser reducido y que su *modus operandi* suele ser rutinario, basado en la sorpresa, el asalto o medios violentos como la agresión física o la amenaza. Los términos del caso copian ese pasaje, y los seis sujetos no muestran estructura compleja ni mayor capacidad operativa (arts. 317 y 317-B CP). Eso descarta A y D. \"Concierto criminal\" es otra figura, la de la pluralidad de agentes, y no la que corresponde aquí.\n\n**Relación con la extorsión.**\n- En el §23 del Acuerdo, el art. 317-B es un delito de peligro abstracto y de operatividad residual.\n- El §24.1 dice que, si el delito fin (hurto, robo o reglaje) tiene una agravante específica por actuar como integrante de banda u organización, se aplica esa agravante. Esos casos son los arts. 186, 189 y 317-B.\n- El §24.2 dice que, en los delitos comunes de la banda donde no existe esa agravante, \"se podrá calificar a tales hechos punibles como constitutivos de un concurso real de delitos y aplicarse las reglas y efectos que el artículo 50 del Código Penal establece\". Cita como ejemplo el secuestro sin la circunstancia calificante.\n\n**Aplicación.** El art. 200 CP, vigente a la fecha del examen, agrava el hecho por armas o explosivos y por la participación de dos o más personas. No tiene una agravante específica de \"integrante de banda\" como la del robo. Por eso la extorsión contra Juan concurre realmente con el art. 317-B y se aplica el art. 50. Se descarta C, porque no hay concurso aparente que absorba a la banda.\n\nLos fragmentos del Acuerdo que obtuve vienen de un texto escaneado y parcialmente ilegible. No pude confirmar el texto literal del art. 200 vigente a julio de 2024: el art. 200 que devolvió la búsqueda es la versión modificada por la Ley 32183 (diciembre de 2024), posterior al examen. Para esa fecha lo di por sentado a partir de lo que recuerdo del artículo.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 08-2019/CIJ-116 banda criminal concurso real delito fin artículo 317-B"
+   },
+   "chars": 7925
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "banda criminal despojo artesanal modus operandi rutinario sorpresa Acuerdo Plenario organización criminal"
+   },
+   "chars": 7886
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delitos comunes que ejecute la banda criminal sin agravante por organización criminal concurso real artículo 50 extorsión secuestro"
+   },
+   "chars": 7958
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2418,
+  "cache_creation_input_tokens": 30516,
+  "cache_read_input_tokens": 45729
+ },
+ "usd": 0.0548,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

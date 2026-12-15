@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q19",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El prorrateo de alimentos tiene una regla de competencia propia: corresponde al Juez que realizó el primer emplazamiento [p2]. El artículo 571 del CPC extiende estas normas a los procesos de prorrateo [p2].\n- El artículo 96 del Código de los Niños y Adolescentes, modificado por la Ley 29824, atribuye al Juez de Paz Letrado la competencia en los procesos de fijación, aumento, reducción, extinción o prorrateo de alimentos. Esto rige sin importar la cuantía, la edad ni la prueba del vínculo, salvo que los alimentos se pidan de forma accesoria a otras pretensiones [p20][p14][p15].\n- En el caso, la conciliación entre Mario y Fiorella fue extrajudicial, por lo que no hubo emplazamiento judicial. El primer emplazamiento fue el de la demanda de alimentos de Raquel, que era una pretensión autónoma y se tramitó ante el Juez de Paz Letrado. Ese mismo juez debe conocer el prorrateo.\n- Descarto la A porque la competencia no queda a elección de la parte ni a cualquier juez de paz letrado. Descarto la C porque el Juzgado de Familia solo conoce en segunda instancia las apelaciones de lo resuelto por el Juez de Paz Letrado [p20]. La D no procede porque sí existe regla aplicable.",
+ "usage": {
+  "input_tokens": 14160,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1056,
+  "output_tokens_details": {
+   "thinking_tokens": 555
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 555,
+ "stop_reason": "end_turn"
+}

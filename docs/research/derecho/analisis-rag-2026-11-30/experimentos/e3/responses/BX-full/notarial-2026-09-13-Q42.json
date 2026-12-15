@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q42",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El artículo 566 del Código Civil, modificado por el D. Leg. 1384, dispone que no se puede nombrar curador a las personas con capacidad de ejercicio restringida del artículo 44, numerales 4 al 7, sin declaración judicial de interdicción previa [p5].\n- Esos numerales corresponden a los pródigos (4), los que incurren en mala gestión (5), los ebrios habituales (6) y los toxicómanos (7) [a2]. Las opciones B, C y D están, por tanto, dentro del supuesto.\n- Los mayores de dieciséis y menores de dieciocho años son el numeral 1 del artículo 44 [a2]. No están entre los numerales 4 al 7, así que no requieren interdicción para el nombramiento de curador. Además, los menores quedan bajo tutela, no bajo curatela, según el artículo 564 [a1].",
+ "usage": {
+  "input_tokens": 13678,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 401,
+  "output_tokens_details": {
+   "thinking_tokens": 90
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 90,
+ "stop_reason": "end_turn"
+}

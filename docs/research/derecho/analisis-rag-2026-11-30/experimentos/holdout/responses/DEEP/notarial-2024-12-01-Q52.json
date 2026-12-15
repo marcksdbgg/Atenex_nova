@@ -1,0 +1,48 @@
+{
+ "case_id": "notarial-2024-12-01-Q52",
+ "text": "Respuesta: C\n\nLa alternativa C es la incorrecta. Así lo confirma el texto del Decreto Legislativo del Notariado (D. Leg. 1049), que consulté artículo por artículo:\n\n- **Art. 155 (Responsabilidad del Notario Posterior al Cese):** «El proceso disciplinario y la sanción procederán aún cuando el notario haya cesado en el cargo.» Esto contradice lo que afirma C.\n- **A es correcta (art. 151, modificado por el D. Leg. 1232):** «La apertura de procedimiento disciplinario corresponde al Tribunal de Honor del colegio de notarios…». El Tribunal de Honor remite luego lo actuado al Fiscal del Colegio para que investigue. El Análisis A se equivocó al atribuir la apertura al Consejo del Colegio de Notarios.\n- **B es correcta (art. 154):** la acción disciplinaria prescribe a los cinco años, contados desde el día en que se cometió la presunta infracción.\n- **D es correcta (art. 156):** toda sanción se anota, una vez firme, en el legajo de antecedentes del notario.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "151"
+   },
+   "chars": 2346
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "154"
+   },
+   "chars": 365
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "155"
+   },
+   "chars": 219
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "156"
+   },
+   "chars": 181
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 716,
+  "cache_creation_input_tokens": 16497,
+  "cache_read_input_tokens": 14744
+ },
+ "usd": 0.0257,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

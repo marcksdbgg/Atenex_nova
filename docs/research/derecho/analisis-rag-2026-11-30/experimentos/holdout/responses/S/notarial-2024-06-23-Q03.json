@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q03",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación (con la reserva de que cito el Reglamento de memoria):** la base normativa es el Reglamento del Registro de Sociedades (Resolución de la Superintendencia Nacional de los Registros Públicos N.º 200-2001-SUNARP/SN), en los artículos sobre la acreditación de la efectividad de los aportes en el aumento de capital, en concordancia con los artículos 22 a 27 de la Ley General de Sociedades (Ley N.º 26887). No pude verificar el número exacto de cada artículo.\n\n- **I es correcto.** Si el aporte es en dinero, se acredita insertando en la escritura pública el documento del banco o de la entidad financiera que muestre el abono en una cuenta a nombre de la sociedad.\n- **II es correcto.** Si se aporta un bien mueble no inscrito en Registros Públicos, basta la declaración en la escritura pública de aumento de capital de que el bien se transfiere a la sociedad. No hay un registro donde inscribir la transferencia.\n- **III es incorrecto.** Entiendo que, cuando el título valor es de cargo del propio aportante, no basta la constancia del gerente de haberlo recibido endosado. El aportante sería a la vez deudor del título, de modo que el aporte solo sería efectivo cuando se pague.\n\nPor tanto, solo I y II son correctos.",
+ "usage": {
+  "input_tokens": 476,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1857,
+  "output_tokens_details": {
+   "thinking_tokens": 1380
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1380,
+ "stop_reason": "end_turn"
+}

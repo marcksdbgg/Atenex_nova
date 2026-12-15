@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q58",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**No procede el interdicto de recobrar, porque la pretensión prescribió.**\n- El art. 921 del Código Civil permite al poseedor usar las acciones posesorias y los interdictos.\n- Sin embargo, el art. 601 del Código Procesal Civil establece que la pretensión interdictal prescribe al año de iniciado el hecho que fundamenta la demanda.\n- El despojo ocurrió el 24.12.2022, así que el plazo venció el 24.12.2023. A la fecha de la consulta (31.12.2023) el plazo ya había vencido.\n- El art. 603 del Código Procesal Civil, que regula el interdicto de recobrar, no salva esta situación.\n- Además, el interdicto de retener (alternativa B) no corresponde. Ese interdicto protege frente a la perturbación (art. 606 del Código Procesal Civil), no frente al despojo.\n\n**No procede la acción reivindicatoria, porque García no es propietario.**\n- El art. 927 del Código Civil vincula la acción reivindicatoria al propietario no poseedor. El art. 923 define la propiedad como el poder de usar, disfrutar, disponer y reivindicar un bien.\n- García es poseedor sin título, de modo que no es propietario.\n- Tampoco adquirió la propiedad por prescripción. Solo tenía algo más de nueve años de posesión, y la prescripción adquisitiva extraordinaria de inmuebles exige diez años (art. 950 del Código Civil).\n\n**Lo que le queda:** vencido el plazo, el art. 601 del Código Procesal Civil le permite discutir su derecho a la posesión en un proceso de conocimiento.",
+ "usage": {
+  "input_tokens": 430,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 913,
+  "output_tokens_details": {
+   "thinking_tokens": 330
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 330,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2025-M01-Q45",
+ "text": "Respuesta: C\n\nEl artículo 99 del Reglamento de la Ley N.° 30364 (D.S. N.° 009-2016-MIMP, texto actualizado con el D.S. N.° 004-2019-MIMP) se titula «Principios aplicables». Establece que los principios que rigen el Sistema Nacional son cinco, según el texto recuperado del propio Reglamento:\n\n- a) Especialización.\n- b) Intersectorialidad.\n- c) Participación ciudadana. Es la responsabilidad integral de la sociedad civil (sector empresarial, ONG, organizaciones sociales y medios de comunicación) en la prevención y atención de la violencia.\n- d) Principio del interés superior de la niña, el niño y adolescente.\n- e) Principio territorial.\n\nLas demás alternativas fallan así:\n- **A** incluye «participación política», que no figura en el artículo.\n- **B** omite el interés superior del niño y la participación ciudadana.\n- **D** omite la participación ciudadana, que sí figura en el literal c).\n\nLos análisis A y D se equivocan al excluir la participación ciudadana. Los análisis B y C coinciden con el texto del artículo 99.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de la Ley 30364 principios que rigen el Sistema Nacional especialización intersectorialidad participación ciudadana principio territorial"
+   },
+   "chars": 8208
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Supremo 009-2016-MIMP artículo 99 principios del Sistema Nacional para la Prevención, Sanción y Erradicación de la Violencia"
+   },
+   "chars": 8377
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 739,
+  "cache_creation_input_tokens": 12335,
+  "cache_read_input_tokens": 4636
+ },
+ "usd": 0.0392,
+ "latency_s": 6.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

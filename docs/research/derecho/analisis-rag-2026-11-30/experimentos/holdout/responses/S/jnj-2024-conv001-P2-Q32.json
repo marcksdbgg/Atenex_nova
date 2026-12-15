@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q32",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 302 del Código Penal peruano tipifica la inducción o instigación al consumo de droga. Sanciona a quien instiga o induce a otra persona al consumo indebido de drogas. El delito no exige coacción, porque la violencia o amenaza corresponde al artículo 301 (coacción al consumo de droga). Por eso se descartan las alternativas B y D.\n\nEn el caso, Percy solo quería comprar marihuana, de la que ya era consumidor habitual. Brandon lo convenció de probar algo más fuerte, cristales y cocaína, y así generó o modificó su decisión de consumir esas sustancias. Eso es inducción. Por eso se descarta también la alternativa A, que lo reduce a un simple comentario.\n\nBrandon además podría responder por otros delitos, como el de microcomercialización del artículo 298. Pero respecto de la pregunta, sí responde por inducción al consumo.",
+ "usage": {
+  "input_tokens": 608,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1041,
+  "output_tokens_details": {
+   "thinking_tokens": 711
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 711,
+ "stop_reason": "end_turn"
+}

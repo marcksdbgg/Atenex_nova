@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q20",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa determinación sobre base presunta exige dos pasos distintos. El primero es que se configure una causal del artículo 64 del Código Tributario, como la falta de presentación de los libros y documentos requeridos (numeral 3). El segundo es que la presunción elegida de los artículos 65 y siguientes se aplique cumpliendo sus propios presupuestos. [conocimiento propio; el [a1] y los fragmentos [p11] y [p14] solo listan las presunciones del artículo 65 y no desarrollan este punto]\n\nEl artículo 70 (patrimonio no declarado o no registrado) opera cuando el patrimonio real del deudor es superior al declarado o registrado. Presume que la diferencia proviene de ventas o ingresos omitidos y le aplica el coeficiente que corresponde [p17]. Por eso la SUNAT debe acreditar primero el patrimonio real, es decir, que los S/ 156,000 pertenecían o estaban bajo control de SAPD EIRL. [p17; conocimiento propio]\n\nAunque la causal del artículo 64 sí se configuró, SUNAT reconoce que aplicó mal la presunción del artículo 70. El reparo quedó entonces sin sustento. En ese caso el Tribunal Fiscal debe revocarlo y levantarlo. Declarar la nulidad solo permitiría a SUNAT rehacer y mejorar su cálculo, algo que el procedimiento de fiscalización no ampara. [conocimiento propio]\n\nLas demás alternativas fallan por estas razones:\n- **A:** da por acreditada la omisión de S/ 156,000, que es justo lo que SUNAT no probó.\n- **C:** afirma que SUNAT aplicó correctamente la base presunta, cuando lo hizo mal en la presunción.\n- **D:** limita la revocación al caso en que no se configura la causal. También procede revocar cuando la presunción se aplica indebidamente.\n\nLa alternativa B es la única que respalda la decisión del Tribunal Fiscal. Su fórmula (\"bajo el control de SAPD EIRL\") es imprecisa, pero equivale a la exigencia de probar el patrimonio real.",
+ "usage": {
+  "input_tokens": 14405,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2381,
+  "output_tokens_details": {
+   "thinking_tokens": 1626
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1626,
+ "stop_reason": "end_turn"
+}

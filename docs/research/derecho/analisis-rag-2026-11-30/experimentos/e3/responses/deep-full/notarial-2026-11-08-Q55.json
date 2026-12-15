@@ -1,0 +1,38 @@
+{
+ "case_id": "notarial-2026-11-08-Q55",
+ "text": "Respuesta: A\n\n**Punto decisivo.** El art. 428 CP castiga a quien inserta o hace insertar, en instrumento público, declaraciones falsas sobre hechos que deban probarse con el documento. Lo hace \"con el objeto de emplearlo como si la declaración fuera conforme a la verdad\" y \"si de su uso puede resultar algún perjuicio\". La norma exige solo un perjuicio posible, es decir, potencial. No exige un daño efectivo, así que es un delito de peligro. El bien protegido es la fe pública, o confianza social en la veracidad de los documentos públicos, que se apoya en sus formalidades. La búsqueda no encontró jurisprudencia vinculante que lo confirme. Esta lectura se apoya en el texto del tipo y en la doctrina nacional que recuerdo.\n\n**Por qué A es la mejor alternativa.** A afirma que no hace falta perjuicio efectivo y da como fundamento la confianza social en los documentos públicos. Esa lectura es coherente con el tipo y con la doctrina. Tiene un defecto de redacción: \"con la sola inserción\" omite que el perjuicio debe ser al menos posible.\n\n**Por qué las otras son incorrectas.**\n- **B:** la edad de la compradora no es un hecho que deba probarse con una escritura de compraventa. Ese documento prueba el acto de transferencia. Falta, por tanto, el elemento típico.\n- **C:** la fecha de nacimiento es justamente lo que la partida de nacimiento está destinada a probar. Alterarla sí puede causar perjuicio, de modo que la afirmación es falsa.\n- **D:** describe bien la conducta, pero concluye que ella \"incide en su autenticidad\", y eso es erróneo. En la falsedad ideológica el documento es auténtico y lo falso es su contenido. Lo afectado es la veracidad. La autenticidad corresponde a la falsedad material del art. 427 CP.\n\nLa elección entre A y D es la parte más discutible. A tiene una imprecisión menor y D un error conceptual claro, y por eso elijo A.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "falsedad ideológica artículo 428 Código Penal perjuicio potencial consumación veracidad del contenido documento público"
+   },
+   "chars": 7823
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "falsedad ideológica escritura pública declaración falsa hecho que deba probarse con el documento edad estado civil"
+   },
+   "chars": 7671
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "falsedad ideológica no afecta la autenticidad sino la veracidad; delito de peligro, se consuma con la inserción, perjuicio potencial, fe pública"
+   },
+   "chars": 7816
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3683,
+  "cache_creation_input_tokens": 18723,
+  "cache_read_input_tokens": 19150
+ },
+ "usd": 0.0875,
+ "latency_s": 31.5,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

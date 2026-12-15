@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q53",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa teoría de la equivalencia de condiciones (conditio sine qua non) sostiene que todas las condiciones que concurren al resultado tienen igual valor causal. Si se suprime mentalmente cualquiera de ellas, el daño no se habría producido, de modo que todas son necesarias. [conocimiento propio]\n\nLas demás alternativas no encajan con esa descripción:\n- La causa preponderante y la causa eficiente seleccionan una sola condición, la de mayor peso o la más eficaz, y descartan las demás. [conocimiento propio]\n- La distinción entre causa inmediata y mediata corresponde al criterio del art. 1321 del Código Civil, que exige que el daño sea \"consecuencia inmediata y directa\" de la inejecución. No describe la idea de que todas las condiciones son igualmente necesarias. [a2]\n\nEl Código Civil peruano no adopta la equivalencia de condiciones. El art. 1985 exige una \"relación de causalidad adecuada\", que es otra teoría, la de la causalidad adecuada. Esta se basa en un juicio de probabilidad sobre si la conducta era apta por sí misma para producir el daño según el curso ordinario de los acontecimientos. [a1][p4]",
+ "usage": {
+  "input_tokens": 13563,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 524,
+  "output_tokens_details": {
+   "thinking_tokens": 95
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 95,
+ "stop_reason": "end_turn"
+}

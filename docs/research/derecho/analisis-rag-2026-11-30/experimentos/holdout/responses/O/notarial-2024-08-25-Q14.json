@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q14",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Constitución Política del Perú de 1993**\n\n- **Artículo 61:** el Estado facilita y vigila la libre competencia. Prohíbe que la ley o la concertación autoricen o establezcan monopolios. Esa es la regla general.\n- **Artículo 83:** \"La ley determina el sistema monetario de la República. La emisión de billetes y monedas es facultad exclusiva del Estado. La ejerce por intermedio del Banco Central de Reserva del Perú.\"\n- **Artículo 84:** entre las funciones del BCRP está la de \"emitir billetes y monedas\", lo que confirma esa exclusividad.\n\n**Análisis de cada afirmación:**\n\n- **I. Verdadera.** Es la propia Constitución, no una ley ni una concertación, la que reserva al Estado la emisión de billetes y monedas. Por eso se trata de un monopolio \"legal\" o constitucional.\n- **II. Verdadera.** Como ambas normas tienen el mismo rango, la reserva del artículo 83 funciona como excepción específica a la prohibición general del artículo 61.\n- **III. Falsa.** La emisión es facultad exclusiva del Estado y solo la ejerce el BCRP. Los bancos privados no pueden emitir moneda, aunque tengan respaldo. La Ley Orgánica del BCRP (Decreto Ley 26123) también atribuye la emisión exclusivamente al Banco Central.\n\nPor tanto, solo I y II son verdaderas.",
+ "usage": {
+  "input_tokens": 390,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 671,
+  "output_tokens_details": {
+   "thinking_tokens": 153
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 153,
+ "stop_reason": "end_turn"
+}

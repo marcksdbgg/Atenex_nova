@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q04",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El artículo 384 del Código Penal peruano, en su redacción vigente a julio de 2024 (modificado por el D. Leg. 1243), regula dos modalidades de colusión:\n\n- **Colusión simple (primer párrafo):** el funcionario o servidor público que interviene por razón de su cargo en contrataciones del Estado y se concierta con los interesados para defraudar al Estado. Es un delito de peligro, porque basta la concertación y no se exige un perjuicio patrimonial efectivo. Por eso A y C son incorrectas.\n- **Colusión agravada (segundo párrafo):** el mismo comportamiento, pero con defraudación patrimonial efectiva al Estado, lo que eleva la pena (6 a 15 años). Al exigir un resultado lesivo, es un delito de lesión. Por eso D es correcta.\n\nLa alternativa B es incorrecta porque la colusión es un delito especial de infracción de deber. El funcionario responde como autor y el particular interesado responde como partícipe (cómplice o instigador), no como autor, conforme a los artículos 24 y 25 del Código Penal.",
+ "usage": {
+  "input_tokens": 765,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1089,
+  "output_tokens_details": {
+   "thinking_tokens": 691
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 691,
+ "stop_reason": "end_turn"
+}

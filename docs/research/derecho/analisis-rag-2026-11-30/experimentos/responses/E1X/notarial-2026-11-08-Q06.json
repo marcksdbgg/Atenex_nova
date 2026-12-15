@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q06",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: D**\n\n**Justificación:**\n\n- **Norma aplicable:** el Código Civil peruano regula el saneamiento en los arts. 1484 y ss. El art. 1487 permite que las partes aumenten, reduzcan o supriman la obligación por convenio, pero con una excepción. El art. 1488 declara nulo el pacto que excluya o limite el saneamiento cuando el transferente actúa con dolo o culpa inexcusable.\n- **Por qué D es incorrecta:** la exclusión convencional no procede \"en todos los casos\" de compraventa. Si el vendedor obró con dolo o culpa inexcusable, el pacto de exclusión es nulo.\n- **B es correcta:** en la donación, el donante en principio no responde por saneamiento. Sin embargo, el Código Civil admite que responda por evicción en supuestos como el dolo o el pacto expreso. Cito esta regla de memoria y no recuerdo con certeza el número del artículo en el título de donación.\n- **C es correcta:** el saneamiento se aplica a los contratos onerosos que transfieren o ceden el uso de un bien. En el arrendamiento rige además la regulación específica del arrendador (art. 1483 y ss.). Las partes pueden pactarlo o ampliarlo (art. 1487).\n- **A es discutible, pero no es la opción buscada:** el saneamiento es un elemento natural de los contratos onerosos de transferencia, no esencial, porque puede suprimirse por pacto. Aun así, el enunciado dice \"en ciertos contratos\", y el error más claro y verificable es el de la alternativa D, por la nulidad prevista en el art. 1488.",
+ "usage": {
+  "input_tokens": 285,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3354,
+  "output_tokens_details": {
+   "thinking_tokens": 2778
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2778,
+ "stop_reason": "end_turn"
+}

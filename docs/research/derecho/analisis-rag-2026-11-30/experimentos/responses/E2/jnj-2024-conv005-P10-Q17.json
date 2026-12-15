@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q17",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\nEl problema no es de fondo sino de competencia. Los hechos (videos, declaraciones vecinales y constataciones policiales sobre el riesgo para la menor) bastarían para una tenencia fundada, pero el Juez de Paz Letrado no puede pronunciarse sobre esa pretensión.\n\n1. **La tenencia corresponde al Juez de Familia.** El Código de los Niños y Adolescentes (Ley 27337), art. 160, inc. b), asigna al Juez Especializado de Familia el conocimiento de los procesos de tenencia. También le asigna los de régimen de visitas y patria potestad. Los arts. 81 a 87 del mismo Código regulan la tenencia dentro de esa competencia especializada.\n\n2. **El Juez de Paz Letrado no tiene esa competencia.** En materia de familia, su competencia se limita a lo que la ley le atribuye expresamente, principalmente los procesos de alimentos (art. 96 del CNA y art. 57 de la LOPJ). La tenencia no figura entre ellos.\n\n3. **La consecuencia procesal es la improcedencia.** La competencia por materia es improrrogable (arts. 6 y 9 del Código Procesal Civil). El juez debe declarar su incompetencia de oficio al calificar la demanda (art. 35 del CPC). Por ello, al calificarla, la declara improcedente por falta de competencia (art. 427 del CPC). Tras la Ley 30293, el art. 35 prevé además la remisión de lo actuado al juez competente, es decir, al Juzgado de Familia.\n\nNo puede declararse fundada ni infundada porque el juez no puede emitir un pronunciamiento de fondo. Tampoco inadmisible, porque no hay un defecto formal subsanable.",
+ "usage": {
+  "input_tokens": 536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1453,
+  "output_tokens_details": {
+   "thinking_tokens": 829
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 829,
+ "stop_reason": "end_turn"
+}

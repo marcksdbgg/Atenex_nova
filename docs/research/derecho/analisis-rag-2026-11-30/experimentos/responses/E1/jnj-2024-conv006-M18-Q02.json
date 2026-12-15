@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q02",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Legitimación (descarta A):** el hábeas corpus es una acción popular en sentido procesal. El art. 26 del Código Procesal Constitucional (Ley 31307, vigente en 2024; antes art. 26 del CPConst. de 2004) y el art. 200.1 de la Constitución permiten que lo interponga cualquier persona a favor del afectado, sin necesidad de representación. Por tanto, el padre sí tiene legitimidad.\n\n- **Derecho protegido (descarta B):** el hábeas corpus protege la libertad individual y los derechos conexos (art. 200.1 de la Constitución; art. 33 del CPConst., que enumera los derechos protegidos). Entre ellos figura la libertad de tránsito, o de locomoción, y la integridad personal. El art. 33 también contempla supuestos de restricción arbitraria de la libertad, aunque provengan de particulares. En este caso hay un encierro arbitrario en un cuarto de 8 m², con rejas y aislamiento, que restringe la libertad personal y de tránsito. Además afecta la integridad personal y la dignidad de una persona con discapacidad.\n\n- **Afectación y no amenaza (descarta D):** la restricción ya se está ejecutando. El encierro es real y continuado, no una mera amenaza. Por eso corresponde declarar fundada la demanda por afectación efectiva (art. 1 del CPConst.: la finalidad es reponer las cosas al estado anterior a la violación). La hija es mayor de edad y tiene una discapacidad. Debe protegerse su autonomía y su derecho a la libertad conforme al art. 3 de la Constitución, a la Convención sobre los Derechos de las Personas con Discapacidad y al art. 3 del Código Civil. Esto no impide que se disponga el apoyo o tratamiento adecuado.\n\n- **Jurisprudencia:** el Tribunal Constitucional ha admitido el hábeas corpus contra actos de particulares, incluidos familiares, que restringen la libertad de personas con discapacidad mental. Ha reconocido que el encierro en el domicilio, incluso por parte de familiares, vulnera la libertad personal.",
+ "usage": {
+  "input_tokens": 547,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 767,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

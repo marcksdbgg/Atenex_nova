@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q25",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 90 del Código de los Niños y Adolescentes (Ley N.° 27337) permite al juez extender el régimen de visitas fijado a favor de los padres a los parientes hasta el cuarto grado de consanguinidad y segundo de afinidad. También permite extenderlo a terceros no parientes cuando el interés superior del niño o del adolescente así lo justifique. Cito el artículo de memoria, de modo que conviene contrastar su redacción exacta con el texto vigente.\n\nDescarto las demás alternativas por lo siguiente:\n- **A** es incorrecta porque excluye de forma absoluta a los terceros no parientes, y la norma sí los admite con esa justificación.\n- **B** es incorrecta porque omite la afinidad y a los terceros.\n- **D** es incorrecta porque restringe la extensión a la línea recta, algo que la norma no establece.",
+ "usage": {
+  "input_tokens": 388,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1166,
+  "output_tokens_details": {
+   "thinking_tokens": 848
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 848,
+ "stop_reason": "end_turn"
+}

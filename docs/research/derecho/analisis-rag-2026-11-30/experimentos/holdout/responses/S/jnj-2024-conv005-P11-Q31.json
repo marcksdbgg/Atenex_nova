@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q31",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Texto Único Ordenado de la Ley del Sistema Privado de Administración de Fondos de Pensiones (D.S. 054-97-EF) obliga al empleador a retener los aportes del trabajador afiliado a una AFP y a pagarlos a esa AFP dentro del plazo legal (art. 30). Si no lo hace, los aportes impagos o pagados fuera de plazo generan intereses moratorios, y la AFP puede cobrarlos, incluso judicialmente (art. 34 y su Reglamento, D.S. 004-98-EF). No estoy seguro de la numeración exacta de estos artículos, así que conviene verificarla en el texto vigente.\n\nEn este caso, el pago hecho a la ONP no extingue la deuda con la AFP, porque se hizo a un acreedor distinto del legalmente obligado. El error administrativo de la empresa, atribuible a un practicante, tampoco la libera de su obligación. Por eso debe pagar a la AFP todos los conceptos adeudados (aportes, y los demás que correspondan) más los intereses moratorios.\n\nLas demás alternativas no son correctas por estas razones:\n- **A:** limita la deuda a las comisiones, cuando la deuda incluye también los aportes al fondo.\n- **B:** la AFP no está obligada a esperar la acreditación del pago a la ONP, porque su acreencia frente al empleador es independiente.\n- **D:** excluye los intereses sin base legal. El pago a la ONP no los exime, porque la mora existe frente a la AFP.\n\nLa empresa conserva la vía para pedir a la ONP la devolución de lo pagado indebidamente, pero eso no condiciona su deuda con la AFP.",
+ "usage": {
+  "input_tokens": 611,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1316,
+  "output_tokens_details": {
+   "thinking_tokens": 716
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 716,
+ "stop_reason": "end_turn"
+}

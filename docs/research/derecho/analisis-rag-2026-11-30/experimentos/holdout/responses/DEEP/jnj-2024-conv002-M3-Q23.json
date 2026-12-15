@@ -1,0 +1,37 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q23",
+ "text": "Respuesta: B\n\n- **Suspensión (art. 57 CP):** la reforma del D. Leg. 1585 (22/11/2023) elevó el límite a penas de hasta cinco años. El último párrafo del artículo la declara inaplicable a los funcionarios o servidores públicos condenados por los delitos dolosos del art. 384. Juan fue condenado por colusión simple (art. 384, primer párrafo), así que la suspensión queda cerrada. Esto es común a las cuatro alternativas.\n- **Conversión (art. 52 CP):** el artículo opera \"en los casos que no fuera procedente la condena condicional o la reserva del fallo condenatorio\". Permite convertir la pena privativa de libertad no mayor de cinco años en prestación de servicios a la comunidad o limitación de días libres. La prohibición del art. 57 no se repite en el art. 52. Las únicas exclusiones del art. 52 son para la expulsión y no incluyen el art. 384. La pena de cinco años de Juan está justo en el límite. Por tanto, la pena efectiva no es la única opción, lo que descarta A.\n- **Exención (art. 68 CP):** solo procede si el delito se sanciona con pena privativa de libertad no mayor de dos años, o con pena limitativa de derechos o multa. La colusión simple se castiga con tres a seis años. Esto descarta C.\n- **\"Reconversión\":** no existe como medida alternativa autónoma en el Código Penal. El art. 53 regula la revocación de la conversión, y el art. 52-A regula la conversión de la pena en ejecución. Esto descarta D.\n\nNo pude confirmar con las fuentes que el límite de cinco años del art. 52 ya rigiera el 21/07/2024. El texto que recuperé es el de la versión de 2025, y su única modificación anotada (Ley 32372) toca la expulsión. Asumo por mi conocimiento que el D. Leg. 1585 fijó ese límite en 2023. Si el límite hubiera seguido en cuatro años, la conversión no procedería y la respuesta sería A. Elijo B porque la pena de cinco años del enunciado parece escogida para encajar en ambos artículos.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1585 modifica artículo 52 Código Penal conversión de la pena no mayor de cinco años suspensión de la ejecución"
+   },
+   "chars": 7454
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "conversión de pena privativa de libertad delitos contra la administración pública colusión improcedente artículo 52 Código Penal"
+   },
+   "chars": 7535
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1585 artículo 1 modifica artículos 52, 52-A, 57 del Código Penal conversión cinco años pena privativa de libertad hacinamiento"
+   },
+   "chars": 7507
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3051,
+  "cache_creation_input_tokens": 30493,
+  "cache_read_input_tokens": 45688
+ },
+ "usd": 0.0579,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

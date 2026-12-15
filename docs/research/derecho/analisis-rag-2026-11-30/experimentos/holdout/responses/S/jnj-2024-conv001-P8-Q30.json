@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P8-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El Decreto Legislativo N° 1192 (Ley Marco de Adquisición y Expropiación de inmuebles, transferencia de inmuebles de propiedad del Estado, liberación de interferencias y dicta otras medidas para la ejecución de obras de infraestructura) define a las partes en su artículo 4, sobre definiciones. Cito las definiciones de memoria, sin el texto delante, y no estoy seguro del numeral exacto de cada una.\n\n- **Sujeto activo:** es el Sector, Gobierno Regional o Gobierno Local que, por ley, tiene a su cargo la expropiación y la ejecuta. Aquí es la MML, que asumió contractualmente las expropiaciones y aprobó su ejecución mediante el Acuerdo de Concejo 249-MML.\n- **Sujeto pasivo:** es quien figura como propietario del inmueble en el registro. Aquí es la Universidad Privada San Bautista.\n- **Beneficiario:** es la entidad a cuyo favor se expropia el bien para la obra de infraestructura. Aquí es la MML, titular del proyecto vial. MALBI S.A.C. es solo concesionario, y el Ministerio de Transportes y Comunicaciones no interviene en este caso.\n\nPor eso son incorrectas las alternativas A (invierte los roles), C y D (atribuyen la condición de sujeto activo o beneficiario a entes que no la tienen en este proyecto).",
+ "usage": {
+  "input_tokens": 981,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1353,
+  "output_tokens_details": {
+   "thinking_tokens": 837
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 837,
+ "stop_reason": "end_turn"
+}

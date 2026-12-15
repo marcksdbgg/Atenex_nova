@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 99 del Código Civil peruano establece que la fundación se constituye mediante escritura pública, por una o más personas naturales o jurídicas, indistintamente, o por testamento. Por eso basta una sola persona, natural o jurídica, para constituirla. Esto la distingue de la asociación (art. 80 del Código Civil), que requiere una pluralidad de miembros, y del comité, que también la requiere.\n\nEsto descarta las demás alternativas:\n- **A y B** exigen dos o más personas, lo cual contradice el artículo 99.\n- **D** niega la posibilidad de constituirla por una sola persona, que la norma sí permite.",
+ "usage": {
+  "input_tokens": 307,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 622,
+  "output_tokens_details": {
+   "thinking_tokens": 383
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 383,
+ "stop_reason": "end_turn"
+}

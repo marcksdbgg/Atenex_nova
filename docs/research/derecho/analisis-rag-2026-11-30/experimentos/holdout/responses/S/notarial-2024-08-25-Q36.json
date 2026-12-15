@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q36",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** Código Civil peruano, artículo 1470 (promesa de la obligación o del hecho de un tercero): \"Quien promete la obligación o el hecho de un tercero queda obligado a indemnizar al otro contratante si el tercero no asume la obligación o no cumple el hecho prometido, respectivamente.\"\n\n**Justificación breve:**\n- La promesa del hecho ajeno no obliga al tercero, que sigue siendo ajeno al contrato (principio de relatividad, art. 1363 del Código Civil). Lo que se obliga es el promitente, quien asume una obligación propia de garantía.\n- Si el tercero no asume la obligación o no ejecuta el hecho prometido, el promitente responde mediante indemnización, sin que el contrato sea nulo ni se modifique automáticamente (descarta A y D).\n- La opción C es incorrecta porque el art. 1470 establece precisamente una consecuencia para el promitente.\n- El art. 1471 complementa la regla: si el promitente se obligó a que el tercero acepte, la indemnización puede ser pactada o fijada por el juez, y el promitente puede librarse de ella si el tercero asume la obligación o realiza el hecho en los términos pactados.",
+ "usage": {
+  "input_tokens": 295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 431,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

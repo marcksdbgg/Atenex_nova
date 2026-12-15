@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q24",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\nEn el Código Civil peruano, el mutuo no tiene una forma solemne. Rige la libertad de forma (art. 143), pero la ley da preferencia a la prueba escrita.\n\n- **Art. 1649 del Código Civil:** dispone que la existencia y el contenido del mutuo se rigen por el artículo 1605.\n- **Art. 1605 del Código Civil:** permite probar el contrato por cualquier medio que admita la ley. Sin embargo, si se celebró por escrito, el documento prevalece sobre los demás medios probatorios. Es una forma *ad probationem*.\n\nPor eso se descartan las demás alternativas:\n- **A y C:** la ley no exige escritura pública ni forma *ad solemnitatem* bajo sanción de nulidad (art. 144).\n- **D:** es incompleta, porque omite la preferencia legal por la prueba escrita, que es lo que caracteriza al mutuo.",
+ "usage": {
+  "input_tokens": 273,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 715,
+  "output_tokens_details": {
+   "thinking_tokens": 389
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 389,
+ "stop_reason": "end_turn"
+}

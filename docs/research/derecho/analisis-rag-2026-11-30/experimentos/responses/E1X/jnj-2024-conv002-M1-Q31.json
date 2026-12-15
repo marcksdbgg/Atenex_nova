@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q31",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:**\n\n- **Artículo 425.2 del Código Procesal Penal (CPP).** La Sala Superior no puede darle un valor probatorio distinto a la prueba personal que el juez de primera instancia valoró con inmediación, como las declaraciones de testigos y agraviadas. La norma limita la **revaloración de la credibilidad** de esa prueba. No impide que la Sala controle la motivación de la sentencia ni la **estructura lógica y racional** de las inferencias probatorias, es decir, la sujeción a las reglas de la lógica, la ciencia y las máximas de la experiencia. La Corte Suprema lo ha desarrollado en jurisprudencia como la Casación N.° 385-2013-San Martín. Por eso D es correcta.\n\n- **A es incorrecta.** El artículo 425.2 prohíbe revalorar la prueba personal, pero no excluye el control de la motivación.\n\n- **B es incorrecta.** El artículo 425.3.b del CPP permite expresamente que, si la sentencia de primera instancia es absolutoria, la Sala Superior dicte sentencia condenatoria o declare la nulidad. La figura no está proscrita en el CPP, aunque la condena debe respetar los límites del artículo 425.2 y el derecho a la doble instancia.\n\n- **C es incorrecta.** La restricción para revalorar pruebas personales se fundamenta en el **principio de inmediación** (y en la oralidad y contradicción), no en el de relevancia.",
+ "usage": {
+  "input_tokens": 834,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1267,
+  "output_tokens_details": {
+   "thinking_tokens": 743
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 743,
+ "stop_reason": "end_turn"
+}

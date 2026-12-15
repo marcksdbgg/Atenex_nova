@@ -1,0 +1,30 @@
+{
+ "case_id": "notarial-2024-04-14-Q33",
+ "text": "Respuesta: D\n\n- **D es correcta.** El principio de publicidad formal del Título Preliminar (art. II) del TUO del Reglamento General de los Registros Públicos dice: «El personal responsable del Registro no podrá mantener en reserva la información contenida en el archivo registral salvo las prohibiciones expresas establecidas en los Reglamentos del Registro». La opción D lo reproduce casi literalmente. El art. 128 del mismo TUO habla de «otras disposiciones», pero la fórmula de la pregunta es la del art. II.\n- **A es incorrecta.** El art. 108 del TUO, modificado por la Resolución N.° 146-2020-SUNARP/SN, dice que el registrador, si considera procedente el pedido, «procederá a la devolución sin necesidad de resolución previa». Añade que la resolución que declara que los documentos no forman parte del archivo «no impide la devolución». La opción A exige una resolución previa, lo contrario del texto vigente.\n- **B es incorrecta.** El art. 108 incluye en el archivo registral otros documentos además de los índices y asientos de presentación. Son los que sustentan las inscripciones y las solicitudes de inscripción denegadas con sus esquelas de observación y tacha. Los índices y asientos están en medios informáticos y también en soporte papel, según la técnica anterior.\n- **C es incorrecta.** El literal b) del art. 108 incluye expresamente «los informes técnicos y demás documentos expedidos» en el procedimiento registral.\n\nFuente: TUO del Reglamento General de los Registros Públicos (Resolución N.° 126-2012-SUNARP/SN), art. II del Título Preliminar y arts. 108 y 128, tal como aparecen en el Compendio de SUNARP.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento General de los Registros Públicos archivo registral documentos indebidamente incorporados devolución presentante resolución"
+   },
+   "chars": 8237
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "personal responsable del Registro no puede mantener en reserva la información contenida en el archivo registral, salvo prohibiciones expresas"
+   },
+   "chars": 8132
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1065,
+  "cache_creation_input_tokens": 22038,
+  "cache_read_input_tokens": 15205
+ },
+ "usd": 0.0344,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

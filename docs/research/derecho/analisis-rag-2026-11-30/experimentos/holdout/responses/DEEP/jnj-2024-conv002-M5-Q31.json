@@ -1,0 +1,46 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q31",
+ "text": "Respuesta: D\n\n**Punto decisivo.** En el proceso especial de la Ley 30364, el fiscal no dicta medidas de protección. Las dicta el Juzgado de Familia. Esto descarta la alternativa B tal como está redactada.\n\n**Norma.** El art. 17 del TUO de la Ley 30364 (texto del D. Leg. 1386 y la Ley 30862) regula la denuncia ante el Ministerio Público. Dispone que la fiscalía penal o de familia:\n1. aplica la ficha de valoración de riesgo;\n2. dispone los exámenes y diligencias correspondientes;\n3. remite lo actuado en 24 horas al juzgado de familia, **solicitando** las medidas de protección y cautelares.\n\nEl art. 28 del Reglamento y el art. 43 del TUO confirman que la fiscalía aplica la ficha y la remite al juzgado, y que es el juzgado quien se pronuncia sobre las medidas (arts. 16, 19 y 33).\n\n**Descarte de las alternativas.**\n- **A)** No procede. La Ley 30364 proscribe la conciliación y la confrontación entre víctima y agresor. No lo verifiqué en esta revisión; me baso en mi conocimiento y en los análisis previos.\n- **B)** El fiscal solicita las medidas, pero no las ordena, y lo hace al final del trámite, al remitir los actuados.\n- **C)** La remisión al juzgado y la solicitud de medidas vienen después de las diligencias. Además, la acusación penal no se presenta ante el juzgado de familia.\n- **D)** Entrevistar testigos es una de las \"diligencias correspondientes\" que dispone el fiscal en la fase de investigación inicial. Es la única alternativa que describe una actuación propia del fiscal en el orden que fija el art. 17.\n\n**Reserva.** La primera actuación en sentido estricto es aplicar la ficha de valoración de riesgo, que no figura entre las opciones. La pregunta está mal formulada. Entre las opciones dadas, elijo D porque B atribuye al fiscal una facultad que la norma reserva al juzgado.\n\nLa clave del examen podría ser B si el examinador priorizó la protección inmediata de la víctima. Entre las opciones dadas, D es la que mejor se ajusta al texto vigente.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "17"
+   },
+   "chars": 743
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "16"
+   },
+   "chars": 1828
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscalía de Familia violencia contra la mujer ficha de valoración de riesgo remite al juzgado de familia medidas de protección 24 horas"
+   },
+   "chars": 8365
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Ley 30364 artículo 28 Fiscalía de Familia, Penal o Mixta trámite denuncia disposiciones diligencias urgentes"
+   },
+   "chars": 8359
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3976,
+  "cache_creation_input_tokens": 26242,
+  "cache_read_input_tokens": 35952
+ },
+ "usd": 0.0563,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

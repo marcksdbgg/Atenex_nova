@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q15",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n\n- **Art. 949 del Código Civil:** \"La sola obligación de enajenar un inmueble determinado hace al acreedor propietario de él, salvo disposición legal diferente o pacto en contrario.\" El sistema peruano es consensual, y por eso la regla es general y admite excepciones. Esto descarta la A (la inscripción no es constitutiva) y la B (\"sin excepción\"). También descarta la D, porque el bloqueo registral o reserva de rango (arts. 2023 y 2016 CC) no es requisito para transmitir el dominio.\n- **Art. 2022 del Código Civil:** quien quiera oponer un derecho real sobre un inmueble a otro que también tiene derechos reales sobre él debe tener su derecho inscrito antes que el de aquel a quien se opone. La inscripción es oponible, no constitutiva.\n- **Art. 2013 del Código Civil (legitimación):** el contenido del asiento registral se presume cierto y produce todos sus efectos mientras no se rectifique o se declare judicialmente su invalidez.\n- **Relación con el sistema francés:** en Francia también basta el consentimiento para transferir la propiedad (arts. 711 y 1196 del Code civil). La publicidad inmobiliaria (décret du 4 janvier 1955) sirve para oponer el derecho a terceros. Ese registro es de documentos y personal, y solo asegura que quien figura como titular no ha transmitido el derecho, sin garantizar que sea el verdadero titular. La tradición se entiende de modo espiritual o ficto, es decir, por el solo consentimiento, y no como entrega física.\n\nLa opción C es la única que reúne estos elementos: regla general consensual, oponibilidad por inscripción previa, presunción de validez, publicidad francesa sin garantía de titularidad real, traditio espiritual y principio de legitimación. La B, en cambio, atribuye al sistema francés una garantía que no tiene.",
+ "usage": {
+  "input_tokens": 873,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1088,
+  "output_tokens_details": {
+   "thinking_tokens": 404
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 404,
+ "stop_reason": "end_turn"
+}

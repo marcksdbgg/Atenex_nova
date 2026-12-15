@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q29",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\nEl supuesto describe un **fraude del acto jurídico en perjuicio del acreedor**. El remedio que corresponde es la **acción revocatoria o pauliana**, es decir, la acción de ineficacia del acto jurídico.\n\n- **Norma aplicable: artículo 195 del Código Civil peruano.** El acreedor puede pedir que se declaren ineficaces respecto de él los actos gratuitos del deudor que disminuyen su patrimonio conocido y perjudican el cobro del crédito.\n  - Hay **perjuicio** cuando el acto dificulta o hace imposible la satisfacción del crédito. Aquí David Dongo transfiere su único inmueble (US$ 300 mil) para evitar el embargo de una deuda de US$ 200 mil.\n  - Como el acto es **gratuito** (una donación encubierta), **no es necesario probar la mala fe del tercero adquirente**, Pedro Paredes. Basta el perjuicio y el conocimiento del crédito por parte del deudor, que es evidente porque ya existía la demanda ejecutiva.\n\n- **Efecto:** el acto no se anula. Solo resulta **inoponible al Banco BBAA**, que podrá embargar y ejecutar el inmueble como si no hubiera salido del patrimonio del deudor. Además, el artículo 200 del Código Civil permite tramitar la ineficacia de actos gratuitos en **proceso sumarísimo**.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) Nulidad (art. 219):** las causales de nulidad no encajan bien en el caso.\n  - La simulación absoluta (inc. 5) no aplica, porque la voluntad de transferir es real.\n  - El fin ilícito (inc. 4) es un argumento discutible. La vía específica que el Código da al acreedor defraudado es la del artículo 195.\n- **B) Anulabilidad (art. 221.3):** es la alternativa debatible. Al encubrirse la donación bajo una compraventa, podría plantearse simulación relativa en perjuicio de tercero. Sin embargo, el caso está construido sobre el propósito de sustraer el bien al embargo. Para eso, la ineficacia es la vía más directa e idónea: basta probar el perjuicio y no hace falta acreditar la simulación ni invalidar el acto.\n- **D) Todas las anteriores:** se descarta, porque la alternativa A no corresponde.",
+ "usage": {
+  "input_tokens": 604,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1598,
+  "output_tokens_details": {
+   "thinking_tokens": 742
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 742,
+ "stop_reason": "end_turn"
+}

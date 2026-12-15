@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q32",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación:** El Decreto Legislativo N.° 1106, modificado por el D. Leg. N.° 1249, define el objeto material del lavado de activos de forma amplia:\n\n- **Art. 1 (actos de conversión y transferencia):** sanciona a quien convierte o transfiere *dinero, bienes, efectos o ganancias* cuyo origen ilícito conoce o debía presumir.\n- **Art. 2 (actos de ocultamiento y tenencia):** se refiere al mismo objeto (*dinero, bienes, efectos o ganancias*).\n- **Art. 3 (transporte y traslado):** comprende el *dinero en efectivo o títulos valores al portador* de origen ilícito.\n- **Art. 10 (autonomía del delito):** el origen ilícito corresponde a *actividades criminales capaces de generar ganancias ilegales*. Es decir, proviene de actos criminales idóneos para producir esos activos.\n\nPor eso la alternativa B es la única que reúne todo el objeto material. Las alternativas A, C y D lo restringen indebidamente: A solo menciona dinero, C solo dinero y efectos, y D excluye el dinero y las ganancias.",
+ "usage": {
+  "input_tokens": 386,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 680,
+  "output_tokens_details": {
+   "thinking_tokens": 258
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 258,
+ "stop_reason": "end_turn"
+}

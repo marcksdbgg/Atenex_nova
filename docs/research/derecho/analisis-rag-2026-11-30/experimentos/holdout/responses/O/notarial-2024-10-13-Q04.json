@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q04",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación (Ley N.° 27287, Ley de Títulos Valores):**\n\n- **A) es incorrecta.** El protesto notarial no es necesario en todos los casos.\n  - La cláusula \"sin protesto\" libera al tenedor de esa formalidad (art. 52), y es aplicable a la letra de cambio.\n  - En el cheque, la constancia de rechazo que extiende el banco girado sustituye al protesto (art. 213).\n\n- **B) es incorrecta.** Es cierto que la letra de cambio admite aceptación y el cheque no. Pero la ley no dice que la cláusula de aceptación prive al cheque de efectos cambiarios. Dice que esa cláusula **se tiene por no puesta**, y el cheque conserva su validez (art. 178.1, según mi recuerdo de la numeración).\n\n- **C) es incorrecta.** La premisa falla respecto del cheque.\n  - La letra de cambio no puede emitirse al portador, porque debe indicar el nombre del beneficiario o de quien lo designe (art. 119).\n  - El cheque sí puede emitirse al portador, según el artículo que regula sus formas de emisión (art. 177 o 179; no tengo certeza de la numeración exacta).\n\nComo ninguna de las tres alternativas es correcta, corresponde la **D**.",
+ "usage": {
+  "input_tokens": 341,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1461,
+  "output_tokens_details": {
+   "thinking_tokens": 1000
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1000,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q34",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\nLa tacha es procedente porque el Código Procesal Civil permite tachar documentos cuando se cuestiona su falsedad o la falta de una formalidad esencial. Eso es lo que hace Mariana al negar haber firmado el documento.\n\n- **Art. 300 CPC (modificado por la Ley 30293):** permite interponer tacha contra testigos y documentos. Por eso la alternativa D es falsa: la tacha sí procede contra documentos, no solo contra medios probatorios atípicos.\n- **Art. 242 CPC:** si se declara fundada la tacha de un documento por haberse probado su falsedad, el documento no tiene eficacia probatoria. Mariana alega que la firma no es suya, es decir, invoca la falsedad del documento.\n- **Art. 243 CPC:** si en un documento resulta manifiesta la ausencia de una formalidad esencial que la ley exige bajo sanción de nulidad, el documento carece de eficacia probatoria. Esta es la otra causal de tacha.\n- **Art. 301 CPC:** la tacha debe interponerse en el plazo legal y fundamentarse con claridad, acompañando la prueba respectiva.\n\nLas alternativas B y C son incorrectas porque la tacha no busca declarar la nulidad ni la anulabilidad del acto jurídico (el contrato de mutuo). Busca restar eficacia probatoria al documento. La invalidez del acto se discute en otra vía (art. 244 CPC), no mediante tacha.",
+ "usage": {
+  "input_tokens": 655,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1000,
+  "output_tokens_details": {
+   "thinking_tokens": 477
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 477,
+ "stop_reason": "end_turn"
+}

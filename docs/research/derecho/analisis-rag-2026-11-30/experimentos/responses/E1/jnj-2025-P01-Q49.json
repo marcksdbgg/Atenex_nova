@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q49",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma aplicable:** el Decreto Legislativo 1106, de lucha eficaz contra el lavado de activos (modificado por el D. Leg. 1249), regula en su **artículo 2** los \"actos de ocultamiento y tenencia\". Sanciona a quien adquiere, utiliza, posee, guarda, administra, custodia, recibe, oculta o mantiene en su poder dinero, bienes, efectos o ganancias cuyo origen ilícito conoce o debía presumir.\n- **Aplicación al caso:** Javier recibió el dinero de su tío, sabiendo o debiendo presumir que provenía del tráfico ilícito de drogas, y lo mantuvo en su poder con la intención de depositarlo en una cuenta a nombre de su pareja. La tenencia ya configura el tipo del art. 2. Por eso la defensa se equivoca al exigir actos de conversión o transferencia (art. 1), que son modalidades distintas y autónomas.\n- **Por qué no las otras opciones:**\n  - **A:** es incorrecta como razón. El problema no es que el lavado no admita tentativa, sino que aquí la tenencia ya está consumada.\n  - **B:** es incorrecta porque la tentativa (art. 16 del Código Penal) exige comienzo de ejecución, no basta el dolo.\n  - **D:** el **artículo 10 del D. Leg. 1106** establece la autonomía del delito. Para investigarlo y sancionarlo no es necesario que la actividad criminal previa esté sentenciada ni probada con condena, basta que se acredite el origen ilícito. Además, aquí el delito fuente (tráfico ilícito de drogas) sí existió.",
+ "usage": {
+  "input_tokens": 446,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1056,
+  "output_tokens_details": {
+   "thinking_tokens": 454
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 454,
+ "stop_reason": "end_turn"
+}

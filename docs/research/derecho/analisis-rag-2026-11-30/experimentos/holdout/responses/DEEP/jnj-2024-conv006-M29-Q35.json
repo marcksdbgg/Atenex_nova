@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv006-M29-Q35",
+ "text": "Respuesta: A\n\n**Norma decisiva.** El artículo 81 del Código de los Niños y Adolescentes (modificado por la Ley 31590 de 2022) pone la tenencia compartida como primera opción. Pero la excluye cuando \"no sea posible o resulte perjudicial para el menor\". También dice que el juez puede disponer excepcionalmente la tenencia exclusiva, \"salvaguardando en todo momento el interés superior del niño, niña y adolescente\". El artículo IX del Título Preliminar del mismo Código y el artículo 4 de la Constitución sustentan ese principio.\n\n**Aplicación al caso.** El artículo 84 inciso c) dice que la distancia entre los domicilios no impide la tenencia compartida, pero debe considerarse al definir su forma. Aquí la distancia es extrema: una niña de seis años alternaría seis meses entre Toronto y Lima. Eso implica cambiar de país, de escolaridad y de entorno de crianza. Ese perjuicio al desarrollo integral encaja con la excepción del artículo 81. La tenencia compartida no es automática, y el fiscal adjunto y el juez erraron al aplicarla así. La alternativa A repite el agravio de la apelación, que invoca el interés superior y el desarrollo integral.\n\n**Alternativas descartadas.**\n- **B:** la identidad cultural no es el criterio que fijan los artículos 81 y 84.\n- **C:** la estabilidad emocional es un aspecto parcial que ya queda comprendido en el desarrollo integral y el interés superior. A es el fundamento legal más general.\n- **D:** el artículo 85 exige que el juez escuche al niño. La niña estuvo presente en la audiencia y no pudo opinar. Eso no hace improcedente la tenencia compartida, y en todo caso sería un defecto de procedimiento.\n\nLa elección de A frente a C es un juicio sobre cuál formulación busca el examen. Las herramientas no lo deciden de forma expresa.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "84"
+   },
+   "chars": 1096
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "85"
+   },
+   "chars": 175
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tenencia compartida residencia en distinto país estabilidad emocional niño interés superior Ley 31590"
+   },
+   "chars": 7640
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1581,
+  "cache_creation_input_tokens": 21821,
+  "cache_read_input_tokens": 17478
+ },
+ "usd": 0.0369,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

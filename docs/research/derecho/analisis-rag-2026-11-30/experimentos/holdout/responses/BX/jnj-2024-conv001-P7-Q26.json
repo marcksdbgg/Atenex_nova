@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q26",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:**\n- Los hechos describen dolo, no un simple error. Hubo informes falsificados que ocultaban deudas, y sin ese engaño la compradora no habría celebrado el acto. El dolo es causa de anulación conforme al art. 210 del Código Civil [a1], y el acto es anulable por vicio de dolo según el art. 221 inc. 2 [a3].\n- La indemnización procede por responsabilidad civil (art. 1969 CC) [a5]. La regla del art. 207, que niega indemnización cuando el acto se anula por error, no se aplica aquí porque el vicio es el dolo [a6].\n- Para rectificar los registros contables y financieros, el juez necesita determinar técnicamente la situación patrimonial real. Esto exige conocimientos especiales de naturaleza científica, tecnológica o análoga, y la vía procesal es la pericia (art. 262 del TUO del CPC) [a7]. Una auditoría independiente cumple esa función y permite luego ajustar todos los registros afectados.\n\n**Por qué no las demás:**\n- A) Es una medida genérica y arbitraria, porque fija un plazo de cinco años sin base en la norma ni en el objeto del litigio [conocimiento propio].\n- C) Traslada la corrección a la víctima del dolo y no repara el perjuicio causado [conocimiento propio].\n- D) Una declaración pública no rectifica los registros contables ni financieros, de modo que es insuficiente [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13131,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 674,
+  "output_tokens_details": {
+   "thinking_tokens": 149
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 149,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-06-23-Q19",
+ "text": "Respuesta: C\n\n**Por qué se descartan A y B**\n- A es falsa. Jorge es hermano de Pedro, es decir, pariente colateral en segundo grado de consanguinidad. El grado se cuenta subiendo al tronco común y bajando al otro pariente (art. 236 del Código Civil).\n- El art. 11.1 h) de la Ley 30225 extiende el impedimento a los parientes hasta el segundo grado de las personas del literal a). Ese literal incluye a los Jueces Supremos.\n- Según el subinciso (i) de ese literal h), el impedimento rige en el mismo ámbito y por igual tiempo que el del literal a). Es decir, mientras Pedro ejerza el cargo y hasta doce meses después de dejarlo.\n- B es falsa. Dónde reside Pedro no figura entre las condiciones del impedimento. La norma lo condiciona solo al ejercicio del cargo y a los doce meses posteriores.\n\n**Por qué C y no D**\n- Las dos alternativas restantes dicen que la prohibición sí alcanza a Jorge pero es inconstitucional. Mi elección es la menos inexacta, no una conclusión sólida.\n- La búsqueda no arrojó jurisprudencia del Tribunal Constitucional sobre este impedimento. La decisión se apoya en mi criterio y no en una fuente que la confirme.\n- C invoca un principio con base normativa expresa: la presunción de inocencia (art. 2.24.e de la Constitución) y su proyección administrativa como presunción de licitud (art. 248.9 del TUO de la Ley 27444). El impedimento opera por el solo vínculo de parentesco, sin considerar la conducta individual de Jorge.\n- D invoca el art. 4 de la Constitución. Esa norma protege a la familia y promueve el matrimonio, pero no prohíbe restricciones razonables como esta. Es un argumento más débil.\n\n**Advertencia**\nEl impedimento es una medida preventiva de imparcialidad y libre competencia, no una sanción. Lo más probable es que sea constitucional. Si el examen tuviera una opción que dijera que la prohibición alcanza a Jorge y es válida, esa sería la correcta en sentido estricto. Entre las cuatro alternativas dadas, elijo C.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "impedimentos para contratar con el Estado parientes segundo grado Tribunal Constitucional inconstitucional artículo 11 Ley de Contrataciones"
+   },
+   "chars": 7518
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "presunción de licitud impedimento contratar con el Estado familia artículo 4 Constitución parentesco"
+   },
+   "chars": 7378
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30225 artículo 11 impedidos de ser participantes postores contratistas cónyuge conviviente parientes segundo grado"
+   },
+   "chars": 7597
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Constitucional impedimento contratar con el Estado parientes de funcionarios libertad de contratar proporcionalidad razonable moralidad conflicto de intereses"
+   },
+   "chars": 7781
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "impedimento para contratar con el Estado no constituye sanción sino medida preventiva presunción de inocencia no aplicable"
+   },
+   "chars": 7674
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 5540,
+  "cache_creation_input_tokens": 38428,
+  "cache_read_input_tokens": 77354
+ },
+ "usd": 0.0835,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q39",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Organización criminal (art. 317 del Código Penal, modificado por el D. Leg. 1244, y Ley 30077 sobre crimen organizado).** El tipo exige pertenecer o integrar una agrupación de tres o más personas, con reparto de tareas o funciones, carácter estable, permanente o por tiempo indefinido, y la finalidad de cometer delitos. La defensa alega que no hay nexo funcional con los demás sentenciados. Por eso el juez superior debe examinar si existe una estructura estable con división de roles y un vínculo funcional. Aquí hay indicios de ello: cinco procesos de contratación y un chat donde se coordinaban adjudicaciones con otros funcionarios. Debe determinar también si ella tenía un rol dentro de esa estructura y si actuó con dolo, es decir, con conocimiento y voluntad de integrarla.\n\n- **Negociación incompatible (art. 399 del Código Penal).** Es un delito doloso. Sanciona al funcionario que, indebidamente, en forma directa o indirecta o por acto simulado, se interesa en provecho propio o de tercero por cualquier contrato u operación en que interviene por razón de su cargo. El interés a favor de un tercero, como la empresa del cuñado, no excluye el dolo. Por el contrario, el tipo contempla expresamente el provecho de tercero y la forma indirecta.\n\n**Por qué las demás son incorrectas:**\n- **A:** El interés personal no excluye el dolo, porque el art. 399 lo abarca.\n- **B:** La \"tentativa impropia\" no es una categoría aplicable aquí. El delito se consuma con el interesamiento indebido, y la forma indirecta es una modalidad de la conducta típica, no un supuesto de tentativa.\n- **D:** La existencia de un solo contrato irregular no excluye por sí misma la organización criminal. Lo relevante es la estructura y la permanencia, no el número de contratos. Además, en este caso se acreditaron al menos cinco procesos.",
+ "usage": {
+  "input_tokens": 450,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 714,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

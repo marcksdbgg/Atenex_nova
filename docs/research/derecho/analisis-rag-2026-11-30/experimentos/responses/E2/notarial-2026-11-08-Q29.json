@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q29",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 43 del Código Civil peruano, modificado por el Decreto Legislativo N.° 1384 (2018), dispone que son absolutamente incapaces «los menores de dieciséis años, salvo para aquellos actos determinados por la ley». Ese mismo decreto derogó los demás supuestos de incapacidad absoluta, por lo que el menor de dieciséis años es hoy el único caso.\n\nLas otras alternativas corresponden a la **incapacidad relativa** (capacidad de ejercicio restringida), regulada en el artículo 44 del Código Civil:\n- **B) Los que incurren en mala gestión:** inciso 5.\n- **C) Los ebrios habituales:** inciso 6.\n- **D) Los toxicómanos:** inciso 7.",
+ "usage": {
+  "input_tokens": 236,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 524,
+  "output_tokens_details": {
+   "thinking_tokens": 242
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 242,
+ "stop_reason": "end_turn"
+}

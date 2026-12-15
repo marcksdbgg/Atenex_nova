@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q04",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **I (incorrecto):** el artículo 3 de la Ley 27287 dice que los nuevos títulos valores se crean por ley, o por norma legal distinta si hay autorización de la ley o conforme al artículo 276. No existe libertad plena de creación [p1].\n- **II (incorrecto):** el artículo 5.2 dispone que, si el importe difiere entre letras, números o codificación, prevalece la suma menor. El título no es nulo, y el interesado puede hacer valer sus mayores derechos por la vía causal [p2][p7].\n- **III (correcto):** el artículo 6.5 establece que el error en la consignación del número del documento oficial de identidad no afecta la validez del título valor [a2].\n\nSolo el enunciado III es correcto.",
+ "usage": {
+  "input_tokens": 13350,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 268,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

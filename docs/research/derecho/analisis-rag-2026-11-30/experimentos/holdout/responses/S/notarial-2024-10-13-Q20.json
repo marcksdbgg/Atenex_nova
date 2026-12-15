@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q20",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **A es correcta.** En el sistema peruano, la jurisdicción penal tiene preminencia sobre la potestad sancionadora de la Administración.\n  - El TUO de la Ley del Procedimiento Administrativo General (D.S. 004-2019-JUS), en el art. 248, num. 11, recoge el *non bis in idem*. No cabe imponer sucesiva o simultáneamente una pena y una sanción administrativa por el mismo hecho, si hay identidad de sujeto, hecho y fundamento.\n  - Cuando los hechos pueden constituir delito, la Administración debe comunicarlos al Ministerio Público. Debe también respetar lo que se declare probado en sede judicial penal, que la vincula (disposiciones sobre el procedimiento sancionador del TUO LPAG, cuya numeración exacta no recuerdo con certeza). Esto refleja la prevalencia de lo penal sobre lo administrativo.\n- **B es incorrecta.** La pena privativa de libertad solo la impone el Poder Judicial en el proceso penal (art. 29 del Código Penal; art. 2 num. 24 y art. 139 de la Constitución). Las sanciones administrativas no pueden consistir en privación de libertad.\n- **C es incorrecta.** El principio de legalidad rige en ambos ámbitos. En el penal está en el art. 2 num. 24 lit. d) de la Constitución y el art. II del Título Preliminar del Código Penal. En el administrativo está en el art. 248 num. 1 del TUO LPAG.\n- **D es incorrecta.** La doctrina y el Tribunal Constitucional coinciden en que tanto la responsabilidad penal como la administrativa sancionadora son manifestaciones del *ius puniendi* del Estado.",
+ "usage": {
+  "input_tokens": 318,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1457,
+  "output_tokens_details": {
+   "thinking_tokens": 826
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 826,
+ "stop_reason": "end_turn"
+}

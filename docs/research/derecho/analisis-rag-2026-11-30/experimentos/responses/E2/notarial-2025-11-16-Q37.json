@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q37",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n1. **Impuesto de Alcabala e Impuesto Predial.** El artículo 7 del TUO de la Ley de Tributación Municipal (D.S. N.° 156-2004-EF) obliga a los notarios a exigir que se acredite el pago de estos impuestos cuando se transfieren bienes gravados con ellos. Sin esa acreditación no se puede formalizar el acto ni inscribirlo. Los registradores también deben verificar este pago (art. 7 de la Ley N.° 27616, D.Leg. N.° 776 y normas modificatorias).\n\n2. **Impuesto a la Renta de segunda categoría (ganancia de capital).** El artículo 84-A del TUO de la Ley del Impuesto a la Renta (D.S. N.° 179-2004-EF) regula el pago definitivo del 5 % que debe hacer la persona natural sin negocio que enajena un inmueble. El notario debe verificar ese pago antes de elevar la minuta a escritura pública. Alternativamente, el vendedor debe acreditar con una comunicación a la SUNAT que la operación no está gravada, por ejemplo por tratarse de su casa habitación (arts. 1-A y 2 del Reglamento). Así lo dispone el Reglamento de la LIR, art. 53, inciso e), en concordancia con la Ley N.° 27034 y normas complementarias.\n\n3. **Por qué se excluyen el IGV y el ITF.**\n   - **IGV:** la venta de inmuebles solo está gravada en la primera venta efectuada por el constructor o por quien realiza operaciones habituales (TUO de la Ley del IGV, D.S. N.° 055-99-EF, arts. 1 inciso d) y 9). Una persona natural sin negocio no es sujeto del impuesto.\n   - **ITF:** la Ley N.° 28194 exige al notario dejar constancia del medio de pago utilizado (bancarización). No exige acreditar el pago del ITF como requisito para la escritura ni para la inscripción.\n\nPor tanto, deben estar pagados el Impuesto de Alcabala, el Impuesto Predial y el Impuesto a la Renta de segunda categoría por ganancia de capital.",
+ "usage": {
+  "input_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1100,
+  "output_tokens_details": {
+   "thinking_tokens": 323
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 323,
+ "stop_reason": "end_turn"
+}

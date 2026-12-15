@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q57",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El Decreto Legislativo N.° 1384 (2018) reconoce la plena capacidad de ejercicio de las personas con discapacidad en igualdad de condiciones (art. 42 del Código Civil) e incorporó el sistema de apoyos y salvaguardias (arts. 659-A y ss. del Código Civil). El art. 659-B define el apoyo como una forma de asistencia libremente elegida para facilitar el ejercicio de los derechos. Esa asistencia puede consistir en ayudar a comunicarse, a comprender los actos jurídicos y sus consecuencias, y a manifestar e interpretar la voluntad. La misma norma establece que el apoyo **no tiene facultades de representación, salvo que se le otorguen expresamente**, ya sea por la propia persona o por el juez.\n\n**Por qué las demás son incorrectas:**\n- **A)** Es incorrecta porque la representación nunca se presume. Debe constar de forma expresa.\n- **C)** Es incorrecta porque el apoyo no restringe la capacidad de ejercicio. La persona asistida conserva su capacidad y es ella quien decide y celebra el acto. El apoyo no la sustituye.\n- **D)** Es incorrecta porque la conveniencia objetiva de la operación no suple la falta de poder. El apoyo debe respetar la voluntad y las preferencias de la persona asistida (art. 659-B), no actuar según su propio criterio de beneficio.\n\nSi el apoyo firmara el contrato en nombre de la persona asistida sin facultades de representación, actuaría sin poder. El acto sería ineficaz frente a ella, conforme a las reglas de la representación sin poder (art. 161 del Código Civil).",
+ "usage": {
+  "input_tokens": 522,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1312,
+  "output_tokens_details": {
+   "thinking_tokens": 706
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 706,
+ "stop_reason": "end_turn"
+}

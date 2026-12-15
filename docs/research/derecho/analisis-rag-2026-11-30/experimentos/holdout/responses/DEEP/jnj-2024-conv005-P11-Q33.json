@@ -1,0 +1,55 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q33",
+ "text": "Respuesta: B\n\nLa consignación judicial de beneficios sociales es un asunto no contencioso y, en la Nueva Ley Procesal del Trabajo (Ley 29497), le corresponde al juzgado de paz letrado laboral.\n\n- **Competencia:** el artículo 1, numeral 3, de la Ley 29497 atribuye a los juzgados de paz letrados laborales \"los asuntos no contenciosos, sin importar la cuantía\". Ese numeral ya figuraba en el texto original de la ley, por lo que rige a la fecha del examen (21/07/2024). La Ley 32155, de noviembre de 2024, solo modificó la redacción del artículo 1 después de esa fecha.\n- **Regulación de la consignación:** los artículos 64 a 66 de la misma ley la tratan como proceso no contencioso. Regulan la consignación sin ofrecimiento previo ni autorización del juez (art. 64), la contradicción del acreedor en 5 días hábiles (art. 65) y el retiro de lo consignado (art. 66).\n- **Fuente doctrinal:** el curso sobre procesos especiales en la NLPT, que apareció en la búsqueda, dice que la consignación es de competencia exclusiva de los juzgados de paz letrado, sin importar la cuantía.\n- **Por qué no A:** el artículo 2 de la ley enumera las materias del juzgado especializado de trabajo (ordinario, abreviado de su competencia, contencioso administrativo y títulos ejecutivos de mayor cuantía). Ahí no figuran los asuntos no contenciosos.\n- **Por qué no C:** Sunafil es la autoridad administrativa de inspección y no recibe consignaciones.\n- **Por qué no D:** el Banco de la Nación solo recibe el depósito, una vez canalizado a través del proceso judicial. El trámite no se formaliza ante él.\n- **Norma supletoria:** el artículo 802 del Código Procesal Civil solo exige hacer la consignación dentro de un proceso contencioso cuando ya existe uno sobre la relación que originó la obligación. Aquí no hay tal proceso.\n\nUna salvedad: no pude confirmar en el texto de los artículos 64 a 66 la mención expresa al juzgado de paz letrado. La atribución de competencia descansa en el artículo 1, numeral 3, y en el curso citado.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NLPT",
+    "numero": "1"
+   },
+   "chars": 3365
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "consignación judicial beneficios sociales proceso no contencioso juzgado de paz letrado NLPT"
+   },
+   "chars": 7748
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NLPT",
+    "numero": "66"
+   },
+   "chars": 341
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NLPT",
+    "numero": "64"
+   },
+   "chars": 248
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NLPT",
+    "numero": "65"
+   },
+   "chars": 397
+  }
+ ],
+ "usage": {
+  "input_tokens": 14,
+  "output_tokens": 2286,
+  "cache_creation_input_tokens": 23411,
+  "cache_read_input_tokens": 85237
+ },
+ "usd": 0.0492,
+ "turns": 5,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

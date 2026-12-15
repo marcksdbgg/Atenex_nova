@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q49",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Ley General de Sociedades (Ley 26887), art. 6:** la sociedad adquiere personalidad jurídica desde su inscripción en el Registro. Como sujeto de derecho distinto de sus socios, tiene su propio patrimonio.\n- **Ley General de Sociedades, art. 51:** en la sociedad anónima el capital se forma con los aportes de los accionistas, quienes no responden personalmente por las deudas sociales. Los aportes pasan a integrar el patrimonio de la sociedad, y el socio recibe a cambio acciones, que son su derecho (de participación) sobre la sociedad.\n- **Código Civil, art. 78:** la persona jurídica tiene existencia distinta de sus miembros, y ninguno de ellos tiene derecho sobre el patrimonio de ella ni está obligado a satisfacer sus deudas.\n\nPor lo tanto, la afirmación del socio es incorrecta. Los aportes dejan de ser parte de su patrimonio personal y se incorporan al patrimonio autónomo de la sociedad.\n\n- **A y B** son falsas, porque el aporte transfiere la titularidad a la sociedad, y el socio solo conserva sus acciones.\n- **D** es falsa, porque la separación patrimonial no depende de la inscripción para sostener la incorrección de la afirmación. La inscripción es el momento en que se adquiere la personalidad jurídica (art. 6 LGS), pero la alternativa es errónea al decir \"únicamente si\" ya está inscrita.",
+ "usage": {
+  "input_tokens": 418,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1642,
+  "output_tokens_details": {
+   "thinking_tokens": 1101
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1101,
+ "stop_reason": "end_turn"
+}

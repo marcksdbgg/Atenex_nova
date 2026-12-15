@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2025-P01-Q37",
+ "text": "Respuesta: C\n\nEl punto que decide es si la falta de pericia contable financiera obliga a anular la condena. No la obliga, porque el perjuicio patrimonial puede probarse por otros medios.\n\n- **Tipo penal.** El art. 387 del CP castiga la apropiación o utilización de caudales o efectos públicos confiados por razón del cargo. El Acuerdo Plenario 4-2005/CJ-116 (fundamento 6) describe el peculado como delito pluriofensivo. Uno de sus objetos de protección es la no lesividad de los intereses patrimoniales de la administración. Por eso el perjuicio al Estado se trata como parte del aspecto objetivo del tipo. Además, el propio enunciado lo plantea como «elemento objetivo». Eso descarta A y B, que lo llaman «subjetivo». También hace poco probable la D, que niega que sea elemento objetivo o subjetivo.\n- **Libertad probatoria.** El art. 157.1 del CPP permite acreditar los hechos por cualquier medio de prueba permitido por la ley. El art. 158.1 exige valorar la prueba con lógica, ciencia y máximas de la experiencia, y el 158.3 admite la prueba indiciaria. Según el art. 172.1, la pericia procede cuando se requiere conocimiento especializado, pero ninguna norma la vuelve indispensable. Su valor lo aprecia el juez junto con el resto de la prueba.\n- **Jurisprudencia.** El IX Pleno Jurisdiccional 2015 (Acuerdo Plenario 4-2015/CIJ-116) reconoce que el juez valora la pericia en conjunto con los demás medios. Puede incluso apartarse de ella si lo motiva. Esa línea es la que respalda la alternativa C: la pericia contable no es determinante si el perjuicio se acredita con documentos, informes de control u otros medios. En una sola resolución encontrada, el 7-2019, se resume la tesis antigua que exigía la pericia contable, pero no la adopta.\n\nNo hallé una casación concreta que diga literalmente lo que afirma C. Mi elección se apoya en los artículos citados y en el Acuerdo Plenario 4-2015, y en que C es la única alternativa coherente con el enunciado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado pericia contable no es determinante para acreditar perjuicio patrimonial otros medios de prueba Corte Suprema"
+   },
+   "chars": 8072
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado por apropiación perjuicio patrimonial elemento del tipo Acuerdo Plenario 4-2005/CJ-116"
+   },
+   "chars": 7952
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado perjuicio patrimonial pericia contable no es la única prueba idónea valoración conjunta prueba documental"
+   },
+   "chars": 7706
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado doloso apropiación elementos típicos perjuicio patrimonial al Estado no es elemento del tipo delito de infracción de deber"
+   },
+   "chars": 8117
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2197,
+  "cache_creation_input_tokens": 22814,
+  "cache_read_input_tokens": 22655
+ },
+ "usd": 0.0836,
+ "latency_s": 19.6,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

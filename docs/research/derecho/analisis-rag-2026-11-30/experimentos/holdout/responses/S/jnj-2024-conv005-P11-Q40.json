@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q40",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n- **Código Procesal Civil, art. 648 inc. 6.** Para garantizar obligaciones alimentarias, el embargo de remuneraciones e ingresos procede hasta el 60 % del total de los ingresos, excluyendo solo los descuentos de ley. Por eso no se limita a la remuneración en efectivo o a los conceptos remunerativos de planilla. Esto descarta la alternativa B y confirma que el juez sí puede definir el alcance de la retención (descarta A). La ley tampoco exige consultar previamente al demandado (descarta C).\n- **TUO de la Ley de CTS (D.S. 001-97-TR), art. 38.** La CTS es intangible e inembargable, pero la excepción es el embargo por alimentos, hasta el 50 % de su monto. Por tanto, la retención sí puede alcanzar la CTS.\n\nNo he podido verificar el número exacto del artículo del TUO de la Ley de CTS que contiene esa excepción; el contenido de la norma sí es el indicado.",
+ "usage": {
+  "input_tokens": 514,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1181,
+  "output_tokens_details": {
+   "thinking_tokens": 813
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 813,
+ "stop_reason": "end_turn"
+}

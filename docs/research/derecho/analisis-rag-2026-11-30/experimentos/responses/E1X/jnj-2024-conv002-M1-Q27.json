@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q27",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La resolución acusatoria del Congreso (antejuicio) delimita los **hechos** por los que se autoriza el proceso penal contra el alto funcionario. No fija una calificación jurídica que vincule al Ministerio Público ni al Poder Judicial. El Congreso realiza un control político y de habilitación (arts. 99 y 100 de la Constitución). La tipificación y el juzgamiento corresponden al Ministerio Público y al Poder Judicial.\n\nEl proceso por delitos de función contra altos funcionarios está regulado en los arts. 449 a 455 del Código Procesal Penal (D. Leg. 957), en especial el art. 454. Con base en esas normas, la recalificación jurídica se admite siempre que no se alteren los hechos aprobados por el Congreso, es decir, con congruencia fáctica. Aquí la Fiscalía pasó de patrocinio ilegal (art. 385 CP) a cohecho activo sin variar los hechos de la resolución acusatoria, así que no se necesita una nueva intervención del Congreso.\n\nLas demás alternativas fallan por lo siguiente:\n- **A y B:** Solo se requeriría nueva intervención del Congreso si se incorporan hechos nuevos, no por un simple cambio de tipificación.\n- **D:** Es incorrecta porque sí cabe recalificar el tipo penal. Lo que no se puede es variar los hechos sin nueva autorización.\n\nNo pude verificar de memoria el inciso exacto del art. 454 CPP, por lo que conviene confirmarlo en el texto vigente.",
+ "usage": {
+  "input_tokens": 754,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1977,
+  "output_tokens_details": {
+   "thinking_tokens": 1420
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1420,
+ "stop_reason": "end_turn"
+}

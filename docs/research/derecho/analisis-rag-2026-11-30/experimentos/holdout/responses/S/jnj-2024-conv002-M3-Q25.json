@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q25",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Juan, como docente de una universidad nacional, es funcionario público según el art. 425 del Código Penal. Solicitó dinero a los alumnos desaprobados (S/ 250) a cambio de aprobarlos, y para ello se valió de Pedro como intermediario. Aprobar a quien desaprobó supone un acto contrario a las obligaciones del cargo, porque implica alterar o falsear la evaluación. Por eso el delito es **cohecho pasivo propio** del **art. 393 del Código Penal**, en su modalidad de solicitar condicionando la conducta funcional. No corresponde el cohecho pasivo impropio del art. 394, que exige un acto propio del cargo realizado sin faltar a la obligación.\n\nHubo cuatro entregas de dinero (Roger, Armando, Miguel y Peter) en fechas distintas. Se trata de varios hechos independientes que afectan el mismo tipo penal, es decir, un **concurso real homogéneo** (art. 50 del Código Penal).\n\nLas alternativas C y D son incorrectas porque el Código Penal no prevé la \"habitualidad\" como agravante del cohecho. Esa figura corresponde a otros delitos, y la pluralidad de hechos se resuelve por las reglas del concurso real.",
+ "usage": {
+  "input_tokens": 752,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 872,
+  "output_tokens_details": {
+   "thinking_tokens": 418
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 418,
+ "stop_reason": "end_turn"
+}

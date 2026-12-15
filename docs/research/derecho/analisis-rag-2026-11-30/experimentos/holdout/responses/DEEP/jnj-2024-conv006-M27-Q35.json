@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q35",
+ "text": "Respuesta: B\n\nNo pude comprobar en las fuentes la norma que regula al Fiscal de Prevención del Delito en espectáculos deportivos (Ley 30037 y su reglamento). La búsqueda no la devolvió, así que esta parte de mi decisión se apoya en mi conocimiento y no en una cita verificada.\n\n- **Delito aplicable.** El art. 377 del Código Penal (omisión, rehusamiento o demora de actos funcionales) sanciona al funcionario público que, ilegalmente, omite, rehúsa o retarda un acto de su cargo. El Fiscal de Prevención del Delito es funcionario público. Su función es prevenir el delito, y para ello puede requerir el auxilio de la Policía Nacional.\n- **Por qué no basta exhortar.** Ya había riesgo evidente: se había producido una pelea y el árbitro había suspendido el partido. Exhortar era solo una recomendación sin efecto; el deber funcional exigía adoptar la medida concreta a su alcance, que era pedir apoyo policial para suspender el evento. No hacerlo encaja en la omisión de acto funcional del art. 377. Esto descarta A.\n- **Por qué no C.** El art. 128 del Código Penal exige que la víctima esté bajo la autoridad, dependencia, tutela, curatela o vigilancia del agente. Ni los jugadores ni los hinchas estaban en esa relación con el Fiscal.\n- **Por qué no D.** B sí describe una responsabilidad aplicable.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal de Prevención del Delito espectáculos deportivos Ley 30037 suspensión del espectáculo apoyo policial"
+   },
+   "chars": 7607
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal de Prevención del Delito omisión de actos funcionales artículo 377 espectáculo deportivo"
+   },
+   "chars": 7653
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley que previene y sanciona la violencia en los espectáculos deportivos fiscal de prevención del delito comisario suspender el espectáculo"
+   },
+   "chars": 7621
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal de Prevención del Delito facultad solicitar apoyo Policía Nacional suspensión evento deportivo riesgo reglamento Ley 30037"
+   },
+   "chars": 7631
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "violencia en espectáculos deportivos Ministerio Público fiscal prevención del delito funciones estadio hinchas barras bravas"
+   },
+   "chars": 7628
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3069,
+  "cache_creation_input_tokens": 34793,
+  "cache_read_input_tokens": 69914
+ },
+ "usd": 0.0658,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

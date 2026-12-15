@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q01",
+ "text": "Respuesta: C\n\n- **A es incorrecta.** El art. 89 de la Constitución dice que las comunidades campesinas y nativas \"tienen existencia legal y son personas jurídicas\". La inscripción registral es declarativa y da publicidad. No las constituye. El art. 40 del Nuevo Código Procesal Constitucional (Ley 31307) permite que el afectado comparezca por representante y no exige inscribir la representación. Una comunidad no inscrita puede entonces demandar por medio de su presidente.\n- **B es incorrecta.** La jurisprudencia del Tribunal Constitucional reconoce la consulta previa como derecho fundamental. Se apoya en el Convenio 169 de la OIT, que forma parte del derecho nacional según el art. 55 de la Constitución, y en la Ley 29785. No pude verificar en el corpus la STC 03066-2019-PA/TC que cita el Análisis B. Los pasajes recuperados no la contienen, y cito el criterio del TC por mi conocimiento, no por las fuentes. Por eso descarto esa premisa.\n- **D es incorrecta.** No hay una vía previa obligatoria frente al otorgamiento de concesiones sin consulta. El art. 7.4 del Nuevo Código Procesal Constitucional solo exige agotarla cuando la ley la prevé, y el art. 43 contempla excepciones. El art. 6 prohíbe además el rechazo liminar, salvo pretensión física o jurídicamente imposible.\n- **C es correcta.** El art. 7.1 declara improcedente la demanda solo si los hechos y el petitorio no se refieren en forma directa al contenido constitucionalmente protegido del derecho invocado. Aquí se denuncia la omisión de consulta previa y la afectación de la propiedad comunal y del territorio, amparadas por los arts. 88 y 89 de la Constitución y por los arts. 6, 13 y 15 del Convenio 169. La demanda es procedente.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "consulta previa derecho fundamental Tribunal Constitucional amparo comunidad campesina no inscrita concesión minera"
+   },
+   "chars": 7805
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "03066-2019-PA/TC consulta previa no es derecho fundamental Convenio 169"
+   },
+   "chars": 7740
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "comunidad campesina no inscrita legitimidad inscripción declarativa consulta previa Convenio 169 OIT derecho fundamental"
+   },
+   "chars": 8446
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 29785 derecho a la consulta previa pueblos indígenas Tribunal Constitucional derecho fundamental concesiones mineras"
+   },
+   "chars": 7864
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2783,
+  "cache_creation_input_tokens": 34944,
+  "cache_read_input_tokens": 46603
+ },
+ "usd": 0.0623,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

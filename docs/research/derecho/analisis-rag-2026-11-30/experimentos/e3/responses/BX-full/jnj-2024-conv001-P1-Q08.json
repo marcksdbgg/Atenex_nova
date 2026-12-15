@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q08",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- **Por qué B es correcta.** Que un concepto sea remunerativo (art. 6 del TUO del D. Leg. 728, que lo define como lo que se recibe por los servicios y es de libre disposición [a1]) no basta para que sea computable en todos los beneficios. Además hay que revisar la regularidad, que es la regla de cómputo de cada beneficio.\n  - **CTS:** el art. 16 del TUO de la Ley de CTS (D.S. 001-97-TR) considera regular la remuneración \"percibida habitualmente por el trabajador\" [p6]. Para las remuneraciones complementarias de naturaleza variable o imprecisa, el mismo régimen exige además un mínimo de percepciones en el período [p6][p16].\n  - **Gratificaciones:** el art. 2 de la Ley 27735 computa la remuneración básica y \"todas las cantidades que regularmente perciba el trabajador\" [p2].\n  - Por tanto, un concepto remunerativo ocasional o no regular puede quedar fuera del cómputo de ciertos beneficios.\n\n- **Por qué A es incorrecta.** Dice \"siempre\". Lo anterior muestra que no todo concepto remunerativo se computa en todos los beneficios [p6][p2].\n\n- **Por qué C es incorrecta.** Ninguna norma prohíbe entregar regular o periódicamente un concepto no remunerativo. Los conceptos de los arts. 19 y 20 del TUO de la Ley de CTS, a los que remite el art. 7 del TUO del D. Leg. 728, no son remuneración aunque se entreguen de forma habitual [a2].\n\n- **Por qué D es incorrecta.** La ley no establece que un concepto no remunerativo se convierta en remunerativo por entregarse dos años seguidos. La naturaleza del concepto depende de su causa y de su libre disposición, no del transcurso del tiempo [a1][conocimiento propio].",
+ "usage": {
+  "input_tokens": 14218,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 864,
+  "output_tokens_details": {
+   "thinking_tokens": 188
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 188,
+ "stop_reason": "end_turn"
+}

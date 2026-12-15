@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q05",
+ "condition": "E1-pilot",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:**\n- El artículo 427 del Código Penal tipifica en un mismo precepto dos conductas: en el primer párrafo, hacer en todo o en parte un documento falso o adulterar uno verdadero (falsedad propia), y en el segundo, hacer uso del documento falso o falsificado como si fuese legítimo (falsedad impropia).\n- Cuando la misma persona falsifica el documento y luego lo usa, no comete dos delitos autónomos. Ambas conductas son fases del mismo injusto, que lesiona la fe pública y la seguridad del tráfico jurídico con un mismo documento. El uso es un acto posterior que agota la falsificación y queda comprendido en ella (consunción, o acto posterior copenado).\n- Por eso hay un concurso aparente de leyes penales: varias modalidades típicas parecen aplicables, pero una sola desplaza a las demás y se sanciona un único delito. No se aplican las reglas de los concursos reales (art. 50 CP), del concurso ideal (art. 48 CP) ni del delito continuado (art. 49 CP), que exigen pluralidad de delitos o de acciones punibles.\n- El concurso aparente no está regulado expresamente en el Código Penal. Su base es doctrinal y jurisprudencial, y se apoya en los principios de especialidad, consunción y subsidiariedad.",
+ "usage": {
+  "input_tokens": 347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1023,
+  "output_tokens_details": {
+   "thinking_tokens": 542
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 542,
+ "stop_reason": "end_turn"
+}

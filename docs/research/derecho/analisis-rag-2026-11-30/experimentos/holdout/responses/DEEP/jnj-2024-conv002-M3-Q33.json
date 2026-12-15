@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q33",
+ "text": "Respuesta: A\n\nEl artículo 387 del Código Penal, en su texto vigente según la Ley 31178 (publicada el 28/04/2021), sustenta esta alternativa.\n\n- **Tipo base.** El primer párrafo sanciona el peculado doloso. Juan es funcionario y se apropió de caudales cuya administración tenía a su cargo.\n- **Agravantes alternativas.** El segundo párrafo eleva la pena a 8–15 años \"cuando ocurra cualquiera de los siguientes supuestos\". Cada supuesto basta por sí solo. Aquí concurren dos:\n  - el inciso 1, porque Juan actúa \"como integrante de una organización criminal\";\n  - el inciso 2, porque los caudales estaban destinados a \"programas de apoyo o inclusión social\".\n- **El valor no importa.** El umbral de 10 UIT es solo el inciso 4, otro supuesto independiente. Que lo apropiado no lo supere no impide la forma agravada. Esto descarta la alternativa C.\n- **Sin concurso real.** El propio artículo 387 recoge la pertenencia a la organización criminal como agravante específica. Castigarla además como delito autónomo en concurso real con el artículo 317 valoraría dos veces el mismo hecho. Esto descarta B y D. Es un razonamiento mío; no busqué jurisprudencia que lo confirme.\n- **Miguel.** Es un *extraneus* que responde como partícipe. Eso no cambia la calificación del hecho de Juan.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "387"
+   },
+   "chars": 1953
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 795,
+  "cache_creation_input_tokens": 17797,
+  "cache_read_input_tokens": 16715
+ },
+ "usd": 0.0279,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

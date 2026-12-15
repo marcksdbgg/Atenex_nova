@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q06",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- En materia sucesoria es competente el Juez del lugar del último domicilio del causante en el país, y esa competencia es improrrogable [p6]. Miguel murió y estaba domiciliado en Chiclayo, así que el competente es el Juez de Chiclayo. El acuerdo de los hijos de acudir a Lima no sirve para prorrogar la competencia, y tampoco lo hace su domicilio en Lima.\n- La incompetencia por territorio improrrogable se declara de oficio al calificar la demanda [a3]. Mi recuerdo de la parte final del artículo 35 del CPC es que el Juez que se declara incompetente dispone la remisión al Juez competente; esa parte no consta en el texto recuperado, por lo que la tomo de [conocimiento propio]. Por eso la solicitud no se rechaza por inadmisible, sino que se remite a Chiclayo, lo que descarta A.\n- Para iniciar el proceso sucesorio basta que lo solicite \"cualquier interesado\" [p7]. Un solo hijo puede presentar la solicitud, aunque no la presenten los tres, lo que descarta B.\n- La legitimidad para obrar es un requisito de las partes, no del Juez [p3]. Hablar de \"legitimidad en el Juez\" es una categoría inexistente, lo que descarta C.",
+ "usage": {
+  "input_tokens": 14389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1200,
+  "output_tokens_details": {
+   "thinking_tokens": 734
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 734,
+ "stop_reason": "end_turn"
+}

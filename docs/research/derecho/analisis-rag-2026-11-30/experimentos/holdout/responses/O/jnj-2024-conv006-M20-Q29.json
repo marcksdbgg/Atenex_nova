@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q29",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación**\n\n- **Norma aplicable:** Código Penal peruano, artículo 197, inciso 3 (casos de defraudación). Este inciso sanciona con pena privativa de libertad de 1 a 4 años y de 60 a 120 días-multa a quien *\"defrauda abusando de firma en blanco, extendiendo algún documento en perjuicio del firmante o de un tercero\"*.\n\n- **Subsunción:** Mariana entregó voluntariamente hojas firmadas en blanco a Luis para que gestionara contratos con productoras. Luis abusó de esa confianza y llenó uno de esos documentos con un contenido distinto al autorizado: el registro del nombre artístico de Mariana a su favor ante Indecopi. Con ello causó un perjuicio patrimonial a la firmante, que no pudo usar su nombre en nuevos contratos y eventos. Se cumplen así todos los elementos del tipo:\n  1. firma en blanco entregada,\n  2. llenado abusivo del documento,\n  3. perjuicio al firmante.\n\n**Descarte de las demás alternativas**\n\n- **A)** Los delitos contra la información sobre gestión de derechos (art. 218-A y ss. del Código Penal y D. Leg. 822) protegen la información electrónica que identifica obras protegidas por derecho de autor. Ese no es el caso.\n- **C)** El uso indebido de marca (arts. 222 y 223 del Código Penal) es un delito contra la propiedad industrial, no una modalidad de defraudación. Además, el medio comisivo central aquí es el abuso de la firma en blanco.\n- **D)** La estafa agravada (art. 196-A) exige circunstancias agravantes específicas que no concurren. Además, existe un tipo especial de defraudación (art. 197, inc. 3) que describe exactamente la conducta y prevalece por especialidad.",
+ "usage": {
+  "input_tokens": 739,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 880,
+  "output_tokens_details": {
+   "thinking_tokens": 226
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 226,
+ "stop_reason": "end_turn"
+}

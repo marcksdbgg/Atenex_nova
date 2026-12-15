@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q03",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- La escritura pública es el documento matriz incorporado al protocolo notarial que contiene uno o más actos jurídicos, es decir, declaraciones de voluntad con efectos jurídicos (D. Leg. 1049, art. 51) [p1.s4]. La redacción de la escritura sigue la estructura de introducción, cuerpo y conclusión (art. 52) [a4].\n- El acta notarial, en cambio, recoge actos, hechos o circunstancias que el notario presencia o le constan por razón de su función. Así lo establece el art. 26 para las actas extraprotocolares [p12.s5], y el art. 94 enumera varias de ellas [a2].\n- A es incorrecta. La inscripción registral no es un requisito de toda escritura pública. Depende del acto, y las actas también pueden dar lugar a inscripciones [conocimiento propio].\n- C es incorrecta. La ley no da mayor valor probatorio al acta. Ambas son instrumentos públicos que producen fe (arts. 24-26) [p12.s1] y son documentos públicos según el art. 235 del TUO del CPC [a3].\n- D es incorrecta. Las escrituras públicas forman parte del protocolo. Además, el art. 25 incluye en los instrumentos protocolares a las escrituras, a los instrumentos y a \"demás actas\" que el notario incorpora al protocolo [p12.s3]. No son solo las actas las que lo integran.",
+ "usage": {
+  "input_tokens": 14999,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 682,
+  "output_tokens_details": {
+   "thinking_tokens": 180
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 180,
+ "stop_reason": "end_turn"
+}

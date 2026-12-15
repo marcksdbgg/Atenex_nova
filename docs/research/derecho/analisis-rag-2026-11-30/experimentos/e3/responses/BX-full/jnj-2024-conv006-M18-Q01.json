@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q01",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa hija está encerrada con rejas en un cuarto de ocho metros cuadrados y solo sale cuando la madre lo dispone. Esto es una privación de su libertad física o ambulatoria (*ius ambulandi*), es decir, de su libertad personal. Los hechos se parecen a una detención o encierro arbitrario, no a una restricción del desplazamiento por vías o espacios de uso público.\n\n- La Constitución protege con el hábeas corpus la libertad individual y los derechos conexos, y procede contra el hecho u omisión de \"cualquier autoridad, funcionario o persona\" (art. 200 inc. 1) [a2]. Por eso cabe la demanda contra la madre, que es un particular.\n- El Código Procesal Constitucional (art. 33) enumera los derechos que forman la libertad individual de modo enunciativo. Incluye la integridad personal y el derecho a no ser detenido ni privado de la libertad física fuera de los supuestos legales [a3].\n- La jurisprudencia del Tribunal Constitucional define la libertad personal como el derecho por el cual nadie puede sufrir una limitación de su libertad física o ambulatoria, mediante detenciones, internamientos o condenas arbitrarias [p6].\n\nLas otras alternativas no encajan:\n\n- **Libertad de tránsito (B):** supone circular libremente por el territorio, entrar, salir o desplazarse por vías públicas, como en los casos de rejas en calles [p17, p7]. Aquí no hay circulación por el espacio público, sino un confinamiento total en un cuarto.\n- **Libre desarrollo de la personalidad (A) y libertad de expresión (D):** el impedimento de comunicarse con otras personas es una consecuencia del encierro, no el núcleo de la afectación. El derecho directamente vulnerado es la libertad personal [conocimiento propio].",
+ "usage": {
+  "input_tokens": 17980,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1019,
+  "output_tokens_details": {
+   "thinking_tokens": 370
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 370,
+ "stop_reason": "end_turn"
+}

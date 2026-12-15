@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q56",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Constitución, art. 74 y art. 195 inc. 4:** los gobiernos locales pueden crear, modificar y suprimir **contribuciones y tasas** mediante ordenanza, dentro de su jurisdicción y con los límites de ley. No pueden crear impuestos.\n\n- **TUO del Código Tributario (D.S. 133-2013-EF), Norma II:** define la *contribución* como el tributo cuya obligación nace de beneficios derivados de la realización de obras públicas o actividades estatales. Encaja con el supuesto planteado.\n\n- **TUO de la Ley de Tributación Municipal (D.S. 156-2004-EF):**\n  - **Art. 62:** la Contribución Especial de Obras Públicas grava los beneficios derivados de la ejecución de obras públicas por la Municipalidad.\n  - **Arts. 63 a 65:** se calcula sobre el mayor valor que adquiere la propiedad beneficiada. No puede exceder el costo de la obra, lo que permite financiarla parcialmente.\n\n**Descarte de las demás alternativas:**\n\n- **A) Impuesto:** los gobiernos locales no tienen potestad para crear impuestos. Solo administran los establecidos por ley (art. 74 de la Constitución).\n- **B) Derecho:** es una especie de tasa (Norma II del Código Tributario; art. 68 de la Ley de Tributación Municipal). Se paga por servicios administrativos o por el uso o aprovechamiento de bienes públicos, no para financiar obras.\n- **D) Precio público:** no es un tributo. Es una contraprestación de naturaleza no tributaria.",
+ "usage": {
+  "input_tokens": 263,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 827,
+  "output_tokens_details": {
+   "thinking_tokens": 243
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 243,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M10-Q21",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El hecho encaja en el delito de secuestro del **art. 152 del Código Penal** (modificado por el D. Leg. 1237). Este artículo sanciona a quien, sin derecho, motivo ni facultad justificada, priva a otro de su libertad personal, \"cualquiera sea el móvil, el propósito, la modalidad o circunstancia o tiempo\" que dure la privación.\n\n- Lucy y sus acompañantes, bajo amenaza con arma de fuego, subieron a Renzo al vehículo y lo trasladaron a la playa mientras lo golpeaban. Con ello lo privaron de su libertad ambulatoria.\n- El tipo penal no exige una duración mínima ni un fin específico, por lo que el delito se consumó con la privación de la libertad. Que lo soltaran después, porque llamó su madre, no elimina el delito.\n- Los golpes y la violencia durante el trayecto son circunstancias agravantes del secuestro y no un delito autónomo que lo desplace.\n\n**Por qué no las otras opciones:**\n- **Coacción (art. 151 CP):** es un tipo residual, y la privación de la libertad del agraviado se subsume en el secuestro, que es la figura especial.\n- **Tortura (art. 321 CP):** exige la intervención de un funcionario o servidor público, o de un tercero con su consentimiento o aquiescencia, y aquí no la hay.\n- **Lesiones (arts. 121 y ss. CP):** los golpes quedan absorbidos como circunstancia del secuestro, y el enunciado no precisa el daño causado.",
+ "usage": {
+  "input_tokens": 638,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1173,
+  "output_tokens_details": {
+   "thinking_tokens": 613
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 613,
+ "stop_reason": "end_turn"
+}

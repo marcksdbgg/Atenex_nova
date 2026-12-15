@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q14",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Declaración Universal de Derechos Humanos, artículo 14:**\n  - El numeral 1 reconoce el derecho de toda persona, en caso de persecución, a buscar asilo y a disfrutar de él en cualquier país.\n  - El numeral 2 establece el límite: este derecho *\"no podrá ser invocado contra una acción judicial realmente originada por delitos comunes o por actos opuestos a los propósitos y principios de las Naciones Unidas\"*.\n\n- **En el derecho peruano:**\n  - **Constitución Política del Perú, artículo 36:** reconoce el asilo político. La protección se otorga por persecución política, no por delitos comunes.\n  - **Cuarta Disposición Final y Transitoria de la Constitución:** ordena interpretar los derechos constitucionales conforme a la DUDH.\n  - **Ley N.º 27891, Ley del Refugiado, artículo 4:** excluye de la protección a quien haya cometido delitos graves comunes o actos contrarios a las finalidades y principios de las Naciones Unidas. Recoge así el artículo 1.F de la Convención de 1951.\n\n**Por qué se descartan las demás:**\n- **A)** El ingreso irregular no anula el derecho. La Convención de 1951, en su artículo 31, prohíbe sancionar a los refugiados por entrada ilegal.\n- **B)** Las razones económicas no configuran persecución, pero eso es un supuesto de no calificación, no la causal de exclusión que prevé el artículo 14.2 de la DUDH.\n- **D)** La falta de documentos no impide solicitar asilo ni refugio.",
+ "usage": {
+  "input_tokens": 330,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 722,
+  "output_tokens_details": {
+   "thinking_tokens": 143
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 143,
+ "stop_reason": "end_turn"
+}

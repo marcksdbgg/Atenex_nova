@@ -1,0 +1,40 @@
+{
+ "case_id": "notarial-2024-04-14-Q50",
+ "text": "Respuesta: C\n\nEl art. 820 del CPC, «Emplazamiento complementario», regula exactamente este caso.\n\n- **Alternativa A:** es falsa. El art. 817 del CPC legitima para pedir la comprobación a quien tenga el testamento en su poder (numeral 1) y a quien, por su vínculo familiar, se considere heredero forzoso o legal (numeral 2). Adrián cumple ambos supuestos. También cumple el art. 708 del CC, que obliga al tenedor del ológrafo a presentarlo al juez.\n- **Alternativas B y D:** son falsas. Después de la apertura del sobre y de la constatación del art. 819, el juez puede advertir sucesores designados por el testador que no figuran en la solicitud. En ese caso el art. 820 del CPC prevé un emplazamiento complementario. No lo sanciona con improcedencia ni con nulidad de lo actuado. Además, Adrián cumplió el art. 818, que exige indicar el nombre y domicilio de los herederos conocidos, y no conocía a Lucas.\n- **Alternativa C:** es correcta. El art. 820 dispone que el juez requiera al solicitante para que, dentro del tercer día, indique el domicilio de esos sucesores, si lo sabe. Si lo ignora o no responde en ese plazo, el juez ordena publicar el extracto de la solicitud por edictos, tres veces con intervalos de tres días, conforme al art. 168. Esto coincide con el supuesto de notificación por edictos del art. 165 cuando se ignora el domicilio.\n\nFuente: TUO del Código Procesal Civil, arts. 817, 818, 819 y 820, verificados con las herramientas.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "819"
+   },
+   "chars": 987
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "820"
+   },
+   "chars": 778
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "818"
+   },
+   "chars": 1002
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 822,
+  "cache_creation_input_tokens": 18432,
+  "cache_read_input_tokens": 16995
+ },
+ "usd": 0.0289,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q23",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación**\n\n- **Constitución, artículo 2, inciso 4:** reconoce la libertad de expresión y opinión, también la del trabajador y la del dirigente sindical (reforzada por la libertad sindical del **artículo 28**). Este derecho no es absoluto: debe ejercerse sin afectar el honor y la reputación de terceros (**artículo 2, inciso 7**), y la ley no ampara el abuso del derecho (**artículo 103**). Si su ejercicio fue razonable o abusivo se determina en cada caso, ponderando los derechos en conflicto. Así lo aplica el Tribunal Constitucional en los despidos por expresiones del trabajador.\n\n- **Constitución, artículo 23, tercer párrafo:** \"ninguna relación laboral puede limitar el ejercicio de los derechos constitucionales\". Por eso son incorrectas:\n  - la **A**, porque el trabajador sí puede tener cuentas personales y opinar sobre la empresa;\n  - la **C**, porque no existe una prohibición tácita de difundir información;\n  - la **D**, porque la relación laboral no limita por sí misma la libertad de expresión. Lo que existe son límites de buena fe y de respeto al honor ajeno, analizados en cada caso.\n\n- **TUO del D. Leg. 728 (D.S. 003-97-TR), artículo 25, inciso f:** la falta grave por injuria o faltamiento de palabra al empleador exige una conducta imputable al propio trabajador. Debe evaluarse en concreto si el dirigente es responsable de un comentario de un tercero en su página personal. También debe evaluarse si el despido es en realidad antisindical, lo que lo haría nulo según el **artículo 29, inciso a**, de la misma norma.",
+ "usage": {
+  "input_tokens": 545,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 905,
+  "output_tokens_details": {
+   "thinking_tokens": 287
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 287,
+ "stop_reason": "end_turn"
+}

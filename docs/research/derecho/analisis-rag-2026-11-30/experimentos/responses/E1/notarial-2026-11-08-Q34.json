@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q34",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nSi el causante falleció sin testamento, la vía idónea es la **declaratoria de herederos** o **sucesión intestada**. Esta declara formalmente la calidad de herederos y permite inscribirla en el Registro de Sucesión Intestada (SUNARP) para disponer de los bienes hereditarios.\n\n**Base normativa:**\n\n- **Código Civil, art. 815**: la herencia se transmite por sucesión intestada cuando no hay testamento, entre otros supuestos. Los arts. 816 y ss. fijan el orden sucesorio.\n- **Código Procesal Civil, arts. 664 al 667**: regulan la sucesión intestada como proceso no contencioso. El art. 664 establece que la solicitud de sucesión intestada se tramita ante el juez, y los arts. 665 y 666 regulan los requisitos, la publicidad y la decisión.\n- **Ley N.° 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos), arts. 1 inc. 4 y 38 al 43**: permiten tramitar la sucesión intestada ante notario. Los arts. 38 al 40 regulan la solicitud y su trámite, y el art. 41 la inscripción de la escritura pública de declaración de herederos en el Registro de Sucesión Intestada. Se aplica además la Ley N.° 27333 en lo pertinente.\n- **Reglamento de Inscripciones del Registro de Sucesión Intestada**: regula la inscripción de la declaratoria de herederos, que da mérito para inscribir en los registros de bienes.\n\n**Descarte de las demás alternativas:**\n\n- **A)** La comprobación de testamento cerrado (CPC arts. 829 y ss.) supone que existe un testamento, lo que aquí no ocurre.\n- **B)** El inventario judicial (CPC arts. 765 y ss.) sirve para relacionar los bienes, no para reconocer la condición de heredero.\n- **D)** El título supletorio (CPC art. 504) sirve para acreditar la propiedad de un bien por prescripción adquisitiva o para regularizar el tracto, no la calidad sucesoria.",
+ "usage": {
+  "input_tokens": 291,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 758,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** La invalidez del matrimonio depende de que exista una causal prevista en la ley. En este caso, lo relevante es si el consentimiento de Ana estuvo viciado. El Fiscal debe valorar las pruebas (mensajes, testimonios y registros judiciales) a la luz del **artículo 277 del Código Civil peruano**, que regula los matrimonios anulables:\n\n- **Inciso 6 (amenaza o intimidación):** es anulable el matrimonio contraído bajo amenaza de un mal grave e inminente que genere un temor sin el cual no se habría celebrado. El juez debe apreciar las circunstancias, *sobre todo si la amenaza se dirigió contra terceros*, como la familia de Ana. El simple temor reverencial no basta.\n- **Inciso 5 (error o desconocimiento de defecto sustancial):** se considera defecto sustancial, entre otros, la condena por delito doloso a más de dos años de pena privativa de libertad. Los registros judiciales servirán para verificar si los antecedentes de Marcos encajan en este supuesto.\n- **Plazo y legitimidad:** en ambos incisos, la acción corresponde solo al cónyuge perjudicado y debe interponerse dentro de los dos años de celebrado el matrimonio. El Fiscal debe verificar este requisito.\n\n**Descarte de las demás alternativas:**\n- **A)** La duración del matrimonio solo importa para el plazo de caducidad, no para determinar si hubo vicio.\n- **C)** La situación económica de los cónyuges no es causal de invalidez. La alegación de Marcos sobre fines económicos se resuelve valorando la prueba del vicio.\n- **D)** La relación de Ana con su familia no es causal de invalidez. Solo resulta relevante de forma indirecta, porque las amenazas se dirigieron contra sus familiares.",
+ "usage": {
+  "input_tokens": 612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1664,
+  "output_tokens_details": {
+   "thinking_tokens": 1004
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1004,
+ "stop_reason": "end_turn"
+}

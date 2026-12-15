@@ -1,0 +1,54 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q38",
+ "text": "Respuesta: D\n\nLa norma decisiva es el artículo 61 de la Ley Orgánica del Ministerio Público (D. Leg. 052). Los miembros del Ministerio Público pueden amonestar a quien los injurie, o a quien promueva desorden en la actuación en que intervengan. Pueden proceder del mismo modo contra el abogado que autorice el escrito, y deben poner el hecho y la sanción en conocimiento del Colegio de Abogados.\n\nEl texto agrega: «En los casos de reincidencia o de falta que, a su juicio, exija sanción disciplinaria mayor, denunciará al abogado a su Colegio, para los fines disciplinarios a que hubiere lugar». La alternativa D reproduce esa regla. El reproche al abogado por no aconsejar debidamente a su patrocinado es coherente con el artículo 288 inc. 7 del TUO de la LOPJ, que obliga a instruir y exhortar a los clientes a guardar el debido respeto.\n\nLas demás alternativas fallan por estas razones:\n- **A:** no existe un «incremento de multa» como respuesta a la reincidencia en el artículo 61. Además, las multas progresivas del CPC art. 53 son facultades del Juez.\n- **B y C:** repetir la amonestación es la respuesta a la primera falta. En la reincidencia el artículo 61 manda denunciar al abogado ante su Colegio.\n\nNo encontré en las fuentes un texto que diga expresamente que la falta es «no aconsejar debidamente» al cliente. Esa parte de D la sustento en el artículo 288 inc. 7 de la LOPJ, no en el artículo 61.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOPJ",
+    "numero": "9"
+   },
+   "chars": 650
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "53"
+   },
+   "chars": 1015
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "escándalo en audiencia reincidencia sanción disciplinaria mayor abogado Colegio de Abogados no aconsejar a su patrocinado"
+   },
+   "chars": 7602
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal de Familia audiencia parte altera el orden sanción reincidencia abogado Colegio de Abogados poner en conocimiento"
+   },
+   "chars": 7608
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "109"
+   },
+   "chars": 830
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2266,
+  "cache_creation_input_tokens": 27125,
+  "cache_read_input_tokens": 40075
+ },
+ "usd": 0.0493,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

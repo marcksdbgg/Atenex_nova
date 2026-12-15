@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q22",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Por qué es discriminación directa.** En la última entrevista la cuestionaron por su identidad de género (trans no binaria) y por el nombre con el que pidió ser llamada. Eso es un indicio de trato diferenciado basado de forma expresa en un motivo prohibido. La discriminación directa se configura cuando una persona recibe un trato desfavorable por un motivo prohibido, como el sexo o la identidad de género, que se encuadra en la cláusula abierta \"de cualquier otra índole\".\n- **Por qué no es la C.** La discriminación indirecta exige un criterio aparentemente neutro que perjudique de manera desproporcionada a todo un grupo protegido. Saber alemán no guarda relación con ser persona trans, así que no genera esa desventaja grupal. El alemán es solo la justificación que alega el estudio, y debería examinarse como requisito objetivo y razonable o como pretexto.\n- **Por qué no son la A ni la D.** La libertad de contratar y la ausencia de contrato no excluyen la protección. La discriminación en el acceso al empleo ocurre precisamente antes de la contratación, y las prácticas se rigen por normas de acceso y formación.\n\n**Normas que lo sustentan:**\n\n- Constitución, art. 2 inc. 2: igualdad y prohibición de discriminación por \"cualquier otra índole\". El art. 26 inc. 1 consagra la igualdad de oportunidades sin discriminación en la relación laboral. El art. 2 inc. 1 protege la identidad.\n- Ley 26772, art. 1: las ofertas de empleo y el acceso a medios de formación no pueden contener requisitos ni dar lugar a tratos que anulen o alteren la igualdad de oportunidades o de trato. El art. 2 prevé la sanción administrativa.\n- Convenio 111 de la OIT, art. 1: protege contra la discriminación en el acceso al empleo y la ocupación. Está ratificado por el Perú.\n- Código Penal, art. 323: tipifica el delito de discriminación.\n- Código Civil, art. 1985: respalda el pedido de indemnización.\n\nCorresponde al estudio acreditar que el requisito de alemán era real, objetivo y razonable, y no un pretexto, una vez que existen indicios de discriminación.",
+ "usage": {
+  "input_tokens": 530,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1396,
+  "output_tokens_details": {
+   "thinking_tokens": 589
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 589,
+ "stop_reason": "end_turn"
+}

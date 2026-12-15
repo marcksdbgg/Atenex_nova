@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q31",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 387 del Código Penal peruano regula el peculado doloso. En su texto vigente a julio de 2024, que proviene del D. Leg. 1243 y de reformas anteriores, el tipo agravado se configura cuando el valor de lo apropiado o utilizado sobrepasa las **diez unidades impositivas tributarias (10 UIT)**. En ese caso la pena es no menor de ocho ni mayor de doce años de pena privativa de libertad.\n\nLa apropiación fue de S/. 100,000. En 2022 la UIT era de S/. 4,600, de modo que 10 UIT equivalen a S/. 46,000. El monto supera ese tope, por lo que se configura el peculado doloso agravado. Los umbrales de 2, 5 y 6 UIT de las otras alternativas no figuran en el artículo 387 como agravante.\n\nLa edad de 66 años no cambia el tipo penal. Solo podría ser relevante para la responsabilidad restringida del artículo 22 del Código Penal, que alcanza a quien tiene más de 65 años al momento del hecho y reduce la pena.",
+ "usage": {
+  "input_tokens": 714,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1050,
+  "output_tokens_details": {
+   "thinking_tokens": 654
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 654,
+ "stop_reason": "end_turn"
+}

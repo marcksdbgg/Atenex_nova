@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q10",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** El delito de omisión de comunicación de operaciones o transacciones sospechosas está en el art. 5 del Decreto Legislativo 1106, modificado por el D. Leg. 1249. Es un delito especial propio. Solo puede cometerlo quien, \"incumpliendo sus obligaciones funcionales o profesionales\", omite comunicar a la autoridad competente (la UIF-Perú) las operaciones sospechosas que detectó, según las leyes y normas reglamentarias. La norma sanciona también la modalidad culposa.\n\nAlejandrina presta servicios domésticos en la casa de Orlando. No es sujeto obligado a informar conforme a la normativa del sistema antilavado (Ley 27693 y sus normas complementarias), ni tiene un deber funcional o profesional de reportar operaciones. Por eso no cumple el elemento especial del autor. Que conozca el origen ilícito del dinero no basta para crear ese deber. Su conducta no es típica del art. 5 del D. Leg. 1106, ni en la modalidad dolosa ni en la culposa, lo que descarta A, B y C.\n\nSu situación podría analizarse, en todo caso, bajo los actos de conversión o transferencia del art. 1 o de adquisición del art. 2 del mismo decreto, por recibir el terreno conociendo su origen ilícito. Eso es distinto del delito de omisión de comunicación que plantea la pregunta.",
+ "usage": {
+  "input_tokens": 651,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1117,
+  "output_tokens_details": {
+   "thinking_tokens": 610
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 610,
+ "stop_reason": "end_turn"
+}

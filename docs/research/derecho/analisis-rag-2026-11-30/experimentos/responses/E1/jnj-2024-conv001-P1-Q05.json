@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q05",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Competencia del juez laboral (alternativa C).** La Nueva Ley Procesal del Trabajo (Ley 29497), en su art. 2.1.a, establece que los juzgados especializados de trabajo conocen de las pretensiones sobre \"prestaciones de servicios de carácter personal, de naturaleza laboral…\". Incluye las pretensiones de indemnización por daños y perjuicios derivados del incumplimiento de obligaciones laborales, como la seguridad y salud en el trabajo (Ley 29783). Esto abarca el daño moral cuando se alega que el daño se originó en la relación laboral, por ejemplo una enfermedad profesional.\n- **Pleno Jurisdiccional.** El Pleno Jurisdiccional Supremo Laboral y Previsional de 2008 y la jurisprudencia de la Corte Suprema establecen que la responsabilidad por daños derivados de accidentes de trabajo o enfermedades profesionales (daño emergente, lucro cesante y daño moral) corresponde al fuero laboral, y no al civil. Que el contagio haya ocurrido o no en el centro de trabajo es un tema de fondo (nexo causal), no de competencia.\n- **Descarte de las demás alternativas:**\n  - **A)** Es falsa. El art. 13 de la Ley 29497 admite la representación procesal con las reglas del Código Procesal Civil (arts. 74 y ss.), y un poder general inscrito basta para estar en juicio conforme al art. 74 del CPC. Además, los herederos pueden demandar por vía sucesoria.\n  - **B)** Es falsa. Aunque la indemnización sea de naturaleza civil, el juez laboral sí conoce de ella cuando deriva de la relación laboral (art. 2.1.a de la Ley 29497).\n  - **D)** Es falsa. El juez de paz letrado laboral solo conoce de cuantías limitadas (hasta 70 URP, art. 1 de la Ley 29497). Las pretensiones de cuantía mayor o inapreciable en dinero corresponden al juzgado especializado, y el daño moral por enfermedad profesional suele superar ese monto.",
+ "usage": {
+  "input_tokens": 549,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 769,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q14",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **I es verdadera.** El artículo 61 prohíbe que \"ninguna ley ni concertación\" autorice o establezca monopolios [a1]. Esa prohibición se dirige a la ley y a los pactos, no a la propia Constitución. El artículo 83 declara que la emisión de billetes y monedas es \"facultad exclusiva del Estado\" [a2]. Eso es un monopolio de origen constitucional, es decir, \"legal\" en sentido amplio [conocimiento propio].\n- **II es verdadera.** La regla general es la libre competencia y la prohibición de monopolios (art. 61) [a1]. La exclusividad estatal en la emisión monetaria es la excepción que la propia Constitución fija, y la ejerce solo por intermedio del Banco Central de Reserva del Perú [a2][a3].\n- **III es falsa.** La emisión es exclusiva del Estado y se ejerce únicamente a través del BCR [a2]. Los bancos privados no pueden emitir moneda, ni siquiera con respaldo. Además, la emisión de numerario en exceso de lo autorizado es delito [p6][p11].\n\nPor tanto, solo I y II son verdaderas.",
+ "usage": {
+  "input_tokens": 12845,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 626,
+  "output_tokens_details": {
+   "thinking_tokens": 210
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 210,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-M01-Q30",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 474 del Código Civil dispone que se deben alimentos recíprocamente: 1) los cónyuges, 2) los ascendientes y descendientes, y 3) los hermanos [a1]. El texto del inciso 3 no fue modificado en la práctica: el Decreto Ley 26102 ordenó modificarlo pero no propuso un texto nuevo, por lo que se mantiene el original [a1][p1].\n\nLas demás alternativas omiten categorías o incluyen otras que el artículo no menciona:\n- A) incluye a \"los hijos\" como categoría separada (ya están comprendidos en descendientes) y omite a los hermanos.\n- B) es incompleta.\n- C) omite a los hermanos.\n\nSolo la alternativa D reproduce las tres categorías del artículo 474 [a1].",
+ "usage": {
+  "input_tokens": 13753,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 286,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

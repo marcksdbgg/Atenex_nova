@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El artículo 536 del TUO del CPC dispone que, \"admitida la tercería de propiedad, se suspenderá el proceso si estuviera en la etapa de ejecución\", aunque esté consentida la resolución que ordena la venta [a2]. La suspensión opera con la admisión de la demanda, no con su mera interposición, por lo que D es incorrecta.\n- La tercería de propiedad puede interponerse \"en cualquier momento antes que se inicie el remate del bien\" (art. 534) [p7]. Aquí solo se han ordenado los avisos de convocatoria y el remate aún no se ha iniciado, así que Miguel está en tiempo [p7].\n- A es falsa. La nulidad del remate solo procede por aspectos formales, una vez realizado el acto (art. 743), y no es lo único que detiene la subasta [p20].\n- C es falsa. Ninguna norma procesal suspende el remate por la admisión de una demanda de prescripción adquisitiva. Esa vía además es inadecuada para Miguel, que alega propiedad por compra con documento privado desde 2012 [conocimiento propio].\n- Para admitir la tercería, el artículo 535 exige documento público o privado de fecha cierta, o en su defecto garantía suficiente [p7]. Esto condiciona la admisión, pero no cambia que el efecto suspensivo se produce al admitirse la demanda [a2].",
+ "usage": {
+  "input_tokens": 13902,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 662,
+  "output_tokens_details": {
+   "thinking_tokens": 173
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 173,
+ "stop_reason": "end_turn"
+}

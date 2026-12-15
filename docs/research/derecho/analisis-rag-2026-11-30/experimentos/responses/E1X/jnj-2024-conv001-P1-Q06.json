@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q06",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Norma aplicable.** El proceso laboral se rige por la Nueva Ley Procesal del Trabajo (Ley 29497). Su art. 21 fija la regla general: los medios probatorios se ofrecen en los actos postulatorios (demanda y contestación). Admite excepciones para los medios extemporáneos, es decir, los referidos a hechos nuevos o a documentos de fecha posterior, o anteriores pero obtenidos o conocidos después. En apelación de sentencia se aplica, de forma supletoria, el art. 374 del Código Procesal Civil, que admite solo documentos referidos a hechos posteriores o conocidos después de los actos postulatorios. Cito de memoria, así que conviene verificar la numeración exacta.\n\n- **Por qué C es correcta.** La empresa presentó el certificado de defunción con su apelación, no con la contestación. Por eso el juzgador puede admitirlo solo si acredita que fue obtenido recién o que no pudo conocerlo antes. La alternativa es condicional (\"puede ser admitida si fue recién obtenida\"), lo que coincide con el régimen de excepción.\n\n- **Por qué las demás son incorrectas.**\n  - **A** es falsa. La historia clínica es un documento de acceso restringido, pero puede aportarse a un proceso judicial. Lo hacen los familiares o herederos, o su representante, conforme a la Ley 29414 y la Ley General de Salud. El poder inscrito del caso respalda esa facultad.\n  - **B** es demasiado absoluta, porque la prueba sí puede admitirse si cumple la excepción.\n  - **D** es falsa, porque el art. 21 NLPT establece excepciones expresas a la oportunidad probatoria.",
+ "usage": {
+  "input_tokens": 546,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3556,
+  "output_tokens_details": {
+   "thinking_tokens": 2941
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2941,
+ "stop_reason": "end_turn"
+}

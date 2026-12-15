@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv002-M16-Q33",
+ "text": "Respuesta: B\n\nNo pude recuperar el texto literal de la Segunda Disposición Complementaria Transitoria del D. Leg. 1384, que regula este caso. La respuesta se apoya en el sistema del decreto y en mi recuerdo de que dicha disposición no excluye el caso del curador fallecido.\n\n- **Régimen de transición.** El D. Leg. 1384 (publicado el 4.9.2018) reconoce la capacidad de ejercicio plena de las personas con discapacidad (arts. 3 y 42 CC). Quien fue declarado interdicto antes de su vigencia debe pedir al juez la restitución de su capacidad. El juez deja sin efecto la interdicción y el nombramiento de curador y, si es posible, designa apoyos y salvaguardias (arts. 45 y 45-B CC).\n- **Por qué cuenta el curador fallecido.** La muerte del curador no extingue la sentencia de interdicción ni la restricción inscrita. La persona sigue interdicta y sin representante. Esa situación es la que la restitución debe corregir, por lo que el fallecimiento no impide la aplicación de la norma.\n- **A y C.** Dicen que la norma no se aplica si el curador falleció o su nombramiento caducó. Ninguna de las normas revisadas prevé esa exclusión, y esa lectura mantendría la incapacidad contra la finalidad del decreto.\n- **D.** Nada en lo revisado faculta al Fiscal de Familia a oponerse a que se deje sin efecto el nombramiento de un curador fallecido.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1384 disposición complementaria transitoria interdictos curador restitución capacidad de ejercicio curador fallecido"
+   },
+   "chars": 7375
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "personas declaradas interdictas antes de la vigencia curador inscrito ha fallecido no se aplica restitución capacidad de ejercicio apoyos salvaguardias"
+   },
+   "chars": 7657
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Segunda Disposición Complementaria Transitoria: personas con sentencia de interdicción con curador solicitan al juez competente restitución de capacidad de ejercicio; curador fallecido, el juez, Ministerio Público"
+   },
+   "chars": 7409
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31072 / Decreto Legislativo 1384 \"Adecuación de los procesos de interdicción\" restitución sin efecto interdicción nombramiento de curador designar apoyos y salvaguardias si fuera posible"
+   },
+   "chars": 7484
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Decreto Supremo 016-2019-MIMP personas interdictas curador fallecido restitución capacidad de ejercicio disposición transitoria"
+   },
+   "chars": 8159
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3481,
+  "cache_creation_input_tokens": 35475,
+  "cache_read_input_tokens": 70216
+ },
+ "usd": 0.0688,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

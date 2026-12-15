@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q25",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\nLa competencia notarial en asuntos no contenciosos se rige por la Ley N.° 26662, modificada por el D. Leg. N.° 1232. Esa reforma incorporó como asuntos no contenciosos la convocatoria a junta obligatoria anual y a junta general (art. 1). El trámite notarial se apoya en los supuestos de la Ley General de Sociedades (LGS):\n- arts. 117 y 119 LGS para la sociedad anónima;\n- art. 285 LGS para la SRL, donde los socios que representen al menos la quinta parte del capital pueden pedir la convocatoria a junta de socios.\n\nPor eso los socios de una SRL pueden solicitar notarialmente la convocatoria. Advierto que no he podido verificar el número exacto del artículo de la Ley 26662 que extiende el trámite a la SRL. Elijo B sobre todo porque las otras tres opciones son claramente incorrectas.\n\nPor qué se descartan las demás:\n- **A) Incorrecta.** No basta la mera solicitud. Debe acreditarse que el pedido al directorio o administrador fue denegado o no atendido en el plazo legal (15 días, art. 117 y 119 LGS). La convocatoria notarial es subsidiaria a la negativa u omisión del órgano social.\n- **C) Incorrecta.** El 20% de las acciones suscritas con derecho a voto es el requisito de la junta general (art. 117 LGS). Para la junta obligatoria anual basta el titular de una sola acción suscrita con derecho a voto (art. 119 LGS).\n- **D) Incorrecta.** En los asuntos no contenciosos, si alguien se opone, el notario no resuelve la oposición. Debe suspender el trámite y remitir lo actuado al juez competente (art. 6 de la Ley 26662).",
+ "usage": {
+  "input_tokens": 398,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1438,
+  "output_tokens_details": {
+   "thinking_tokens": 802
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 802,
+ "stop_reason": "end_turn"
+}

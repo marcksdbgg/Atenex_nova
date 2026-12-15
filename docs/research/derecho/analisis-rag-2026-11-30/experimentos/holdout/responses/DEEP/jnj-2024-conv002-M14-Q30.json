@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q30",
+ "text": "Respuesta: B\n\n**Tipo penal.** Extraer conchas negras en veda, en una zona de manglar, encaja en el art. 308-B del Código Penal (extracción y procesamiento ilegal de especies acuáticas). Ese artículo sanciona a quien extrae especies acuáticas \"en épocas, cantidades, talla y zonas que son prohibidas o vedadas\". Su pena es de **3 a 5 años** de privación de libertad, más 180 a 400 días-multa. El texto vigente es el de la Ley 31622, modificado por la Ley 31673. Esta última solo exceptúa las capturas incidentales y las de procesos de formalización, y ninguna de las dos aplica aquí. El art. 309 podría además agravar la pena porque se trata de una zona vedada.\n\n**Principio de oportunidad (CPP, art. 2.1).** Ningún supuesto es aplicable:\n- **Literal b):** no procede si el extremo mínimo de la pena supera los 2 años. Aquí el mínimo es de 3 años.\n- **Literal c):** no procede si el delito está conminado con pena superior a 4 años. Aquí el máximo es de 5 años, aunque se invoque el error del art. 14 o el art. 15 del CP.\n- **Literal a):** exige que el agente haya sido gravemente afectado por las consecuencias de su propio delito, lo que no ocurre.\n- **Acuerdo reparatorio (art. 2.6):** solo cubre los delitos enumerados y los culposos, y el art. 308-B no figura en esa lista.\n\n**Alternativas descartadas.**\n- **A:** la condición de turistas no es un supuesto legal del art. 2 del CPP.\n- **C:** la conducta es típica y lesiona el bien jurídico ambiental, porque la extracción en veda afecta el manglar y el recurso. La lesividad no la vuelve atípica.\n- **D:** el desconocimiento solo podría dar lugar a un error de tipo o de prohibición (art. 14 CP). Si es invencible excluye la responsabilidad, pero si es vencible solo la atenúa o la hace culposa. No extrae a los turistas \"de cualquier tipo de punibilidad\". Además, la pregunta trata de la procedencia del principio de oportunidad, y esa alternativa no responde a ella.\n\nLa alternativa correcta es B: la pena prevista, de 3 a 5 años, excede los topes del art. 2.1 b) y c) del CPP.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "308-B"
+   },
+   "chars": 1334
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "extracción y procesamiento ilegal de especies acuáticas veda pena privativa de libertad artículo 308-B"
+   },
+   "chars": 7747
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1702,
+  "cache_creation_input_tokens": 23678,
+  "cache_read_input_tokens": 18711
+ },
+ "usd": 0.04,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

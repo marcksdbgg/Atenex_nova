@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q26",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 425 del Código Penal peruano (Título XVIII, Delitos contra la Administración Pública) enumera quiénes se consideran funcionarios o servidores públicos para efectos penales. Incluye a:\n- Quienes mantienen vínculo laboral o contractual de cualquier régimen con entidades u organismos del Estado, incluidas las empresas estatales.\n- Quienes ejercen funciones en virtud de elección, nombramiento, designación o encargo.\n- Los administradores y depositarios de caudales embargados o depositados por autoridad competente.\n- Los miembros de las Fuerzas Armadas y la Policía Nacional.\n- Los demás indicados por la Constitución Política y la ley.\n\nPor tanto, la noción es **autónoma y funcional**. Se define para efectos penales y no depende de la forma del vínculo, de su duración ni de que el ingreso haya sido por concurso. Esto descarta las demás opciones:\n- **A)** El artículo no exige concurso. Incluye cargos por elección, designación o encargo.\n- **B)** La duración del vínculo es irrelevante, porque basta el ejercicio de la función pública.\n- **D)** No se limita al Poder Ejecutivo, pues abarca cualquier entidad u organismo del Estado.\n\nEsta lectura es coherente con el artículo 1.4 de la Convención Interamericana contra la Corrupción y el artículo 2 de la Convención de las Naciones Unidas contra la Corrupción, que adoptan un concepto funcional de funcionario público.",
+ "usage": {
+  "input_tokens": 316,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 546,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

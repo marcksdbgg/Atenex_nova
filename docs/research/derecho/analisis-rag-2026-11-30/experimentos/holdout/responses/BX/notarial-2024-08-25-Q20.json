@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q20",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El legado se hace dentro de la facultad de libre disposición del testador (art. 756) [a1]. Si hay herederos forzosos, solo puede legar con la parte disponible (art. 738) [p5]. Por eso la alternativa B, \"con cargo a la cuota de libre disposición\", es correcta.\n- La institución de legatario debe recaer en persona cierta, designada de manera indubitable, y hacerse solo en testamento (art. 734) [p20]. B cumple ambos requisitos: usa testamento e identifica los bienes y a los destinatarios.\n- A es incorrecta. La libre disposición no es siempre la mitad. Con hijos, descendientes o cónyuge es hasta un tercio (art. 725), y solo es la mitad si el testador tiene únicamente padres o ascendientes (art. 726) [a3][p1].\n- C es incorrecta. Dejar sin señalar a dos de los legatarios vulnera el art. 734, que exige persona cierta e indubitable [p20].\n- D es incompleta. La escritura pública por sí sola no es un testamento ni designa a los legatarios. Solo sería válida como testamento por escritura pública (art. 691) [p6], y además omite la identificación de los destinatarios.",
+ "usage": {
+  "input_tokens": 12776,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 667,
+  "output_tokens_details": {
+   "thinking_tokens": 235
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 235,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M9-Q31",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**No es reclutamiento.** El art. 6-B del Decreto Ley N.º 25475 (incorporado por el D. Leg. N.º 1233) sanciona a quien, por cualquier medio, *recluta o capta* personas para facilitar o cometer actos terroristas. El verbo típico exige un acto efectivo de captación sobre terceros. Joaquín nunca contactó a nadie: en dos meses no hizo nada y siguió con sus estudios. No hay reclutamiento consumado ni actos ejecutivos que permitan hablar de tentativa. Por eso se descartan:\n- **B**, porque no existe inicio de ejecución.\n- **D**, porque la sola intención de reclutar no es punible (art. 2 de la Constitución y principio de lesividad del art. IV del Título Preliminar del Código Penal).\n- **A**, porque parte de una premisa discutible: no se trata propiamente de un \"delito de resultado\".\n\n**Encaje en la conspiración.** El art. 6-A del mismo Decreto Ley N.º 25475 tipifica la *conspiración para el delito de terrorismo*: sanciona a quien participa en una conspiración para promover, favorecer o facilitar el delito de terrorismo. Es un acto preparatorio elevado a delito autónomo. Se consuma con el acuerdo o concierto de voluntades entre dos o más personas resueltas a ejecutarlo, sin necesidad de actos posteriores. En el caso, Pedro convence a Joaquín, superando sus dudas, y ambos acuerdan integrar el grupo con personas de la lista de Joaquín y las recomendadas por Pedro, vinculadas al grupo terrorista \"Los Pacos\". Ese concierto entre Pedro y Joaquín encaja en el art. 6-A y no en el art. 6-B.",
+ "usage": {
+  "input_tokens": 697,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1121,
+  "output_tokens_details": {
+   "thinking_tokens": 483
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 483,
+ "stop_reason": "end_turn"
+}

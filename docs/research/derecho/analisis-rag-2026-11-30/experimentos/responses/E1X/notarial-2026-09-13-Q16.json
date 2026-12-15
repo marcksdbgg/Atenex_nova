@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q16",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** Ley 26662, Ley de Competencia Notarial en Asuntos No Contenciosos, artículo 6 (sobre la oposición), aplicado a la sucesión intestada notarial regulada en sus artículos 37 y siguientes. Cito de memoria y no he contrastado el texto vigente.\n\n- **Regla general:** la oposición no la resuelve el notario. Si es válida, el notario suspende su intervención y remite lo actuado al juez, porque el procedimiento notarial es no contencioso y no puede convertirse en un conflicto sobre el mejor derecho. Por eso no es correcta la alternativa A.\n- **Requisito de la oposición:** la oposición debe formularse por escrito y estar sustentada con prueba documental que acredite el derecho invocado. En una sucesión intestada, eso significa acreditar el vínculo o entroncamiento con el causante, normalmente con la partida de nacimiento.\n- **Aplicación al caso:** el opositor no adjuntó su partida de nacimiento, así que su oposición no está sustentada y no tiene eficacia para suspender ni concluir el trámite. El notario debe rechazarla y continuar con el procedimiento no contencioso, que es lo que dice la alternativa B.\n- **Alternativas descartadas:**\n  - C es incorrecta porque la partida de defunción solo acredita el fallecimiento del causante. No elimina la relevancia de una oposición que sí esté debidamente sustentada.\n  - D es incorrecta porque la vía judicial no se activa por la sola presentación de una oposición carente de sustento. La nulidad de la declaratoria queda como vía posterior para quien tenga derecho, pero no es el proceder que corresponde al notario ante este escrito.",
+ "usage": {
+  "input_tokens": 435,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2175,
+  "output_tokens_details": {
+   "thinking_tokens": 1563
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1563,
+ "stop_reason": "end_turn"
+}

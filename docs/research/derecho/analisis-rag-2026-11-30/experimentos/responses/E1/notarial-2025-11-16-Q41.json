@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q41",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nSegún el Código Civil peruano de 1984, en el régimen de la tutela (Libro III, Derecho de Familia, Sección Cuarta, Amparo familiar), cuando se nombran varios tutores por testamento o escritura pública, el cargo no lo ejercen todos a la vez. Lo desempeñan **en el orden en que fueron nombrados**, de modo que el siguiente asume cuando el anterior falta por muerte, incapacidad, excusa o remoción. La excepción es que quien los nombró haya dispuesto otra cosa.\n\nCito de memoria el artículo que contiene esta regla, que creo que es el art. 505 (pluralidad de tutores), y no he podido contrastar su texto exacto. Por eso no son correctas las opciones B (indistintamente), C (conjunta) ni D (aleatoria).",
+ "usage": {
+  "input_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1402,
+  "output_tokens_details": {
+   "thinking_tokens": 1108
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1108,
+ "stop_reason": "end_turn"
+}

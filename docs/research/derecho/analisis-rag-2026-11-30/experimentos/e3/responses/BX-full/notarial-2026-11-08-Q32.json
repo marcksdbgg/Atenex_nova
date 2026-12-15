@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q32",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa lesión da lugar, como regla, a la acción rescisoria (art. 1447 CC), que procede cuando la desproporción entre las prestaciones supera las dos quintas partes y hay aprovechamiento de la necesidad apremiante del otro contratante [a1]. Por excepción procede la acción de reajuste, cuando la rescisión resulte inútil para el lesionado porque el demandado no puede devolver la prestación recibida (art. 1452) [a2]. El reajuste también opera cuando el demandado lo reconviene (art. 1451) [a3].\n\nDescarto las demás alternativas:\n- A) La lesión no produce nulidad absoluta, sino rescisión [a1].\n- C) La resolución y la nulidad son remedios distintos de la rescisión por lesión. La rescisión deja sin efecto el contrato por una causal existente al momento de celebrarlo (art. 1370) [a6]. La resolución, en cambio, supone una causal sobreviniente [conocimiento propio].\n- D) La lesión no se limita a una indemnización por daños y perjuicios [a1][a2].",
+ "usage": {
+  "input_tokens": 13983,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 384,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

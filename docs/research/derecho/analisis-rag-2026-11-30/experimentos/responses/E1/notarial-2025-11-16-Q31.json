@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q31",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** Texto Único Ordenado del D. Leg. 728, Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR), **art. 58**. Este artículo regula el contrato temporal por necesidades del mercado. Se celebra para atender incrementos coyunturales de la producción originados por variaciones sustanciales de la demanda en el mercado. Procede aun cuando se trate de labores ordinarias de la empresa que no pueden ser satisfechas con personal permanente. El contrato debe consignar la causa objetiva que lo justifica, y su duración máxima es de 5 años (art. 74).\n\n**Por qué es la opción correcta:** el supuesto describe un incremento imprevisible de la demanda de vacunas durante la pandemia, es decir, una variación sustancial y coyuntural de la demanda del mercado. Eso es exactamente lo que regula el art. 58.\n\n**Por qué no las demás:**\n- **A) Incremento de actividad:** esta modalidad se subsume en el art. 57 (inicio de nueva actividad) y se refiere a la ampliación de actividades de la propia empresa, no a variaciones de la demanda.\n- **B) Reconversión empresarial (art. 59):** exige sustituir, ampliar o modificar las actividades de la empresa o la adaptación a nuevas tecnologías.\n- **C) Inicio de actividad (art. 57):** el laboratorio ya producía las vacunas, así que no había una actividad nueva.\n- **E) Ocasional (art. 60):** atiende necesidades transitorias distintas de la actividad habitual, con un máximo de 6 meses al año. Aquí se trata de la actividad normal de la empresa.",
+ "usage": {
+  "input_tokens": 297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1148,
+  "output_tokens_details": {
+   "thinking_tokens": 549
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 549,
+ "stop_reason": "end_turn"
+}

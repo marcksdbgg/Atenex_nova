@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q47",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma aplicable.** El artículo 2038 del Código Civil dispone que el tercero que, de buena fe y a título oneroso, contrata sobre la base de un poder inscrito no es perjudicado por la modificación o extinción de ese poder si no estaba inscrita.\n\n**Aplicación al caso.**\n- El poder de 1995 estaba inscrito en el Registro de Mandatos y Poderes.\n- La compraventa tiene fecha cierta el 01.10.2007, que es la fecha de celebración del contrato.\n- La revocación recién ingresó al Registro el 04.10.2007, después de celebrado el contrato.\n- En consecuencia, al contratar, el comprador no podía conocer la extinción por la publicidad registral. Se presume su buena fe (art. 2038 CC, en concordancia con el art. 2012 CC) y queda protegido.\n\n**Por qué se descartan las demás.**\n- **B:** La buena fe se evalúa a la fecha de celebración del contrato (01.10.2007), no a la del cierre de firmas de la escritura (23.10.2007). La escritura pública solo formaliza un acto ya celebrado.\n- **C y D:** El artículo 2038 no exige que el poder esté vigente a la fecha de la escritura pública de transferencia. Lo relevante es la vigencia registral del poder al momento de contratar. Así lo ha aplicado también el Tribunal Registral de la SUNARP cuando el acto tiene fecha cierta anterior a la inscripción de la revocación.",
+ "usage": {
+  "input_tokens": 622,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1121,
+  "output_tokens_details": {
+   "thinking_tokens": 590
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 590,
+ "stop_reason": "end_turn"
+}

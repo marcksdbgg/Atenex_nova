@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q29",
+ "text": "Respuesta: D\n\n**Punto decisivo.** El plazo de caducidad que fija el art. 339 CC es lo que decide el caso. Por eso la demanda no se resuelve sobre el fondo.\n\n- **Art. 339 CC.** La acción por adulterio (art. 333 inc. 1) caduca a los seis meses de conocida la causa por el ofendido. Mariela supo del adulterio, perdonó y demandó unos 7 meses después. El plazo ya había vencido. El dato de los «7 meses» es lo que activa esta norma.\n- **Art. 336 CC.** El perdón y la cohabitación posterior también impiden iniciar la acción. Es un obstáculo adicional, pero no cambia la forma de resolver.\n- **Art. 427 inc. 3 CPC.** Si el juez advierte la caducidad del derecho, declara improcedente la demanda.\n- **Art. 321 inc. 5 CPC.** Que el proceso haya llegado a sentencia no cambia esto. Cuando el juez declara la caducidad, el proceso concluye sin declaración sobre el fondo, es decir, con un pronunciamiento inhibitorio. Por eso no corresponde «fundada» ni «infundada», que son decisiones de mérito.\n- **Inadmisible.** No hay omisión de requisitos formales que justifique esta opción.\n\n**Fuentes y matiz.** Verifiqué los arts. 321 y 427 CPC y el art. 339 CC con las herramientas. La búsqueda de jurisprudencia no arrojó un criterio vinculante específico sobre este caso. La respuesta se apoya en el texto de la norma. Dos análisis previos marcaron B (infundada) por considerar que, tras la admisión y el trámite completo, correspondía un fallo de fondo. No lo comparto, por el art. 321 inc. 5 CPC.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "divorcio por adulterio caducidad seis meses artículo 339 Código Civil sentencia improcedente o infundada"
+   },
+   "chars": 7805
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "caducidad declarada en sentencia demanda improcedente artículo 427 inciso 3 Código Procesal Civil casación caducidad de oficio"
+   },
+   "chars": 7921
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "321"
+   },
+   "chars": 1067
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "caducidad advertida en sentencia, juez declara infundada la demanda por caducidad del derecho; sentencia sobre el fondo artículo 2003 Código Civil caducidad extingue el derecho y la acción"
+   },
+   "chars": 7769
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 4288,
+  "cache_creation_input_tokens": 30011,
+  "cache_read_input_tokens": 40730
+ },
+ "usd": 0.063,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

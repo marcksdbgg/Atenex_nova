@@ -1,0 +1,23 @@
+{
+ "case_id": "notarial-2024-10-13-Q49",
+ "text": "Respuesta: B\n\nLa norma decisiva es el artículo 108 del TUO del Reglamento General de los Registros Públicos (Resolución N.º 126-2012-SUNARP/SN), cuyo texto confirmé en el corpus. Dice así:\n\n- **Contenido del archivo.** Lo integran: a) las partidas registrales, que constan en tomos, fichas movibles, discos ópticos y otros soportes magnéticos; b) los títulos que han dado mérito a las inscripciones, «acompañados de la anotación de inscripción», junto con las decisiones del registrador o del tribunal registral, los informes técnicos y demás documentos del procedimiento; c) las solicitudes de inscripción de los títulos denegados, con sus esquelas de observación y tacha; d) los índices y los asientos de presentación.\n- **Remisión al archivo.** Respecto del literal b), el registrador debe remitir al archivo, bajo responsabilidad y debidamente foliados, «únicamente los documentos establecidos en él. **No forma parte de dichos documentos el asiento o asientos de inscripción generados**».\n\nEsto sustenta la alternativa B. Las demás contradicen el texto:\n- **A** es incorrecta: los títulos se archivan «acompañados de la anotación de inscripción», no «sin anotación alguna». Además, el archivo no comprende «únicamente» esos documentos.\n- **C** es incorrecta: el literal c) incluye expresamente las solicitudes denegadas con sus esquelas de observación y tacha.\n- **D** es incorrecta: el literal a) abarca también discos ópticos y otros soportes magnéticos, no solo tomos y fichas físicas.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento General de los Registros Públicos archivo registral está constituido por títulos que han dado mérito a las inscripciones, asiento de inscripción no forma parte"
+   },
+   "chars": 8094
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 731,
+  "cache_creation_input_tokens": 18533,
+  "cache_read_input_tokens": 15040
+ },
+ "usd": 0.0283,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

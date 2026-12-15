@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q28",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** En el Código Civil peruano, el testamento otorgado bajo violencia o intimidación (coacción) es nulo. El art. 808 establece que son nulos los testamentos obtenidos por la violencia o la intimidación y los otorgados por quien carezca de discernimiento. El art. 808 y el art. 811 deben leerse con el art. 219 incisos 1 y 5 sobre nulidad del acto jurídico. Por su parte, el art. 799 inciso 2 declara incapaces de otorgar testamento a quienes carecen de discernimiento en el momento del acto.\n\nSi se declara la nulidad del testamento modificado por coacción, el acto no produce efectos. El testamento anterior, si existiera y fuera válido, no queda revocado. Lo que revoca el testamento anterior es el testamento posterior válido (art. 800). Si el posterior es nulo, no surte efecto revocatorio y subsiste el anterior. Si no hubiera testamento anterior, se abriría la sucesión intestada (art. 815 inc. 1).\n\nLas demás opciones son incorrectas:\n- **B)** No existe base legal para compensar a quien se benefició con la coacción. Además, el art. 667 inc. 3 declara indignos de suceder a quienes hayan obligado al testador, mediante dolo o violencia, a hacer testamento o cambiarlo.\n- **C)** La nulidad por coacción es una cuestión de orden público y no se resuelve por mediación.\n- **D)** La capacidad ya está acreditada con el informe médico. Esta medida sería probatoria y no una consecuencia de haberse determinado la coacción.",
+ "usage": {
+  "input_tokens": 608,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 573,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

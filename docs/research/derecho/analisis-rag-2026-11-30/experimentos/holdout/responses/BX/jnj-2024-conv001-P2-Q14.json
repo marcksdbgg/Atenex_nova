@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q14",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El artículo 315 del Código Civil exige la intervención del marido y la mujer para disponer de bienes sociales o gravarlos. Solo basta uno de ellos si tiene poder especial del otro [a2].\n- La casa se adquirió en 2014 bajo sociedad de gananciales, por lo que es un bien social [a1]. Juan Diego la vendió sin que Lucciana interviniera y sin que mediara poder especial.\n- El VIII Pleno Casatorio Civil (Cas. 3006-2015-Junín) fijó como regla vinculante que el acto de disposición de un bien social hecho por un solo cónyuge es nulo. La razón es que contraviene una norma imperativa de orden público, conforme al inciso 8 del artículo 219 en concordancia con el artículo V del Título Preliminar [p16][p19][p1].\n- No es válido ni anulable. La falta de intervención de uno de los cónyuges no figura entre las causales de anulabilidad del artículo 221 [a4], y el Pleno la ubica en la nulidad del artículo 219 [a3].\n- La ineficacia, en cambio, se reserva al caso del cónyuge que se excede del poder especial recibido (actos ultra vires) [p16].\n- Por eso se descartan B y D, que sostienen la validez, y C, que habla de anulabilidad.\n- El artículo 2014 protege al tercero de buena fe que adquiere a título oneroso de quien figura en el registro con facultades para disponer [a5]. Eso no cambia que el acto de disposición unilateral sea nulo [p13].\n- En este caso el registro muestra a ambos cónyuges como titulares y Carlos solo compra \"la parte\" de Juan Diego, de modo que difícilmente puede invocar esa protección [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13623,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 856,
+  "output_tokens_details": {
+   "thinking_tokens": 230
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 230,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q11",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Decreto Legislativo 1034, Ley de Represión de Conductas Anticompetitivas, regula en su **artículo 11** las prácticas colusorias horizontales. Allí se sanciona no solo el \"acuerdo\", sino también la \"decisión, recomendación o práctica concertada\" entre competidores, sin exigir contrato formal ni declaración expresa de voluntad. La concertación puede ser tácita y probarse con **prueba indirecta** (indicios), según la doctrina y la práctica del INDECOPI.\n\nEl elemento clave es que exista **paralelismo consciente**, es decir, conductas paralelas coordinadas, **sin una explicación económica racional e independiente**. El paralelismo por sí solo no basta, porque puede deberse a las condiciones normales del mercado, como un mercado oligopólico o el seguimiento racional a un líder. Debe haber además \"factores adicionales\" (*plus factors*) que descarten esa explicación.\n\nLas demás alternativas son incorrectas:\n- **A)** La presencia de multinacionales no configura una práctica concertada.\n- **B)** La falta de innovación tecnológica tampoco la configura.\n- **D)** La variación simultánea de precios es solo un indicio de paralelismo. Por sí sola no prueba la concertación, porque puede tener una explicación legítima.",
+ "usage": {
+  "input_tokens": 397,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1172,
+  "output_tokens_details": {
+   "thinking_tokens": 701
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 701,
+ "stop_reason": "end_turn"
+}

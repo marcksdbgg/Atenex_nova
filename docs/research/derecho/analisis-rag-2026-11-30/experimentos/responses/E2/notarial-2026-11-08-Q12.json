@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q12",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Se aplica la Ley del Notariado, Decreto Legislativo N.° 1049.\n\n- **Artículo 59, inciso b):** la conclusión de la escritura pública debe expresar *\"la ratificación, modificación o indicaciones que los otorgantes hagan, las mismas que también serán leídas\"*. Por eso, en esta etapa, y tras la lectura del instrumento (inciso a), los otorgantes pueden modificar o hacer indicaciones antes de ratificar y suscribir.\n\n**Por qué no las demás:**\n- **A) y C):** consignar nombres, nacionalidad, estado civil, domicilio, profesión u ocupación, y si se procede por derecho propio o en representación, corresponde a la **introducción** de la escritura (artículo 54 del D. Leg. 1049), no a la conclusión.\n- **D):** la intervención de un intérprete cuando el otorgante ignora el idioma también se consigna en la **introducción** (artículo 54) y se regula en el artículo 30. Además, el intérprete es un tercero; el otorgante no puede ser su propio intérprete.",
+ "usage": {
+  "input_tokens": 297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 552,
+  "output_tokens_details": {
+   "thinking_tokens": 159
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 159,
+ "stop_reason": "end_turn"
+}

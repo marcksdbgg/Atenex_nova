@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q38",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\nLa norma decisiva es el artículo 690-D del TUO del Código Procesal Civil (incorporado por el D. Leg. 1069). La contradicción procede «según la naturaleza del título» y admite tres causales: inexigibilidad o iliquidez (inc. 1), nulidad formal o falsedad del título (inc. 2) y extinción de la obligación (inc. 3).\n\nEl mismo artículo dispone que, si el título es de naturaleza judicial, solo cabe alegar dentro del tercer día el cumplimiento de lo ordenado o la extinción de la obligación, con prueba instrumental. Cualquier otra causal se rechaza liminarmente. Por tanto, la nulidad formal solo puede invocarse frente a títulos extrajudiciales, es decir, títulos ejecutivos con mérito ejecutivo. Así lo confirma [p4], según el cual en estos títulos la contradicción admite más causales y medios probatorios.\n\nLas demás alternativas no corresponden a la nulidad formal:\n- **B:** la cancelación del monto es extinción de la obligación (inc. 3).\n- **C:** que el demandado no sea el señalado en el título es falta de legitimidad para obrar del demandado. Se plantea como excepción procesal, no como nulidad formal, que es la carencia de requisitos formales del título ([p8]).\n- **D:** la condición o el plazo pendiente es inexigibilidad (inc. 1).",
+ "usage": {
+  "input_tokens": 14416,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 588,
+  "output_tokens_details": {
+   "thinking_tokens": 86
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 86,
+ "stop_reason": "end_turn"
+}

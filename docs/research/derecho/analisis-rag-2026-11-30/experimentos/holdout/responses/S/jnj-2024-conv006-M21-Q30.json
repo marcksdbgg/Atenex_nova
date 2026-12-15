@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El delito es el de **cohecho activo específico**, previsto en el **artículo 398 del Código Penal peruano**. Este artículo sanciona a quien, bajo cualquier modalidad, ofrece, da o promete donativo, promesa, ventaja o beneficio a un magistrado, fiscal, perito, árbitro, miembro de tribunal administrativo o análogo, con el objeto de influir en la decisión de un asunto sometido a su conocimiento.\n\n**Aplicación al caso:**\n- Luis es juez, aunque sea supernumerario, y ejerce función jurisdiccional como magistrado en el Juzgado de Familia. Es el titular del proceso de tenencia promovido por Carlos.\n- Carlos aceptó entregarle S/ 2000 y le dio S/ 500 como adelanto, con la finalidad de que lo favoreciera en la decisión del proceso.\n- Por la calidad especial del funcionario (magistrado) y la finalidad de influir en un asunto de su conocimiento, se aplica el artículo 398, que es norma especial frente al cohecho activo genérico del artículo 397.",
+ "usage": {
+  "input_tokens": 579,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 792,
+  "output_tokens_details": {
+   "thinking_tokens": 391
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 391,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q24",
+ "text": "Respuesta: C\n\n**Punto decisivo.** Los tres tipos se distinguen por el elemento que exigen:\n- **Extorsión (art. 200.1 CP):** exige que la violencia o amenaza obligue a otorgar una ventaja económica indebida u otra ventaja. Los mensajes (\"la vas a pagar\", \"abusivo\") no piden nada, así que no hay extorsión.\n- **Coacción (art. 151 CP):** exige que la amenaza obligue a hacer lo que la ley no manda o impida hacer lo que ella no prohíbe. Los mensajes no imponen ni impiden ninguna conducta concreta, así que no hay coacción.\n- **Acoso (art. 151-A CP, D. Leg. 1410):** sanciona a quien, \"de forma reiterada, continua o habitual, y por cualquier medio\", vigila, persigue, hostiga, asedia o busca establecer contacto con una persona sin su consentimiento, de modo que pueda alterar el normal desarrollo de su vida cotidiana. Los mensajes hostiles y amedrentadores, enviados tras los gritos en la comisaría, encajan en el verbo \"hostigar\" por cualquier medio. El enunciado habla de varios mensajes (\"etc.\"), lo que permite sostener la reiteración.\n\n**Por qué no D.** Una amenaza aislada sin exigencia alguna no encaja en el tipo de coacción ni en el de extorsión. Aquí, en cambio, hay varios mensajes hostigadores, que son la conducta que describe el art. 151-A. Esa es la subsunción que probablemente buscan los examinadores.\n\n**Riesgo.** El análisis A (respuesta D) se apoya en que la versión vigente el 21/07/2024 exigía reiteración y los hechos serían un episodio único. No pude confirmar la fecha de la reforma que añadió que el acoso es punible \"aun cuando no hubiera sido reiterada\". La respuesta C se apoya en que el enunciado habla de varios mensajes. Si los examinadores leyeron un solo episodio, la clave sería D.\n\n**Fuentes.** Arts. 151, 151-A y 200 del Código Penal (el texto de los arts. 151 y 200 se verificó con la herramienta). El texto original del art. 151-A proviene del D. Leg. 1410.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 151-A Código Penal acoso modificado aun cuando la conducta no hubiera sido reiterada, continua o habitual"
+   },
+   "chars": 7884
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito de acoso mensajes amenazantes hostigamiento reiterado atipicidad coacción amenaza simple"
+   },
+   "chars": 8153
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley que modifica el artículo 151-A del Código Penal delito de acoso sin exigir reiteración, continuidad o habitualidad"
+   },
+   "chars": 7911
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "amenazas sin exigencia de conducta no configura coacción artículo 151 atipicidad mensajes \"la vas a pagar\""
+   },
+   "chars": 8018
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 4772,
+  "cache_creation_input_tokens": 24117,
+  "cache_read_input_tokens": 23948
+ },
+ "usd": 0.1128,
+ "latency_s": 35.6,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

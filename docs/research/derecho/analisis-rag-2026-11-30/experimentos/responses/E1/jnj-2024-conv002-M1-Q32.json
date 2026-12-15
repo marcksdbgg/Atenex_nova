@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q32",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl artículo 425.2 del Código Procesal Penal (Decreto Legislativo 957) regula la sentencia en segunda instancia. Establece que la Sala Penal Superior **no puede otorgar diferente valor probatorio a la prueba personal** que fue objeto de inmediación por el juez de primera instancia, salvo que su valoración sea cuestionada por una prueba actuada en segunda instancia.\n\nLa jurisprudencia de la Corte Suprema (por ejemplo, la Casación 5-2007-Huaura y la Casación 385-2013-San Martín) y el Tribunal Constitucional han desarrollado este límite. Distinguen entre:\n\n- **Zonas opacas o cerradas:** lo percibido directamente por el juez por inmediación, como la credibilidad del testigo, su gestualidad y su espontaneidad. El Ad quem no puede revisarlas.\n- **Zonas abiertas:** lo que sí puede controlar el Ad quem. Comprenden la coherencia interna de la valoración, el respeto a las reglas de la lógica, las máximas de la experiencia y los conocimientos científicos, y la verificación de que la prueba se haya trasladado correctamente a la sentencia, es decir, que se corresponda con el medio de prueba.\n\nLas demás alternativas son incorrectas:\n\n- **A)** El Tribunal Superior no puede abordar todo lo comprendido en la inmediación, porque esa parte está vedada.\n- **B)** El Tribunal Superior sí puede examinar si la traslación de la prueba es correcta.\n- **D)** La Sala sí puede analizar si el razonamiento probatorio es coherente, lógico o racional.",
+ "usage": {
+  "input_tokens": 712,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 592,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

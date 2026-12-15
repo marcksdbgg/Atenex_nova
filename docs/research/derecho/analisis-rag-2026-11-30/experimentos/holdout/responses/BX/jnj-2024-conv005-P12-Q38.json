@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q38",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Norma aplicable.** Juana Rosa tiene 18 años, por lo que ya es mayor de edad. Su derecho no se apoya en la minoría de edad, sino en el artículo 424 del Código Civil. Este dispone que la obligación alimentaria subsiste respecto de los hijos solteros mayores de 18 años que estén \"siguiendo con éxito estudios de una profesión u oficio hasta los 28 años\" [a1].\n\n**Por qué B.** El presupuesto que habilita el derecho es el éxito en los estudios, y por eso la alimentista debe acreditarlo. En el caso lo hace con certificados de estudios y su condición de buena estudiante en el 4.º ciclo. El resto del análisis es el habitual: el juez fija el monto según las necesidades de quien pide y las posibilidades del obligado (art. 481) y la pensión puede aumentar si crecen las necesidades o las posibilidades del obligado (art. 482) [a2][a3]. Aquí Felipe pasó de no tener trabajo fijo a ser gerente con S/ 4,500. La respuesta de Felipe (\"tienes 18, trabaja\") no extingue la obligación mientras ella estudie con éxito [a1].\n\n**Por qué no las otras.**\n- A: la presunción del estado de necesidad opera en favor de los menores, no de quien ya es mayor de edad y solo mantiene el derecho por sus estudios [conocimiento propio].\n- C: afirma algo cercano a la doctrina, pero el \"sólo\" la vuelve absoluta y no responde al criterio que decide el caso, que es la exigencia del art. 424 [conocimiento propio].\n- D: no procede, porque B sí es válida.\n\nLa elección de B frente a C es una apreciación mía: ambas son defendibles, y el \"sólo\" de C es lo que me inclina por B.",
+ "usage": {
+  "input_tokens": 13953,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1923,
+  "output_tokens_details": {
+   "thinking_tokens": 1279
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1279,
+ "stop_reason": "end_turn"
+}

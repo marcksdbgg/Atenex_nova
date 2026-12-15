@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q26",
+ "text": "Respuesta: A\n\n**Juan.** Es docente de una universidad nacional y, por tanto, servidor público (art. 425 inc. 3 CP). Pedir S/ 250 a los alumnos desaprobados para aprobarlos encaja en el cohecho pasivo propio (art. 393 CP) o, según se lea, en la concusión (art. 382 CP). Ambos tipos prevén la inhabilitación dentro de su propia conminación, junto con la pena privativa de libertad (arts. 36 incs. 1 y 2, y 8 en el art. 382). El Acuerdo Plenario 2-2008/CJ-116 establece que la inhabilitación prevista en el tipo legal es principal y autónoma. La accesoria de los arts. 39 y 40 CP solo opera de forma complementaria cuando el tipo no la contempla. Tras la Ley 31178, el art. 426 CP fija para los arts. 382 y 393 una inhabilitación principal de 5 a 20 años, y el art. 38 CP recoge esa excepción a la regla de 6 meses a 10 años.\n\n**Pedro.** Es un extraneus que actúa como partícipe: capta a los alumnos, cobra el dinero y recibe una comisión. La jurisprudencia vinculante sigue la unidad del título de imputación. Así lo recogen el Acuerdo Plenario 2-2011/CJ-116 y el Acuerdo Plenario 3-2016/CJ-116: el extraneus responde como inductor o cómplice del mismo delito funcionarial. Responde, por tanto, por el mismo tipo y le alcanza la misma conminación penal, incluida la inhabilitación principal. En ese caso la inhabilitación no es accesoria y no depende de que ocupe un cargo. La privación de cargo (art. 36 inc. 1) carece de contenido para él, pero sí lo tiene la incapacidad para obtener cargo público (art. 36 inc. 2).\n\n**Descarte.**\n- B es incorrecta porque la inhabilitación de Pedro tampoco sería accesoria.\n- C es incorrecta porque Pedro responde por el mismo tipo y no queda excluido de la inhabilitación.\n- D es incorrecta porque el tipo prevé expresamente la inhabilitación.\n\nEsta conclusión es sólida respecto de Juan. Para Pedro se apoya en la unidad de título de imputación y no en una regla expresa que ordene inhabilitar al extraneus. No pude confirmar ninguna sentencia que resuelva ese punto concreto, y esa es la parte menos segura.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "inhabilitación extraneus cómplice delito de funcionario pena de inhabilitación principal artículo 426 Código Penal"
+   },
+   "chars": 7862
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "extraneus no funcionario público inhabilitación incisos 1 y 2 artículo 36 imposición al partícipe"
+   },
+   "chars": 7856
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "pena de inhabilitación al cómplice extraneus que no ostenta cargo público casación improcedente inhabilitación"
+   },
+   "chars": 7933
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "docente universidad nacional cobro a alumnos para aprobar curso concusión cohecho pasivo propio inhabilitación"
+   },
+   "chars": 7756
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 3-2016 extraneus artículo 26 Código Penal pena inhabilitación cómplice delito especial"
+   },
+   "chars": 8238
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3838,
+  "cache_creation_input_tokens": 39426,
+  "cache_read_input_tokens": 81615
+ },
+ "usd": 0.0766,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

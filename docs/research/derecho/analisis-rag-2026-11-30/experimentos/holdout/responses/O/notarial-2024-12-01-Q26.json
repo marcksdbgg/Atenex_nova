@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q26",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Código Civil peruano, art. 831.** Las donaciones u otras liberalidades que los herederos forzosos hayan recibido del causante se consideran anticipo de herencia y deben colacionarse, salvo que el causante las dispense.\n\n- **Código Civil, art. 832.** Exige una forma solemne: la dispensa de la colación debe hacerse en el testamento o en otro instrumento público. Esa voluntad debe dejar claro que la liberalidad no se imputa a la legítima del beneficiado, sino a la porción disponible.\n\n- **Límite de la dispensa.** No puede exceder la porción de libre disposición. Así resulta de los arts. 723 y siguientes sobre la intangibilidad de la legítima y del art. 1629, según el cual nadie puede donar más de lo que puede disponer por testamento.\n\n**Por qué se descartan las demás:**\n\n- **A)** La ley no exige una fórmula sacramental. Lo que exige es la forma (testamento o instrumento público) y una voluntad inequívoca.\n- **B)** La dispensa en documento privado o de forma verbal no es válida, porque el art. 832 impone forma solemne.\n- **C)** La dispensa es un acto personalísimo del causante y no puede delegarse en un tercero, igual que el testamento (art. 690 del Código Civil).",
+ "usage": {
+  "input_tokens": 323,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 767,
+  "output_tokens_details": {
+   "thinking_tokens": 296
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 296,
+ "stop_reason": "end_turn"
+}

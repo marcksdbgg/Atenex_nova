@@ -1,0 +1,48 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q20",
+ "text": "Respuesta: C\n\n**Punto decisivo.** El motor «severamente dañado» en una camioneta publicitada «en buen estado» es un vicio oculto. Frente a eso, el Código Civil da dos acciones de saneamiento, y la demanda de nulidad no era la vía adecuada.\n\n**Normas que lo sustentan:**\n- **Arts. 1503 y 1505 CC.** El transferente responde por los vicios ocultos que existían al transferir. También responde cuando el bien carece de las cualidades prometidas, como aquí el «buen estado» publicitado.\n- **Art. 1511 CC.** Da la acción redhibitoria, que resuelve el contrato por razón del saneamiento.\n- **Art. 1513 CC.** Da la acción estimatoria o *cuanti minoris*, que permite cobrar lo que el bien vale de menos.\n- **Art. 1514 CC.** Ambas acciones caducan a los 3 meses si el bien es mueble, contados desde la recepción.\n\n**Por qué la cláusula «donde están y como están» no lo impide:**\n- El art. 1528 CC declara nulo el pacto que libera o limita el saneamiento por un hecho voluntario del transferente. Solo admite, a juicio del juez, una exoneración por hechos concretos cuya justificación conste en el contrato.\n- Es un contrato por adhesión, así que el art. 1398 CC priva de validez a las exoneraciones o limitaciones de responsabilidad que favorecen a quien redactó el formulario.\n- Las exclusiones del saneamiento que prevé el Código para remates o ferias se refieren a animales (art. 1522). No cubren un remate privado de vehículos.\n\n**Sobre la alternativa D.** El análisis C razona que la entrega de un vehículo distinto del adjudicado es *aliud pro alio* y que la vía correcta sería la resolución por incumplimiento del art. 1428. Ese argumento es doctrinalmente válido. Aun así, el defecto central del enunciado es el motor dañado, que es un vicio oculto. Además, la pregunta ofrece como alternativas las acciones propias del saneamiento. La clave sigue ese texto, por lo que descarto D.\n\nEsta conclusión se apoya en los artículos que traje y en mi criterio sobre cómo se construyó la pregunta. No hallé jurisprudencia vinculante que decida el punto.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1511"
+   },
+   "chars": 199
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1528"
+   },
+   "chars": 473
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1505"
+   },
+   "chars": 330
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "remate \"donde están y como están\" vicios ocultos saneamiento acción redhibitoria estimatoria aliud pro alio"
+   },
+   "chars": 7471
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2194,
+  "cache_creation_input_tokens": 11702,
+  "cache_read_input_tokens": 7179
+ },
+ "usd": 0.0526,
+ "latency_s": 59.3,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

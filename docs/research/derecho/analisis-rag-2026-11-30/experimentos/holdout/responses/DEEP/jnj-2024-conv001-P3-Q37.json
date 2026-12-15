@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv001-P3-Q37",
+ "text": "Respuesta: C\n\n**Punto decisivo.** Para el proceso inmediato por flagrancia, el art. 447 CPP (audiencia única de incoación, dentro de las 48 horas del requerimiento fiscal) no regula cuándo se constituye el actor civil. Su numeral 4, literal c), solo menciona que el juez resuelve \"la constitución de partes procesales, si fuera el caso\". Esa mención fue añadida por la Ley 32348 de 2025, posterior al examen, y tampoco fija el momento. El vacío lo llena el Acuerdo Plenario Extraordinario 2-2016/CIJ-116, fundamento 26.\n\n**Qué exige el Acuerdo Plenario.** El agraviado debe cumplir tres condiciones:\n- Haber sido informado de sus derechos (\"ofrecimiento de acciones\", art. 95.2 CPP).\n- Solicitar su constitución **por escrito y en debida forma, antes de la instalación de la audiencia única de incoación** (art. 100 CPP).\n- Que el Juez de la Investigación Preparatoria decida tras el traslado contradictorio, después de resolver la medida coercitiva.\n\nLa *Guía de litigación en audiencias preliminares* (Comisión de Implementación del CPP) precisa la ventana temporal: después del requerimiento fiscal de incoación y hasta antes de instalarse la audiencia.\n\n**Análisis de las alternativas.**\n- **A** es incorrecta: el proceso inmediato no excluye al actor civil. El Acuerdo Plenario admite su incorporación si el daño, la prueba y la legitimación son evidentes.\n- **B** es incorrecta: nada exige constituirse antes del requerimiento fiscal. La ventana se abre después de él.\n- **D** es incorrecta: el art. 100 CPP exige solicitud escrita bajo sanción de inadmisibilidad, y el Acuerdo Plenario exige que se presente antes de la instalación de la audiencia, no durante ella ni de forma oral.\n- **C** es la más cercana. Ninguna alternativa dice con exactitud \"por escrito, entre el requerimiento y la instalación de la audiencia\". C sí se ubica dentro de esa ventana, porque la audiencia se fija a más tardar 48 horas después del requerimiento.\n\nMi elección de C tiene un margen de duda, porque ninguna alternativa reproduce el texto del Acuerdo Plenario.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 2-2016/CIJ-116 proceso inmediato actor civil constitución antes de la instalación de la audiencia única de incoación"
+   },
+   "chars": 7977
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "447"
+   },
+   "chars": 6050
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fundamento 26 actor civil proceso inmediato \"oferta de acciones\" antes de la instalación de la audiencia única solicitud escrito prueba evidente legitimación"
+   },
+   "chars": 7821
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2074,
+  "cache_creation_input_tokens": 25688,
+  "cache_read_input_tokens": 38324
+ },
+ "usd": 0.0463,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

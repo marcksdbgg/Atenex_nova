@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q03",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa regla está en el artículo 35 del Reglamento del Registro de Sociedades, que se aplica a constituciones, aumentos de capital y pagos de capital suscrito.\n\n- **Enunciado I (correcto).** Si el aporte es en dinero, se inserta en la escritura pública el documento de una empresa del sistema financiero nacional (o de una cooperativa de ahorro y crédito autorizada para esto) donde conste el abono en una cuenta a nombre de la sociedad. \"Banco o entidad financiera\" es una formulación abreviada, pero coincide en lo esencial con el art. 35 a) [p2][p1]. El art. 23 de la Ley General de Sociedades exige también el depósito a nombre de la sociedad [p8].\n- **Enunciado II (incorrecto).** Basta la indicación en la escritura de que el bien se transfiere a la sociedad solo para bienes inmuebles no registrados (art. 35 d). Para bienes muebles no registrados o cesión de derechos se exige la certificación del gerente general o del representante autorizado de haberlos recibido (art. 35 e) [p10][p9].\n- **Enunciado III (incorrecto).** Cuando el título valor es a cargo del propio socio aportante, el aporte se acredita con el abono de los fondos en la cuenta de la sociedad (art. 35 b). La constancia del gerente de haber recibido el título transferido o endosado se reserva para el caso en que el obligado principal no es el socio aportante [p7][p2].\n\nSolo el enunciado I es correcto.",
+ "usage": {
+  "input_tokens": 12557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 825,
+  "output_tokens_details": {
+   "thinking_tokens": 285
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 285,
+ "stop_reason": "end_turn"
+}

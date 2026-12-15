@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q53",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nEl supuesto describe la figura del **contrato de cesión minera**, regulada en el **Texto Único Ordenado de la Ley General de Minería (D.S. N.º 014-92-EM)**.\n\n- **Artículo 166:** el titular de una concesión minera puede cederla a otra persona, entregándole la concesión en su integridad durante un plazo determinado, a cambio de una compensación (regalía). El cesionario se sustituye en todos los derechos y obligaciones del cedente.\n- **Artículo 167:** el contrato debe constar en escritura pública e inscribirse en el Registro Público de Minería (hoy Registro de Derechos Mineros de la SUNARP).\n\nLas demás alternativas no encajan:\n\n- **A) Transferencia:** implica la enajenación definitiva de la concesión, no una entrega temporal.\n- **B) Opción minera (art. 164):** solo otorga el derecho a decidir más adelante si se adquiere la concesión. No supone su entrega temporal.\n- **C) Explotación:** no es un contrato típico de la Ley General de Minería que permita ceder temporalmente la concesión a cambio de una compensación.",
+ "usage": {
+  "input_tokens": 265,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 535,
+  "output_tokens_details": {
+   "thinking_tokens": 125
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 125,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q35",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El punto central de la controversia es un hecho: si la construcción de Jorge invade realmente los dos metros cuadrados del terreno de María. Esto es lo primero que debe verificar el juez.\n\n- **Código Civil, art. 923:** la propiedad da poder jurídico para usar, disfrutar, disponer y reivindicar el bien. María basa su pretensión en ese derecho, que acredita con el título de propiedad y los límites exactos del predio.\n- **Código Civil, arts. 927 y 943 (accesión):** la acción para recuperar el bien frente a quien lo ocupa sin derecho exige probar el derecho del demandante y la invasión. Las consecuencias (demolición o restitución, o la regulación de la edificación en terreno ajeno según la buena o mala fe) solo se evalúan una vez acreditada la superposición.\n- **Código Procesal Civil, arts. 196 y 197:** la carga de la prueba corresponde a quien alega los hechos. El juez valora los medios probatorios en conjunto, y aquí lo decisivo es el título de propiedad junto con el levantamiento topográfico del perito.\n\nLas demás alternativas no son lo esencial:\n- **A:** los permisos de construcción son una cuestión administrativa y no definen quién es el propietario del área invadida.\n- **C:** la duración de la posesión de Jorge sobre su propiedad actual no determina si invadió el terreno de María.\n- **D:** el impacto en el valor de la propiedad de María es, a lo sumo, un tema de daños, y no es lo que debe determinar el juez para resolver el caso.",
+ "usage": {
+  "input_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1306,
+  "output_tokens_details": {
+   "thinking_tokens": 743
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 743,
+ "stop_reason": "end_turn"
+}

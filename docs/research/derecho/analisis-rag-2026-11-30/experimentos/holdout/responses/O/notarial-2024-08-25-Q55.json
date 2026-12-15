@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q55",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nSegún la clasificación doctrinal que recoge el ordenamiento peruano, **por los efectos de la inscripción** los sistemas registrales se dividen en **declarativos** y **constitutivos**. En el sistema declarativo la inscripción solo publicita un derecho que ya nació fuera del registro. En el constitutivo, la inscripción es requisito para que el derecho nazca.\n\n**Sustento normativo (Perú):**\n\n- **Efecto declarativo como regla general:** el art. 949 del Código Civil dispone que la sola obligación de enajenar un inmueble determinado hace al acreedor propietario. La inscripción no es necesaria para la transferencia, por lo que solo cumple fines de publicidad y oponibilidad (arts. 2012, 2014 y 2022 CC).\n- **Efecto constitutivo como excepción:** el art. 1099, inciso 3, del Código Civil exige que la hipoteca se inscriba en el Registro de la Propiedad Inmueble para su validez. Lo mismo ocurre en otros supuestos, como la constitución de sociedades (art. 6 de la Ley General de Sociedades, Ley 26887).\n\n**Por qué las demás alternativas son incorrectas:**\n\n- **A y B:** el folio real y el folio personal no responden a los efectos de la inscripción ni a la función calificadora. Responden a la **técnica de organización del registro**. El Perú adopta el folio real: por cada bien o persona jurídica se abre una partida registral, conforme al principio de especialidad (art. IV del Título Preliminar del Reglamento General de los Registros Públicos, TUO aprobado por Res. 126-2012-SUNARP-SN). La función calificadora (art. 2011 CC y arts. V y 31-32 del RGRP) da lugar a otra clasificación distinta, según el alcance del control de legalidad.\n- **C:** confunde los criterios. La técnica registral clasifica en folio real y folio personal; la división declarativo/constitutivo corresponde a los efectos de la inscripción.",
+ "usage": {
+  "input_tokens": 311,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1006,
+  "output_tokens_details": {
+   "thinking_tokens": 296
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 296,
+ "stop_reason": "end_turn"
+}

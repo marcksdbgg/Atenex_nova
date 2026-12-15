@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q11",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl enunciado pide la persona jurídica civil cuya autonomía subjetiva y patrimonial cede, aun sin ilicitud, frente al actuar negligente de sus directivos. La regla general es el art. 78 del Código Civil: la persona jurídica tiene existencia distinta de sus miembros, y estos no responden por sus deudas [a1].\n\n- **Asociación y fundación:** en las personas jurídicas inscritas se mantiene la separación patrimonial del art. 78 [a1]. La responsabilidad solidaria de quienes actúan o administran aparece solo en la asociación y la fundación no inscritas (arts. 126 y 128) [p14][p16]. Ese supuesto no corresponde al enunciado, que parte de la inscripción.\n- **Comité:** es la figura que mejor encaja. Es una organización que recauda aportes públicos para un fin altruista, y su consejo directivo es el órgano de gestión [a3]. Recuerdo que el Código Civil hace responder solidariamente a los miembros del consejo directivo por la aplicación de los aportes recibidos. La atribución de ese régimen concreto a un artículo específico es de memoria y no consta en los textos recuperados [conocimiento propio]. La liquidación del comité y la entrega del haber neto a los erogantes refuerzan la idea de que el patrimonio responde ante los aportantes [p3].\n\nPor tanto, la autonomía cede frente a la gestión negligente de los directivos en el comité, no en la asociación ni en la fundación inscritas. Esta elección se apoya en parte en mi recuerdo del articulado, por lo que tiene un margen de duda.",
+ "usage": {
+  "input_tokens": 13454,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2987,
+  "output_tokens_details": {
+   "thinking_tokens": 2413
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2413,
+ "stop_reason": "end_turn"
+}

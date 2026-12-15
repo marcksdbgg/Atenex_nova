@@ -1,0 +1,48 @@
+{
+ "case_id": "notarial-2026-11-08-Q14",
+ "text": "Respuesta: D\n\n- **D es incorrecta.** El artículo 8 de la Ley 26662 dice que las protocolizaciones hechas en aplicación de esa ley «se harán en el \"Registro de Asuntos No Contenciosos\"». La Disposición Complementaria Primera crea el Registro Notarial de Asuntos no Contenciosos, donde constan las escrituras públicas, actas y protocolizaciones de estos trámites. D habla del «Registro de Escrituras Públicas», lo que contradice ese texto. B repite la regla correctamente, así que B y D no pueden ser ciertas a la vez.\n- **A es correcta en lo esencial.** El artículo 6, modificado por la Ley 32377 (junio de 2025), exige el consentimiento unánime de los interesados. Si alguno se opone, el notario suspende su actuación y remite lo actuado al juez. En la sucesión intestada hay una excepción: la oposición debe acreditarse con los documentos del artículo 834 del CPC, y si no se acredita el notario la rechaza y continúa el trámite. La redacción de A («dar por terminada») no coincide palabra por palabra con el texto, pero recoge la regla y su excepción.\n- **C es imprecisa, pero no es la opción buscada.** El artículo 3 remite supletoriamente solo a la Ley del Notariado y al Código Procesal Civil, y no menciona el Código Civil. Es una imprecisión menor. La contradicción directa con el texto legal está en D, que es la opción incorrecta que busca la pregunta.\n\nEl análisis A erró al afirmar que no existe el «Registro de Asuntos No Contenciosos». El análisis B coincide con el resultado, aunque citó mal los artículos.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "3"
+   },
+   "chars": 395
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "8"
+   },
+   "chars": 255
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "6"
+   },
+   "chars": 808
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 26662 protocolizaciones se harán en el Registro de Escrituras Públicas asuntos no contenciosos"
+   },
+   "chars": 7880
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2198,
+  "cache_creation_input_tokens": 9852,
+  "cache_read_input_tokens": 5009
+ },
+ "usd": 0.0476,
+ "latency_s": 16.5,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

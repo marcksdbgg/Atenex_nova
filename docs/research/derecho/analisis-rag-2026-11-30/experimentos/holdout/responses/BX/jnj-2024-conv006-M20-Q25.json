@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **Funcionario de aduanas:** ayudó a alterar documentos oficiales para reflejar un valor menor de las mercancías. Eso es un acto en violación de sus obligaciones, lo que corresponde al cohecho pasivo propio del art. 393 del Código Penal. Este artículo sanciona al funcionario que acepta o recibe donativo, promesa u otra ventaja \"para realizar u omitir un acto en violación de sus obligaciones\" [a1]. El cohecho pasivo impropio (art. 394) exige un acto propio del cargo \"sin faltar a su obligación\" [a2], por lo que no encaja.\n- **Empresa \"Textiles Global\":** ofreció o dio ventajas al funcionario para que realizara actos en violación de sus obligaciones. Eso es cohecho activo genérico (art. 397, primer párrafo) [a3]. El cohecho activo específico (art. 398) se limita a la corrupción de magistrados, fiscales, peritos, árbitros, miembros de tribunal administrativo y auxiliares de justicia [a4]. Los hechos no mencionan a ninguno de ellos.\n- **Evasión de tributos:** las facturas falsas con valores reducidos permitieron pagar menos tributos aduaneros. Eso configura defraudación de rentas de aduana, que es la figura propia de la normativa aduanera penal [p1]. No hay receptación aduanera, porque no se describe la adquisición o tenencia de mercancías de origen ilícito. Esta apreciación y la calificación de los hechos como defraudación de rentas de aduana provienen de [conocimiento propio].\n\nPor tanto, los delitos son cohecho pasivo propio, cohecho activo genérico y defraudación de rentas de aduana.",
+ "usage": {
+  "input_tokens": 15034,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 850,
+  "output_tokens_details": {
+   "thinking_tokens": 237
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 237,
+ "stop_reason": "end_turn"
+}

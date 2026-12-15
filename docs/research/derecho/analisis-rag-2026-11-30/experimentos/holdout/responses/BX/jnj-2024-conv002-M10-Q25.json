@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M10-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El artículo 107 del Código Penal sanciona al que, a sabiendas, mata a su ascendiente. Percy asfixió a su madre Juliana sabiendo que lo era, y esa conducta encaja en el parricidio [a1].\n- No es eutanasia (A). El homicidio piadoso del artículo 112 exige que la víctima sea un enfermo incurable, que solicite la muerte de manera expresa y consciente, y que el fin sea poner fin a intolerables dolores [a2]. Juliana tenía solo una infección urinaria, no una enfermedad incurable con dolores intolerables. Su dicho de que \"su vida no tenía sentido\" tampoco cumple ese requisito [a2].\n- No es atípico por inimputabilidad (B). La inimputabilidad por anomalía psíquica del artículo 20 inc. 1 es una causa de exención de responsabilidad, no una causa de atipicidad. Además, los hechos no describen en el agente ninguna anomalía que le impidiera comprender el carácter delictuoso de su acto [a3].\n- No es atípico por emoción violenta (D). La emoción violenta del artículo 109 no elimina la tipicidad. Es un tipo derivado privilegiado que atenúa la pena, y no hay datos de una emoción excusable [a4][p7]. El \"pánico\" posterior al hecho no equivale a esa emoción.",
+ "usage": {
+  "input_tokens": 15439,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 744,
+  "output_tokens_details": {
+   "thinking_tokens": 259
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 259,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q31",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La acción pauliana está regulada en los artículos 195 y siguientes del Código Civil peruano. Exige que el acto de disposición perjudique el crédito del acreedor, y que el tercero haya participado de mala fe o que el acto sea gratuito.\n\nLa adjudicación no fue un acto gratuito. Fue un pago en cumplimiento de una letra de cambio vencida y protestada, cuyo crédito es anterior al del Banco. Por eso, la doctrina y la jurisprudencia peruanas niegan la pauliana contra el pago de una deuda vencida a un acreedor anterior, pues el deudor solo cumplió una obligación exigible. Al no haber fraude, el acto no es impugnable. Si no recuerdo mal, el Código sitúa esta regla en su artículo 197, pero no puedo asegurar el número exacto.\n\nDescarto las demás alternativas:\n\n- **A)** La anotación de la demanda es una medida cautelar y no otorga preferencia crediticia. La preferencia registral opera en la oponibilidad de derechos reales y no resuelve la pauliana.\n- **B)** La transferencia sí fue onerosa, porque extinguió una deuda.\n- **D)** Fischmann es el tercero adquirente y está legitimado pasivamente. El Código lo prevé como demandado en la pauliana.\n\nPor tanto, la demanda debe declararse infundada.",
+ "usage": {
+  "input_tokens": 619,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2003,
+  "output_tokens_details": {
+   "thinking_tokens": 1510
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1510,
+ "stop_reason": "end_turn"
+}

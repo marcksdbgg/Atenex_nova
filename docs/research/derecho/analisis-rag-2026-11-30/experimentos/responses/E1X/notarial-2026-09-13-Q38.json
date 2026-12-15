@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q38",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 690-D del Código Procesal Civil regula la contradicción en el proceso único de ejecución. Limita los fundamentos a tres:\n\n1. Inexigibilidad o iliquidez de la obligación (inc. 1).\n2. Nulidad formal o falsedad del título (inc. 2).\n3. Extinción de la obligación exigida (inc. 3).\n\nLas alternativas se ubican así:\n\n- **B)** Que la obligación ya esté cancelada es extinción de la obligación (art. 690-D, inc. 3), no nulidad formal.\n- **D)** Que la condición o el plazo aún no se hayan cumplido es inexigibilidad (art. 690-D, inc. 1), no nulidad formal.\n- **A)** Que el título sea extrajudicial no lo vicia. El artículo 688 CPC reconoce expresamente títulos ejecutivos extrajudiciales, como los títulos valores, las actas de conciliación o los documentos con firma legalizada.\n- **C)** Que el demandado no sea quien figura en el título afecta la regularidad formal del título frente al ejecutado. El título debe acreditar al obligado, conforme al artículo 689 CPC (obligación cierta, expresa y exigible). Por eso es la alternativa que encaja en la nulidad formal del artículo 690-D, inc. 2.\n\nNo encontré una definición legal expresa que incluya el supuesto de la alternativa C dentro de la nulidad formal. La elijo principalmente por descarte de las otras tres, que corresponden con claridad a otros incisos del artículo 690-D.",
+ "usage": {
+  "input_tokens": 312,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1887,
+  "output_tokens_details": {
+   "thinking_tokens": 1329
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1329,
+ "stop_reason": "end_turn"
+}

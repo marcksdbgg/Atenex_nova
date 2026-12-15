@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q42",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** El artículo 871 del Código Civil peruano (Libro de Sucesiones) dispone que, mientras la herencia permanece indivisa, la obligación de pagar las deudas del causante gravita sobre la masa hereditaria. Hecha la partición, cada heredero responde de esas deudas en proporción a su cuota hereditaria. La alternativa A reproduce ese texto.\n\n**Por qué no las demás:**\n- **B:** Es cierto que existe un régimen de copropiedad sobre la herencia indivisa (art. 844 CC). Pero no responde a lo que se pregunta, que es el pago de las deudas del causante.\n- **C:** Es incorrecta. Si el causante hizo la partición por testamento, la responsabilidad de los herederos es proporcional a su cuota, no solidaria. Cito de memoria el art. 872 CC y no puedo asegurar su número exacto.\n- **D:** Es incorrecta. Los arts. 868 y ss. CC reconocen al acreedor el derecho de oponerse a la partición y de exigir el pago o la garantía de su crédito. Ese derecho no está sujeto a \"autorización judicial previa\", así que el enunciado no se ajusta al texto legal.",
+ "usage": {
+  "input_tokens": 363,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1089,
+  "output_tokens_details": {
+   "thinking_tokens": 657
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 657,
+ "stop_reason": "end_turn"
+}

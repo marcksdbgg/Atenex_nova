@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q18",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Sofía es heredera forzosa.** Es hija del causante (art. 724 del Código Civil), y los hijos concurren entre sí por partes iguales (art. 816). Tiene derecho a su legítima, que con descendientes es de dos tercios (art. 725).\n- **La desheredación no es válida.** El art. 742 exige que se haga en testamento, con expresión de causa legal, cierta y, si se contradice, probada por el testador o sus herederos. Erick desheredó a Sofía sin indicar el motivo. Por eso la desheredación no produce efecto y Sofía conserva su derecho a la legítima.\n- **El testamento ológrafo no es nulo por su forma.** El art. 707 solo exige que esté escrito totalmente de puño y letra, fechado y firmado, y Erick lo cumplió. Tampoco procede la anulabilidad, porque no hay un vicio de la voluntad que la justifique. Por eso no corresponden las alternativas C y D.\n- **La acción reivindicatoria no es la vía adecuada.** El art. 923 la reserva al propietario que reclama un bien determinado. Sofía reclama su calidad de heredera, no un bien concreto como propietaria (B).\n- **La acción correcta es la petición de herencia.** El art. 664 la concede al heredero que no posee los bienes para que se le reconozca su derecho hereditario y se le restituya lo que le corresponde frente a quien los posee, aquí la instituida Juana. Sofía puede así reclamar la parte de la herencia que le corresponde pese a la desheredación inválida.",
+ "usage": {
+  "input_tokens": 583,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1948,
+  "output_tokens_details": {
+   "thinking_tokens": 1388
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1388,
+ "stop_reason": "end_turn"
+}

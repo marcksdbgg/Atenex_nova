@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q19",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Entre los procesos constitucionales listados, el juez de paz solo puede intervenir en el hábeas corpus. Por la urgencia de proteger la libertad individual, el Código Procesal Constitucional (Ley 31307, Nuevo Código Procesal Constitucional, vigente en 2024) y la Ley Orgánica del Poder Judicial permiten que, donde no haya juez penal o de primera instancia, la demanda se presente ante el juez de paz letrado o el juez de paz del lugar, que debe actuar con rapidez para proteger el derecho.\n\nLas demás alternativas quedan descartadas por lo siguiente:\n- El amparo y el hábeas data se tramitan ante el juez civil o mixto (y, en su caso, la Sala), según las reglas de competencia del Código Procesal Constitucional.\n- El proceso de inconstitucionalidad es de instancia única ante el Tribunal Constitucional, conforme al artículo 202, inciso 1, de la Constitución.\n\nNo recuerdo con certeza el número exacto del artículo del Código Procesal Constitucional que regula esta intervención en el hábeas corpus. Por eso conviene verificarlo en el texto de la ley, en el título del proceso de hábeas corpus. La base constitucional es el artículo 200, inciso 1, de la Constitución.",
+ "usage": {
+  "input_tokens": 208,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2738,
+  "output_tokens_details": {
+   "thinking_tokens": 2268
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2268,
+ "stop_reason": "end_turn"
+}

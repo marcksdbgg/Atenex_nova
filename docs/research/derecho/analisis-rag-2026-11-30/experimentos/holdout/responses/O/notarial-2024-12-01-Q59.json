@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q59",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Código Procesal Civil, artículo 819. Cuando el testamento ológrafo está en sobre cerrado, el Juez lo abre en presencia del solicitante. Luego pone su firma entera y el sello del juzgado en cada página y dispone que se agregue al expediente.\n\n**Por qué no las demás:**\n- **B) es incorrecta.** El artículo 819 solo exige la presencia del solicitante, no la de los presuntos sucesores notificados. Ese añadido es el elemento distractor.\n- **C) es incorrecta.** El artículo 820 del CPC, en concordancia con el artículo 708 del Código Civil, dispone que, si el Juez considera auténtico el testamento, ordena protocolizar el expediente ante notario. La protocolización sí es necesaria.\n- **D) es incorrecta.** El artículo 817 del CPC indica que en este proceso no se puede discutir la validez del contenido del testamento. Su objeto es solo verificar las formalidades y la autenticidad. La nulidad o validez del contenido se discute en otra vía.",
+ "usage": {
+  "input_tokens": 366,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1081,
+  "output_tokens_details": {
+   "thinking_tokens": 700
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 700,
+ "stop_reason": "end_turn"
+}

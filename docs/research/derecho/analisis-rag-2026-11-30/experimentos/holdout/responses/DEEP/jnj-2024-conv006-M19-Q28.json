@@ -1,0 +1,23 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q28",
+ "text": "Respuesta: D\n\nEl artículo 297, numeral 7, del Código Penal agrava el tráfico ilícito de drogas cuando la droga \"excede\" ciertas cantidades. Para el clorhidrato de cocaína el umbral es de **diez kilogramos**. El texto que trajo la búsqueda dice: \"veinte kilogramos de pasta básica de cocaína…, diez kilogramos de clorhidrato de cocaína, cinco kilogramos de látex de opio…, cien kilogramos de marihuana…\".\n\nLa Ley 32250 (19/01/2025) es posterior al examen (21/07/2024). Por lo que recuerdo, solo añadió el fentanilo a ese numeral y no cambió el umbral del clorhidrato. Esa parte no la pude confirmar con el texto anterior, pero el umbral de 10 kg ya figuraba en la redacción previa de la Ley 30076 y del D. Leg. 1241.\n\nLos 24 paquetes de 1 kg suman 24 kg de clorhidrato de cocaína, que superan ampliamente los 10 kg. Incluso los 12 kg que llevaba cada transportista exceden ese umbral.\n\nLas otras alternativas no coinciden con la norma:\n- **A (12 kg):** no es un umbral legal; es lo que llevaba cada transportista.\n- **B (5 kg):** es el umbral del látex de opio.\n- **C (2 kg):** es el umbral de los derivados de la marihuana.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 297 numeral 7 Código Penal droga excede diez kilogramos de clorhidrato de cocaína agravante cantidad"
+   },
+   "chars": 7653
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1319,
+  "cache_creation_input_tokens": 20267,
+  "cache_read_input_tokens": 16347
+ },
+ "usd": 0.0336,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

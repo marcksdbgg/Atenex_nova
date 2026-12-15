@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q30",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Norma aplicable:** artículo 11 del TUO de la Ley N.° 27584, Ley que regula el Proceso Contencioso Administrativo, aprobado por D.S. N.° 011-2019-JUS.\n\n**Justificación:**\n\n- Como regla general, la primera instancia corresponde al Juez Especializado en lo Contencioso Administrativo.\n- El mismo artículo 11 establece una excepción: cuando la demanda versa sobre actuaciones del BCR, la SBS, el Tribunal Fiscal, INDECOPI, los organismos reguladores de servicios públicos y otras entidades señaladas en la norma, la primera instancia corresponde a la **Sala Especializada en lo Contencioso Administrativo de la Corte Superior** respectiva.\n- En esos casos, la Sala Civil de la Corte Suprema conoce la apelación y la Sala de Derecho Constitucional y Social de la Corte Suprema, la casación, si fuera el caso.\n- El artículo dispone expresamente que, en estos supuestos, la Sala Contencioso Administrativa de la Corte Superior es también competente para conocer la solicitud de medida cautelar.\n\nPor ello, la alternativa A corresponde a la regla general, que no se aplica aquí, y las alternativas C y D corresponden a las instancias de apelación y casación, no a la medida cautelar.",
+ "usage": {
+  "input_tokens": 404,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 840,
+  "output_tokens_details": {
+   "thinking_tokens": 359
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 359,
+ "stop_reason": "end_turn"
+}

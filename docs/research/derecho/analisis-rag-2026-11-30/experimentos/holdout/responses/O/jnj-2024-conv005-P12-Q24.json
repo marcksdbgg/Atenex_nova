@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q24",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\nEl Juez de Paz Letrado es competente para los procesos de alimentos en sus distintas variantes: fijación, aumento, reducción, extinción y prorrateo. Esta competencia no depende de la cuantía de la pensión, de la edad del alimentista ni de la prueba sobre el vínculo familiar. La única excepción es que la pretensión alimentaria se plantee de forma accesoria a otras pretensiones.\n\n**Sustento normativo:**\n- **Art. 96 del Código de los Niños y Adolescentes (Ley N.° 27337)**, modificado por la Ley N.° 28439. Dispone que el Juez de Paz Letrado conoce los procesos de \"fijación, aumento, reducción, extinción o prorrateo de alimentos, sin perjuicio de la cuantía de la pensión, la edad o la prueba sobre el vínculo familiar, salvo que la pretensión alimentaria se proponga accesoriamente a otras pretensiones\".\n- **Art. 547 del Código Procesal Civil**, modificado por la Ley N.° 28439. Recoge la misma regla de competencia del Juez de Paz Letrado para alimentos y la misma salvedad cuando la pretensión es accesoria.\n\n**Por qué C y no las demás:** la alternativa C es la única que reúne todas las pretensiones de esa enumeración (alimentos, reducción, extinción y prorrateo). La A omite alimentos y prorrateo, y la B omite reducción y extinción, por lo que ambas quedan incompletas.\n\n**Sobre el caso:** que María haya iniciado un proceso de tenencia ante otro juzgado no desplaza la competencia del Juez de Paz Letrado. La demanda de alimentos de Bruno es autónoma, no accesoria a la tenencia, así que no se aplica la excepción.",
+ "usage": {
+  "input_tokens": 710,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1139,
+  "output_tokens_details": {
+   "thinking_tokens": 501
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 501,
+ "stop_reason": "end_turn"
+}

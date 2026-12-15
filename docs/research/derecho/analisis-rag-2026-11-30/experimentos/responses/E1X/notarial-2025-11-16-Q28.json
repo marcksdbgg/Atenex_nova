@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q28",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: C**\n\n**Sustento:** El Decreto Legislativo 1049, Ley del Notariado, reconoce al notario la función de dar fe de actos y hechos, y le permite intervenir en el entorno digital en la medida en que la ley lo faculte. Según mi recuerdo, esto figura en su art. 4, sobre el alcance de la función notarial, pero no pude verificar la numeración exacta. Esa intervención comprende:\n- dar fe de la conservación de documentos con firma digital mediante microformas o microarchivos, conforme al D. Leg. 681 y sus normas modificatorias;\n- prestar servicios notariales a los Prestadores de Servicios de Valor Añadido (PSVA);\n- intervenir en transacciones electrónicas, siempre que esté facultado por ley.\n\nLa Ley de Firmas y Certificados Digitales (Ley 27269) y su Reglamento (D.S. 052-2008-PCM) no le prohíben esta intervención, lo que descarta A y E.\n\n**Alternativas descartadas:**\n- **B:** dice \"sin restricción alguna\", pero la facultad depende de la ley.\n- **D:** la firma digital, por su naturaleza, se vincula al titular mediante el certificado digital. No corresponde al notario dar fe de quién firmó, como ocurre con la certificación de firmas manuscritas.",
+ "usage": {
+  "input_tokens": 487,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2240,
+  "output_tokens_details": {
+   "thinking_tokens": 1770
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1770,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q41",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl principio de tracto sucesivo exige que quien pretende inscribir un derecho lo derive de un titular registral previo. De este modo, la partida refleja sin interrupción la cadena de transmisiones y reproduce la historia jurídica del bien, de modo que los terceros reciben información completa al consultarla. Esto corresponde a la alternativa C.\n\n**Sustento normativo:**\n\n- **Artículo 2015 del Código Civil peruano:** \"Ninguna inscripción, salvo la primera, se hace sin que esté inscrito o se inscriba el derecho de donde emana.\" Es la consagración expresa del tracto sucesivo.\n- **Artículo VI del Título Preliminar del Texto Único Ordenado del Reglamento General de los Registros Públicos (Resolución N.° 126-2012-SUNARP/SN):** recoge el principio de tracto sucesivo, según el cual ninguna inscripción, salvo la primera, se hace sin que esté inscrito o se inscriba el derecho de donde emana.\n\n**Por qué no son las otras alternativas:**\n\n- **A** describe el principio de prioridad (*prior in tempore, potior in iure*), regulado en el art. 2016 del Código Civil.\n- **B** describe la legitimación, regulada en el art. 2013 del Código Civil. Allí se presume que el contenido del asiento es exacto y válido mientras no se rectifique o se declare judicialmente su invalidez.\n- **D** describe el principio de oponibilidad o la exactitud registral en su vertiente de \"lo no inscrito no existe\". Se vincula con los arts. 2012 (publicidad) y 2022 del Código Civil, y no con el tracto sucesivo.",
+ "usage": {
+  "input_tokens": 532,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 599,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

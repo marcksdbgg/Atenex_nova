@@ -1,0 +1,40 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q04",
+ "text": "Respuesta: C\n\n- **Calificación.** Los hechos se tipificaron en el art. 442 del CP (maltrato). Esa norma está en el Libro Tercero, de faltas, y castiga el maltrato físico o psicológico «sin causarle lesión o daño psicológico» con servicio comunitario. El art. 11 CP distingue delitos y faltas como categorías separadas.\n- **Por qué no es delito.** El caso no menciona lesiones que pasen de la falta del art. 441 (hasta 10 días de descanso o nivel leve de daño psíquico). Tampoco encaja en el art. 122-B. Ese delito exige violencia contra la mujer «por su condición de tal» o contra integrantes del grupo familiar. El art. 7 de la Ley 30364 no incluye a los novios entre estos últimos. Una pelea mutua de pareja, sin otro dato, no basta para llevarla al delito.\n- **Consecuencia procesal.** El juzgamiento de las faltas corresponde al juez de paz letrado (art. 440.6 CP). El art. 487 CPP permite al agraviado desistirse o transigir «en cualquier estado de la causa», y con eso fenece el proceso. Esto encaja con el escrito de renuncia que presentan Juana y Manuel.\n- **Alternativas descartadas.**\n  - A es incorrecta porque no hay lesión de entidad delictiva.\n  - B es incorrecta porque la denuncia policial no cambia la naturaleza del hecho.\n  - D es incorrecta porque la conducta sí es típica: es una falta.\n- **Límite de C.** Su expresión «lesiones muy leves» es imprecisa, porque el art. 442 habla de maltrato sin lesión. Aun así, es la única alternativa que concluye correctamente que se trata de una falta y no de un delito.\n\nLa clave descansa en el texto de los arts. 11, 440, 441, 442 y 122-B del CP, en el art. 7 de la Ley 30364 y en el art. 487 del CPP. Una duda queda abierta: el Acuerdo Plenario 9-2019/CIJ-116 sí lleva a delito las agresiones a mujeres por su condición de tal. Pero el caso no da ningún dato de ese contexto.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "487"
+   },
+   "chars": 303
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "faltas contra la persona maltrato artículo 442 novios relación de pareja violencia contra la mujer artículo 122-B falta o delito"
+   },
+   "chars": 8069
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "7"
+   },
+   "chars": 860
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3357,
+  "cache_creation_input_tokens": 14905,
+  "cache_read_input_tokens": 8740
+ },
+ "usd": 0.0726,
+ "latency_s": 26.3,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

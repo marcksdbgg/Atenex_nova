@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q13",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl Decreto Legislativo del Notariado (D. Leg. 1049) regula en su artículo 74 la inscripción del testamento cerrado. Dispone que el notario transcribe al registro de testamentos copia literal del acta transcrita en su registro, con indicación de la foja donde corre. El texto recuperado se corta justo en la regla de revocatoria (\"En caso de revocatoria del testamento cerrado transc…\") [p3]. Completo su contenido de memoria: el notario transcribe el acta en que consta la restitución al testador del testamento cerrado, también con indicación de la foja donde corre [conocimiento propio].\n\n- La revocación de un testamento cerrado sí es posible. Se produce cuando el testador retira el testamento de la custodia del notario (art. 802 C.C.) [p4]. El notario lo restituye ante dos testigos y extiende un acta en su registro (art. 700 C.C.) [p2]. Esto descarta A.\n- El acta de restitución es necesaria, porque en ella consta la entrega al testador y la revocación (art. 700 C.C.) [p2]. Para inscribir la revocatoria se presenta el parte notarial de esa acta (Reglamento de Inscripciones de SUNARP) [p18]. Esto descarta B.\n- La indicación de la foja donde corre el acta también es exigible, según el art. 74 del D. Leg. 1049 [conocimiento propio]. Esto descarta C y deja D como la correcta.",
+ "usage": {
+  "input_tokens": 12707,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 848,
+  "output_tokens_details": {
+   "thinking_tokens": 336
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 336,
+ "stop_reason": "end_turn"
+}

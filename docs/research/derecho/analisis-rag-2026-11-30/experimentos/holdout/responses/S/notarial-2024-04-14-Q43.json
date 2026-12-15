@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q43",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El testamento cerrado sí es una forma válida de testar (Código Civil, arts. 699 a 702, descartando A) y puede revocarse (art. 704 y siguientes sobre revocación, descartando B). La revocatoria también debe constar en el Registro de Testamentos (Código Civil, arts. 2039 y 2040), por lo que tampoco es correcta D.\n\nLa alternativa C reproduce la regla del Decreto Legislativo 1049, Ley del Notariado. Esta regula la extensión del acta de otorgamiento del testamento cerrado en el registro del notario y su comunicación e inscripción en el Registro de Testamentos. Según esa regla, el notario transcribe al registro de testamentos correspondiente una copia literal del acta, con indicación de la foja donde corre. No recuerdo con certeza el número exacto del artículo de la Ley del Notariado que contiene esa frase, y esa parte de la cita debe verificarse.",
+ "usage": {
+  "input_tokens": 328,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1119,
+  "output_tokens_details": {
+   "thinking_tokens": 779
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 779,
+ "stop_reason": "end_turn"
+}

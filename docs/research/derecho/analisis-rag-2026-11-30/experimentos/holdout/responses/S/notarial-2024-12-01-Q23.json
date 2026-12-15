@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La Ley de Títulos Valores (Ley 27287) admite el vencimiento por cuotas o armadas, tanto en la letra de cambio como en el pagaré. Este último se rige además por las normas de la letra de cambio en lo que no sea incompatible (arts. 158 y ss., en especial el art. 163). Por eso es incorrecto decir que en ninguno de los dos cabe el vencimiento por cuotas o armadas. No pude confirmar de memoria el número exacto del artículo sobre vencimiento por armadas (creo que está en el art. 128, a verificar).\n\nLas demás alternativas son correctas:\n- **A)** En el pagaré, el obligado principal es el emitente. En la letra a cargo del propio girador, el girador asume también la condición de girado y obligado directo.\n- **B)** En ambos títulos no hay un girado distinto del girador. En el pagaré existe una promesa de pago, y en la letra a cargo del propio girador las calidades de girador y girado coinciden.\n- **D)** En ambos casos no hace falta presentar el título para su aceptación, porque el obligado ya se obligó directamente al emitirlo.",
+ "usage": {
+  "input_tokens": 282,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1775,
+  "output_tokens_details": {
+   "thinking_tokens": 1367
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1367,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q32",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El hostigamiento sexual está regulado en la Ley 27942, Ley de Prevención y Sanción del Hostigamiento Sexual, cuyo artículo 4 fue modificado por el D. Leg. 1410. Su Reglamento es el D.S. 014-2019-MIMP.\n\n- El artículo 4 define el hostigamiento sexual como una conducta de naturaleza o connotación sexual o sexista, no deseada por quien la recibe, que puede crear un ambiente intimidatorio, hostil o humillante, o afectar su situación laboral. No exige que el autor busque un favor sexual.\n- El Reglamento (art. 5) distingue dos modalidades: el hostigamiento típico o chantaje sexual y el hostigamiento ambiental. En este último no hay condicionamiento de un beneficio laboral, sino un entorno hostil o humillante. Una imagen alterada con connotación sexual, difundida por chat entre compañeros, encaja en esa modalidad.\n\n**Por qué no las otras:**\n- **A** es falsa, porque la ley no exige una finalidad sexual en el autor, sino una conducta de connotación sexual no deseada.\n- **B** es falsa, porque el artículo 4 prevé que se configura con independencia del rango o jerarquía, de modo que también cabe el hostigamiento de subordinado a superior (vertical ascendente).\n- **C** es parcialmente correcta, porque el hostigamiento puede ser horizontal o vertical. Sin embargo, \"como en este caso\" es incorrecto, ya que aquí el trabajador es subordinado de la jefa y por tanto el hostigamiento sería vertical ascendente, no horizontal.",
+ "usage": {
+  "input_tokens": 546,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1238,
+  "output_tokens_details": {
+   "thinking_tokens": 644
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 644,
+ "stop_reason": "end_turn"
+}

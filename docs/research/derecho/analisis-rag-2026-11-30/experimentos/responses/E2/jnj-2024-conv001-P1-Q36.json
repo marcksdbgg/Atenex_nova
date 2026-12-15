@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q36",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nLas tres alternativas reproducen causales de impedimento para ser tutor previstas en el **artículo 515 del Código Civil peruano**:\n\n- **A)** El **inciso 1** establece que no pueden ser tutores los menores de edad. Añade que, si fueron nombrados por testamento o escritura pública, ejercerán el cargo al llegar a la mayoría de edad.\n- **B)** El **inciso 4** comprende a quienes tengan, en un pleito propio o de sus ascendientes, descendientes o cónyuge, un interés contrario al del menor. La excepción es que los padres los hayan nombrado conociendo esa circunstancia.\n- **C)** El **inciso 9** comprende a quienes fueron destituidos de la patria potestad.\n\nComo todas son correctas, la respuesta es la alternativa **D**.",
+ "usage": {
+  "input_tokens": 341,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 702,
+  "output_tokens_details": {
+   "thinking_tokens": 408
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 408,
+ "stop_reason": "end_turn"
+}

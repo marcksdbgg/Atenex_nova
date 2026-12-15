@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q37",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La Ley General de Sociedades (Ley N.º 26887), art. 407, inc. 4, establece como causal de disolución \"la pérdida de más de la mitad del capital social, salvo que sea resuelta por la Junta General o se reponga el capital\".\n\nLa norma no dispone una disolución automática por el solo hecho de que las pérdidas reduzcan el patrimonio por debajo del 50% del capital. La causal opera cuando concurren dos elementos:\n1. Las pérdidas superan la mitad del capital social.\n2. La sociedad no adopta ninguna medida correctiva, es decir, no se reintegra o aumenta el capital, ni se reduce, ni se resuelve la situación de otro modo (art. 407, inc. 4, en concordancia con el art. 409 sobre la adopción del acuerdo de disolución por la junta).\n\nAnálisis de las alternativas:\n- **A (correcta):** La omisión de la junta de adoptar medidas (aumento o reducción de capital) frente a pérdidas superiores al 50% del capital configura la causal del art. 407, inc. 4. Es la única que refleja la condición de que no se restablezca el equilibrio.\n- **B (incorrecta):** Las pérdidas continuas, por sí solas y sin considerar el monto del patrimonio neto, no son causal de disolución.\n- **C (incorrecta):** Un informe unilateral de la gerencia sobre la inviabilidad del negocio no es causal legal. Según el art. 407, inc. 2, la causal es la imposibilidad manifiesta de realizar el fin social, y la declara la junta, no la gerencia.\n- **D (incorrecta):** La ley no exige disolución inmediata. El art. 407, inc. 4 admite que la junta la evite mediante medidas correctivas, y la disolución solo se produce si no se adoptan.",
+ "usage": {
+  "input_tokens": 613,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 645,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q21",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El último párrafo del **artículo 41 de la Constitución Política del Perú**, modificado por la **Ley N.° 30650** (2017), dispone: *\"El plazo de prescripción de la acción penal se duplica en caso de los delitos cometidos contra la Administración Pública o el patrimonio del Estado, tanto para los funcionarios o servidores públicos como para los particulares. La acción penal es imprescriptible en los supuestos más graves, conforme al principio de legalidad.\"*\n\nLa alternativa A reproduce fielmente ese texto. Las demás fallan por lo siguiente:\n\n- **B** omite a los particulares.\n- **C** suprime los delitos contra la Administración Pública.\n- **D** añade \"de manera excepcional\", expresión que la norma no contiene, y omite a los servidores públicos.\n\n**Aplicación al caso:** la duplicación alcanza a Roberto, Luis y Miguel (intraneus) y también a Ismael y Marco (extraneus) por el delito de colusión agravada (art. 384 del Código Penal). En la ley penal, esto se concreta en el **artículo 80, último párrafo, del Código Penal**, modificado por la **Ley N.° 30077**.",
+ "usage": {
+  "input_tokens": 851,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 572,
+  "output_tokens_details": {
+   "thinking_tokens": 144
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 144,
+ "stop_reason": "end_turn"
+}

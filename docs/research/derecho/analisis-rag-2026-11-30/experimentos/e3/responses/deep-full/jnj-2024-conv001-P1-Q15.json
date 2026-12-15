@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q15",
+ "text": "Respuesta: B\n\n**Punto decisivo.** La Comunidad usa la reivindicación para atacar una sentencia firme de usucapión. Esa vía no sirve para eso. Si Luisa López ya fue declarada propietaria por prescripción, la reivindicación no procede contra ella.\n\n**Fundamentos:**\n- **Art. 927 CC:** «La acción reivindicatoria es imprescriptible. No procede contra aquél que adquirió el bien por prescripción». López tiene una sentencia que la declara propietaria por usucapión, y la demanda de reivindicación no puede desconocerla. Por eso el juez de primera instancia se equivocó al amparar la demanda por la «mala fe». La buena o mala fe, el plazo de 5 o 10 años (art. 950 CC) y el efecto de la demanda de desalojo de 2020 eran temas del proceso de usucapión. No pueden reabrirse en un proceso de reivindicación.\n- **Cuarto Pleno Casatorio Civil (Cas. 2195-2011-Ucayali), fundamento 66:** toda sentencia que adquiere firmeza produce efectos de cosa juzgada. Solo puede revisarse mediante el proceso de nulidad de cosa juzgada fraudulenta. Aunque el Pleno lo dijo respecto de un desalojo por ocupación precaria, el criterio es general.\n- **Art. 178 CPC:** la falta de emplazamiento de la Comunidad es un vicio del proceso anterior. Se ataca con una demanda autónoma de nulidad en proceso de conocimiento, dentro de seis meses de ejecutada la sentencia o de que adquirió la calidad de cosa juzgada. No se corrige como defensa dentro de la reivindicación.\n\n**Alternativas descartadas:**\n- **A:** confirma la sentencia por un motivo que no resuelve nada, porque ignora la cosa juzgada y el art. 927 CC.\n- **C:** la Sala de la reivindicación no puede anular otro proceso. Esa nulidad exige una demanda propia.\n- **D:** el plazo de prescripción ya fue juzgado en el proceso de usucapión. No hay vicio que justifique anular la sentencia apelada.\n\nEl art. 89 de la Constitución y el art. 136 CC declaran imprescriptibles las tierras comunales. Ese argumento serviría a la Comunidad en la demanda de nulidad, pero no habilita la reivindicación mientras subsista la sentencia de usucapión.\n\nEsta lectura se apoya en la ley y en el Pleno. No encontré la clave oficial del examen.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "927"
+   },
+   "chars": 268
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reivindicación contra sentencia de prescripción adquisitiva firme; falta de emplazamiento; nulidad de cosa juzgada fraudulenta; artículo 927 Código Civil"
+   },
+   "chars": 7915
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "prescripción adquisitiva tierras de comunidades campesinas imprescriptibles artículo 89 Constitución usucapión contra comunidad"
+   },
+   "chars": 7974
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3326,
+  "cache_creation_input_tokens": 16927,
+  "cache_read_input_tokens": 7650
+ },
+ "usd": 0.0771,
+ "latency_s": 55.8,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

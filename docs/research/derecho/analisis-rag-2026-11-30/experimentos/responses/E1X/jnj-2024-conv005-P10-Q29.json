@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q29",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La rectificación judicial de partidas del registro civil está regulada en el Código Procesal Civil (art. 826 y ss., con la competencia del Juez de Paz Letrado y el trámite del proceso correspondiente) y en el Código Civil, que exige resolución judicial para rectificar el estado civil registrado. En estos casos la pretensión se ampara solo si se acredita el error con prueba instrumental idónea. Aquí esa prueba sería el certificado de nacido vivo o la historia clínica del hospital, y los testimonios de los familiares solo la complementan. Por eso el juez debe verificar que la documentación confirme que la fecha correcta es el 5 y no el 15 de marzo de 2015.\n\nLas demás alternativas no son requisitos legales de la rectificación:\n- **B:** la opinión de la escuela es irrelevante para decidir la pretensión.\n- **C:** que Jorge haya pedido antes la rectificación no condiciona su procedencia.\n- **D:** el impacto social del error tampoco es un requisito. Basta probar el error material en el registro.\n\nNo he podido verificar el texto exacto de los artículos citados. La conclusión sobre la prueba del error sí se sigue de la naturaleza del proceso de rectificación.",
+ "usage": {
+  "input_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3468,
+  "output_tokens_details": {
+   "thinking_tokens": 3026
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 3026,
+ "stop_reason": "end_turn"
+}

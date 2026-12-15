@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q45",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento normativo:** artículo 401 del Código Penal peruano (enriquecimiento ilícito), modificado por la Ley N.º 30650 y el Decreto Legislativo N.º 1243.\n\n1. **Qué exige el tipo.** El delito se configura cuando el funcionario o servidor público, abusando de su cargo, incrementa ilícitamente su patrimonio respecto de sus ingresos legítimos. El segundo párrafo considera indicio de enriquecimiento ilícito que el aumento del patrimonio o del gasto económico personal sea *notoriamente superior* al que normalmente podría tener en virtud de sus sueldos o emolumentos y de los incrementos de su capital o ingresos *por cualquier otra causa lícita*.\n\n2. **El incremento está justificado.** El aumento de S/ 500.000 proviene de una fuente lícita y acreditada en el proceso: la venta de un inmueble heredado. La herencia es un título legítimo de adquisición (Código Civil, arts. 660 y siguientes). La ganancia se reinvirtió en una empresa familiar. No hay desbalance patrimonial injustificado ni vínculo con un abuso del cargo, por lo que falta el núcleo del tipo penal.\n\n3. **La falta de reporte no es enriquecimiento ilícito.** No declarar o declarar de forma incompleta un bien es un incumplimiento de las obligaciones de la Ley N.º 27482 sobre declaraciones juradas de ingresos, bienes y rentas. Da lugar a responsabilidad administrativa, no a la configuración automática del art. 401. Eso descarta la alternativa D.\n\n4. **Por qué se descartan las demás alternativas:**\n   - **B:** la colusión (art. 384 CP) exige concertación con interesados en contrataciones estatales, lo que no ocurre aquí. Además, el uso de información privilegiada corresponde a otro tipo penal (art. 399, negociación incompatible, o el delito de uso de información privilegiada).\n   - **C:** no existe un delito contra la administración de justicia por omitir la declaración jurada de bienes.\n\nPor tanto, no existe responsabilidad penal de Camila por enriquecimiento ilícito.",
+ "usage": {
+  "input_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 778,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

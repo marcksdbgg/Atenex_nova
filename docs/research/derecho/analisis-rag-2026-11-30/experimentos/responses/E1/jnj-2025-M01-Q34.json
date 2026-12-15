@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q34",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Código de los Niños y Adolescentes (Ley N.º 27337) regula la tenencia en el artículo 81, modificado por la Ley N.º 31590 (publicada en octubre de 2022). Esa modificación estableció la tenencia compartida como regla preferente.\n\n- El artículo 81 dispone que, cuando los padres estén separados de hecho, la tenencia se determina de común acuerdo, tomando en cuenta el parecer del niño, niña o adolescente.\n- Si no hay acuerdo, o si el acuerdo resulta perjudicial para los hijos, resuelve el juez especializado y dicta las medidas necesarias para su cumplimiento. El juez debe otorgar **como primera opción la tenencia compartida**, salvo que no resulte posible o conveniente para el interés superior del niño. En ese caso otorga la tenencia exclusiva, y fija un régimen de convivencia o de visitas para el otro progenitor.\n- Las demás alternativas son incorrectas. El juez sí está facultado para decidir (A). La norma no establece preferencia automática por el padre (B) ni por la madre (D), pues el criterio rector es el interés superior del niño (art. IX del Título Preliminar del CNA y art. 3 de la Convención sobre los Derechos del Niño).",
+ "usage": {
+  "input_tokens": 390,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 459,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

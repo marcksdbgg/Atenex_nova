@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q45",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Publicidad material (efectos sustantivos):** el contenido de los asientos registrales se presume conocido por todos y produce efectos frente a terceros, aunque estos no lo hayan consultado ni lo conozcan realmente. Se sustenta en el **art. 2012 del Código Civil**, según el cual se presume, sin admitir prueba en contrario, que toda persona tiene conocimiento del contenido de las inscripciones. También se vincula con el **art. 2014** (fe pública registral) y con el **art. 2013** (legitimación). El **art. 1 del Reglamento General de los Registros Públicos (Resolución 126-2012-SUNARP/SN)**, que recoge los principios registrales, desarrolla estos efectos.\n\n- **Publicidad formal (acceso a la información):** es la facultad de acceder al contenido de las partidas y al archivo registral mediante la manifestación de partidas, la expedición de certificados y copias, y la búsqueda de información. Se sustenta en el **art. 2010 del Código Civil** y en los **arts. 127 y ss. del Reglamento General de los Registros Públicos**, que regulan la publicidad registral formal. El **art. 1 del TUO del Reglamento** de la Ley 26366 también recoge el carácter público del Registro.\n\n**Por qué las otras son incorrectas:**\n- **A** confunde la publicidad material con el principio de prioridad (arts. 2016 y 2017 del Código Civil), y la presunción de conocimiento corresponde a la publicidad material, no a la formal.\n- **B** invierte los conceptos: la presunción de conocimiento (art. 2012) es *iure et iure* y pertenece a la publicidad material, mientras que la exactitud del contenido (art. 2013) es *iuris tantum*.\n- **D** es falsa porque las dos tienen naturaleza y funciones distintas.",
+ "usage": {
+  "input_tokens": 409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 660,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

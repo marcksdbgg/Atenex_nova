@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q46",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El beneficio de excusión es un derecho del fiador, no del acreedor ni del deudor. Está regulado en el Código Civil peruano de 1984, en el artículo 1883, que dispone que el fiador puede oponerlo al acreedor que le exige el pago. Consiste en exigir que el acreedor ejecute primero los bienes del deudor antes de dirigirse contra el fiador. El fiador debe oponerlo de manera expresa, indicar bienes del deudor realizables dentro del territorio de la República y que sean suficientes para cubrir el crédito (art. 1883, párr. 2). Si lo hace, el acreedor debe agotar la cobranza contra el deudor.\n\nAdemás, el artículo 1879 prevé los supuestos en que el fiador no puede oponerlo (por ejemplo, cuando ha renunciado a él, se ha obligado solidariamente con el deudor, o cuando el deudor es declarado en quiebra o es incierto, etc.). Aun así, el beneficio sigue siendo un derecho del fiador.\n\n- A es incorrecta: el beneficio no favorece al acreedor.\n- B es incorrecta: lo otorga la ley al fiador, no al deudor. Además, se opone cuando el acreedor reclama el pago al fiador, no al deudor.\n- D es incorrecta: A y B son falsas.\n- C es la correcta: describe el beneficio como un derecho del fiador para exigir que el acreedor agote previamente la cobranza contra el deudor.",
+ "usage": {
+  "input_tokens": 320,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 528,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

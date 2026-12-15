@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q16",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** La Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos) regula la oposición en su art. 6. Según ese artículo, si se formula oposición, el notario suspende su intervención y remite lo actuado al juez. Sin embargo, la oposición debe estar sustentada con prueba documental. En la sucesión intestada, quien alega derecho hereditario debe acreditar su vínculo con el causante, normalmente con la partida de nacimiento (arts. 38 y ss. de la Ley 26662 y art. 816 del Código Civil sobre órdenes sucesorios).\n\nAquí el opositor no presentó la partida que acredita su entroncamiento. Por eso la oposición no cumple el requisito de sustento y el notario no tiene que suspender el trámite ni remitirlo al juez. Puede rechazarla y continuar el procedimiento no contencioso.\n\n**Descarte de las otras opciones:**\n- **A)** El notario no resuelve conflictos ni decide quién tiene mejor derecho. Esa función es judicial, y su intervención es no contenciosa (art. 1 de la Ley 26662).\n- **C)** La partida de defunción solo acredita el fallecimiento. No elimina la relevancia de una oposición debidamente sustentada.\n- **D)** Es incorrecta porque el notario no debe seguir \"necesariamente\" hasta la declaratoria si hay oposición válida. Además, la nulidad no sería la vía natural en este caso.\n\nLa alternativa B es la más adecuada, aunque su redacción es imperfecta.",
+ "usage": {
+  "input_tokens": 435,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1351,
+  "output_tokens_details": {
+   "thinking_tokens": 793
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 793,
+ "stop_reason": "end_turn"
+}

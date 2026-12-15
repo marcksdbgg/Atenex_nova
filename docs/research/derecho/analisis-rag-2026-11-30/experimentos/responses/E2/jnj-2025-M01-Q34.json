@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q34",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Norma aplicable:** Código de los Niños y Adolescentes (Ley N.º 27337), artículo 81, modificado por la Ley N.º 31590 (publicada en 2022), vigente a la fecha del examen.\n\n**Fundamento:** El artículo 81 dispone que, si los padres están separados, la tenencia se determina primero por acuerdo entre ellos, tomando en cuenta la opinión del niño o adolescente. Si no hay acuerdo, o si el acuerdo perjudica a los hijos, el juez especializado resuelve la tenencia. En ese caso debe otorgar **como primera opción la tenencia compartida**, salvo que no sea posible o que resulte perjudicial para el interés superior del niño. Solo entonces corresponde la tenencia exclusiva a favor de uno de los padres. El artículo 84 desarrolla los criterios que el juez debe valorar en esta decisión.\n\n**Por qué se descartan las demás alternativas:**\n- **A)** Es incorrecta porque el juez sí está facultado para decidir la modalidad de tenencia cuando no hay acuerdo. No se limita a fijar un régimen de visitas.\n- **B) y D)** Son incorrectas porque la norma no da preferencia al padre ni a la madre por razón de su sexo. Rige el principio de igualdad entre los progenitores y el interés superior del niño (artículo IX del Título Preliminar del Código y artículo 4 de la Constitución).",
+ "usage": {
+  "input_tokens": 390,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 699,
+  "output_tokens_details": {
+   "thinking_tokens": 187
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 187,
+ "stop_reason": "end_turn"
+}

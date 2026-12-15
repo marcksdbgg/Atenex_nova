@@ -1,0 +1,52 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q35",
+ "text": "Respuesta: A\n\n**Norma.** El caso ocurrió en 2016, así que se aplica el art. 153 del Código Penal en el texto de la Ley 30251. Hoy ese delito está reubicado como art. 129-A por la Ley 31146. El art. 153.1 exige captar, transportar, trasladar, acoger, recibir o retener a la víctima «con fines de explotación». El art. 153.3 dispensa de los medios comisivos cuando la víctima es menor, pero no dispensa de la finalidad de explotación. Los fines de explotación se enumeran en el art. 153.2: explotación sexual, esclavitud, explotación laboral, trabajos forzados, venta de niños, entre otros.\n\n**Criterio decisivo.** El Acuerdo Plenario 6-2019/CIJ-116 (fundamento 20) y el Acuerdo Plenario 3-2011/CJ-116 dicen que la trata es un delito doloso «de tendencia interna trascendente». Además del dolo, exige un elemento subjetivo distinto: el fin de explotación. La explotación sexual supone instrumentalizar a la víctima como objeto de comercio o aprovechamiento sexual, en beneficio del agente o de terceros. Lo que distingue a la trata es esa finalidad, que va más allá de la conducta típica.\n\n**Aplicación al caso.**\n- La pericia solo concluye que el imputado tiene una conducta sexual compulsiva y que capta menores para su propia satisfacción sexual. No muestra que quisiera someter a la menor a una explotación sexual o laboral, ni en su beneficio comercial ni en el de terceros.\n- El «joven» que pagaría los 250 soles fue solo un señuelo. Fue el propio imputado quien tuvo las relaciones sexuales con la menor.\n- Sin ese elemento subjetivo, el hecho no encaja en la trata. Se reconduciría a delitos contra la libertad o indemnidad sexual, como el art. 173 o el 179-A.\n\n**Descarte de las otras alternativas.**\n- **B** afirma de más. La pericia no prueba que se haya «excluido otra motivación». Que no se acredite la finalidad de explotación no equivale a probar que fue excluida.\n- **C** supone que hubo trata y solo faltó la consumación. Pero la trata se consuma con la captación acompañada de la finalidad, sin que se requiera la explotación efectiva. Aquí falta la finalidad, no la consumación.\n- **D** confunde la satisfacción sexual personal del agente con el fin de explotación que exige el tipo.\n\nNo encontré en las fuentes la sentencia concreta de este caso. La conclusión se apoya en el texto del tipo, en los acuerdos plenarios citados y en la lógica de las alternativas.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "trata de personas menor captación Facebook \"Voley con diversión\" Quillabamba finalidad de explotación satisfacción sexual"
+   },
+   "chars": 7843
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "trata de personas elemento subjetivo finalidad de explotación sexual agente busca satisfacer su propio apetito sexual no configura trata"
+   },
+   "chars": 7950
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "recurso de nulidad trata de personas agraviada 14 años Facebook oferta 250 soles relaciones sexuales absolución pericia psicológica comportamiento sexual compulsivo"
+   },
+   "chars": 8111
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 6-2019 trata de personas consumación captación finalidad de explotación acreditar propósito del agente prueba indiciaria"
+   },
+   "chars": 7968
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "trata de personas no se acredita fin de explotación imputado solo buscaba satisfacer su apetito sexual con la menor; corresponde violación sexual o 179-A cliente"
+   },
+   "chars": 7985
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2614,
+  "cache_creation_input_tokens": 24158,
+  "cache_read_input_tokens": 38409
+ },
+ "usd": 0.0942,
+ "latency_s": 25.0,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

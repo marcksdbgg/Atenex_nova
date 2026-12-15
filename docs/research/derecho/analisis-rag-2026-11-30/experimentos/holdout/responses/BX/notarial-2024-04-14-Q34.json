@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q34",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa fecha del examen es el 14/04/2024, así que rige el TUO de la Ley 30225, art. 11 (D.S. 082-2019-EF). Los textos sobre la Ley 32069 no se aplican a esa fecha. Para los plazos y alcances del art. 11 uso el fragmento [p14], que reproduce su texto de 2019.\n\n- **A) Incorrecta.** El art. 11.1 extiende el impedimento por parentesco solo hasta el segundo grado de consanguinidad y el segundo de afinidad. Un primo hermano es pariente de cuarto grado, así que no está impedido [conocimiento propio]. Además, el alcalde solo está impedido en su ámbito territorial [p14].\n- **B) Incorrecta.** El consejero regional está impedido solo en procesos de su competencia territorial, durante el cargo y hasta 12 meses después [p14]. Una licitación de la Municipalidad Metropolitana de Lima queda fuera del ámbito de Loreto.\n- **C) Correcta.** El congresista está impedido en todo proceso de contratación a nivel nacional, mientras ejerce el cargo y hasta 12 meses después de dejarlo [conocimiento propio]. Su cargo terminó el 27/07/2022 y el 03/03/2023 todavía no habían pasado los 12 meses (vencían el 27/07/2023). El concurso del Gobierno Regional de Piura queda comprendido porque el impedimento es nacional.\n- **D) Incorrecta**, porque C sí está impedido.",
+ "usage": {
+  "input_tokens": 12440,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1546,
+  "output_tokens_details": {
+   "thinking_tokens": 1005
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1005,
+ "stop_reason": "end_turn"
+}

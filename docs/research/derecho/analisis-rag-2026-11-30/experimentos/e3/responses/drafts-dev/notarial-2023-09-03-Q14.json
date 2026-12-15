@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q14",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La Ley General de Sociedades (Ley 26887) prohíbe emitir certificados provisionales o títulos de acciones antes de que se inscriba en el Registro la sociedad o el aumento de capital. Si se emiten antes, son nulos y los responsables responden por los daños. Creo que la norma es el art. 85 de la LGS, aunque no estoy seguro del número exacto del artículo; la regla en sí sí la recuerdo con claridad.\n\nDescarto las demás alternativas por estas razones:\n\n- **A)** No es correcta. En las acciones con prestaciones accesorias (arts. 78 y ss. LGS), la obligación consta en el pacto social, en el estatuto y en el título. Su transmisión no se produce de forma automática: depende de lo que establezca el pacto y de la regulación de esas prestaciones.\n- **C)** Es falsa por el término «siempre». Las acciones representan partes alícuotas del capital (art. 82 LGS), pero la ley admite clases de acciones con derechos distintos (art. 88 LGS). Además, el valor nominal se determina conforme al pacto social.\n- **D)** Es incorrecta, porque B es verdadera.",
+ "usage": {
+  "input_tokens": 384,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2067,
+  "output_tokens_details": {
+   "thinking_tokens": 1648
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1648,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q40",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento normativo:** el artículo 950 del Código Civil peruano establece que la propiedad inmueble se adquiere por prescripción mediante la posesión continua, pacífica y pública como propietario durante **10 años**. El mismo artículo señala que se adquiere a los **5 años** cuando median **justo título y buena fe**. Por tanto, la prescripción adquisitiva de buena fe (u ordinaria) de inmuebles exige 5 años.\n\n**Observación sobre el caso:** aunque el plazo legal es de 5 años, Serafina Solís no cumple los requisitos.\n\n- **No posee como propietaria.** Recibió el bien del club para su guardianía. Es poseedora inmediata o temporal por título derivado del club, que sigue siendo poseedor mediato según el artículo 905 del Código Civil. Incluso podría considerarse servidora de la posesión según el artículo 897. Le falta el *animus domini* que exige el artículo 950.\n- **No tiene justo título.** El encargo de guardianía no es un título idóneo para transferir la propiedad.\n- **No hay buena fe en el sentido del artículo 906.** Ella sabe que el bien pertenece al club.\n- **Los recibos de luz y agua no acreditan posesión en concepto de dueña.**\n\nEn consecuencia, la sentencia de primera instancia debería revocarse y la demanda declararse infundada en apelación.",
+ "usage": {
+  "input_tokens": 510,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 595,
+  "output_tokens_details": {
+   "thinking_tokens": 102
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 102,
+ "stop_reason": "end_turn"
+}

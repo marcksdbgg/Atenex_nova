@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q11",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 503 del Código Civil faculta a nombrar tutor, en testamento o por escritura pública, a las siguientes personas [a1][p1.s6][p1.s7]:\n- El padre o la madre sobreviviente, para los hijos que estén bajo su patria potestad (inciso 1). Esto confirma las alternativas A y B.\n- El abuelo o la abuela, para los nietos que estén sujetos a **su tutela legítima** (inciso 2). Esto confirma la alternativa D, que solo menciona a la abuela, y la regla vale para ella igual que para el abuelo.\n- Cualquier testador, para quien instituya heredero o legatario, bajo ciertas condiciones (inciso 3).\n\nLa alternativa C es la incorrecta. Dice que el abuelo o la abuela pueden nombrar tutor para nietos \"sujetos a tutela testamentaria u oficiosa\", y el texto del inciso 2 no dice eso. Exige que los nietos estén sujetos a la tutela legítima del propio abuelo o abuela [a1]. La tutela \"oficiosa\" tampoco figura en el régimen vigente de tutela del Código Civil, que distingue la tutela testamentaria o escrituraria, la legítima y la dativa [p3.s2][p3.s6].",
+ "usage": {
+  "input_tokens": 13772,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 452,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -34,6 +34,7 @@ Cada archivo `NN-*.md` tiene la misma estructura: Pregunta, Diseño, Sistemas y 
 | [35](35-operacion-y-reproducibilidad.md) | Publicación atómica, caídas, reconstrucción limpia, rollback | Verified |
 | **Exámenes oficiales peruanos** | | |
 | [40](40-examenes-oficiales.md) | **Examen notarial, JNJ y fiscal supremo (424 preguntas + 6 ensayos): Atenex + Sonnet 86,3 % frente a ChatGPT 94,3 % y Claude.ai 92,7 % sin archivos; frente a postulantes** | Verified |
+| [41](41-atenex-final-razonamiento-y-holdout.md) | **Causa del 86,3 % (Sonnet sin razonar), E3 y conjunto reservado de 1 031 ítems: Atenex final 83,6 % frente a Sonnet solo 78,7 % (+4,95 pp, demostrado) y Opus solo 82,4 % (+1,3 pp, no demostrado)** | Verified |
 
 ## Resultado principal
 
@@ -46,6 +47,14 @@ En exámenes oficiales peruanos (notarial y JNJ, 424 preguntas de opción múlti
 - Los tres sistemas aprobarían los nueve cuadernillos. Toda respuesta de Atenex trae citas literales verificadas (99,96 %).
 
 Detalle en [40](40-examenes-oficiales.md).
+
+Después del 40 (detalle en [41](41-atenex-final-razonamiento-y-holdout.md)):
+- **La causa principal fue que Sonnet respondió sin razonar.** Con `effort: high`, el mismo modelo sin evidencia pasa del 87,7 % al 94,8 % (+7,1 pp).
+- **Atenex se rediseñó** con razonamiento, artículos oficiales resueltos con un índice estructural, contrato v3, voto con Opus y una ruta profunda con agente.
+- **En un conjunto reservado de 1 031 ítems nunca vistos, con la clave sellada:**
+  - Atenex final acierta el 83,6 %, frente al 78,7 % de Sonnet solo (+4,95 pp, IC [3,0; 7,0], p < 10⁻⁶).
+  - Frente al 82,4 % de Opus solo, la diferencia es de +1,3 pp y no está demostrada.
+  - En notarial llega al 93,3 %.
 
 Análisis del trabajo completo (cambios de código, pruebas, incidentes y pendientes): [post mortem 2026-11](../post-mortem-2026-11/README.md).
 

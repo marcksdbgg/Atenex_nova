@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q27",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n- **Constitución, art. 2 inc. 9:** el domicilio es inviolable y no se puede ingresar sin autorización del morador ni mandato judicial, salvo en caso de flagrante delito o muy grave peligro de su perpetración. La habitación de hospedaje está protegida como domicilio, pero esa excepción también le es aplicable.\n- **Código Procesal Penal (CPP), art. 214 (allanamiento sin autorización judicial):** la Policía puede ingresar a un recinto sin orden judicial en caso de flagrancia delictiva. El art. 259 CPP define la flagrancia. El tráfico ilícito de drogas (art. 296 del Código Penal) es un delito de ejecución permanente, por lo que la posesión y comercialización siguen en curso mientras se tiene la droga. Esto justifica el ingreso aunque los detenidos se negaran y la puerta se abriera por la fuerza.\n- **Por qué no es A:** la falta de comprensión del idioma afecta el acta firmada, por el derecho a intérprete y a conocer la imputación (arts. 71 y 113 CPP). Eso no convierte en ilícito el hallazgo obtenido en una intervención legítima. Como máximo se cuestionaría el valor de esa acta y de lo declarado en ella. El hallazgo puede acreditarse con otros medios, como el testimonio de los policías, el recojo y las pericias de la droga (art. 159 CPP y art. VIII del Título Preliminar sobre la exclusión de la prueba ilícita).\n- **Por qué no es C:** la fuente independiente supone una vía distinta de obtención de la prueba tras una violación previa. Aquí no hay prueba prohibida que sanear, por lo que no corresponde aplicarla.\n- **Por qué no es D:** rige la presunción de inocencia (Constitución, art. 2 inc. 24 lit. e; art. II del Título Preliminar del CPP). Los acusados no tienen que demostrar su inocencia, porque la carga de la prueba recae en el Ministerio Público.",
+ "usage": {
+  "input_tokens": 633,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1318,
+  "output_tokens_details": {
+   "thinking_tokens": 587
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 587,
+ "stop_reason": "end_turn"
+}

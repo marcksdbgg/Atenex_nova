@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv004-M6-Q31",
+ "text": "Respuesta: B\n\n- **Proceso inmediato contra Pepe.** Pepe fue intervenido con la droga oculta en el vehículo, lo que es flagrancia (art. 259 CPP). Además admitió su participación. El art. 446.1 CPP, modificado por el D. Leg. 1194, obliga al fiscal a solicitar el proceso inmediato cuando el imputado fue sorprendido y detenido en flagrancia (literal a). También lo obliga cuando hay confesión en los términos del art. 160 (literal b).\n- **Diligencias preliminares contra Pepa.** Pepa niega los hechos. Su conocimiento del falso compartimiento y su vínculo con «Chayan» no están establecidos. Su explicación es dudosa, porque dice que se alojaría dos semanas pero no llevaba equipaje. Eso exige actos urgentes e inaplazables de investigación preliminar (art. 330 CPP), no un proceso inmediato.\n- **Por qué no la A.** El art. 161 CPP dice que la reducción de pena por confesión sincera es inaplicable en los supuestos de flagrancia y cuando la admisión de cargos es irrelevante. El Acuerdo Plenario 4-2016/CIJ-116 (X Pleno, fundamentos 16 y 20) valida esa exclusión. Sostiene que, en flagrancia, la confesión «no aporta nada al esclarecimiento de los hechos: no hay confesión de lo evidente». Además, el enunciado no indica que la confesión cumpliera los requisitos del art. 160.2 (abogado, registro audiovisual, corroboración, espontaneidad).\n- **Por qué no la C ni la D.** La C invierte los roles de los imputados. La D falla porque Pepa no confesó, sino que negó los cargos.\n\nQueda una duda sobre la B. El art. 446.3 CPP solo permite el proceso inmediato en causas con varios imputados si todos están en alguno de los supuestos del numeral 1. Esa regla podría cuestionar que se separe a Pepe de Pepa. Aun así, la B es la única alternativa que describe bien la situación de cada imputado, y es la que la clave probablemente espera.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "confesión sincera flagrancia tráfico ilícito de drogas artículo 161 CPP no procede reducción pena"
+   },
+   "chars": 7884
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "proceso inmediato varios imputados flagrancia diligencias preliminares coimputado artículo 446.3"
+   },
+   "chars": 7671
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario confesión sincera flagrancia exclusiones inconstitucionales jueces no deben aplicarlas artículo 161 igualdad"
+   },
+   "chars": 8084
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 4-2016/CIJ-116 confesión sincera flagrancia estricta flagrancia cuasi flagrancia utilidad de la confesión fundamento 17 18 19"
+   },
+   "chars": 8116
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "flagrancia confesión sincera relevancia información útil circunstancia atenuante genérica artículo 45-A 46 Código Penal menor punibilidad acuerdo plenario 4-2016"
+   },
+   "chars": 8090
+  }
+ ],
+ "usage": {
+  "input_tokens": 14,
+  "output_tokens": 3988,
+  "cache_creation_input_tokens": 39944,
+  "cache_read_input_tokens": 114910
+ },
+ "usd": 0.0814,
+ "turns": 5,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

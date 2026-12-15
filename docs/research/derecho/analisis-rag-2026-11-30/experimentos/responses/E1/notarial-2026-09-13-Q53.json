@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q53",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La teoría de la equivalencia de condiciones (conditio sine qua non, de von Buri) sostiene que todas las condiciones que concurren a producir el daño tienen igual valor causal. Si se suprime mentalmente cualquiera de ellas, el daño no se habría producido, de modo que todas son causa.\n\n- **A) Causa preponderante:** privilegia la condición de mayor peso o eficacia. Es lo contrario de la equivalencia.\n- **B) Causa eficiente:** selecciona la condición que genera el resultado por su propia eficacia. También distingue entre condiciones.\n- **D) Causa inmediata y mediata:** corresponde a la fórmula del Código Civil, que atiende a la cercanía de la causa con el daño.\n\n**Norma aplicable:** el Código Civil peruano no adopta la equivalencia de condiciones para la responsabilidad civil. Sigue la teoría de la **causa adecuada**:\n- **Art. 1985** (contenido de la indemnización): exige \"relación de causalidad adecuada entre el hecho y el daño causado\".\n- **Art. 1321** (inejecución de obligaciones): limita el resarcimiento al daño que sea \"consecuencia inmediata y directa\" de la inejecución.\n\nLa pregunta no pide la teoría que acoge el Código, sino la que corresponde a la descripción dada. Esa descripción es la equivalencia de condiciones.",
+ "usage": {
+  "input_tokens": 247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 499,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

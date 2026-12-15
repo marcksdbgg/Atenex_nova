@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q36",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- Se confirma una invasión de dos metros cuadrados, acreditada con título de propiedad y levantamiento topográfico. El propietario tiene el poder jurídico de usar, disfrutar, disponer y reivindicar su bien, y puede exigir su restitución [a1][p9].\n- El perjudicado por un exceso en el ejercicio del derecho ajeno puede exigir que se restituya al estado anterior o que se adopten las medidas del caso, \"sin perjuicio de la indemnización por los daños irrogados\" (art. 924 CC) [p20]. Quien causa un daño por dolo o culpa debe indemnizarlo (art. 1969 CC) [a3].\n- La opción B (que Jorge pague el terreno) corresponde al art. 944 CC. Esa norma exige invasión de buena fe y que el dueño no se haya opuesto [p1]. Aquí María se opone y demanda, y el enunciado no indica buena fe de Jorge. Si hubiera mala fe, regiría el art. 943: el dueño puede pedir la demolición si le causa perjuicio, más la indemnización, o hacer suyo lo edificado sin pagar su valor [p16].\n- La opción A es solo una parte del remedio: la demolición es un medio para restituir, y deja fuera la indemnización. La opción D no tiene base legal.\n- La opción C abarca lo esencial: devolver el terreno a María, lo que en la práctica implica retirar la parte invasora, y reparar los daños.",
+ "usage": {
+  "input_tokens": 13180,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 995,
+  "output_tokens_details": {
+   "thinking_tokens": 475
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 475,
+ "stop_reason": "end_turn"
+}

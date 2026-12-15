@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** La Nueva Ley Procesal del Trabajo (Ley 29497) regula esta materia en el artículo 23, sobre la carga de la prueba.\n\n- El art. 23.1 fija la regla general: quien alega los hechos debe probarlos. Por eso la opción A, que dice \"siempre\", es incorrecta, ya que la propia ley prevé excepciones.\n- Los arts. 23.2 y 23.3 establecen la prueba indiciaria para despidos lesivos de derechos fundamentales, como la libertad sindical, la discriminación o la represalia. El trabajador debe aportar indicios razonables de la conducta lesiva, y la ley no establece una presunción automática a favor del dirigente. Por eso la opción B es incorrecta.\n- Una vez acreditados esos indicios, el empleador debe probar que su decisión obedeció a causas objetivas y razonables, ajenas a toda vulneración de derechos fundamentales. No le basta negar el ánimo antisindical, así que la opción D también es incorrecta.\n\nLa opción C es la más cercana a este régimen. Es correcta en que no hay presunciones legales a favor del dirigente y en que los indicios trasladan la carga probatoria al demandado. Es imprecisa al decir que los indicios \"se aceptan como ciertos\": en realidad invierten la carga de la prueba, pero no la eximen del todo.\n\nEste régimen se complementa con el art. 29 del TUO de la Ley de Relaciones Colectivas de Trabajo (D.S. 010-2003-TR), que considera nulo el despido por la afiliación o actividad sindical.",
+ "usage": {
+  "input_tokens": 568,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1385,
+  "output_tokens_details": {
+   "thinking_tokens": 818
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 818,
+ "stop_reason": "end_turn"
+}

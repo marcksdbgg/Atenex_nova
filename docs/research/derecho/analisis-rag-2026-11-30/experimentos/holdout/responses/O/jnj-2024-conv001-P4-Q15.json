@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q15",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Código Civil peruano, art. 1434.** Regula los contratos plurilaterales con prestaciones autónomas. Son contratos en los que cada parte asume su propia prestación orientada a un fin común, y no una prestación recíproca frente a cada contraparte. Por eso, la imposibilidad de cumplir de una de las partes no resuelve el contrato respecto de las demás, salvo que esa prestación sea esencial. Esta es la estructura típica de los contratos asociativos.\n- **Ley General de Sociedades (Ley 26887), arts. 438 y 445.** El art. 438 define el contrato asociativo como aquel que crea y regula la participación e integración en negocios o empresas determinadas, en interés común de los intervinientes, sin generar una persona jurídica. El art. 445 regula el consorcio, que es la forma que adopta en el Perú el **joint venture**: cada consorciado participa activa y directamente en el negocio con prestaciones propias y autónomas para un objetivo común.\n\n**Descarte de las demás alternativas:**\n\n- El **royalty** es una contraprestación por licencia de uso.\n- El **leasing** (Decreto Legislativo 299) es un contrato de financiamiento bilateral con prestaciones recíprocas.\n- El **lease back** es una modalidad de leasing.\n\nNinguno de ellos es asociativo ni tiene prestaciones autónomas.",
+ "usage": {
+  "input_tokens": 193,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 697,
+  "output_tokens_details": {
+   "thinking_tokens": 201
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 201,
+ "stop_reason": "end_turn"
+}

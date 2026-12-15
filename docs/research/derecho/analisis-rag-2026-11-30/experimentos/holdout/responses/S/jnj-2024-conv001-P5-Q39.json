@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q39",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Art. 137.1 de la Constitución:** durante el estado de emergencia pueden restringirse o suspenderse únicamente la libertad y seguridad personales, la inviolabilidad del domicilio, la libertad de reunión y la libertad de tránsito (art. 2, incisos 9, 11 y 12, y inciso 24, apartado f). Esta suspensión no es una \"carta blanca\". El inciso 24.f del art. 2 reconoce la detención en flagrancia o por mandamiento judicial. La detención policial no puede pasar de 48 horas, salvo terrorismo, espionaje y tráfico ilícito de drogas, donde puede llegar a 15 días con dar cuenta al juez.\n\n- **Art. 200, último párrafo, de la Constitución:** el ejercicio del hábeas corpus y del amparo no se suspende durante el estado de emergencia. El juez debe examinar la razonabilidad y proporcionalidad de la restricción. Esto se desarrolla en el **art. 23 del Código Procesal Constitucional (Ley 31307)**, que dispone que los procesos constitucionales no se suspenden durante los regímenes de excepción y que el juez evalúa la razonabilidad y proporcionalidad del acto restrictivo. Por eso son incorrectas B y C.\n\n- **Hechos del caso:** Juan estuvo detenido tres días, es decir, más de 48 horas, sin control judicial ni acceso a abogado. No hubo flagrancia ni orden judicial, y la sola presencia en una zona allanada no es sospecha razonable. Se vulneran el **art. 2.24.f** (plazo de detención y legalidad), el **art. 139.14** (derecho de defensa) y el **art. 9 del PIDCP** y el **art. 7 de la CADH** (control judicial sin demora). La Corte IDH ha señalado que ni siquiera en emergencia se suspenden las garantías judiciales indispensables (art. 27.2 CADH; OC-8/87 y OC-9/87).\n\n- **Art. 33 del Código Procesal Constitucional:** el hábeas corpus protege la libertad individual y derechos conexos, como la detención arbitraria y la prolongada sin control judicial.\n\n- **Por qué no D:** en el hábeas corpus el juez no declara la inconstitucionalidad del decreto que declara el estado de emergencia. Eso corresponde al control abstracto (proceso de inconstitucionalidad ante el TC) o, a lo sumo, a la inaplicación en el caso concreto. Lo que se declara fundado es el acto lesivo concreto, es decir, la detención arbitraria de Juan.",
+ "usage": {
+  "input_tokens": 798,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 932,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

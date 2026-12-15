@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El hecho se subsume en el **cohecho pasivo específico**, previsto en el **artículo 395 del Código Penal peruano**. Este artículo sanciona al magistrado, fiscal, **perito**, árbitro, miembro de tribunal administrativo o análogo que solicita o acepta, directa o indirectamente, un donativo, promesa o ventaja indebida **para influir en la decisión de un asunto sometido a su conocimiento o competencia**.\n\n- Ulises es médico legista y actúa como **perito**. Según el ROF y el MOF, su función es emitir certificados médico-legales para coadyuvar a la administración de justicia.\n- Solicitó S/ 50.00 a Miguel para aumentar los días de incapacidad en el certificado, es decir, para influir en el contenido de la pericia que debía emitir.\n- La conducta encaja en este tipo especial por la calidad del sujeto activo, el perito, y por la finalidad de influir en la decisión de un asunto sometido a su conocimiento. Por eso desplaza a los tipos genéricos de los arts. 393 y 394.\n\nLas demás alternativas no corresponden. La A (programas de apoyo) no tiene relación con el caso. La B (cohecho pasivo propio, art. 393) y la D (cohecho pasivo impropio, art. 394) son tipos generales para funcionarios y servidores públicos, y aquí existe un tipo específico aplicable al perito.",
+ "usage": {
+  "input_tokens": 554,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1198,
+  "output_tokens_details": {
+   "thinking_tokens": 689
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 689,
+ "stop_reason": "end_turn"
+}

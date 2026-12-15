@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q29",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El Decreto Legislativo N.º 1049, Ley del Notariado, en su **artículo 4** (competencia territorial), establece que el notario ejerce su función dentro del ámbito de la **provincia** para la que fue nombrado. Su oficio puede ubicarse en cualquier distrito de esa provincia, por lo que la localización distrital no limita su competencia. Esta competencia es de orden público y las partes no pueden prorrogarla.\n\n**Por qué las otras opciones son incorrectas:**\n- **A)** Es incorrecta porque la competencia territorial notarial no es prorrogable por voluntad de las partes. El instrumento extendido fuera del ámbito territorial del notario puede ser nulo, conforme al artículo 123 del mismo decreto.\n- **B)** Es incorrecta porque la función no es ambulatoria. El notario debe tener su oficio dentro de la provincia para la que fue nombrado.\n- **D)** Es incorrecta porque la función notarial no se ejerce a nivel nacional. Además, el notario tiene un solo oficio notarial y no varios.",
+ "usage": {
+  "input_tokens": 388,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1006,
+  "output_tokens_details": {
+   "thinking_tokens": 616
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 616,
+ "stop_reason": "end_turn"
+}

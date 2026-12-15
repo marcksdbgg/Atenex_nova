@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q01",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa alternativa A reproduce literalmente el primer párrafo del artículo 1222 del Código Civil [a1]. Las demás contradicen el texto del Código:\n\n- B es incorrecta. El artículo 1224 admite que el acreedor ratifique el pago hecho a persona no autorizada o se aproveche de él [p3].\n- C es incorrecta. El artículo 1227 dice que el pago a incapaces \"sin asentimiento de sus representantes legales\" no extingue la obligación. Si hay asentimiento, el pago sí es válido [p9].\n- D es incorrecta. El artículo 1237 permite el pago en moneda nacional \"salvo pacto en contrario\", de modo que el pacto contrario es válido y no es nulo [a4].",
+ "usage": {
+  "input_tokens": 13585,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 264,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,52 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q18",
+ "text": "Respuesta: C\n\nLas búsquedas no encontraron una casación específica sobre este caso. La respuesta se apoya en el texto del artículo 2014 del Código Civil y en el razonamiento del caso.\n\n- **Qué decide la pregunta:** Buendía no ocupa sin más. Opone su posesión, derivada de un arrendamiento, al título inscrito de Ana. Ese arrendamiento proviene de un tercero cuyo derecho fue anulado. Para que su posesión prevalezca frente al propietario inscrito, solo podría ampararse en la fe pública registral.\n- **Norma decisiva:** el artículo 2014 del Código Civil (modificado por la Ley 30313) protege al tercero que adquiere a título oneroso y de buena fe. Su adquisición se mantiene aunque después se anule el derecho del otorgante, siempre que la causa de nulidad no conste en los asientos registrales. La buena fe se presume solo mientras no se pruebe que conocía la inexactitud del registro.\n- **Por qué la protección falla aquí:**\n  - La demanda de nulidad estaba anotada antes de la fecha cierta del contrato. Esa fecha se determina por el artículo 245 del Código Procesal Civil, y la fecha consignada en el documento privado no cuenta.\n  - Se acreditó que el demandado conocía la anulación. Quedó así vencida la presunción de buena fe.\n  - Por eso carece de título que justifique su posesión.\n- **Por qué no son las otras:**\n  - **A** es falsa: quien opone su posesión a un propietario con título inscrito, partiendo de un derecho de un tercero titular registral, sí necesita la fe registral.\n  - **B** es falsa: un documento privado sin fecha cierta anterior a la anotación no es oponible al titular inscrito, aunque aún no se haya declarado su nulidad.\n  - **D** es falsa: el artículo 923 del Código Civil otorga la facultad de reivindicar al propietario. Además del título, el éxito depende de que el demandado no tenga un derecho oponible que justifique su posesión.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reivindicación fe pública registral arrendatario posesión contrato de arrendamiento fecha cierta anotación de demanda de nulidad"
+   },
+   "chars": 7912
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fe registral artículo 2014 no protege al poseedor; posesión no requiere amparo en fe pública registral"
+   },
+   "chars": 7980
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Pleno Casatorio reivindicación demandado no puede ampararse en fe pública registral; poseedor; título inscrito; Cas. 4442-2015 Moquegua"
+   },
+   "chars": 7903
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Décimo Pleno Casatorio Civil Cas. 1242-2017 Lima Este reivindicación reglas vinculantes fe pública registral posesión demandado"
+   },
+   "chars": 7619
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "casación reivindicación arrendatario de anterior titular registral anulado, buena fe registral, contrato sin fecha cierta, anotación de demanda, carece de título que justifique la posesión"
+   },
+   "chars": 7918
+  }
+ ],
+ "usage": {
+  "input_tokens": 14,
+  "output_tokens": 3664,
+  "cache_creation_input_tokens": 26819,
+  "cache_read_input_tokens": 60100
+ },
+ "usd": 0.1157,
+ "latency_s": 73.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

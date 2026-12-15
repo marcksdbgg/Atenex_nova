@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q39",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Norma aplicable:** el Código Civil peruano regula la responsabilidad extracontractual en el Libro VII, Fuentes de las Obligaciones, Sección Sexta.\n  - El **art. 1969** establece que quien por dolo o culpa causa un daño a otro está obligado a indemnizarlo.\n  - El **art. 1970** establece la responsabilidad objetiva por riesgo: quien mediante un bien riesgoso o peligroso causa un daño a otro está obligado a repararlo.\n  - El **art. 1971** no es pertinente en este caso.\n  - El **art. 1985** fija el contenido de la indemnización: comprende las consecuencias que deriven de la acción u omisión generadora del daño, incluyendo el lucro cesante, el daño a la persona y el daño moral, con relación de causalidad adecuada entre el hecho y el daño.\n  - Además, el **art. 1980** regula la responsabilidad por la caída de un objeto desde un edificio. Establece que el dueño de un animal responde por el daño que cause, y el **art. 1981 y ss.** tratan la responsabilidad por el hecho de dependientes. En lo que interesa aquí, el **art. 1980** y la doctrina vinculan la caída de objetos desde una vivienda con la responsabilidad del propietario u ocupante.\n\n- **Aplicación al caso:** hay responsabilidad civil porque existe un hecho (la caída del macetero por descuido de María Soledad, con culpa al ubicarlos en la ventana hacia la calle), un daño, relación causal y factor de atribución (culpa, art. 1969). Por eso se descarta la alternativa C.\n\n- **Daños indemnizables:**\n  - **Daño emergente:** los lentes rotos, los gastos de atención médica y la herida en la cabeza, que son pérdidas patrimoniales efectivas.\n  - **Lucro cesante:** lo que Filomeno deja de percibir como taxista durante los 12 meses de descanso médico, y más adelante por su incapacidad laboral.\n  - **Daño a la persona:** la pérdida del brazo, que lesiona su integridad física y su proyecto de vida. Este daño también abarca el daño moral.\n\nPor tanto, corresponde indemnizar daño emergente, lucro cesante y daño a la persona (**arts. 1969 y 1985 del Código Civil**).",
+ "usage": {
+  "input_tokens": 552,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 835,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

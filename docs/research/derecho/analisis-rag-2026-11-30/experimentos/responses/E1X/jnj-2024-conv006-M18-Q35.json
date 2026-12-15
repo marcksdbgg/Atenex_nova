@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q35",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** La prueba de oficio está regulada en el **artículo 385, inciso 2, del Código Procesal Penal de 2004 (D. Leg. 957)**. Según esa norma, el juez penal, **excepcionalmente**, una vez culminada la recepción de las pruebas, puede disponer de oficio o a pedido de parte la actuación de nuevos medios probatorios **\"si en el curso del debate resultasen indispensables o manifiestamente útiles para esclarecer la verdad\"**. Por eso la necesidad de la prueba debe surgir del debate en juicio oral.\n\nLas demás alternativas son incorrectas:\n- **A)** No se usa comúnmente, porque la ley la prevé como **excepcional**.\n- **B)** No es un deber del juez, sino una **facultad** excepcional.\n- **C)** No puede reemplazar la actividad de las partes, porque el mismo art. 385.2 dispone que el juez **\"cuidará de no reemplazar por este medio la actuación propia de las partes\"**. Esto se vincula con la imparcialidad judicial y la carga de la prueba que corresponde al Ministerio Público (art. 158 y art. IV del Título Preliminar del CPP).",
+ "usage": {
+  "input_tokens": 558,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 739,
+  "output_tokens_details": {
+   "thinking_tokens": 312
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 312,
+ "stop_reason": "end_turn"
+}

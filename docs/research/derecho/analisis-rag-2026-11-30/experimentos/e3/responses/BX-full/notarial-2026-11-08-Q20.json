@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q20",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El abogado trabajará en contacto directo con el Gerente General y tendrá acceso a información reservada. Eso encaja en la definición de trabajador de confianza del art. 43 del TUO del D. Leg. 728 [a2]. No es personal de dirección, porque no ejerce la representación general del empleador ni lo sustituye [a2].\n- El art. 10 fija el período de prueba general en tres meses. Las partes pueden ampliarlo por escrito cuando la naturaleza de las labores o su grado de responsabilidad lo justifiquen. En conjunto con el período inicial, la ampliación no puede pasar de seis meses para trabajadores calificados o de confianza, ni de un año para personal de dirección [a1][p2][p15].\n- El art. 17 del Reglamento añade que el exceso sobre esos topes no surte efecto legal [p5].\n- Por tanto, el período máximo que puede consignarse es de seis meses. Un año (B) corresponde solo al personal de dirección, y ocho meses (D) excede el tope. Tres meses (A) es el plazo general y no aprovecha la ampliación que la ley permite para un puesto de confianza.\n\nHay un matiz: la ampliación es facultativa, así que consignar tres meses no sería ilegal. Sin embargo, la pregunta apunta al plazo aplicable a un trabajador de confianza, que es el de seis meses.",
+ "usage": {
+  "input_tokens": 13455,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 721,
+  "output_tokens_details": {
+   "thinking_tokens": 234
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 234,
+ "stop_reason": "end_turn"
+}

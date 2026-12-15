@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q05",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Código Civil, art. 482:** la pensión alimenticia se incrementa o reduce según aumenten o disminuyan las necesidades del alimentista y las posibilidades de quien debe prestarla. El aumento procede, por tanto, si Sandra acredita una variación relevante en las necesidades de los hijos o en los recursos de Mario respecto de cuando se fijó la pensión vigente. Basta que varíe uno de los dos elementos, aunque en el caso concurren ambos: mayores gastos educativos y de salud, y mayores ingresos del obligado.\n\n- **Código Civil, art. 481:** los alimentos se regulan en proporción a las necesidades de quien los pide y a las posibilidades de quien debe darlos, además de las circunstancias personales de ambos y las obligaciones del deudor. No es necesario investigar rigurosamente el monto de los ingresos del obligado. Desde la Ley N.° 30550, también se considera como aporte el trabajo doméstico no remunerado de quien cuida a los hijos.\n\n- **Código de los Niños y Adolescentes (Ley 27337), art. 92:** los alimentos comprenden lo necesario para el sustento, habitación, vestido, educación, instrucción y capacitación para el trabajo, asistencia médica y psicológica, y recreación. Esto respalda los rubros que invoca Sandra.\n\n- **Código Procesal Civil, art. 571:** el aumento se tramita como pretensión autónoma en la vía del proceso sumarísimo de alimentos.\n\n**Por qué se descartan las demás alternativas**\n\n- **A)** Es incompleta. Un mayor salario es solo una forma posible de acreditar la mayor capacidad del obligado. El criterio legal es más amplio y abarca también el aumento de las necesidades de los hijos.\n- **B)** Terminar la primaria no es, por sí solo, un supuesto legal de aumento.\n- **D)** No es requisito para el aumento. Además, la situación laboral de Sandra no altera el deber de Mario de contribuir según sus posibilidades.",
+ "usage": {
+  "input_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 873,
+  "output_tokens_details": {
+   "thinking_tokens": 147
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 147,
+ "stop_reason": "end_turn"
+}

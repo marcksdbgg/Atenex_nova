@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q05",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma aplicable:** la Nueva Ley Procesal del Trabajo (Ley 29497) atribuye a los juzgados especializados de trabajo, en su art. 2 inc. 1 (proceso ordinario laboral), las pretensiones derivadas de la prestación personal de servicios. Esto incluye la responsabilidad del empleador por daños y perjuicios, como el daño moral, por incumplir sus obligaciones, entre ellas la de seguridad y salud en el trabajo (Ley 29783). Aquí se alega que el covid fue una enfermedad profesional contraída por el trabajo en el banco. Que ese nexo se discuta o se pruebe después no quita la competencia al juez laboral: es un asunto de fondo, no de competencia.\n- **Alternativa B:** es incorrecta. Aunque la indemnización tenga naturaleza civil, la jurisprudencia laboral la considera de competencia del juez de trabajo cuando deriva de la relación laboral.\n- **Alternativa D:** es incorrecta. El juez de paz letrado no es el competente por razón de la materia en este caso.\n- **Alternativa A:** es incorrecta. La Ley 29497 (art. 15) admite la representación procesal mediante apoderado, y los familiares, como herederos, pueden demandar con un poder inscrito.\n\nCito el art. 2 inc. 1 de memoria, sin haberlo cotejado con el texto de la ley, así que conviene verificar el literal exacto.",
+ "usage": {
+  "input_tokens": 549,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2289,
+  "output_tokens_details": {
+   "thinking_tokens": 1758
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1758,
+ "stop_reason": "end_turn"
+}

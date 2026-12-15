@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2026-11-08-Q06",
+ "text": "Respuesta: D\n\nLa alternativa D es incorrecta porque el saneamiento no se puede excluir \"en todos los casos\" de compraventa.\n\n- **Art. 1489 CC:** los contratantes pueden ampliar, restringir o suprimir el saneamiento, \"salvo el caso contemplado en el artículo 1528\".\n- **Art. 1528 CC:** es nulo el pacto que pretende liberar o limitar el saneamiento por un hecho voluntario del transferente. Solo puede ser válida, a juicio del juez, la exoneración por hechos concretos cuya justificación conste en el contrato.\n- **Conclusión sobre D:** la exclusión tiene un límite legal expreso, así que decir que opera en todos los casos contradice el texto del Código.\n\nLas demás alternativas se sostienen:\n\n- **B:** el art. 1484 CC da lugar a saneamiento en los contratos que transfieren propiedad, posesión o uso de un bien. La donación transfiere propiedad (art. 1621), de modo que la evicción es compatible con ella. No pude confirmar en las fuentes el artículo del título de donación que regula este punto.\n- **C:** el arrendamiento transfiere el uso de un bien, y el art. 1484 lo alcanza.\n- **A:** es la más discutible, porque el saneamiento es en rigor un elemento natural y no esencial, ya que puede suprimirse por pacto (art. 1489). Con la salvedad \"en ciertos contratos\" puede leerse como válida, porque el art. 1528 lo vuelve irrenunciable cuando el transferente actúa por un hecho voluntario suyo. Es una lectura más débil que el error textual de D, y no la tomo como la opción buscada.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1489"
+   },
+   "chars": 216
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "donación saneamiento por evicción donante responde Código Civil"
+   },
+   "chars": 7598
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "saneamiento elemento natural del contrato, no esencial, puede ser suprimido por pacto"
+   },
+   "chars": 7494
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2145,
+  "cache_creation_input_tokens": 13083,
+  "cache_read_input_tokens": 5924
+ },
+ "usd": 0.0554,
+ "latency_s": 17.9,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

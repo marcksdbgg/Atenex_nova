@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q37",
+ "text": "Respuesta: B\n\n**Norma decisiva.** El artículo 152 del Código Penal sanciona a quien, sin derecho, motivo ni facultad justificada, «priva a otro de su libertad personal, **cualquiera sea el móvil**, el propósito, la modalidad o circunstancia o tiempo». Esa fórmula incluye el secuestro con fin de lucro o rescate, que es lo que se conoce como «secuestro extorsivo». La pena base es de 20 a 30 años.\n\n**Aplicación al caso.** Tres sujetos armados interceptaron el vehículo y sacaron a la fuerza a Andrea. La mantuvieron privada de libertad unos tres días y la liberaron tras cobrar el rescate. Es un secuestro típico. El pago exigido es solo el móvil, y el artículo 152 lo vuelve irrelevante para la tipicidad.\n\nAdemás, Andrea es menor de edad, y esa circunstancia está prevista como agravante de cadena perpetua en el último párrafo del artículo 152, inciso 1. También concurren la pluralidad de agentes (inciso 11) y las armas.\n\n**Por qué no las otras.**\n- **A:** el artículo 200.7 (extorsión con «rehén») es una figura distinta. En el delito de extorsión el verbo rector es «obligar», y el rehén se usa como medio de coacción. Por eso la privación de libertad con fin de rescate se ubica en el tipo específico de secuestro del artículo 152. Esta es mi lectura de la doctrina y la práctica judicial peruanas. No pude confirmarla con una jurisprudencia vinculante, porque las búsquedas no devolvieron una decisión que resolviera el punto. La pregunta admite también la lectura A, pero B sigue el texto literal del artículo 152.\n- **C:** el artículo 200.1 exige obligar mediante violencia o amenaza a otorgar una ventaja económica, y no recoge la privación de libertad de la víctima.\n- **D:** el chantaje (artículo 201) consiste en comprar el silencio de otro bajo amenaza de revelar un hecho que lo perjudica. No guarda relación con estos hechos.\n\nLa reforma del artículo 200 por la Ley 32183 es de diciembre de 2024, posterior al examen. No cambia la conclusión.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "secuestro extorsivo rehén artículo 200 y artículo 152 \"cualquiera sea el móvil\" concurso diferencia"
+   },
+   "chars": 7548
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "extorsión con rehén secuestro extorsivo pago de rescate casación Corte Suprema"
+   },
+   "chars": 7832
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "secuestro extorsivo subsume artículo 152 Código Penal móvil económico rescate no constituye extorsión rehén"
+   },
+   "chars": 7847
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "diferencia secuestro y extorsión con rehén artículo 200 último párrafo, principio de especialidad, privación de libertad para obtener rescate"
+   },
+   "chars": 7622
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "menor agraviada interceptado vehículo maletero secuestro pago de rescate sobre manila padre gerente empresa minera"
+   },
+   "chars": 7799
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 4635,
+  "cache_creation_input_tokens": 38917,
+  "cache_read_input_tokens": 79076
+ },
+ "usd": 0.0797,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

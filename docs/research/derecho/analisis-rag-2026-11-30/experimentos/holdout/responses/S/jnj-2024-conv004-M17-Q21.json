@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv004-M17-Q21",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** Viviana ofreció S/ 5 000 a una policía en actividad, Tania Rodríguez, para que la dejara libre pese a la orden de captura vigente. Esto supone omitir un acto propio de la función policial, que es ejecutar la captura. Esa conducta corresponde al **cohecho activo en el ámbito de la función policial**, previsto en el **artículo 398-A del Código Penal**. Este artículo sanciona a quien, bajo cualquier modalidad, ofrece, da o promete a un miembro de la Policía Nacional en actividad un donativo, promesa, ventaja o beneficio para que realice u omita actos en violación de sus obligaciones, o para que realice un acto propio de su cargo.\n\n- El delito se consuma con el solo ofrecimiento. Por eso es irrelevante que no hubiera acuerdo, ya que la policía pidió S/ 10 000.\n- El cohecho pasivo propio (art. 393) y el cohecho pasivo específico (art. 395) no corresponden, porque son delitos del funcionario que solicita o recibe, y Viviana es quien ofrece.\n- El cohecho activo específico (art. 398) protege a magistrados, fiscales, peritos, árbitros y miembros de tribunales administrativos, no a policías.",
+ "usage": {
+  "input_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1177,
+  "output_tokens_details": {
+   "thinking_tokens": 721
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 721,
+ "stop_reason": "end_turn"
+}

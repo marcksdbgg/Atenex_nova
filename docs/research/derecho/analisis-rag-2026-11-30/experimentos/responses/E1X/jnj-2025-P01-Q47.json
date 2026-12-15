@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q47",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:**\n\n- **Decreto Legislativo 1106, art. 2 (actos de ocultamiento y tenencia).** Sanciona a quien \"adquiere, utiliza, posee, guarda, administra, custodia, recibe, oculta o mantiene en su poder\" dinero, bienes, efectos o ganancias \"cuyo origen ilícito conoce o debía presumir\". La norma no exige certeza del origen delictivo, así que descarta la alternativa A. Basta el conocimiento o la posibilidad de presumirlo, lo que admite el dolo eventual.\n\n- **Decreto Legislativo 1106, art. 10 (autonomía del delito y prueba).** Dispone que el conocimiento del origen ilícito, o el que el agente debía conocer por ser previsible, puede inferirse de los indicios concurrentes en cada caso. Por eso la prueba es indiciaria: el pago en efectivo, la ausencia de documentos, la alta gama del bien, el vínculo con una persona condenada por narcotráfico y la desproporción económica.\n\n- **Jurisprudencia.** El Acuerdo Plenario 3-2010/CJ-116 de la Corte Suprema, seguido por casaciones posteriores, admite que el tipo subjetivo del lavado de activos se satisface con dolo directo o eventual. Exige que el agente haya tenido indicios razonables del origen ilícito y, aun así, haya actuado.\n\n**Descarte de las demás alternativas:**\n- **B** es incorrecta porque la falta de título de propiedad no es el elemento que tipifica el delito.\n- **C** es incorrecta porque el tipo no exige lucro económico.\n\nEn el caso, la defensa de Rodrigo (que creía que su primo era un empresario informal) se evalúa contra esos indicios, y no se descarta el dolo eventual.",
+ "usage": {
+  "input_tokens": 404,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1222,
+  "output_tokens_details": {
+   "thinking_tokens": 579
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 579,
+ "stop_reason": "end_turn"
+}

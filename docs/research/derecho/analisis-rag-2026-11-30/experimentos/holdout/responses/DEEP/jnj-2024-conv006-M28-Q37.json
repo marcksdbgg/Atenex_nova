@@ -1,0 +1,54 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q37",
+ "text": "Respuesta: B\n\nLa norma decisiva es el artículo 61 de la Ley Orgánica del Ministerio Público (D. Leg. 052), que el Análisis C no encontró. Dice que los miembros del Ministerio Público \"pueden amonestar a quien los injurie de palabra o en el escrito que les presente, así como al abogado que lo autorice, poniendo el hecho y la sanción disciplinaria impuesta en conocimiento del Colegio de Abogados respectivo\". Añade que \"pueden proceder análogamente contra quien promueve desorden en la actuación en que intervengan\".\n\nAplicado al caso, el marido enfrentó al Fiscal con gritos y palabras soeces y promovió desorden en la audiencia. Por eso el Fiscal puede amonestarlo a él y, análogamente, a su abogado. Debe comunicar el hecho y la sanción al Colegio de Abogados respectivo, y eso es lo que describe la alternativa B.\n\nLas otras alternativas no encajan:\n- **A:** el artículo 61 da al Fiscal la facultad de amonestar, no de multar. Las multas del artículo 9 de la Ley Orgánica del Poder Judicial y de los artículos 52 y 53 del Código Procesal Civil corresponden al juez.\n- **C:** la Junta de Fiscales no tiene potestad disciplinaria sobre abogados. La vía que prevé el artículo 61 es la comunicación al Colegio de Abogados.\n- **D:** el artículo 61 prevé denunciar al abogado ante su Colegio solo en caso de reincidencia o de falta que exija una sanción mayor. Pedir la suspensión no es la acción que describe.\n\nLas fuentes que respaldan esta respuesta son el artículo 61 de la Ley Orgánica del Ministerio Público, recuperado por búsqueda, y el artículo 292 de la Ley Orgánica del Poder Judicial, que fija el esquema sancionador paralelo. No pude revisar el texto vigente de la Ley Orgánica del Ministerio Público a la fecha del examen. Mi conclusión se apoya en el fragmento recuperado.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOMP",
+    "numero": "8"
+   },
+   "chars": 575
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley Orgánica del Ministerio Público fiscal puede sancionar con multa a quien perturbe o falte el respeto en el ejercicio de sus funciones"
+   },
+   "chars": 7664
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOMP",
+    "numero": "9"
+   },
+   "chars": 626
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOMP",
+    "numero": "10"
+   },
+   "chars": 474
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal puede amonestar o multar a los ciudadanos y abogados que falten al respeto en audiencia; queja contra el abogado ante el Colegio de Abogados Ministerio Público"
+   },
+   "chars": 7822
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 1866,
+  "cache_creation_input_tokens": 26963,
+  "cache_read_input_tokens": 63565
+ },
+ "usd": 0.0494,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q39",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl hábeas corpus no se suspende durante el estado de emergencia. Cuando se interpone en relación con derechos restringidos o suspendidos, el juez examina la razonabilidad y la proporcionalidad del acto restrictivo. No le corresponde cuestionar la declaración misma del estado de emergencia [a3] (art. 200 Const.). El Código Procesal Constitucional anterior contenía una regla equivalente [p18].\n\nAplicado al caso, el estado de emergencia puede restringir la libertad y la seguridad personales, la inviolabilidad del domicilio y la libertad de reunión y tránsito (art. 2 incs. 9, 11, 12 y 24.f) [a1]. Sin embargo, la medida tomada contra Juan no supera el examen de razonabilidad y proporcionalidad:\n- Fue retenido tres días, cuando el art. 2.24.f exige ponerlo a disposición del juez en 48 horas como máximo, o en el término de la distancia [p9].\n- No tuvo acceso a abogado, derecho que el art. 33.14 del Código Procesal Constitucional protege como parte de la libertad individual, y que se tutela por hábeas corpus [a7].\n- Su detención se basó solo en estar presente en la zona, sin antecedentes ni pruebas. Eso es arbitrario y desproporcionado.\n\nAdemás, el art. 27.2 de la Convención Americana no permite suspender la integridad personal ni las garantías judiciales indispensables [a6]. Tampoco hay norma que habilite una detención sin control judicial.\n\nDescarto las demás alternativas:\n- B y C: el estado de emergencia no impide el hábeas corpus ni legitima una detención arbitraria [a3].\n- D: el juez no puede cuestionar la declaración del estado de emergencia [a3].",
+ "usage": {
+  "input_tokens": 19879,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 634,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

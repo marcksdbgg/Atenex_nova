@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q35",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa pretensión de María es que se declare la invasión de su terreno, se ordene la demolición de la parte invadida y se restituya el predio. Por eso, el punto central que el juez debe determinar es si existe efectivamente la invasión y su extensión, es decir, si la construcción de Jorge se superpone a los límites del título de María.\n\n- Según el art. 196 del CPC, la carga de probar corresponde a quien afirma los hechos que configuran su pretensión. María ofrece el título y el levantamiento topográfico para acreditar la superposición [a4].\n- El juez valora esa prueba en forma conjunta, con apreciación razonada, y expresa en la resolución las valoraciones esenciales y determinantes (art. 197 CPC) [a5].\n- Las consecuencias que pide María (demolición, indemnización o adquisición del terreno) dependen de que la invasión esté probada. Los arts. 943 y 944 del Código Civil regulan esos efectos y presuponen que la edificación esté en terreno ajeno [a3][p1].\n\nLas demás alternativas no son lo determinante:\n- A) Los permisos de construcción pertenecen al ámbito administrativo y no definen si hay invasión del terreno ajeno [conocimiento propio].\n- C) La duración de la posesión de Jorge sobre su propiedad actual no es el tema discutido. Solo interesaría si se alegara prescripción adquisitiva, lo que el caso no plantea (art. 927 CC) [a2].\n- D) El impacto en el valor del terreno de María es, a lo sumo, un aspecto indemnizatorio posterior, no el punto a determinar para resolver el caso [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13661,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 710,
+  "output_tokens_details": {
+   "thinking_tokens": 128
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 128,
+ "stop_reason": "end_turn"
+}

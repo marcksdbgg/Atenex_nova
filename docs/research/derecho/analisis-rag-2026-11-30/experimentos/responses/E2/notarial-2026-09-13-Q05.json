@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q05",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Naturaleza del contrato.** El contrato de riesgo compartido (*joint venture*) es un contrato asociativo. Por él, dos o más partes unen esfuerzos y recursos para realizar en común una actividad económica determinada. Comparten los riesgos, los costos y los resultados.\n\n- **Ley General de Sociedades (Ley N.º 26887), art. 438.** Define el contrato asociativo como aquel que crea y regula relaciones de participación e integración en negocios o empresas determinadas, en interés común de los intervinientes. Precisa además que no genera una persona jurídica. El riesgo compartido encaja en esta categoría, aunque la ley no lo regula de forma específica.\n\n- **Código Civil, art. 1354.** Al ser un contrato atípico, se sustenta en la libertad contractual, que permite a las partes fijar libremente su contenido.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) y D):** el contrato de riesgo compartido no crea una sociedad anónima cerrada ni una empresa pública, porque no genera persona jurídica (art. 438 LGS).\n- **B):** contradice la esencia misma del contrato, que consiste precisamente en compartir el riesgo.",
+ "usage": {
+  "input_tokens": 251,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 839,
+  "output_tokens_details": {
+   "thinking_tokens": 400
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 400,
+ "stop_reason": "end_turn"
+}

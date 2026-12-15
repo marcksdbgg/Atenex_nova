@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q23",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\nLa conducta de Romano encaja en el **artículo 395-A del Código Penal**, «Cohecho pasivo propio en el ejercicio de la función policial», incorporado por el **Decreto Legislativo N.° 1351 (2017)** y vigente a la fecha del examen.\n\n- **Sujeto activo especial:** es miembro de la Policía Nacional del Perú y actuaba en ejercicio de su función: control de tránsito e identidad en el operativo.\n- **Verbo rector «solicitar»:** el segundo párrafo del art. 395-A sanciona al policía que *solicita*, directa o indirectamente, donativo, promesa o cualquier otra ventaja o beneficio. No es necesario que el dinero se entregue. Romano pidió S/ 200.00, así que el delito se consumó con el solo pedido.\n- **Cohecho «propio»:** el pedido buscaba que *omitiera un acto en violación de sus obligaciones policiales*. Estaba obligado a intervenir al conductor y al vehículo por licencia y SOAT vencidos y aparente estado de ebriedad. Al ser un acto contrario a sus deberes, el cohecho es propio. El impropio (art. 395-B) se refiere a actos propios del cargo realizados *sin* faltar a sus obligaciones.\n- **Especialidad:** el art. 395-A desplaza al tipo general de cohecho pasivo propio del **art. 393 del CP** (alternativa C), porque el autor es policía. Por eso tampoco corresponden las alternativas B y D (arts. 395-B y 394).\n\nPara la modalidad de solicitar, la pena es privativa de libertad no menor de seis ni mayor de diez años, con inhabilitación y días-multa.",
+ "usage": {
+  "input_tokens": 586,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1007,
+  "output_tokens_details": {
+   "thinking_tokens": 392
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 392,
+ "stop_reason": "end_turn"
+}

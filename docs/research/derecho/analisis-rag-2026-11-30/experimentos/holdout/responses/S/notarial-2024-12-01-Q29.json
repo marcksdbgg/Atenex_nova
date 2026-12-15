@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n\n- **Código Civil, art. 707.** El testamento ológrafo es válido si está totalmente escrito, fechado y firmado por el propio testador. El papel de Lucía cumple esos tres requisitos: es de su puño y letra, lleva la fecha \"Lima, 2.5.2010\" y está firmado. Para que produzca efectos debe además protocolizarse, previa comprobación judicial, dentro del plazo de un año desde la muerte del testador. Esa formalidad es la vía para que el documento se haga eficaz.\n\n- **Contenido de la disposición (arts. 756 y ss. y 686).** Ordenar a los herederos que entreguen un piso a Carina es un legado, que es una disposición testamentaria de carácter patrimonial. La expresión \"es mi deseo\" no la convierte en una simple recomendación. Los sobrinos son herederos instituidos y quedan obligados a cumplir el legado, que es una carga de la herencia. Por eso es incorrecta la alternativa B.\n\n- **Alternativa A.** Es incorrecta porque el documento sí vale como testamento ológrafo.\n\n- **Alternativa D.** Es incorrecta porque el art. 799 solo deja sin efecto el testamento anterior en lo incompatible con el posterior. Aquí el papel no revoca la institución de herederos de la cláusula sexta, sino que añade un legado. El documento complementa el testamento en escritura pública.",
+ "usage": {
+  "input_tokens": 642,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1506,
+  "output_tokens_details": {
+   "thinking_tokens": 1002
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1002,
+ "stop_reason": "end_turn"
+}

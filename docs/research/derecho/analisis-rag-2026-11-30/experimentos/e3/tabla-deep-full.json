@@ -1,0 +1,174 @@
+{
+ "n": 424,
+ "disparados": 72,
+ "filas": {
+  "E1": {
+   "aciertos": 389,
+   "exactitud": 91.7,
+   "vs_E1": {
+    "dif_pp": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "gana_pierde": [
+     0,
+     0
+    ],
+    "p": 1.0
+   },
+   "vs_ChatGPT": {
+    "dif_pp": -2.6,
+    "ic95": [
+     -5.4,
+     0.0
+    ],
+    "gana_pierde": [
+     12,
+     23
+    ],
+    "p": 0.0895
+   }
+  },
+  "E3-BX": {
+   "aciertos": 399,
+   "exactitud": 94.1,
+   "vs_E1": {
+    "dif_pp": 2.4,
+    "ic95": [
+     0.2,
+     4.5
+    ],
+    "gana_pierde": [
+     16,
+     6
+    ],
+    "p": 0.0525
+   },
+   "vs_ChatGPT": {
+    "dif_pp": -0.2,
+    "ic95": [
+     -2.4,
+     1.9
+    ],
+    "gana_pierde": [
+     11,
+     12
+    ],
+    "p": 1.0
+   }
+  },
+  "V2 voto": {
+   "aciertos": 401,
+   "exactitud": 94.6,
+   "vs_E1": {
+    "dif_pp": 2.8,
+    "ic95": [
+     1.2,
+     4.7
+    ],
+    "gana_pierde": [
+     13,
+     1
+    ],
+    "p": 0.0018
+   },
+   "vs_ChatGPT": {
+    "dif_pp": 0.2,
+    "ic95": [
+     -2.1,
+     2.4
+    ],
+    "gana_pierde": [
+     12,
+     11
+    ],
+    "p": 1.0
+   }
+  },
+  "V3 voto + ruta profunda": {
+   "aciertos": 402,
+   "exactitud": 94.8,
+   "vs_E1": {
+    "dif_pp": 3.1,
+    "ic95": [
+     1.2,
+     5.0
+    ],
+    "gana_pierde": [
+     15,
+     2
+    ],
+    "p": 0.0023
+   },
+   "vs_ChatGPT": {
+    "dif_pp": 0.5,
+    "ic95": [
+     -1.7,
+     2.6
+    ],
+    "gana_pierde": [
+     11,
+     9
+    ],
+    "p": 0.8238
+   }
+  },
+  "ChatGPT": {
+   "aciertos": 400,
+   "exactitud": 94.3,
+   "vs_E1": {
+    "dif_pp": 2.6,
+    "ic95": [
+     0.0,
+     5.4
+    ],
+    "gana_pierde": [
+     23,
+     12
+    ],
+    "p": 0.0895
+   },
+   "vs_ChatGPT": {
+    "dif_pp": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "gana_pierde": [
+     0,
+     0
+    ],
+    "p": 1.0
+   }
+  },
+  "Claude.ai": {
+   "aciertos": 393,
+   "exactitud": 92.7,
+   "vs_E1": {
+    "dif_pp": 0.9,
+    "ic95": [
+     -1.2,
+     3.1
+    ],
+    "gana_pierde": [
+     12,
+     8
+    ],
+    "p": 0.5034
+   },
+   "vs_ChatGPT": {
+    "dif_pp": -1.7,
+    "ic95": [
+     -4.2,
+     0.7
+    ],
+    "gana_pierde": [
+     11,
+     18
+    ],
+    "p": 0.2649
+   }
+  }
+ }
+}

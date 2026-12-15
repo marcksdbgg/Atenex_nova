@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q05",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 427 CP sanciona en su primer párrafo la falsedad propia (hacer en todo o en parte un documento falso o adulterar uno verdadero con el propósito de utilizarlo) y en su segundo párrafo el uso del documento falso \"como si fuese legítimo\", con las mismas penas [a1].\n\nSi el mismo sujeto falsifica y luego usa el documento, hay una sola unidad de conducta y de lesión a la fe pública. Ambas modalidades están en el mismo precepto, con la misma pena, y el uso es la realización del propósito de utilizar que ya exige el tipo de falsificación. Por eso no hay pluralidad de delitos que sumar. Se aplica un solo tipo penal, y el uso se absorbe como acto posterior copenado o agotamiento (consunción). Esto corresponde a un concurso aparente de leyes penales [conocimiento propio].\n\nDescarto las demás alternativas:\n- **Concurso ideal (B) y concurso real (C):** ambos exigen concurrencia efectiva de delitos, es decir, varias normas penales violadas sin que una excluya a otra [p7.s2]. Aquí un solo artículo, con idéntica pena, abarca ambas conductas. Un fragmento jurisprudencial recuperado dice que el uso \"puede concurrir\" con la falsificación cuando lo realiza el propio autor [p6.s1], pero esa lectura es minoritaria y no se ajusta al enunciado, que habla de responder \"de acuerdo con el artículo 427\".\n- **Delito continuado (D):** requiere varias violaciones de la misma ley penal con actos ejecutivos de una misma resolución criminal [p15.s7], lo que no ocurre cuando hay una sola falsificación seguida de su uso.",
+ "usage": {
+  "input_tokens": 13189,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1299,
+  "output_tokens_details": {
+   "thinking_tokens": 679
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 679,
+ "stop_reason": "end_turn"
+}

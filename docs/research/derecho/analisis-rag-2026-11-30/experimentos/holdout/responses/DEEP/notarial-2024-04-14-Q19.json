@@ -1,0 +1,52 @@
+{
+ "case_id": "notarial-2024-04-14-Q19",
+ "text": "Respuesta: D\n\nNo pude comprobar el texto de D en las fuentes, así que esta respuesta se apoya en descartar A, B y C con el texto del art. 55 y en mi recuerdo de una norma complementaria.\n\n**Lo que sí verifiqué (art. 55 del D. Leg. 1049, texto del D. Leg. 1232):**\n- **A es incorrecta.** El literal a) exige la comparación biométrica con RENIEC cuando el distrito tiene acceso a internet. El literal b) regula el caso en que no se puede hacer por causa no imputable al notario. Entonces el notario exige el DNI y la consulta en línea de imágenes y datos de RENIEC. Solo «podrá recurrir adicionalmente» a otros documentos o testigos. A dice «deberá recurrir», lo que contradice el texto.\n- **B es incorrecta.** El literal c) exige a los extranjeros, residentes o no, el documento oficial de identidad y el acceso a la base de datos de Migraciones. No les impone la comparación biométrica de huellas, que es el mecanismo del literal a) con RENIEC.\n- **C es incorrecta.** El literal d) permite dar fe sin seguir los procedimientos de los literales a) y b), pero dice que entonces el notario «incurre en las responsabilidades de ley cuando exista suplantación de la identidad». C afirma que en ningún caso incurre en responsabilidad.\n\n**Por qué elijo D:** Es la única alternativa que no contradice el art. 55. Su redacción («no será exigible cuando el notario ya hubiera efectuado en otros instrumentos... en su oficio notarial») parece tomada de una norma complementaria. Recuerdo, sin haberlo verificado, que el D.S. 017-2012-JUS (uso obligatorio de la verificación biométrica en los oficios notariales) o el Reglamento del notariado prevén esa dispensa. Las demás alternativas deforman los literales b), c) y d), y D no parafrasea ninguno de ellos.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "55"
+   },
+   "chars": 6062
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notario comparación biométrica huellas dactilares no será exigible cuando ya hubiera efectuado verificación en otros instrumentos notariales"
+   },
+   "chars": 7909
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 55 identidad del otorgante literal d) excepcionalmente y por razón justificada notario podrá dar fe de conocimiento suplantación de la identidad"
+   },
+   "chars": 7891
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sistema biométrico notarial obligación no exigible verificación previa de identidad mismo oficio notarial extranjeros Migraciones"
+   },
+   "chars": 8091
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento del Decreto Legislativo del Notariado identidad del otorgante verificación biométrica no es exigible cuando ya se hubiera verificado en instrumentos anteriores"
+   },
+   "chars": 7825
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 5300,
+  "cache_creation_input_tokens": 35298,
+  "cache_read_input_tokens": 71613
+ },
+ "usd": 0.0778,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

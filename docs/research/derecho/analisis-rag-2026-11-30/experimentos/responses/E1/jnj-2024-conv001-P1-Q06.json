@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q06",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El proceso es laboral y se rige por la Nueva Ley Procesal del Trabajo (Ley 29497).\n\n- **Regla general (art. 21 NLPT):** las pruebas se ofrecen con la demanda y con la contestación.\n- **Excepción (art. 22 NLPT):** después de esos actos solo pueden ofrecerse medios probatorios sobre hechos nuevos o de los que se haya tomado conocimiento posteriormente. En segunda instancia, la admisión de prueba nueva en la apelación (art. 33 NLPT) está limitada a ese tipo de supuestos. Por eso es falsa la D, que afirma que no hay excepciones.\n- **Aplicación al caso:** el certificado de defunción presentado con la apelación solo puede admitirse si la empresa lo obtuvo recién, es decir, si tomó conocimiento de él o lo consiguió después de la contestación. Por eso es incorrecta la B, que lo excluye sin condición.\n- **Historia clínica:** la A es incorrecta. La historia clínica fue aportada por los familiares, que son los legitimados, y puede usarse como prueba en el proceso.",
+ "usage": {
+  "input_tokens": 546,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1568,
+  "output_tokens_details": {
+   "thinking_tokens": 1156
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1156,
+ "stop_reason": "end_turn"
+}

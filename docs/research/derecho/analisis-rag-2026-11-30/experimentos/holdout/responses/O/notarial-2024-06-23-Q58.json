@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q58",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma aplicable:** Código Civil peruano, Libro VII, Sección Segunda, Título XVII (\"Juego y Apuesta\"), artículo 1942.\n\nEl artículo 1942 regula el juego y la apuesta permitidos, es decir, los que tienen carácter deportivo, son de naturaleza física o intelectual y no contravienen las leyes, la moral ni las buenas costumbres. Estos dan acción para exigir el pago. A la vez, la norma faculta al juez a **reducir equitativamente el monto de la deuda cuando resulte excesivo en relación con la situación económica del perdedor**.\n\n**Por qué se descartan las demás opciones:**\n- **A:** el parámetro de la reducción es la situación económica del perdedor, que es quien debe pagar, y no la del ganador.\n- **B y C:** la norma no contempla promedios entre lo ganado y lo perdido ni la suma de los aportes de todos los participantes como criterio de reducción.",
+ "usage": {
+  "input_tokens": 340,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 518,
+  "output_tokens_details": {
+   "thinking_tokens": 176
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 176,
+ "stop_reason": "end_turn"
+}

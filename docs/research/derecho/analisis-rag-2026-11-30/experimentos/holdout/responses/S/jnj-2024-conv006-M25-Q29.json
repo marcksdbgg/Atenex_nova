@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M25-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El Decreto Legislativo 1373, Ley sobre extinción de dominio, regula la competencia judicial en su artículo 7 (cito el número de memoria, así que conviene verificarlo en el texto). La norma establece lo siguiente:\n\n- Es competente el Juez Especializado en Extinción de Dominio del distrito judicial donde se ubica el bien. Esto respalda la alternativa A.\n- Si hay bienes en distintos distritos judiciales, es competente el juez del distrito donde se inició la **primera** indagación del Ministerio Público, no la última. Esto respalda la alternativa D.\n- Si después de iniciado el proceso se conocen otros bienes vinculados, ubicados en otros lugares, mantiene la competencia el juez que conoce la primera demanda. Esto respalda la alternativa C.\n\nLa alternativa B contradice ese criterio, porque atribuye la competencia al distrito de la \"última\" indagación. Por eso es la incorrecta.",
+ "usage": {
+  "input_tokens": 827,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 945,
+  "output_tokens_details": {
+   "thinking_tokens": 597
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 597,
+ "stop_reason": "end_turn"
+}

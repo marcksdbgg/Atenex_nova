@@ -1,0 +1,32 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q26",
+ "text": "Respuesta: D\n\n- **Ley 30077, art. 23.1.f.** Si un delito de la ley se comete en ejercicio de la actividad de una persona jurídica, o valiéndose de su estructura para favorecerlo, facilitarlo o encubrirlo, el juez puede imponer como consecuencia accesoria la «disolución de la persona jurídica». Las empresas de fachada del caso, creadas expresamente para encubrir la actividad criminal, encajan en ese supuesto. El art. 23.3 remite además a los criterios del art. 105-A del Código Penal.\n- **A y C son incorrectas.** El art. 1 de la Ley 30424 limita las medidas administrativas del art. 5 (disolución, clausura) a los delitos de los arts. 384, 397, 397-A, 398 y 400 del Código Penal, a los arts. 1 a 4 del D. Leg. 1106 (lavado de activos) y al art. 4-A del D. Ley 25475. El caso trata de organización criminal y venta de autopartes de procedencia ilícita, que no figuran en ese catálogo. Esto lo verifiqué solo con el texto del art. 1 de la Ley 30424, sin buscar jurisprudencia ni normas posteriores que lo hayan ampliado.\n- **B es la alternativa más discutible.** El art. 105 del Código Penal sí prevé la clausura temporal, hasta cinco años, como consecuencia accesoria general. Pero para los delitos de crimen organizado rige la norma especial, el art. 23 de la Ley 30077. Esta solo contempla la clausura definitiva de locales, no la temporal. La clave más probable es D, porque la alternativa se apoya en la norma específica.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30077",
+    "numero": "23"
+   },
+   "chars": 2274
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30424",
+    "numero": "1"
+   },
+   "chars": 665
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1562,
+  "cache_creation_input_tokens": 19068,
+  "cache_read_input_tokens": 17657
+ },
+ "usd": 0.0334,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

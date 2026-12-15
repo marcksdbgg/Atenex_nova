@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q29",
+ "text": "Respuesta: A\n\nEsta respuesta se apoya en una lectura de las normas y en una inferencia sobre cómo se razona la carga de la prueba. No encontré jurisprudencia ni un artículo que diga expresamente que el refrigerio no registrado se tiene como jornada.\n\n**Fundamento:**\n- El refrigerio de 45 minutos como mínimo no forma parte de la jornada ni del horario de trabajo, salvo pacto distinto (art. 7 del TUO del D. Leg. 854, D.S. 007-2002-TR; art. 15 del D.S. 008-2002-TR).\n- El registro de control de asistencia debe consignar, además de la hora de ingreso y salida, «las horas y minutos de permanencia fuera de la jornada de trabajo» (art. 2 del D.S. 004-2006-TR, modificado por el D.S. 011-2006-TR). Como la empresa sostiene que el refrigerio está fuera de la jornada, debió consignarlo. Esta lectura de «permanencia fuera de la jornada» es interpretativa, porque la norma se dirige sobre todo al sobretiempo.\n- El empleador debe conservar el registro cinco años y ponerlo a disposición del trabajador (arts. 5 y 6 del mismo decreto). Además, le corresponde probar el cumplimiento de las normas legales y de sus obligaciones (art. 23.4.a de la Ley 29497).\n- Si no registró el refrigerio, la empresa no puede probar que el trabajador lo gozó. Lo que dijo haber leído en LinkedIn no sustituye a la norma. Por eso, el tiempo no registrado se tiene como parte de la jornada.\n\n**Por qué no las otras:**\n- **B** es incorrecta: el registro debe incluir el tiempo fuera de la jornada, y el refrigerio lo es según la tesis de la empresa.\n- **C** es incorrecta: el mínimo legal es de 45 minutos, no de 30 (art. 7 del D.S. 007-2002-TR).\n- **D** es una regla tradicional, pero aquí no resuelve el caso. El sobretiempo prestado se entiende autorizado tácitamente (art. 9 del D.S. 007-2002-TR y art. 22 del D.S. 008-2002-TR). La carga probatoria sobre el cumplimiento de las normas recae en el empleador (art. 23.4 de la Ley 29497). La deficiencia del registro no impide el pago si el trabajador acredita el sobretiempo por otros medios (art. 10-A del D.S. 007-2002-TR, tal como lo recuperó la búsqueda).",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Supremo 004-2006-TR registro de control de asistencia refrigerio horas y minutos de permanencia fuera de la jornada"
+   },
+   "chars": 8488
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "refrigerio no forma parte de la jornada 45 minutos registro de asistencia presunción sobretiempo"
+   },
+   "chars": 8384
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "\"Artículo 7.- Presunciones\" Si el trabajador se encuentra en el centro de trabajo registro de control de asistencia no consigna permanencia fuera de la jornada"
+   },
+   "chars": 8505
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "trabajo en sobretiempo debe ser acreditado carga de la prueba horas extras no se presumen casación laboral registro de asistencia"
+   },
+   "chars": 7783
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Artículo 10-A registro de sobretiempo deficiencia del sistema de registro no impide el pago del sobretiempo"
+   },
+   "chars": 8301
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 6025,
+  "cache_creation_input_tokens": 38330,
+  "cache_read_input_tokens": 70692
+ },
+ "usd": 0.0851,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

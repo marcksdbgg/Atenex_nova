@@ -1,0 +1,23 @@
+{
+ "case_id": "jnj-2024-conv001-P8-Q27",
+ "text": "Respuesta: B\n\n- **Causal vigente.** El art. 7 inc. 2 del Nuevo Código Procesal Constitucional (Ley 31307) mantiene la improcedencia del amparo cuando existe una vía procedimental específica igualmente satisfactoria. El análisis B, que sostenía lo contrario, es erróneo. El texto del artículo trae esa causal. El amparo es residual según el precedente Elgo Ríos (STC 02383-2013-PA/TC, fs. 12-17). La vía ordinaria debe ser idónea y no debe haber riesgo de irreparabilidad ni necesidad de tutela urgente.\n- **Vía ordinaria aplicable.** La revocatoria de la autorización y la orden de demolición son actos administrativos. Son impugnables en el proceso contencioso administrativo según el art. 148 de la Constitución y los arts. 1 y 4, incs. 1 y 4, del TUO de la Ley 27584. Ese proceso permite pedir la nulidad del acto y medidas cautelares contra la demolición.\n- **Agotamiento de la vía administrativa.** El acto proviene de la Alcaldía, que es la más alta autoridad administrativa de la municipalidad. Por eso agota la vía administrativa (art. 50 de la Ley 27972, que cito de memoria sin haberlo consultado en las herramientas). Se puede demandar directamente en el contencioso administrativo.\n- **Descarte de las demás.** C es incorrecta porque la reconsideración es facultativa y la vía ya está agotada. A es incorrecta porque alegar la propiedad o una amenaza inminente no basta si existe una vía igualmente satisfactoria. D es contradictoria: si el contencioso administrativo es igualmente satisfactorio, el amparo es improcedente conforme al art. 7.2.\n\nQueda una duda: la demolición inminente podría invocarse como riesgo de irreparabilidad. Pero la pregunta apunta al criterio de la vía igualmente satisfactoria y al acto de la más alta autoridad, que es lo que recoge B.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "amparo vía igualmente satisfactoria proceso contencioso administrativo Elgo Ríos artículo 7 inciso 2 Código Procesal Constitucional demolición"
+   },
+   "chars": 7475
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1252,
+  "cache_creation_input_tokens": 21104,
+  "cache_read_input_tokens": 17480
+ },
+ "usd": 0.0344,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

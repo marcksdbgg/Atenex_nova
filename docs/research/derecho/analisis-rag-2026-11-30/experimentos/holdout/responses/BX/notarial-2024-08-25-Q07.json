@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q07",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **D es correcta.** El art. 1138 regula la pérdida del bien cierto hasta su entrega en tres supuestos. Si se pierde por culpa del deudor (inc. 1), por culpa del acreedor (inc. 3) o sin culpa de las partes (inc. 5), la obligación del deudor queda resuelta en los tres casos. Lo que cambia es la consecuencia sobre la contraprestación y la indemnización [a1][p1].\n- **A es incorrecta.** El art. 1138 se refiere solo a las obligaciones de dar bienes ciertos. En los bienes inciertos, antes de la individualización el deudor no puede eximirse de entregar invocando la pérdida sin su culpa (art. 1146). Las reglas de los bienes ciertos se aplican solo después de la elección (art. 1147) [p8].\n- **B es incorrecta.** Si el bien se pierde sin culpa de las partes, el deudor pierde el derecho a la contraprestación (art. 1138 inc. 5) [a1].\n- **C es incorrecta.** Si el bien se pierde por culpa del deudor, su obligación sí queda resuelta, y además responde por la indemnización (art. 1138 inc. 1) [a1].",
+ "usage": {
+  "input_tokens": 13732,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 705,
+  "output_tokens_details": {
+   "thinking_tokens": 272
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 272,
+ "stop_reason": "end_turn"
+}

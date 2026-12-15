@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q34",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Prueba indirecta (prueba indiciaria o circunstancial).**\n\nEn los delitos contra la administración pública, como la colusión del art. 384 del Código Penal, el acuerdo entre funcionario y particular es clandestino. Rara vez existe prueba directa del pacto, como un documento o un testigo presencial. Por eso la acreditación suele construirse con indicios. En el caso:\n- la amistad cercana entre el alcalde y los representantes de la empresa;\n- el trato diferenciado en los requisitos de postulación;\n- las adendas que extienden plazos en favor de la contratista;\n- el cobro de peaje sin obra culminada;\n- el perjuicio económico al municipio.\n\n**Sustento normativo:**\n- **Código Procesal Penal (D. Leg. 957), art. 158.3:** admite la prueba por indicios. Exige que el indicio esté probado, que la inferencia se base en las reglas de la lógica, la ciencia o la experiencia, y que los indicios contingentes sean plurales, concordantes y convergentes, sin contraindicios consistentes.\n- **Jurisprudencia:**\n  - Recurso de Nulidad N.° 1912-2005-Piura, declarado precedente vinculante por el Acuerdo Plenario N.° 1-2006/ESV-22, que fija los requisitos de la prueba indiciaria.\n  - STC Exp. N.° 00728-2008-PHC/TC, que establece el deber de motivar la prueba indiciaria.\n  - La Corte Suprema ha reiterado que la concertación en la colusión se acredita normalmente mediante prueba indiciaria.",
+ "usage": {
+  "input_tokens": 557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 782,
+  "output_tokens_details": {
+   "thinking_tokens": 213
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 213,
+ "stop_reason": "end_turn"
+}

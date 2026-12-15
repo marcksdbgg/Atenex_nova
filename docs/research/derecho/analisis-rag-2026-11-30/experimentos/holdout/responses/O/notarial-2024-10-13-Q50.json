@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q50",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El artículo 6 del Código Penal peruano (Decreto Legislativo N.° 635) establece como **regla general** que *\"la Ley Penal aplicable es la vigente en el momento de la comisión del hecho punible\"* (principio *tempus regit actum*). Esto concuerda con el principio de legalidad del artículo 2, inciso 24, literal d) de la Constitución y del artículo II del Título Preliminar del Código Penal.\n\n**Por qué no las demás:**\n- **B)** La aplicación de la ley más favorable al reo es la **excepción** a esa regla (retroactividad o ultraactividad benigna). La recogen el mismo artículo 6 (\"No obstante, se aplicará la más favorable al reo…\"), el artículo 7 del Código Penal y el artículo 103 de la Constitución. No es la regla general.\n- **C)** La ley derogada solo puede aplicarse por ultraactividad cuando resulta más favorable, lo que es también un supuesto excepcional.\n- **D)** La ley penal en blanco es una técnica legislativa de remisión normativa. No es un criterio de aplicación temporal.",
+ "usage": {
+  "input_tokens": 247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 510,
+  "output_tokens_details": {
+   "thinking_tokens": 107
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 107,
+ "stop_reason": "end_turn"
+}

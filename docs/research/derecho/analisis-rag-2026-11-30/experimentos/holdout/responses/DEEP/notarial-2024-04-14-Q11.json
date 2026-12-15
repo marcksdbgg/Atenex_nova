@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-04-14-Q11",
+ "text": "Respuesta: D\n\nNo pude recuperar el texto literal de la Ley 30313 con las herramientas. La búsqueda solo devolvió la Directiva SUNARP sobre bloqueo por presunta falsificación, que no regula este punto. Elijo D por mi conocimiento de la norma y por descarte, y la parte de D sobre el recurso me es la menos segura.\n\n- **Norma:** Ley 30313, en su artículo sobre cancelación del asiento registral por suplantación de identidad o falsificación de documentación, y su reglamento (D.S. 010-2016-JUS).\n- **A es incorrecta.** Quien resuelve la cancelación es el jefe zonal de la Oficina Registral de la SUNARP, no el notario. El notario solo comunica la falsedad o suplantación.\n- **B es incorrecta.** La solicitud la presentan quienes emitieron o acreditan el documento (notario, cónsul, juez, funcionario público o árbitro), no \"el presentante\".\n- **C es incorrecta.** La responsabilidad recae en quien emitió el documento que sustenta la cancelación, que puede ser un notario, juez, funcionario público o árbitro. Atribuirla solo al notario distorsiona la regla.\n- **D es correcta.** Recuerdo que la decisión del jefe zonal es impugnable en sede administrativa ante el Superintendente Nacional. Esa vía protege al titular registral afectado por la cancelación.\n\nLa discrepancia del Análisis B (que la decisión sería irrecurrible) parece confundir esta regla con la Directiva de bloqueo, donde la denegatoria de la anotación sí es irrecurrible.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 cancelación del asiento registral por suplantación de identidad o falsificación de documentos jefe zonal"
+   },
+   "chars": 8432
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "decisión del jefe zonal que dispone la cancelación del asiento registral es irrecurrible en sede administrativa"
+   },
+   "chars": 8396
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 artículo 4 cancelación asiento registral exclusiva responsabilidad notario cónsul juez funcionario público árbitro irrecurrible"
+   },
+   "chars": 8165
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de oposición al procedimiento de inscripción registral en trámite y cancelación del asiento registral por suplantación de identidad"
+   },
+   "chars": 8194
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "jefe zonal competente para resolver solicitudes de cancelación de asientos registrales por presunta suplantación de identidad o falsificación de documentos notariales, jurisdiccionales o administrativos"
+   },
+   "chars": 8439
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 5683,
+  "cache_creation_input_tokens": 34395,
+  "cache_read_input_tokens": 67514
+ },
+ "usd": 0.0782,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

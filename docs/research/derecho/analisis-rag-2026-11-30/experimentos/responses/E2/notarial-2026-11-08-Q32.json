@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q32",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación (Código Civil peruano, Libro VII, Título IX \"Lesión\", arts. 1447 a 1456):**\n\n- **Art. 1447 CC.** El remedio principal del lesionado es la **acción rescisoria**. Procede cuando la desproporción entre las prestaciones, al momento de celebrarse el contrato, es mayor de las dos quintas partes. Además, la desproporción debe resultar del aprovechamiento, por uno de los contratantes, de la necesidad apremiante del otro.\n- **Art. 1452 CC.** Solo **por excepción** el lesionado puede demandar el **reajuste del valor**. Ocurre cuando es imposible que el demandado devuelva la prestación recibida. En ese caso procede el reintegro de la diferencia de valor para restablecer el equilibrio patrimonial.\n- **Art. 1450 CC.** El demandado, por su parte, puede evitar la rescisión si consigna el reajuste del valor. Esto confirma que el reajuste funciona como alternativa a la rescisión.\n\n**Por qué se descartan las demás:**\n\n- **A)** La lesión no genera nulidad absoluta, sino rescisión, que deja sin efecto el contrato por una causal existente al momento de celebrarlo (art. 1370 CC).\n- **C)** La resolución (art. 1371 CC) responde a causales sobrevinientes, no a la lesión. Tampoco existe una opción libre entre resolución y nulidad.\n- **D)** La ley no limita al lesionado a la indemnización por daños y perjuicios.",
+ "usage": {
+  "input_tokens": 321,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1184,
+  "output_tokens_details": {
+   "thinking_tokens": 636
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 636,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q08",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Concepto de remuneración.** El art. 6 del TUO de la Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR) define la remuneración como todo lo que el trabajador recibe por sus servicios, en dinero o en especie, siempre que sea de su libre disposición. Su art. 7 y el art. 19 del TUO de la Ley de CTS (D.S. 001-97-TR) enumeran los conceptos no remunerativos.\n- **Computabilidad.** Que un concepto sea remunerativo no significa que cuente para todos los beneficios. Además de ser remunerativo, debe cumplir el requisito de regularidad o habitualidad:\n  - Para la CTS, el art. 16 del D.S. 001-97-TR computa las cantidades que el trabajador percibe \"regularmente\". Allí se precisa que es regular lo percibido habitualmente y, para las remuneraciones variables, lo percibido al menos tres meses en cada período de seis.\n  - Para las gratificaciones, el art. 3 de la Ley 27735 exige igualmente que las cantidades se perciban regularmente.\n- **Por qué fallan las demás alternativas:**\n  - A) es falsa porque un concepto remunerativo ocasional no es computable.\n  - C) es falsa porque ninguna norma prohíbe que un concepto no remunerativo, como la movilidad o las condiciones de trabajo del art. 19 de la Ley de CTS, se entregue de forma periódica.\n  - D) es falsa porque la naturaleza no remunerativa depende de la ley (arts. 19 y 20 de la Ley de CTS) y no del paso del tiempo.",
+ "usage": {
+  "input_tokens": 592,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2566,
+  "output_tokens_details": {
+   "thinking_tokens": 1973
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1973,
+ "stop_reason": "end_turn"
+}

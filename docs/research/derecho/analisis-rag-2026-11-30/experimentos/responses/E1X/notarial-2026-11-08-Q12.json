@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q12",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El Decreto Legislativo N.º 1049, Ley del Notariado, regula la estructura de la escritura pública en los artículos 54 a 57. El artículo 54 la divide en introducción, cuerpo y conclusión. Según cito de memoria, el artículo 57 dispone que la conclusión comprende, entre otros elementos, la constancia de la lectura, la facultad de los otorgantes de **modificar o hacer indicaciones antes de ratificar el instrumento**, la ratificación y las firmas. Por eso la alternativa B es la que corresponde a la conclusión.\n\nLas demás alternativas corresponden a otras partes del instrumento:\n- **A y C** (nombres, nacionalidad, estado civil, domicilio, profesión, y si actúan por derecho propio o en representación) son datos de la **introducción** (art. 55).\n- **D** (intervención del intérprete cuando el otorgante ignora el idioma) es una mención propia de la **introducción** y de las formalidades de otorgamiento, no una facultad de los otorgantes en la conclusión.\n\nNo pude contrastar el texto vigente a la fecha del examen, así que conviene verificar la numeración exacta del artículo 57 en la norma actualizada.",
+ "usage": {
+  "input_tokens": 297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1545,
+  "output_tokens_details": {
+   "thinking_tokens": 1110
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1110,
+ "stop_reason": "end_turn"
+}

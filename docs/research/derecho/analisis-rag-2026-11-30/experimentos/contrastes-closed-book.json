@@ -1,0 +1,98 @@
+{
+ "E1-SONNET-0": {
+  "diff_pp": 7.1,
+  "ic95": [
+   3.8,
+   10.8
+  ],
+  "solo_A/solo_B": [
+   16,
+   1
+  ],
+  "mcnemar_p": 0.00027
+ },
+ "E1-ATX-SONNET": {
+  "diff_pp": 6.6,
+  "ic95": [
+   2.4,
+   11.3
+  ],
+  "solo_A/solo_B": [
+   20,
+   6
+  ],
+  "mcnemar_p": 0.0094
+ },
+ "E1-CHAT-GPT-0": {
+  "diff_pp": -1.9,
+  "ic95": [
+   -4.7,
+   0.9
+  ],
+  "solo_A/solo_B": [
+   3,
+   7
+  ],
+  "mcnemar_p": 0.34
+ },
+ "E1-CHAT-CL-0": {
+  "diff_pp": -0.9,
+  "ic95": [
+   -3.8,
+   1.4
+  ],
+  "solo_A/solo_B": [
+   3,
+   5
+  ],
+  "mcnemar_p": 0.73
+ },
+ "E2-SONNET-0": {
+  "diff_pp": 8.5,
+  "ic95": [
+   4.2,
+   13.2
+  ],
+  "solo_A/solo_B": [
+   22,
+   4
+  ],
+  "mcnemar_p": 0.00053
+ },
+ "E2-ATX-SONNET": {
+  "diff_pp": 8.0,
+  "ic95": [
+   3.3,
+   12.7
+  ],
+  "solo_A/solo_B": [
+   23,
+   6
+  ],
+  "mcnemar_p": 0.0023
+ },
+ "E2-CHAT-GPT-0": {
+  "diff_pp": -0.5,
+  "ic95": [
+   -3.3,
+   2.4
+  ],
+  "solo_A/solo_B": [
+   4,
+   5
+  ],
+  "mcnemar_p": 1.0
+ },
+ "E2-CHAT-CL-0": {
+  "diff_pp": 0.5,
+  "ic95": [
+   -1.4,
+   2.4
+  ],
+  "solo_A/solo_B": [
+   3,
+   2
+  ],
+  "mcnemar_p": 1.0
+ }
+}

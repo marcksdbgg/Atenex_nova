@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q38",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 120 de la Ley General de Sociedades regula la junta universal. Exige dos requisitos a la vez:\n- Que estén presentes accionistas que representen la totalidad de las acciones suscritas con derecho a voto.\n- Que acepten por unanimidad la celebración de la junta y los asuntos que se proponga tratar [a1][p10].\n\nContraste con las alternativas:\n- **A) Incorrecta.** El artículo no admite un umbral del 90 %; exige el 100 % de las acciones con derecho a voto. Tampoco depende de avisos publicados, porque la junta universal opera sin convocatoria previa [a1].\n- **B) Incorrecta.** La presencia de todos los accionistas con voto no basta para que la junta quede instalada de forma automática. Además hace falta el acuerdo unánime de celebrarla y de tratar los asuntos propuestos [a1].\n- **C) Correcta.** Resume los dos requisitos del artículo 120: presencia de todos los titulares con voto y acuerdo unánime sobre la celebración y la agenda [a1].\n- **D) Incorrecta.** El artículo solo exige la presencia de las acciones con derecho a voto. Las acciones sin voto no cuentan para el quórum de las juntas generales (art. 94 LGS) [a1][p21].",
+ "usage": {
+  "input_tokens": 12463,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 621,
+  "output_tokens_details": {
+   "thinking_tokens": 158
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 158,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q04",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nSe celebraron dos contratos distintos:\n\n1. **Contrato de trabajo entre el dueño de la fábrica y José.** El empleador asegura a José que una compañía de seguros, que no es parte de ese contrato, pagará la renta a Graciela. Esto es una promesa del hecho de un tercero. El promitente (el empleador) queda obligado a indemnizar al otro contratante si el tercero no cumple el hecho prometido (art. 1470 CC) [a1]. Para hacer posible el cumplimiento, el empleador contrata luego con la aseguradora.\n\n2. **Contrato entre el dueño de la fábrica y la compañía de seguros.** La aseguradora (promitente) se obliga frente al empleador (estipulante) a pagar una prestación en beneficio de Graciela, que es una tercera persona. Esto es un contrato en favor de tercero. El estipulante tiene interés propio, pues necesita cumplir lo ofrecido a José (art. 1457 CC) [a2].\n\nNo hay contrato por persona a nombrar. Esa figura exige que una parte se reserve la facultad de nombrar después a un tercero que asuma los derechos y obligaciones del contrato (arts. 1473 y ss.) [a3]. Aquí nadie se reservó esa facultad y Graciela no sustituye a ninguna de las partes. Quedan descartadas las alternativas A y C, y la D, porque B sí es correcta.",
+ "usage": {
+  "input_tokens": 13799,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1056,
+  "output_tokens_details": {
+   "thinking_tokens": 555
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 555,
+ "stop_reason": "end_turn",
+ "latency_s": 8.8
+}

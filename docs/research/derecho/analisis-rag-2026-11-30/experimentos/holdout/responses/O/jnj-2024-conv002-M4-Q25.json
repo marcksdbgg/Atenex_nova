@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M4-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación:**\n\n- **Norma aplicable:** El Código Penal peruano, artículo 319 (Genocidio, Título XIV-A, Delitos contra la Humanidad), sanciona con pena privativa de libertad no menor de veinte años a quien, *con la intención de destruir, total o parcialmente, a un grupo nacional, étnico, social o religioso*, realiza, entre otros actos, la **matanza de miembros del grupo** (inciso 1).\n\n- **Aplicación al caso:**\n  - Los mashco piro son un **grupo étnico** en situación de aislamiento, protegidos además por la Ley N.° 28736 (Ley para la protección de pueblos indígenas u originarios en situación de aislamiento y contacto inicial).\n  - Los agentes del orden mataron a **50 varones** de esa etnia, lo que constituye la \"matanza de miembros del grupo\".\n  - Se trata de una parte sustancial de un pueblo muy reducido, lo que permite inferir la intención de destruirlo, al menos parcialmente.\n  - Por el principio de especialidad, el genocidio desplaza al homicidio agravado (art. 108 CP). Por eso la alternativa **A** no es la correcta.\n\n- **Por qué se descartan C y D:**\n  - **C:** No hay legítima defensa (art. 20.3 CP). Falta una agresión ilegítima actual, porque los indígenas solo regresaron a la comunidad una semana después y no consta que atacaran. Tampoco hay necesidad racional del medio: disparar a matar a 50 personas que pedían alimentos es desproporcionado.\n  - **D:** La discriminación (art. 323 CP) es un tipo menor que no abarca la eliminación física de miembros de un grupo étnico.",
+ "usage": {
+  "input_tokens": 702,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 865,
+  "output_tokens_details": {
+   "thinking_tokens": 247
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 247,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2024-08-25-Q33",
+ "text": "Respuesta: C\n\nEl punto decisivo es el artículo 218.2.a) del TUO de la Ley 27444 (D.S. 004-2019-JUS). Agota la vía administrativa el acto «respecto del cual no proceda legalmente impugnación ante una autoridad u órgano jerárquicamente superior». En ese caso el administrado puede ir directamente al contencioso-administrativo (art. 218.1 de la misma ley y art. 148 de la Constitución).\n\n- **A es incorrecta.** El recurso de reconsideración es facultativo. El propio art. 218.2.a) lo trata como una opción del interesado, así que no es obligatorio para agotar la vía.\n- **B es incorrecta.** La falta de motivación es un vicio del acto. No figura entre los supuestos del art. 218.2 ni entre las excepciones al agotamiento del art. 20 del TUO de la Ley 27584 (que son las que muestran los artículos localizados).\n- **D es incorrecta,** porque B lo es.\n- **C es la única coherente con el art. 218.2.a).** Recoge exactamente la regla de que la resolución de un órgano sin superior jerárquico agota por sí sola la vía.\n\n**Duda sobre el enunciado.** El texto dice que el órgano «tiene» superior jerárquico, y eso contradice la premisa de C. Si se lee literalmente, la respuesta correcta sería «sí, debe agotar la vía mediante apelación» (art. 218.2.b), y ninguna alternativa la recoge: A habla de reconsideración y C parte de que no hay superior.\n\nElijo C porque las cuatro alternativas parecen construidas para un órgano sin superior jerárquico, y el enunciado probablemente contiene un error de redacción («tiene» por «no tiene»). Esta lectura es una inferencia mía y no la pude comprobar con las fuentes.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPAG",
+    "numero": "228"
+   },
+   "chars": 1654
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPAG",
+    "numero": "218"
+   },
+   "chars": 1822
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "agotamiento de la vía administrativa órgano sin superior jerárquico acto que agota la vía contencioso administrativo licencia de funcionamiento"
+   },
+   "chars": 7653
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3487,
+  "cache_creation_input_tokens": 22200,
+  "cache_read_input_tokens": 16677
+ },
+ "usd": 0.0469,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

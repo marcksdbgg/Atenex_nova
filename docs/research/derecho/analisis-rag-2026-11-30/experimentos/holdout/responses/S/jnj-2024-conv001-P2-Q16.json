@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q16",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n- La apelación no puede agravar la sanción. Cuando el administrado impugna, la resolución que resuelve el recurso no puede imponer una sanción más grave. Es la prohibición de *reformatio in peius*, recogida en el TUO de la Ley 27444 (D.S. 004-2019-JUS), en las reglas de la resolución del procedimiento sancionador y en el art. 227 sobre resolución de recursos. La misma regla se deriva del debido procedimiento (art. 248.2 TUO LPAG; art. 139.3 Constitución).\n- El Tribunal añadió un hecho nuevo, el incumplimiento del número de capacitaciones, que la primera instancia no imputó ni sancionó. Con ello vulneró el derecho de defensa, la tipicidad y la separación entre órgano instructor y órgano sancionador, porque el administrado no pudo presentar descargos ni contradecir ese cargo. También elevó la multa de 300 a 1000 UIT.\n- El proceso contencioso-administrativo sí es procedente. Las resoluciones del Tribunal de Fiscalización Laboral de SUNAFIL agotan la vía administrativa (Ley 29981 y su reglamento, D.S. 004-2017-TR). No hay que acudir al MTPE (se descarta C). Además, el art. 1 del TUO de la Ley 27584 (D.S. 011-2019-JUS) permite al juez controlar la legitimidad de la actuación administrativa.\n- El juez no traslada la carga de la prueba al administrado para que desvirtúe una imputación nueva e ilegítima (se descarta D).\n- Solo es nulo el extremo viciado, es decir, el agravamiento por capacitaciones. Subsisten las infracciones originalmente imputadas y sancionadas, que sí fueron debatidas (se descarta B). Por eso procede una demanda fundada que anule solo ese extremo.",
+ "usage": {
+  "input_tokens": 768,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2484,
+  "output_tokens_details": {
+   "thinking_tokens": 1808
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1808,
+ "stop_reason": "end_turn"
+}

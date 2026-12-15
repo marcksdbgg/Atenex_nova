@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q19",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma decisiva:** artículo 1972 del Código Civil, frente al artículo 1973.\n\n- **A es la incorrecta.** El artículo 1972 dispone que, ante caso fortuito o fuerza mayor, hecho determinante de tercero o imprudencia de la víctima, el autor «no está obligado a la reparación». La fractura causal no limita la responsabilidad del agente de la causa inicial: la excluye por completo, porque el daño se atribuye solo a la causa ajena. La limitación, es decir, la reducción de la indemnización, corresponde a la concausa del artículo 1973. Es la figura con la que esta alternativa busca confundir.\n- **B es correcta.** La fractura supone un conflicto entre una causa inicial (la conducta del presunto agente) y una causa ajena que produce el daño.\n- **C es aceptable.** El daño se imputa a la causa ajena y, por tanto, a su autor cuando lo hay: el tercero responde, o la víctima soporta su propio daño. Es la consecuencia lógica de desplazar la imputación causal, aunque no exista autor en el caso fortuito.\n- **D es correcta.** La fractura opera en el elemento de la relación de causalidad de la responsabilidad civil, no en el factor de atribución.",
+ "usage": {
+  "input_tokens": 13960,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 982,
+  "output_tokens_details": {
+   "thinking_tokens": 535
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 535,
+ "stop_reason": "end_turn"
+}

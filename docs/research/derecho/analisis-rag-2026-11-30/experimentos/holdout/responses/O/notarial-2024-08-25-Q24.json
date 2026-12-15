@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q24",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación (Código Civil peruano, Libro IV – Derecho de Sucesiones):**\n\n- **A) Correcta.** La colación (arts. 831 a 843 CC) sirve para restituir a la masa hereditaria, como anticipo de herencia, lo que los herederos forzosos recibieron en vida del causante. Así se iguala a los coherederos al momento de partir, por lo que es una operación de la partición. En cambio, la computación de lo donado y su imputación sirven para fijar y calcular la legítima y la porción disponible (arts. 723 a 725 y 1629 CC). Por eso pertenecen a la regulación de las legítimas.\n\n- **B) Incorrecta.** El art. 831 CC limita la colación a las liberalidades recibidas por los **herederos forzosos**. No alcanza a \"otros parientes\" no forzosos.\n\n- **C) Incorrecta.** La colación no es de *ius cogens*: es dispensable por voluntad del causante, aunque dentro de los límites de la porción disponible (art. 1629 CC). Lo que sí es imperativo es la intangibilidad de la legítima, que la computación e imputación protegen.\n\n- **D) Incorrecta.** El fundamento de la colación es **subjetivo**: se basa en la voluntad presunta del causante de no favorecer a un heredero forzoso sobre otro, salvo dispensa expresa. No tiene un fundamento objetivo.",
+ "usage": {
+  "input_tokens": 327,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 949,
+  "output_tokens_details": {
+   "thinking_tokens": 449
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 449,
+ "stop_reason": "end_turn"
+}

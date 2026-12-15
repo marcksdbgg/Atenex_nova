@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q22",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa simulación absoluta es una causal de nulidad del acto jurídico, según el art. 219 inc. 5 del Código Civil, que declara nulo el acto que \"adolezca de simulación absoluta\" [a3]. El art. 190 la define como aparentar celebrar un acto cuando no existe realmente voluntad para celebrarlo [a2].\n\nEl art. 2001 inc. 1 del Código Civil establece que prescribe \"a los diez años […] la acción de nulidad del acto jurídico\" [a1]. Los dos años del inc. 4 corresponden a la anulabilidad, la revocatoria y la responsabilidad extracontractual, no a la nulidad [a1]. Los 7 años del inc. 2 se refieren a la acción de daños derivados de la violación de un acto simulado, y no a la nulidad misma [a1].\n\nEl plazo aplicable a la acción de nulidad por simulación absoluta es, por tanto, de 10 años.",
+ "usage": {
+  "input_tokens": 13401,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 437,
+  "output_tokens_details": {
+   "thinking_tokens": 104
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 104,
+ "stop_reason": "end_turn"
+}
