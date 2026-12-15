@@ -2,6 +2,7 @@
 
 import logging
 from collections.abc import Callable
+from dataclasses import dataclass
 from typing import Any
 from urllib.parse import urlparse
 
@@ -10,6 +11,7 @@ from atenex_nova.application.policies.token_budget_policy import TokenBudgetPoli
 from atenex_nova.domain.entities.chunk import Chunk
 from atenex_nova.domain.entities.document_node import DocumentNode
 from atenex_nova.domain.entities.job import Job
+from atenex_nova.domain.services.normative_units import article_label, heading_path_article
 from atenex_nova.domain.value_objects.identifiers import DocumentStatus, JobType, new_id
 from atenex_nova.infrastructure.db.repositories.sql_chunk_repo import SqlChunkRepository
 from atenex_nova.infrastructure.db.repositories.sql_collection_repo import SqlCollectionRepository
@@ -19,7 +21,11 @@ from atenex_nova.infrastructure.db.repositories.sql_node_repo import SqlDocument
 from atenex_nova.infrastructure.db.repositories.sql_proposition_repo import SqlPropositionRepository
 from atenex_nova.infrastructure.db.repositories.sql_relation_repo import SqlRelationRepository
 from atenex_nova.infrastructure.db.repositories.sql_summary_repo import SqlSummaryRepository
-from atenex_nova.infrastructure.embeddings.bm25_encoder import StableSparseEncoder
+from atenex_nova.infrastructure.embeddings.bm25_encoder import (
+    StableSparseEncoder,
+    select_sparse_encoder,
+    sparse_collection_options,
+)
 from atenex_nova.infrastructure.embeddings.embedding_adapter import EmbeddingGemmaAdapter
 from atenex_nova.infrastructure.qdrant.qdrant_adapter import QdrantAdapter, QdrantDocument
 from atenex_nova.shared.config.settings import get_settings
@@ -37,8 +43,16 @@ def build_document_chunks(
     min_tokens: int,
     max_tokens: int,
     overlap_tokens: int,
+    article_units: bool = False,
 ) -> list[Chunk]:
-    """Build hard-bounded chunks while preserving node-local source spans."""
+    """Build hard-bounded chunks while preserving node-local source spans.
+
+    ``article_units`` (normative corpora, ``chunk_article_units``): an article that fits in one chunk is never split
+    between two (the chunk is closed before the article when the rest of the budget is not enough for it), the
+    heading «Artículo N.-» is written back into the chunk text when the parser moved it to ``heading_path``, and the
+    articles of each chunk are recorded in ``metadata["articles"]`` (including the one a chunk continues).
+    """
+    units = _article_units(nodes, policy) if article_units else {}
     chunks: list[Chunk] = []
     text_parts: list[str] = []
     node_ids: list[str] = []
@@ -47,12 +61,13 @@ def build_document_chunks(
     page_numbers: list[int] = []
     node_types: list[str] = []
     bboxes: list[dict[str, object]] = []
+    articles: list[str] = []
 
     def current_text() -> str:
         return "\n\n".join(text_parts)
 
     def flush() -> None:
-        nonlocal text_parts, node_ids, source_spans, heading_path, page_numbers, node_types, bboxes
+        nonlocal text_parts, node_ids, source_spans, heading_path, page_numbers, node_types, bboxes, articles
         if not text_parts:
             return
         text = current_text()
@@ -78,6 +93,7 @@ def build_document_chunks(
                     "source_spans": list(source_spans),
                     "chunk_max_tokens": max_tokens,
                     "chunk_overlap_tokens": overlap_tokens,
+                    **({"articles": list(articles)} if article_units else {}),
                 },
             )
         )
@@ -88,6 +104,7 @@ def build_document_chunks(
         page_numbers = []
         node_types = []
         bboxes = []
+        articles = []
 
     for node in nodes:
         if node.metadata.get("content_role") == "metadata":
@@ -98,10 +115,17 @@ def build_document_chunks(
         node_text = node.normalized_text or node.raw_text
         if not node_text.strip():
             continue
+        unit = units.get(node.id)
+        # the heading written back into the text takes part of the first segment's budget
+        heading_prefix = unit.heading_prefix if unit is not None and unit.first_node_id == node.id else ""
+        heading_reserve = policy.estimate_tokens(heading_prefix) + 1 if heading_prefix else 0
+        segment_budget = max(1, max_tokens - heading_reserve)
         segments = policy.split_text(
             node_text,
-            max_tokens=max_tokens,
-            overlap_tokens=overlap_tokens,
+            max_tokens=segment_budget,
+            overlap_tokens=(
+                min(overlap_tokens, max(0, segment_budget - 1)) if heading_prefix else overlap_tokens
+            ),
         )
         raw_heading_path = node.metadata.get("heading_path", [])
         candidate_heading_path = (
@@ -111,9 +135,12 @@ def build_document_chunks(
         )
 
         for segment_index, segment in enumerate(segments):
+            segment_text = (
+                f"{heading_prefix}\n{segment.text}" if heading_prefix and segment_index == 0 else segment.text
+            )
             existing_text = current_text()
             candidate_text = (
-                f"{existing_text}\n\n{segment.text}" if existing_text else segment.text
+                f"{existing_text}\n\n{segment_text}" if existing_text else segment_text
             )
             current_tokens = policy.estimate_tokens(existing_text)
             exceeds_budget = policy.estimate_tokens(candidate_text) > max_tokens
@@ -124,10 +151,20 @@ def build_document_chunks(
                 min_tokens=min_tokens,
                 max_tokens=max_tokens,
             )
-            if text_parts and (exceeds_budget or structural_boundary):
+            # An article that fits in a chunk of its own must not be split: close the chunk before it starts.
+            splits_article = (
+                unit is not None
+                and unit.first_node_id == node.id
+                and segment_index == 0
+                and unit.token_count <= max_tokens
+                and policy.estimate_tokens(f"{existing_text}\n\n{unit.text}") > max_tokens
+            )
+            if text_parts and (exceeds_budget or structural_boundary or splits_article):
                 flush()
 
-            text_parts.append(segment.text)
+            text_parts.append(segment_text)
+            if unit is not None and unit.label not in articles:
+                articles.append(unit.label)
             if node.id not in node_ids:
                 node_ids.append(node.id)
             span: dict[str, object] = {
@@ -139,6 +176,9 @@ def build_document_chunks(
                 "overlap_left": segment_index > 0,
                 "source_field": source_field,
             }
+            if heading_prefix and segment_index == 0:
+                # chunk text = heading written back + "\n" + the node slice; the offsets still address the node
+                span["heading_prefix_chars"] = len(heading_prefix) + 1
             for metadata_key in (
                 "source_char_start",
                 "source_char_end",
@@ -163,6 +203,57 @@ def build_document_chunks(
 
     flush()
     return chunks
+
+
+@dataclass(frozen=True, slots=True)
+class _ArticleUnit:
+    """Consecutive nodes of one article: its label, the heading to write back and its size as a single chunk."""
+
+    label: str
+    first_node_id: str
+    heading_prefix: str
+    text: str
+    token_count: int
+
+
+def _article_units(nodes: list[DocumentNode], policy: TokenBudgetPolicy) -> dict[str, _ArticleUnit]:
+    """Article unit of every node that belongs to one (node id -> unit).
+
+    An article starts at a node whose text begins with an article heading, or whose innermost article heading in
+    ``heading_path`` differs from the previous node's (the parser took the heading out of the text). It runs until
+    the next article starts or a structural heading node (title, chapter) interrupts it.
+    """
+    groups: list[tuple[str, str, list[DocumentNode]]] = []  # (label, heading to write back, nodes)
+    current: tuple[str, str, list[DocumentNode]] | None = None
+    for node in nodes:
+        if node.metadata.get("content_role") == "metadata":
+            continue
+        text = node.normalized_text or node.raw_text
+        if not text.strip():
+            continue
+        in_text = article_label(text)
+        raw_path = node.metadata.get("heading_path", [])
+        from_path = heading_path_article(raw_path) if isinstance(raw_path, (list, tuple)) else None
+        if in_text is not None:
+            current = (in_text, "", [node])
+            groups.append(current)
+        elif from_path is not None and (current is None or current[0] != from_path[0]):
+            current = (from_path[0], from_path[1], [node])
+            groups.append(current)
+        elif node.node_type.value == "heading" and from_path is None:
+            current = None  # a structural heading (title, chapter) ends the article
+        elif current is not None and (from_path is None or from_path[0] == current[0]):
+            current[2].append(node)
+        else:
+            current = None
+    units: dict[str, _ArticleUnit] = {}
+    for label, heading, members in groups:
+        body = "\n\n".join(member.normalized_text or member.raw_text for member in members)
+        text = f"{heading}\n{body}" if heading else body
+        unit = _ArticleUnit(label, members[0].id, heading, text, policy.estimate_tokens(text))
+        for member in members:
+            units[member.id] = unit
+    return units
 
 
 class SegmentDocumentJobHandler(BaseJobHandler):
@@ -207,6 +298,7 @@ class SegmentDocumentJobHandler(BaseJobHandler):
                     min_tokens=settings.chunk_min_tokens,
                     max_tokens=settings.chunk_max_tokens,
                     overlap_tokens=settings.chunk_overlap_tokens,
+                    article_units=settings.chunk_article_units,
                 )
 
                 await chunk_repo.create_many(chunks)
@@ -314,13 +406,14 @@ class EmbedDocumentJobHandler(BaseJobHandler):
                         port=qdrant_port,
                         required=settings.qdrant_required,
                     )
-                    sparse_encoder = StableSparseEncoder()
+                    sparse_encoder = select_sparse_encoder(settings, legacy_factory=StableSparseEncoder)
                     collection_name = f"collection_{doc.collection_id}"
                     store_dense_in_qdrant = dense_goes_to_qdrant(settings)
                     await qdrant.init_collection(
                         collection_name,
                         embedder.embedding_dim,
                         dense_enabled=store_dense_in_qdrant,
+                        **sparse_collection_options(settings),
                     )
 
                     vector_docs: list[QdrantDocument] = []

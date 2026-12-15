@@ -59,4 +59,8 @@ def test_history_is_charged_against_the_window_not_a_fixed_limit():
     assert window._prompt_tokens("x" * 300) == 100  # chars3
     anthropic = _answer(Settings(_env_file=None, evidence_budget_mode="window", llm_backend="anthropic",
                                  llm_model="claude-opus-5-5"))
-    assert anthropic._max_prompt_tokens() == 1_000_000 - 4096 - 8000  # answer reserve + thinking headroom
+    # the reserve is the larger of answer reserve + thinking headroom and the absolute output cap (32,000)
+    assert anthropic._max_prompt_tokens() == 1_000_000 - 32_000
+    small_cap = _answer(Settings(_env_file=None, evidence_budget_mode="window", llm_backend="anthropic",
+                                 llm_model="claude-opus-5-5", llm_max_output_tokens=4096))
+    assert small_cap._max_prompt_tokens() == 1_000_000 - 4096 - 8000

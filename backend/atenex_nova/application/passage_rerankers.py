@@ -20,10 +20,15 @@ Settings (environment, all optional; the default ``none`` keeps the pilot behavi
 - ``ATENEX_PASSAGE_RERANKER_MAX_LENGTH`` / ``..._SECOND_MAX_LENGTH``: token limits; longer inputs are rejected, never
   truncated (defaults 512 and 1024)
 - ``ATENEX_PASSAGE_RERANKER_BATCH_SIZE`` (default 16), ``ATENEX_PASSAGE_RERANKER_DEVICE`` (default ``cuda``)
-- ``ATENEX_PASSAGE_RERANKER_OVERFLOW``: ``error`` (default here: experiments reject over-long pairs) or ``truncate``
+- ``ATENEX_PASSAGE_RERANKER_OVERFLOW``: ``error`` (default here: experiments reject over-long pairs), ``truncate``
+  (cut the passage) or ``windows`` (score the passage as overlapping token windows, best window wins)
+- ``ATENEX_PASSAGE_RERANKER_WINDOW_OVERLAP`` (default 64 tokens), ``ATENEX_PASSAGE_RERANKER_MIN_PASSAGE_TOKENS``
+  (default 128): the question is never cut; tokens reserved for the passage when the question is long
 
 ``RerankerSettings.from_settings`` reads the same values from the application ``Settings`` (the product chat path),
-where ``passage_reranker_max_length`` defaults to 1024 and ``passage_reranker_overflow`` to ``truncate``.
+where ``passage_reranker_max_length`` defaults to 1024 and ``passage_reranker_overflow`` to ``truncate``. There the
+model can also be chosen per evidence profile (``passage_reranker_profile_models``: a fine-tuned checkpoint for the
+corpus of that profile); a local checkpoint path named that way must exist.
 """
 
 from __future__ import annotations
@@ -32,11 +37,13 @@ import os
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
 from enum import StrEnum
+from pathlib import Path
 from typing import Any
 
 from atenex_nova.application.evidence_answer import PassageReranker
 
-__all__ = ["PoolOrderReranker", "RerankerKind", "RerankerSettings", "TwoStagePassageReranker"]
+__all__ = ["PoolOrderReranker", "RerankerKind", "RerankerSettings", "TwoStagePassageReranker",
+           "effective_reranker_model"]
 
 
 class RerankerKind(StrEnum):
@@ -60,7 +67,9 @@ class RerankerSettings:
     second_max_length: int = 1024
     batch_size: int = 16
     device: str = "cuda"
-    overflow: str = field(default="error", kw_only=True)  # "error" | "truncate"
+    overflow: str = field(default="error", kw_only=True)  # "error" | "truncate" | "windows"
+    window_overlap: int = field(default=64, kw_only=True)
+    min_passage_tokens: int = field(default=128, kw_only=True)
 
     def __post_init__(self) -> None:
         if self.kind is not RerankerKind.NONE and not self.model:
@@ -69,8 +78,19 @@ class RerankerSettings:
             raise ValueError("two_stage reranker needs a second model")
         if self.depth < 1 or self.batch_size < 1 or self.max_length < 1 or self.second_max_length < 1:
             raise ValueError("depth, batch size and token limits must be positive")
-        if self.overflow not in {"error", "truncate"}:
-            raise ValueError("overflow must be 'error' or 'truncate'")
+        if self.overflow not in {"error", "truncate", "windows"}:
+            raise ValueError("overflow must be 'error', 'truncate' or 'windows'")
+        if self.window_overlap < 0 or self.min_passage_tokens < 1:
+            raise ValueError("window overlap must be non-negative and the passage reserve positive")
+
+    def scorer_options(self) -> dict[str, int]:
+        """Scorer keyword arguments that differ from the scorer defaults (window overlap, passage reserve)."""
+        options: dict[str, int] = {}
+        if self.window_overlap != 64:
+            options["window_overlap"] = self.window_overlap
+        if self.min_passage_tokens != 128:
+            options["min_passage_tokens"] = self.min_passage_tokens
+        return options
 
     @classmethod
     def from_environment(cls, environ: Mapping[str, str] | None = None) -> RerankerSettings:
@@ -83,20 +103,42 @@ class RerankerSettings:
                    second_max_length=int(_env(env, "_SECOND_MAX_LENGTH", "1024")),
                    batch_size=int(_env(env, "_BATCH_SIZE", "16")),
                    device=_env(env, "_DEVICE", "cuda"),
-                   overflow=_env(env, "_OVERFLOW", "error").lower())
+                   overflow=_env(env, "_OVERFLOW", "error").lower(),
+                   window_overlap=int(_env(env, "_WINDOW_OVERLAP", "64")),
+                   min_passage_tokens=int(_env(env, "_MIN_PASSAGE_TOKENS", "128")))
 
     @classmethod
     def from_settings(cls, settings: Any) -> RerankerSettings:
         """The reranker configured in the application ``Settings`` (``passage_reranker*`` fields)."""
         return cls(kind=RerankerKind(str(settings.passage_reranker).lower()),
-                   model=settings.passage_reranker_model or None,
+                   model=effective_reranker_model(settings) or None,
                    second_model=settings.passage_reranker_second_model or None,
                    depth=int(settings.passage_reranker_depth),
                    max_length=int(settings.passage_reranker_max_length),
                    second_max_length=int(settings.passage_reranker_second_max_length),
                    batch_size=int(settings.passage_reranker_batch_size),
                    device=str(settings.passage_reranker_device),
-                   overflow=str(settings.passage_reranker_overflow))
+                   overflow=str(settings.passage_reranker_overflow),
+                   window_overlap=int(getattr(settings, "passage_reranker_window_overlap", 64)),
+                   min_passage_tokens=int(getattr(settings, "passage_reranker_min_passage_tokens", 128)))
+
+
+def effective_reranker_model(settings: Any) -> str | None:
+    """Reranker of the active evidence profile (``passage_reranker_profile_models``), else ``passage_reranker_model``.
+
+    A profile entry that names a local path (absolute, ``./``, ``../`` or ``~``) must be an existing directory: a
+    fine-tuned checkpoint that is missing is a configuration error, not a reason to fall back to another model.
+    """
+    by_profile = getattr(settings, "passage_reranker_profile_models", None) or {}
+    profile = str(getattr(settings, "evidence_profile", "") or "")
+    configured = by_profile.get(profile) if isinstance(by_profile, Mapping) else None
+    if not configured or not str(configured).strip():
+        model = getattr(settings, "passage_reranker_model", None)
+        return str(model) if model else None
+    model = str(configured).strip()
+    if model.startswith(("/", "./", "../", "~")) and not Path(model).expanduser().is_dir():
+        raise ValueError(f"passage reranker checkpoint of profile '{profile}' not found: {model}")
+    return model
 
 
 class PoolOrderReranker:

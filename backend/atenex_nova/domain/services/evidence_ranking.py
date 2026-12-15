@@ -70,6 +70,40 @@ def first_stage(score_lists: Sequence[Sequence[float]], weights: Sequence[float]
     return order[:pool_size]
 
 
+def fuse_ranked_lists(ranked_lists: Sequence[Sequence[str]], weights: Sequence[float] | None = None,
+                      k: int = RRF_K) -> dict[str, float]:
+    """Reciprocal rank fusion of TRUNCATED rankings (top-L ids per list, best first), as an index returns them.
+
+    ``score(id) = sum_lists weight / (k + rank)``; an id absent from a list gets nothing from it. Each list counts an
+    id once (its first position), so a repeated id is never double counted. The mapping keeps first-appearance order;
+    sort by ``(-score, first appearance)`` for a deterministic ranking (``order_fused``). With equal weights and
+    whole-corpus lists this is ``rrf``.
+    """
+    if weights is None:
+        weights = [1.0] * len(ranked_lists)
+    if len(weights) != len(ranked_lists):
+        raise ValueError("one weight per ranking is required")
+    if k < 1:
+        raise ValueError("k must be positive")
+    fused: dict[str, float] = {}
+    for ranking, weight in zip(ranked_lists, weights, strict=True):
+        seen: set[str] = set()
+        position = 0
+        for item in ranking:
+            if item in seen:
+                continue
+            seen.add(item)
+            position += 1
+            fused[item] = fused.get(item, 0.0) + weight / (k + position)
+    return fused
+
+
+def order_fused(fused: Mapping[str, float]) -> list[str]:
+    """Ids of ``fuse_ranked_lists`` by (-score, first appearance)."""
+    position = {item: index for index, item in enumerate(fused)}
+    return sorted(fused, key=lambda item: (-fused[item], position[item]))
+
+
 def order_by_scores(pool: Sequence[str], scores: Sequence[float]) -> list[str]:
     """Reranked pool: (-score, pool position)."""
     if len(pool) != len(scores):

@@ -313,6 +313,9 @@ class AnswerClaimResponse(BaseModel):
     index: int
     text: str
     citation_count: int = 0
+    # Contract v3: ``passages`` (cited and verified) or ``own_knowledge`` (declared by the model; no citation and
+    # no anchor, so ``anchored`` stays ``None``). ``None`` for earlier contracts.
+    basis: str | None = None
     anchored: bool | None = None
 
 

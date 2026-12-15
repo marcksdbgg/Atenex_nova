@@ -2,10 +2,15 @@
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any, TypedDict
 
+from atenex_nova.application.article_evidence import (
+    ArticleEvidence,
+    ArticleEvidenceProvider,
+    DraftArticleEvidence,
+)
 from atenex_nova.application.orchestrators.retrieval_orchestrator import SearchResult
 from atenex_nova.application.policies.answer_planning_policy import AnswerPlanningPolicy
 from atenex_nova.application.policies.context_packing_policy import generation_passage
@@ -22,18 +27,25 @@ from atenex_nova.domain.services.answer_verification import (
     enforce,
 )
 from atenex_nova.domain.services.sentence_citation import (
+    BASIS_OWN_KNOWLEDGE,
     RESPONSE_SCHEMAS,
     AnswerContract,
     EvidencePassage,
+    OfficialText,
     build_prompt,
     build_response,
+    build_response_v3,
+    claim_basis,
+    own_knowledge_claim_indices,
 )
 from atenex_nova.domain.value_objects.identifiers import AnswerVerdict, new_id
 from atenex_nova.infrastructure.llm.gateway_factory import build_llm_gateway
 from atenex_nova.infrastructure.llm.llm_gateway import (
     LLMGateway,
     LLMGenerationResult,
+    supports_effort,
     supports_json_schema,
+    supports_max_output_tokens,
 )
 from atenex_nova.infrastructure.llm.model_limits import settings_context_limits
 from atenex_nova.infrastructure.llm.token_counters import token_counter_from_settings
@@ -44,6 +56,8 @@ from atenex_nova.shared.logging.logger import get_logger
 logger = get_logger(__name__)
 
 ANSWER_V2_PROMPT_VERSION = "answer-v2-sentence-ids"
+ANSWER_V3_PROMPT_VERSION = "answer-v3-sentence-ids"
+OWN_KNOWLEDGE_MARKER = "[conocimiento propio]"  # shown after each claim the model declared as its own knowledge
 # Verification reasons (domain/services/answer_verification.py) -> issue codes shown by the UI.
 V2_REASON_ISSUES = {
     "no_anchored_claims": "unanchored_claims",
@@ -161,6 +175,15 @@ class AnswerBundle:
     verification: VerificationResult
 
 
+@dataclass(frozen=True, slots=True)
+class ClaimBasisSummary:
+    """Contract v3: what the shown claims rest on (own-knowledge claims need neither citation nor anchor)."""
+
+    passage_claims: int
+    anchored_passage_claims: int
+    own_knowledge_claims: int
+
+
 @dataclass(slots=True)
 class StagedGeneration:
     """Final generation plus bounded metadata for a real map/reduce run."""
@@ -173,16 +196,24 @@ class StagedGeneration:
     citations: list[Citation] | None = None
     assessment: AnswerAssessment | None = None
     verification_mode: VerificationMode = VerificationMode.OFF
+    # Contract v3 only.
+    claim_basis: ClaimBasisSummary | None = None
+    # Tokens of calls made before the answer (the closed-book draft of the article evidence).
+    extra_prompt_tokens: int = 0
+    extra_completion_tokens: int = 0
 
 
 class AnswerOrchestrator:
     """Create grounded answers from an evidence pack."""
 
-    def __init__(self, generator: LLMGateway | None = None) -> None:
+    def __init__(self, generator: LLMGateway | None = None,
+                 article_evidence: ArticleEvidenceProvider | None = None) -> None:
         settings = get_settings()
         self._settings = settings
         self._planner = AnswerPlanningPolicy()
         self._generator = generator or self._build_generator(settings.llm_backend)
+        # Contract v3 only: official article texts found from a closed-book draft (``None`` = not used).
+        self._article_evidence = article_evidence or self._build_article_evidence()
 
     async def compose(
         self,
@@ -200,12 +231,13 @@ class AnswerOrchestrator:
         sentence_trace: dict[str, object] | None = None
         # Sentence-id contract: one call for every plan when the window sizes the evidence (the whole pack fits one
         # prompt); with route budgets, staged map/reduce plans keep the marker prompts.
-        use_sentence_ids = self._settings.answer_citation_contract == "sentence_ids" and (
+        contract = self._sentence_contract()
+        use_sentence_ids = contract is not None and (
             self._window_mode() or not self._uses_staged_synthesis(plan_type, search_result.evidence_pack.items)
         )
-        if use_sentence_ids:
+        if use_sentence_ids and contract is not None:
             staged_generation, sentence_trace, chat_history = await self._generate_with_sentence_ids(
-                search_result, plan_type, chat_history
+                search_result, plan_type, chat_history, contract=contract
             )
         else:
             # Chat history is charged against the prompt limit: 8000 tokens per route, or the answering model's
@@ -226,8 +258,8 @@ class AnswerOrchestrator:
         prompt = staged_generation.prompt
         gen_res = staged_generation.result
         draft_text = gen_res.text
-        input_token_count = int(gen_res.prompt_tokens or 0)
-        output_token_count = int(gen_res.completion_tokens or 0)
+        input_token_count = int(gen_res.prompt_tokens or 0) + staged_generation.extra_prompt_tokens
+        output_token_count = int(gen_res.completion_tokens or 0) + staged_generation.extra_completion_tokens
         if staged_generation.citations is not None:  # sentence-id contract: literal quotes, not [n] markers
             citations = staged_generation.citations
         else:
@@ -320,7 +352,7 @@ class AnswerOrchestrator:
         )
 
         self._enforce_strict_answer(answer_text, citations, verification, search_result.query.route_mode,
-                                    abstained=abstained)
+                                    abstained=abstained, claim_basis=staged_generation.claim_basis)
 
         serialized_history = []
         if chat_history:
@@ -340,7 +372,8 @@ class AnswerOrchestrator:
             text=answer_text,
             grounding_score=verification.grounding_score,
             verdict=verification.verdict.value,
-            prompt_version=ANSWER_V2_PROMPT_VERSION if use_sentence_ids else "v2",
+            prompt_version=("v2" if not use_sentence_ids else ANSWER_V3_PROMPT_VERSION
+                            if contract is AnswerContract.V3 else ANSWER_V2_PROMPT_VERSION),
             draft_text=draft_text,
             verification_issues=verification.issues,
             evidence_trace={
@@ -476,8 +509,41 @@ class AnswerOrchestrator:
         staged_plans = {"hierarchical_synthesis", "global_synthesis", "argument_synthesis"}
         return plan_type in staged_plans and len(self._build_synthesis_groups(items)) >= 2
 
+    def _sentence_contract(self) -> AnswerContract | None:
+        """The sentence-id contract selected by ``answer_citation_contract`` (``None`` for the marker contract)."""
+        version = self._settings.sentence_id_contract_version
+        return None if version is None else AnswerContract(version)
+
+    def _build_article_evidence(self) -> ArticleEvidenceProvider | None:
+        """The «draft -> articles» use case when contract v3 is selected and the evidence profile supports it
+        (a norm catalogue and a draft template: ``legal-pe``); ``structural_article_evidence=off`` disables it."""
+        settings = self._settings
+        if settings.sentence_id_contract_version != "v3" or settings.structural_article_evidence == "off":
+            return None
+        profile = get_profile(settings.evidence_profile)
+        if profile.norm_catalog is None or profile.draft_template is None:
+            return None
+        from atenex_nova.infrastructure.indexes.sqlite_structural_index import SqliteStructuralIndex
+
+        return DraftArticleEvidence(
+            self._generator, SqliteStructuralIndex(settings.structural_index_path), profile.norm_catalog,
+            profile.draft_template, draft_effort=settings.llm_draft_effort,
+            max_output_tokens=int(settings.llm_max_output_tokens), limit=int(settings.structural_article_limit),
+            max_chars=int(settings.structural_article_max_chars), keep_draft=bool(settings.store_prompts))
+
+    async def _collect_article_evidence(self, search_result: SearchResult) -> ArticleEvidence | None:
+        """Official article texts for a v3 answer; a failure leaves the answer with its ranked passages only."""
+        if self._article_evidence is None:
+            return None
+        try:
+            return await self._article_evidence.collect(search_result.query.text, search_result.query.collection_id)
+        except Exception as exc:  # optional evidence: never the reason an answer fails
+            logger.warning(f"Article evidence unavailable: {type(exc).__name__}")
+            return ArticleEvidence(trace={"status": "failed", "error": type(exc).__name__})
+
     async def _generate_with_sentence_ids(
         self, search_result: SearchResult, plan_type: str, chat_history: list[Any] | None = None,
+        *, contract: AnswerContract = AnswerContract.V2,
     ) -> tuple[StagedGeneration, dict[str, object], list[Any] | None]:
         """Sentence-id contract (answer-v2): numbered sentences in, literal quotes rebuilt by Atenex.
 
@@ -490,58 +556,132 @@ class AnswerOrchestrator:
         sentences it cites) so binding, verification and audits run unchanged; the literal quotes and traces are kept
         in the evidence trace. Nothing is repaired: unknown sentence ids produce no marker. Returns the generation,
         the trace and the chat history actually shown.
+
+        Contract v3 (``contract=AnswerContract.V3``) changes four things. The prompt shows the evidence first and
+        the question last, and may carry official article texts (``[aN]``) found by the «draft -> articles» use
+        case, ahead of the ranked passages (``[pN]``); they were not part of the retrieval budget, so the lowest
+        ranked passages are dropped while the prompt exceeds the limit (articles last). Each claim declares its
+        basis: ``own_knowledge`` claims carry no citation and are shown with ``[conocimiento propio]``. The
+        structural assessment always runs (at least as ``report``), because the verdict and the strict-mode gate
+        need to know which claims rest on passages. Article quotes are kept in the trace; they are not ``Citation``
+        rows, which need a product document.
         """
         settings = self._settings
+        v3 = contract is AnswerContract.V3
         profile = get_profile(settings.evidence_profile, tuple(settings.retrieval_demoted_source_roles))
         items = search_result.evidence_pack.items
         full_text = self._window_mode()
         passages = [generation_passage(item, str(number), full_text=full_text)
                     for number, item in enumerate(items, start=1)]
-        instruction = profile.instructions[AnswerContract.V2]
+        article_evidence = await self._collect_article_evidence(search_result) if v3 else None
+        official: list[OfficialText] = list(article_evidence.texts) if article_evidence else []
+        instruction = profile.instructions[contract]
         history = self._history_turns(chat_history)
-        prompt, index = build_prompt(AnswerContract.V2, search_result.query.text, passages, instruction=instruction,
-                                     history=history)
+        shown_passages = list(passages)
+
+        def render() -> tuple[str, list[Any]]:
+            return build_prompt(contract, search_result.query.text, shown_passages, instruction=instruction,
+                                history=history, official_texts=official)
+
+        prompt, index = render()
         max_prompt_tokens = self._max_prompt_tokens()
         while history and self._prompt_tokens(prompt) > max_prompt_tokens:
             history = history[1:]
             chat_history = chat_history[1:] if chat_history else chat_history
-            prompt, index = build_prompt(AnswerContract.V2, search_result.query.text, passages,
-                                         instruction=instruction, history=history)
+            prompt, index = render()
+        while v3 and (shown_passages or official) and self._prompt_tokens(prompt) > max_prompt_tokens:
+            (shown_passages or official).pop()  # lowest-ranked passage first; article texts only when none is left
+            prompt, index = render()
         max_tokens = int(settings.evidence_answer_reserve_tokens) if full_text else 1536
-        schema = RESPONSE_SCHEMAS[AnswerContract.V2] if supports_json_schema(self._generator) else None
+        schema = RESPONSE_SCHEMAS[contract] if supports_json_schema(self._generator) else None
         result = await self._generate_with_limits(prompt, max_tokens=max_tokens, temperature=0.15,
                                                   json_schema=schema)
-        response, traces = build_response(self._parse_json_object(result.text), index)
+        body = self._parse_json_object(result.text)
+        response, traces = build_response_v3(body, index) if v3 else build_response(body, index)
         verification_trace: dict[str, object] | None = None
         shown, shown_traces = response, traces
         policy = VerificationPolicy(mode=VerificationMode(settings.answer_verification),
                                     min_anchored_claim_ratio=settings.answer_verification_min_anchored_ratio,
                                     abstain_on_strong_numeric=settings.answer_verification_abstain_on_strong_numeric)
+        if v3 and policy.mode is VerificationMode.OFF:
+            policy = replace(policy, mode=VerificationMode.REPORT)
         assessment: AnswerAssessment | None = None
         if policy.mode is not VerificationMode.OFF:
-            assessment = assess_answer(response, {p.id: p.text for p in passages}, policy)
+            supplied = {p.passage.id: p.passage.text for p in index} if v3 else {p.id: p.text for p in passages}
+            assessment = assess_answer(response, supplied, policy,
+                                       own_knowledge_claims=own_knowledge_claim_indices(response) if v3 else ())
             verification_trace = assessment.to_dict()
             if policy.mode is VerificationMode.ENFORCE:
                 shown = enforce(response, assessment, policy)
                 shown_traces = self._kept_claim_traces(traces, assessment.unanchored_claim_indices,
                                                        assessment.decision == "abstain")
-        draft = result.text if shown is None else self._render_sentence_draft(shown, shown_traces)
-        trace: dict[str, object] = {"contract": "sentence_ids", "profile": profile.name, "response": response,
+        draft = result.text if shown is None else self._render_sentence_draft(shown, shown_traces,
+                                                                               label_own_knowledge=v3)
+        trace: dict[str, object] = {"contract": "sentence_ids_v3" if v3 else "sentence_ids",
+                                    "profile": profile.name, "response": response,
                                     "traces": traces, "parsed": response is not None,
                                     "passage_text": "full" if full_text else "excerpt",
                                     "structured_output": schema is not None, "history_turns": len(history)}
+        generation = self._generation_trace(result)
+        if generation:
+            trace["generation"] = generation
         if verification_trace is not None:
             trace["verification"] = verification_trace
             trace["verification_mode"] = policy.mode.value
             if shown is not response:
                 trace["shown_response"] = shown
+        claim_summary: ClaimBasisSummary | None = None
+        if v3:
+            claim_summary = self._claim_basis_summary(shown, assessment, policy.mode)
+            trace["own_knowledge_claims"] = self._own_knowledge_claims(shown)
+            trace["official_texts"] = len(official)
+            trace["passages_dropped_for_window"] = len(passages) - len(shown_passages)
+            if article_evidence is not None:
+                trace["article_evidence"] = article_evidence.trace
         rendered = LLMGenerationResult(text=draft, prompt_tokens=result.prompt_tokens,
-                                       completion_tokens=result.completion_tokens)
-        stage = {"stage": "sentence_ids", "plan": plan_type, "parsed": response is not None}
+                                       completion_tokens=result.completion_tokens,
+                                       thinking_tokens=getattr(result, "thinking_tokens", None))
+        stage: dict[str, object] = {"stage": "sentence_ids", "plan": plan_type, "parsed": response is not None,
+                                    **generation}
         citations = self._sentence_citations(items, passages, response, traces, assessment, policy.mode, full_text)
         staged = StagedGeneration(result=rendered, prompt=prompt, stages=[stage], citations=citations,
-                                  assessment=assessment, verification_mode=policy.mode)
+                                  assessment=assessment, verification_mode=policy.mode, claim_basis=claim_summary,
+                                  extra_prompt_tokens=article_evidence.prompt_tokens if article_evidence else 0,
+                                  extra_completion_tokens=(article_evidence.completion_tokens
+                                                           if article_evidence else 0))
         return staged, trace, chat_history
+
+    def _generation_trace(self, result: LLMGenerationResult) -> dict[str, object]:
+        """Reasoning controls sent with the answer call and the thinking tokens the provider reported, if any."""
+        generation: dict[str, object] = {}
+        if supports_effort(self._generator):
+            generation["effort"] = self._settings.llm_effort
+        if supports_max_output_tokens(self._generator):
+            generation["max_output_tokens"] = int(self._settings.llm_max_output_tokens)
+        thinking = getattr(result, "thinking_tokens", None)
+        if thinking is not None:
+            generation["thinking_tokens"] = int(thinking)
+        return generation
+
+    @staticmethod
+    def _own_knowledge_claims(shown: dict[str, Any] | None) -> list[dict[str, object]]:
+        """Shown claims the model declared as its own knowledge (index in the shown response, and text)."""
+        claims = shown.get("claims") if isinstance(shown, dict) else None
+        return [{"index": index, "text": claim.get("text")}
+                for index, claim in enumerate(claims if isinstance(claims, list) else [])
+                if isinstance(claim, dict) and claim_basis(claim) == BASIS_OWN_KNOWLEDGE]
+
+    @staticmethod
+    def _claim_basis_summary(shown: dict[str, Any] | None, assessment: AnswerAssessment | None,
+                             mode: VerificationMode) -> ClaimBasisSummary:
+        claims = shown.get("claims") if isinstance(shown, dict) else None
+        listed = claims if isinstance(claims, list) else []
+        own = sum(1 for claim in listed if claim_basis(claim) == BASIS_OWN_KNOWLEDGE)
+        passage = len(listed) - own
+        anchored = assessment.anchored_claims if assessment is not None else 0
+        if mode is VerificationMode.ENFORCE:
+            anchored = min(anchored, passage)  # the shown response keeps only anchored passage claims
+        return ClaimBasisSummary(passage_claims=passage, anchored_passage_claims=anchored, own_knowledge_claims=own)
 
     def _sentence_citations(
         self,
@@ -617,12 +757,18 @@ class AnswerOrchestrator:
     def _verification_from_assessment(assessment: AnswerAssessment) -> VerificationResult:
         """Verdict and issues shown by the UI from the sentence-id verification decision (structural, not semantic):
         answer -> verified (every claim anchored) or partially_verified; qualified -> partially_verified;
-        abstain -> unverified with ``insufficient_evidence``. Grounding score = share of anchored claims."""
+        abstain -> unverified with ``insufficient_evidence``. Grounding score = share of anchored claims.
+
+        Contract v3: the score counts only the claims that rest on passages; own-knowledge claims add the issue
+        ``own_knowledge_claims`` (never a full ``verified``), and an answer made only of them is ``unverified``
+        with ``own_knowledge_only``: it is shown, but nothing in it was checked against the corpus."""
         issues = {V2_REASON_ISSUES.get(reason, reason) for reason in assessment.reasons}
         ratio = float(assessment.anchored_claim_ratio or 0.0)
         if assessment.decision == "abstain":
             verdict = AnswerVerdict.UNVERIFIED
             issues.add("insufficient_evidence")
+        elif assessment.own_knowledge_claim_indices and assessment.anchored_claims == 0:
+            verdict = AnswerVerdict.UNVERIFIED
         elif assessment.decision == "qualified" or ratio < 1.0:
             verdict = AnswerVerdict.PARTIALLY_VERIFIED
         else:
@@ -666,7 +812,13 @@ class AnswerOrchestrator:
             return None
 
     @staticmethod
-    def _render_sentence_draft(response: dict[str, Any], traces: list[dict[str, Any]]) -> str:
+    def _render_sentence_draft(response: dict[str, Any], traces: list[dict[str, Any]], *,
+                               label_own_knowledge: bool = False) -> str:
+        """Answer, then one line per claim with the ``[n]`` of each cited evidence item, then the insufficiency.
+
+        Contract v3 (``label_own_knowledge``): a claim that cites an official article text also shows its ``[aN]``,
+        and a claim declared as own knowledge ends with ``[conocimiento propio]`` instead of markers.
+        """
         lines: list[str] = []
         answer = response.get("answer")
         if isinstance(answer, str) and answer.strip():
@@ -676,10 +828,18 @@ class AnswerOrchestrator:
             text = claim.get("text") if isinstance(claim, dict) else None
             if not isinstance(text, str) or not text.strip():
                 continue
-            owners = sorted({int(str(t["owner_passage_id"])) for t in traces
-                             if t.get("claim_index") == claim_index and t.get("resolved")
-                             and str(t.get("owner_passage_id", "")).isdigit()})
-            lines.append(text.strip() + ("" if not owners else " " + "".join(f"[{n}]" for n in owners)))
+            cited = {str(t.get("owner_passage_id", "")) for t in traces
+                     if t.get("claim_index") == claim_index and t.get("resolved")}
+            owners = sorted(int(owner) for owner in cited if owner.isdigit())
+            markers = "".join(f"[{n}]" for n in owners)
+            if label_own_knowledge:
+                if claim_basis(claim) == BASIS_OWN_KNOWLEDGE:
+                    markers = OWN_KNOWLEDGE_MARKER
+                else:  # official article texts ([aN]) first, in numeric order, then the ranked evidence items
+                    articles = sorted((owner for owner in cited if owner[:1] == "a" and owner[1:].isdigit()),
+                                      key=lambda owner: int(owner[1:]))
+                    markers = "".join(f"[{alias}]" for alias in articles) + markers
+            lines.append(text.strip() + ("" if not markers else " " + markers))
         insufficiency = response.get("insufficiency")
         if isinstance(insufficiency, str) and insufficiency.strip():
             lines.append(insufficiency.strip())
@@ -906,7 +1066,15 @@ class AnswerOrchestrator:
         *,
         json_schema: dict[str, Any] | None = None,
     ) -> LLMGenerationResult:
+        """One answer-generating call. Gateways with reasoning controls (Anthropic) get the answer effort
+        (``llm_effort``) and the absolute output cap ``llm_max_output_tokens`` (thinking included): a truncated
+        answer is an error, so the cap leaves room for deep thinking; ``max_tokens`` stays the visible-answer
+        budget of every other gateway."""
         extra: dict[str, Any] = {"json_schema": json_schema} if json_schema is not None else {}
+        if supports_effort(self._generator):
+            extra["effort"] = self._settings.llm_effort
+        if supports_max_output_tokens(self._generator):
+            extra["max_output_tokens"] = int(self._settings.llm_max_output_tokens)
         result = await self._generator.generate(
             prompt,
             max_tokens=max_tokens,
@@ -1285,14 +1453,25 @@ class AnswerOrchestrator:
         route_mode: str,
         *,
         abstained: bool = False,
+        claim_basis: ClaimBasisSummary | None = None,
     ) -> None:
+        """Strict-mode gate. With contract v3 (``claim_basis``) own-knowledge claims need neither citation nor
+        anchor: an answer made only of them passes, and otherwise the checks apply to the claims that rest on
+        passages (at least one anchored; ``grounding_score`` is already their anchored share). An anchored quote
+        of an official article text counts although it is not a ``Citation`` row."""
         if not self._settings.strict_mode_enabled:
             return
         if not answer_text.strip():
             raise StrictModeViolationError("strict mode requires non-empty answer text", code="EMPTY_ANSWER")
         if abstained:  # an enforced abstention is the verified outcome: it carries no citations by design
             return
-        if not citations:
+        if claim_basis is not None:
+            if claim_basis.passage_claims == 0 and claim_basis.own_knowledge_claims > 0:
+                return  # declared own knowledge only: nothing claims support from the passages
+            if claim_basis.anchored_passage_claims == 0:
+                raise StrictModeViolationError("strict mode requires at least one anchored passage claim",
+                                               code="MISSING_CITATIONS")
+        elif not citations:
             raise StrictModeViolationError("strict mode requires at least one citation", code="MISSING_CITATIONS")
         unresolved = [citation.id for citation in citations if not self._citation_is_resolved(citation)]
         if unresolved:

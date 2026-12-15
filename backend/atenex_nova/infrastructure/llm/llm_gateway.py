@@ -21,6 +21,8 @@ class LLMGenerationResult:
     text: str
     prompt_tokens: int | None = None
     completion_tokens: int | None = None
+    # Reasoning tokens when the provider reports them (they are already included in ``completion_tokens``).
+    thinking_tokens: int | None = None
 
 
 class LLMGateway(Protocol):
@@ -40,15 +42,33 @@ class LLMGateway(Protocol):
     ) -> LLMGenerationResult: ...
 
 
-def supports_json_schema(gateway: object) -> bool:
-    """Whether ``gateway.generate`` accepts the optional ``json_schema`` keyword."""
+def _accepts_keyword(gateway: object, name: str, *, var_keyword: bool) -> bool:
     import inspect
 
     try:
         parameters = inspect.signature(gateway.generate).parameters  # type: ignore[attr-defined]
     except (AttributeError, TypeError, ValueError):
         return False
-    return "json_schema" in parameters or any(p.kind is inspect.Parameter.VAR_KEYWORD for p in parameters.values())
+    return name in parameters or (var_keyword and any(p.kind is inspect.Parameter.VAR_KEYWORD
+                                                      for p in parameters.values()))
+
+
+def supports_json_schema(gateway: object) -> bool:
+    """Whether ``gateway.generate`` accepts the optional ``json_schema`` keyword."""
+    return _accepts_keyword(gateway, "json_schema", var_keyword=True)
+
+
+def supports_effort(gateway: object) -> bool:
+    """Whether ``gateway.generate`` names the optional per-call ``effort`` keyword (reasoning depth).
+
+    Only an explicitly named parameter counts: a ``**kwargs`` gateway did not ask for reasoning controls.
+    """
+    return _accepts_keyword(gateway, "effort", var_keyword=False)
+
+
+def supports_max_output_tokens(gateway: object) -> bool:
+    """Whether ``gateway.generate`` names ``max_output_tokens`` (absolute output cap, thinking included)."""
+    return _accepts_keyword(gateway, "max_output_tokens", var_keyword=False)
 
 
 class OllamaAdapter:

@@ -8,6 +8,11 @@ from dataclasses import dataclass, field
 
 from atenex_nova.domain.entities.evidence_item import EvidenceItem
 from atenex_nova.domain.services.evidence_packing import GreedyTokenPacker
+from atenex_nova.domain.services.normative_units import (
+    article_labels,
+    format_article_locator,
+    heading_path_article,
+)
 from atenex_nova.domain.services.sentence_citation import EvidencePassage
 
 
@@ -31,10 +36,37 @@ class EvidencePack:
 
 def generation_passage(item: EvidenceItem, passage_id: str, *, full_text: bool = True) -> EvidencePassage:
     """What the sentence-id prompt shows of one evidence item: its whole text (window mode) or the display excerpt,
-    headed by the document title (``fuente=``) and page."""
+    headed by the document title plus the passage locator (``fuente=<title> · <article or section>``) and page."""
     text = (item.text or item.snippet) if full_text else item.snippet
-    return EvidencePassage(passage_id, text, item.title or item.document_id or item.source_type,
-                           item.page_number, item.page_number)
+    source = item.title or item.document_id or item.source_type
+    locator = passage_locator(item)
+    if locator and locator not in source:
+        source = f"{source} · {locator}"
+    return EvidencePassage(passage_id, text, source, item.page_number, item.page_number)
+
+
+def passage_locator(item: EvidenceItem) -> str:
+    """Where in its document a passage is: the article(s) of a normative text, else its section headings.
+
+    A norm is cited by article, so the prompt must show it next to the norm's title. Sources, in order: the articles
+    recorded at ingestion (``metadata["articles"]``, which include the article a chunk continues), the article
+    headings that start a line of the passage, the article named by ``heading_path``, and finally the last two
+    section headings. Evidence without any of them (plain documents, graph edges) has no locator.
+    """
+    metadata = item.metadata or {}
+    recorded = metadata.get("articles")
+    if isinstance(recorded, (list, tuple)) and recorded:
+        return format_article_locator(str(label) for label in recorded)
+    found = article_labels(item.text or item.snippet or "")
+    raw_path = metadata.get("heading_path")
+    heading_path = [" ".join(str(entry).split()) for entry in raw_path] if isinstance(raw_path, (list, tuple)) else []
+    heading_path = [entry for entry in heading_path if entry]
+    from_path = heading_path_article(heading_path)
+    if from_path is not None and from_path[0] not in found:
+        found = [from_path[0], *found]
+    if found:
+        return format_article_locator(found)
+    return " > ".join(heading_path[-2:])
 
 
 class ContextPackingPolicy:

@@ -94,14 +94,29 @@ class QdrantAdapter(HybridIndex):
         return False
 
     async def init_collection(
-        self, collection_name: str, vector_size: int, *, dense_enabled: bool = True
+        self,
+        collection_name: str,
+        vector_size: int,
+        *,
+        dense_enabled: bool = True,
+        sparse_idf: bool = False,
     ) -> None:
-        """Create collection if it does not exist."""
+        """Create collection if it does not exist.
+
+        ``sparse_idf`` creates the sparse vector with ``Modifier.IDF`` (BM25 encoder). It applies only to a NEW
+        collection: an existing one is never altered, and one whose modifier differs is rejected as a schema
+        mismatch, because its stored weights belong to another encoder.
+        """
         if not self._guard("init_collection"):
             return
         try:
             exists = await self.client.collection_exists(collection_name)
             if not exists:
+                sparse_params = (
+                    models.SparseVectorParams(modifier=models.Modifier.IDF)
+                    if sparse_idf
+                    else models.SparseVectorParams()
+                )
                 if dense_enabled:
                     await self.client.create_collection(
                         collection_name=collection_name,
@@ -110,17 +125,18 @@ class QdrantAdapter(HybridIndex):
                                 size=vector_size, distance=models.Distance.COSINE
                             )
                         },
-                        sparse_vectors_config={"sparse": models.SparseVectorParams()},
+                        sparse_vectors_config={"sparse": sparse_params},
                     )
                 else:
                     await self.client.create_collection(
                         collection_name=collection_name,
-                        sparse_vectors_config={"sparse": models.SparseVectorParams()},
+                        sparse_vectors_config={"sparse": sparse_params},
                     )
                 logger.info(
-                    "Created Qdrant collection %s (dense=%s)",
+                    "Created Qdrant collection %s (dense=%s, sparse_idf=%s)",
                     collection_name,
                     dense_enabled,
+                    sparse_idf,
                 )
             else:
                 info = await self.client.get_collection(collection_name)
@@ -128,6 +144,7 @@ class QdrantAdapter(HybridIndex):
                     info,
                     vector_size=vector_size,
                     dense_enabled=dense_enabled,
+                    sparse_idf=sparse_idf,
                 )
             self._register_success()
         except Exception as exc:
@@ -140,8 +157,12 @@ class QdrantAdapter(HybridIndex):
         *,
         vector_size: int,
         dense_enabled: bool,
+        sparse_idf: bool | None = None,
     ) -> None:
-        """Reject incompatible existing collections instead of mixing generations."""
+        """Reject incompatible existing collections instead of mixing generations.
+
+        ``sparse_idf=None`` skips the sparse-modifier check (callers that do not write sparse vectors).
+        """
 
         config = cls._field(info, "config")
         params = cls._field(config, "params")
@@ -167,6 +188,16 @@ class QdrantAdapter(HybridIndex):
                 "Qdrant schema mismatch: named sparse vector 'sparse' is missing; "
                 "rebuild the collection before indexing"
             )
+        if sparse_idf is not None:
+            modifier = cls._field(sparse, "modifier")
+            modifier_name = str(getattr(modifier, "value", modifier) or "none").lower()
+            has_idf = modifier_name == "idf"
+            if has_idf != sparse_idf:
+                raise ValueError(
+                    "Qdrant schema mismatch: sparse vector modifier is "
+                    f"{modifier_name!r}, expected {'idf' if sparse_idf else 'none'}; the collection was indexed "
+                    "with another sparse encoder: index into a new collection or restore ATENEX_SPARSE_ENCODER"
+                )
 
     @staticmethod
     def _field(value: object, name: str) -> object | None:

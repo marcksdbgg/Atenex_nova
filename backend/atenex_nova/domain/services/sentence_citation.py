@@ -3,14 +3,21 @@
 Validated on the Peruvian legal corpus (``experiments/answer-v2``: supported-correct answers 16.7% -> 33.3% on the same
 evidence, development data) and corpus-independent by construction: each supplied passage is split into numbered
 sentences; the model cites sentence ids and the system copies the literal quote from the passage, so the model never
-types a quote and every quote is verifiable against the source. Two contracts:
+types a quote and every quote is verifiable against the source. Three contracts:
 
 - ``v1``: the model cites passage ids and types a short literal quote (pilot behaviour);
-- ``v2``: the model cites ``pN.sM`` sentence ids; quotes are rebuilt here.
+- ``v2``: the model cites ``pN.sM`` sentence ids; quotes are rebuilt here;
+- ``v3``: v2 citations with the principles measured in experiment E3 (``docs/research/derecho/
+  analisis-rag-2026-11-30/experimentos/e3``): the evidence comes BEFORE the instruction and the question; the model
+  writes ``analysis`` and ``claims`` before ``answer``; each claim declares ``basis``: ``passages`` (cited with
+  sentence ids exactly as in v2) or ``own_knowledge`` (allowed, labelled, never cited); ``insufficiency`` is only
+  informative. Official texts located by structure (``OfficialText``, e.g. a statute article) are shown as ``[aN]``
+  blocks ahead of the ranked passages ``[pN]`` and are cited the same way (``aN.sM``).
 
-The output keeps the shape ``{answer, claims[{text, citations[{passage_id, quote}]}], insufficiency}`` so citation
-verification applies unchanged. Nothing is repaired: unknown ids become unanchorable citations that verification
-rejects. The instruction text is supplied by a corpus profile (see ``application.evidence_answer``).
+The output keeps the shape ``{answer, claims[{text, citations[{passage_id, quote}]}], insufficiency}`` (v3 adds
+``analysis`` and each claim's ``basis``) so citation verification applies unchanged. Nothing is repaired: unknown ids
+become unanchorable citations that verification rejects. The instruction text is supplied by a corpus profile (see
+``application.evidence_answer``).
 The splitter's abbreviation list targets Spanish (legal and general); other languages need their own list.
 
 Pure domain code: no I/O, no model, no locale.
@@ -29,6 +36,11 @@ from typing import Any
 class AnswerContract(StrEnum):
     V1 = "v1"
     V2 = "v2"
+    V3 = "v3"
+
+
+BASIS_PASSAGES = "passages"
+BASIS_OWN_KNOWLEDGE = "own_knowledge"
 
 
 # --- sentence splitter (frozen rules of experiments/answer-v2/code/sentence_splitter.py) -------------------------
@@ -103,10 +115,22 @@ class EvidencePassage:
 
 
 @dataclass(frozen=True)
+class OfficialText:
+    """Official text located by structure rather than by ranking (v3), e.g. one article of a statute.
+
+    ``title`` is the header shown to the model (``Código Civil (D. Leg. 295), artículo 1969``).
+    """
+
+    title: str
+    text: str
+
+
+@dataclass(frozen=True)
 class IndexedPassage:
     alias: str
     passage: EvidencePassage
     spans: tuple[tuple[int, int], ...] = field(default_factory=tuple)
+    official: bool = False  # v3 ``[aN]`` block: the passage id is the alias and ``source_sha256`` holds the title
 
 
 def _header(label: str, passage: EvidencePassage) -> str:
@@ -117,6 +141,12 @@ def index_passages(passages: Sequence[EvidencePassage]) -> list[IndexedPassage]:
     return [IndexedPassage(f"p{number}", p, tuple(sentence_spans(p.text))) for number, p in enumerate(passages, 1)]
 
 
+def index_official_texts(texts: Sequence[OfficialText]) -> list[IndexedPassage]:
+    """``[aN]`` blocks of the v3 prompt; the passage id equals the alias (``a1``, ``a2``...)."""
+    return [IndexedPassage(f"a{number}", EvidencePassage(f"a{number}", t.text, t.title, None, None),
+                           tuple(sentence_spans(t.text)), official=True) for number, t in enumerate(texts, 1)]
+
+
 def render_v1(passages: Sequence[EvidencePassage]) -> str:
     return "\n\n".join(_header(p.id, p) + "\n" + p.text for p in passages)
 
@@ -125,7 +155,7 @@ def render_v2(index: Sequence[IndexedPassage]) -> str:
     """Alias header, then one numbered sentence per line (outer whitespace of each sentence stripped for display)."""
     blocks = []
     for p in index:
-        lines = [_header(p.alias, p.passage)]
+        lines = [f"[{p.alias}] {p.passage.source_sha256}" if p.official else _header(p.alias, p.passage)]
         lines += [f"[{p.alias}.s{n}] {p.passage.text[a:b].strip()}" for n, (a, b) in enumerate(p.spans, 1)]
         blocks.append("\n".join(lines))
     return "\n\n".join(blocks)
@@ -144,14 +174,31 @@ def render_history(history: Sequence[tuple[str, str]] | None) -> str:
     return "\n\n" + HISTORY_HEADER + "\n" + "\n".join(lines)
 
 
+EVIDENCE_HEADER_V3 = "TEXTOS:"
+EVIDENCE_SEPARATOR_V3 = "\n\n---\n"
+NO_EVIDENCE_V3 = "(no se recuperó ningún texto)"
+
+
 def build_prompt(contract: AnswerContract, question: str, passages: Sequence[EvidencePassage], *,
-                 instruction: str, history: Sequence[tuple[str, str]] | None = None) -> tuple[str, list[IndexedPassage]]:
+                 instruction: str, history: Sequence[tuple[str, str]] | None = None,
+                 official_texts: Sequence[OfficialText] = ()) -> tuple[str, list[IndexedPassage]]:
     """Prompt text and the passage index needed to rebuild citations (empty for v1).
 
     ``instruction`` is the corpus profile's text for ``contract``; it must describe the matching citation format.
     ``history`` ((role, content) turns, oldest first) is shown between the instruction and the question so a follow-up
     can be interpreted; without it (``None`` or no turns) the prompt is byte-identical to the original contract.
+
+    v3 puts the evidence first and the question last: ``TEXTOS`` (``official_texts`` as ``[aN]``, then ``passages``
+    as ``[pN]``, both with numbered sentences), a separator, the instruction, the history and the question. Only
+    v3 accepts ``official_texts``.
     """
+    if contract is AnswerContract.V3:
+        index = [*index_official_texts(official_texts), *index_passages(passages)]
+        evidence = render_v2(index) if index else NO_EVIDENCE_V3
+        return (EVIDENCE_HEADER_V3 + "\n" + evidence + EVIDENCE_SEPARATOR_V3 + instruction
+                + render_history(history) + "\n\nPREGUNTA:\n" + question), index
+    if official_texts:
+        raise ValueError("official texts are part of the v3 contract only")
     head = instruction + render_history(history) + "\n\nPREGUNTA:\n" + question + "\n\nPASAJES:\n"
     if contract is AnswerContract.V1:
         return head + render_v1(passages), []
@@ -161,7 +208,7 @@ def build_prompt(contract: AnswerContract, question: str, passages: Sequence[Evi
 
 # --- citations ---------------------------------------------------------------------------------------------------
 
-_SENTENCE_ID = re.compile(r"^p(\d+)\.s(\d+)$")
+_SENTENCE_ID = re.compile(r"^([ap]\d+)\.s(\d+)$")  # ``pN.sM`` (ranked passage) or, in v3, ``aN.sM`` (official text)
 MISSING_SENTENCE = "[identificador de oración inexistente: {}]"
 NO_SENTENCE_IDS = "[cita sin identificadores de oración]"
 
@@ -185,7 +232,7 @@ def build_citations(citation: Mapping[str, Any],
     trace: list[dict[str, Any]] = []
     for sid in ids:
         m = _SENTENCE_ID.match(sid)
-        owner = alias_to.get(f"p{m.group(1)}") if m else None
+        owner = alias_to.get(m.group(1)) if m else None
         if m is None or owner is None or not 1 <= int(m.group(2)) <= len(owner.spans):
             built.append({"passage_id": passage_id, "quote": MISSING_SENTENCE.format(sid)})
             trace.append({"sentence_ids": [sid], "resolved": False})
@@ -215,6 +262,55 @@ def _well_formed(citation: object) -> bool:
     return (isinstance(citation, dict) and isinstance(citation.get("passage_id"), str)
             and isinstance(citation.get("sentence_ids"), list)
             and all(isinstance(s, str) for s in citation["sentence_ids"]))
+
+
+def claim_basis(claim: object) -> str:
+    """Declared basis of one v3 claim: ``own_knowledge`` only when the claim says exactly that.
+
+    A missing or unknown ``basis`` is held to the passage standard (it must be anchored), never exempted.
+    """
+    declared = claim.get("basis") if isinstance(claim, Mapping) else None
+    return BASIS_OWN_KNOWLEDGE if declared == BASIS_OWN_KNOWLEDGE else BASIS_PASSAGES
+
+
+def own_knowledge_claim_indices(response: Mapping[str, Any] | None) -> tuple[int, ...]:
+    """Indices (in ``response["claims"]``) of the claims the model declared as its own knowledge."""
+    claims = response.get("claims") if isinstance(response, Mapping) else None
+    if not isinstance(claims, list):
+        return ()
+    return tuple(i for i, claim in enumerate(claims) if claim_basis(claim) == BASIS_OWN_KNOWLEDGE)
+
+
+def build_response_v3(model_body: object,
+                      index: Sequence[IndexedPassage]) -> tuple[dict[str, Any] | None, list[dict[str, Any]]]:
+    """v3 model JSON -> shared response shape, keeping ``analysis`` and each claim's ``basis``.
+
+    ``passages`` claims are resolved exactly as in v2. An ``own_knowledge`` claim carries no citation: any it typed is
+    dropped and recorded in the traces (``ignored_own_knowledge_citations``), so own knowledge is never shown with a
+    quote it does not have. Every claim gets an explicit ``basis`` (unknown values become ``passages``).
+    """
+    if not isinstance(model_body, dict):
+        return None, []
+    body: dict[str, Any] = dict(model_body)
+    ignored: list[dict[str, Any]] = []
+    claims = body.get("claims")
+    if isinstance(claims, list):
+        normalized: list[Any] = []
+        for ci, claim in enumerate(claims):
+            if not isinstance(claim, dict):
+                normalized.append(claim)
+                continue
+            basis = claim_basis(claim)
+            if basis == BASIS_OWN_KNOWLEDGE:
+                typed = claim.get("citations")
+                if isinstance(typed, list) and typed:
+                    ignored.append({"claim_index": ci, "ignored_own_knowledge_citations": len(typed)})
+                normalized.append({**claim, "basis": basis, "citations": []})
+            else:
+                normalized.append({**claim, "basis": basis})
+        body["claims"] = normalized
+    response, traces = build_response(body, index)
+    return response, [*traces, *ignored]
 
 
 def build_response(model_body: object,
@@ -264,11 +360,28 @@ def _response_schema(citation: dict[str, Any]) -> dict[str, Any]:
                            "insufficiency": {"anyOf": [{"type": "string"}, {"type": "null"}]}}}
 
 
+_SENTENCE_CITATION_SCHEMA: dict[str, Any] = {
+    "type": "object", "additionalProperties": False, "required": ["passage_id", "sentence_ids"],
+    "properties": {"passage_id": {"type": "string"}, "sentence_ids": {"type": "array", "items": {"type": "string"}}}}
+
+
+def _response_schema_v3() -> dict[str, Any]:
+    """Property order is generation order: ``analysis`` and ``claims`` are written before ``answer``."""
+    claim = {"type": "object", "additionalProperties": False, "required": ["text", "basis", "citations"],
+             "properties": {"text": {"type": "string"},
+                            "basis": {"type": "string", "enum": [BASIS_PASSAGES, BASIS_OWN_KNOWLEDGE]},
+                            "citations": {"type": "array", "items": _SENTENCE_CITATION_SCHEMA}}}
+    return {"type": "object", "additionalProperties": False,
+            "required": ["analysis", "claims", "answer", "insufficiency"],
+            "properties": {"analysis": {"type": "string"}, "claims": {"type": "array", "items": claim},
+                           "answer": {"type": "string"},
+                           "insufficiency": {"anyOf": [{"type": "string"}, {"type": "null"}]}}}
+
+
 RESPONSE_SCHEMAS: dict[AnswerContract, dict[str, Any]] = {
     AnswerContract.V1: _response_schema({
         "type": "object", "additionalProperties": False, "required": ["passage_id", "quote"],
         "properties": {"passage_id": {"type": "string"}, "quote": {"type": "string"}}}),
-    AnswerContract.V2: _response_schema({
-        "type": "object", "additionalProperties": False, "required": ["passage_id", "sentence_ids"],
-        "properties": {"passage_id": {"type": "string"}, "sentence_ids": {"type": "array", "items": {"type": "string"}}}}),
+    AnswerContract.V2: _response_schema(_SENTENCE_CITATION_SCHEMA),
+    AnswerContract.V3: _response_schema_v3(),
 }

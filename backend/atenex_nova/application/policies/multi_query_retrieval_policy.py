@@ -11,11 +11,35 @@ from atenex_nova.application.policies.conversation_retrieval_policy import (
 
 _TOKEN_RE = re.compile(r"[\w\-]+", re.UNICODE)
 _STRONG_BOUNDARY_RE = re.compile(r"\s*(?:;|\n+|(?<=[.!?])\s+)\s*")
+_STRONG_BOUNDARY_CAPTURE_RE = re.compile(r"(\s*(?:;|\n+|(?<=[.!?])\s+)\s*)")
 _CLAUSE_CONNECTOR_RE = re.compile(
     r"\s+(?:y|e|pero|mientras|además|and|but|while|whereas)\s+",
     re.IGNORECASE,
 )
 _NORMALIZE_RE = re.compile(r"[^\w\-]+", re.UNICODE)
+# Clauses that belong to a prompt template, not to the information need: a form header ("Pregunta de examen … (fecha
+# del examen: …)", "Pregunta 12:") or an instruction about the shape of the answer ("Elige una sola alternativa…",
+# "En la primera línea escribe exactamente «Respuesta: X»…", "Después justifica brevemente…"). Retrieving with them
+# fills the candidate lists with passages about exams and answer formats.
+_ANSWER_FORMAT_VERBS = (
+    r"elige|elija|escoge|escoja|selecciona|seleccione|marca|marque|responde|responda|contesta|conteste|"
+    r"escribe|escriba|justifica|justifique|indica|indique|explica|explique|cita|cite|answer|choose|select|write"
+)
+_ANSWER_FORMAT_OBJECTS = (
+    r"alternativas?|opci[oó]n(?:es)?|letras?|respuestas?|l[ií]neas?|formato|norma\s+y\s+el\s+art[ií]culo|"
+    r"brevemente|option|letter|line|format"
+)
+_TEMPLATE_CLAUSE_RES = (
+    re.compile(r"^(?:pregunta|cuesti[oó]n|[ií]tem|question)\s+(?:de|del|n[.°ºo]*|\d+)\b[^?¿]*$", re.IGNORECASE),
+    re.compile(r"^\(?\s*fecha\s+del?\s+examen\b", re.IGNORECASE),
+    re.compile(
+        rf"^(?:(?:despu[eé]s|luego|a\s+continuaci[oó]n|finalmente|por\s+[uú]ltimo|en\s+la\s+(?:primera|segunda|[uú]ltima)"
+        rf"\s+l[ií]nea|then|finally)\s*,?\s+)?(?:{_ANSWER_FORMAT_VERBS})\b.*\b(?:{_ANSWER_FORMAT_OBJECTS})\b",
+        re.IGNORECASE,
+    ),
+    re.compile(r"^(?:donde|where)\s+x\s+(?:es|is)\b", re.IGNORECASE),
+    re.compile(r"[«\"']\s*respuesta\s*:\s*x\s*[»\"']", re.IGNORECASE),
+)
 _CONSERVATIVE_CORRECTIONS = (
     (re.compile(r"\beutanacia\b", re.IGNORECASE), "eutanasia"),
 )
@@ -58,13 +82,18 @@ class RetrievalQueryVariant:
     kind: str
     text: str
     audit_text: str
+    # Weight of this variant's rankings in the cross-variant fusion; the typed question and the rewrite weigh 1.
+    weight: float = 1.0
 
     def audit_dict(self) -> dict[str, object]:
-        return {
+        payload: dict[str, object] = {
             "index": self.index,
             "kind": self.kind,
             "text": self.audit_text,
         }
+        if self.weight != 1.0:
+            payload["weight"] = self.weight
+        return payload
 
 
 @dataclass(frozen=True, slots=True)
@@ -85,6 +114,8 @@ class MultiQueryRetrievalPolicy:
     min_tokens = 4
     min_content_tokens = 2
     max_audit_chars = 240
+    # A facet is a fragment of the question: it must never outweigh the question itself in the fusion.
+    default_facet_weight = 0.3
 
     def build(
         self,
@@ -92,7 +123,12 @@ class MultiQueryRetrievalPolicy:
         original_text: str,
         retrieval_text: str,
         route_mode: str,
+        enabled: bool = True,
+        facet_weight: float | None = None,
     ) -> MultiQueryPlan:
+        weight = self.default_facet_weight if facet_weight is None else float(facet_weight)
+        if not 0 < weight <= 1:
+            raise ValueError("facet_weight must be in (0, 1]")
         execution_text = retrieval_text.strip() or original_text.strip()
         original = RetrievalQueryVariant(
             index=0,
@@ -100,16 +136,20 @@ class MultiQueryRetrievalPolicy:
             text=execution_text,
             audit_text=self._bounded_audit_text(original_text),
         )
+        if not enabled:
+            return MultiQueryPlan(variants=(original,), reason="facets_disabled")
         if route_mode not in self.expandable_modes:
             return MultiQueryPlan(variants=(original,), reason="route_not_expandable")
 
         current_text, context_suffix = self._split_conversation_context(execution_text)
         seen = {self._normalize(current_text), self._normalize(execution_text)}
         facets: list[str] = []
-        for candidate in self._candidate_facets(current_text, route_mode):
+        for candidate in self._candidate_facets(self._strip_template_clauses(current_text), route_mode):
             cleaned = self._clean(candidate)
             normalized = self._normalize(cleaned)
             if not normalized or normalized in seen or not self._is_useful(cleaned):
+                continue
+            if self.is_template_clause(cleaned):
                 continue
             seen.add(normalized)
             facets.append(cleaned)
@@ -124,6 +164,7 @@ class MultiQueryRetrievalPolicy:
                     kind="facet",
                     text=f"{facet}{context_suffix}",
                     audit_text=self._bounded_audit_text(facet),
+                    weight=weight,
                 )
             )
         reason = "expanded_facets" if facets else "no_useful_facets"
@@ -198,6 +239,27 @@ class MultiQueryRetrievalPolicy:
                 f"{prefix} against {topic}",
             ]
         return []
+
+    @classmethod
+    def _strip_template_clauses(cls, text: str) -> str:
+        """``text`` without its template sentences (unchanged when it has none), so no facet is cut from them."""
+        parts = _STRONG_BOUNDARY_CAPTURE_RE.split(text)
+        clauses, separators = parts[0::2], parts[1::2]
+        if not any(clause.strip() and cls.is_template_clause(clause) for clause in clauses):
+            return text
+        kept: list[str] = []
+        for index, clause in enumerate(clauses):
+            if not clause.strip() or cls.is_template_clause(clause):
+                continue
+            separator = separators[index] if index < len(separators) else ""
+            kept.append(f"{clause}{separator}")
+        return "".join(kept).strip()
+
+    @staticmethod
+    def is_template_clause(text: str) -> bool:
+        """Whether ``text`` is a form header or an answer-format instruction rather than part of the question."""
+        cleaned = " ".join(text.strip(" \t\r\n¿?.,;:!").split())
+        return any(pattern.search(cleaned) is not None for pattern in _TEMPLATE_CLAUSE_RES)
 
     @classmethod
     def _is_useful(cls, text: str) -> bool:

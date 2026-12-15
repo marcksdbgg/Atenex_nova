@@ -14,7 +14,7 @@ from sqlmodel import select
 from sqlmodel.ext.asyncio.session import AsyncSession
 
 from atenex_nova.application.evidence_answer import PassageReranker, contract_renderer
-from atenex_nova.application.passage_rerankers import RerankerSettings
+from atenex_nova.application.passage_rerankers import RerankerSettings, effective_reranker_model
 from atenex_nova.application.policies.collection_publication_policy import (
     CollectionPublicationPolicy,
     CollectionPublicationReport,
@@ -30,6 +30,10 @@ from atenex_nova.application.policies.multi_query_retrieval_policy import (
     RetrievalQueryVariant,
 )
 from atenex_nova.application.policies.query_routing_policy import QueryRoutingPolicy
+from atenex_nova.application.policies.retrieval_profiles import (
+    RetrievalProfile,
+    resolve_retrieval_profile,
+)
 from atenex_nova.domain.entities.chunk import Chunk
 from atenex_nova.domain.entities.document import Document
 from atenex_nova.domain.entities.evidence_item import EvidenceItem
@@ -37,11 +41,14 @@ from atenex_nova.domain.entities.proposition import Proposition
 from atenex_nova.domain.entities.query import Query
 from atenex_nova.domain.entities.summary_node import SummaryNode
 from atenex_nova.domain.repositories.vector_index import HybridIndex
+from atenex_nova.domain.services.discourse_markers import has_contradiction_marker
 from atenex_nova.domain.services.evidence_ranking import (
     apply_role_prior,
     clean_rewrite,
     deduplicate,
+    fuse_ranked_lists,
     order_by_scores,
+    order_fused,
     rewrite_request,
 )
 from atenex_nova.domain.services.sentence_citation import AnswerContract
@@ -56,7 +63,9 @@ from atenex_nova.infrastructure.db.repositories.sql_relation_repo import SqlRela
 from atenex_nova.infrastructure.db.repositories.sql_summary_repo import SqlSummaryRepository
 from atenex_nova.infrastructure.embeddings.bm25_encoder import (
     BM25SparseEncoder,
+    SparseEncoder,
     StableSparseEncoder,
+    select_sparse_encoder,
     tokenize,
 )
 from atenex_nova.infrastructure.embeddings.embedding_adapter import EmbeddingGemmaAdapter
@@ -143,7 +152,7 @@ class RetrievalOrchestrator:
         self._router = QueryRoutingPolicy()
         self._multi_query = MultiQueryRetrievalPolicy()
         self._publication = CollectionPublicationPolicy()
-        self._sparse_encoder: StableSparseEncoder | None = None
+        self._sparse_encoder: SparseEncoder | None = None
         self._packer = ContextPackingPolicy()
         self._audit = audit or PipelineAuditService(session=session)
         from atenex_nova.infrastructure.indexes.candidate_index_factory import (
@@ -201,9 +210,19 @@ class RetrievalOrchestrator:
             features.language,
             collection.language_profile,
         )
-        route_mode = self._router.choose_mode(features) if mode == "auto" else mode
+        retrieval_profile = self._retrieval_profile()
+        route_mode = (
+            self._router.choose_mode(features, route_default=retrieval_profile.route_default)
+            if mode == "auto"
+            else mode
+        )
         route_mode_name = route_mode.value if hasattr(route_mode, "value") else str(route_mode)
         route_reason = self._router.explain_route(features, route_mode_name)
+        if mode == "auto" and retrieval_profile.route_default != "heuristic":
+            route_reason = (
+                f"{route_reason} Retrieval profile '{retrieval_profile.name}' routes automatic queries to "
+                f"{retrieval_profile.route_default}; lexical cues are recorded but do not change the route."
+            )
         if publication.failed_count:
             route_reason = (
                 f"{route_reason} Corpus gap: {publication.failed_count} failed "
@@ -228,6 +247,8 @@ class RetrievalOrchestrator:
             original_text=query.text,
             retrieval_text=query.retrieval_query,
             route_mode=route_mode_name,
+            enabled=retrieval_profile.facets_enabled,
+            facet_weight=retrieval_profile.facet_weight,
         )
         planned_variants = list(multi_query_plan.variants)
         if self._settings.retrieval_generative_rewrite:
@@ -267,6 +288,7 @@ class RetrievalOrchestrator:
                     variant.audit_dict() for variant in retrieval_variants
                 ],
                 "multi_query_fallback_reason": variant_fallback_reason,
+                "retrieval_profile": retrieval_profile.audit_dict(),
                 "collection_publication": publication.audit_dict(),
                 "dense_candidate_backend": (
                     "purepy"
@@ -391,6 +413,8 @@ class RetrievalOrchestrator:
                     variant_vectors,
                     strict=True,
                 ):
+                    if not retrieval_profile.allows_source("proposition"):
+                        break  # the profile keeps sentence propositions out of the pool: do not retrieve them
                     if variant.index > 0 and not self._qdrant.is_available:
                         variant_fallback_reason = "qdrant_failed_single_local_query"
                         break
@@ -451,6 +475,8 @@ class RetrievalOrchestrator:
                     variant_vectors,
                     strict=True,
                 ):
+                    if not retrieval_profile.allows_source("summary"):
+                        break  # the profile keeps summaries out of the pool: do not retrieve them
                     if variant.index > 0 and not self._qdrant.is_available:
                         variant_fallback_reason = "qdrant_failed_single_local_query"
                         break
@@ -494,7 +520,7 @@ class RetrievalOrchestrator:
                 variant_vectors = variant_vectors[:1]
                 variant_fallback_reason = "qdrant_failed_single_local_query"
 
-            if route_mode_name == "visual":
+            if route_mode_name == "visual" and retrieval_profile.allows_source("visual_page"):
                 async with self._audit.step(
                     run_id=query.id,
                     entity_type="query",
@@ -507,10 +533,12 @@ class RetrievalOrchestrator:
                     step.metrics(hit_count=len(visual_hits), source="visual_pages")
                     hits.extend(visual_hits)
 
-            if route_mode_name == "multi_hop" and not propositions:
+            # Graph edges enter the pool as "Relación: …" pseudo-passages; a chunk-only profile never expands them.
+            expand_graph = route_mode_name == "multi_hop" and retrieval_profile.allows_source("graph_edge")
+            if expand_graph and not propositions:
                 propositions = await proposition_repo.list_by_collection(collection_id)
 
-            if route_mode_name == "multi_hop" and propositions:
+            if expand_graph and propositions:
                 async with self._audit.step(
                     run_id=query.id,
                     entity_type="query",
@@ -679,22 +707,27 @@ class RetrievalOrchestrator:
             )
             for index, hit in enumerate(ranked_hits)
         ]
-        window_budget = settings_evidence_budget(self._settings)
-        if window_budget is None:
-            evidence_pack = self._packer.build(query.id, query.route_mode, evidence_items)
-        elif self._settings.answer_citation_contract == "sentence_ids":
-            # evidence first: whole passages in rank order until the answering model's window is full
-            counter_label, count_tokens = token_counter_from_settings(self._settings)
-            evidence_pack = self._packer.build_window(query.id, query.route_mode, evidence_items,
-                                                      token_budget=window_budget, count_tokens=count_tokens,
-                                                      render=contract_renderer(AnswerContract.V2),
-                                                      token_counter=counter_label)
-        else:  # marker prompts show excerpts: the route packer with its count caps lifted
-            evidence_pack = self._packer.build(query.id, query.route_mode, evidence_items, token_budget=window_budget,
-                                               max_items=len(evidence_items) or 1,
-                                               max_per_document=len(evidence_items) or 1)
+        evidence_pack = self._pack_evidence(query, evidence_items)
         self._enforce_strict_evidence(route_mode_name, evidence_pack.items)
         return SearchResult(query=query, hits=ranked_hits, evidence_pack=evidence_pack, route_reason=route_reason)
+
+    def _pack_evidence(self, query: Query, evidence_items: list[EvidenceItem]) -> EvidencePack:
+        """Route budget; or, with a window budget, whole passages for the sentence-id contracts (v2 and v3 render
+        each passage the same way: numbered sentences) and lifted-cap excerpts for the marker contract."""
+        window_budget = settings_evidence_budget(self._settings)
+        if window_budget is None:
+            return self._packer.build(query.id, query.route_mode, evidence_items)
+        if self._settings.uses_sentence_id_contract:
+            # evidence first: whole passages in rank order until the answering model's window is full
+            counter_label, count_tokens = token_counter_from_settings(self._settings)
+            return self._packer.build_window(query.id, query.route_mode, evidence_items,
+                                             token_budget=window_budget, count_tokens=count_tokens,
+                                             render=contract_renderer(AnswerContract.V2),
+                                             token_counter=counter_label)
+        # marker prompts show excerpts: the route packer with its count caps lifted
+        return self._packer.build(query.id, query.route_mode, evidence_items, token_budget=window_budget,
+                                  max_items=len(evidence_items) or 1,
+                                  max_per_document=len(evidence_items) or 1)
 
     async def _validate_published_hits(
         self,
@@ -1200,7 +1233,7 @@ class RetrievalOrchestrator:
             dense_started = time.perf_counter()
             try:
                 dense_hits = self._convert_qdrant_hits(
-                    await self._qdrant.search(f"collection_{query.collection_id}", query_vector, limit=self._chunk_candidate_limit(40)),
+                    await self._qdrant.search(f"collection_{query.collection_id}", query_vector, limit=self._chunk_channel_depth(40)),
                     default_source_type="chunk",
                     document_titles=document_titles,
                     query_text=retrieval_text,
@@ -1226,7 +1259,7 @@ class RetrievalOrchestrator:
                     await self._qdrant.search(
                         f"collection_{query.collection_id}",
                         query_vector=None,
-                        limit=self._chunk_candidate_limit(40),
+                        limit=self._chunk_channel_depth(40),
                         query_sparse_indices=sparse_indices,
                         query_sparse_values=sparse_values,
                     ),
@@ -1252,7 +1285,7 @@ class RetrievalOrchestrator:
                         retrieval_text,
                     ),
                     text_getter=lambda item: item.text,
-                    limit=self._chunk_candidate_limit(40),
+                    limit=self._chunk_channel_depth(40),
                 )
 
         if not dense_hits and not sparse_hits:
@@ -1281,7 +1314,7 @@ class RetrievalOrchestrator:
             return []
 
         if not dense_hits:
-            return self._sort_and_limit_hits(
+            return self._rank_single_channel(
                 query,
                 sparse_hits,
                 route_mode,
@@ -1289,7 +1322,7 @@ class RetrievalOrchestrator:
                 query_text=retrieval_text,
             )
         if not sparse_hits:
-            return self._sort_and_limit_hits(
+            return self._rank_single_channel(
                 query,
                 dense_hits,
                 route_mode,
@@ -1424,7 +1457,7 @@ class RetrievalOrchestrator:
             return []
 
         if not dense_hits:
-            return self._sort_and_limit_hits(
+            return self._rank_single_channel(
                 query,
                 sparse_hits,
                 route_mode,
@@ -1432,7 +1465,7 @@ class RetrievalOrchestrator:
                 query_text=retrieval_text,
             )
         if not sparse_hits:
-            return self._sort_and_limit_hits(
+            return self._rank_single_channel(
                 query,
                 dense_hits,
                 route_mode,
@@ -1572,7 +1605,7 @@ class RetrievalOrchestrator:
             return []
 
         if not dense_hits:
-            return self._sort_and_limit_hits(
+            return self._rank_single_channel(
                 query,
                 sparse_hits,
                 route_mode,
@@ -1580,7 +1613,7 @@ class RetrievalOrchestrator:
                 query_text=retrieval_text,
             )
         if not sparse_hits:
-            return self._sort_and_limit_hits(
+            return self._rank_single_channel(
                 query,
                 dense_hits,
                 route_mode,
@@ -1629,10 +1662,92 @@ class RetrievalOrchestrator:
             "fallback_reason": None,
         }
 
-    def _get_sparse_encoder(self) -> StableSparseEncoder:
+    def _get_sparse_encoder(self) -> SparseEncoder:
+        """Query-side sparse encoder; the same ``sparse_encoder`` setting that indexed the collection."""
         if self._sparse_encoder is None:
-            self._sparse_encoder = StableSparseEncoder()
+            self._sparse_encoder = select_sparse_encoder(self._settings, legacy_factory=StableSparseEncoder)
         return self._sparse_encoder
+
+    def _retrieval_profile(self) -> RetrievalProfile:
+        """First-stage profile of the configured evidence profile plus the explicit ``retrieval_*`` settings."""
+        return resolve_retrieval_profile(self._settings)
+
+    def _chunk_channel_depth(self, default: int) -> int:
+        """Chunks asked from each index channel per variant: the retrieval profile's depth when it sets one
+        (``retrieval_candidate_depth`` or the profile's ``candidate_depth``), else the legacy/pool limit."""
+        configured = self._retrieval_profile().candidate_depth
+        if configured:
+            return max(int(configured), self._chunk_candidate_limit(default))
+        return self._chunk_candidate_limit(default)
+
+    def _rank_single_channel(
+        self,
+        query: Query,
+        hits: list[SearchHit],
+        route_mode: str,
+        limit: int,
+        *,
+        query_text: str | None = None,
+    ) -> list[SearchHit]:
+        """One channel answered (the other returned nothing): legacy heuristics, or its plain RRF contribution."""
+        profile = self._retrieval_profile()
+        if profile.fusion != "rrf":
+            return self._sort_and_limit_hits(query, hits, route_mode, limit=limit, query_text=query_text)
+        return self._fuse_hits_rrf([hits], channels=("single",), rrf_k=profile.rrf_k)
+
+    def _fuse_hits_rrf(
+        self,
+        ranked_channels: Sequence[list[SearchHit]],
+        *,
+        channels: Sequence[str],
+        rrf_k: int,
+    ) -> list[SearchHit]:
+        """Equal-weight reciprocal rank fusion of the channel rankings of ONE query variant.
+
+        ``score = sum_channels 1 / (rrf_k + rank)``. No lexical-overlap bonus, no heading or route weight, and a
+        passage present in both channels is counted once per channel. The whole union is returned (not cut to the
+        variant limit) so that adding the variants' scores in ``_fuse_query_variant_hits`` equals one RRF over every
+        (variant, channel) list.
+        """
+        keys_by_channel = [[self._hit_key(hit) for hit in hits] for hits in ranked_channels]
+        fused_scores = fuse_ranked_lists(keys_by_channel, k=rrf_k)
+        fused: dict[str, SearchHit] = {}
+        ranks: dict[str, dict[str, int]] = {}
+        for channel, hits in zip(channels, ranked_channels, strict=True):
+            position = 0
+            for hit in hits:
+                key = self._hit_key(hit)
+                channel_ranks = ranks.setdefault(key, {})
+                if channel in channel_ranks:
+                    continue
+                position += 1
+                channel_ranks[channel] = position
+                existing = fused.get(key)
+                if existing is None:
+                    fused[key] = SearchHit(
+                        id=hit.id,
+                        source_type=hit.source_type,
+                        source_id=hit.source_id,
+                        document_id=hit.document_id,
+                        title=hit.title,
+                        snippet=hit.snippet,
+                        score=fused_scores[key],
+                        rank=0,
+                        page_number=hit.page_number,
+                        metadata=dict(hit.metadata or {}),
+                    )
+                elif hit.metadata:
+                    existing.metadata = self._merge_hit_metadata(existing.metadata, hit.metadata)
+        ordered = [fused[key] for key in order_fused(fused_scores)]
+        for rank, hit in enumerate(ordered, start=1):
+            hit.rank = rank
+            hit.metadata = {
+                **(hit.metadata or {}),
+                "first_stage_fusion": "rrf",
+                "first_stage_rrf_k": rrf_k,
+                "first_stage_channel_ranks": ranks[self._hit_key(hit)],
+            }
+        return ordered
 
     def _fuse_query_variant_hits(
         self,
@@ -1653,6 +1768,10 @@ class RetrievalOrchestrator:
                 hit.metadata = metadata
             return hits[:limit]
 
+        # ``rrf``: each variant's hits already carry the sum of their channel RRF terms, so the weighted sum over
+        # variants is ONE reciprocal rank fusion over every (variant, channel) list. ``heuristic``: RRF over the
+        # per-variant rankings (legacy). Either way a facet weighs ``variant.weight`` (< 1) against the question.
+        flat_rrf = self._retrieval_profile().fusion == "rrf"
         fused: dict[str, SearchHit] = {}
         variants_by_hit: dict[str, list[dict[str, object]]] = {}
         contributions_by_hit: dict[str, list[dict[str, object]]] = {}
@@ -1679,7 +1798,10 @@ class RetrievalOrchestrator:
                         existing.metadata,
                         hit.metadata,
                     )
-                existing.score += self._rrf_score(rank, weight=1.0)
+                if flat_rrf:
+                    existing.score += variant.weight * hit.score
+                else:
+                    existing.score += self._rrf_score(rank, weight=variant.weight)
                 variants_by_hit.setdefault(key, []).append(variant.audit_dict())
                 contributions_by_hit.setdefault(key, []).append(
                     {
@@ -1718,6 +1840,13 @@ class RetrievalOrchestrator:
         query_text: str | None = None,
     ) -> list[SearchHit]:
         retrieval_text = query_text or query.retrieval_query
+        profile = self._retrieval_profile()
+        if profile.fusion == "rrf":
+            return self._fuse_hits_rrf(
+                [dense_hits, sparse_hits],
+                channels=("dense", "sparse"),
+                rrf_k=profile.rrf_k,
+            )
         fused: dict[str, SearchHit] = {}
         dense_ranks = {self._hit_key(hit): rank for rank, hit in enumerate(dense_hits, start=1)}
         sparse_ranks = {self._hit_key(hit): rank for rank, hit in enumerate(sparse_hits, start=1)}
@@ -1856,6 +1985,10 @@ class RetrievalOrchestrator:
             )
         ]
         candidates = substantive_hits or hits
+        profile = self._retrieval_profile()
+        if profile.pool_source_types:
+            # chunk-only (or otherwise restricted) pool: other evidence types never reach the reranker or the prompt
+            candidates = [hit for hit in candidates if profile.allows_source(hit.source_type)]
         if self._passage_reranking_active():
             return self._passage_rank_hits(query, candidates, limit)
         if not self._post_processing_enabled():
@@ -1890,9 +2023,17 @@ class RetrievalOrchestrator:
 
         def make(model: str, max_length: int, batch_size: int, device: str) -> PairScorer:
             scorer = shared_cross_encoder_scorer(model, max_length, batch_size, device,
-                                                 overflow=reranker_settings.overflow)
+                                                 overflow=reranker_settings.overflow,
+                                                 **reranker_settings.scorer_options())
 
             def score(question: str, passages: Sequence[str]) -> list[float]:
+                detailed = getattr(scorer, "score_detailed", None)
+                if callable(detailed):
+                    stats = detailed(question, passages)
+                    counters["truncated_pairs"] = counters.get("truncated_pairs", 0) + stats.truncated_pairs
+                    counters["windowed_pairs"] = counters.get("windowed_pairs", 0) + stats.windowed_pairs
+                    counters["pair_limit"] = max(counters.get("pair_limit", 0), stats.pair_limit)
+                    return list(stats.scores)
                 values, truncated = scorer.score_with_stats(question, passages)
                 counters["truncated_pairs"] = counters.get("truncated_pairs", 0) + truncated
                 return values
@@ -1926,7 +2067,7 @@ class RetrievalOrchestrator:
         counters: dict[str, int] = {}
         audit: dict[str, object] = {
             "kind": "injected" if self._passage_reranker_factory is not None else str(self._settings.passage_reranker),
-            "model": None if self._passage_reranker_factory is not None else self._settings.passage_reranker_model,
+            "model": None if self._passage_reranker_factory is not None else self._configured_reranker_model(),
             "pool_size": len(pool),
             "candidates": len(hits),
         }
@@ -1956,11 +2097,22 @@ class RetrievalOrchestrator:
         if self._post_processing_enabled():
             ranked = self._post_process_hits(ranked)
         audit["truncated_pairs"] = counters.get("truncated_pairs", 0)
+        if counters.get("windowed_pairs"):
+            audit["windowed_pairs"] = counters["windowed_pairs"]
+        if counters.get("pair_limit"):
+            audit["pair_limit"] = counters["pair_limit"]
         audit["latency_ms"] = round((time.perf_counter() - started) * 1000, 2)
         self._passage_rerank_audit = audit
         for index, hit in enumerate(ranked[:limit], start=1):
             hit.rank = index
         return ranked[:limit]
+
+    def _configured_reranker_model(self) -> str | None:
+        """Reranker model of the active evidence profile, for the audit (``None`` when its configuration is invalid)."""
+        try:
+            return effective_reranker_model(self._settings)
+        except ValueError:
+            return None
 
     def _post_processing_enabled(self) -> bool:
         return bool(self._settings.retrieval_near_duplicate_jaccard or self._demoted_source_roles())
@@ -2300,8 +2452,8 @@ class RetrievalOrchestrator:
 
     @staticmethod
     def _contains_contradiction(text: str) -> bool:
-        lower = text.lower()
-        return any(marker in lower for marker in ("however", "but", "sin embargo", "no obstante", "contradict"))
+        # whole words and phrases only: "but" inside "tributario" is not a contrast marker
+        return has_contradiction_marker(text)
 
     def _ranked_limit(self, route_mode: str) -> int:
         """Ranked hits handed to packing: the route limit, or the whole pool when the window sizes the evidence."""

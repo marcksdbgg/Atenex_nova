@@ -8,9 +8,10 @@ import math
 import re
 import threading
 from collections import Counter
+from collections.abc import Callable
 from dataclasses import dataclass
 from functools import lru_cache
-from typing import Any
+from typing import Any, ClassVar, Protocol
 
 from atenex_nova.shared.exceptions.base import ServiceUnavailableError
 
@@ -33,6 +34,22 @@ def tokenize(text: str) -> list[str]:
         token.casefold().translate(SPANISH_ACCENT_TRANSLATION)
         for token in TOKEN_RE.findall(text)
         if len(token) > 2
+    ]
+
+
+LEXICAL_TOKEN_RE = re.compile(r"\w+", re.UNICODE)
+
+
+def tokenize_lexical(text: str) -> list[str]:
+    """Tokens of the BM25 channel: every ``\\w+`` run, case-folded, Spanish vowel accents folded (``ñ`` kept).
+
+    Unlike the legacy ``tokenize`` nothing is dropped by length: acronyms (``CC``, ``CP``, ``TC``), article and
+    paragraph numbers (``2``, ``20``) and one-letter subsection marks survive; IDF, not a length cut, discounts the
+    frequent ones. ``tokenize`` stays as it was because the persisted hash vectors and the legacy heuristics use it.
+    """
+    return [
+        token.casefold().translate(SPANISH_ACCENT_TRANSLATION)
+        for token in LEXICAL_TOKEN_RE.findall(text)
     ]
 
 
@@ -224,6 +241,136 @@ class StableSparseEncoder:
             cls._configuration_key = None
             cls._instance = None
         hash_token.cache_clear()
+
+
+class SparseEncoder(Protocol):
+    """Encoder of the persisted sparse channel (document side and query side)."""
+
+    def encode_document(self, text: str) -> tuple[list[int], list[float]]: ...
+
+    def encode_documents(
+        self, texts: list[str], *, batch_size: int = 16
+    ) -> list[tuple[list[int], list[float]]]: ...
+
+    def encode_query(self, text: str) -> tuple[list[int], list[float]]: ...
+
+    @property
+    def uses_fallback(self) -> bool: ...
+
+    @property
+    def encoder_name(self) -> str: ...
+
+
+@dataclass(frozen=True)
+class LexicalBM25Encoder:
+    """BM25 sparse vectors for a Qdrant collection whose sparse vector was created with ``Modifier.IDF``.
+
+    Qdrant scores ``sum(query_weight * idf(term) * document_weight)`` with the collection's own IDF,
+    ``ln(1 + (N - df + 0.5) / (df + 0.5))``. The document weight written here is the BM25 term-frequency factor
+    ``tf * (k1 + 1) / (tf + k1 * (1 - b + b * length / avg_doc_tokens))`` and the query weight is 1 per distinct term,
+    so the product is BM25. ``avg_doc_tokens`` is fixed in configuration (an index cannot know the corpus average
+    while it is being written) and belongs to the embedding contract. Terms are ``tokenize_lexical`` tokens hashed to
+    32 bits (colliding terms share an index and add their frequencies). The whole text is encoded: no token limit.
+    """
+
+    k1: float = 1.5
+    b: float = 0.75
+    avg_doc_tokens: float = 256.0
+    NAME: ClassVar[str] = "bm25-es-v1"
+
+    def __post_init__(self) -> None:
+        if self.k1 <= 0 or not 0 <= self.b <= 1 or self.avg_doc_tokens <= 0:
+            raise ValueError("BM25 needs k1 > 0, 0 <= b <= 1 and avg_doc_tokens > 0")
+
+    def encode_document(self, text: str) -> tuple[list[int], list[float]]:
+        counts = Counter(hash_token(token) for token in tokenize_lexical(text))
+        if not counts:
+            return [], []
+        length = sum(counts.values())
+        norm = self.k1 * (1.0 - self.b + self.b * length / self.avg_doc_tokens)
+        weighted = sorted(
+            (index, frequency * (self.k1 + 1.0) / (frequency + norm))
+            for index, frequency in counts.items()
+        )
+        return [index for index, _value in weighted], [value for _index, value in weighted]
+
+    def encode_documents(
+        self, texts: list[str], *, batch_size: int = 16
+    ) -> list[tuple[list[int], list[float]]]:
+        if batch_size < 1:
+            raise ValueError("batch_size must be positive")
+        return [self.encode_document(text) for text in texts]
+
+    def encode_query(self, text: str) -> tuple[list[int], list[float]]:
+        indices = sorted({hash_token(token) for token in tokenize_lexical(text)})
+        return indices, [1.0] * len(indices)
+
+    @property
+    def uses_fallback(self) -> bool:
+        return False
+
+    @property
+    def encoder_name(self) -> str:
+        return self.NAME
+
+
+class LexicalHashEncoder:
+    """The legacy TF hash (``StableSparseEncoder``'s fallback) selected on purpose: never loads SPLADE."""
+
+    def encode_document(self, text: str) -> tuple[list[int], list[float]]:
+        return StableSparseEncoder._encode_lexical(text)
+
+    def encode_documents(
+        self, texts: list[str], *, batch_size: int = 16
+    ) -> list[tuple[list[int], list[float]]]:
+        if batch_size < 1:
+            raise ValueError("batch_size must be positive")
+        return [self.encode_document(text) for text in texts]
+
+    def encode_query(self, text: str) -> tuple[list[int], list[float]]:
+        return StableSparseEncoder._encode_lexical(text)
+
+    @property
+    def uses_fallback(self) -> bool:
+        return False
+
+    @property
+    def encoder_name(self) -> str:
+        return "lexical_hash"
+
+
+def select_sparse_encoder(
+    settings: object,
+    *,
+    legacy_factory: Callable[..., SparseEncoder] | None = None,
+) -> SparseEncoder:
+    """Sparse encoder named by ``settings.sparse_encoder``.
+
+    ``auto`` is the legacy behaviour kept for existing collections (English SPLADE when cached, else the TF hash);
+    ``splade`` asks for English SPLADE explicitly and fails when it cannot be loaded; ``bm25`` is the Spanish BM25
+    channel for new collections; ``lexical_hash`` is the TF hash without ever loading a model. ``legacy_factory``
+    builds the ``auto``/``splade`` encoder (callers pass their module-level ``StableSparseEncoder``).
+    """
+    name = str(getattr(settings, "sparse_encoder", "auto") or "auto")
+    if name == "bm25":
+        return LexicalBM25Encoder(
+            k1=float(getattr(settings, "sparse_bm25_k1", 1.5)),
+            b=float(getattr(settings, "sparse_bm25_b", 0.75)),
+            avg_doc_tokens=float(getattr(settings, "sparse_bm25_avg_doc_tokens", 256.0)),
+        )
+    if name == "lexical_hash":
+        return LexicalHashEncoder()
+    factory = legacy_factory or StableSparseEncoder
+    if name == "splade":
+        return factory(required=True)
+    if name != "auto":
+        raise ValueError(f"unknown sparse encoder: {name}")
+    return factory()
+
+
+def sparse_collection_options(settings: object) -> dict[str, bool]:
+    """Keyword arguments for ``init_collection``: the IDF modifier only for the BM25 encoder (new collections)."""
+    return {"sparse_idf": True} if str(getattr(settings, "sparse_encoder", "auto")) == "bm25" else {}
 
 
 @dataclass

@@ -105,12 +105,31 @@ class Settings(BaseSettings):
     llm_api_key: SecretStr | None = None
     llm_timeout_seconds: float = Field(default=120, gt=0, allow_inf_nan=False)
     llm_token_parameter: Literal["max_completion_tokens", "max_tokens"] = "max_completion_tokens"
-    # Anthropic only (``llm_backend=anthropic``): thinking depth; sampling parameters are not sent.
-    llm_effort: Literal["low", "medium", "high", "xhigh", "max"] = "medium"
+    # Anthropic only (``llm_backend=anthropic``): reasoning depth per kind of call; sampling parameters and explicit
+    # ``thinking`` configuration are never sent (thinking is adaptive, ``output_config.effort`` is its only control).
+    # ``llm_effort``: the answer (E3: +2.4 to +2.8 pp with ``xhigh`` and evidence). ``retrieval_rewrite_effort``: the
+    # generative retrieval rewrite and any call that does not state an effort. ``llm_draft_effort``: the closed-book
+    # draft that proposes articles (``structural_article_evidence``).
+    llm_effort: Literal["low", "medium", "high", "xhigh", "max"] = "xhigh"
+    retrieval_rewrite_effort: Literal["low", "medium", "high", "xhigh", "max"] = "low"
+    llm_draft_effort: Literal["low", "medium", "high", "xhigh", "max"] = "high"
+    # Anthropic only: absolute output cap (``max_tokens``, thinking included) of the sentence-id answer and of the
+    # closed-book draft; a truncated answer is an error, so the cap leaves room for ``xhigh``/``max`` thinking.
+    llm_max_output_tokens: int = Field(default=32000, ge=1024)
 
     # --- Evidence pipeline (validated on the legal corpus; see docs/baseline.md) ---
     # ``sentence_ids``: the model cites numbered sentences and Atenex copies the literal quotes (answer-v2).
-    answer_citation_contract: Literal["markers", "sentence_ids"] = "markers"
+    # ``sentence_ids_v3``: same citations, evidence before the question, analysis and claims before the answer, and
+    # each claim marked ``basis: passages | own_knowledge`` (own knowledge is allowed, labelled and never cited).
+    answer_citation_contract: Literal["markers", "sentence_ids", "sentence_ids_v3"] = "markers"
+    # Official article texts as labelled evidence ([aN]) of ``sentence_ids_v3`` answers: a closed-book draft and the
+    # question are scanned for (norm, article) citations, resolved against the structural index of the collection.
+    # ``profile``: on when the evidence profile carries a norm catalogue and a draft template (``legal-pe``);
+    # ``off``: never. The index is a SQLite sidecar created on demand (never the product database).
+    structural_article_evidence: Literal["profile", "off"] = "profile"
+    structural_index_path: Path = STORAGE_ROOT / "structural_index.sqlite3"
+    structural_article_limit: int = Field(default=12, ge=1)
+    structural_article_max_chars: int = Field(default=5000, ge=200)
     # Corpus profile by name, validated against the registry (application/policies/evidence_profiles.py).
     evidence_profile: str = "generic-es"
     # Verification of sentence-id answers (domain/services/answer_verification.py): ``report`` attaches citation
@@ -155,9 +174,46 @@ class Settings(BaseSettings):
     passage_reranker_device: str = "cuda"
     # A (question, passage) pair longer than ``max_length`` tokens: ``truncate`` cuts the passage (product default,
     # counted in the audit), ``error`` rejects it (experiment behaviour).
-    passage_reranker_overflow: Literal["error", "truncate"] = "truncate"
+    # ``windows`` scores an over-long passage as overlapping token windows (best window wins). No mode ever cuts
+    # the question: when it leaves fewer than ``passage_reranker_min_passage_tokens`` for the passage, the pair limit
+    # is raised for that request up to the model's own limit, and the request is rejected beyond it.
+    passage_reranker_overflow: Literal["error", "truncate", "windows"] = "truncate"
+    passage_reranker_window_overlap: int = Field(default=64, ge=0)
+    passage_reranker_min_passage_tokens: int = Field(default=128, ge=1)
+    # Reranker checkpoint per evidence profile (model id or local path of a fine-tuned cross-encoder); the entry of
+    # the active ``evidence_profile`` replaces ``passage_reranker_model``. A local path must exist.
+    # e.g. ATENEX_PASSAGE_RERANKER_PROFILE_MODELS='{"legal-pe": "/models/bge-ft/checkpoint-epoch-08"}'
+    passage_reranker_profile_models: dict[str, str] = Field(default_factory=dict)
     # Candidates (validated, de-duplicated, best fused first) scored by the passage reranker.
     retrieval_pool_size: int = Field(default=100, ge=1)
+
+    # --- First stage of the documentary chat path (application/policies/retrieval_profiles.py) ---
+    # ``profile`` / unset / empty defer to the retrieval profile of ``evidence_profile`` (``generic-es`` keeps the
+    # legacy first stage; ``legal-pe`` is factual route, no facets, equal-weight RRF and a chunk-only pool).
+    retrieval_route_default: Literal["profile", "heuristic", "factual_local"] = "profile"
+    retrieval_facets: Literal["profile", "on", "off"] = "profile"
+    retrieval_facet_weight: float | None = Field(default=None, gt=0, le=1)
+    # ``heuristic``: legacy 0.65/0.35 RRF plus lexical-overlap bonuses. ``rrf``: equal-weight RRF over every
+    # (variant, channel) list, without the overlap heuristic or double counting.
+    retrieval_fusion: Literal["profile", "heuristic", "rrf"] = "profile"
+    retrieval_rrf_k: int | None = Field(default=None, ge=1)
+    # Evidence types allowed in the ranked pool (chunk, proposition, summary, graph_edge, visual_page); empty = profile.
+    retrieval_pool_source_types: list[str] = Field(default_factory=list)
+    # Candidates asked from each index channel per query variant; unset = the retrieval profile's (``legal-pe``: 1,000),
+    # else ``retrieval_pool_size`` with a passage reranker, else the legacy limits. Deeper lists approach whole-corpus RRF.
+    retrieval_candidate_depth: int | None = Field(default=None, ge=1)
+
+    # --- Sparse (lexical) channel ---
+    # ``auto`` (legacy, existing collections): English SPLADE when cached locally, else a TF hash without IDF.
+    # ``bm25``: Spanish BM25 for NEW collections (document TF saturation with length normalisation, binary query,
+    # Qdrant ``Modifier.IDF``); keeps acronyms and 1-2 digit numbers, never truncates. ``splade``: English SPLADE,
+    # required. ``lexical_hash``: the TF hash, never SPLADE. The encoder is part of the embedding contract: vectors of
+    # another encoder are rejected at query time and a collection without/with the IDF modifier is rejected at indexing.
+    sparse_encoder: Literal["auto", "bm25", "splade", "lexical_hash"] = "auto"
+    sparse_bm25_k1: float = Field(default=1.5, gt=0)
+    sparse_bm25_b: float = Field(default=0.75, ge=0, le=1)
+    # Fixed average passage length (BM25 tokens) of the length normalisation; set it near the corpus chunk average.
+    sparse_bm25_avg_doc_tokens: float = Field(default=256.0, gt=0)
 
     # --- Embeddings (offline-first: Ollama local, igual que el LLM) ---
     # backend "ollama" → usa el modelo embeddinggemma servido por Ollama (sin Hugging Face).
@@ -171,6 +227,9 @@ class Settings(BaseSettings):
     embedding_ollama_model: str = "embeddinggemma"
     embedding_model: str = "embeddinggemma"
     embedding_profile: EmbeddingProfile = EmbeddingProfile.STANDARD
+    # Dense dimension for NEW collections (Matryoshka cut of the model output, up to 768); unset = the profile's
+    # (256/384/768). It is part of the embedding contract; an existing collection of another size is rejected.
+    embedding_dimension_override: int | None = Field(default=None, ge=32, le=768)
     # 256 is the measured throughput/memory sweet spot for the local RTX 4060;
     # callers can lower it for smaller GPUs without changing vector semantics.
     embedding_batch_size: int = Field(default=256, ge=1, le=2048)
@@ -182,6 +241,9 @@ class Settings(BaseSettings):
     chunk_min_tokens: int = 400
     chunk_max_tokens: int = 800
     chunk_overlap_tokens: int = 80
+    # Normative corpora: start a new chunk rather than split an article ("Artículo N") that fits in one chunk, and
+    # keep the article heading in the chunk text when the parser moved it to ``heading_path``. Part of the contract.
+    chunk_article_units: bool = False
 
     # --- Reranker ---
     reranker_device: str = "cuda"
@@ -228,6 +290,20 @@ class Settings(BaseSettings):
     synthesis_trace_preview_chars: int = 1200
 
     @property
+    def sentence_id_contract_version(self) -> Literal["v2", "v3"] | None:
+        """Version of the sentence-id answer contract in use (``None`` for the marker contract)."""
+        if self.answer_citation_contract == "sentence_ids":
+            return "v2"
+        if self.answer_citation_contract == "sentence_ids_v3":
+            return "v3"
+        return None
+
+    @property
+    def uses_sentence_id_contract(self) -> bool:
+        """Whether answers cite numbered sentences (v2 or v3); both size and render passages the same way."""
+        return self.sentence_id_contract_version is not None
+
+    @property
     def strict_mode_enabled(self) -> bool:
         """Strict mode defaults to true in production unless explicitly overridden."""
         if self.strict_mode is not None:
@@ -272,7 +348,9 @@ class Settings(BaseSettings):
 
     @property
     def embedding_dimensions(self) -> int:
-        """Get embedding dimensions based on profile."""
+        """Get embedding dimensions: the explicit override, else the profile's."""
+        if self.embedding_dimension_override is not None:
+            return int(self.embedding_dimension_override)
         dims = {
             EmbeddingProfile.LITE: 256,
             EmbeddingProfile.STANDARD: 384,
@@ -296,9 +374,38 @@ class Settings(BaseSettings):
             str(self.chunk_max_tokens),
             str(self.chunk_overlap_tokens),
             "stable-sparse-v1",
+            *self._index_contract_extensions(),
         )
         digest = hashlib.sha256("\x1f".join(contract_fields).encode("utf-8")).hexdigest()
         return f"emb-v2-{digest[:16]}"
+
+    def _index_contract_extensions(self) -> tuple[str, ...]:
+        """Contract fields added after ``emb-v2``; empty for the legacy configuration, whose fingerprint is unchanged."""
+        extensions: list[str] = []
+        if self.sparse_encoder == "bm25":
+            extensions.append(
+                f"sparse-bm25-es-v1:{self.sparse_bm25_k1:g}:{self.sparse_bm25_b:g}:{self.sparse_bm25_avg_doc_tokens:g}"
+            )
+        elif self.sparse_encoder != "auto":
+            extensions.append(f"sparse-{self.sparse_encoder}-v1")
+        if self.chunk_article_units:
+            extensions.append("chunk-article-units-v1")
+        return tuple(extensions)
+
+    @property
+    def sparse_idf_modifier(self) -> bool:
+        """Whether NEW Qdrant collections get ``Modifier.IDF`` on the sparse vector (BM25 encoder only)."""
+        return self.sparse_encoder == "bm25"
+
+    @field_validator("retrieval_pool_source_types")
+    @classmethod
+    def known_pool_source_types(cls, value: list[str]) -> list[str]:
+        allowed = {"chunk", "proposition", "summary", "graph_edge", "visual_page"}
+        cleaned = [item.strip() for item in value if item.strip()]
+        unknown = sorted(set(cleaned) - allowed)
+        if unknown:
+            raise ValueError(f"unknown retrieval pool source types: {', '.join(unknown)}")
+        return cleaned
 
     @field_validator("evidence_profile")
     @classmethod

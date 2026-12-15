@@ -78,11 +78,13 @@ ANTHROPIC_THINKING_HEADROOM = 8000  # AnthropicAdapter default: thinking tokens 
 def settings_context_limits(settings: Any) -> ContextLimits:
     """Window of the documentary answer path from ``Settings`` (no network): configured, else the model table.
 
-    The reserved output is the answer reserve plus, for Anthropic, the thinking headroom the adapter adds.
+    The reserved output is the answer reserve plus, for Anthropic, the thinking headroom the adapter adds; Anthropic
+    answers are sent with the absolute cap ``llm_max_output_tokens`` (thinking included), so the reserve is never
+    smaller than that cap.
     """
     reserve = int(settings.evidence_answer_reserve_tokens)
     if settings.llm_backend == "anthropic":
-        reserve += ANTHROPIC_THINKING_HEADROOM
+        reserve = max(reserve + ANTHROPIC_THINKING_HEADROOM, int(getattr(settings, "llm_max_output_tokens", 0)))
     if settings.llm_context_tokens:
         return ContextLimits(int(settings.llm_context_tokens), reserve, "configured")
     window = known_context_tokens(settings.llm_model)
