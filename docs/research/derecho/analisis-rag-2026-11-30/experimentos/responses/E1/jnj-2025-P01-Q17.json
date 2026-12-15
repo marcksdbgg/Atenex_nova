@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q17",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Hay una colisión entre dos bienes constitucionales: el deber estatal de persecución penal y la dignidad del imputado (art. 1 de la Constitución). Este tipo de colisión se resuelve con el principio de proporcionalidad, mediante la ponderación y sus tres subprincipios: idoneidad, necesidad y proporcionalidad en sentido estricto. La decisión del juez de limitar el uso del proceso penal para evitar afectaciones innecesarias responde al subprincipio de necesidad, es decir, a elegir la medida menos lesiva.\n\nLas normas que lo sustentan son:\n- **Constitución, art. 200 (último párrafo):** recoge los criterios de razonabilidad y proporcionalidad cuando se limitan derechos. El Tribunal Constitucional los ha desarrollado como principio derivado del Estado de Derecho (arts. 3 y 43).\n- **Nuevo Código Procesal Penal, art. VI del Título Preliminar y art. 253.2:** las medidas que restringen derechos fundamentales exigen proporcionalidad, además de necesidad e idoneidad.\n- **Código Penal, art. VIII del Título Preliminar:** la pena y la intervención punitiva deben ser proporcionales.\n\nLa mínima intervención (D) es un principio de política criminal. Orienta al legislador y la dogmática sobre cuándo usar el derecho penal. No es la herramienta específica con la que el juez resuelve una colisión entre un deber de persecución y un derecho fundamental en el caso concreto.",
+ "usage": {
+  "input_tokens": 305,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1116,
+  "output_tokens_details": {
+   "thinking_tokens": 568
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 568,
+ "stop_reason": "end_turn"
+}

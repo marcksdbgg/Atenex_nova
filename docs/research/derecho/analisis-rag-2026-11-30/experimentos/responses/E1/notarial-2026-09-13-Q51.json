@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q51",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** El Texto Único Ordenado de la Ley del Procedimiento Administrativo General (Decreto Supremo 004-2019-JUS) regula el desistimiento en su **artículo 200**, dentro del capítulo sobre la conclusión del procedimiento.\n\n- El administrado puede desistirse del procedimiento en cualquier momento antes de que se notifique la resolución final de la instancia. Este desistimiento pone fin al procedimiento, pero no impide volver a plantear la misma pretensión en otro procedimiento (art. 200.1).\n- El desistimiento de la pretensión, en cambio, impide promover otro procedimiento por el mismo objeto y causa (art. 200.2).\n- Cuando el administrado no especifica el tipo de desistimiento, la norma lo entiende como desistimiento del procedimiento. Por eso la alternativa D es la correcta. Esta última regla la recuerdo de memoria y conviene verificar su numeral exacto en el texto del TUO.\n- La autoridad debe aceptar de plano el desistimiento y declarar concluido el procedimiento (art. 200.5), salvo las excepciones previstas en la norma.\n\n**Por qué no las otras alternativas:**\n- **A)** La petición de gracia (art. 169) es una solicitud para que la autoridad, por su facultad discrecional, deje sin efecto una sanción o un acto firme. No sirve para abandonar un procedimiento en trámite.\n- **B)** El silencio administrativo negativo (art. 199) es una ficción legal frente a la inacción de la entidad. No es una forma de abandono voluntario por parte del administrado.\n- **C)** La transacción extrajudicial o conciliación (art. 201) supone un acuerdo con la Administración sobre materias disponibles. No corresponde a una renuncia unilateral al trámite.",
+ "usage": {
+  "input_tokens": 389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1463,
+  "output_tokens_details": {
+   "thinking_tokens": 820
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 820,
+ "stop_reason": "end_turn"
+}

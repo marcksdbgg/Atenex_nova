@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q34",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa tacha procede contra documentos, y el Código Procesal Civil la vincula expresamente con la falsedad del documento y con la ausencia de una formalidad esencial.\n\n- **Procedencia contra documentos.** El art. 300 del TUO del CPC dice que \"se puede interponer tacha contra los testigos y documentos\". Esto descarta la alternativa D, que afirma lo contrario y confunde los documentos con los medios probatorios atípicos [p10].\n- **Falsedad como causal.** El art. 242 prevé que, si se declara fundada la tacha de un documento por haberse probado su falsedad, este no tendrá eficacia probatoria [a1]. Mariana alega precisamente que la firma no es suya y que el documento es falso, de modo que su planteamiento encaja en esta causal.\n- **Ausencia de formalidad esencial.** El art. 243 prevé la ineficacia del documento cuando falta una formalidad esencial prescrita bajo sanción de nulidad, ya sea de oficio o por tacha fundada [p1]. Por eso la tacha no se limita a la nulidad, como sostiene B, y no se vincula con la anulabilidad, como sostiene C [p1].\n- **Trámite.** Que se trate de una copia legalizada no impide la tacha. El art. 256 permite el cotejo de la copia con el original cuando se tacha o no se reconoce una copia [p14]. La tacha se tramita conforme al art. 301, y su eficacia se resuelve en la sentencia [p6].\n\nQue la tacha finalmente prospere o no es una cuestión de prueba. Lo que la alternativa A afirma es que la tacha es la vía correcta, y eso es lo que establecen los artículos citados.",
+ "usage": {
+  "input_tokens": 12853,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 721,
+  "output_tokens_details": {
+   "thinking_tokens": 121
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 121,
+ "stop_reason": "end_turn"
+}

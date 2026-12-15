@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q52",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La Constitución Política del Perú regula el encargo de una cartera ministerial a otro ministro cuando el titular está impedido, por ejemplo por enfermedad. Lo hace en el art. 127, que cito de memoria y conviene verificar. Esa medida es una atribución del Presidente de la República, quien nombra y remueve a los ministros conforme al art. 122. El encargo es temporal e interino.\n\nLa Constitución no fija un plazo máximo, ni exige autorización del Congreso ni un acuerdo del Consejo de Ministros. Tampoco existe un tope de 30 días en la Constitución ni en la Ley Orgánica del Poder Ejecutivo (Ley 29158). Por eso un encargo de 45 días no es inconstitucional. Se formaliza por resolución suprema refrendada por el Presidente del Consejo de Ministros.\n\nLas demás alternativas añaden requisitos que el texto constitucional no contiene:\n- **B** inventa un límite de 30 días.\n- **C** exige una autorización del Congreso que no existe.\n- **D** atribuye la decisión al Consejo de Ministros, cuando corresponde al Presidente.",
+ "usage": {
+  "input_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1894,
+  "output_tokens_details": {
+   "thinking_tokens": 1480
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1480,
+ "stop_reason": "end_turn"
+}

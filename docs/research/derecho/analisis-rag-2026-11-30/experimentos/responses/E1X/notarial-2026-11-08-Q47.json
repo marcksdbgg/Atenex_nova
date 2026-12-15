@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q47",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- Entre el abogado y el cliente existe un contrato de prestación de servicios profesionales (locación de servicios, arts. 1764 y ss. y 1761 y ss. del Código Civil). Por eso el incumplimiento de presentar la apelación genera responsabilidad contractual, no extracontractual. Esto descarta la alternativa C.\n- El practicante no es parte del contrato. El abogado se vale de él como auxiliar para ejecutar su prestación, y el cliente conoce y acepta esa intervención.\n- El **artículo 1325 del Código Civil** establece que \"el deudor que para ejecutar la obligación se vale de terceros, responde de los hechos dolosos o culposos de éstos, salvo pacto en contrario\". Por tanto, el abogado responde frente al cliente por la inejecución o el cumplimiento defectuoso de la obligación (arts. 1321 y 1325 CC), como consecuencia de la omisión del practicante.\n- La alternativa A es incorrecta. No hay obligación mancomunada frente al cliente, porque el practicante no es deudor de este. Además, la mancomunidad no se presume (art. 1172 CC).\n- La alternativa B es incorrecta. La \"responsabilidad vicaria\" no es la figura que recoge el Código para este supuesto, y no recae por igual sobre ambos. Frente al cliente responde el abogado como deudor, sin perjuicio de las acciones internas que tenga contra el practicante.",
+ "usage": {
+  "input_tokens": 374,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 815,
+  "output_tokens_details": {
+   "thinking_tokens": 296
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 296,
+ "stop_reason": "end_turn"
+}

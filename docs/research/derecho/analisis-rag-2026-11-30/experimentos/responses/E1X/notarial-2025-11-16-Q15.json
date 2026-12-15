@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q15",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** El artículo 98 del Código Civil peruano de 1984 establece que, concluida la liquidación de la asociación, el haber neto resultante se entrega a las personas designadas en el estatuto, con exclusión de los asociados.\n\nSi eso no es posible, la Sala Civil de la Corte Superior respectiva dispone del haber para fines análogos en interés de la comunidad. Es nula la disposición estatutaria contraria a esta regla.\n\nLas demás alternativas atribuyen la decisión al Ministerio de Justicia, al Consejo Directivo, al secretario general o al Ministerio Público. Ninguno de ellos tiene esa facultad según el Código Civil. Que la fecha sea 14/12/2024 no cambia la solución, porque el artículo 98 estaba vigente en esa fecha.",
+ "usage": {
+  "input_tokens": 395,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 641,
+  "output_tokens_details": {
+   "thinking_tokens": 349
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 349,
+ "stop_reason": "end_turn"
+}

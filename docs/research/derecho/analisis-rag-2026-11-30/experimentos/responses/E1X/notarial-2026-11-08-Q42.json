@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q42",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La pregunta describe la condición **lícita**. Es la que no contradice el ordenamiento jurídico, ni las normas imperativas, ni el orden público ni las buenas costumbres. Las otras opciones clasifican la condición por sus efectos (suspensiva o resolutoria) o por su contenido (negativa), no por su licitud.\n\n- **Código Civil peruano, arts. 171 y ss. (Libro II, Título \"Modalidades del acto jurídico\", condición):** solo se sanciona la condición ilícita o imposible. Una condición que no incurre en ello es válida, es decir, lícita. Cito el artículo 171 de memoria, así que conviene verificar su numeración exacta.\n- **Código Civil, art. V del Título Preliminar:** es nulo el acto contrario a las leyes que interesan al orden público o a las buenas costumbres. Esto sustenta que la condición no debe transgredir esos límites para ser lícita.",
+ "usage": {
+  "input_tokens": 232,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3493,
+  "output_tokens_details": {
+   "thinking_tokens": 3155
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 3155,
+ "stop_reason": "end_turn"
+}

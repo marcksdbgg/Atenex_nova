@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q37",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Impuesto de Alcabala.** Grava la transferencia onerosa de inmuebles y lo paga el comprador. Está regulado en los arts. 21 a 28 del TUO de la Ley de Tributación Municipal (D.S. 156-2004-EF). El notario exige que esté acreditado el pago o que la transferencia esté inafecta, antes de formalizar la operación.\n- **Impuesto Predial.** Se exige estar al día en el impuesto del predio que se transfiere, conforme al TUO de la Ley de Tributación Municipal (arts. 8 y ss.) y a la práctica notarial. En esa norma recuerdo con seguridad el régimen del impuesto, pero no el artículo exacto de esta exigencia.\n- **Impuesto a la Renta de 2.ª categoría (ganancia de capital).** El D. Leg. 1112 establece el mecanismo de control en la transferencia de inmuebles de personas naturales sin negocio. Según esa norma, el notario no eleva la minuta a escritura pública, ni procede la inscripción, sin acreditar el pago del impuesto. Se aplica la tasa del 6.25 % sobre la ganancia de capital (TUO de la Ley del Impuesto a la Renta, D.S. 179-2004-EF, art. 36 y ss.), o la constancia de inafectación o no generación de renta cuando corresponda.\n- **IGV (descartado).** La persona natural sin negocio no realiza una operación habitual. Por eso la venta de su inmueble no está gravada con IGV (Ley del IGV, art. 1 y art. 2), salvo que sea primera venta del constructor o que haya habitualidad, y ese no es el caso. Tampoco el ITF es requisito para formalizar la transferencia.\n\nPor tanto, la opción correcta es la D.",
+ "usage": {
+  "input_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1564,
+  "output_tokens_details": {
+   "thinking_tokens": 919
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 919,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,23 @@
+{
+ "case_id": "notarial-2024-10-13-Q06",
+ "text": "Respuesta: D\n\n**Norma aplicable.** Se trata del Impuesto de Alcabala del TUO de la Ley de Tributación Municipal (D.S. 156-2004-EF), arts. 21 al 29. Que sea la tercera transferencia no cambia nada, porque la ley solo inafecta la primera venta de inmuebles de empresas constructoras, salvo el terreno (art. 22).\n\n**Art. 24 (base imponible).** Es el valor de transferencia, que no puede ser menor al autovalúo del predio del ejercicio, ajustado por el IPM. Esto sustenta la alternativa II. No pude abrir este artículo con las herramientas y lo cito por la redacción vigente que conozco, coherente con las referencias del art. 25.\n\n**Art. 25 (tasa e inafectación).** El texto, que recuperé de la búsqueda (Ley 27963), dice: «La tasa del impuesto es de 3%, siendo de cargo exclusivo del comprador, sin admitir pacto en contrario. No está afecto al Impuesto de Alcabala, el tramo comprendido por las primeras 10 UIT del valor del inmueble, calculado conforme a lo dispuesto en el artículo precedente». Esto sustenta la alternativa III. El formulario municipal de alcabala (Huaura) sigue la misma secuencia: base imponible, inafectación de 10 UIT, monto afecto y tasa de 3%.\n\n**Alternativa I.** Es incorrecta, porque niega la inafectación de 10 UIT que reconoce el art. 25.\n\n**Alternativa III.** Su redacción es algo imprecisa: la ley manda calcular el tramo según el art. 24, es decir, sobre la base imponible que tiene al autovalúo como piso, y no directamente sobre el autovalúo. Aun así, expresa la inafectación de las 10 UIT, y la alternativa D es la única que combina II y III.\n\n**Cómo se determina el impuesto.** Se toma la base imponible (valor de transferencia, no menor al autovalúo), se descuentan las primeras 10 UIT y se aplica el 3% al resto. Por eso las alternativas II y III sirven juntas para determinar el impuesto, como dice la D.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Impuesto de Alcabala base imponible valor de transferencia no menor al autovalúo; no están afectas las primeras 10 UIT tasa 3%"
+   },
+   "chars": 7403
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1510,
+  "cache_creation_input_tokens": 19558,
+  "cache_read_input_tokens": 15473
+ },
+ "usd": 0.0336,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

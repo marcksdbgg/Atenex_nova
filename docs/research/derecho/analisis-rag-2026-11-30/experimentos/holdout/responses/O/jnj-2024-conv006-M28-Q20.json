@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q20",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Justificación:**\n\n- **Dos niveles de control.** La determinación sobre base presunta exige primero que se configure alguna causal del **art. 64 del Código Tributario** (habilita el uso de presunciones, art. 63). Recién después se aplica correctamente alguna presunción legal (aquí, la de patrimonio no declarado del **art. 70**).\n\n- **Consecuencia según el nivel del error.**\n  - Si la causal **no** se configura, la SUNAT nunca estuvo habilitada para determinar sobre base presunta. En ese caso procede **revocar** y levantar el reparo.\n  - Si la causal **sí** se configura (aquí, el numeral 3 del art. 64, confirmado por el propio Tribunal Fiscal) y el error está solo en la aplicación o el cálculo de la presunción, se trata de un vicio del procedimiento. Por los **arts. 109 y 150** del Código Tributario, corresponde declarar la **nulidad** en ese extremo para que la SUNAT rehaga y sustente correctamente el cálculo del incremento patrimonial. Revocar desconoce una facultad que estaba válidamente habilitada.\n\n- **Descarte de las demás alternativas.**\n  - **A)** Es incorrecta: no está acreditado que existan S/ 156,000 no declarados, pues justamente el cálculo es defectuoso.\n  - **B)** Es incorrecta: el art. 70 no exige probar que los montos estuvieran \"bajo control\" del contribuyente.\n  - **C)** Es incorrecta: el procedimiento no se realizó correctamente, ya que la presunción se aplicó mal.\n\n**Advertencia:** la elección de D se basa en un criterio que recuerdo de la jurisprudencia y en la estructura de las alternativas, no en un precedente que haya podido verificar. Es posible que el propio Tribunal Fiscal haya revocado reparos también cuando el error está solo en la aplicación de la presunción. Conviene confirmar este punto con la jurisprudencia de la Corte Suprema.",
+ "usage": {
+  "input_tokens": 1130,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1645,
+  "output_tokens_details": {
+   "thinking_tokens": 929
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 929,
+ "stop_reason": "end_turn"
+}

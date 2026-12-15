@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q02",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento normativo:**\n- **Constitución Política del Perú de 1993, art. 2, inciso 4.** Reconoce las libertades de información, opinión, expresión y difusión del pensamiento mediante la palabra oral o escrita o la imagen, por cualquier medio de comunicación social, \"sin previa autorización ni censura ni impedimento algunos, bajo las responsabilidades de ley\". Esto corresponde a la prohibición de censura previa con responsabilidades ulteriores. El mismo inciso añade que los delitos cometidos por medio de libros, prensa y demás medios de comunicación social se tipifican en el Código Penal y se juzgan en el fuero común.\n- **Convención Americana sobre Derechos Humanos, art. 13.** También prohíbe la censura previa y admite solo responsabilidades ulteriores, expresamente fijadas por ley. Es un tratado vinculante para el Perú (art. 55 y Cuarta Disposición Final y Transitoria de la Constitución).\n\n**Por qué se descartan las demás:**\n- **A)** Es incorrecta. La libertad de expresión no ampara la difamación ni la calumnia, que generan responsabilidad penal y civil (Código Penal, arts. 130 y ss.).\n- **C)** Es incorrecta. Es un derecho de toda persona y no solo de los medios masivos.\n- **D)** Es incorrecta. El art. 137 de la Constitución, sobre los regímenes de excepción, no autoriza suspender la libertad de expresión. Solo permite restringir o suspender los derechos del art. 2, incisos 9, 11, 12 y 24 apartado f, y no es una facultad discrecional del Presidente.",
+ "usage": {
+  "input_tokens": 357,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 988,
+  "output_tokens_details": {
+   "thinking_tokens": 393
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 393,
+ "stop_reason": "end_turn"
+}

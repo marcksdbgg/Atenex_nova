@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q40",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 244.2 de la Ley 27287 es el que rige la cancelación del gravamen en el título de crédito hipotecario negociable. Dispone que, en los casos de venta judicial o extrajudicial, se levantan el gravamen y también \"toda carga o derecho que se hubiera inscrito en fecha posterior a la expedición del título\". Ello procede en virtud de las constancias de la autoridad judicial o de la empresa del Sistema Financiero Nacional que intervino en la enajenación, \"acompañando en su caso, en devolución del título correspondiente\". La alternativa A reproduce esa regla [p2].\n\nLas demás alternativas no se sostienen:\n- **B** es incorrecta. Afirma que basta la constancia \"aunque no se devuelva el título\", pero el artículo 244.2 exige la devolución del título \"en su caso\" [p2].\n- **C** es incorrecta. La ley no bloquea la partida: el propio artículo 244.2 prevé cargas o derechos inscritos con posterioridad a la expedición del título y ordena levantarlos en la ejecución [p2]. Lo que el artículo 240.3 declara único es el gravamen hipotecario, que otorga preferencia y exclusividad al tenedor [a3].\n- **D** es incorrecta. Sostiene que el adquirente recibe el bien libre de cargas salvo las anteriores a la inscripción de su derecho. El artículo 244.2 levanta las cargas posteriores a la expedición del título, no las posteriores a la inscripción del derecho del adquirente, y la constancia basta para inscribir su propiedad y levantar todo gravamen que la afecte [p2].",
+ "usage": {
+  "input_tokens": 14177,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 936,
+  "output_tokens_details": {
+   "thinking_tokens": 360
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 360,
+ "stop_reason": "end_turn"
+}

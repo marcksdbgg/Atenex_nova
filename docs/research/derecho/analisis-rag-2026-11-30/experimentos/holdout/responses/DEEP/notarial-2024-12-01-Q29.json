@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2024-12-01-Q29",
+ "text": "Respuesta: C\n\n- **Forma.** El art. 707 del Código Civil exige para el testamento ológrafo que sea totalmente escrito, fechado y firmado por el propio testador. El papel de Lucía está escrito de su puño y letra, lleva la fecha \"Lima, 2.5.2010\" y está firmado. Cumple la forma de testamento ológrafo, y por eso se descarta A.\n- **Contenido.** Los arts. 686 y 756 permiten disponer por testamento de bienes propios a título de legado. La frase \"es mi deseo que esto se cumpla\" es una disposición dirigida a los herederos, que quedan gravados con el legado de un piso a favor de Carina. No es un simple ruego sin efectos. Se descarta B.\n- **Sin revocación.** Según el art. 799, la revocación expresa solo puede hacerse por otro testamento. El papel no revoca nada. Según el art. 801, el testamento que no es revocado total y expresamente por otro posterior subsiste en las disposiciones compatibles con el posterior. La institución de los seis sobrinos como herederos en la cláusula sexta sigue vigente y es compatible con el legado. El escrito la complementa, por lo que se descarta D.\n- **Reserva.** El art. 707 también exige comprobación judicial y protocolización dentro del año desde la muerte para que el ológrafo produzca efectos. El enunciado no dice que ese trámite se haya omitido. Por eso no sirve para sostener A.\n\nLas fuentes consultadas confirman el texto de los arts. 707, 801 y 803 y la regulación de la apertura judicial (arts. 708 y 709). No encontré jurisprudencia peruana que resuelva este caso. La conclusión se apoya en el texto literal de los artículos citados.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "803"
+   },
+   "chars": 391
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "801"
+   },
+   "chars": 228
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "testamento ológrafo protocolización un año comprobación judicial ineficaz legado deseo herederos"
+   },
+   "chars": 7630
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1843,
+  "cache_creation_input_tokens": 20685,
+  "cache_read_input_tokens": 16291
+ },
+ "usd": 0.0367,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

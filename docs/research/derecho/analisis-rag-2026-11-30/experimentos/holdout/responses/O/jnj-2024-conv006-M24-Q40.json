@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M24-Q40",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:**\n\n- **Examen médico legal a Ana.** Ana fue reducida con violencia y obligada a desnudarse y hacer sentadillas para exponer sus partes íntimas. Estos hechos podrían configurar tortura (art. 321 del Código Penal) o violencia sexual, y sus huellas físicas y psicológicas deben acreditarse de inmediato. Es un acto urgente e inaplazable de las diligencias preliminares (arts. 65 y 330.2 del Código Procesal Penal). Además, el art. 26 de la Ley 30364 da valor probatorio a los certificados médico-legales en casos de violencia.\n\n- **Entrevista Única en Cámara Gesell a Sophia.** Sophia tiene 15 años y es agraviada y testigo directa de los hechos. Por ser menor de edad, su declaración debe tomarse en entrevista única para evitar su revictimización (art. 19 de la Ley 30364 y su Reglamento; art. 242.1.d del Código Procesal Penal sobre prueba anticipada en el caso de menores víctimas).\n\n**Por qué se descartan las demás alternativas:**\n\n- **A:** El levantamiento del secreto de las comunicaciones no es una diligencia mínima ni urgente. Además, carece de idoneidad respecto de estos hechos.\n- **B:** Ana es mayor de edad, por lo que no corresponde tomarle declaración en Cámara Gesell. Además, la exigencia de que esté presente \"solo\" el Fiscal de Familia es errada.\n- **D:** No hay indicios de que Sophia sufriera agresión física. El acto prioritario con ella es su declaración, y la alternativa omite el examen a Ana, que es la víctima directa del vejamen.",
+ "usage": {
+  "input_tokens": 791,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 936,
+  "output_tokens_details": {
+   "thinking_tokens": 321
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 321,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q04",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento (Código Civil peruano):**\n\n- **Primer contrato (empleador-José):** el empleador promete a José que una compañía de seguros, que es un tercero ajeno a ese contrato, pagará una renta vitalicia a Graciela. Esto configura la **promesa de la obligación o del hecho de un tercero**, regulada en el **art. 1470 del Código Civil**. El promitente, que es el empleador, queda obligado a indemnizar si el tercero se niega a cumplir.\n\n- **Segundo contrato (empleador-aseguradora):** la aseguradora, como promitente, se obliga frente al empleador, que es el estipulante, a pagar una prestación a favor de Graciela, que es una tercera ajena al contrato. Este es un **contrato en favor de tercero**, regulado en el **art. 1457 del Código Civil**.\n\n- **Descarte de la persona a nombrar:** no hay contrato por persona a nombrar (**art. 1470 y ss. no; arts. 1473-1476**). En ese contrato una parte se reserva la facultad de designar después a quien asumirá su posición contractual, y aquí no se reserva tal facultad. Por eso se descartan A y C.",
+ "usage": {
+  "input_tokens": 451,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 855,
+  "output_tokens_details": {
+   "thinking_tokens": 435
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 435,
+ "stop_reason": "end_turn"
+}

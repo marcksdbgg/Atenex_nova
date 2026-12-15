@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q31",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl caso se rige por el art. 195 del Código Civil sobre la acción pauliana.\n\n- **Alternativa B.** La adjudicación en pago de una letra de cambio es un acto oneroso, porque el deudor recibe a cambio la extinción de su deuda. Por eso no basta el perjuicio: el art. 195 exige además los requisitos del inciso 1 (crédito anterior al acto; el tercero conocía o podía conocer el perjuicio) [a1]. Calificar el acto como gratuito es, por tanto, un error.\n- **Alternativa A.** La pauliana no se resuelve por preferencia registral. Solo declara la ineficacia del acto frente al acreedor si concurren los requisitos del art. 195 [a1]. La anotación de la demanda no crea por sí sola una preferencia que haga fundada la pretensión [conocimiento propio].\n- **Alternativa D.** El tercer adquirente es parte necesaria del proceso, porque la ineficacia afecta su derecho. Tiene legitimidad para obrar pasiva y la demanda no es improcedente por ese motivo [conocimiento propio].\n- **Alternativa C.** La doctrina mayoritaria considera que el pago de una deuda exigible y anterior a otro acreedor no genera perjuicio pauliano. El acreedor que cobra lo que se le debía ejerce un derecho preexistente y no actúa en fraude. Su crédito era vencido y anterior al del banco, y estaba respaldado por una letra protestada. Podía ejecutar el mismo bien, de modo que el acto solo cambia el modo de cobrar, no la posición del banco. Falta entonces el presupuesto del perjuicio y de la mala fe o conocimiento del tercero que exige el art. 195 [a1][conocimiento propio]. La demanda debe declararse infundada.",
+ "usage": {
+  "input_tokens": 13302,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1794,
+  "output_tokens_details": {
+   "thinking_tokens": 1152
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1152,
+ "stop_reason": "end_turn"
+}

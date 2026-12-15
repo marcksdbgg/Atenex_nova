@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Banco BBAA es acreedor, y su deudor David Dongo se desprendió de su único inmueble para dejarlo fuera del alcance del embargo. La vía adecuada es la **acción revocatoria o pauliana**, que declara la **ineficacia relativa** del acto frente al acreedor. Esta acción está regulada en el **artículo 195 del Código Civil peruano**.\n\n- El artículo 195 permite al acreedor pedir que se declaren ineficaces respecto de él los actos gratuitos u onerosos del deudor que disminuyan su patrimonio y perjudiquen el cobro del crédito.\n- Aquí el acto es gratuito, una donación. Por eso no se exige probar la mala fe del tercero adquirente, Pedro Paredes. Basta el perjuicio al acreedor (eventus damni).\n- El crédito del banco es anterior al acto de disposición, lo que cumple el requisito del mismo artículo 195.\n- El **artículo 197** señala que la acción pauliana procede aunque el acto haya sido simulado o se haya hecho constar como otro distinto, como la \"compraventa\" que encubre una donación. También procede aunque la transferencia esté inscrita en Registros Públicos.\n- El **artículo 200** fija un plazo de caducidad de 2 años.\n\nLas otras opciones no corresponden. La nulidad (artículo 219) y la anulabilidad (artículo 221) atacan vicios internos del acto, como falta de formalidad, objeto ilícito o vicios de la voluntad. En este caso no hay un vicio de ese tipo: el acto es válido pero perjudica al acreedor, y por eso se le declara ineficaz frente a él.",
+ "usage": {
+  "input_tokens": 604,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 848,
+  "output_tokens_details": {
+   "thinking_tokens": 252
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 252,
+ "stop_reason": "end_turn"
+}

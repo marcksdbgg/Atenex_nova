@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q27",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa impugnación se funda en dos hechos que el Fiscal debe verificar: la coacción y la falta de capacidad mental del testador cuando modificó el testamento.\n\n- **Capacidad.** El artículo 687 del Código Civil impide testar a determinadas personas, y el artículo 808 declara anulable el testamento de las comprendidas en él, salvo los menores, cuyo testamento es nulo [a1][a4]. Para este caso importa verificar si la situación del padre, según la prueba médica, encaja en alguno de los supuestos del artículo 44 que el artículo 687 enumera, como el estado de coma [a3]. Si no encaja, bastará el deterioro mental como duda sobre la voluntad, que se aprecia con la prueba pericial. [a1][a3][conocimiento propio]\n- **Coacción.** La violencia, el dolo o la intimidación son vicios de la voluntad que hacen anulable la disposición testamentaria [a4][conocimiento propio]. Quien emplea dolo o violencia para obligar al causante a testar o a modificar su testamento es además indigno de suceder (art. 667 inc. 4) [p6]. Por eso importa acreditar la coacción como hecho.\n- **Por qué las otras alternativas no sirven.**\n  - A: las opiniones de amigos y familiares son meras dudas subjetivas, no prueba de un vicio.\n  - C: el beneficio del cuidador es solo un indicio.\n  - D: la duración de la relación es un dato accesorio.\n  - Ninguna de las tres determina por sí sola la validez del testamento. [conocimiento propio]",
+ "usage": {
+  "input_tokens": 14336,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1360,
+  "output_tokens_details": {
+   "thinking_tokens": 797
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 797,
+ "stop_reason": "end_turn"
+}

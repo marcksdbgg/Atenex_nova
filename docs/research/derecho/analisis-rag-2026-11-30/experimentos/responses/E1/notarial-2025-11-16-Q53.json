@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q53",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Entregar temporalmente la concesión a un tercero a cambio de una contraprestación corresponde al **contrato de cesión minera**. El titular conserva la titularidad de la concesión y el cesionario la explota por un plazo determinado. Esto lo distingue de:\n\n- La **transferencia** (A), que implica traspaso definitivo de la titularidad.\n- La **opción minera** (B), que solo otorga el derecho preferente de adquirir o explotar la concesión más adelante.\n\nEste régimen de contratos sobre concesiones mineras se recoge en el TUO de la Ley General de Minería (D.S. 014-92-EM), Título Noveno, a partir del art. 164 y siguientes. Cito el artículo de memoria y no puedo confirmar su numeración exacta. Además, el contrato debe constar en escritura pública e inscribirse en el Registro Público de Minería para tener efectos frente a terceros.",
+ "usage": {
+  "input_tokens": 265,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1334,
+  "output_tokens_details": {
+   "thinking_tokens": 1005
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1005,
+ "stop_reason": "end_turn"
+}

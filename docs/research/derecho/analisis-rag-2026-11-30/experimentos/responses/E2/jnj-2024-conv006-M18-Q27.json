@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q27",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Por qué B es correcta.** La inviolabilidad del domicilio admite excepciones. La **Constitución Política, art. 2, inciso 9**, permite ingresar sin consentimiento ni mandato judicial en caso de **flagrante delito** o de muy grave peligro de su perpetración. El **CPP, art. 259**, autoriza a la Policía a detener sin orden judicial a quien sorprenda en flagrancia.\n\nLa posesión de droga con fines de comercialización (**Código Penal, art. 296**) es un **delito permanente**: mientras la droga se mantiene en el recinto, el delito se sigue cometiendo. Por eso existía flagrancia y el ingreso, aun con uso de la fuerza, era legítimo. La habitación de hospedaje se protege como domicilio, pero esa protección cede ante la flagrancia.\n\n**Por qué se descartan las demás:**\n\n- **A)** Falta la vulneración de un derecho fundamental que exige el **CPP, art. VIII.2 del Título Preliminar**, porque el ingreso estaba constitucionalmente autorizado. Que firmaran el acta sin intérprete (**CPP, art. 114.2**) puede restar valor al acta como documento. Sin embargo, no invalida el hallazgo, que puede acreditarse con las pericias y la declaración de los efectivos.\n- **C)** La excepción de fuente independiente presupone una prueba ilícita previa. Aquí no la hay, así que no es necesario recurrir a ella.\n- **D)** Contradice la presunción de inocencia (**Constitución, art. 2.24.e**; **CPP, art. II del Título Preliminar**). La carga de la prueba corresponde al Ministerio Público.",
+ "usage": {
+  "input_tokens": 633,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1111,
+  "output_tokens_details": {
+   "thinking_tokens": 509
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 509,
+ "stop_reason": "end_turn"
+}

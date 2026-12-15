@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q02",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación (Código Civil peruano):**\n\n- **A es correcta.** Cito de memoria el art. 1297, en el título de la condonación, que trata la devolución voluntaria del bien dado en garantía. No pude verificar el texto exacto, y en particular si dice que la condonación se \"presume\" o que \"opera\". Según ese artículo, la devolución voluntaria del bien que garantiza la obligación (hoy garantía mobiliaria) supone la condonación o renuncia a la garantía, pero no la de la deuda. La deuda principal sigue vigente, y esto concuerda con la regla de que la extinción de lo accesorio no extingue lo principal (art. 1298).\n- **B es incorrecta.** Según el art. 1288, la compensación extingue las obligaciones recíprocas, líquidas, exigibles y de prestaciones fungibles y homogéneas \"desde que hayan sido opuestas la una a la otra\". En el Código peruano no opera de pleno derecho: debe ser invocada u opuesta.\n- **C es incorrecta.** El art. 1290 admite la compensación convencional, por la que las partes pueden compensar deudas aunque no reúnan los requisitos del art. 1288, por ejemplo la fungibilidad y homogeneidad. Por eso es falso decir que \"en ningún caso\" es posible.\n- **D es incorrecta,** porque A es correcta.",
+ "usage": {
+  "input_tokens": 400,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2065,
+  "output_tokens_details": {
+   "thinking_tokens": 1582
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1582,
+ "stop_reason": "end_turn"
+}

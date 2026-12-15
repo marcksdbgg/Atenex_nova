@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q26",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\nLos libros contables y la información privada de la empresa se obtuvieron mediante un robo. Ese acto vulnera el contenido esencial de derechos fundamentales, en particular la inviolabilidad y el secreto de los documentos privados, por lo que constituyen prueba ilícita y no pueden valorarse en el proceso penal.\n\n**Fundamento normativo:**\n\n- **Constitución Política del Perú, art. 2, inciso 10:** reconoce el derecho al secreto e inviolabilidad de los documentos privados. Dispone expresamente que «los documentos privados obtenidos con violación de este precepto no tienen efecto legal».\n- **Código Procesal Penal (D. Leg. 957), Título Preliminar, art. VIII.2:** «Carecen de efecto legal las pruebas obtenidas, directa o indirectamente, con violación del contenido esencial de los derechos fundamentales de la persona».\n- **Código Procesal Penal, art. 159:** el juez no puede utilizar, directa o indirectamente, las fuentes o medios de prueba obtenidos con vulneración del contenido esencial de los derechos fundamentales. Esta regla no distingue si la vulneración la cometió un agente estatal o un particular.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A:** que la información se difunda en redes sociales no elimina el origen ilícito de los documentos.\n- **B:** el Ministerio Público no obtuvo los documentos por una búsqueda abierta de información, sino a raíz de un robo.\n- **D:** la certificación notarial no subsana la ilicitud en la obtención de la prueba.",
+ "usage": {
+  "input_tokens": 620,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1192,
+  "output_tokens_details": {
+   "thinking_tokens": 624
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 624,
+ "stop_reason": "end_turn"
+}

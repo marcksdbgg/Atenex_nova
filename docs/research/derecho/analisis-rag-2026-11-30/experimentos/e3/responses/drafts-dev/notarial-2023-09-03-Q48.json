@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q48",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El Código Civil peruano regula la compraventa de bien ajeno en los arts. 1537 a 1542, dentro del título de la compraventa. Su art. 1539 establece que la venta de bien ajeno es **rescindible**, es decir, que la acción propia es la rescisión y no la anulabilidad ni la resolución. El art. 1540 permite al comprador pedirla solo si ignoraba que el bien era ajeno. El art. 1541 prevé que, rescindido el contrato, el vendedor debe **restituir el precio** y pagar la **indemnización por daños y perjuicios**, lo que coincide con la alternativa D. Cito de memoria la numeración exacta de los arts. 1540 y 1541, así que conviene verificarla en el texto del Código.\n\nLas demás alternativas no son correctas:\n- **A)** El supuesto no se trata como vicio de la voluntad por dolo (arts. 201 y ss.), sino como rescisión.\n- **B)** La vía de la resolución por incumplimiento (art. 1428) no es la que el Código prevé para la venta de bien ajeno.\n- **C)** La reducción del precio no es una acción prevista para este caso.",
+ "usage": {
+  "input_tokens": 433,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1373,
+  "output_tokens_details": {
+   "thinking_tokens": 955
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 955,
+ "stop_reason": "end_turn"
+}

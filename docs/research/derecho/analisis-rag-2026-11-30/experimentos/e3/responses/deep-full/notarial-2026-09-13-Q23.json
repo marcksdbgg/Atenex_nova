@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2026-09-13-Q23",
+ "text": "Respuesta: D\n\nNo pude verificar el texto con las herramientas, porque la Ley Orgánica del Poder Ejecutivo (Ley 29158) no está en el corpus. La respuesta se apoya en mi conocimiento de esa ley, tal como quedó modificada por el D. Leg. 1446. Los tres análisis previos coinciden en D por la misma vía.\n\n- **Norma decisiva:** los Organismos Públicos Ejecutores se regulan en el Título III de la LOPE, junto con los demás organismos públicos (arts. 28 y ss.). Se crean cuando hace falta una entidad con administración propia, porque la magnitud de sus operaciones o la necesidad de especialización así lo exigen. Su función es ejecutar o proveer servicios y actividades del sector, y eso permite aplicar mejor las políticas públicas. Eso es lo que describe el enunciado. No tengo a la vista el número exacto del artículo, y los análisis previos lo citan de forma distinta (art. 30, 32 o 33).\n- **A) Nuevo ministerio:** los ministerios se crean para áreas programáticas de acción y rectoría de uno o varios sectores (art. 22 y ss.). No se crean para gestionar actividades especializadas dentro de un sector.\n- **B) Organismo regulador:** es un organismo público especializado que regula, supervisa y fiscaliza mercados o servicios públicos. Además, está adscrito y goza de autonomía, no es \"dependiente\" del ministerio.\n- **C) Organismo técnico especializado:** solo se crea para funciones técnicas especializadas de carácter excepcional. Son, por ejemplo, políticas de largo plazo, multisectoriales y con alta independencia funcional, o instancias que otorgan o reconocen derechos. No es el supuesto de magnitud de actividades que plantea el caso.\n\nSobre la frase \"con personería jurídica o sin ella\": el enunciado no la desarrolla, y de las alternativas solo el organismo público ejecutor encaja con la magnitud y la especialización descritas.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley Orgánica del Poder Ejecutivo 29158 organismos públicos ejecutores se crean magnitud de las actividades especializadas con personería jurídica o sin ella"
+   },
+   "chars": 8079
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOPE",
+    "numero": "28"
+   },
+   "chars": 93
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2804,
+  "cache_creation_input_tokens": 9465,
+  "cache_read_input_tokens": 5148
+ },
+ "usd": 0.0527,
+ "latency_s": 20.6,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q57",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **C (correcta):** El proceso competencial es de competencia exclusiva del Tribunal Constitucional, que lo conoce en instancia única.\n  - El **art. 202, inc. 3, de la Constitución** le atribuye \"conocer los conflictos de competencia, o de atribuciones asignadas por la Constitución, conforme a ley\".\n  - El **Nuevo Código Procesal Constitucional (Ley 31307), arts. 108 y ss.**, regula este proceso exclusivamente ante el TC.\n  - La **Ley Orgánica del TC (Ley 28301), art. 2**, lo confirma.\n\n- **A (incorrecta):** El Poder Ejecutivo sí puede ser parte. El **art. 109 del NCPConst.** prevé conflictos entre el Poder Ejecutivo y otros poderes del Estado, órganos constitucionales o gobiernos regionales o municipales.\n\n- **B (incorrecta):** No existe una presunción de legitimidad a favor del nivel de gobierno de mayor jerarquía. El conflicto se resuelve según la distribución de competencias fijada por la Constitución y el bloque de constitucionalidad. Entre estas normas están la Ley Orgánica de Gobiernos Regionales, la Ley Orgánica de Municipalidades y la Ley de Bases de la Descentralización, aplicadas con los principios de unidad, cooperación, lealtad regional y subsidiariedad.\n\n- **D (incorrecta):** El Poder Judicial no interviene en el proceso competencial; solo resuelve el TC.\n\n- **E (incorrecta):** La revisión judicial no es incompatible con la democracia. La Constitución la consagra como garantía del Estado constitucional (**arts. 138, 200 y 202**).",
+ "usage": {
+  "input_tokens": 384,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1016,
+  "output_tokens_details": {
+   "thinking_tokens": 390
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 390,
+ "stop_reason": "end_turn"
+}

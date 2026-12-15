@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q48",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación:**\n\n- **Por qué B es correcta.** En el derecho peruano la garantía en un título valor es facultativa. Su razón de ser es reforzar la posibilidad de cobro del acreedor, es decir, asegurar el cumplimiento del pago. Así lo prevé la **Ley de Títulos Valores, Ley N.º 27287**. Esta ley permite que las obligaciones contenidas en el título se respalden con garantías personales, como la fianza o el aval, o con garantías reales, como la prenda o garantía mobiliaria y la hipoteca. Las regula como una posibilidad, no como un requisito, en sus disposiciones generales (art. 6, según mi recuerdo; conviene verificar la numeración en el texto vigente). El **aval** confirma esa finalidad: según los arts. 56 y siguientes, el avalista garantiza el pago total o parcial del título.\n\n- **Por qué A y C son incorrectas.** La garantía no es obligatoria para el tráfico comercial ni es requisito indispensable para emitir un título valor. Los requisitos formales esenciales los fija la ley para cada título: por ejemplo, el art. 119 para la letra de cambio y el art. 158 para el pagaré. Ninguno exige una garantía. El art. 1.1 de la ley atribuye la calidad de título valor a los documentos que cumplen esos requisitos formales esenciales, sin exigir garantía alguna.\n\n- **Por qué D y E son incorrectas.** D cae porque A y C son falsas. E cae porque B es verdadera.",
+ "usage": {
+  "input_tokens": 274,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1544,
+  "output_tokens_details": {
+   "thinking_tokens": 997
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 997,
+ "stop_reason": "end_turn"
+}

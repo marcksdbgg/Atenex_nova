@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q57",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento (Ley General de Sociedades, Ley N.º 26887, Libro Quinto, \"Contratos asociativos\"):**\n\n- **A es correcta.** El art. 445 define el consorcio como el contrato por el cual dos o más personas se asocian para participar en forma activa y directa en un negocio o empresa determinados, con el propósito de obtener un beneficio económico, \"manteniendo cada una su propia autonomía\". El art. 446 añade que el consorcio no constituye una sociedad ni tiene personalidad jurídica. Por eso no hay una voluntad de asociarse de forma permanente, sino una colaboración puntual en la que cada parte conserva su autonomía.\n\n- **B es incorrecta.** En la asociación en participación, el asociante actúa en nombre propio y no existe relación jurídica entre los terceros y los asociados (art. 441). El asociado no contrata a nombre de la asociación, y su actuación no depende de que el asociante se lo haya prohibido.\n\n- **C es incorrecta.** En la asociación en participación, las aportaciones de los asociados pasan a la titularidad del asociante, salvo pacto distinto (art. 440 y ss.). No se distribuyen según porcentajes de participación.\n\n- **D es incorrecta,** porque solo la A es correcta.",
+ "usage": {
+  "input_tokens": 341,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 958,
+  "output_tokens_details": {
+   "thinking_tokens": 505
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 505,
+ "stop_reason": "end_turn"
+}

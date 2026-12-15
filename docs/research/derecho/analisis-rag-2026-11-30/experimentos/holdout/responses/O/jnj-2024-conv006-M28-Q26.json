@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q26",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Causal de invalidez.** El Código Civil peruano considera anulable el matrimonio celebrado con vicios del consentimiento:\n  - **Art. 277, inc. 7:** matrimonio contraído bajo amenaza de un mal grave e inminente. La acción corresponde al cónyuge afectado y debe interponerse dentro de los dos años de celebrado.\n  - **Art. 277, inc. 5:** matrimonio contraído por error sobre un defecto sustancial del otro contrayente que haga insoportable la vida común. Este supuesto incluye la comisión de un delito doloso con pena privativa de libertad mayor de dos años, lo que podría aplicarse a los antecedentes penales ocultados. La acción debe interponerse dentro de los dos años.\n  - La pretensión se tramita en proceso de conocimiento (**art. 281 CC**).\n\n- **Efectos de la anulación.** Si se acredita el vicio, lo que corresponde es la invalidez del vínculo y que Ana recupere su estado civil anterior. Por ser cónyuge de buena fe, el matrimonio produce efectos civiles a su favor como si fuese válido hasta la sentencia (**art. 284 CC**).\n\n- **Matiz técnico.** Quien declara la nulidad es el juez. El fiscal, como parte o dictaminador en defensa de la legalidad y la familia (**Decreto Legislativo 052, Ley Orgánica del Ministerio Público**), lo que hace es opinar o solicitar que se declare la invalidez. Por eso la alternativa C debe entenderse como \"promover o dictaminar a favor de la anulación\".\n\n- **Descarte de las demás alternativas:**\n  - **A) Mediación:** no procede, porque la validez del matrimonio no es materia disponible ni conciliable. Además, hay indicios de violencia (amenazas contra Ana y su familia), supuesto en que la **Ley 30364** excluye la conciliación o confrontación entre víctima y agresor.\n  - **B) Compensación económica:** la indemnización por daño moral es posible por remisión a las normas del divorcio (**arts. 283 y 351 CC**). Pero no es una medida del fiscal; la decide el juez a pedido de parte.\n  - **D) Asesoramiento psicológico conjunto:** no tiene base legal como consecuencia de la invalidez y es inapropiado en un contexto de violencia.\n\nPor último, dadas las amenazas, el fiscal debería además derivar o denunciar los hechos y dar cuenta de ellos para que se otorguen medidas de protección conforme a la **Ley 30364**.",
+ "usage": {
+  "input_tokens": 623,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1503,
+  "output_tokens_details": {
+   "thinking_tokens": 585
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 585,
+ "stop_reason": "end_turn"
+}

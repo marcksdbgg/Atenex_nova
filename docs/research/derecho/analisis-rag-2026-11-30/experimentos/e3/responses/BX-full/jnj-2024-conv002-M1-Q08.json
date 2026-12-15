@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q08",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl enunciado pide la alternativa que **no** es cierta según el Código Civil.\n\n- **A)** Es cierta. El art. 371 dice que la maternidad puede impugnarse en los casos de parto supuesto o de suplantación del hijo [a2][p2.s1].\n- **B)** Es cierta. Reproduce casi literalmente el art. 367 [a3][p1.s6][p1.s7].\n- **C)** No es cierta. El art. 373 declara que la acción de filiación del hijo es **imprescriptible** y se dirige contra el padre y la madre o contra sus herederos [a4][p2.s5]. No existe un límite de 23 años ni un límite por fallecimiento del progenitor. Los 23 años solo aparecen en el art. 374, que regula cuándo la acción pasa a los herederos del hijo [p2.s6].\n- **D)** Es cierta. El art. 374, inciso 1, dice que la acción pasa a los herederos si el hijo murió antes de cumplir 23 años sin haber interpuesto la demanda. El mismo artículo da a los herederos dos años para interponerla [p2.s6][p2.s9].",
+ "usage": {
+  "input_tokens": 13886,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 402,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

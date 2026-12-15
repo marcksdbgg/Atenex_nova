@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q35",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El cohecho activo específico está regulado en el **artículo 398 del Código Penal peruano**, dentro de los delitos contra la administración pública cometidos por particulares (Capítulo II, Título XVIII). Sanciona a quien, bajo cualquier modalidad, ofrece, da o promete un donativo, ventaja o beneficio a un **magistrado, fiscal, perito, árbitro, miembro de tribunal administrativo o análogo**, con el objeto de influir en la decisión de un asunto sometido a su conocimiento o competencia.\n\n**Aplicación al caso:**\n- Los destinatarios de la dádiva (US$ 25,000 entregados de forma fraccionada) fueron los **magistrados** que resolverían los procesos de hábeas corpus.\n- La finalidad era **influir en la decisión jurisdiccional**, es decir, obtener tres sentencias fundadas en favor de integrantes de la organización criminal.\n- Por eso no corresponde el cohecho activo genérico del **artículo 397**, que se aplica a funcionarios o servidores públicos en general y no a los sujetos cualificados del 398. El artículo 398 es la norma especial y prevalece sobre el genérico.\n- La colusión agravada (**art. 384**) exige contratación pública o negociación con el Estado, y el tráfico de influencias (**art. 400**) exige la invocación de influencias reales o simuladas. Ninguno de esos elementos aparece en el caso.\n- El papel de Juan como intermediario en la entrega de los sobres no cambia la tipificación, porque el artículo 398 abarca el ofrecimiento o la entrega \"bajo cualquier modalidad\".",
+ "usage": {
+  "input_tokens": 538,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1096,
+  "output_tokens_details": {
+   "thinking_tokens": 504
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 504,
+ "stop_reason": "end_turn"
+}

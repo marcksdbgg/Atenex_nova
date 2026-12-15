@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q03",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 146 de la Constitución Política del Perú de 1993 establece que el Estado garantiza a los magistrados judiciales:\n\n1. Su independencia, y solo están sometidos a la Constitución y la ley (alternativa B, correcta).\n2. Su inamovilidad en sus cargos, y **no pueden ser trasladados sin su consentimiento**.\n3. Su permanencia en el servicio, mientras observen conducta e idoneidad propias de su función (alternativa A, correcta).\n4. Una remuneración que les asegure un nivel de vida digno de su misión y jerarquía (alternativa D, correcta).\n\nLa alternativa C es incorrecta porque contradice el texto constitucional. La inamovilidad supone justamente que el magistrado no puede ser trasladado sin su consentimiento, y la alternativa dice lo contrario (\"pueden ser trasladados sin su consentimiento\").",
+ "usage": {
+  "input_tokens": 345,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 651,
+  "output_tokens_details": {
+   "thinking_tokens": 326
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 326,
+ "stop_reason": "end_turn"
+}

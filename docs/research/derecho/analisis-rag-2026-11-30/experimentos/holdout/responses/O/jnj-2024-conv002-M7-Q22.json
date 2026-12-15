@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q22",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento normativo:** el Código Procesal Penal de 2004 (D. Leg. N.° 957), en su artículo 156, inciso 2, dice expresamente: *\"No son objeto de prueba las máximas de la experiencia, las Leyes naturales, la norma jurídica interna vigente, aquello que es objeto de cosa juzgada, lo imposible y lo notorio.\"*\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) Incorrecta.** Las máximas de la experiencia forman parte del sistema de libre valoración o sana crítica racional, no del de prueba tasada. Así lo establecen el art. 158.1 del CPP (el juez debe observar \"las reglas de la lógica, la ciencia y las máximas de la experiencia\") y el art. 393.2 del CPP.\n- **C) Incorrecta.** El CPP no exige \"respaldarlas\" o probarlas. Lo que exige el art. 158.1 es que el juez exponga los resultados obtenidos y los criterios adoptados en la valoración. Es un deber de motivar la decisión, no de acreditar la máxima en sí.\n- **D) Incorrecta.** Las máximas de la experiencia no son conocimientos privados del juez. Son reglas generales, objetivas y compartidas socialmente, obtenidas de la observación reiterada de hechos. El conocimiento privado del juez no puede fundar una sentencia.\n\n**Aplicación al caso:** las supuestas \"máximas\" del tribunal (\"el interés era romántico\", \"Roxana debió percatarse\", \"no debía acudir a la fiesta\") no son máximas de experiencia válidas. Son estereotipos de género que vulneran la debida motivación (art. 139.5 de la Constitución). El Acuerdo Plenario N.° 1-2011/CJ-116 proscribe esta forma de valorar la prueba en los delitos sexuales, y en el caso descrito la ausencia de consentimiento se ve reforzada por el estado de ebriedad de la víctima (art. 172 del Código Penal).",
+ "usage": {
+  "input_tokens": 652,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 956,
+  "output_tokens_details": {
+   "thinking_tokens": 241
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 241,
+ "stop_reason": "end_turn"
+}

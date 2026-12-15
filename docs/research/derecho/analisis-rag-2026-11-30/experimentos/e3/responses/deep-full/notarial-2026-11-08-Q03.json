@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2026-11-08-Q03",
+ "text": "Respuesta: D\n\nEl punto decisivo es qué objetos pueden respaldar los medios probatorios. Según el CPC y el Código Civil, son los hechos, la costumbre y el derecho extranjero.\n\n- **A (hechos afirmados):** el art. 190 del TUO del CPC dice que los medios probatorios \"deben referirse a los hechos\". El art. 188 del mismo código dice que sirven para acreditar los hechos expuestos por las partes. No pude consultar el art. 188 con las herramientas, así que lo cito de memoria.\n- **B (derecho consuetudinario afirmado):** el mismo art. 190 añade \"y a la costumbre cuando ésta sustenta la pretensión\". El Décimo Pleno Casatorio Civil también menciona la prueba de la costumbre como excepción a la regla de que el derecho no se prueba.\n- **C (norma jurídica en el derecho internacional):** el art. 190 inc. 4 CPC excluye de prueba el derecho nacional. Para el derecho extranjero, exige a la parte \"acreditar la existencia de la norma extranjera y su sentido\". El art. 2052 del Código Civil permite ofrecer pruebas \"sobre la existencia de la ley extranjera y su sentido\", y el art. 2053 prevé un informe sobre esa existencia y ese sentido.\n\nLa redacción de C no coincide con el texto peruano. Habla de \"plazo de vigencia\" y de \"Derecho Internacional\", mientras que la ley habla de \"sentido\" y de derecho extranjero. Aun así, la idea de C es la excepción a la regla de que el derecho no se prueba, y esa excepción sí existe en nuestro ordenamiento. Como A y B son claramente correctas y C recoge esa excepción de forma aproximada, la alternativa que las reúne es D.\n\nEsta elección es una inferencia sobre la intención del examinador, no una lectura literal de C. Si el examen exigiera una lectura estricta de C, la respuesta sería discutible. Aun así, D es la opción más coherente con el texto de los arts. 188 y 190 CPC y 2052 CC.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "2052"
+   },
+   "chars": 331
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "medios probatorios acreditan hechos, costumbre, existencia de la norma extranjera y su sentido, vigencia del derecho extranjero prueba"
+   },
+   "chars": 7630
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1603,
+  "cache_creation_input_tokens": 9497,
+  "cache_read_input_tokens": 5271
+ },
+ "usd": 0.0408,
+ "latency_s": 12.7,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

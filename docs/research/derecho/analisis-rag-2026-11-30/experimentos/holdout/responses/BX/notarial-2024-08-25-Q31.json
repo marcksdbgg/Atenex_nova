@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q31",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa pregunta se refiere a la celebración, es decir, a la forma del matrimonio. El art. 2076 del Código Civil dispone que la forma del matrimonio se rige por la ley del lugar de su celebración [a2][p2]. Como el matrimonio se celebra en el Perú, se aplican las leyes civiles peruanas. Esto coincide con el régimen interno de diligencias y celebración (arts. 248 y 259 CC) [a4][p14].\n\nLa nacionalidad de los contrayentes no determina la ley aplicable a la forma. La ley de sus domicilios (art. 2075) solo rige su capacidad y los requisitos esenciales, que son cuestiones distintas de la celebración [a1].\n\nLas demás alternativas no corresponden:\n- A) Las leyes alemanas no se aplican, porque la nacionalidad no es el punto de conexión para la forma [a2].\n- B) Las leyes ecuatorianas carecen de toda conexión con el caso: el contrayente es boliviano y el matrimonio se celebra en Perú.\n- D) La autonomía de la voluntad no opera para la forma del matrimonio, que es un acto sujeto a norma imperativa [a2].",
+ "usage": {
+  "input_tokens": 13295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 503,
+  "output_tokens_details": {
+   "thinking_tokens": 85
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 85,
+ "stop_reason": "end_turn"
+}

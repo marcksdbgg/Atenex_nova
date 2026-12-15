@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q05",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **A es correcta.** El Código Penal no define \"documento\". El art. 427 (falsificación de documentos) y los arts. 428 y siguientes sancionan la falsedad documental, pero no dicen qué es un documento ni cuándo es público o privado. Por eso la doctrina y la jurisprudencia acuden a otras normas, sobre todo al Código Procesal Civil.\n- **B es incorrecta.** El Código Procesal Civil sí define el documento público. El art. 234 define documento en general, y el art. 235 señala qué es documento público, por ejemplo el otorgado por funcionario público en ejercicio de sus atribuciones y la escritura pública. El art. 236 define el documento privado.\n- **C es incorrecta.** El Código Procesal Penal de 2004 sí contiene una definición en su art. 185, que enumera como documentos los manuscritos, impresos, fotocopias, fax, disquetes, películas, fotografías, grabaciones y otros similares.\n- **D es incorrecta.** Para distinguir entre documento público y privado se recurre al Código Procesal Civil (arts. 235 y 236), no al Código Penal, que no los define.\n- **E es incorrecta.** El Tribunal Constitucional no es la vía para esa calificación. Esta se hace con las normas legales citadas.",
+ "usage": {
+  "input_tokens": 300,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1044,
+  "output_tokens_details": {
+   "thinking_tokens": 578
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 578,
+ "stop_reason": "end_turn"
+}

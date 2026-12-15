@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q37",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma aplicable:** Ley General de Sociedades, Ley N.° 26887, artículos 176 y 407, inciso 4.\n\n1. **Artículo 407, inciso 4.** Es causa de disolución que las pérdidas reduzcan el patrimonio neto a menos de la tercera parte del capital pagado. La excepción es que las pérdidas sean resarcidas o que el capital se aumente o reduzca en cuantía suficiente.\n\n2. **Artículo 176.** Si las pérdidas reducen el patrimonio neto por debajo del 50 % del capital, el directorio o la gerencia solo deben convocar a la junta general para informar de la situación. Si lo reducen por debajo de un tercio, la junta debe adoptar las medidas del artículo 407. Si no lo hace, la sociedad se disuelve.\n\n3. **Aplicación al caso.** Un tercio de S/ 100,000 es S/ 33,333.33. El patrimonio actual de S/ 40,000 está por debajo del 50 %, pero todavía no está por debajo de ese límite. La alternativa A describe el supuesto que sí genera disolución obligatoria: la junta no resarce las pérdidas ni aumenta o reduce el capital, y el patrimonio cae por debajo del límite legal.\n\n**Por qué se descartan las demás:**\n- **B:** Las pérdidas continuas no son causa de disolución por sí solas. Lo determinante es la relación entre el patrimonio neto y el capital.\n- **C:** Un informe unilateral de la gerencia no es causa legal de disolución. La disolución se acuerda en junta o procede por las causales del artículo 407.\n- **D:** Bajar del 50 % del capital solo obliga a convocar a la junta (art. 176). No exige la disolución inmediata.",
+ "usage": {
+  "input_tokens": 613,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 897,
+  "output_tokens_details": {
+   "thinking_tokens": 271
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 271,
+ "stop_reason": "end_turn"
+}

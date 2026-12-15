@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q19",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 193 del TUO del CPC define los medios probatorios atípicos como los no previstos en el artículo 192, constituidos por auxilios técnicos o científicos que permitan lograr la finalidad de los medios probatorios. Añade que se actúan y aprecian por analogía con los típicos y con arreglo a lo que el Juez disponga [a2]. La alternativa B reproduce ese texto.\n\n- **A** es incorrecta. El artículo 192 enumera como típicos solo la declaración de parte, la declaración de testigos, los documentos, la pericia y la inspección judicial. Los auxilios técnicos o científicos son medios atípicos, no típicos [a1].\n- **C** es incorrecta. Afirma que los atípicos \"en ningún caso\" pueden apreciarse por analogía, y el artículo 193 dice lo contrario [a2].\n- **D** es incorrecta. El artículo 191 dispone que todos los medios de prueba, aunque no estén tipificados en el Código, son idóneos para lograr la finalidad del artículo 188. No son idóneos solo los típicos [p1][a3].",
+ "usage": {
+  "input_tokens": 13011,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 391,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

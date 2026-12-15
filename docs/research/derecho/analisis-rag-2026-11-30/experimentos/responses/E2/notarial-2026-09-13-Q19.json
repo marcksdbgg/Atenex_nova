@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q19",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Por qué A es incorrecta.** La fractura del nexo causal no *limita* la responsabilidad del agente de la causa inicial: la *excluye* por completo.\n\n- **Código Civil, art. 1972:** en la responsabilidad objetiva del art. 1970, el autor no está obligado a reparar cuando el daño fue consecuencia de caso fortuito, fuerza mayor, hecho determinante de tercero o imprudencia de quien sufre el daño. Ese es el supuesto de fractura causal, y su efecto es la exoneración total.\n- **Código Civil, art. 1973:** el efecto de *limitar* o *reducir* la indemnización corresponde a la **concausa**. Allí la imprudencia de la víctima solo concurre en la producción del daño, y el juez reduce la indemnización según las circunstancias.\n\nPor eso A atribuye a la fractura un efecto que pertenece a otra figura.\n\n**Por qué las demás alternativas son correctas:**\n\n- **B)** La fractura supone un conflicto entre dos conductas o causas. Una es la causa inicial, atribuida al presunto autor. La otra es la causa ajena: caso fortuito, fuerza mayor, hecho de tercero o hecho de la víctima. Es esta última la que produce efectivamente el daño.\n- **C)** Como el daño es consecuencia de la causa ajena, la responsabilidad recae en el autor de esa causa cuando existe, como el tercero (art. 1972 en relación con el art. 1969). Matiz: si la causa ajena es caso fortuito o fuerza mayor, no hay propiamente un autor a quien atribuirle responsabilidad. Aun así, la alternativa recoge la formulación doctrinal habitual.\n- **D)** La fractura es un problema propio del elemento \"relación de causalidad\". Se rige por la teoría de la causa adecuada en materia extracontractual (art. 1985 del Código Civil).",
+ "usage": {
+  "input_tokens": 254,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1004,
+  "output_tokens_details": {
+   "thinking_tokens": 332
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 332,
+ "stop_reason": "end_turn"
+}

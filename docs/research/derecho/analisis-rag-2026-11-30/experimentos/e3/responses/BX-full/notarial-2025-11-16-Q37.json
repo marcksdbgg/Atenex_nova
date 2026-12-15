@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q37",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **Alcabala y Predial:** el artículo 7 de la Ley de Tributación Municipal obliga al notario a exigir la acreditación del pago de los impuestos de los incisos a), b) y c) del artículo 6 (Predial, Alcabala y Patrimonio Vehicular) cuando se transfieren bienes gravados con ellos, para la inscripción o formalización del acto [p4]. En un predio, esto equivale al Predial y a la Alcabala. La Alcabala grava la transferencia de inmuebles y es de cargo del comprador [p3][p2].\n- **Impuesto a la Renta (2da categoría, ganancia de capital):** la enajenación de inmuebles por una persona natural que no genera rentas de tercera categoría está sujeta al pago del artículo 84-A de la Ley del IR. El Reglamento lo trata como pago definitivo de segunda categoría (art. 53-A) [p20]. El notario debe verificar el comprobante o formulario de pago del impuesto, insertarlo en la escritura y archivarlo junto con el formulario registral [p17]. No es gravable la venta del inmueble que sirve de casa habitación del enajenante, pero la pregunta no plantea ese supuesto [p7].\n- **IGV:** no aplica, porque el enajenante es una persona natural sin negocio. El IGV solo grava la venta de inmuebles de quien actúa habitualmente, por ejemplo con dos o más ventas en 12 meses, o de quien edificó para vender [p10][p18]. Además, la venta de inmuebles gravada con IGV no está afecta a Alcabala, salvo por el valor del terreno [p6].\n- **ITF:** no es un impuesto cuya acreditación exija la norma para firmar la escritura ni inscribir [conocimiento propio].\n\nPor eso la opción correcta es la D, que reúne Alcabala, Predial e Impuesto a la Renta de segunda categoría.",
+ "usage": {
+  "input_tokens": 13189,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1131,
+  "output_tokens_details": {
+   "thinking_tokens": 454
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 454,
+ "stop_reason": "end_turn"
+}

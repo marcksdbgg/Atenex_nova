@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q18",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La Ley N° 27287 (Ley de Títulos Valores) regula la caducidad de la acción cambiaria en su artículo 91, en la sección sobre acciones cambiarias. Según esa regulación, si el tenedor no protesta la letra, o no usa la formalidad sustitutoria, dentro del plazo legal (arts. 81 y ss.), caduca su acción cambiaria de regreso contra los endosantes, sus avalistas y los demás obligados en vía de regreso.\n\nLa acción directa contra el aceptante y su avalista no depende del protesto. Esto es así porque ellos son los obligados principales. Esa acción subsiste hasta que prescriba, conforme al art. 96 de la misma ley.\n\nLas otras alternativas no son correctas:\n- **A:** la omisión del protesto no anula el título.\n- **C:** la caducidad no alcanza a todos los obligados ni a todas las acciones.\n- **D:** la acción por enriquecimiento sin causa no se inicia de forma automática. Es subsidiaria y se rige por los arts. 98 y ss. de la ley.\n\nNo he podido verificar el texto de los artículos mencionados, así que conviene contrastar su numeración con la edición vigente de la ley.",
+ "usage": {
+  "input_tokens": 429,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1366,
+  "output_tokens_details": {
+   "thinking_tokens": 930
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 930,
+ "stop_reason": "end_turn"
+}

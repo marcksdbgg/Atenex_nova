@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q01",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 93 de la Constitución Política del Perú regula este supuesto. Su texto proviene de la reforma de la Ley N.° 31118 (2021), que eliminó la inmunidad parlamentaria, y fue adecuado al Congreso bicameral (senadores y diputados) por la Ley N.° 31988 (2024). La norma establece un tratamiento diferenciado:\n\n- **Delitos comunes cometidos durante el mandato:** son de competencia de la **Corte Suprema de Justicia**.\n- **Delitos comunes cometidos antes de asumir el mandato:** es competente el **juez penal ordinario**.\n\nPor tanto, en el segundo caso no se aplica un fuero especial ni se requiere un juez designado para ello. El parlamentario es procesado por la justicia penal ordinaria, como cualquier ciudadano.",
+ "usage": {
+  "input_tokens": 341,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 634,
+  "output_tokens_details": {
+   "thinking_tokens": 326
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 326,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q26",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Según el Código Procesal Civil (art. 608, sobre competencia cautelar), la medida cautelar solicitada antes de iniciado el proceso debe pedirse al juez que sería competente para conocer la demanda principal. Por eso el juez legitimado es el que conocerá la demanda de fondo, y no uno \"del mismo rango\" ni uno elegido por el domicilio del demandado o por un criterio autónomo de cuantía.\n\nNo pude confirmar de memoria el texto literal del art. 608 tras sus modificaciones, así que esta respuesta se apoya en mi recuerdo de la regla y conviene verificarla en el texto vigente. Las alternativas B, C y D no coinciden con esa regla, y la E queda descartada porque la A es correcta.",
+ "usage": {
+  "input_tokens": 350,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 12013,
+  "output_tokens_details": {
+   "thinking_tokens": 11735
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 11735,
+ "stop_reason": "end_turn"
+}

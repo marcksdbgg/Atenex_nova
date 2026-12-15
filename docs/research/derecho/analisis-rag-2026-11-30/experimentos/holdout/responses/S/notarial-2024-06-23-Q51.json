@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q51",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nJustificación: se trata de la **resolución por intimación o diligencia de la carta notarial**, regulada en el **artículo 1429 del Código Civil peruano**. Este artículo establece que, en los contratos con prestaciones recíprocas, la parte que se perjudica por el incumplimiento de la otra puede requerirla mediante **carta notarial** para que satisfaga su prestación en un plazo no menor de quince días, bajo apercibimiento expreso de que, en caso contrario, el contrato queda resuelto. Si la prestación no se cumple dentro de ese plazo, **el contrato se resuelve de pleno derecho**.\n\nEn el caso:\n- María envió una carta notarial a Juan.\n- Le concedió 15 días adicionales, que es el plazo mínimo legal.\n- Incluyó el apercibimiento expreso de resolución.\n- Juan no cumplió dentro del plazo.\n\nPor tanto, la resolución opera **automáticamente (de pleno derecho)**, sin necesidad de acudir al juez. Si se acudiera a un proceso judicial, la sentencia solo declararía una resolución ya producida.\n\nLas otras alternativas son incorrectas:\n- **B** y **C** corresponden a la resolución judicial del artículo 1428, que no es la vía elegida por María.\n- **D** es incorrecta porque, vencido el plazo, el contrato queda resuelto y Juan ya no puede cumplir con efectos liberatorios.",
+ "usage": {
+  "input_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 508,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

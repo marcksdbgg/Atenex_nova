@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q48",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Derecho protegido.** El artículo 33 del Código Procesal Constitucional (Ley 31307, vigente) incluye entre los derechos tutelados por el hábeas corpus el derecho a no ser objeto de desaparición forzada. Ese derecho forma parte de la libertad individual y de los derechos conexos. En el código anterior (Ley 28237) era el artículo 25, inciso 15. No cito de memoria el numeral exacto en el código vigente.\n\n- **Tipo de hábeas corpus.** El código no clasifica las modalidades. La clasificación proviene de la jurisprudencia del Tribunal Constitucional, en la STC Exp. 2663-2003-HC/TC (caso Eloy Espinoza Saldaña), fundamento 6. Allí se define el hábeas corpus **instructivo** como el que procede cuando no es posible ubicar el paradero de la persona detenida-desaparecida. Su finalidad es que el juez investigue y ubique a la persona, para luego determinar responsabilidades.\n\n- **Por qué no las otras.**\n  - El **restringido** se dirige contra perturbaciones o molestias a la libertad que no llegan a privarla, como seguimientos, vigilancia o impedimentos de acceso.\n  - El **preventivo** procede ante una amenaza cierta e inminente, y en la desaparición forzada la violación ya se consumó.\n  - El **innovativo** se aplica cuando la violación cesó antes de la demanda, y aquí la privación y el desconocimiento del paradero continúan.",
+ "usage": {
+  "input_tokens": 218,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1953,
+  "output_tokens_details": {
+   "thinking_tokens": 1405
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1405,
+ "stop_reason": "end_turn"
+}

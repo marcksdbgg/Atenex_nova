@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q36",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\n- **Ley N.° 25129, art. 1.** Tienen derecho a la asignación familiar los trabajadores de la actividad privada cuyas remuneraciones no se regulan por negociación colectiva y que tengan a su cargo uno o más hijos menores de 18 años. Si el hijo, al cumplir la mayoría de edad, cursa estudios superiores o universitarios, el beneficio se extiende hasta que los culmine, por un máximo de 6 años. Es decir, cubre hasta los 24 años.\n- **Ley N.° 25129, art. 2.** El monto es el 10% del ingreso mínimo legal, hoy la Remuneración Mínima Vital.\n- **D.S. N.° 035-90-TR (Reglamento).** Se paga un único 10% de la RMV, sin importar cuántos hijos tenga el trabajador.\n\n**Por qué se descartan las demás**\n\n- **B:** el cálculo no es sobre la remuneración mensual del trabajador, sino sobre la RMV.\n- **C:** no se paga por cada hijo, sino una sola asignación.\n- **D:** la ley no exige que los estudios se realicen en entidades privadas y omite el límite de edad.",
+ "usage": {
+  "input_tokens": 415,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 853,
+  "output_tokens_details": {
+   "thinking_tokens": 426
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 426,
+ "stop_reason": "end_turn"
+}

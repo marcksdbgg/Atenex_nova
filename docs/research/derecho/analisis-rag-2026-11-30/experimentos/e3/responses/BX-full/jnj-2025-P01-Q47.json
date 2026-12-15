@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q47",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 2 del D. Leg. 1106 sanciona al que adquiere, utiliza, posee, guarda o mantiene en su poder bienes \"cuyo origen ilícito conoce o debía presumir\" [a2]. Esa fórmula no exige certeza absoluta, por lo que descarta la alternativa A. Basta el conocimiento o la posibilidad de presumir el origen, lo que equivale a dolo directo o eventual [a2], [p8.s1].\n\nEl origen ilícito que conoce o debía presumir el agente \"podrá inferirse de los indicios concurrentes en cada caso\" [p1.s3]. La prueba del conocimiento del delito fuente será normalmente indiciaria, porque la prueba directa es poco habitual [p3.s5]. El criterio jurisprudencial es entonces que existan indicios razonables que permitan imputar un conocimiento o una inferencia razonada sobre el potencial origen ilícito de los activos [p13.s3], [p7.s1].\n\nEn el caso concurren varios indicios:\n- José fue condenado por narcotráfico.\n- El pago fue en efectivo.\n- No hay documentación alguna.\n- El vehículo es de alta gama.\n\nLa alegación de ignorancia de Rodrigo puede desvirtuarse con esos indicios.\n\nLas otras alternativas no se sostienen:\n- **B:** carecer de título de propiedad no es un elemento del tipo.\n- **C:** el lavado de activos no exige ánimo de lucro en la legislación peruana, y eso lo distingue de la receptación [p14.s4].",
+ "usage": {
+  "input_tokens": 13859,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 729,
+  "output_tokens_details": {
+   "thinking_tokens": 180
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 180,
+ "stop_reason": "end_turn"
+}

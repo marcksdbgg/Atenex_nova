@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q44",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación:** El **artículo 78 del Código Penal peruano** (D. Leg. 635) establece que la acción penal se extingue:\n\n1. **Inciso 1:** por muerte del imputado, prescripción, amnistía y **el derecho de gracia**.\n2. **Inciso 2:** por autoridad de cosa juzgada.\n3. **Inciso 3:** en los delitos de acción privada, además de las causales del inciso 1, por desistimiento o transacción.\n\n**Por qué se descartan las demás:**\n\n- **B)** Es incorrecta. El desistimiento extingue la acción penal solo en los delitos de **acción privada** (art. 78, inc. 3 CP), no en los de acción pública.\n- **C)** Es incorrecta. El caso fortuito o la fuerza mayor no figuran como causales de extinción de la acción penal.\n- **D)** Es incorrecta. La escasa relevancia social del bien jurídico afectado se vincula con el **principio de oportunidad** (art. 2 del Código Procesal Penal, D. Leg. 957). Ese mecanismo permite al fiscal abstenerse de ejercitar la acción, pero no es una causal de extinción prevista en el art. 78 CP.",
+ "usage": {
+  "input_tokens": 247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 676,
+  "output_tokens_details": {
+   "thinking_tokens": 244
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 244,
+ "stop_reason": "end_turn"
+}

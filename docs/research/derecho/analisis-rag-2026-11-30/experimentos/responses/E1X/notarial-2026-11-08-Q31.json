@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q31",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El derecho peruano no tiene una definición propia de \"contrato minero\". Se aplica la definición general de contrato del **Código Civil, art. 1351**: \"el acuerdo de dos o más partes para crear, regular, modificar o extinguir entre ellas una relación jurídica patrimonial\". Un contrato minero es ese acuerdo cuando recae sobre derechos o actividades mineras, como la transferencia de concesiones, la opción minera, la cesión minera o los contratos de estabilidad. La Ley General de Minería (TUO aprobado por D.S. 014-92-EM) reconoce y regula estos contratos, pero remite al Código Civil para su naturaleza contractual. No cito números de artículo de la LGM porque no los recuerdo con certeza.\n\nLas demás alternativas son incorrectas:\n- **A)** El contrato no es \"exclusivamente judicial\". Nace de la autonomía privada (Código Civil, art. 1354).\n- **C)** El contrato nace del acuerdo de voluntades, no de una imposición estatal.\n- **D)** El otorgamiento de concesiones mineras es un acto administrativo, y no un contrato entre particulares.",
+ "usage": {
+  "input_tokens": 280,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1794,
+  "output_tokens_details": {
+   "thinking_tokens": 1378
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1378,
+ "stop_reason": "end_turn"
+}

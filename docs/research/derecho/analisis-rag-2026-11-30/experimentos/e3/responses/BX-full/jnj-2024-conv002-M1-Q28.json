@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q28",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **Mismos hechos.** En el proceso contra altos funcionarios, la nueva tipificación solo es posible sobre los hechos ya contenidos en la resolución acusatoria del Congreso. Si de la investigación se advierte que la tipificación es distinta a la señalada por el Congreso, el Fiscal emite una disposición y pide la resolución aprobatoria del Juez de la Investigación Preparatoria, previa audiencia [p3][p4]. Además, la sentencia no puede tener por acreditados hechos distintos de los descritos en la acusación o su ampliatoria (art. 397.1 CPP) [a2]. El caso lo confirma: la recalificación a cohecho activo se hace \"sin variar los hechos\" de la resolución acusatoria.\n\n- **B es incorrecta.** Ampliar el objeto con nuevos hechos delictivos del alto funcionario requiere una nueva resolución acusatoria del Congreso y una denuncia constitucional por el Fiscal de la Nación [p3][p4]. No basta con que el Fiscal amplíe los hechos y recalifique.\n\n- **C es incorrecta.** El Acuerdo Plenario sobre desvinculación exige respetar la homogeneidad del bien jurídico protegido; la correlación jurídica es relativa pero limitada a esa identidad [p15][p16][p17]. Por eso la nueva calificación no puede versar sobre un bien jurídico distinto.\n\n- **D es incorrecta.** Para cambiar la calificación jurídica debe advertirse a las partes y permitirles pronunciarse, proponer prueba y pedir suspensión (art. 374 CPP) [a1]. Sin ese trámite no cabe modificar la calificación en la condena (art. 397.2) [a2], porque el derecho de defensa y la contradicción deben respetarse [p18].",
+ "usage": {
+  "input_tokens": 15638,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 871,
+  "output_tokens_details": {
+   "thinking_tokens": 229
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 229,
+ "stop_reason": "end_turn"
+}

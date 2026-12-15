@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2024-10-13-Q24",
+ "text": "Respuesta: B\n\n- **Art. 1649 CC.** La existencia y el contenido del mutuo se rigen por la primera parte del art. 1605. Esa primera parte dice que el contrato puede probarse por cualquier medio que permita la ley, pero que, si se celebró por escrito, el instrumento prevalece sobre los demás medios probatorios.\n- **Art. 143 CC.** Rige la libertad de forma cuando la ley no designa una forma específica. El mutuo no tiene forma solemne general: la ley no impone escritura pública ni nulidad por falta de forma para el mutuo común.\n- **Forma ad probationem.** El Noveno Pleno Casatorio Civil (Cas. 4442-2015-Moquegua) cita precisamente el art. 1605 como ejemplo de forma probatoria, en la que el escrito prevalece como prueba. Por eso la afirmación de B encaja con la norma.\n- **Excepción en el art. 1650.** El mutuo entre cónyuges exige escritura pública bajo sanción de nulidad cuando su valor excede el límite del art. 1625. Esto refuerza que A y C son incorrectas como regla general.\n\nDescarto D porque, aunque no hay forma obligatoria, la ley sí privilegia el escrito como prueba. Descarto A y C porque no hay escritura pública ni forma solemne para el mutuo común.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1605"
+   },
+   "chars": 445
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1648"
+   },
+   "chars": 287
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "mutuo forma ad probationem artículo 1649 Código Civil prueba y formalidad del mutuo escrito UIT"
+   },
+   "chars": 7694
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2377,
+  "cache_creation_input_tokens": 19790,
+  "cache_read_input_tokens": 30332
+ },
+ "usd": 0.0397,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

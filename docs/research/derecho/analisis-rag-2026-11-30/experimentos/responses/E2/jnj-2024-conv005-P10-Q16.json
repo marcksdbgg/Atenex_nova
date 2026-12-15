@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q16",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Por qué C es correcta.** La Ley N.° 28518, Ley sobre Modalidades Formativas Laborales, establece en su **artículo 2** que estas modalidades *no están sujetas a la normatividad laboral vigente*, sino a su regulación específica. El mismo artículo dice que el convenio de modalidad formativa no genera una relación laboral, sino una relación formativa. Su reglamento, el D.S. N.° 007-2005-TR, sigue esa lógica. Por eso la doctrina las ubica como un régimen excluido del ámbito laboral.\n- **Por qué A y B son incorrectas.** No son un régimen laboral especial ni se rigen por el régimen laboral común. Por eso el practicante recibe una **subvención** y no una remuneración (art. 45 de la Ley 28518). La Ley N.° 31396 reconoce las prácticas como experiencia laboral, pero no cambia su naturaleza no laboral.\n- **Por qué D es incorrecta.** Las prácticas preprofesionales y profesionales también proceden para estudiantes y egresados de centros de educación superior no universitaria, como institutos y escuelas. Así lo prevén el **art. 1** y los **arts. 12 y 13 de la Ley 28518**.\n\n**Nota sobre el caso:** asignar al practicante labores ajenas a su formación (informática, entrenador de fútbol) y hacerlo trabajar fuera del horario pactado configura **desnaturalización** de la modalidad formativa. Así lo establece el **art. 51 de la Ley 28518**, en concordancia con el art. 42 sobre la jornada. En ese supuesto existe una relación laboral común y pueden reclamarse los derechos laborales correspondientes.",
+ "usage": {
+  "input_tokens": 530,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 908,
+  "output_tokens_details": {
+   "thinking_tokens": 291
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 291,
+ "stop_reason": "end_turn"
+}

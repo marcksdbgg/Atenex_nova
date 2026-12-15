@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q57",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Artículo 659-B del Código Civil**, incorporado por el D. Leg. N.° 1384: los apoyos son formas de asistencia elegidas libremente por la persona mayor de edad para facilitar el ejercicio de sus derechos. Esa asistencia incluye el apoyo en la comunicación, en la comprensión de los actos jurídicos y de sus consecuencias, y en la manifestación e interpretación de la voluntad. La norma añade que **el apoyo no tiene facultades de representación, salvo que se establezcan expresamente** por decisión de la persona con necesidad de apoyo o por el juez. En el caso, la designación no otorgó esas facultades. Por tanto, la persona de apoyo no puede celebrar ni firmar el contrato en nombre de la persona asistida. Esto descarta la alternativa A.\n\n- **Artículos 3 y 42 del Código Civil**, modificados por el D. Leg. N.° 1384: toda persona tiene capacidad de goce y de ejercicio, y las personas con discapacidad tienen capacidad de ejercicio plena en igualdad de condiciones con las demás. Designar un apoyo no restringe esa capacidad ni transfiere la celebración de actos a la persona de apoyo. Esto descarta la alternativa C.\n\n- **Artículo 659-B del Código Civil**: la persona de apoyo actúa conforme a la **voluntad y preferencias** de la persona asistida, no según su propio criterio sobre el \"mejor interés\" u \"objetiva conveniencia\". Este criterio responde al artículo 12 de la Convención sobre los Derechos de las Personas con Discapacidad. Esto descarta la alternativa D.",
+ "usage": {
+  "input_tokens": 522,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 683,
+  "output_tokens_details": {
+   "thinking_tokens": 85
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 85,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q17",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\nLa alternativa A es incorrecta porque altera el plazo legal. El **artículo 153 del Código Civil peruano** dice que el poder es irrevocable si se estipula para un acto especial, por tiempo limitado, o en interés común del representado y del representante o de un tercero. Pero añade que *\"el plazo del poder irrevocable no puede ser mayor de un año\"*, no de dos.\n\nLas demás alternativas:\n- **B)** Es correcta. Reproduce el **art. 149 CC**: *\"El poder puede ser revocado en cualquier momento.\"*\n- **C)** Se toma como correcta en el examen por la solidaridad del **art. 148 CC**. Sin embargo, la redacción es imprecisa. El art. 148 establece esa solidaridad cuando son varios los **representados** que nombran a un representante para un asunto de interés común, y la responsabilidad es frente a ese representante. Si los representantes son varios, el **art. 147 CC** presume que actúan indistintamente. Aun así, el error manifiesto de la pregunta está en A, que cambia el texto expreso de la norma.\n- **D)** Es correcta. Reproduce el **art. 152 CC**: *\"La revocación debe comunicarse también a cuantos intervengan o sean interesados en el acto jurídico.\"*",
+ "usage": {
+  "input_tokens": 340,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1287,
+  "output_tokens_details": {
+   "thinking_tokens": 833
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 833,
+ "stop_reason": "end_turn"
+}

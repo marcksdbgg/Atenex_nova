@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q14",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:**\n- **Constitución Política del Perú, art. 61:** prohíbe que \"ninguna ley ni concertación\" autorice o establezca monopolios. La prohibición se dirige a la ley y a los acuerdos entre particulares, no a la propia Constitución.\n- **Constitución Política del Perú, art. 83:** la emisión de billetes y monedas es \"facultad exclusiva del Estado\", que la ejerce por medio del Banco Central de Reserva del Perú (arts. 83 y 84).\n\n**Análisis de los enunciados:**\n- **I (verdadero):** la propia Constitución crea un monopolio \"legal\" a favor del Estado en la emisión de moneda.\n- **II (verdadero):** al estar en la Constitución, esa exclusividad es una excepción a la regla general de libre competencia y de prohibición de monopolios del art. 61.\n- **III (falso):** los bancos privados no pueden emitir moneda, porque la facultad es exclusiva del Estado a través del BCRP.\n\nPor tanto, solo I y II son verdaderas.",
+ "usage": {
+  "input_tokens": 390,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 810,
+  "output_tokens_details": {
+   "thinking_tokens": 433
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 433,
+ "stop_reason": "end_turn"
+}

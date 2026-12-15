@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-06-23-Q12",
+ "text": "Respuesta: A\n\nLa respuesta se apoya en mi conocimiento de la Ley 30313 y de su Reglamento (D.S. 010-2016-JUS, modificado por D.S. 004-2019-JUS). Las búsquedas no recuperaron el texto de esos artículos, solo referencias a ellos en el compendio registral de la SUNARP. Por eso no puedo citar con certeza el número exacto de cada artículo.\n\n- **A (correcta):** la oposición debe sustentarse en uno de estos cuatro documentos:\n  - la declaración del notario, o del cónsul cuando ejerce función notarial, sobre suplantación del compareciente, otorgante o representante, o sobre un instrumento que no emitió su despacho;\n  - el oficio del juez que indique que el parte judicial no fue expedido por él;\n  - el oficio del funcionario público competente que indique que la entidad no emitió el documento;\n  - la declaración del árbitro o del presidente del tribunal arbitral que indique que el laudo no fue expedido por él o por el tribunal.\n\n  La alternativa reproduce ese contenido casi literalmente.\n- **B (incorrecta):** el apersonamiento de esas autoridades procede por suplantación de identidad o por falsificación de documentos. Decir que procede «únicamente» por falsificación omite la suplantación.\n- **C (incorrecta):** no recuerdo ninguna norma que someta este procedimiento especial al silencio administrativo positivo. Esta es la conclusión de menor certeza de mi análisis.\n- **D (incorrecta):** la norma dice lo contrario. La oposición o cancelación no puede tratar sobre falsedad ideológica, y queda a salvo el derecho del perjudicado de acudir al órgano jurisdiccional. La alternativa D omite el «no».",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 oposición procedimiento de inscripción registral en trámite suplantación de identidad falsificación de documentos"
+   },
+   "chars": 8444
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "oposición inscripción en trámite no puede tratar sobre falsedad ideológica ni silencio administrativo positivo"
+   },
+   "chars": 8016
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "oposición a la inscripción en trámite se sustenta en declaración del notario o del cónsul, oficio del juez, funcionario público, árbitro laudo no ha sido expedido por él"
+   },
+   "chars": 8282
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "formulación de la oposición o cancelación no puede tratar sobre supuestos de falsedad ideológica, queda a salvo el derecho del perjudicado órgano jurisdiccional"
+   },
+   "chars": 7946
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de la Ley 30313 Decreto Supremo 010-2016-JUS oposición apersonamiento notario cónsul juez funcionario público árbitro"
+   },
+   "chars": 7930
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3002,
+  "cache_creation_input_tokens": 35273,
+  "cache_read_input_tokens": 69277
+ },
+ "usd": 0.066,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

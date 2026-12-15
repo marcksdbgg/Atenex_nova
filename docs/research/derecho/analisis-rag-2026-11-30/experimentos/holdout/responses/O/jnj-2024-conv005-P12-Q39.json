@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q39",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Ley N.º 26662, Ley de Competencia Notarial en Asuntos No Contenciosos.** El **art. 1, inc. 1** permite tramitar la *rectificación de partidas* ante notario. El **art. 15** dispone que procede la rectificación de partidas de nacimiento, matrimonio y defunción para corregir errores u omisiones de nombre, apellidos u otros datos, cuando resulten evidentes de la propia partida o de otros documentos probatorios.\n- El caso encaja en ese supuesto. En la partida de Jorge, la madre figura como \"Nora Eulalia Piérola Ríos\", pero en todos sus documentos aparece como \"Nora Piérola Ríos\". Es un error en el nombre que se acredita con documentos fehacientes (DNI y partidas de la causante), y no hay controversia entre las partes. Por tanto, es un asunto no contencioso de competencia notarial.\n- Los **arts. 16 y 17** de la misma ley regulan el trámite: solicitud con firma de abogado, prueba documental y publicación. Al concluir, el notario remite partes al registro civil para la anotación. Esa remisión es solo ejecución del trámite notarial, por lo que la respuesta no es D.\n- La vía **judicial** (**arts. 826 y ss. del Código Procesal Civil**) es alternativa, pero no es necesaria ante un error evidente sin litigio.\n- La **vía administrativa ante RENIEC** procede solo para errores u omisiones atribuibles al registrador al inscribir. Aquí el error de nombre no es imputable al registrador, de modo que la vía adecuada es la notarial.",
+ "usage": {
+  "input_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1143,
+  "output_tokens_details": {
+   "thinking_tokens": 557
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 557,
+ "stop_reason": "end_turn"
+}

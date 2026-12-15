@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q43",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:**\n- El artículo 2, inciso 5 de la Constitución reconoce el derecho de toda persona a solicitar información a cualquier entidad pública y a recibirla \"con el costo que suponga el pedido\". El Tribunal Constitucional ha interpretado que este costo se limita a lo que cuesta reproducir la información.\n- El artículo 20 del TUO de la Ley de Transparencia y Acceso a la Información Pública (Ley 27806, aprobado por D.S. 021-2019-JUS) dispone que el solicitante abona solo el importe de los costos de reproducción. La entidad no puede cobrar tasas ni montos que cubran otros conceptos.\n- Por eso no valen las alternativas A y B. Que el precio figure en el TUPA o se ajuste al mercado no justifica un cobro superior al costo de reproducción.\n- La alternativa C es incorrecta porque el acceso no es necesariamente gratuito: el solicitante sí debe pagar el costo de reproducción.\n- La D describe correctamente el contenido del derecho. La entidad debe facilitar un acceso directo y sencillo, y el pago se limita al costo de reproducción.\n\nAsumo que los S/ 4.86 por folio exceden ese costo, pues el enunciado no lo precisa. Denegar la información por no pagar ese monto vulnera el derecho de acceso a la información pública.",
+ "usage": {
+  "input_tokens": 785,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 992,
+  "output_tokens_details": {
+   "thinking_tokens": 504
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 504,
+ "stop_reason": "end_turn"
+}

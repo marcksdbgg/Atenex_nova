@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q26",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa Sentencia Plenaria N.° 1-2005/DJ-301-A fija como criterio de consumación del robo la \"disponibilidad potencial, que no efectiva\" sobre la cosa. Es decir, basta que el agente pueda realizar actos de disposición, aunque sea por breve tiempo. [p17]\n\nCon ese criterio descarta las teorías clásicas de la aprehensio o contrectatio, la amotio y la illatio. Se ubica en un criterio intermedio, compatible con la teoría de la ablatio, que consiste en sacar la cosa de la esfera de custodia y vigilancia del tenedor. [p15]\n\nLas demás alternativas no corresponden:\n- La Sala Penal Permanente invocaba la illatio en su ejecutoria, pero el Pleno la rechazó expresamente como criterio de consumación. [p10][p15]\n- La amotio y la aprehensio fueron descartadas de plano por el Pleno. [p15]\n\nEn el caso, si el agente es perseguido sin interrupción y capturado con el bien, no ha alcanzado la disponibilidad potencial y el hecho es tentativa. [p10] Aquí, además, el robo estaría agravado por el art. 189 CP (a mano armada, concurso de dos o más personas, y bien que es equipo terminal móvil). [a2]",
+ "usage": {
+  "input_tokens": 14612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 563,
+  "output_tokens_details": {
+   "thinking_tokens": 99
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 99,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q05",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 427 del Código Penal peruano sanciona, en un mismo tipo penal y con las mismas penas, dos modalidades: forjar o adulterar un documento con el propósito de utilizarlo (falsedad propia, primer párrafo) y hacer uso del documento falso como si fuese legítimo (falsedad impropia, segundo párrafo). Cuando la misma persona falsifica el documento y luego lo usa, no hay pluralidad de delitos que se sumen. Existe una sola lesión al bien jurídico, que es la fe pública y la seguridad del tráfico jurídico. Además, la falsificación se hace precisamente \"con el propósito de utilizar el documento\", de modo que el uso es la realización de ese fin y un acto posterior copenado.\n\nHay entonces varias normas o modalidades típicas aparentemente aplicables al mismo hecho, y solo una de ellas debe aplicarse. Eso es un concurso aparente de leyes penales, que se resuelve por el principio de consunción: la falsificación absorbe el uso posterior.\n\nSe descartan las demás opciones:\n- **B y C:** los artículos 48 (concurso ideal) y 50 (concurso real) del Código Penal exigen una pluralidad de delitos, y aquí hay uno solo.\n- **D:** el delito continuado (art. 49) exige varias violaciones de la misma ley penal en ejecución de un mismo plan, y aquí no se da esa repetición.",
+ "usage": {
+  "input_tokens": 347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1618,
+  "output_tokens_details": {
+   "thinking_tokens": 1102
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1102,
+ "stop_reason": "end_turn"
+}

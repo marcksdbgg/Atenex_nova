@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q23",
+ "text": "Respuesta: C\n\n**Punto decisivo.** Las tres primeras alternativas (organización criminal, banda criminal y concierto criminal) son las tres categorías que el Acuerdo Plenario 8-2019/CIJ-116 compara. Su asunto es «diferencias hermenéuticas entre organización criminal, banda criminal y delitos cometidos por [un concierto criminal]». La alternativa D, coautoría, no es una categoría de esa comparación. La menciona el Acuerdo solo como forma de intervención dentro de la agravante por pluralidad de agentes.\n\n**Fuentes.**\n- **Art. 317 CP.** Exige una estructura compleja, permanencia o tiempo indefinido y roles correlacionados. El caso describe un solo evento, sin ninguno de esos datos.\n- **Art. 317-B CP.** La banda requiere cierta estabilidad en el tiempo. El AP 8-2019 (fundamento 5.2 y siguientes) dice que, si la finalidad fuera un delito determinado, la banda no se diferenciaría del acuerdo criminal. Añade que «integrar una unión» va más allá de un acuerdo circunstancial o esporádico para cometer un delito concreto.\n- **AP 8-2019, fundamento 25.2.** Cuando el hurto o el robo se ejecutan por una pluralidad de agentes «que actúan en concierto criminal», sin adscripción a una banda, se reprime solo como robo con la agravante de pluralidad de agentes. Esa agravante es el art. 189 inc. 4 CP, o el art. 46 inc. 2.i del CP, que el texto recuperado cita con errores de lectura.\n- **AP 8-2007/CJ-116, fundamento 6.** El concierto criminal es el proceder delictivo conjunto «circunstancial y no permanente», un supuesto básico de coautoría sin estructura organizacional ni proyecto delictivo continuo.\n\n**Aplicación.** Cuatro personas cometen un robo puntual: tres bajan armadas y una conduce el vehículo en que huyen. No hay permanencia ni estructura. Por eso es un concierto criminal.\n\n**Alternativa D.** La coautoría (art. 23 CP) es la forma de intervención de los agentes dentro de ese concierto. No es la categoría que el Acuerdo contrapone a la organización y a la banda. Por eso, con la formulación «conforme al AP 08-2019», la respuesta es C.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 08-2019/CIJ-116 diferencias organización criminal banda criminal concierto criminal coautoría"
+   },
+   "chars": 7953
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "concierto criminal ocasional pluralidad de agentes agravante robo no configura banda criminal Acuerdo Plenario"
+   },
+   "chars": 7805
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 8-2019 concierto criminal es un acuerdo ocasional no permanente para ejecutar un delito, distinto de banda criminal"
+   },
+   "chars": 7924
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "XI Pleno Jurisdiccional Penal robo agravado pluralidad de agentes autoría funcional coautoría codominio del hecho banda criminal organización criminal incompatibles"
+   },
+   "chars": 7900
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2368,
+  "cache_creation_input_tokens": 32336,
+  "cache_read_input_tokens": 43463
+ },
+ "usd": 0.0566,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

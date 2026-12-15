@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q28",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl trabajo del hogar tiene un régimen laboral especial, regulado por la Ley 31047, Ley de las trabajadoras y trabajadores del hogar (2020). Esa ley no los somete al régimen común de la actividad privada. [conocimiento propio]\n\n- **A es correcta.** El art. 6 del TUO de la Ley de CTS (DS 001-97-TR) menciona expresamente a los trabajadores del hogar entre quienes están sujetos a regímenes especiales de compensación por tiempo de servicios y \"continúan regidos por sus propias normas\" [p16][p20]. La Ley 31047 los regula como régimen especial. [conocimiento propio]\n- **B es incorrecta.** El régimen está regulado y reconoce derechos, entre ellos gratificaciones, CTS, vacaciones y afiliación a EsSalud. No es un régimen \"excluido\". [conocimiento propio]\n- **C es incorrecta.** La Ley 31047 reconoce a estos trabajadores las gratificaciones por Fiestas Patrias y Navidad y la CTS, aunque con reglas propias. La Ley General de Inspección del Trabajo incluso tipifica como infracción depositar la CTS en una entidad distinta a la elegida por el trabajador del hogar [p12]. [conocimiento propio]\n- **D es incorrecta.** El art. 4 del TUO de la Ley de CTS comprende solo a los trabajadores del \"régimen laboral común de la actividad privada\" [p4][p6]. El art. 6 deja a los trabajadores del hogar en su propio régimen [p16].",
+ "usage": {
+  "input_tokens": 13182,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 715,
+  "output_tokens_details": {
+   "thinking_tokens": 154
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 154,
+ "stop_reason": "end_turn"
+}

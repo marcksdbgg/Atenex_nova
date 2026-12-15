@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q21",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El Art. 663 del Código Civil fija la competencia sucesoria en el lugar del último domicilio del causante en el país, no en el lugar de su muerte [a1]. Ese lugar es el fuero sucesorio. El Art. 19 del Código Procesal Civil dice lo mismo [p4][p10].\n- Para la sucesión intestada notarial, el Art. 38 de la Ley 26662 señala que la solicitud se presenta «ante el notario del lugar del último domicilio del causante» [a3]. Por eso el notario competente es el de la provincia que coincide con ese fuero sucesorio. La alternativa B recoge esa regla, aunque el Art. 663 se refiera literalmente al juez.\n- La alternativa A es incorrecta porque el criterio no es el lugar del fallecimiento sino el del último domicilio [a1][a3].\n- La alternativa C es incorrecta porque el Art. 14 del Código Procesal Civil trata del domicilio del demandado. Además, en materia sucesoria rige la regla especial del Art. 19, que es improrrogable [a2][p4].\n- La alternativa D es incorrecta porque no existe norma que permita acudir a «cualquier notario». La competencia se determina por el último domicilio del causante y el ámbito territorial del notario es provincial [a3][p3].",
+ "usage": {
+  "input_tokens": 13877,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 684,
+  "output_tokens_details": {
+   "thinking_tokens": 221
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 221,
+ "stop_reason": "end_turn"
+}

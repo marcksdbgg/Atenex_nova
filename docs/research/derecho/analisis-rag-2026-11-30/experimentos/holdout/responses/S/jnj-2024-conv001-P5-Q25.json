@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q25",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- Marlem Alegre fue privada efectivamente de su libertad personal durante tres días, y la hermana pide su liberación. Esto corresponde al hábeas corpus **clásico o reparador**. Este tipo procede cuando la libertad física ya ha sido restringida de forma arbitraria o ilegal y se busca la libertad inmediata de la persona.\n- La detención fue arbitraria porque el art. 2, inc. 24, literal f de la Constitución solo permite detener sin orden judicial en caso de flagrante delito. Además, fija un plazo máximo de 48 horas, salvo excepciones (terrorismo, espionaje, tráfico ilícito de drogas), y aquí duró tres días. La supuesta flagrancia tampoco se sostiene, porque se habla de hechos ocurridos en confrontaciones anteriores.\n- No es **preventivo**, porque la amenaza ya se concretó en una detención. No es **traslativo**, porque este tipo atañe a la mora judicial o a la prolongación indebida de una detención dentro de un proceso. Tampoco es **conexo**, porque este protege derechos vinculados a la libertad, como el debido proceso o la defensa, y aquí se cuestiona directamente la privación de la libertad.\n\n**Base normativa:**\n- Constitución, art. 200, inc. 1 (hábeas corpus) y art. 2, inc. 24, lit. f (detención y plazo de 48 horas).\n- Código Procesal Constitucional (Ley 31307), art. 33, inc. 1 (derechos protegidos por el hábeas corpus, entre ellos la libertad individual).\n- La clasificación del Tribunal Constitucional (reparador o clásico, restringido, correctivo, preventivo, traslativo, instructivo, innovativo y conexo) proviene de la STC Exp. N.° 2663-2003-HC/TC (caso Eligio Ancajima).",
+ "usage": {
+  "input_tokens": 518,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1130,
+  "output_tokens_details": {
+   "thinking_tokens": 455
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 455,
+ "stop_reason": "end_turn"
+}

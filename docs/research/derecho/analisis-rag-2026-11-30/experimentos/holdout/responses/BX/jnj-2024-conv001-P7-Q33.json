@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q33",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- Las partes deben negociar, celebrar y ejecutar los contratos según la buena fe y la común intención [a1]. Usar la información de la fusión para fines distintos de evaluar la viabilidad del acuerdo contraviene esa buena fe y el compromiso de reserva.\n- Quien incumple sus obligaciones por dolo o culpa queda sujeto a indemnización. El resarcimiento comprende daño emergente y lucro cesante, en cuanto sean consecuencia inmediata y directa del incumplimiento [a2]. La pérdida de clientes y la caída de participación de mercado encajan en esos rubros.\n- La prueba de los daños y de su cuantía corresponde a \"Empresa A\", que es la perjudicada [a3]. La compensación procede si prueba el daño y el nexo causal.\n- La conducta de \"Empresa B\" también se subsume en el acto de competencia desleal de violación de secretos empresariales: divulgar o explotar, sin autorización de su titular, secretos ajenos a los que se tuvo acceso legítimamente con deber de reserva (art. 13, D. Leg. 1044) [p4]. Las medidas correctivas de cese del acto y remoción de efectos (art. 55) [a7] respaldan la parte de la demanda que pide evitar nuevas violaciones.\n\nDescarte de las demás alternativas:\n- A es incorrecta: la información fue entregada con deber de reserva y no se indica que fuera de dominio público.\n- B es incompleta: el cese del uso no repara los perjuicios ya causados, y la demanda pide expresamente una compensación.\n- D es insuficiente: una disculpa formal no repara el daño patrimonial ni el lucro cesante.\n\nLa alternativa C es la que se ajusta al régimen de responsabilidad contractual y al deber de reserva [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14454,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 820,
+  "output_tokens_details": {
+   "thinking_tokens": 179
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 179,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q30",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El tráfico de influencias está regulado en el **artículo 400 del Código Penal peruano** (Decreto Legislativo 635), con las modificaciones posteriores, entre ellas el D. Leg. 1243. El tipo sanciona a quien, invocando o teniendo influencias reales o simuladas, **recibe, hace dar o prometer** para sí o para un tercero un donativo, promesa o cualquier ventaja o beneficio, **con el ofrecimiento de interceder** ante un funcionario o servidor público que ha de conocer, esté conociendo o haya conocido un caso judicial o administrativo.\n\nLa conducta se consuma con la sola invocación de influencias y la recepción o promesa del beneficio. No se exige que la intercesión se realice ni que tenga éxito, ni que haya contacto con el funcionario. Por eso la doctrina y la jurisprudencia lo consideran un delito de mera actividad y de **peligro abstracto**. Lo que se protege es el correcto funcionamiento de la administración pública y la confianza en su imparcialidad, que se ponen en riesgo por la mera comercialización de influencias.\n\nLas demás opciones no son correctas:\n- **A:** \"fragmentario y consensuado\" no describe el núcleo típico.\n- **B:** la conducta sí puede verificarse judicialmente.\n- **D:** el delito no depende de actos posteriores de corrupción, porque se consuma de forma autónoma.",
+ "usage": {
+  "input_tokens": 320,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1249,
+  "output_tokens_details": {
+   "thinking_tokens": 739
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 739,
+ "stop_reason": "end_turn"
+}

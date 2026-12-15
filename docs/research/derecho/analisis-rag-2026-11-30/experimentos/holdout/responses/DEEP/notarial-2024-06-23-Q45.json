@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-06-23-Q45",
+ "text": "Respuesta: C\n\nNo pude verificar el texto literal: las búsquedas no devolvieron el articulado de la Ley 30313 ni de su Reglamento (D.S. 010-2016-JUS). Respondo por recuerdo y por coherencia del sistema, así que la confianza es moderada.\n\nEl punto decisivo es desde cuándo se cuenta el plazo de un año cuando existe un acto posterior de disposición o gravamen.\n\n- **Por qué C es la incorrecta:** el plazo de un año protege al titular frente a un tercero que ya inscribió un acto posterior. Por eso entiendo que se computa desde el asiento de presentación del título que dio mérito a esa inscripción posterior de disposición o gravamen. No se computa desde el título del asiento irregular. La alternativa C invierte ese punto de partida. Si el asiento irregular fuera antiguo y el acto posterior reciente, contar desde el asiento irregular podría vencer el plazo antes de que el tercero inscriba, y eso no tendría sentido.\n- **Por qué D es coherente con esa lectura:** cuando no hay inscripción posterior de disposición o gravamen no hay tercero que proteger. Entonces rige un plazo más largo, de diez años, contado desde el asiento irregular. Es el contraste normal con el plazo de un año.\n- **A y B:** coinciden con el trámite reglamentario del Reglamento de la Ley 30313 tal como lo recuerdo. La solicitud puede presentarse en cualquier oficina registral, que extiende el asiento de presentación. El diario solo rechaza de plano si la presenta alguien distinto de la autoridad o funcionario legitimado. Esta regla es análoga a la del artículo 17 del TUO del Reglamento General de los Registros Públicos, que prohíbe el rechazo de plano salvo supuestos tasados.\n- **Análisis previos:** el A elige B con un argumento débil, que además confunde el rechazo en el diario con el plazo que evalúa el Jefe Zonal. El B elige D pero admite recordar un plazo distinto. El C, que coincide con mi conclusión, razona en la misma línea que la mía.\n\nFuente: Ley 30313 y D.S. 010-2016-JUS (cancelación de asientos por suplantación de identidad o falsificación de documentación).",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cancelación de asiento registral irregular suplantación de identidad falsificación plazo un año diez años Jefe Zonal Ley 30313"
+   },
+   "chars": 8438
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reglamento Ley 30313 solicitud de cancelación rechazo liminar oficina del diario cualquier oficina registral asiento de presentación"
+   },
+   "chars": 8261
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "autoridad o funcionario legitimado solicita la cancelación del asiento registral irregular plazo computa asiento de presentación del título que dio mérito acto de disposición o gravamen posterior"
+   },
+   "chars": 8070
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento del procedimiento de cancelación de asientos registrales Ley 30313 DS 010-2016-JUS rechazo liminar persona distinta a la autoridad o funcionario legitimado"
+   },
+   "chars": 7863
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Supremo 010-2016-JUS reglamento Ley 30313 cancelación del asiento registral irregular plazo diez años"
+   },
+   "chars": 8189
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 7627,
+  "cache_creation_input_tokens": 34131,
+  "cache_read_input_tokens": 67368
+ },
+ "usd": 0.0875,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

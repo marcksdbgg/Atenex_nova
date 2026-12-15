@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q21",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa B reproduce casi literalmente el artículo 16 del TUO del Reglamento General de los Registros Públicos. Ese artículo dice que la SUNARP puede autorizar a las Oficinas Registrales con sistemas de archivo compatibles la presentación de títulos por medios informáticos que aseguren su inalterabilidad e integridad y su incorporación a archivos magnéticos, y que el archivo se hace conforme a las técnicas propias del sistema [p1][p2][p9].\n\nLas demás alternativas fallan por lo siguiente:\n- **A** es falsa porque el artículo 16 sí permite la presentación informática con autorización [p1].\n- **C** es falsa porque el artículo 18 establece que la presentación se hace dentro del horario fijado a nivel nacional para el ingreso de títulos por el Diario [p5][p9].\n- **D** es incorrecta porque el jefe zonal solo puede modificar el horario temporalmente, de manera excepcional y por causa justificada y extraordinaria que afecte a una oficina o zona registral. La alternativa omite esa condición y lo presenta como regla general \"por independencia de la zona\" [p5][p9].",
+ "usage": {
+  "input_tokens": 12914,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 413,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

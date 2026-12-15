@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q06",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n1. **Regla general y excepción (Ley N.º 29497, Nueva Ley Procesal del Trabajo, art. 21).** Las partes ofrecen sus pruebas únicamente en la demanda y en la contestación. De forma extraordinaria pueden ofrecerse después si se refieren a hechos nuevos o si fueron conocidas u obtenidas con posterioridad. Por eso la alternativa D es falsa: sí existen excepciones.\n\n2. **Pruebas en apelación (Código Procesal Civil, art. 374, de aplicación supletoria por la Primera Disposición Complementaria de la Ley 29497).** Permite ofrecer en segunda instancia documentos obtenidos con posterioridad al acto postulatorio. Si la empresa acredita que recién obtuvo el certificado de defunción, este puede admitirse con la apelación.\n\n3. **La alternativa B no es correcta** porque niega de plano esa posibilidad excepcional.\n\n4. **La alternativa A es falsa.** La historia clínica es reservada, pero puede ser usada en un proceso judicial, sobre todo si la presentan los familiares o se ordena judicialmente (Ley General de Salud, Ley 26842, arts. 25 y 29).\n\n**Reserva:** la respuesta tiene un margen de discusión. El art. 21 de la Ley 29497 fija como límite el momento previo a la actuación probatoria, y la apelación es posterior. Además, el certificado de defunción es de 2021 y existía antes de la demanda. Con una lectura estricta, podría sostenerse la B. Elijo la C porque reproduce el supuesto de excepción legal («obtenida con posterioridad») y porque la propia alternativa D sugiere que el examen evalúa la existencia de esa excepción.",
+ "usage": {
+  "input_tokens": 546,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1372,
+  "output_tokens_details": {
+   "thinking_tokens": 745
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 745,
+ "stop_reason": "end_turn"
+}

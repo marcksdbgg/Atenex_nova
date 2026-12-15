@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q48",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **No hay delito.** El art. 1 del Decreto Legislativo 813 (Ley Penal Tributaria) exige que el agente deje de pagar el tributo \"valiéndose de cualquier artificio, engaño, astucia, ardid u otra forma fraudulenta\". Aquí la declaración fue veraz y oportuna, y no hubo ocultamiento ni maniobra fraudulenta. El mero impago de un tributo declarado no es defraudación, por lo que descarta A y C.\n\n- **No hay infracción tributaria.** El Libro Cuarto del TUO del Código Tributario (D.S. 133-2013-EF) se rige por el principio de tipicidad (art. 164 y ss.). El art. 178 sanciona el impago solo respecto de tributos retenidos o percibidos (num. 4). No tipifica como infracción el impago de un tributo propio correctamente autoliquidado, como el Impuesto a la Renta de DELTA S.A. Por eso B es incorrecta, y también C.\n\n- **Consecuencias que sí existen.**\n  - La deuda sigue siendo exigible y genera intereses moratorios (TIM) desde el día siguiente al vencimiento (art. 33 del Código Tributario).\n  - La Administración puede emitir una Orden de Pago sin fiscalización previa, por la deuda tributaria declarada por el propio contribuyente (art. 78, num. 1).\n  - Notificada la orden de pago, la deuda pasa a ser exigible coactivamente y se inicia la cobranza coactiva, que puede incluir embargos (arts. 115 y 117).",
+ "usage": {
+  "input_tokens": 580,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1303,
+  "output_tokens_details": {
+   "thinking_tokens": 736
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 736,
+ "stop_reason": "end_turn"
+}

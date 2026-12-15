@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q17",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El TUO de la Ley General de Minería (D.S. N.º 014-92-EM) dispone que los contratos mineros, como los de transferencia, opción, cesión o hipoteca de concesiones, deben otorgarse por escritura pública e inscribirse en el registro minero. Hoy ese registro es el Registro de Derechos Mineros de la SUNARP (antes Registro Público de Minería). Solo así surten efectos frente al Estado y son oponibles a terceros. Recuerdo esta exigencia en el art. 164 del TUO, pero no estoy seguro del número exacto y conviene verificarlo en el texto.\n\nLa inscripción se vincula con el art. 9 del mismo TUO, que reconoce a la concesión minera como derecho real oponible al Estado y a terceros. También se apoya en las normas registrales mineras, como la Ley N.º 26366 (creación del SNRP y la SUNARP) y el reglamento de inscripciones del Registro de Derechos Mineros.\n\nLas otras alternativas son insuficientes:\n- **A y C:** la legalización de firmas o el documento privado con firmas simples no cumplen la forma exigida.\n- **B:** la escritura pública sola no basta, porque falta la inscripción, que es la que da oponibilidad.",
+ "usage": {
+  "input_tokens": 308,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2141,
+  "output_tokens_details": {
+   "thinking_tokens": 1689
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1689,
+ "stop_reason": "end_turn"
+}

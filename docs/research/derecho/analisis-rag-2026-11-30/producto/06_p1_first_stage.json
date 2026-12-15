@@ -1,0 +1,166 @@
+{
+ "n_E": 38,
+ "n_S": 60,
+ "pool": 100,
+ "antes_de_P1_auditoria": {
+  "producto (hash)": {
+   "E": 22,
+   "S": 29
+  },
+  "producto (SPLADE-en)": {
+   "E": 21,
+   "S": 29
+  },
+  "H real (arnés, corpus entero)": {
+   "E": 27,
+   "S": 60
+  }
+ },
+ "base_completa_en_pool100": {
+  "H_truncado_100 (arnés, referencia)": {
+   "E": 27,
+   "S": 54
+  },
+  "legal-pe bm25+768 rrf depth=100": {
+   "E": 27,
+   "S": 53
+  },
+  "legal-pe bm25+768 rrf depth=200": {
+   "E": 28,
+   "S": 55
+  },
+  "legal-pe bm25+768 rrf depth=500": {
+   "E": 27,
+   "S": 59
+  },
+  "legal-pe bm25+768 rrf depth=1000": {
+   "E": 27,
+   "S": 60
+  },
+  "legal-pe bm25+768 rrf depth=2000": {
+   "E": 27,
+   "S": 60
+  },
+  "legal-pe bm25+768 rrf corpus entero": {
+   "E": 27,
+   "S": 60
+  },
+  "legal-pe bm25(avgdl real)+768 rrf depth=100": {
+   "E": 27,
+   "S": 54
+  },
+  "legal-pe bm25+384 rrf depth=100": {
+   "E": 26,
+   "S": 48
+  },
+  "legal-pe bm25+384 rrf depth=1000": {
+   "E": 26,
+   "S": 52
+  },
+  "legal-pe hash+768 rrf depth=100": {
+   "E": 26,
+   "S": 49
+  },
+  "legal-pe bm25+768 rrf depth=100 SIN reformulación": {
+   "E": 16,
+   "S": 35
+  },
+  "generic-es tras P1 (hash+384, heurística, facetas 0,3)": {
+   "E": 25,
+   "S": 35
+  },
+  "generic-es tras P1 con bm25+768 (heurística, facetas 0,3)": {
+   "E": 27,
+   "S": 47
+  }
+ },
+ "solape_medio_con_pool_real_del_arnes": {
+  "H_truncado_100 (arnés, referencia)": 0.837,
+  "legal-pe bm25+768 rrf depth=100": 0.828,
+  "legal-pe bm25+768 rrf depth=200": 0.898,
+  "legal-pe bm25+768 rrf depth=500": 0.944,
+  "legal-pe bm25+768 rrf depth=1000": 0.956,
+  "legal-pe bm25+768 rrf depth=2000": 0.961,
+  "legal-pe bm25+768 rrf corpus entero": 0.961,
+  "legal-pe bm25(avgdl real)+768 rrf depth=100": 0.832,
+  "legal-pe bm25+384 rrf depth=100": 0.735,
+  "legal-pe bm25+384 rrf depth=1000": 0.817,
+  "legal-pe hash+768 rrf depth=100": 0.653,
+  "legal-pe bm25+768 rrf depth=100 SIN reformulación": 0.578,
+  "generic-es tras P1 (hash+384, heurística, facetas 0,3)": 0.444,
+  "generic-es tras P1 con bm25+768 (heurística, facetas 0,3)": 0.606
+ },
+ "S_sin_base_completa": {
+  "legal-pe bm25+768 rrf depth=100": [
+   "jnj-2024-conv002-M1-Q32",
+   "jnj-2024-conv006-M18-Q12",
+   "jnj-2024-conv006-M18-Q28",
+   "notarial-2026-11-08-Q04",
+   "notarial-2026-11-08-Q20",
+   "notarial-2026-11-08-Q47",
+   "notarial-2026-11-08-Q52"
+  ],
+  "legal-pe bm25+768 rrf depth=200": [
+   "jnj-2024-conv002-M1-Q32",
+   "jnj-2024-conv006-M18-Q12",
+   "notarial-2026-11-08-Q20",
+   "notarial-2026-11-08-Q40",
+   "notarial-2026-11-08-Q52"
+  ],
+  "legal-pe bm25+768 rrf depth=500": [
+   "jnj-2024-conv006-M18-Q12"
+  ],
+  "legal-pe bm25+768 rrf depth=1000": [],
+  "legal-pe bm25+768 rrf depth=2000": [],
+  "legal-pe bm25+768 rrf corpus entero": [],
+  "legal-pe bm25+768 rrf depth=100 SIN reformulación": [
+   "jnj-2024-conv001-P1-Q05",
+   "jnj-2024-conv001-P1-Q32",
+   "jnj-2024-conv001-P1-Q40",
+   "jnj-2024-conv002-M1-Q16",
+   "jnj-2024-conv002-M1-Q20",
+   "jnj-2024-conv002-M1-Q31",
+   "jnj-2024-conv002-M1-Q32",
+   "jnj-2024-conv002-M1-Q36",
+   "jnj-2024-conv005-P10-Q14",
+   "jnj-2024-conv005-P10-Q20",
+   "jnj-2024-conv006-M18-Q06",
+   "jnj-2024-conv006-M18-Q12",
+   "jnj-2024-conv006-M18-Q28",
+   "jnj-2025-M01-Q48",
+   "jnj-2025-P01-Q09",
+   "notarial-2025-11-16-Q18",
+   "notarial-2026-09-13-Q27",
+   "notarial-2026-09-13-Q35",
+   "notarial-2026-09-13-Q51",
+   "notarial-2026-11-08-Q04",
+   "notarial-2026-11-08-Q20",
+   "notarial-2026-11-08-Q40",
+   "notarial-2026-11-08-Q47",
+   "notarial-2026-11-08-Q49",
+   "notarial-2026-11-08-Q52"
+  ]
+ },
+ "rutas": {
+  "legal-pe": {
+   "factual_local": 98
+  },
+  "generic-es": {
+   "exact": 74,
+   "argumentative": 18,
+   "multi_hop": 6
+  }
+ },
+ "facetas_generic": {
+  "0": 74,
+  "3": 23,
+  "2": 1
+ },
+ "control_orquestador_vs_numpy": {
+  "pools_comparados": 392,
+  "distintos": 0
+ },
+ "bm25_longitud_media_real": 184.0,
+ "bm25_avg_doc_tokens_config": 256.0,
+ "segundos": 846.7
+}

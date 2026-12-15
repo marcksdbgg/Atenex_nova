@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q44",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Norma aplicable:** el Decreto Legislativo 1106, de lucha eficaz contra el lavado de activos. Los actos de conversión y transferencia están en su **art. 1**, y los de ocultamiento y tenencia en el **art. 2**. El delito fuente aquí sería el cohecho pasivo (art. 393 y ss. del Código Penal), que además es un delito contra la administración pública cometido por un funcionario.\n\n- **Autolavado:** el **art. 10 del DL 1106** establece la autonomía del delito. Dispone que puede ser sujeto activo quien ejecutó o participó en la actividad criminal que generó el dinero. Por eso el funcionario que recibió la coima puede responder también por lavar sus propios fondos. Esto está reforzado por el Acuerdo Plenario 3-2010/CJ-116 y la jurisprudencia posterior de la Corte Suprema.\n\n- **Autoría y no mera complicidad:** el tipo penal del art. 1 sanciona al que \"convierte o transfiere\" bienes de origen ilícito, que conocía o debía presumir, con la finalidad de evitar su identificación, su origen o su decomiso. Esa conducta se realiza también cuando se hace a través de terceros o de una persona jurídica instrumental. Que López no haya creado la empresa ni usado el dinero directamente no lo exime. La cuenta en Andorra, el traslado a Lima y la compra del departamento a nombre de una sociedad sin actividad económica forman un circuito de colocación e integración que busca ocultar el origen del dinero. López, como titular y beneficiario final de los fondos, tiene el dominio del hecho. Es, por tanto, **autor** y no cómplice.\n\n- **Descarte de las demás alternativas:**\n  - La **B** es incorrecta porque no es un partícipe secundario: los fondos son suyos y el circuito se hizo en su beneficio.\n  - La **C** es menos precisa porque no hace falta acreditar un plan común con coautores para atribuirle la autoría.\n  - La **D** es incorrecta porque no se exige firma ni intervención documental. El conocimiento y la intención pueden inferirse de indicios (art. 10 del DL 1106).",
+ "usage": {
+  "input_tokens": 438,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1228,
+  "output_tokens_details": {
+   "thinking_tokens": 446
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 446,
+ "stop_reason": "end_turn"
+}

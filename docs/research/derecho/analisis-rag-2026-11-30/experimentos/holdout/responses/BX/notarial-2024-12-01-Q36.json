@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q36",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **I es falsa.** La Ley del Impuesto a la Renta sí prevé sujetos que no pagan el impuesto: el art. 18 enumera quienes \"no son sujetos pasivos\" y el art. 19 enumera rentas y entidades exoneradas. No todos los sujetos de derecho son contribuyentes [p3][p16].\n- **II es correcta.** El art. 14 inc. d) considera personas jurídicas contribuyentes a \"las empresas de propiedad parcial o total del Estado\" [p1]. El art. 18 inc. a) excluye del impuesto solo al Sector Público Nacional, \"con excepción de las empresas conformantes de la actividad empresarial del Estado\" [p3]. El art. 7 del Reglamento confirma que las Empresas de Derecho Público, las Estatales de Derecho Privado y las de Economía Mixta conforman esa actividad empresarial [p4].\n- **III se toma como correcta, con una imprecisión de término.** El art. 18 inc. c) dispone que las fundaciones legalmente establecidas cuyo instrumento de constitución comprenda exclusivamente fines como cultura o investigación superior no son sujetos pasivos del impuesto [p3]. Técnicamente eso es una inafectación y no una exoneración, que sería la figura del art. 19. Con todo, el enunciado expresa la idea de que estas fundaciones no pagan el impuesto. Como no existe una alternativa \"solo II\", la lectura que da sentido al examen es tomar III como correcta.\n\nPor tanto, II y III son las afirmaciones correctas, lo que corresponde a la alternativa D.",
+ "usage": {
+  "input_tokens": 12890,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 938,
+  "output_tokens_details": {
+   "thinking_tokens": 367
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 367,
+ "stop_reason": "end_turn"
+}

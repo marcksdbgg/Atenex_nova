@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv004-M6-Q32",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** En el Perú, la prueba indiciaria se regula en el art. 158.3 del Código Procesal Penal de 2004. Exige indicios probados, una inferencia lógica y, si los indicios son contingentes, que sean plurales, concordantes y convergentes. La clasificación de los indicios (antecedentes, concomitantes y posteriores) proviene de la doctrina y de la jurisprudencia, no del texto del artículo. Con esa base, la respuesta incorrecta es la A:\n\n- **Indicio antecedente (A):** exige hechos previos al delito, como antecedentes, capacidad para delinquir o móvil. El caso no describe ninguno, porque no se menciona que Pepe o Pepa tengan antecedentes ni actos preparatorios acreditados. Lo que sí hay es la confesión de Pepe sobre el contacto con \"Chayan\", y eso es una declaración, no un indicio antecedente probado.\n- **Indicio de mala justificación (B):** Pepa dice que viajaba para conocer Lima y alojarse dos semanas, pero no llevaban equipaje. Esa explicación es poco creíble frente a las reglas de la experiencia.\n- **Indicio de participación (C):** ambos viajaban juntos en el vehículo que ocultaba la droga en un falso compartimiento, lo que sugiere intervención en el hecho.\n- **Indicio de presencia (D):** ambos estaban en el vehículo en el lugar y momento en que se halló la droga.",
+ "usage": {
+  "input_tokens": 559,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1358,
+  "output_tokens_details": {
+   "thinking_tokens": 831
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 831,
+ "stop_reason": "end_turn"
+}

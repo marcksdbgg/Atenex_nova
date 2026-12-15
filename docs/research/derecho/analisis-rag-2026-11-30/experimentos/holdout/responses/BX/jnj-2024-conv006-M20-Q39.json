@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q39",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl delito que se puede imputar es el contrabando fraccionado, previsto en el artículo 3 de la Ley 28008 (Ley de los Delitos Aduaneros), en su texto modificado por el Decreto Legislativo 1541.\n\n- **Tipo penal.** Incurre en contrabando fraccionado quien, \"con unidad de propósito\", realiza el contrabando \"en forma sistemática por cuantía superior a cuatro (4) Unidades Impositivas Tributarias, en forma fraccionada, en un solo acto o en diferentes actos\". Se reprime con las mismas penas del contrabando del artículo 1 [p1][p12].\n- **Aplicación al caso.** Hubo tres importaciones en seis meses, con intervalo bimensual. Todas usaron destinatarios y direcciones inexistentes y proveedores y cuentas en el extranjero distintos, lo que indica un plan único y sistemático (unidad de propósito) para eludir el control aduanero [p1][p12].\n- **Cuantía.** El valor acumulado es de S/ 125,000. La UIT de 2024 es de S/ 5,150, de modo que 4 UIT equivalen a S/ 20,600, y el monto lo supera ampliamente [conocimiento propio].\n- **Otras alternativas.**\n  - \"Defraudación de rentas de aduana sistemática\" no existe como figura; el artículo 4 regula la defraudación sin modalidad \"sistemática\" [p1].\n  - La \"receptación aduanera fraccionada\" y el \"tráfico de mercancías prohibidas o restringidas sistemático\" tampoco existen como modalidades fraccionadas o sistemáticas en la Ley 28008. La modalidad fraccionada solo la prevé el artículo 3 para el contrabando [p1][p12].",
+ "usage": {
+  "input_tokens": 12861,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 951,
+  "output_tokens_details": {
+   "thinking_tokens": 325
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 325,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,44 @@
+{
+ "case_id": "notarial-2024-12-01-Q41",
+ "text": "Respuesta: D\n\n**Punto decisivo.** El enunciado supone que la Administración no titulariza el control difuso. La pregunta es qué consecuencia sigue de ahí. A, B y C quedan descartadas por lo que dijo el Tribunal Constitucional en la STC 04293-2012-PA/TC (Consorcio Requena, 2014).\n\n**Fuentes.**\n- **Art. 138 de la Constitución.** Reserva la preferencia de la norma constitucional sobre la legal (control difuso) a los jueces, es decir, a órganos con función jurisdiccional. La STC 04293-2012-PA/TC dejó sin efecto el precedente de la STC 03741-2004-AA/TC. Concluyó que \"en ningún caso\" los tribunales administrativos tienen la potestad de ejercer control difuso.\n- **La Administración sigue vinculada a la Constitución.** La misma sentencia aclara que cualquier poder público u organismo descentralizado puede interpretar la Constitución y aplicarla. Añade que su decisión no enerva las obligaciones de los arts. 38, 44 y 51 de la Constitución para la Administración. Por eso A y B son falsas.\n- **La interpretación del Tribunal Constitucional vincula a todos los poderes públicos.** Esto se apoya en el art. VI del Título Preliminar de la Ley 31307 (precedente vinculante) y en la regla de interpretar y aplicar las normas conforme a la jurisprudencia del Tribunal Constitucional. La Administración no inaplica la ley por su propio juicio de inconstitucionalidad. Sí debe seguir lo que el Tribunal ya resolvió al inaplicarla por inconstitucional en un caso sustancialmente igual. Eso es acatar la decisión del Tribunal, no ejercer control difuso. Por eso D es correcta y C, que dice \"en ningún caso\", es demasiado absoluta.\n\n**Limitación.** No pude confirmar en las fuentes recuperadas la frase exacta sobre \"caso sustancialmente igual\". La salvedad de D se apoya en el carácter vinculante de la jurisprudencia del Tribunal Constitucional y en el análisis de la STC 04293-2012-PA/TC, y de las cuatro alternativas es la única coherente con ellos.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "STC 04293-2012-PA/TC Consorcio Requena control difuso administración inaplicar ley caso sustancialmente igual Tribunal Constitucional"
+   },
+   "chars": 7454
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Administración Pública no titulariza control difuso; puede inaplicar norma declarada inconstitucional por el Tribunal Constitucional; vinculada a jurisprudencia del TC; Requena"
+   },
+   "chars": 7695
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tribunales administrativos no pueden ejercer control difuso; sí pueden interpretar la Constitución y aplicarla; no inaplicar ley salvo que el Tribunal Constitucional haya declarado inconstitucional fundamento 26"
+   },
+   "chars": 7692
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "administración pública carece de control difuso, debe aplicar la ley salvo inaplicación previa por el Tribunal Constitucional en caso sustancialmente igual"
+   },
+   "chars": 7807
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2357,
+  "cache_creation_input_tokens": 30658,
+  "cache_read_input_tokens": 60183
+ },
+ "usd": 0.0561,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

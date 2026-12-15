@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- Los informes financieros falsificados, que ocultaban deudas y problemas graves, configuran dolo. El engaño fue de tal entidad que, sin él, \"Corporación Financiera S.A.\" no habría comprado. El dolo es causa de anulación del acto jurídico [a2]. La omisión dolosa, es decir, ocultar las deudas, produce los mismos efectos que la acción dolosa [a4].\n- El acto es anulable y se declara nulo desde su celebración por sentencia, a petición de la parte perjudicada [a1][a7]. La acción de anulabilidad prescribe a los dos años [a11]. El caso no indica cuándo se descubrió el engaño, de modo que se asume que la demanda está en plazo.\n- La indemnización procede porque quien por dolo causa un daño a otro está obligado a repararlo (art. 1969) [a8]. La regla de que la anulación por error no da lugar a indemnización [a6] no se aplica, porque aquí hay dolo y no un simple error. Además, los contratos deben negociarse y celebrarse conforme a la buena fe [a10]. El daño comprende los costos de la adquisición y las pérdidas derivadas de la situación real de la empresa [conocimiento propio].\n- La falsedad de la información proporcionada a una empresa del sistema financiero o de seguros tiene carácter de declaración jurada [p2]. Ese texto no se refiere a este caso, que es una compraventa de empresa entre sociedades, y no sustenta la respuesta.\n- Descarto A porque el acto viciado por dolo debe anularse, no mantenerse. B no repara el daño al perjudicado, pues una multa es una sanción administrativa. D no es una solución prevista por la ley para el dolo.",
+ "usage": {
+  "input_tokens": 14832,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 686,
+  "output_tokens_details": {
+   "thinking_tokens": 79
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 79,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q10",
+ "text": "Respuesta: A\n\n- **A es correcta.** La contratación temporal en el Perú se rige por el principio de causalidad. El art. 4 del TUO del D. Leg. 728 (LPCL) presume que el contrato es a plazo indeterminado. El art. 53 solo admite los contratos sujetos a modalidad por necesidades del mercado o mayor producción de la empresa, o cuando lo exija la naturaleza temporal o accidental del servicio u obra. El art. 72 exige que el contrato conste por escrito, con su duración y la causa objetiva. El art. 77 d) lo considera de duración indeterminada si hay simulación o fraude. Por eso, en el caso, contratar durante siete años a un trabajador por «servicio específico» no responde a una necesidad temporal y desnaturaliza el contrato.\n- **B es incorrecta.** Los arts. 72 y 77 exigen que la causa temporal conste en el contrato y sea real. Las prórrogas no sanean un contrato inicial sin causa objetiva, y el vicio se arrastra.\n- **C es incorrecta.** El art. 82 permite contratar «cualquier otra clase de servicio sujeto a modalidad no contemplado específicamente» en el Título, siempre que su objeto sea temporal. Los arts. 80 y 81 remiten además a regímenes especiales, como el de exportación no tradicional (D. Ley 22342) y las zonas francas.\n- **D es incorrecta.** El sector agrario no tiene prohibida la contratación temporal. La Ley 31110 la regula con reglas propias, como el derecho preferente de contratación de los trabajadores de temporada. El art. 53 excluye de la modalidad solo los contratos intermitentes o de temporada que por su naturaleza puedan ser permanentes.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPCL",
+    "numero": "53"
+   },
+   "chars": 481
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPCL",
+    "numero": "83"
+   },
+   "chars": 365
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "contratación temporal sector agrario Ley 31110 contratos de trabajo sujetos a modalidad causalidad"
+   },
+   "chars": 8240
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1552,
+  "cache_creation_input_tokens": 21222,
+  "cache_read_input_tokens": 16318
+ },
+ "usd": 0.0359,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

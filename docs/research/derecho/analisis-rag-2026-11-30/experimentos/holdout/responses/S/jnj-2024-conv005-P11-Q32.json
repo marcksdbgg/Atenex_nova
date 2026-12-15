@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q32",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Cuando una AFP reclama aportes previsionales impagos de sus afiliados, su pretensión se tramita como proceso de ejecución. La AFP emite una liquidación de la deuda por aportes retenidos o devengados, y esa liquidación es el título ejecutivo.\n\n- **Código Procesal Civil, art. 688:** enumera los títulos ejecutivos y, en su último inciso, incluye \"los demás títulos a los que la ley les da mérito ejecutivo\". Los arts. 689 y ss. regulan el proceso de ejecución.\n- **TUO de la Ley del Sistema Privado de Administración de Fondos de Pensiones (D.S. 054-97-EF):** otorga a la liquidación de deuda por aportes emitida por la AFP mérito ejecutivo para la cobranza. No recuerdo con certeza el número exacto del artículo.\n\nPor eso no corresponde el proceso ordinario ni el abreviado, que son procesos de conocimiento, ni el no contencioso. La alegación de la empresa de que pagó a la ONP por error es un tema de defensa, que se plantea mediante contradicción en el proceso de ejecución. No cambia la vía procesal.",
+ "usage": {
+  "input_tokens": 524,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1291,
+  "output_tokens_details": {
+   "thinking_tokens": 866
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 866,
+ "stop_reason": "end_turn"
+}

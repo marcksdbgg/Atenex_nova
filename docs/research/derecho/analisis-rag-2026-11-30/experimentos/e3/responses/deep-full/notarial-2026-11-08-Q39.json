@@ -1,0 +1,40 @@
+{
+ "case_id": "notarial-2026-11-08-Q39",
+ "text": "Respuesta: A\n\nLa norma decisiva es el art. 148 del TUO de la Ley 27444 (Ley del Procedimiento Administrativo General), «Reglas para la celeridad». Lo verifiqué con el texto del artículo. Los análisis previos lo citaban como art. 154, y ese número corresponde al empleo de formularios.\n\n- **A (incorrecta):** el numeral 1 dice que en casos de una misma naturaleza «se sigue rigurosamente el orden de ingreso, y se resuelven conforme lo vaya permitiendo su estado». La alternativa omite el orden riguroso de ingreso y deja la regla en «se sigue conforme lo vaya permitiendo su estado». Eso la desfigura.\n- **B (correcta):** reproduce el numeral 3, sobre consignar con fecha cierta el término final. Solo omite la mención al apercibimiento, y esa omisión no altera el sentido de la regla.\n- **C (correcta):** reproduce el numeral 4, sobre la ausencia, ocasional o no, de cualquier autoridad.\n- **D (correcta):** reproduce casi literalmente el numeral 6. La autoridad puede encomendar a un subordinado inmediato diligencias específicas de impulso. El análisis C se equivocó al decir que esta regla no figura en el art. 148.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reglas para la celeridad orden de ingreso fecha cierta término final ausencia de cualquier autoridad TUO Ley 27444"
+   },
+   "chars": 7715
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPAG",
+    "numero": "154"
+   },
+   "chars": 858
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPAG",
+    "numero": "148"
+   },
+   "chars": 2323
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1048,
+  "cache_creation_input_tokens": 9730,
+  "cache_read_input_tokens": 4775
+ },
+ "usd": 0.0358,
+ "latency_s": 8.9,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

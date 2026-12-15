@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q29",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 4 del Decreto Legislativo del Notariado (D. Leg. 1049), en su texto vigente tras el D. Leg. 1232, establece que el ámbito territorial del ejercicio de la función notarial es provincial, no obstante la localización distrital que la ley determina [a1][p5].\n\n- **A) Incorrecta.** La competencia territorial notarial no es prorrogable por voluntad de las partes. El texto citado fija un ámbito provincial y no prevé esa prórroga [a1]. La prórroga de competencia del Código Procesal Civil que aparece en los textos recuperados se refiere a la competencia judicial, no a la notarial [p18].\n- **B) Incorrecta.** La función no es ambulatoria. Está limitada a la provincia, y el traslado de un notario a otra provincia solo se autoriza en casos de vacancia o ausencia de notario dentro del mismo distrito notarial [p19].\n- **D) Incorrecta.** La función no se ejerce a nivel nacional, y tener más de un oficio notarial es una falta muy grave [p13].\n\n[a1][p5][p19][p13][conocimiento propio]",
+ "usage": {
+  "input_tokens": 14437,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 508,
+  "output_tokens_details": {
+   "thinking_tokens": 104
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 104,
+ "stop_reason": "end_turn"
+}

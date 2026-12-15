@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-M01-Q11",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El art. 11.1 del TUO de la Ley de Represión de Conductas Anticompetitivas incluye entre las prácticas colusorias horizontales no solo los acuerdos y decisiones, sino también las «recomendaciones o prácticas concertadas» entre competidores. Basta entonces la coordinación de hecho, sin contrato formal ni declaración expresa de voluntad [a1].\n- La norma no enumera indicios de concertación tácita. Según la doctrina y la práctica del Indecopi, el paralelismo de conducta por sí solo no prueba la colusión, porque puede deberse a la reacción racional e independiente de cada empresa ante condiciones comunes del mercado. Hace falta un paralelismo consciente en las decisiones, que no tenga una explicación económica racional e independiente. Los llamados «factores adicionales» refuerzan esa inferencia [conocimiento propio].\n- Descarto A y B porque la presencia de multinacionales o la falta de innovación no son indicios de concertación [conocimiento propio].\n- Descarto D porque la variación simultánea de precios es solo el comportamiento paralelo. Sin descartar que tenga una explicación independiente, no basta para configurar la práctica [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15997,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 549,
+  "output_tokens_details": {
+   "thinking_tokens": 113
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 113,
+ "stop_reason": "end_turn"
+}

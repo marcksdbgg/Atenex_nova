@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q05",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Código Civil peruano, en su artículo 481, dispone que los alimentos se regulan en proporción a las necesidades de quien los pide y a las posibilidades de quien debe darlos. El artículo 482 añade que la pensión se incrementa o se reduce según aumenten o disminuyan esas necesidades o esas posibilidades. En consecuencia, para obtener el aumento Sandra debe acreditar un cambio sustancial en las necesidades de los hijos (mayores gastos de educación, salud y alimentación) o en la capacidad económica de Mario (el incremento de sus ingresos). Esto es lo que recoge la alternativa C.\n\nEste criterio también está en el Código de los Niños y Adolescentes (arts. 92 y 93). La pretensión de aumento se tramita en el mismo expediente en que se fijó la pensión, según el artículo 567 del Código Procesal Civil.\n\nLas demás alternativas no son correctas por estas razones:\n- **A:** es solo una forma particular de variación de los ingresos y no recoge el estándar legal completo. El cambio de trabajo no es un requisito, pues basta con que aumente la capacidad económica del obligado.\n- **B:** haber terminado la primaria no es un requisito legal.\n- **D:** que la madre no busque empleo no es lo que decide el aumento. Ambos padres deben contribuir, pero el aumento depende de las necesidades de los hijos y de las posibilidades del obligado.",
+ "usage": {
+  "input_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1040,
+  "output_tokens_details": {
+   "thinking_tokens": 526
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 526,
+ "stop_reason": "end_turn"
+}

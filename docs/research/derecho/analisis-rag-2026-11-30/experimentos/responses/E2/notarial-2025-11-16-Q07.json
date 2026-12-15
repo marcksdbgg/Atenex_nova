@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q07",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación.** El caso describe una fusión por constitución de una nueva sociedad, regulada en el art. 344, inciso 1, de la Ley General de Sociedades (Ley N.° 26887). En esta modalidad, dos o más sociedades se fusionan para crear una nueva. Esto origina la extinción de su personalidad jurídica y la transmisión en bloque, a título universal, de sus patrimonios a la nueva sociedad.\n\n**Normas que sustentan la respuesta D**\n\n- **Art. 344 LGS:** la nueva sociedad recibe los patrimonios en bloque y a título universal. Por tanto, Gamma sucede universalmente a Alfa y Beta en todos sus derechos y obligaciones.\n- **Art. 353 LGS:** la fusión entra en vigencia en la fecha fijada en los acuerdos. Desde ese momento, las sociedades absorbidas o incorporantes cesan en sus operaciones y en sus derechos y obligaciones, que son asumidos por la sociedad absorbente o incorporante.\n\n**Por qué se descartan las demás alternativas**\n\n- **A) es incorrecta:** la transmisión es en bloque y comprende activos y pasivos. No cabe escoger qué deudas asumir. Los acreedores tienen además el derecho de oposición previsto en el art. 359 LGS.\n- **B) es incorrecta:** las sociedades fusionadas se disuelven sin liquidarse y se extinguen (arts. 344 y 353 LGS). No subsisten como filiales.\n- **C) es incorrecta:** no hay transferencias singulares, como compraventas o cesiones de deuda. Hay sucesión universal en bloque, que se perfecciona con la escritura pública de fusión y su inscripción registral (arts. 353 y 354 LGS).\n- **E) es incorrecta:** los accionistas de las sociedades extinguidas no pierden su condición de socios. Pasan a ser accionistas de la nueva sociedad según la relación de canje (arts. 344 y 347 LGS), salvo que ejerzan su derecho de separación (art. 356 LGS).",
+ "usage": {
+  "input_tokens": 636,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 740,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

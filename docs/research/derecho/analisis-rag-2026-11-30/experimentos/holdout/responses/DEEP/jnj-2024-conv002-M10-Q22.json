@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv002-M10-Q22",
+ "text": "Respuesta: A\n\n**Delito.** Los hechos configuran secuestro, previsto en el art. 152 del Código Penal. Renzo fue subido a un vehículo a punta de pistola, trasladado y golpeado. El tipo se consuma con la privación de la libertad \"cualquiera sea el móvil, el propósito, la modalidad o circunstancia o tiempo\". Por eso carece de relevancia que el fin de Lucy fuera una \"venganza\" o que la liberación fuera posterior. Esto descarta C. Concurren además agravantes del mismo artículo: pluralidad de agentes (num. 11) y trato cruel o peligro para la salud (num. 1).\n\n**Intervención.** Lucy identificó y llamó a la víctima, retuvo su celular y decidió cuándo soltarla. Esto muestra que dominaba el hecho, y por eso responde como autora (art. 23 CP). Los dos acompañantes ejecutaron actos materiales bajo su dirección y también responden penalmente (art. 25 CP). Esto descarta B. Que no estén identificados no impide calificar su intervención, lo que descarta D.\n\n**Reserva.** Con la teoría del dominio funcional del hecho, quienes apuntaron el arma y golpearon podrían considerarse coautores (art. 23, \"los que lo cometan conjuntamente\"). Ninguna alternativa lo recoge, así que A es la menos inexacta.\n\n**Fuentes.** Mi búsqueda no encontró jurisprudencia vinculante ni acuerdo plenario que decida este caso. La respuesta se apoya en el texto de los arts. 152, 23 y 25 CP y en mi conocimiento de la doctrina.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "secuestro procesada Lucy dos sujetos desconocidos vehículo pistola playa Ventanilla \"pedir perdón\" coautoría"
+   },
+   "chars": 7785
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "secuestro coautoría dominio funcional del hecho privación de libertad agraviado subido a vehículo arma de fuego liberado"
+   },
+   "chars": 7882
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "AA.HH. La Floresta Ventanilla secuestro agraviado subido al vehículo playa celular madre soltaron"
+   },
+   "chars": 7825
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "secuestro agravado autora coautores desconocidos Callao procesada ordenó soltar al agraviado tentativa desistimiento consumación delito permanente"
+   },
+   "chars": 7732
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2020,
+  "cache_creation_input_tokens": 31860,
+  "cache_read_input_tokens": 40812
+ },
+ "usd": 0.054,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

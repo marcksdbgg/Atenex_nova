@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q20",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** La respuesta se apoya en el Decreto Legislativo N.º 1049, Ley del Notariado, en sus disposiciones sobre el idioma de la escritura pública y los otorgantes que no conocen el castellano, que ubico en el artículo 57 (no he podido verificar el número exacto). La escritura pública se extiende siempre en castellano. Si los otorgantes solo hablan otro idioma, como el inglés, no se exige al cónsul ni se traslada el acto al ámbito consular. El instrumento sigue siendo notarial y, a solicitud expresa y escrita de los otorgantes, se puede insertar el texto de la minuta en el idioma extranjero o adherir una copia legalizada notarialmente de esa minuta.\n\n**Por qué no las otras:**\n- **A) y D):** La ley no exige la intervención del cónsul. Tampoco limita a los otorgantes a otorgar el acto ante su representante consular.\n- **B)** La escritura no se extiende íntegramente en inglés, porque el idioma del instrumento notarial es el castellano.",
+ "usage": {
+  "input_tokens": 549,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2345,
+  "output_tokens_details": {
+   "thinking_tokens": 1964
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1964,
+ "stop_reason": "end_turn"
+}

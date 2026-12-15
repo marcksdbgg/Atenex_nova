@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q24",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** En la ejecución de garantías del Código Procesal Civil (Sección Quinta, Título V, Proceso de Ejecución), el bien dado en garantía se remata tomando como base el valor que las partes fijaron en el título. Ese es el valor de S/ 250,000.00 pactado entre María y el Banco. Por eso la tasación no es obligatoria (se descartan A y C), y el juez no tiene que esperar a que una parte pida una pericia.\n\nEsa regla no impide que el juez, si lo considera necesario, ordene una tasación. Puede hacerlo, por ejemplo, cuando el valor pactado ya no refleja el valor real del bien, por el tiempo transcurrido o por cambios en el inmueble. Por eso tampoco es correcta B, que afirma que el juez no debe ordenarla porque las partes convinieron un valor. La tasación queda como una facultad del juez, y no como una obligación.\n\nNo recuerdo con certeza el número exacto del artículo del CPC que regula este punto (lo ubico en torno a los arts. 720 a 744), así que conviene verificarlo en el texto vigente a julio de 2023.",
+ "usage": {
+  "input_tokens": 438,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1709,
+  "output_tokens_details": {
+   "thinking_tokens": 1303
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1303,
+ "stop_reason": "end_turn"
+}

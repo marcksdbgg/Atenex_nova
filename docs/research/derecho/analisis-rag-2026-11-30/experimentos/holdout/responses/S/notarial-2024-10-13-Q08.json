@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q08",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La alternativa B reproduce el principio de fe pública registral. Este principio está recogido en el artículo 2014 del Código Civil y en el artículo VIII del Título Preliminar del Reglamento General de los Registros Públicos (TUO aprobado por Resolución 126-2012-SUNARP/SN). Se aplica también al RPV mediante el Título Preliminar del Reglamento de Inscripciones del Registro de Propiedad Vehicular. Según esa regla, el tercero de buena fe y a título oneroso que inscribe su derecho mantiene su adquisición aunque después se anule, rescinda, cancele o resuelva el derecho del otorgante por causas que no consten en el registro. Su buena fe se presume mientras no se pruebe que conocía la inexactitud del registro.\n\nNo cito de memoria el artículo exacto del Reglamento del RPV que recoge este principio, por lo que esa referencia debe verificarse.\n\nDescarto las demás alternativas por lo siguiente:\n- **A)** Es dudosa. En la doble venta, la inscripción de la segunda venta tiene a su favor la oponibilidad y la fe pública registral, de modo que no es claro que la primera venta no inscrita pueda prevalecer. No he verificado la norma que resolvería este punto.\n- **C)** Es dudosa, porque las inscripciones trasladadas al RPV desde las municipalidades también gozan de legitimación registral (artículo 2013 del Código Civil). No he verificado si el Reglamento del RPV establece alguna excepción.\n- **D)** Es incorrecta. La exigencia de firmas certificadas por notario corresponde a los documentos privados. Los documentos públicos, como las escrituras públicas, ya tienen fe pública por su naturaleza.",
+ "usage": {
+  "input_tokens": 610,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1560,
+  "output_tokens_details": {
+   "thinking_tokens": 937
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 937,
+ "stop_reason": "end_turn"
+}

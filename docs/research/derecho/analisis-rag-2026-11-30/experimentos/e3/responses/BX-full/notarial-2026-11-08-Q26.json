@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q26",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa Ley General de Sociedades (LGS) reconoce el derecho de oposición del acreedor en la reducción de capital, la fusión y la escisión. No lo reconoce en la transformación.\n\n- **D (reducción de capital):** el acreedor puede oponerse a la ejecución del acuerdo si su crédito no está adecuadamente garantizado (art. 219 LGS). Esto coincide con el texto de la alternativa [a6][p1].\n- **C (fusión):** el acreedor de cualquiera de las sociedades participantes tiene derecho de oposición, regulado por el art. 219 (art. 359 LGS) [p2].\n- **A (escisión):** el acreedor de cualquiera de las sociedades participantes tiene derecho de oposición, regulado por el art. 219 (art. 383 LGS) [p13]. La frase \"si considera afectado su crédito\" no es literal, pero la alternativa es sustancialmente correcta.\n- **B (transformación):** la LGS no prevé oposición de acreedores en este caso. La transformación no entraña cambio de la personalidad jurídica (art. 333 LGS) [a1], y los acreedores conservan a su deudor. Los textos recuperados de la LGS sobre transformación (arts. 333, 336 y 342) no mencionan oposición alguna [a1][a2][a3]. El régimen de oposición de acreedores que figura en un fragmento sobre transformación (plazo de 30 días y oposición) pertenece a una norma anterior sobre la Empresa y no a la LGS vigente [p8].\n\nPor tanto, la alternativa incorrecta es B.",
+ "usage": {
+  "input_tokens": 14352,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1070,
+  "output_tokens_details": {
+   "thinking_tokens": 509
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 509,
+ "stop_reason": "end_turn"
+}

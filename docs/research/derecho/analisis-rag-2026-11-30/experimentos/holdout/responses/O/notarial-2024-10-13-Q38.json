@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q38",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Código Civil, artículo 1997, inciso 3:** la interrupción de la prescripción queda sin efecto cuando el proceso fenece por abandono. La demanda de David interrumpió la prescripción (art. 1996, inc. 3, CC). Al declararse el abandono, esa interrupción se tiene por no producida y el plazo prescriptorio se computa como si nunca se hubiera interrumpido.\n\n- **Código Procesal Civil, artículo 354:** el abandono pone fin al proceso sin afectar la pretensión. Sin embargo, quedan sin efecto las medidas cautelares y la interrupción de la prescripción. Además, el demandante no puede iniciar otro proceso con la misma pretensión durante un año desde la notificación del auto que declara el abandono.\n\n**Por qué se descartan las demás opciones:**\n\n- **A:** la interrupción no se \"suspende\"; se tiene por inexistente. La suspensión es una figura distinta, regulada en el art. 1994 CC.\n- **C:** el abandono no interrumpe el proceso; le pone fin.\n- **D:** el abandono no genera caducidad del derecho. La pretensión subsiste, salvo que la prescripción se cumpla al recomputarse el plazo.",
+ "usage": {
+  "input_tokens": 418,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 900,
+  "output_tokens_details": {
+   "thinking_tokens": 456
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 456,
+ "stop_reason": "end_turn"
+}

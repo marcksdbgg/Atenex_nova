@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q28",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:**\n- **Art. 374 del Código Procesal Penal (desvinculación de la acusación).** El juez puede advertir una calificación jurídica distinta, y la Fiscalía puede recalificar el tipo penal. Esto solo es válido si se mantienen los hechos de la acusación (principio de correlación o congruencia). La recalificación recae sobre la subsunción jurídica, no sobre los hechos.\n- **Art. 99 de la Constitución y arts. 449 y ss. del CPP (proceso por delitos de función de altos funcionarios).** Los hechos que delimitan el proceso son los aprobados en la resolución acusatoria del Congreso. El Ministerio Público y el juez están vinculados a ellos y no pueden ampliarlos ni sustituirlos.\n\n**Por qué no las demás:**\n- **B** es incorrecta. Ampliar los hechos excede la resolución del Congreso y afecta la correlación. El art. 374.2 CPP prevé la ampliación de la acusación solo por hechos nuevos, y en este proceso especial eso chocaría con lo aprobado por el Parlamento.\n- **C** es incorrecta. La recalificación debe respetar la homogeneidad del bien jurídico, es decir, el mismo núcleo fáctico y una afectación jurídica equivalente. Aquí ambos delitos protegen el correcto funcionamiento de la administración pública.\n- **D** es incorrecta. El art. 374.1 CPP, junto con el art. IX del Título Preliminar y el art. 139.14 de la Constitución, exige advertir a las partes. Se debe dar al imputado la oportunidad de pronunciarse y ofrecer prueba, de modo que el derecho de defensa debe garantizarse.",
+ "usage": {
+  "input_tokens": 679,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1673,
+  "output_tokens_details": {
+   "thinking_tokens": 1057
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1057,
+ "stop_reason": "end_turn"
+}

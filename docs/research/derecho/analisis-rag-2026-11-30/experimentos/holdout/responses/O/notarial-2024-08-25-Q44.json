@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q44",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Por qué C es correcta.** El artículo 1295 del Código Civil peruano dispone: *\"De cualquier modo que se pruebe la condonación de la deuda efectuada de común acuerdo entre el acreedor y el deudor, se extingue la obligación, sin perjuicio del derecho de tercero.\"* La alternativa reproduce la regla. Solo omite la salvedad final, que no altera su corrección.\n\n**Por qué A es incorrecta.** El artículo 1296 del Código Civil establece que la condonación a uno de los garantes no extingue la obligación del deudor principal *ni la de los demás garantes*. La alternativa afirma lo contrario respecto de los demás garantes.\n\n**Por qué B es incorrecta.** El artículo 1313 del Código Civil señala que, si el mutuo disenso perjudica el derecho de un tercero, *se tiene por no efectuado*. Es decir, es inoponible y no surte efectos frente al tercero. No conserva validez a cambio de una indemnización, como afirma la alternativa.\n\n**Por qué D es incorrecta.** La alternativa C es correcta.",
+ "usage": {
+  "input_tokens": 362,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 654,
+  "output_tokens_details": {
+   "thinking_tokens": 262
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 262,
+ "stop_reason": "end_turn"
+}

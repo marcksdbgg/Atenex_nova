@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q01",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El artículo 54 del Decreto Legislativo N.° 1049 (Ley del Notariado) regula el idioma de los instrumentos públicos notariales. Lo cito de memoria y no lo he cotejado con el texto vigente. Según ese artículo:\n\n- Los instrumentos se extienden en castellano.\n- Pueden emplearse palabras, aforismos y frases en otro idioma cuando sean de conocida aceptación jurídica (alternativa A).\n- Si algún interesado no conoce el idioma del instrumento, el notario exige un intérprete designado por esa parte, que traduce y declara bajo su responsabilidad la conformidad de la traducción (alternativa C).\n- Para las personas sordas o sordociegas se asegura, de ser necesario, un intérprete o guía intérprete (alternativa D).\n\nLa alternativa B es la incorrecta porque afirma que el castellano es el único idioma posible y que la ley no permite otro. Esto contradice lo que prevé el artículo 54, que admite expresiones en otros idiomas y la intervención de intérpretes cuando hace falta.",
+ "usage": {
+  "input_tokens": 466,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1093,
+  "output_tokens_details": {
+   "thinking_tokens": 702
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 702,
+ "stop_reason": "end_turn"
+}

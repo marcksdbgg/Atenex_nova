@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q29",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\nEl enunciado C es incorrecto porque el **artículo 74 de la Constitución Política del Perú de 1993** establece lo contrario: *\"Las leyes de presupuesto y los decretos de urgencia **no pueden** contener normas sobre materia tributaria.\"* La segunda parte del enunciado sí es correcta, porque las leyes sobre tributos de periodicidad anual rigen desde el 1 de enero del año siguiente a su promulgación.\n\nLas demás alternativas son correctas:\n- **A**: reproduce el primer párrafo del art. 74 de la Constitución. Los tributos se rigen por reserva de ley o decreto legislativo delegado, salvo aranceles y tasas, que se regulan por decreto supremo.\n- **B**: reproduce el segundo y tercer párrafo del art. 74. Los gobiernos regionales y locales tienen potestad sobre contribuciones y tasas. El Estado debe respetar los principios de reserva de ley, igualdad y respeto a los derechos fundamentales, y ningún tributo puede ser confiscatorio.\n- **D**: reproduce el art. 75 de la Constitución. El Estado garantiza solo la deuda contraída por gobiernos constitucionales, el endeudamiento se aprueba conforme a ley y los municipios pueden celebrar operaciones de crédito con cargo a sus recursos y bienes propios sin requerir autorización legal.",
+ "usage": {
+  "input_tokens": 635,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 665,
+  "output_tokens_details": {
+   "thinking_tokens": 168
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 168,
+ "stop_reason": "end_turn"
+}

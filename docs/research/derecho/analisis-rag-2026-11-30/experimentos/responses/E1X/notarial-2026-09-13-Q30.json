@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q30",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Conforme al Código Civil peruano de 1984, el bien es propio y no social, aunque se haya adquirido durante el matrimonio.\n\n- **Art. 302 CC:** Enumera los bienes propios de cada cónyuge. Entre ellos están los adquiridos a título gratuito durante el régimen, como la herencia. Esa calidad se extiende a los bienes adquiridos con el valor de otros bienes propios.\n- **Art. 311 inc. 2 CC:** Los bienes sustituidos o subrogados en lugar de otros tienen la misma condición de los que sustituyeron o subrogaron. Es la subrogación real. El inmueble comprado exclusivamente con dinero heredado ocupa el lugar del bien propio y conserva esa calidad.\n- **Art. 310 CC:** Son sociales todos los bienes no reputados propios. Por eso la alternativa A es incorrecta: el solo hecho de adquirir durante el matrimonio no basta para que el bien sea social.\n- **Art. 311 inc. 1 CC:** Existe una presunción de sociedad, pero admite prueba en contrario. En este caso se desvirtúa acreditando que el origen de los fondos fue la herencia.\n\nLas alternativas C y D no tienen respaldo legal. El pacto inscrito no es el criterio que define la calidad del bien, y el destino a vivienda familiar tampoco convierte un bien propio en social.",
+ "usage": {
+  "input_tokens": 396,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2582,
+  "output_tokens_details": {
+   "thinking_tokens": 2077
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2077,
+ "stop_reason": "end_turn"
+}

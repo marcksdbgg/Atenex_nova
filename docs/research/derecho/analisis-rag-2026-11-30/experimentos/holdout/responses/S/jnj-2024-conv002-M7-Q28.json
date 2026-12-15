@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q28",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Tipificación.** Alberto recibió viáticos, que son fondos públicos asignados por razón de su cargo. Al sustentarlos con facturas falsas se los apropió. Esto configura peculado doloso, previsto en el art. 387 del Código Penal. Como el monto (S/ 1 000) es menor a 10 UIT, corresponde el tipo base, sancionado con pena privativa de libertad de 4 a 8 años. Descarto la falsedad documental (art. 427 CP), porque las facturas son documentos privados y esa figura quedaría subsumida en la apropiación del dinero público.\n\n- **Plazo ordinario.** El art. 80 CP establece que la acción penal prescribe en un tiempo igual al máximo de la pena fijada para el delito. Aquí el máximo es de 8 años.\n\n- **Duplicación.** El art. 80 CP, en su último párrafo, y el art. 41 de la Constitución duplican el plazo de prescripción cuando funcionarios o servidores públicos cometen delitos contra el patrimonio del Estado. Los 8 años pasan a ser 16.\n\n- **Cómputo.** El plazo corre desde la consumación del hecho (art. 82 CP), que ocurrió en marzo de 2023. Entonces, 2023 + 16 años = **marzo de 2039**.",
+ "usage": {
+  "input_tokens": 568,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1400,
+  "output_tokens_details": {
+   "thinking_tokens": 927
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 927,
+ "stop_reason": "end_turn"
+}

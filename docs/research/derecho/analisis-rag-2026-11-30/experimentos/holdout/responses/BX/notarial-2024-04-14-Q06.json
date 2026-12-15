@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q06",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nGonzalo trabajó cinco meses (01.01.2023 a 31.05.2023) y no completó el año de servicios ni el récord vacacional. Al cesar, le corresponde el pago de las vacaciones truncas, es decir, la compensación proporcional al tiempo trabajado.\n\n- El D.Leg. 713, art. 22, dice que el récord trunco se compensa \"a razón de tantos dozavos y treintavos de la remuneración como meses y días computables hubiere laborado\" [p14].\n- La STC 03052-2009-PA/TC confirma que las vacaciones truncas son un beneficio social adeudado al trabajador al terminar la relación laboral [p2][p4].\n- Descarto B porque el adelanto de vacaciones (art. 10 del D.Leg. 713, modificado por el D.Leg. 1405) se refiere a días de descanso otorgados antes de generarse el derecho, y no a un pago en la liquidación [p8].\n- Descarto C porque el pago proporcional sí corresponde aunque no se haya cumplido el año [p14].\n- Descarto D porque los 30 días completos solo corresponden a quien cumplió el año de servicios y el récord (art. 22, primer párrafo) [p14].\n\nEn este caso corresponden 5/12 de la remuneración vacacional, por los cinco meses completos laborados.",
+ "usage": {
+  "input_tokens": 12611,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 469,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

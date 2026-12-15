@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv002-M15-Q38",
+ "text": "Respuesta: B\n\nLa pregunta no trata de una investigación penal. El anuncio de envenenar gatos lo atiende el Fiscal Provincial de Prevención del Delito, en un procedimiento preventivo. Ese procedimiento lo regula el Reglamento de las Fiscalías de Prevención del Delito, aprobado por Resolución de la Fiscalía de la Nación, y se apoya en la función preventiva que la Ley Orgánica del Ministerio Público (D. Leg. 052) asigna al Ministerio Público.\n\nNo pude verificar el texto del Reglamento. El corpus no lo contiene y no encontré su número de resolución ni el artículo exacto. Mi conclusión se apoya en lo que recuerdo de esa norma. Según recuerdo, la decisión de concluir el procedimiento preventivo sí es impugnable mediante recurso de elevación de actuados, dentro del tercer día de notificada.\n\n- **A es incorrecta:** el Reglamento sí prevé la elevación de actuados contra la conclusión del procedimiento.\n- **C es incorrecta:** el plazo de cinco días es el del artículo 334.5 del CPP, que verifiqué. Ese artículo rige para la disposición de archivo en la investigación penal, no para la Fiscalía de Prevención. En esa vía, el denunciante o agraviado requiere al fiscal que eleve las actuaciones al fiscal superior (art. 334.5 y 334.6 CPP). La alternativa C parece ser el distractor que copia ese plazo. El Reglamento especial fija un plazo distinto, de tres días.\n- **D es incorrecta:** la denuncia ante la Autoridad Nacional de Control es una vía disciplinaria. No es el medio para impugnar el archivo.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscalía de Prevención del Delito reglamento conclusión del procedimiento recurso de elevación de actuados plazo"
+   },
+   "chars": 7828
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal de Prevención del Delito archivo disposición impugnable elevación de actuados tercer día"
+   },
+   "chars": 7570
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de Organización y Funciones de las Fiscalías de Prevención del Delito Resolución de la Fiscalía de la Nación intervención preventiva"
+   },
+   "chars": 7621
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley Orgánica del Ministerio Público artículo 11 prevención del delito Fiscal de Prevención del Delito"
+   },
+   "chars": 7700
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "procedimiento de prevención del delito fiscal provincial de prevención concluye procedimiento recurso de elevación de actuados fiscal superior tres días"
+   },
+   "chars": 7565
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2554,
+  "cache_creation_input_tokens": 34522,
+  "cache_read_input_tokens": 70045
+ },
+ "usd": 0.0629,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

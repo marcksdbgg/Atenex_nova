@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q27",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\n- **Dos tipos penales.** Percy, como funcionario público, se apropió de S/. 100,000 del Estado. Eso configura **peculado doloso por apropiación (art. 387 CP)**. Para lograrlo falsificó documentos, lo que configura **falsedad documental (art. 428 CP)**. Ese delito protege un bien jurídico distinto: la fe pública. Por eso no queda absorbido por el peculado. La expresión \"en cualquier forma\" del art. 387 se refiere al modo de apropiarse, no a los delitos autónomos cometidos como medio. Ello descarta la alternativa C.\n\n- **Concurso ideal (art. 48 CP).** La falsificación fue el medio para ejecutar la apropiación. Ambas conductas forman una unidad de acción con un mismo propósito, a la que se aplican varias disposiciones penales. El art. 48 sanciona este supuesto con la pena del delito más grave, que puede aumentarse hasta en una cuarta parte sin exceder 35 años. La jurisprudencia de la Corte Suprema suele tratar este concurso medial como concurso ideal.\n\n- **Descarte de B.** El concurso real (art. 50 CP) exige varios hechos independientes. Además, sería homogéneo solo si se tratara del mismo delito, y aquí son dos delitos distintos.\n\n- **Descarte de D.** El concurso real retrospectivo (art. 51 CP) supone que, después de una condena, se descubre otro hecho punible cometido antes de ella. Eso no ocurre en el caso.",
+ "usage": {
+  "input_tokens": 724,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1229,
+  "output_tokens_details": {
+   "thinking_tokens": 677
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 677,
+ "stop_reason": "end_turn"
+}

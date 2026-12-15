@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q31",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El peculado está tipificado en el art. 387 del Código Penal. Sanciona al funcionario o servidor público que se apropia o utiliza, para sí o para otro, caudales o efectos cuya percepción, administración o custodia le estén confiados por razón de su cargo. El fundamento del injusto no es el dominio del hecho, sino la infracción del deber especial de lealtad y de correcta administración del patrimonio público. Por eso la doctrina (Roxin, Jakobs) y la jurisprudencia de la Corte Suprema, entre ellas el Acuerdo Plenario 4-2005/CJ-116, lo tratan como delito de infracción de deber. Se le considera de deber positivo porque el obligado debe proteger y administrar activamente los caudales que se le confiaron.\n\nLas demás alternativas son incorrectas:\n- **A)** Falsa. No es un delito de dominio, porque la autoría depende del deber institucional y no del control del hecho.\n- **C)** Falsa. El art. 387 exige que el sujeto tenga una relación funcional con los caudales, es decir, que le correspondan por razón del cargo su percepción, administración o custodia. Quien no la tiene no puede ser autor del peculado.\n- **D)** Falsa. Quien solo presta auxilio, asiste o coopera sin ese deber especial responde como partícipe (cómplice), según los arts. 25 y 26 del Código Penal. No responde como autor.",
+ "usage": {
+  "input_tokens": 631,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 912,
+  "output_tokens_details": {
+   "thinking_tokens": 401
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 401,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M24-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Hechos.** Marcos privó de su libertad a Micaela: cerró la puerta con llave, se negó a dejarla ir y le impidió llamar a sus padres. Luego la violó mediante violencia. Esos hechos encajan en dos delitos distintos:\n- Secuestro, art. 152 CP: priva a otro de su libertad personal «sin derecho, motivo ni facultad justificada» [a1].\n- Violación sexual, art. 170 CP: acceso carnal con violencia o grave amenaza [a2].\n\n**Por qué es concurso real.**\n- Son hechos o acciones distintos que lesionan bienes jurídicos distintos, la libertad personal y la libertad sexual. Es un concurso real heterogéneo, regulado en el art. 50 CP: varios hechos punibles que deben considerarse delitos independientes, cuyas penas se suman con los límites legales [a5].\n- Los concursos delictivos presuponen tipos penales realizados sin que ninguno excluya a otro, con normas violadas y bienes jurídicos lesionados diversos [p12], [p15].\n\n**Por qué no las demás alternativas.**\n- **A) Delito masa.** Exige un delito continuado que perjudique a una pluralidad de personas [p1], [a4]. Aquí hay una sola víctima.\n- **C) Delito continuado.** Exige varias violaciones de la misma ley penal o de una igual o semejante, con la misma resolución criminal [a4]. El secuestro y la violación son leyes distintas. Además, el art. 49 excluye su aplicación cuando se afectan bienes jurídicos eminentemente personales de sujetos distintos [a4].\n- **D) Delitos independientes.** Describe cada delito por separado, pero no nombra la figura concursal aplicable. Esa figura es el concurso real, cuya fórmula legal habla de «otros tantos delitos independientes» [a5]. La alternativa B es la más precisa.\n\nEsta calificación como concurso real se apoya en el texto de los arts. 50, 152 y 170 y en los criterios concursales citados. No encontré en los textos una norma o jurisprudencia que resuelva específicamente la relación entre secuestro y violación; que el secuestro se absorba o se trate como concurso ideal es una lectura posible que no puedo descartar [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15296,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1379,
+  "output_tokens_details": {
+   "thinking_tokens": 568
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 568,
+ "stop_reason": "end_turn"
+}

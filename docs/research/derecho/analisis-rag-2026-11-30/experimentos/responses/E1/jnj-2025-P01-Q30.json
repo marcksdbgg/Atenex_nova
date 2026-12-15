@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q30",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl tráfico de influencias está regulado en el **artículo 400 del Código Penal peruano** (modificado por la Ley 30111 y, posteriormente, por el Decreto Legislativo 1243). Sanciona a quien, por sí o por persona interpuesta, **invoca o ofrece tener influencias reales o simuladas** y recibe, hace dar o prometer para sí o para un tercero un donativo, promesa, ventaja o beneficio, con el ofrecimiento de interceder ante un funcionario o servidor público que haya de conocer, esté conociendo o haya conocido un caso judicial o administrativo.\n\nEl tipo se consuma con la **sola invocación o el ofrecimiento** de la influencia, acompañado de la recepción o promesa de la ventaja. No exige:\n- que la intercesión se realice o sea efectiva,\n- que exista contacto con el funcionario,\n- que el funcionario realice un acto posterior.\n\nPor ello se trata de un **delito de peligro abstracto**: se castiga la conducta por su aptitud para poner en riesgo el correcto funcionamiento de la Administración Pública y la imparcialidad de la función, sin requerir un resultado lesivo concreto. Este criterio está recogido en la doctrina y en la jurisprudencia de la Corte Suprema, por ejemplo el Acuerdo Plenario 3-2015/CIJ-116, que reconoce la consumación con la mera invocación o el ofrecimiento.\n\n**Descarte de las demás opciones:**\n- A) El delito no es \"consensuado\" en el sentido planteado, y la fragmentariedad es un principio general del derecho penal, no el núcleo típico.\n- B) La conducta sí es verificable judicialmente.\n- D) No depende de actos posteriores de corrupción, pues se consuma de forma autónoma.",
+ "usage": {
+  "input_tokens": 320,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 642,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

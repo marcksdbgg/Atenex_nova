@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q56",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa fecha del examen (14/04/2024) corresponde a la Ley 30225, modificada por el DL 1444, cuyo artículo 45 regula los medios de solución de controversias. La Ley 32069 vino después.\n\n- **I (incorrecta):** el art. 45.2 dice que el inicio del procedimiento de solución de controversias *no suspende* ni paraliza las obligaciones contractuales, salvo que la Entidad disponga lo contrario. La afirmación invierte la regla general [p5].\n- **II (correcta):** el art. 45.7 señala que, luego del pago final, las controversias solo pueden referirse a vicios ocultos en bienes, servicios u obras y a obligaciones que deban cumplirse con posterioridad a ese pago [p1]. El art. 173 del Reglamento va en el mismo sentido [p7].\n- **III (incorrecta):** el art. 45.15 exige que sean abogados con especialización acreditada solo el árbitro único y el presidente del tribunal arbitral. Los demás integrantes pueden ser expertos o profesionales de otras materias [p22].\n\nSolo la afirmación II es correcta.",
+ "usage": {
+  "input_tokens": 13228,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 782,
+  "output_tokens_details": {
+   "thinking_tokens": 381
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 381,
+ "stop_reason": "end_turn"
+}

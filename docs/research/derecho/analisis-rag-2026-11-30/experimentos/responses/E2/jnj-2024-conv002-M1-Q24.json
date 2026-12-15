@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q24",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma aplicable.** El artículo 385 del Código Penal peruano tipifica el patrocinio ilegal. Sanciona al que, *valiéndose de su calidad de funcionario o servidor público*, patrocina intereses de particulares ante la administración pública. La pena es privativa de libertad no mayor de cinco años o prestación de servicio comunitario, más días-multa, según la modificación de la Ley 30111.\n\n**Por qué D es correcta.** El núcleo del injusto es el aprovechamiento indebido de la condición funcional para favorecer intereses privados, ajenos a los del Estado. Así se vulneran la imparcialidad, la objetividad y el normal funcionamiento de la administración pública. Es lo que hizo Aurelia Cabrera: usó su posición de presidenta de la junta de fiscales para que la fiscal adjunta atendiera y concediera la reprogramación pedida por Peter Olivas.\n\n**Por qué las demás son incorrectas.**\n- **A:** La jurisprudencia de la Corte Suprema exige actos concretos de patrocinio, es decir, de defensa, gestión o representación del interés particular ante la administración. Sin ellos no hay tipicidad.\n- **B:** El simple asesoramiento, sin intervención ante la administración pública, no configura el delito. El tipo exige patrocinar \"ante\" la administración.\n- **C:** Amparar o patrocinar no se reduce a dar consejos. Implica gestionar o abogar activamente por el interés del particular frente al órgano público.",
+ "usage": {
+  "input_tokens": 686,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 890,
+  "output_tokens_details": {
+   "thinking_tokens": 354
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 354,
+ "stop_reason": "end_turn"
+}

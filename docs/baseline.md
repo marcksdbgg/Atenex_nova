@@ -1023,3 +1023,83 @@ que el reranker enchufable solo se alcanza desde experimentos o que las rutas `/
 app principal son **Historical** desde esta fecha. Detalle: [arquitectura backend](architecture-backend.md),
 [API](api-endpoints.md), [frontend](architecture-frontend.md) y el
 [plan](plan-version-final-2026-11-14.md) (pasos 2–7).
+
+## Paquete P0: razonamiento, contrato v3 e índice estructural (2026-12-15)
+
+Cambios mínimos para que la ruta de chat pueda reproducir el brazo E3-BX
+([E3](research/derecho/analisis-rag-2026-11-30/experimentos/e3/README.md), +2,4 a +2,8 pp sobre Sonnet sin
+evidencia; [auditoría §7.3](research/derecho/analisis-rag-2026-11-30/producto/auditoria-producto.md), P0).
+Estado: **Implemented** con pruebas unitarias y dobles (sin API facturada, sin Qdrant ni base viva). La exactitud
+de la ruta de producto con estas piezas sigue **Planned**: requiere indexar el corpus del arnés y P1.
+
+- **Razonamiento por llamada.** `AnthropicAdapter.generate(..., effort=, max_output_tokens=)`; nunca envía
+  `thinking`, `budget_tokens`, `temperature` ni `top_p` (en Sonnet/Opus 5.5 el pensamiento es adaptativo y solo se
+  regula con `output_config.effort`). Ajustes: `ATENEX_LLM_EFFORT` (respuesta; **el valor por defecto pasa de
+  `medium` a `xhigh`**), `ATENEX_RETRIEVAL_REWRITE_EFFORT` (`low`; también es el defecto del adaptador para
+  cualquier llamada que no fije esfuerzo), `ATENEX_LLM_DRAFT_EFFORT` (`high`) y `ATENEX_LLM_MAX_OUTPUT_TOKENS`
+  (32 000, tope absoluto con pensamiento incluido). Con `anthropic` la reserva de salida de la ventana es
+  `max(respuesta + 8 000, tope)`. `usage.output_tokens_details.thinking_tokens` queda en el resultado y en
+  `evidence_trace.sentence_citations.generation`. Consecuencia en vivo: con `backend/.env` actual (Sonnet, sin
+  `ATENEX_LLM_EFFORT`) las respuestas pasan a `xhigh` con más coste y latencia, y la reformulación pasa de `medium`
+  a `low`. Que haya `thinking_tokens > 0` en llamadas reales no se ha medido.
+- **Contrato v3** (`ATENEX_ANSWER_CITATION_CONTRACT=sentence_ids_v3`; `AnswerContract.V3`,
+  `INSTRUCTION_V3` en `legal-pe` y `GENERIC_ES_V3`). Evidencia primero y pregunta al final; esquema con
+  `analysis` y `claims` antes de `answer`; cada afirmación con `basis: passages | own_knowledge` (las de pasajes
+  citan `pN.sM`/`aN.sM` como en v2; las de conocimiento propio no llevan citas y se muestran con
+  `[conocimiento propio]`); el texto oficial aplicable prevalece salvo modificación o derogación anterior a la fecha
+  consultada; nunca abstenerse si hay que elegir; `insufficiency` solo informativa. **v2 sigue intacto y es el
+  valor por defecto**, también con el preset `recommended` y con `legal-pe`: v3 se activa explícitamente
+  (`legal_evidence/settings_profile.legal_pe_reasoning_environment()` da la configuración E3-BX completa), porque
+  el texto JSON de v3 no se ha medido en el benchmark (E3 midió un prompt de texto libre).
+- **Modo estricto compatible con v3.** Las afirmaciones `own_knowledge` no exigen citas ni anclaje y no producen
+  422; una respuesta solo de conocimiento propio pasa con veredicto `unverified` e issue `own_knowledge_only`. Las de
+  `passages` siguen verificándose (al menos una anclada; `grounding_score` = fracción anclada de ellas). En v3 la
+  verificación estructural corre siempre, al menos como `report`. La API expone `claims[].basis`
+  (`anchored=null` en las de conocimiento propio) y `evidence_trace.sentence_citations.own_knowledge_claims`.
+- **Índice estructural norma + artículo y flujo «borrador → artículos → respuesta».** Dominio puro portado de E4:
+  segmentación en artículos (`article_segmentation.py`), extractor de citas (`norm_citation_extraction.py`) y
+  resolución (`norm_citation_resolution.py`); el catálogo de 56 normas, alias, números y abreviaturas es dato del
+  perfil `legal-pe` (`corpus_profiles/legal_pe_norms.py`). Puerto `StructuralIndexPort` y adaptador SQLite en un
+  archivo aparte (`ATENEX_STRUCTURAL_INDEX_PATH`, por defecto `backend/storage/structural_index.sqlite3`), creado
+  bajo demanda: no toca `atenex_nova.db`. Se llena con `backend/scripts/build_structural_index.py` a partir de
+  textos planos; la ingesta aún no lo construye (**Planned**, depende del troceado por artículo de P1). Con v3 y un
+  perfil que lo admita (`ATENEX_STRUCTURAL_ARTICLE_EVIDENCE=profile`; apagado fuera de `legal-pe`), la respuesta
+  genera antes un borrador a libro cerrado (`high`), extrae las citas de la pregunta y del borrador, trae el texto
+  oficial de hasta 12 artículos y lo pone como `[aN]` antes de los pasajes `[pN]`. El borrador no llega al prompt
+  final (solo sus artículos); si falla o no hay índice, la respuesta sigue con los pasajes.
+- **Verified** (2026-12-15, scratchpad, sin red): el port reproduce exactamente los scripts de E4: extracción
+  idéntica en 2 544 textos (respuestas de los chats, E1/E1X/E2 y las 424 preguntas; 9 182 citas), segmentación
+  idéntica en las 56 normas (10 689 artículos, mismos offsets y completitud) y mismo estado en las 3 332
+  resoluciones. Unitarias: 696 pasan (584 previas, 60 nuevas de P0 y 52 de P1 presentes en el checkout). Con `window`, v3 empaqueta pasajes completos igual que v2.
+
+## Primera etapa por perfil de recuperación (P1, 2026-12-15)
+
+**Implemented** con 52 pruebas unitarias nuevas (**Verified**: 694 unitarias pasan en el checkout, 636 con los cambios
+P0 en curso revertidos; `ruff` limpio; `mypy` con los 2 errores previos de `colpali_adapter.py:264`). Primera etapa
+del perfil `legal-pe` **Verified** offline sobre el corpus y los conjuntos de la auditoría: base completa en el pool
+de 100 en **60/60** casos de control y **27/38** errores, frente a 29/60 y 22/38 antes
+([auditoría §10](research/derecho/analisis-rag-2026-11-30/producto/auditoria-producto.md)). Indexar una colección
+nueva con esta configuración y medir el producto de extremo a extremo sigue **Planned**.
+
+- Cada perfil de evidencia tiene un perfil de recuperación (`application/policies/retrieval_profiles.py`), que
+  cualquier ajuste `ATENEX_RETRIEVAL_*` puede sobrescribir. `generic-es` conserva la primera etapa anterior, salvo
+  que las facetas pesan 0,3. `legal-pe` usa la ruta `factual_local` para toda consulta automática, sin facetas, con
+  RRF k=60 de pesos iguales sin heurística léxica ni doble conteo, un pool solo de trozos (sin aristas «Relación:»,
+  proposiciones ni resúmenes) y 1 000 candidatos por canal y variante.
+- Router: «según», «considera», «contra», «general» y «figura» solo cuentan dentro de su construcción
+  («según Cervantes», «X considera que», «en contra», «en general», «figura 3»). Las cabeceras de plantilla y las
+  instrucciones de formato no se convierten en facetas.
+- Índice (solo colecciones nuevas, cambia la huella `emb-v2`; con la configuración anterior la huella es idéntica):
+  `ATENEX_SPARSE_ENCODER=bm25` (BM25 español con `Modifier.IDF`, conserva siglas y números cortos, sin tope de
+  tokens; SPLADE inglés solo con `splade`), `ATENEX_EMBEDDING_DIMENSION_OVERRIDE` (hasta 768, con error si el modelo
+  devuelve menos) y `ATENEX_CHUNK_ARTICLE_UNITS=true` (no parte un artículo que cabe y reescribe «Artículo N.-» en el
+  texto). Una colección existente nunca se altera; un modificador IDF distinto se rechaza.
+- Reranker: `ATENEX_PASSAGE_RERANKER_PROFILE_MODELS` elige el *checkpoint* por perfil (una ruta inexistente es
+  error) y `overflow=windows` puntúa ventanas solapadas del pasaje. La pregunta nunca se trunca. Los lotes van
+  ordenados por longitud. No está medido con BGE-FT (**Planned**).
+- El prompt muestra `fuente=<título> · Artículo N` (o la ruta de secciones). Las aristas del grafo y la bonificación
+  de contradicción usan marcadores por palabra completa en español («tributario» ya no marca contradicción).
+
+Las frases anteriores que describen el canal disperso solo como SPLADE o hash TF sin IDF, el reranker con modelo
+único y truncado del pasaje, o la cabecera del pasaje solo con el título del documento siguen siendo ciertas para la
+configuración por defecto. Dejan de describir el único comportamiento posible desde esta fecha.

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q35",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Constitución Política del Perú, artículo 137:** el Presidente de la República, **con acuerdo del Consejo de Ministros**, puede decretar por plazo determinado los estados de excepción (emergencia o sitio), **dando cuenta al Congreso o a la Comisión Permanente**.\n  - **Estado de emergencia (art. 137, inc. 1):** procede ante perturbación de la paz o del orden interno, catástrofe o graves circunstancias. No puede exceder de 60 días; su prórroga requiere nuevo decreto. La norma dispone expresamente que, en este estado, **\"las Fuerzas Armadas asumen el control del orden interno si así lo dispone el Presidente de la República\"**.\n  - **Estado de sitio (art. 137, inc. 2):** procede ante invasión, guerra exterior, guerra civil o peligro inminente de que se produzcan. Dura como máximo 45 días y su prórroga requiere aprobación del Congreso.\n- **Artículos 165 y 166:** en situación de normalidad, el control del orden interno corresponde a la Policía Nacional. Las Fuerzas Armadas solo lo asumen de modo excepcional, dentro del régimen del art. 137.\n- **Decreto Legislativo 1095:** regula el empleo y uso de la fuerza por las Fuerzas Armadas en el territorio nacional, en el marco de lo anterior.\n\n**Descarte de las demás alternativas:**\n\n- **A)** El Consejo Nacional de la Magistratura ya no existe; fue reemplazado por la Junta Nacional de Justicia (Ley 30904), que no tiene competencia en esta materia.\n- **B)** La decisión no es unilateral: exige el acuerdo del Consejo de Ministros, un decreto con plazo determinado y dar cuenta al Congreso.\n- **D)** No se requiere una solicitud de la PNP como requisito constitucional.\n- **E)** La habilitación surge directamente del art. 137 de la Constitución, no de una ley orgánica previa.",
+ "usage": {
+  "input_tokens": 425,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 994,
+  "output_tokens_details": {
+   "thinking_tokens": 274
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 274,
+ "stop_reason": "end_turn"
+}

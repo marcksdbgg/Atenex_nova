@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q15",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación (Código Civil peruano):**\n\n- **Art. 897:** el servidor de la posesión no es poseedor. Es quien, estando en relación de dependencia respecto de otro, conserva la posesión en nombre de este y en cumplimiento de sus órdenes o instrucciones. Por eso no puede ser poseedor mediato, inmediato ni ilegítimo. Esto descarta las alternativas **A, B y D**.\n\n- **Art. 905:** el poseedor inmediato es el poseedor temporal en virtud de un título. El poseedor mediato es quien confirió ese título. Por tanto, quien posee por un título derivativo y temporal (por ejemplo, el arrendatario) es poseedor **inmediato**, no mediato.\n\nNinguno de los dos supuestos es poseedor mediato, por lo que la alternativa **C** es la correcta.",
+ "usage": {
+  "input_tokens": 292,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 428,
+  "output_tokens_details": {
+   "thinking_tokens": 120
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 120,
+ "stop_reason": "end_turn"
+}

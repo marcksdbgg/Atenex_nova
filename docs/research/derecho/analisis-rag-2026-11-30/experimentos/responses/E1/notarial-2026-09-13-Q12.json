@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q12",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Cuando la ley exige que dos o más sujetos participen obligatoriamente como una misma parte, estamos ante un litisconsorcio necesario. Lo regula el Código Procesal Civil peruano, en el artículo 93 (litisconsorcio necesario), que se contrapone al litisconsorcio facultativo del artículo 92. Allí se establece que, cuando la decisión sobre la materia controvertida alcanza a varias personas, estas deben ser demandadas conjuntamente. Los litisconsortes necesarios se consideran como una sola parte. Si no se los integra a todos, la relación procesal queda incompleta.\n\nEl caso típico y más claro de esa exigencia es el litisconsorcio necesario pasivo, en el que la demanda debe dirigirse contra todos los sujetos que forman la relación material.\n\nLa pregunta no precisa si la parte es la demandante o la demandada, de modo que la elección de A, y no de B, descansa en ser el supuesto paradigmático. No es consecuencia directa del texto del artículo 93.\n\nLas otras alternativas no corresponden:\n- La acumulación objetiva sucesiva (art. 83 y ss.) trata de la pluralidad de pretensiones, no de sujetos.\n- La denuncia civil (art. 102 y ss.) es una forma de intervención de terceros.",
+ "usage": {
+  "input_tokens": 257,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1335,
+  "output_tokens_details": {
+   "thinking_tokens": 865
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 865,
+ "stop_reason": "end_turn"
+}

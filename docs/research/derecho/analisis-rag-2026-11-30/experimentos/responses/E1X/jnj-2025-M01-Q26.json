@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q26",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El artículo 15 de la Ley N.° 30364, con la redacción dada por el Decreto Legislativo N.° 1386, regula la denuncia. Establece que puede presentarse de forma verbal o escrita. Cuando es verbal, \"se levanta acta sin otra exigencia que la de suministrar una sucinta relación de los hechos\". Si es escrita, solo requiere la firma de quien denuncia o, si no puede firmar, su huella digital.\n\nLas demás alternativas no tienen respaldo en la norma. No exige un oficial de policía con tres años de ejercicio, ni la entrega de una grabación, ni que la denuncia verbal se haga ante el fiscal penal para ser válida.",
+ "usage": {
+  "input_tokens": 364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 685,
+  "output_tokens_details": {
+   "thinking_tokens": 429
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 429,
+ "stop_reason": "end_turn"
+}

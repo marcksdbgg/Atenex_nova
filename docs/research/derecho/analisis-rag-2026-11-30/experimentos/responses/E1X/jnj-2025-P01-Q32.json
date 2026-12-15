@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q32",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El Decreto Legislativo N.° 1106 (Ley de lucha eficaz contra el lavado de activos y otros delitos relacionados con la minería ilegal y el crimen organizado) describe el objeto material del blanqueo con la fórmula \"dinero, bienes, efectos o ganancias\" de origen ilícito:\n\n- **Art. 1** (actos de conversión y transferencia): sanciona al que \"convierte o transfiere dinero, bienes, efectos o ganancias\" cuyo origen ilícito conoce o debía presumir.\n- **Art. 2** (actos de ocultamiento y tenencia): usa la misma fórmula para quien adquiere, utiliza, guarda, administra, oculta o transporta esos objetos.\n- **Art. 3** (transporte o traslado de dinero o títulos valores de origen ilícito): añade expresamente los **títulos valores**.\n- **Art. 10** (autonomía del delito y prueba indiciaria): exige que provengan de actividades criminales capaces de generar esos bienes (dinero, bienes, efectos o ganancias).\n\nLa alternativa B es la única que reúne todos esos objetos, incluidos los títulos valores. Las demás restringen el objeto de forma indebida: A solo menciona dinero, C dinero y efectos, y D omite el dinero.",
+ "usage": {
+  "input_tokens": 386,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 877,
+  "output_tokens_details": {
+   "thinking_tokens": 411
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 411,
+ "stop_reason": "end_turn"
+}

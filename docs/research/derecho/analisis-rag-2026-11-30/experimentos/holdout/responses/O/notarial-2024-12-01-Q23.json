@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q23",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\nLa alternativa C es la incorrecta. Según la Ley N° 27287, Ley de Títulos Valores, tanto la letra de cambio como el pagaré admiten vencimientos sucesivos o en cuotas (armadas):\n\n- **Letra de cambio:** el régimen de vencimientos (art. 169 aprox.) permite girarla con vencimientos sucesivos o en cuotas, indicando el importe y la fecha de cada una.\n- **Pagaré:** se le aplican supletoriamente las normas de la letra de cambio (art. 158), por lo que también admite pago en cuotas. En la práctica bancaria esto es habitual.\n\nLas demás alternativas sí son correctas:\n\n- **A) El obligado principal es el girador.** En el pagaré, el emitente asume directamente la promesa de pago. En la letra girada a cargo del propio girador, este queda obligado como aceptante (art. 120.2).\n- **B) No existe girado.** En el pagaré no hay girado, pues es una promesa de pago y no una orden. En la letra a cargo del propio girador no hay un girado distinto del girador, porque ambas calidades se confunden en la misma persona.\n- **D) No es necesaria la presentación a aceptación.** El pagaré no se acepta por su naturaleza. En la letra a cargo del propio girador, el art. 120.2 dispone expresamente que no es necesaria su presentación para la aceptación.\n\nUna advertencia: la cita del art. 169 para los vencimientos en cuotas es aproximada, por lo que conviene verificar el número exacto en el texto vigente de la ley.",
+ "usage": {
+  "input_tokens": 282,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1630,
+  "output_tokens_details": {
+   "thinking_tokens": 1073
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1073,
+ "stop_reason": "end_turn"
+}

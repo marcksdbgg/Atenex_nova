@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q38",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El Código de los Niños y Adolescentes (Ley N.° 27337), en su capítulo sobre el régimen de visitas (arts. 88 y ss.), dispone que el padre o la madre impedido o limitado de visitar a su hijo puede demandar acompañando la **partida de nacimiento que acredite su entroncamiento**, es decir, el vínculo de filiación con el hijo. Esa partida es el documento exigido para acreditar la legitimidad para obrar del demandante.\n\nNo son correctas las otras opciones:\n- La declaración jurada (B) no acredita la filiación.\n- La prueba de ADN (C) no es requisito de admisibilidad de la demanda.\n- El DNI (D) no prueba por sí solo el vínculo filial.\n\nNo recuerdo con certeza el número exacto del artículo que contiene esta exigencia dentro de ese capítulo, por lo que conviene verificarlo en el texto vigente del Código.",
+ "usage": {
+  "input_tokens": 319,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2207,
+  "output_tokens_details": {
+   "thinking_tokens": 1869
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1869,
+ "stop_reason": "end_turn"
+}

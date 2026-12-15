@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q40",
+ "text": "Respuesta: B\n\n**Norma.** El art. 279-G del Código Penal, vigente a la fecha del examen con el texto del D. Leg. 1616 (21/12/2023), sanciona a quien, «sin estar debidamente autorizado», «usa, porta o tiene en su poder, de manera individual o compartida» armas de fuego. Lo que se castiga es la tenencia no autorizada, es decir, el poder de hecho (disponibilidad inmediata) sobre el arma. Las búsquedas no hallaron un acuerdo plenario ni una casación que resuelva el caso de varios ocupantes de un vehículo. La conclusión descansa en el texto del tipo y en los principios generales (arts. 11 y VII del Título Preliminar).\n\n**Por qué B.** Los hechos distinguen las posiciones de cada uno.\n- El arma estaba en el asiento delantero, al costado de Hugo. Eso le daba disponibilidad inmediata y tenencia de hecho, y no tenía autorización. A él sí se le puede imputar.\n- Paco y Luis iban en el asiento posterior, sin acceso inmediato al arma. No se acredita en ellos el poder de disposición exigido por el tipo.\n\n**Por qué no las demás.**\n- **A** es incorrecta. Vespasiano tiene licencia, y el tipo no exige dejarla a la vista en el vehículo.\n- **C** es incorrecta. Atribuir el arma a todos los ocupantes por el solo hecho de estar en el auto es responsabilidad objetiva, proscrita por el art. VII del Título Preliminar. Además, el art. 11 exige una conducta dolosa o culposa.\n- **D** es incorrecta. El principio de confianza opera en la imputación objetiva, sobre todo en delitos culposos. No sirve para justificar la creencia de que poseer armas no es ilegal, que en todo caso sería un error de prohibición.\n\nLa clave es la que mejor se ajusta a los hechos, aunque el solo criterio de cercanía es discutible.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tenencia ilegal de armas vehículo pluralidad de ocupantes posesión compartida disponibilidad del arma"
+   },
+   "chars": 7825
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "279-G tenencia compartida de arma de fuego \"de manera individual o compartida\" autoría ocupantes del vehículo"
+   },
+   "chars": 7643
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tenencia ilegal de armas de fuego en vehículo intervenidos todos los ocupantes responsabilidad objetiva conocimiento del arma"
+   },
+   "chars": 7836
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1616 tenencia compartida armas de fuego coautoría posesión"
+   },
+   "chars": 7743
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2066,
+  "cache_creation_input_tokens": 31577,
+  "cache_read_input_tokens": 41546
+ },
+ "usd": 0.054,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

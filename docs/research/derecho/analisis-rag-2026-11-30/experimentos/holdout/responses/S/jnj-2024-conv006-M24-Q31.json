@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M24-Q31",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** Los hechos corresponden al **delito de coacción, previsto en el artículo 151 del Código Penal peruano** (Decreto Legislativo 635). Este artículo sanciona a quien, mediante amenaza o violencia, obliga a otro a hacer lo que la ley no manda o le impide hacer lo que ella no prohíbe.\n\n- Ana recibió amenazas de muerte para que dejara de mencionar a \"Fortun Mining\" y de denunciar la contaminación. Con ello se buscaba impedirle ejercer sus libertades de expresión, de información y de defensa ambiental, que la ley no prohíbe.\n- No hay **extorsión** (art. 200 CP), porque no se buscaba una ventaja económica indebida.\n- No hay **tentativa de homicidio calificado** (art. 108 CP) respecto de las amenazas. Estas no constituyen actos ejecutivos de matar, sino medios intimidatorios para condicionar su conducta.\n- No hay **discriminación** (art. 323 CP), porque la finalidad de las amenazas no era un trato desigual por motivos prohibidos, sino silenciar sus denuncias.",
+ "usage": {
+  "input_tokens": 600,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 760,
+  "output_tokens_details": {
+   "thinking_tokens": 348
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 348,
+ "stop_reason": "end_turn"
+}

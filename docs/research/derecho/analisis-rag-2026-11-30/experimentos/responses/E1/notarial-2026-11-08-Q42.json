@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q42",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La pregunta pide la calificación de una condición por su conformidad con el ordenamiento jurídico, es decir, por su licitud. Las demás opciones (negativa, suspensiva, resolutoria) clasifican la condición por otros criterios: su contenido (positiva o negativa) o sus efectos (suspensiva o resolutoria). No describen si la condición respeta o no las normas imperativas, el orden público y las buenas costumbres.\n\n**Base normativa (Código Civil peruano de 1984):**\n- **Art. 171:** La condición suspensiva o resolutoria que depende de la exclusiva voluntad del deudor es nula. También es nula la condición física o jurídicamente imposible, o la condición contraria a las leyes o a las buenas costumbres, cuando es suspensiva.\n- **Art. V del Título Preliminar:** Es nulo el acto jurídico contrario a las leyes que interesan al orden público o a las buenas costumbres.\n- **Art. 219, inc. 4 y 8:** Es nulo el acto cuyo fin sea ilícito o que sea contrario a las leyes que interesan al orden público o a las buenas costumbres.\n\nPor contraposición con la condición ilícita (contraria a las leyes, al orden público o a las buenas costumbres), la que no los transgrede es una **condición lícita**.",
+ "usage": {
+  "input_tokens": 232,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 470,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2024-04-14-Q08",
+ "text": "Respuesta: A\n\n**Punto decisivo.** La opción A es la única que no contradice la Ley de Títulos Valores (Ley 27287). B y C tienen un error claro.\n\n- **A (correcta).** El art. 172.1 dice que los cheques \"serán emitidos sólo a cargo de bancos\". Para la Sección Cuarta, \"bancos\" incluye a todas las empresas del Sistema Financiero Nacional autorizadas a mantener cuentas corrientes con giro de cheques. El art. 172.6 añade que lo emitido en contravención \"carecerá de tal calidad\". Por eso el girado, que es quien tiene los fondos del girador, necesariamente es un banco en el sentido amplio de la ley. El paréntesis de la opción A recoge justamente esa definición legal. La redacción es ambigua, porque \"que necesariamente es un banco\" podría leerse como referido al girador. Pero ese paréntesis muestra que el examinador se refiere al girado, es decir, a quien tiene los fondos. Esta lectura es una inferencia mía sobre la intención del examinador. El análisis previo C (que concluyó D) tomó la lectura literal opuesta.\n- **B (incorrecta).** El cheque sí es abstracto, pero el art. 173 dice que la falta de fondos o de autorización de sobregiro \"no afecta la validez del título como Cheque\". La provisión no es imprescindible para su eficacia. Su ausencia tiene otras consecuencias, como el rechazo y la responsabilidad del girador.\n- **C (incorrecta).** El cheque contiene una orden de pago, como la letra de cambio. El pagaré contiene una promesa de pago. El modelo supletorio del cheque es la letra de cambio, no el pagaré. Esto lo tomo de mi conocimiento de la ley, sin haber verificado el artículo que lo dispone.\n- **D (incorrecta).** A es correcta.\n\nFuente: Ley 27287, arts. 172.1, 172.6 y 173.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LTV",
+    "numero": "172"
+   },
+   "chars": 1410
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LTV",
+    "numero": "171"
+   },
+   "chars": 402
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cheque orden de pago girador banco girado provisión de fondos título abstracto"
+   },
+   "chars": 7405
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2945,
+  "cache_creation_input_tokens": 19798,
+  "cache_read_input_tokens": 15248
+ },
+ "usd": 0.041,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

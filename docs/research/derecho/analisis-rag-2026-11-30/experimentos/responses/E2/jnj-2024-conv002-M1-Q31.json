@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q31",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n**D) Correcta.** El art. 425.2 del Código Procesal Penal (D. Leg. 957) prohíbe a la Sala Superior dar un valor distinto a la prueba personal que el juez de primera instancia apreció con inmediación. La excepción es que una prueba actuada en segunda instancia cuestione ese valor. Sin embargo, la Corte Suprema ha fijado que existen \"zonas abiertas\" al control del tribunal de alzada (Casación N.° 05-2007-Huaura y Casación N.° 385-2013-San Martín, entre otras). En esas zonas, la Sala sí puede revisar:\n- la estructura racional del juicio probatorio;\n- las inferencias del a quo, conforme a las reglas de la lógica, las máximas de la experiencia y los conocimientos científicos (art. 158.1 CPP);\n- si la apreciación del a quo es apodíctica, incoherente o contraria a lo realmente declarado.\n\nPor tanto, la Sala puede verificar si fue razonable inferir que Rosa y Nadia solo \"cumplían su rol de cajeras\". Tenían las llaves de las habitaciones, controlaban los tickets, entregaban dinero para la alimentación de las menores y recibían las ganancias. Con ello se puede determinar si existió un aporte doloso a la trata de menores (art. 129-A y siguientes del Código Penal; complicidad, art. 25 del Código Penal).\n\n**A) Incorrecta.** El art. 425.2 CPP no impide controlar la motivación ni la racionalidad de la valoración. Solo impide revalorar la credibilidad derivada de la inmediación.\n\n**B) Incorrecta.** La \"condena del absuelto\" no está proscrita en el CPP. El art. 425.3.b permite a la Sala, si la sentencia de primera instancia es absolutoria, dictar sentencia condenatoria. El derecho a impugnar esa condena se garantiza mediante el recurso de casación (art. 427 CPP).\n\n**C) Incorrecta.** La prohibición de revalorar la prueba personal se fundamenta en el principio de inmediación (arts. 356 y 425.2 CPP), no en el de \"relevancia\".",
+ "usage": {
+  "input_tokens": 834,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1151,
+  "output_tokens_details": {
+   "thinking_tokens": 378
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 378,
+ "stop_reason": "end_turn"
+}

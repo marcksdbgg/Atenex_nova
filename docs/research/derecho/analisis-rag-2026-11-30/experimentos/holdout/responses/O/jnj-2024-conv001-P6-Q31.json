@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q31",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Norma aplicable:** artículo 198 del Código Civil peruano. Dispone que no procede la declaración de ineficacia (acción pauliana) cuando el acto consiste en el cumplimiento de una deuda vencida que consta en documento de fecha cierta.\n\n**Aplicación al caso:**\n- La adjudicación del inmueble a Moisés Fischmann es una dación en pago. Con ella, Abraham Levy cumplió una obligación ya vencida: la letra de cambio protestada.\n- El protesto ante Notario Público otorga fecha cierta al documento, conforme al artículo 245 del Código Procesal Civil. Además, esa fecha es anterior al crédito del Banco Universal.\n- Pagar una deuda vencida y exigible es un acto debido, no un acto de disposición fraudulento. Por eso el artículo 198 lo excluye expresamente de la acción pauliana del artículo 195, y la demanda debe declararse infundada.\n\n**Por qué se descartan las demás alternativas:**\n- **A)** La anotación de la demanda solo hace oponible a terceros el resultado del proceso de cobro. Esa garantía se hace valer en la ejecución de dicho proceso, no mediante la acción pauliana. Además, no elimina la excepción del artículo 198.\n- **B)** La transferencia sí fue a título oneroso, pues extinguió una deuda de 1.5 millones de soles. Aun así, al tratarse del pago de una deuda vencida de fecha cierta, se aplica el artículo 198.\n- **D)** Moisés Fischmann sí tiene legitimidad para obrar pasiva, porque es parte del acto cuestionado. En la acción pauliana se demanda tanto al deudor como al tercero adquirente.",
+ "usage": {
+  "input_tokens": 619,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 877,
+  "output_tokens_details": {
+   "thinking_tokens": 264
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 264,
+ "stop_reason": "end_turn"
+}

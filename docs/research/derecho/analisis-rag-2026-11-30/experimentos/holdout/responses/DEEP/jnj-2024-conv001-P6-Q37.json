@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q37",
+ "text": "Respuesta: B\n\n**1. Masa hereditaria.** La casa y los ahorros se adquirieron dentro del matrimonio, por lo que son bienes sociales (arts. 301 y 323 CC). Al morir Teófilo fenece la sociedad de gananciales. Se liquida y la mitad le corresponde a Inocencia por derecho propio, no como herencia. La masa hereditaria es la otra mitad, es decir, S/ 3 000 000. La alternativa C (1/8) solo sale si se calcula sobre los S/ 6 000 000 totales, y la pregunta pide la cuota sobre la masa hereditaria.\n\n**2. Zaraí es heredera forzosa.** Fue reconocida por el causante, y todos los hijos tienen iguales derechos sucesorios (art. 818 CC y art. 6 de la Constitución). Los hijos son herederos forzosos (art. 724 CC). Su minoría de edad no le quita derechos, solo exige representación. Descartada la alternativa D.\n\n**3. Efecto del testamento.** Teófilo instituyó solo a Inocencia, Juan y José, de modo que Zaraí fue preterida. El art. 806 CC dice que la preterición \"invalida la institución de herederos en cuanto resulte afectada la legítima que corresponde a los preteridos\". Zaraí no hereda como en la sucesión intestada, sino que solo puede reclamar su legítima, y el resto lo conservan los instituidos. Por eso no corresponde la alternativa A (1/4), que sería su cuota si la herencia se repartiera por completo como intestada.\n\n**4. Cálculo.** Con hijos y cónyuge, el testador solo puede disponer libremente de un tercio (art. 725 CC), así que la legítima es 2/3. El cónyuge que concurre con hijos hereda una parte igual a la de un hijo (art. 822 CC). Concurren cuatro herederos forzosos en cuotas iguales (arts. 729 y 816 CC). A Zaraí le corresponde 2/3 ÷ 4 = **1/6** de la masa hereditaria, es decir, unos S/ 500 000.\n\nLa lectura literal del art. 729 (\"cuota igual a la que les corresponde en la sucesión intestada\") podría sugerir 1/4. La doctrina y la práctica lo leen en proporción a la legítima de 2/3, y esa es la lectura que sigue este análisis.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "822"
+   },
+   "chars": 202
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "preterición heredero forzoso hijo extramatrimonial testamento legítima artículo 806 Código Civil cuota"
+   },
+   "chars": 7444
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2476,
+  "cache_creation_input_tokens": 21999,
+  "cache_read_input_tokens": 17471
+ },
+ "usd": 0.0416,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

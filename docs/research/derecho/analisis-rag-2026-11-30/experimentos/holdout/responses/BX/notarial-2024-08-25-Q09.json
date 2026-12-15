@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q09",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 1583 del Código Civil permite pactar en la compraventa que el vendedor se reserva la propiedad del bien hasta el pago de todo el precio o de una parte determinada de él. Aunque el bien ya haya sido entregado, el comprador asume el riesgo de su pérdida o deterioro desde la entrega [a1][p1]. Por eso el comprador puede soportar ese riesgo sin ser propietario, siempre que se haya pactado la reserva de propiedad.\n\nLas demás alternativas fallan por lo siguiente:\n- A) El supuesto no exige que el vendedor entregue la propiedad. Lo que se entrega es el bien, y la propiedad queda reservada hasta el pago [a1].\n- C) El artículo 947 vincula la transferencia de bienes muebles a la tradición, pero lo hace «salvo disposición legal diferente» [a2]. El artículo 1583 es esa excepción, porque el comprador adquiere la propiedad con el pago del precio y no con la entrega [a1].\n- D) La reserva de propiedad sí existe en la legislación peruana, en los artículos 1583 a 1585 [p1].",
+ "usage": {
+  "input_tokens": 12731,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 405,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

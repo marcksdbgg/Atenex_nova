@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q37",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEsta es una respuesta con cierta incertidumbre: no pude confirmar de memoria el artículo exacto que respalda la alternativa D. La elegí sobre todo por descarte.\n\n**Por qué descarto las otras:**\n- **A) Incorrecta.** Las reglas de reorganización de la Ley General de Sociedades (Ley 26887, Libro IV, arts. 333 y ss.) se aplican a las personas jurídicas no societarias en lo pertinente, de modo supletorio. El Reglamento de Inscripciones del Registro de Personas Jurídicas no Societarias remite a ellas.\n- **B) Incorrecta.** Según el art. 344 de la LGS, la fusión por absorción consiste en que una sociedad existente absorbe a otra u otras. Por eso se inscribe en la partida de la sociedad absorbente, no en la de una \"nueva sociedad\".\n- **C) Incorrecta.** Según el mismo art. 344, la fusión por incorporación es la que da lugar a una nueva sociedad. No se inscribe en la partida de una \"sociedad incorporante\" ya existente. B y C mezclan las dos modalidades.\n\n**Por qué elijo D:** las normas de reorganización se aplican a las personas jurídicas no societarias y ninguna prohíbe expresamente que una asociación se transforme en sociedad anónima. Tomo como cierto, sin haberlo verificado en el texto de la norma, que en ese caso la sociedad puede optar por que los bienes existentes pasen a formar parte del patrimonio social.",
+ "usage": {
+  "input_tokens": 527,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2821,
+  "output_tokens_details": {
+   "thinking_tokens": 2278
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2278,
+ "stop_reason": "end_turn"
+}

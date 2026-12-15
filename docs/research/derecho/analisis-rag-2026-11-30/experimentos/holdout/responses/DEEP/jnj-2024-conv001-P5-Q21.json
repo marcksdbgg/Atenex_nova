@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q21",
+ "text": "Respuesta: C\n\n**Punto decisivo.** La demanda es improcedente porque el mandato del art. 14-A de la Constitución no reúne los requisitos mínimos de exigibilidad del proceso de cumplimiento. No lo es porque la vía excluya las normas constitucionales, como sostiene D.\n\n**Base normativa.**\n- El art. 200, inc. 6 de la Constitución y el art. 65 del Nuevo Código Procesal Constitucional (Ley 31307) fijan como objeto del proceso que el funcionario renuente cumpla una norma legal o ejecute un acto administrativo firme.\n- El precedente vinculante STC 0168-2005-PC/TC (f. 14) exige además que el mandato sea vigente, cierto y claro, no esté sujeto a controversia compleja ni a interpretaciones dispares, sea de ineludible cumplimiento e incondicional. El fundamento 15 añade que esta vía sumaria no sirve para discutir normas generales cuyos mandatos no tienen esas características. El art. 66 del Código recoge el supuesto de mandato sujeto a controversia compleja.\n\n**Aplicación al caso.**\n- El art. 14-A dice que el Estado \"garantiza, a través de la inversión pública o privada, el acceso a internet… con especial énfasis en las zonas rurales, comunidades campesinas y nativas\".\n- Es una norma programática y de fines. No señala qué entidad debe cumplirla (por ejemplo, una Dirección Regional de Educación), ni con qué tecnología (por ejemplo, un servicio satelital), ni con qué recursos, ni en qué plazo.\n- Su concreción depende de decisiones de política pública, presupuesto e inversión, y admite interpretaciones dispares. No es, por tanto, un mandato cierto, claro e incondicional. Esto confirma que el mandato \"está sujeto a controversia\".\n\n**Por qué se descartan las otras.**\n- A y B son incorrectas: la fuerza normativa de la Constitución no convierte este mandato en exigible por esta vía. Tampoco es \"imperativo e incuestionable\".\n- D es demasiado absoluta. En las fuentes consultadas no encontré una regla del Tribunal Constitucional que excluya toda norma constitucional del proceso de cumplimiento. Sí encontré que la improcedencia se funda en los requisitos del mandato (STC 0168-2005-PC/TC, f. 14-15). Que D sea la clave es posible, porque el art. 200, inc. 6 solo menciona \"norma legal\". Aun así, C es la opción mejor sustentada.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NCPCO",
+    "numero": "66"
+   },
+   "chars": 1927
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "proceso de cumplimiento normas constitucionales programáticas mandato cierto y claro no sujeto a controversia compleja"
+   },
+   "chars": 7829
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "proceso de cumplimiento \"norma legal\" comprende la Constitución mandato constitucional exigible"
+   },
+   "chars": 7722
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "proceso de cumplimiento improcedente norma constitucional programática no es norma legal artículo 200 inciso 6 Tribunal Constitucional"
+   },
+   "chars": 7569
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2401,
+  "cache_creation_input_tokens": 29977,
+  "cache_read_input_tokens": 44210
+ },
+ "usd": 0.0539,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

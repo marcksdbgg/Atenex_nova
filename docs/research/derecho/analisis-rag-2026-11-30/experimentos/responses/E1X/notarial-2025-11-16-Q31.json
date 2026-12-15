@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q31",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** el contrato de trabajo por **necesidades del mercado** está regulado en el **artículo 58 del TUO de la Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR)**.\n\n- El artículo 58 lo define como el contrato que se celebra para atender **incrementos coyunturales de la producción, originados por variaciones sustanciales de la demanda en el mercado**. Procede aun cuando se trate de labores ordinarias de la empresa, siempre que no puedan ser cubiertas con el personal permanente.\n- Exige consignar en el contrato la causa objetiva que lo justifica. Su duración máxima es de cinco años, según el artículo 74, inciso b), del mismo TUO.\n- En el caso, el laboratorio enfrentó un aumento imprevisible de la demanda de vacunas durante la pandemia, que es justamente la variación sustancial de la demanda prevista en esa norma.\n\n**Por qué no las otras alternativas:**\n- **A)** El \"incremento de actividad\" no es una modalidad del TUO. Aparece en regímenes especiales, como el de exportación no tradicional (D.L. 22342).\n- **B)** La reconversión empresarial (art. 59) exige un cambio de actividad, de tecnología o de procesos de la empresa, lo que no ocurrió aquí.\n- **C)** El inicio de actividad (art. 57) supone la puesta en marcha de una nueva empresa o de una nueva línea de negocio, y el laboratorio ya producía las vacunas.\n- **E)** El contrato ocasional (art. 60) cubre necesidades transitorias distintas de la actividad habitual, y aquí se trataba de la actividad principal.",
+ "usage": {
+  "input_tokens": 297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1211,
+  "output_tokens_details": {
+   "thinking_tokens": 611
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 611,
+ "stop_reason": "end_turn"
+}

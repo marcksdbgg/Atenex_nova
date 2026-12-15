@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q06",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La descripción corresponde a la **función sistemática** de la Parte Especial. Esta consiste en ordenar y explicar los delitos en una secuencia coherente, según indicadores como la naturaleza y jerarquía del bien jurídico protegido, la gravedad del hecho punible o su estructura dogmática. Las otras funciones se distinguen así:\n- La **garantista** protege el principio de legalidad, porque solo es delito lo que la ley describe.\n- La **dogmática** (o interpretativa) se centra en explicar el contenido de cada tipo penal.\n- La **delimitadora** separa lo punible de lo no punible y unos tipos de otros.\n\n**Sustento normativo:** El concepto es doctrinal, no legal. Su base positiva está en el Código Penal peruano (Decreto Legislativo 635), cuyo Libro Segundo (Parte Especial, desde el art. 106) agrupa los delitos en títulos según el bien jurídico. Empieza por el Título I, delitos contra la vida, el cuerpo y la salud (arts. 106 y ss.), y sigue con el patrimonio, la administración pública y otros. Ese orden por jerarquía de bienes jurídicos es lo que la doctrina llama función sistemática. Se apoya además en el art. II del Título Preliminar, que consagra el principio de legalidad.",
+ "usage": {
+  "input_tokens": 336,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 788,
+  "output_tokens_details": {
+   "thinking_tokens": 312
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 312,
+ "stop_reason": "end_turn"
+}

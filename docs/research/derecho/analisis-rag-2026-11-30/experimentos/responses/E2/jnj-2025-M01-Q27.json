@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q27",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento normativo:** el artículo 409 del Código Civil peruano regula la declaración judicial de maternidad extramatrimonial. Dispone que la maternidad extramatrimonial puede ser declarada judicialmente cuando se pruebe el hecho del parto y la identidad del hijo.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A y D:** el concubinato con el padre al momento de la concepción no es requisito para declarar la maternidad. Ese supuesto aparece en el artículo 402, inciso 3, y se refiere a la declaración judicial de **paternidad** extramatrimonial, no de maternidad.\n- **C:** la norma no distingue la forma del parto. Exige solo probar el parto, sea natural o por cesárea, y la identidad del hijo.\n\nLa maternidad se acredita con dos hechos: el parto y que el hijo reclamante es quien nació de ese parto.",
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 324,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

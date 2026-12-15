@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q25",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El Código Civil peruano de 1984, en su artículo 734 (institución de heredero y legatario), establece que la institución de heredero es a título universal y comprende la totalidad de la herencia o una cuota de ella. La institución de legatario es a título particular y recae sobre uno o más bienes determinados o sobre una suma de dinero (el legado, arts. 756 y ss.). Cito el artículo de memoria, por lo que conviene verificar su numeración exacta en el texto vigente.\n\n**Por qué las demás son incorrectas:**\n- **B)** El heredero puede serlo por ley (sucesión intestada o herederos forzosos, arts. 724 y 816) o por testamento. El legatario solo lo es por testamento, de modo que \"únicamente por ley\" es falso para el heredero.\n- **C)** Es la regla inversa. El heredero sucede en el activo y el pasivo, y por ello responde por las deudas hereditarias, con el beneficio de inventario (art. 661) como limitación. El legatario, en cambio, no responde por ellas, salvo que la herencia sea insuficiente, o respecto de las cargas que el testador le haya impuesto.\n- **D)** Sí existen diferencias claras: el título universal frente al particular, y el régimen de responsabilidad por las deudas.",
+ "usage": {
+  "input_tokens": 317,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2002,
+  "output_tokens_details": {
+   "thinking_tokens": 1544
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1544,
+ "stop_reason": "end_turn"
+}

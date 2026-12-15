@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q12",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** Decreto Legislativo N.º 1049, Ley del Notariado. El artículo 54 establece la estructura de la escritura pública (introducción, cuerpo y conclusión). El artículo 57 regula el contenido de la conclusión. Según este último, la conclusión incluye, entre otros elementos, la constancia de la lectura del instrumento y **la ratificación, modificación o indicaciones que los otorgantes quieran hacer**. Después vienen la fecha y hora de la autorización, la fe notarial y las firmas.\n\n**Por qué no las demás:**\n- **A) y C):** consignar nombres, nacionalidad, estado civil, domicilio y ocupación, y señalar si se actúa por derecho propio o en representación, corresponde a la **introducción** (art. 55), no a la conclusión.\n- **D)** La intervención del intérprete cuando el otorgante ignora el idioma está prevista en la parte de los requisitos de la comparecencia y de la lectura, no como facultad propia de la conclusión.\n\nNo he podido contrastar el texto de los artículos con la norma, así que la numeración (54 y 57) debe verificarse. La alternativa B es la que corresponde al contenido de la conclusión.",
+ "usage": {
+  "input_tokens": 297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1247,
+  "output_tokens_details": {
+   "thinking_tokens": 817
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 817,
+ "stop_reason": "end_turn"
+}

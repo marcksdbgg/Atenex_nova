@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q44",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Por qué B es incorrecta:** la Ley General de Sociedades (Ley N.° 26887) regula la sociedad colectiva en los artículos 265 y siguientes. Ninguno de ellos exige que los socios sean personas naturales. La ley habla de \"socios\" en general, de modo que también pueden serlo las personas jurídicas. La restricción a personas naturales no existe en nuestro derecho societario, y por eso la afirmación es falsa.\n- **A es correcta:** el artículo 265 establece que los socios responden solidaria e ilimitadamente por las obligaciones sociales.\n- **C es correcta en lo esencial:** la ley prevé que, salvo disposición distinta del pacto social, la administración corresponde a todos los socios. El texto dice \"pacto social\" y no \"estatuto\", pero la afirmación sigue siendo sustancialmente correcta.\n- **D es correcta en lo esencial:** la transferencia de la participación social requiere el consentimiento de todos los socios, lo que refleja el carácter personalista de este tipo societario. La ley admite pacto distinto.\n\nNo pude confirmar de memoria el número exacto de los artículos que sustentan C y D, por eso los cito de forma genérica (arts. 265 y ss.). Conviene verificarlos en el texto vigente de la LGS.",
+ "usage": {
+  "input_tokens": 345,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1149,
+  "output_tokens_details": {
+   "thinking_tokens": 680
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 680,
+ "stop_reason": "end_turn"
+}

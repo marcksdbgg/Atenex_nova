@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q55",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Legitimación (art. 2013 del Código Civil):** el contenido del asiento registral se presume cierto y produce todos sus efectos mientras no se rectifique por las instancias registrales o se declare su invalidez por el órgano judicial o arbitral mediante resolución firme. El registrador no puede desconocer un asiento vigente por considerarlo presuntamente nulo o fundado en documentos falsos. Solo puede hacerlo la autoridad judicial o arbitral, o una rectificación registral conforme a las reglas correspondientes.\n\n- **Ámbito de la calificación (art. 2011 del Código Civil y art. 32 del TUO del Reglamento General de los Registros Públicos):** el registrador califica la legalidad del título, la capacidad de los otorgantes y la validez del acto, con base en el título y en los antecedentes registrales. Esta calificación no le permite cuestionar la validez de asientos anteriores ni declarar su nulidad. El art. 32 del Reglamento fija los alcances de la calificación, y en su literal b) alude a la verificación de la validez del acto dispositivo, pero siempre sobre el título presentado y los asientos vigentes.\n\n- **Tracto sucesivo (art. 2015 del Código Civil):** exige que el transferente tenga su derecho inscrito. Aquí lo tiene, por lo que no se vulnera. Tampoco cabe invocarlo para tachar el título.\n\n- **Tacha sustantiva (art. 42 del Reglamento General de los Registros Públicos):** solo procede por causales taxativas, como inexistencia de un acto inscribible o título manifiestamente inválido. No comprende la presunta falsedad de documentos que sustentaron un asiento anterior, mientras no conste inscrita su nulidad.\n\n- **Medidas para la falsedad (art. 4 de la Ley 26366 y normas sobre el procedimiento de cierre de partida y suspensión de inscripciones; arts. 2 y 3 de la Ley 30313):** ante indicios de falsedad en un asiento previo, el registrador debe comunicarlo a la Gerencia Registral o instancia competente. No puede tachar el título por su cuenta.\n\nPor tanto, A, B y D son incorrectas porque convierten la sospecha del registrador en una facultad de invalidar asientos vigentes. La nulidad del asiento debe constar inscrita para que pueda denegarse la inscripción por ese motivo.",
+ "usage": {
+  "input_tokens": 448,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 856,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

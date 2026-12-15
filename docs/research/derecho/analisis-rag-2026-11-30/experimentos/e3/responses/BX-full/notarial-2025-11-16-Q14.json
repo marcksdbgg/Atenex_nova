@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q14",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl Tribunal Registral declararía improcedente la apelación, porque el solicitante no pidió antes la aclaración al funcionario que expidió el certificado, y derivaría el escrito para que este se pronuncie sobre ella.\n\n- Cuando el certificado compendioso no es claro, el remedio previsto es la **aclaración**, que se pide ante quien lo expidió. El TUO del RGRP dice que, si el interesado está disconforme con el certificado, \"podrá solicitar la aclaración respectiva en el caso del certificado compendioso\" (art. 136) [p5][p11]. Solo si la certificación es literal procede la rectificación de la partida [p5].\n- El Reglamento del Servicio de Publicidad Registral confirma esa vía. Si el certificado compendioso no concuerda con la partida, prevalece la partida (art. 71) [p15]. Si no se puede expedir un compendioso por falta de claridad, se transcribe literalmente [p15].\n- La apelación procede contra la \"denegatoria de expedición o aclaración del certificado\" (arts. 114 y ss.) [p1]. Es decir, procede contra la decisión del certificador sobre una aclaración ya pedida, no contra el certificado sin más. Aquí no hubo solicitud previa ni decisión que impugnar, así que el recurso es improcedente. La derivación al certificador para que resuelva la aclaración es una inferencia de ese diseño del procedimiento; no encontré un artículo que la ordene expresamente [conocimiento propio].\n- Las otras alternativas no se sostienen. A y B suponen una apelación fundada sin que exista decisión previa. C confunde procedencia con admisión. E invoca una \"cosa decidida\" que no existe, porque no hubo pronunciamiento administrativo sobre la aclaración.",
+ "usage": {
+  "input_tokens": 13018,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1332,
+  "output_tokens_details": {
+   "thinking_tokens": 705
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 705,
+ "stop_reason": "end_turn"
+}

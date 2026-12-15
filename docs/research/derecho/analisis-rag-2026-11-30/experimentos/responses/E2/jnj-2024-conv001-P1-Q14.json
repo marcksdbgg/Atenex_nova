@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q14",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 12.4 de la Convención Americana sobre Derechos Humanos (Pacto de San José), ratificada por el Perú, establece textualmente: *\"Los padres, y en su caso los tutores, tienen derecho a que sus hijos o pupilos reciban la educación religiosa y moral que esté de acuerdo con sus propias convicciones.\"* Conforme al artículo 55 y a la Cuarta Disposición Final y Transitoria de la Constitución peruana, este tratado forma parte del derecho nacional y sirve de parámetro para interpretar los derechos fundamentales.\n\n**Por qué las demás son incorrectas:**\n- **A)** El art. 12.1 reconoce la libertad de conservar, cambiar, profesar y divulgar la propia religión. El art. 12.2 prohíbe medidas restrictivas que menoscaben esa libertad. En el Perú, además, el art. 50 de la Constitución reconoce la independencia del Estado respecto de las confesiones, y el art. 2.3 garantiza la libertad religiosa.\n- **B)** Contradice el art. 12.4: la educación religiosa debe ajustarse a las convicciones propias de los padres, no a una confesión impuesta.\n- **D)** El art. 12.3 permite limitar la libertad de manifestar la religión y las creencias cuando la ley lo prescriba y sea necesario para proteger la seguridad, el orden, la salud o la moral públicos, o los derechos y libertades de los demás. No es irrestricta.",
+ "usage": {
+  "input_tokens": 387,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 536,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

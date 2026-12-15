@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q10",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- Rosalía y Manuel compraron el inmueble antes de casarse, y por eso era una copropiedad ordinaria entre ellos (arts. 969 y ss. del Código Civil).\n- Al casarse bajo sociedad de gananciales, la cuota de cada uno sigue siendo bien propio. Lo sustenta el **art. 302 inc. 1 del Código Civil**, según el cual son bienes propios \"los que cada cónyuge tenía antes del régimen de gananciales\". El inmueble no pasa a ser bien social, así que sigue sujeto a las reglas de la copropiedad.\n- El régimen de gananciales sí alcanza a los frutos y productos de los bienes propios, incluidas las rentas del alquiler. El **art. 310 del Código Civil** los califica como bienes sociales.\n- El régimen matrimonial es entonces el de sociedad de gananciales, y el inmueble sigue en copropiedad. No hay separación de bienes, porque no se pactó ni se declaró judicialmente (arts. 295 y 296 del Código Civil).\n\nLa opción B es la que mejor recoge esta combinación. La pregunta es ambigua, porque en rigor el inmueble se rige por la copropiedad y no por la sociedad de gananciales.",
+ "usage": {
+  "input_tokens": 359,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 982,
+  "output_tokens_details": {
+   "thinking_tokens": 531
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 531,
+ "stop_reason": "end_turn"
+}

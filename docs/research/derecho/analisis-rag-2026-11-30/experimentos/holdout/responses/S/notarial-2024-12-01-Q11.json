@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q11",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** La regla general es el artículo 78 del Código Civil. La persona jurídica tiene existencia distinta de sus miembros, y estos no responden por sus deudas. En el comité, regulado en los artículos 111 a 123 del Código Civil, la regla cede en un supuesto concreto. Quienes lo dirigen y administran los fondos recaudados responden solidariamente por su administración y aplicación frente a los aportantes y terceros. Esa responsabilidad se basa en la gestión negligente de los directivos, no en un acto ilícito. Cito de memoria los artículos 113 y 114 como sede de esa regla, por lo que conviene verificar su numeración exacta.\n\nDescarto las otras opciones por estas razones:\n- **Asociación (arts. 80 y ss.):** rige plenamente la autonomía patrimonial del artículo 78. La responsabilidad de los directivos es una responsabilidad interna frente a la asociación y no cancela esa autonomía.\n- **Fundación (arts. 99 y ss.):** su patrimonio está afectado a un fin y es administrado por un consejo bajo la supervigilancia del Consejo de Supervigilancia de Fundaciones. No hay una regla de responsabilidad solidaria directa de los administradores frente a terceros como la del comité.",
+ "usage": {
+  "input_tokens": 306,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1533,
+  "output_tokens_details": {
+   "thinking_tokens": 1075
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1075,
+ "stop_reason": "end_turn"
+}

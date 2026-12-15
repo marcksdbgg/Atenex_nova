@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q38",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Difamación (art. 132 del Código Penal):** consiste en atribuir a una persona un hecho, cualidad o conducta que pueda perjudicar su honor o reputación, ante varias personas reunidas o separadas, de modo que pueda difundirse. La esposa llamó \"corrupto\" y \"mujeriego\" a su marido, y habló de sus infidelidades, en una reunión con varios padres de familia que lo presenciaron. Eso encaja con la difamación y no con la injuria, que es una ofensa dirigida a la persona sin esa divulgación (art. 130 CP).\n\n- **No es denuncia calumniosa (A):** esta exige una denuncia ante la autoridad (art. 402 CP). Aquí no hubo denuncia.\n\n- **No es calumnia (D):** la calumnia exige imputar falsamente un delito concreto (art. 131 CP). Decir \"corrupto\" de forma genérica en una discusión no cumple ese requisito. Además, la alternativa D es errónea porque la responsabilidad civil no depende de una condena penal.\n\n- **Responsabilidad civil:** la afectación al honor genera obligación de indemnizar, incluido el daño moral, según los arts. 1969 y 1984 del Código Civil. Esa responsabilidad se imputa por dolo o culpa, y aquí se trata de un supuesto doloso. El art. 92 del Código Penal, que fija la reparación civil junto con la pena, refuerza esta conclusión.\n\n- **Descarte de B:** hablar de \"injuria grave\" corresponde sobre todo a la causal de divorcio del art. 333 inc. 4 del Código Civil, no al tipo que describe mejor este hecho. Por eso B no es la alternativa correcta.",
+ "usage": {
+  "input_tokens": 448,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1326,
+  "output_tokens_details": {
+   "thinking_tokens": 713
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 713,
+ "stop_reason": "end_turn"
+}

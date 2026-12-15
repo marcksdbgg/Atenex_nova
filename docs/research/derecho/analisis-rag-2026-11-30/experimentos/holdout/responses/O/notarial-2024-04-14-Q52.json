@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q52",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nLa norma aplicable es la **Ley N.° 27269, Ley de Firmas y Certificados Digitales**.\n\n- **D (correcta):** El art. 10 regula la revocación del certificado digital. Dispone que la entidad de certificación **revocará** el certificado cuando:\n  - se determine que la información contenida es inexacta o ha sido modificada;\n  - **por muerte del titular de la firma digital**; o\n  - por incumplimiento derivado de la relación contractual con la entidad de certificación.\n\n  La muerte del titular, por tanto, obliga a revocar el certificado.\n\n- **B (incorrecta):** El art. 1 establece que la firma electrónica **sí** tiene la misma validez y eficacia jurídica que la firma manuscrita u otra análoga que conlleve manifestación de voluntad.\n\n- **C (incorrecta):** El art. 1 define la firma electrónica como **cualquier** símbolo basado en medios electrónicos, utilizado o adoptado por una parte con la intención precisa de vincularse o autenticar un documento. No se limita a símbolos \"establecidos por el legislador\".\n\n- **A (incorrecta):** El marco de la Ley 27269 y su Reglamento (D.S. 052-2008-PCM) otorga a los documentos firmados digitalmente con certificados válidos la misma validez y eficacia jurídica que a los firmados de forma manuscrita. Por ello no cabe su rechazo por el solo hecho de estar firmados digitalmente.",
+ "usage": {
+  "input_tokens": 372,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1129,
+  "output_tokens_details": {
+   "thinking_tokens": 609
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 609,
+ "stop_reason": "end_turn"
+}

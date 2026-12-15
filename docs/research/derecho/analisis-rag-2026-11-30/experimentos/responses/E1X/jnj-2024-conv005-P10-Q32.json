@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q32",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Cuando uno de los padres se opone al viaje al exterior de un hijo menor, la autorización la decide el juez de familia (Código de los Niños y Adolescentes, art. 111, sobre la autorización de viaje al exterior y el disentimiento de uno de los padres). El juez debe resolver conforme al **interés superior del niño**, previsto en el **art. IX del Título Preliminar del Código de los Niños y Adolescentes** y en el **art. 3 de la Convención sobre los Derechos del Niño**. Por eso el argumento decisivo es que el viaje beneficia el desarrollo educativo y emocional del menor.\n\nLas otras alternativas no bastan:\n- **A)** Es solo una promesa de informar. Puede ser una condición accesoria, pero no demuestra que el viaje convenga al niño.\n- **B)** El incumplimiento alimentario es un asunto distinto, con sus propias consecuencias (proceso de alimentos, sanciones). No justifica por sí solo autorizar el viaje ni sustituye el análisis del interés superior.\n- **D)** La solvencia económica de la madre es un dato relevante, pero no es un criterio central. No acredita que el viaje favorezca al niño.",
+ "usage": {
+  "input_tokens": 624,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1078,
+  "output_tokens_details": {
+   "thinking_tokens": 645
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 645,
+ "stop_reason": "end_turn"
+}

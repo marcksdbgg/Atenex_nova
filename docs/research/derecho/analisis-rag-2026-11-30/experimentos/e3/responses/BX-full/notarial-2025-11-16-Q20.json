@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q20",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl caso se rige por el artículo 1981 del Código Civil, que regula la responsabilidad por el daño del subordinado. Quien tiene a otro bajo sus órdenes responde por el daño que este cause en el ejercicio del cargo o en cumplimiento del servicio, y el autor directo y el indirecto responden solidariamente [a1][p13].\n\nAlberto es dependiente del empleador y causó el daño mientras repartía los bienes que su empleador le encargó. Se cumple el supuesto del artículo 1981.\n\n- **C es correcta.** El empleador responde por el hecho del subordinado, sin que importe su propia culpa. La norma no admite que el principal se libere probando que vigiló o eligió bien. Por eso la doctrina nacional la tiene por responsabilidad vicaria u objetiva [conocimiento propio]. Además, conducir un vehículo se considera actividad riesgosa (art. 1970), lo que refuerza el carácter objetivo [p5][p18].\n- **A es incorrecta.** La responsabilidad es por hecho ajeno, no por hecho propio del empleador [a1].\n- **B es incorrecta.** La culpa in vigilando es el fundamento clásico de la responsabilidad del principal. En el Código peruano el artículo 1981 no exige culpa ni permite la prueba de ausencia de vigilancia [conocimiento propio].\n- **D es incorrecta.** El autor directo y el indirecto son solidariamente responsables, por lo que la víctima puede demandar a ambos y el empleador no es el único responsable [a1][p13].\n- **E es incorrecta.** La responsabilidad es solidaria, no subsidiaria, de modo que el empleador no responde solo cuando el conductor no puede pagar [a1][p13].",
+ "usage": {
+  "input_tokens": 13262,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1069,
+  "output_tokens_details": {
+   "thinking_tokens": 452
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 452,
+ "stop_reason": "end_turn"
+}

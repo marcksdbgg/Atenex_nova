@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La trata de personas (art. 153 del Código Penal, con agravantes del art. 153-A) y la falsificación o uso de documento público falso, como la cédula de identidad (art. 427 CP), son hechos distintos. Cada uno tiene su propia acción y lesiona un bien jurídico diferente. La trata afecta la dignidad y libertad de la víctima, y la falsificación afecta la fe pública.\n\n- No hay concurso aparente de leyes (A). Las dos normas no protegen el mismo bien jurídico ni una desplaza a la otra por especialidad, subsidiariedad o consunción. La falsificación no es una fase inherente a la trata, sino un medio eventual para trasladar a la víctima.\n- No hay concurso ideal (B), regulado en el art. 48 CP. Este exige una sola acción que infrinja varias normas, y aquí hay varias acciones. Falsificar o usar la cédula es un acto separado del captar, trasladar y acoger.\n- Hay concurso real (C), regulado en el art. 50 CP. Hay pluralidad de acciones independientes que producen pluralidad de delitos. La falsificación sirve de instrumento para cometer la trata, y eso no la convierte en una sola acción.\n- No hay concurso real retrospectivo (D), regulado en el art. 51 CP. Este supone que, después de una condena, se juzga otro delito cometido antes de ella, y ese no es el caso.",
+ "usage": {
+  "input_tokens": 640,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 865,
+  "output_tokens_details": {
+   "thinking_tokens": 358
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 358,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q10",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 4-A, inciso a) numeral 1, del Reglamento de la Ley del Impuesto a la Renta define \"predios\" para efectos del artículo 9 de la Ley. Comprende los predios urbanos y rústicos, es decir, los terrenos (incluidos los ganados al mar, los ríos y otros espejos de agua) y las edificaciones e instalaciones fijas y permanentes que sean partes integrantes de ellos y que no puedan separarse sin alterar, deteriorar o destruir la edificación [p5]. La misma definición aparece en el artículo 8 de la Ley de Tributación Municipal [p11].\n\n- **A) Incorrecta.** Los terrenos ganados al mar, los ríos y otros espejos de agua sí forman parte de los predios [p5].\n- **B) Correcta.** Solo son parte integrante del predio las instalaciones fijas y permanentes que no puedan separarse sin alterar o destruir la edificación. Por exclusión, las instalaciones móviles o desarmables que se separan sin alterarlo no lo integran [p5].\n- **C) Incorrecta.** Las edificaciones fijas y permanentes sí integran el predio [p5].\n- **D) Incorrecta.** El predio no se limita al suelo y su extensión vertical, porque incluye también edificaciones e instalaciones fijas y permanentes [p5].",
+ "usage": {
+  "input_tokens": 12166,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 709,
+  "output_tokens_details": {
+   "thinking_tokens": 227
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 227,
+ "stop_reason": "end_turn"
+}

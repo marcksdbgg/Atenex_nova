@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q30",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma aplicable:** artículo 307-B del Código Penal (formas agravadas de minería ilegal), incorporado por el Decreto Legislativo N.º 1102. Su inciso 2 eleva la pena (de 8 a 10 años de pena privativa de libertad y de 300 a 1000 días-multa) cuando la minería ilegal del art. 307-A se comete en áreas naturales protegidas o en tierras de comunidades nativas, campesinas o indígenas.\n\n**Aplicación al caso:**\n- **Delito base:** los mineros explotaban mineral metálico sin derecho minero ni autorización administrativa. Eso configura minería ilegal según el art. 307-A del Código Penal.\n- **Agravante del inciso 2:** la actividad se realizó en tierras de la comunidad campesina \"El Alto\". Este es el supuesto que describe el inciso.\n- **Por qué no la A:** el permiso del apu y el pago mensual no excluyen la ilegalidad ni la agravante. La comunidad no es la autoridad competente para otorgar concesiones ni autorizaciones mineras, porque los recursos minerales pertenecen a la Nación (art. 66 de la Constitución). Además, la agravante protege el territorio comunal como bien jurídico y no admite disposición privada.\n- **Por qué no la B:** el empleo de menores de edad es una agravante distinta, la del inciso 7 del mismo artículo, no la del inciso 2.\n- **Por qué no la C:** el uso de instrumentos peligrosos, como la dinamita, corresponde al inciso 4. Además, el caso no menciona dinamita.",
+ "usage": {
+  "input_tokens": 560,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 991,
+  "output_tokens_details": {
+   "thinking_tokens": 420
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 420,
+ "stop_reason": "end_turn"
+}

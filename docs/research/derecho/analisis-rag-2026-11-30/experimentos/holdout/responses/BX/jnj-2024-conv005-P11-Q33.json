@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q33",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa consignación judicial de beneficios sociales se tramita como proceso no contencioso laboral. Según la Nueva Ley Procesal del Trabajo (Ley 29497), esos procesos corresponden de manera exclusiva a los juzgados de paz letrado, sin importar la cuantía. El curso sobre procesos especiales en la NLPT lo recoge así: la consignación ya estaba normada en la legislación anterior y, junto con otros procesos no contenciosos nuevos, es de competencia exclusiva de los juzgados de paz letrado [p13].\n\nLas demás alternativas no corresponden:\n- **A:** el artículo 2 de la NLPT enumera las materias del juzgado especializado de trabajo (proceso ordinario, abreviado, contencioso administrativo y procesos con título ejecutivo). No incluye la consignación, que es un proceso no contencioso [a1].\n- **C:** Sunafil es la autoridad administrativa de inspección y no recibe consignaciones judiciales [conocimiento propio].\n- **D:** el Banco de la Nación solo recibe el depósito una vez que el juez autoriza la consignación. El procedimiento no se formaliza ante él [conocimiento propio].\n\nEl artículo 802 del Código Procesal Civil (ofrecimiento de pago y consignación) exige hacer el ofrecimiento dentro del proceso contencioso solo cuando ya hay uno sobre la relación que originó la deuda [a2]. Aquí no existe ese proceso, así que la consignación se solicita de forma autónoma ante el juzgado de paz letrado.",
+ "usage": {
+  "input_tokens": 14258,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 951,
+  "output_tokens_details": {
+   "thinking_tokens": 395
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 395,
+ "stop_reason": "end_turn"
+}

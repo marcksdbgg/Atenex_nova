@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q02",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El artículo 2, inciso 4, de la Constitución Política del Perú de 1993 reconoce el derecho de toda persona a las libertades de información, opinión, expresión y difusión del pensamiento, mediante la palabra oral o escrita o la imagen, por cualquier medio de comunicación social, **sin previa autorización ni censura ni impedimento algunos, bajo las responsabilidades de ley**. Esto significa que no hay censura previa, pero sí responsabilidad ulterior (civil, penal o administrativa) por los abusos, como los delitos contra el honor (difamación y calumnia, previstos en el Código Penal, arts. 130 y ss.).\n\n**Por qué las demás son incorrectas:**\n- **A)** Falsa: la libertad de expresión no ampara la difamación ni la calumnia. El propio art. 2.4 establece \"las responsabilidades de ley\". Además, el art. 2.7 protege el honor y la buena reputación.\n- **C)** Falsa: el derecho corresponde a \"toda persona\" y se ejerce \"por cualquier medio de comunicación social\", no solo por los medios masivos.\n- **D)** Falsa: el art. 137 de la Constitución regula los estados de excepción (emergencia y sitio). Aun en ellos, el Presidente no puede suspender discrecionalmente este derecho, pues el art. 137 solo permite restringir o suspender la libertad de reunión, la libertad y seguridad personales y la inviolabilidad del domicilio y del tránsito, y no menciona la libertad de expresión. Además, el art. 2.4 prohíbe expresamente el impedimento de su ejercicio y garantiza que las acciones por delitos cometidos mediante la prensa se tramiten en el fuero común.",
+ "usage": {
+  "input_tokens": 357,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 618,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

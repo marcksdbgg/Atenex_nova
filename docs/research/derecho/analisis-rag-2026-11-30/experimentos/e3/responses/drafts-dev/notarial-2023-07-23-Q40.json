@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q40",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El artículo 106 de la Constitución de 1993 establece que las leyes orgánicas regulan la estructura y el funcionamiento de las entidades del Estado previstas en la Constitución, como la Junta Nacional de Justicia (JNJ, arts. 154-157). También dispone que, para aprobarlas o modificarlas, se requiere el voto de más de la mitad del número legal de miembros del Congreso, es decir, mayoría absoluta.\n\nSi la ley orgánica sobre la JNJ se aprobó solo por mayoría simple, incumplió el requisito de votación que exige la Constitución. Ello configura una inconstitucionalidad por la forma. Esta puede ser impugnada mediante demanda de inconstitucionalidad, conforme al artículo 200, inciso 4, de la Constitución y a los artículos 75 y 76 del Código Procesal Constitucional (Ley 31307, vigente en 2023), que prevén la infracción de requisitos formales de procedimiento.\n\nLas demás alternativas son incorrectas:\n- **A y C:** la regulación por ley orgánica es una exigencia constitucional, no una excepción que impida la demanda. Además, la ley debe cumplir el procedimiento de aprobación.\n- **D:** es demasiado genérica. La demanda es viable por el vicio concreto de votación, no porque toda ley aprobada por el Congreso lo sea por esa sola razón.",
+ "usage": {
+  "input_tokens": 471,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 855,
+  "output_tokens_details": {
+   "thinking_tokens": 353
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 353,
+ "stop_reason": "end_turn"
+}

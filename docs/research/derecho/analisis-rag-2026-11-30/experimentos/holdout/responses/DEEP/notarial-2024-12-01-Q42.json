@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2024-12-01-Q42",
+ "text": "Respuesta: B\n\n- **B es correcta.** El art. 1470 CC regula la promesa de la obligación o del hecho de un tercero. El promitente asegura que el tercero asumirá la obligación o cumplirá el hecho. Si no ocurre, debe indemnizar al otro contratante (arts. 1470 y 1471). El art. 1473 CC regula el contrato por persona a nombrar. En él, una parte se reserva al celebrar el contrato la facultad de nombrar después a un tercero que asuma los derechos y obligaciones \"derivadas de aquel acto\". La distinción que plantea la alternativa se ajusta a ambos textos. Por tanto, D es incorrecta.\n- **A es incorrecta.** En la cesión de posición contractual, el cesionario asume derechos y obligaciones \"desde el momento en que se celebre la cesión\" (art. 1437). Eso es cierto. Pero en el contrato por persona a nombrar, la persona nombrada asume los derechos y obligaciones \"con efecto desde el momento de la celebración\" del contrato (art. 1476). El efecto es retroactivo, no desde la declaración de nombramiento, como afirma A.\n- **C es incorrecta.** El Código Civil no regula una \"opción con reserva de beneficiario\". En la opción, una parte queda vinculada a su declaración y la otra tiene el derecho exclusivo de celebrar o no el contrato definitivo (art. 1419). No hay allí una facultad de designar a un tercero como en el art. 1473.\n\nUn matiz: el Noveno Pleno Casatorio, citando a Forno Flórez, describe el efecto principal de la promesa del hecho ajeno como una relación de garantía y no como una obligación en sentido estricto. Esa precisión doctrinal no desvirtúa la distinción general que recoge B.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1422"
+   },
+   "chars": 152
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1437"
+   },
+   "chars": 606
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "diferencia contrato por persona a nombrar y promesa de la obligación o del hecho de un tercero"
+   },
+   "chars": 7488
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1579,
+  "cache_creation_input_tokens": 21023,
+  "cache_read_input_tokens": 16804
+ },
+ "usd": 0.0359,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

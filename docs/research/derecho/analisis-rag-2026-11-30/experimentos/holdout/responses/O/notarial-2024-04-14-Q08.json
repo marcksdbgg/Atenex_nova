@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q08",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación** (Ley de Títulos Valores, Ley N.º 27287):\n\n- **A) Correcta.** El cheque es una orden de pago del girador contra quien tiene fondos a su disposición. Según el **artículo 172**, el cheque solo puede emitirse a cargo de un banco. Ese término comprende, en sentido amplio, a las empresas del sistema financiero autorizadas a operar cuentas corrientes. El **artículo 173** exige que el emitente tenga fondos disponibles en la cuenta, sea por depósito o por autorización de sobregiro.\n\n- **B) Incorrecta.** Es cierto que el cheque es abstracto. Pero la provisión de fondos no es imprescindible para su eficacia. Según el artículo 173, la emisión sin fondos disponibles no afecta la validez del cheque como título valor. Solo genera responsabilidad para el girador: protesto, acción cambiaria y eventual responsabilidad penal.\n\n- **C) Incorrecta.** El cheque es una orden de pago, igual que la letra de cambio. El pagaré, en cambio, es una promesa de pago. Por eso el modelo normativo supletorio del cheque es la letra de cambio y no el pagaré.\n\n- **D) Incorrecta**, porque la opción A es correcta.",
+ "usage": {
+  "input_tokens": 422,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1376,
+  "output_tokens_details": {
+   "thinking_tokens": 922
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 922,
+ "stop_reason": "end_turn"
+}

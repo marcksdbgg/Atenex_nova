@@ -1,0 +1,44 @@
+{
+ "case_id": "notarial-2024-10-13-Q08",
+ "text": "Respuesta: B\n\n- **B es correcta.** Reproduce casi literalmente el artículo 2014 del Código Civil (modificado por la Ley 30313), que protege la fe pública registral [a2]. Este principio es de aplicación general a los registros jurídicos, incluido el de propiedad vehicular. No localicé en el Reglamento de Inscripciones del RPV (Res. 039-2013-SUNARP/SN) el artículo que lo recoge. Aun así, lo respaldan el artículo 2014 del Código Civil y el artículo VIII del Título Preliminar del Reglamento General de los Registros Públicos.\n- **C es incorrecta.** El artículo 8 del Reglamento de Inscripciones del RPV (principio de legitimación) dice lo contrario. Establece que las inscripciones se encuentran legitimadas conforme al artículo 2013 del Código Civil y al artículo VII del Título Preliminar del RGRP. Añade que \"están legitimadas las inscripciones trasladadas de las Municipalidades Distritales y Provinciales\" (Ley 28325).\n- **D es incorrecta.** El artículo 6 del mismo Reglamento (principio de titulación auténtica) exige firmas certificadas por notario solo cuando se trata de documentos privados. Los instrumentos públicos solo pueden fundarse en traslados o copias certificadas expedidas por el funcionario o la institución que conserva la matriz.\n- **A es incorrecta.** Para bienes muebles registrables como los vehículos, la concurrencia de acreedores se rige por el artículo 1135 del Código Civil. Prevalece quien inscribió primero de buena fe, de modo que la primera venta no inscrita no se mantiene frente a la segunda inscrita. Este punto lo resolví con ese artículo y no lo verifiqué en las fuentes.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de Inscripciones del Registro de Propiedad Vehicular principio de fe pública registral legitimación inscripciones trasladadas municipalidades"
+   },
+   "chars": 8249
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Registro de Propiedad Vehicular doble venta vehículo primera venta no inscrita segunda venta inscrita"
+   },
+   "chars": 8459
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Registro de Propiedad Vehicular Artículo Principio de fe pública registral tercero que de buena fe adquiere a título oneroso vehículo"
+   },
+   "chars": 7765
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Inscripciones Registro Propiedad Vehicular Artículo 6 documentos públicos firmas certificadas por notario documento original"
+   },
+   "chars": 8423
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2003,
+  "cache_creation_input_tokens": 31268,
+  "cache_read_input_tokens": 40541
+ },
+ "usd": 0.0532,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

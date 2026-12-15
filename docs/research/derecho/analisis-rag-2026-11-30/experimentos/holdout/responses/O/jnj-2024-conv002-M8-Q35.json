@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q35",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Norma aplicable:** artículo 398 del Código Penal peruano (Cohecho activo específico).\n\n**Tipicidad:** el artículo 398 sanciona a quien, bajo cualquier modalidad, ofrece, da o corrompe a un magistrado, fiscal, perito, árbitro, miembro de tribunal administrativo o análogo, con el fin de influir en la decisión de un asunto sometido a su conocimiento o competencia.\n\n**Subsunción del caso:**\n- Rodolfo, César y Rosas ofrecieron y entregaron una dádiva de US$ 25,000, pagada de forma fraccionada.\n- La entrega se hizo a jueces (magistrados).\n- El fin era obtener tres sentencias de hábeas corpus favorables a Juan y Pedro, es decir, influir en asuntos sometidos a su competencia jurisdiccional.\n- Así se cumplen el sujeto pasivo cualificado y la finalidad que exige el tipo.\n\n**Por qué se descartan las demás opciones:**\n- **A) Cohecho activo genérico (art. 397 CP):** se dirige a cualquier funcionario o servidor público. Cuando el destinatario es un magistrado y el fin es influir en una decisión jurisdiccional, prevalece el tipo específico por el principio de especialidad.\n- **C) Colusión agravada (art. 384 CP):** exige que un funcionario se concierte con interesados en contrataciones o adquisiciones del Estado, lo que aquí no ocurre.\n- **D) Tráfico de influencias (art. 400 CP):** supone invocar influencias, reales o simuladas, ante un funcionario a cambio de una ventaja. Aquí no hay invocación de influencias, sino corrupción directa del magistrado.\n\n**Sobre Juan:** su intervención como intermediario imprescindible lo haría responder como cómplice primario (art. 25 CP) del mismo delito. Esto no cambia la calificación aplicable a los tres imputados.",
+ "usage": {
+  "input_tokens": 538,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 959,
+  "output_tokens_details": {
+   "thinking_tokens": 262
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 262,
+ "stop_reason": "end_turn"
+}

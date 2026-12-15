@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q34",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma de la que parte el tipo:** el delito de tráfico de influencias está previsto en el **artículo 400 del Código Penal** (texto modificado, entre otras, por la Ley N.º 30111 y el D. Leg. N.º 1243). Sanciona a quien, invocando influencias reales o simuladas, recibe, hace dar o prometer un donativo, promesa, ventaja o beneficio. A cambio, ofrece interceder ante un funcionario o servidor público que conozca o vaya a conocer un caso judicial o administrativo.\n- **Elemento subjetivo:** según el **artículo 11 del Código Penal**, son delitos las acciones u omisiones dolosas o culposas penadas por la ley. El **artículo 12** precisa que las penas se aplican siempre al agente de infracción dolosa, y que la culposa solo se castiga cuando la ley lo prevé expresamente. El artículo 400 no contempla una modalidad culposa, por lo que el delito es **exclusivamente doloso**. Esto exige que el agente sepa lo que hace (que invoca influencias y que su conducta pone en riesgo el correcto funcionamiento de la administración pública) y quiera hacerlo. El bien jurídico protegido es el prestigio y el regular funcionamiento de la administración pública, es decir, la institucionalidad administrativa. Por eso la alternativa **C** es la correcta.\n\n**Descarte de las demás alternativas:**\n\n- **A)** El desconocimiento de la norma penal no forma parte del dolo. Corresponde, en su caso, al error de prohibición (art. 14 CP, segundo párrafo).\n- **B)** La intención de generar confianza en las instituciones es lo opuesto a lo que la conducta lesiona.\n- **D)** El tipo no exige certeza de beneficiar al servidor público. Basta con que el agente ofrezca interceder a cambio de una ventaja para sí o para un tercero. Además, las influencias pueden ser incluso simuladas.",
+ "usage": {
+  "input_tokens": 343,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 761,
+  "output_tokens_details": {
+   "thinking_tokens": 55
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 55,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q14",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP/SN), en su regulación de la publicidad formal, y la Directiva de Publicidad Registral prevén un trámite especial cuando el certificado es inexacto, no es claro o no corresponde a lo solicitado. Ese trámite es la solicitud de aclaración o rectificación ante el mismo certificador o funcionario que lo expidió. No procede ir directamente al Tribunal Registral en apelación.\n\nSi el usuario apela sin haber pedido antes la aclaración, el Tribunal Registral declara improcedente la apelación. Luego deriva el escrito al certificador para que se pronuncie sobre la aclaración.\n\nNo procede declarar fundada la apelación (A y B), porque el Tribunal no corrige el certificado ni aplica directamente la Ley 27444. Tampoco hay \"cosa decidida administrativa\" que obligue a acudir a la vía contenciosa (E).\n\nNo pude verificar de memoria el número exacto del artículo del Reglamento y de la Directiva que recogen esta regla, por lo que no lo cito.",
+ "usage": {
+  "input_tokens": 630,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1108,
+  "output_tokens_details": {
+   "thinking_tokens": 705
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 705,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q40",
+ "text": "Respuesta: A\n\n- **Suspensión y reserva:** el artículo 57 del Código Penal, en su texto vigente al 21/07/2024, impide suspender la pena a los funcionarios condenados por peculado doloso (art. 387). La suspensión de la ejecución y la reserva del fallo son las medidas de \"régimen de prueba\". Por eso quedan descartadas B y D, que ubican la conversión o sustitución en ese grupo.\n- **Conversión:** el artículo 52 del Código Penal la prevé \"en los casos que no fuera procedente la condena condicional o la reserva del fallo condenatorio\". Permite convertir la pena privativa de libertad en multa, prestación de servicios a la comunidad o limitación de días libres. Ese requisito negativo lo recogen el Acuerdo Plenario N° 3 y la Casación 382-2012 – La Libertad, que definen la conversión como \"conmutación\" de la pena privativa de libertad por otra de distinta naturaleza (Prado Saldarriaga). La lista de exclusiones del artículo 52 se refiere solo a la conversión por expulsión y no menciona el peculado.\n- **Caso de Marco:** el artículo 22 del Código Penal permite reducir la pena por debajo del mínimo legal al mayor de 65 años. Como el peculado por apropiación tiene un mínimo de 4 años, su pena concreta puede quedar dentro de los topes de conversión.\n- **Dispensa judicial:** esta categoría corresponde a la exención de pena (art. 68 del Código Penal), no a la sustitución. Eso descarta C.\n\nVerifiqué el artículo 52 en el texto que trajeron las fuentes, que incluye modificaciones de 2025; los topes de 2024 los cito de memoria. Aun así, la alternativa A es la que mejor encaja con la clasificación de medidas alternativas que usan estos exámenes: la conversión y la sustitución son medidas de conmutación o reemplazo.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "peculado conversión de pena privativa de libertad artículo 52 Código Penal medidas alternativas conmutación o reemplazo régimen de prueba dispensa judicial"
+   },
+   "chars": 7656
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "responsabilidad restringida mayor de 65 años artículo 22 peculado pena por debajo del mínimo conversión de pena"
+   },
+   "chars": 7698
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2202,
+  "cache_creation_input_tokens": 28213,
+  "cache_read_input_tokens": 20485
+ },
+ "usd": 0.0483,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

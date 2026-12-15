@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q19",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa determinación sobre base presunta exige tres cosas distintas: que se configure una causal del art. 64 del Código Tributario, que se siga el procedimiento (requerimiento y plazo), y que la presunción concreta se aplique conforme a su propia norma. El caso solo cuestiona lo tercero.\n\n- **Causal:** el art. 64.3 del TUO del Código Tributario habilita la base presunta cuando el contribuyente, requerido expresamente, no presenta o exhibe sus libros, registros o documentos dentro del plazo. Aquí SAPD EIRL no presentó la documentación contable dentro del plazo del primer requerimiento [conocimiento propio]. El propio enunciado indica que el Tribunal Fiscal confirmó que esta causal se configuró y que el procedimiento de determinación sobre base presunta se usó correctamente.\n- **Procedimiento:** el Tribunal no cuestionó el requerimiento ni el plazo. Por eso el procedimiento también está acreditado, lo que descarta B, C y D.\n- **Origen de la revocatoria:** el reparo se levantó porque la presunción del art. 70 (patrimonio no declarado) no se calculó como esa norma exige. El art. 65 del Código Tributario regula cada presunción como un supuesto independiente de la causal del art. 64 [p15][p20]. El vicio está en la aplicación de la presunción y no en la causal ni en el procedimiento.",
+ "usage": {
+  "input_tokens": 12998,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1885,
+  "output_tokens_details": {
+   "thinking_tokens": 1380
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1380,
+ "stop_reason": "end_turn"
+}

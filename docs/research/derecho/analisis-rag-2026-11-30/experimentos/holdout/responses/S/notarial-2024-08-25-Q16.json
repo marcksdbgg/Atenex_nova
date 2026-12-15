@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q16",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Norma:** el Decreto Ley 21621, Ley de la Empresa Individual de Responsabilidad Limitada, en sus artículos sobre el patrimonio de la empresa (en torno al art. 13 y siguientes; no pude verificar el número exacto). Según esas disposiciones, el patrimonio inicial se constituye con **bienes** aportados por el titular, ya sean dinero u otros bienes muebles o inmuebles. A ello se suma, supletoriamente, la Ley General de Sociedades, que en su art. 27 exige que el aporte sea un bien o derecho.\n- **I (suma de dinero):** es válido, porque el dinero es un bien aportable.\n- **II (servicios financieros):** no es válido. Los servicios no son un bien que integre el patrimonio de la EIRL, y esta norma no los admite como aporte.\n- **III (derecho de patente):** es válido, porque es un bien incorporal con valor patrimonial y se puede aportar.\n- **IV (inmueble con hipoteca):** es válido. La hipoteca es un gravamen y no impide que el titular aporte el bien, que sigue siendo suyo.\n\nPor tanto, pueden aportarse solo I, III y IV.",
+ "usage": {
+  "input_tokens": 280,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1157,
+  "output_tokens_details": {
+   "thinking_tokens": 721
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 721,
+ "stop_reason": "end_turn"
+}

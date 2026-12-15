@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q10",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **A es correcta.** La contratación temporal se rige por el principio de causalidad. En todo servicio subordinado y remunerado se presume un contrato a plazo indeterminado [a1]. El contrato sujeto a modalidad solo procede en los casos y con los requisitos que la ley establece [a1]. Debe constar por escrito, con su duración y la causa objetiva que lo determina [a2]. Si no hay causa temporal real, o hay simulación o fraude, el contrato se considera de duración indeterminada [a3]. El art. 53 de la LPCL, que no figura en los textos, exige además una necesidad temporal, ocasional o transitoria [conocimiento propio].\n- **B es incorrecta.** Un contrato inicial sin causa objetiva válida no se sana con las prórrogas. Esas prórrogas no cambian la naturaleza permanente de la labor y llevan a la desnaturalización [a2][a3].\n- **C es incorrecta.** La ley no se limita a nueve modalidades. Además, existen regímenes especiales con sus propias reglas, como el agrario (Ley 27360) y el de exportación no tradicional [p2][conocimiento propio].\n- **D es incorrecta.** El sector agrario no prohíbe la contratación temporal. La Ley 27360 distingue entre trabajadores de temporada y trabajadores de labores permanentes [p9].",
+ "usage": {
+  "input_tokens": 13488,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1829,
+  "output_tokens_details": {
+   "thinking_tokens": 1346
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1346,
+ "stop_reason": "end_turn"
+}

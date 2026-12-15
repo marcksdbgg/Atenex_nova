@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q45",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El delito de enriquecimiento ilícito está previsto en el **art. 401 del Código Penal peruano** (texto modificado por el D. Leg. 1243). Sanciona al funcionario o servidor público que, **por razón de su cargo, se enriquece ilícitamente**. El indicio está en un aumento del patrimonio o del gasto que es **notoriamente superior** a lo que podría explicarse por sus ingresos o por \"cualquier otra causa lícita\".\n\nEn el caso, el incremento de S/ 500.000 se explica por una causa lícita y acreditada. Es la venta de un inmueble heredado por ambos cónyuges, cuyo producto se invirtió en una empresa familiar. Falta entonces el elemento central del tipo, que es el **desbalance patrimonial injustificado** vinculado al ejercicio del cargo. Por eso no hay responsabilidad penal.\n\nLas demás alternativas se descartan:\n- **D** es incorrecta porque el tipo no sanciona el incremento \"no reportado\" como tal, sino el incremento ilícito e injustificado.\n- **C** es incorrecta porque la omisión o inexactitud en la declaración jurada es, en principio, una infracción administrativa (Ley 27482 y Ley 30161, con sanciones de la Contraloría). No configura un delito contra la administración de justicia.\n- **B** es incorrecta porque la colusión (art. 384 CP) exige concertación con los interesados en contrataciones públicas. El caso no plantea nada de eso, ni uso de información privilegiada.",
+ "usage": {
+  "input_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1163,
+  "output_tokens_details": {
+   "thinking_tokens": 616
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 616,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q01",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El encierro de la hija en una habitación de ocho metros cuadrados, con rejas que le impiden salir salvo cuando lo decide la madre, es una privación de su libertad física o ambulatoria. Eso afecta directamente la **libertad personal**, protegida por el hábeas corpus.\n\n- **Constitución, art. 2 inc. 24:** reconoce que toda persona tiene derecho a la libertad y seguridad personales.\n- **Constitución, art. 200 inc. 1:** el hábeas corpus procede contra cualquier hecho u omisión, de cualquier autoridad, funcionario **o persona**, que vulnere o amenace la libertad individual o los derechos conexos. Por eso cabe la demanda contra la madre, que es un particular.\n- **Nuevo Código Procesal Constitucional (Ley 31307), art. 33:** enumera los derechos protegidos por el hábeas corpus como parte de la libertad individual.\n\nLas otras alternativas no encajan:\n\n- **Libertad de tránsito (art. 2 inc. 11):** protege el desplazamiento por el territorio, la residencia y la entrada y salida del país. Aquí no hay una restricción de ese tipo, sino un confinamiento total.\n- **Libre desarrollo de la personalidad (art. 2 inc. 1):** podría resultar afectado de forma indirecta, pero no es el derecho principal vulnerado.\n- **Libertad de expresión (art. 2 inc. 4):** el aislamiento que impide comunicarse es una consecuencia del encierro, no la afectación principal.",
+ "usage": {
+  "input_tokens": 449,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1237,
+  "output_tokens_details": {
+   "thinking_tokens": 681
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 681,
+ "stop_reason": "end_turn"
+}

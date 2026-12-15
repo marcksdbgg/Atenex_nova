@@ -1,0 +1,56 @@
+{
+ "case_id": "notarial-2024-12-01-Q11",
+ "text": "Respuesta: C\n\nLa regla general es el art. 78 del Código Civil: la persona jurídica tiene existencia distinta de sus miembros y estos no responden por sus deudas. El comité es el caso en que esa autonomía cede ante la gestión de los directivos.\n\n- **Comité:** el art. 118 CC dispone que «los miembros del consejo directivo son responsables solidariamente de la conservación y debida aplicación de los aportes recaudados a la finalidad anunciada». Esa responsabilidad personal y solidaria surge aunque el comité esté inscrito y tenga patrimonio propio. Basta una mala conservación o aplicación de los fondos, es decir, una gestión negligente, sin que se exija un acto ilícito. El art. 119 refuerza el régimen: el Ministerio Público vigila los aportes y puede pedir rendición de cuentas.\n- **Asociación:** el art. 93 CC dice que los directivos responden «ante la asociación» conforme a las reglas de la representación. Es una responsabilidad interna. No hace responder a los directivos frente a terceros ni rompe la separación patrimonial del art. 78.\n- **Fundación:** no pude verificar sus artículos de administración y supervigilancia, porque se agotó el límite de consultas. Que no tenga una regla equivalente al art. 118 es lo que recuerdo del Código, no algo comprobado con las fuentes.\n- **Opción D:** queda descartada porque el art. 118 sí prevé el supuesto en el comité.\n\nLa responsabilidad solidaria de quienes actúan en la asociación o fundación no inscritas (arts. 126 y 128) no aplica, porque el enunciado parte de la inscripción.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "117"
+   },
+   "chars": 292
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "118"
+   },
+   "chars": 262
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "119"
+   },
+   "chars": 379
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "111"
+   },
+   "chars": 413
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "93"
+   },
+   "chars": 317
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 1784,
+  "cache_creation_input_tokens": 17889,
+  "cache_read_input_tokens": 32894
+ },
+ "usd": 0.0346,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

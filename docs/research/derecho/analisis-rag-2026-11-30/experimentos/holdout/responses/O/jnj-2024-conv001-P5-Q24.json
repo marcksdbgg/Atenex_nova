@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q24",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n1. **El hábeas corpus protege frente a hechos concretos.** Según el art. 200, inc. 1 de la Constitución, procede ante un hecho u omisión de cualquier autoridad, funcionario o persona que vulnere o amenace la libertad individual o los derechos conexos. El Nuevo Código Procesal Constitucional (Ley 31307) añade dos exigencias:\n   - Su finalidad es reponer las cosas al estado anterior a una violación o amenaza concreta de un derecho (art. 1).\n   - Si se invoca una amenaza, esta debe ser cierta y de inminente realización.\n\n   El art. 33 del mismo código enumera los derechos que tutela el hábeas corpus, siempre frente a actos lesivos concretos.\n\n2. **En el caso no hay afectación concreta.** Juana cuestiona el decreto supremo de manera general, sin señalar ningún acto que haya restringido su libertad personal o su libertad de tránsito, como una detención o un impedimento de circular. No existe, por tanto, una afectación concreta que habilite el hábeas corpus.\n\n3. **El control abstracto corresponde a otra vía.** Durante los regímenes de excepción, los procesos constitucionales no se suspenden (art. 200, último párrafo de la Constitución). Sin embargo, lo que el juez evalúa es la razonabilidad y proporcionalidad del acto restrictivo concreto, no la declaratoria en sí. El examen abstracto de la constitucionalidad del decreto supremo debe hacerse por la vía del control normativo, no mediante un hábeas corpus.\n\n**Por qué se descartan las demás alternativas:**\n- **A:** No es requisito del hábeas corpus una afectación \"en abstracto\"; esa es justamente la lógica del control normativo.\n- **C:** El supuesto de la pregunta parte de que los efectos del decreto no se suspendieron, así que no hay sustracción de la materia.\n- **D:** Es demasiado absoluta. El juez sí puede controlar actos durante el estado de excepción (art. 200, último párrafo); lo que falla aquí es la falta de un acto concreto.",
+ "usage": {
+  "input_tokens": 557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1997,
+  "output_tokens_details": {
+   "thinking_tokens": 1243
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1243,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q16",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El art. 119.1 f) exige que la letra de cambio contenga el nombre, el número del documento oficial de identidad y la firma de quien la gira [a2].\n- El art. 120 dice que no tiene validez como letra de cambio el documento que carezca de alguno de esos requisitos, salvo las excepciones que enumera. Esas excepciones se refieren a lugar de giro, lugar de pago y casos similares, y no a la firma del girador [p14].\n- El art. 1.2 dispone que, si falta un requisito formal esencial, el documento no tiene carácter de título valor. Quedan a salvo solo los efectos del acto jurídico que dio origen a su emisión, es decir, la acción causal [p19].\n- Un requisito formal esencial es aquel cuya falta invalida el documento como título valor e impide el nacimiento de la acción cambiaria [p3]. Sin título valor tampoco hay mérito ejecutivo, que según el art. 18.1 exige reunir los requisitos formales de la ley [p18].\n\nLas otras alternativas no se sostienen:\n- **A:** la firma del aceptante no convalida la omisión del girador. La ley no establece esa presunción [conocimiento propio].\n- **C:** el art. 10 permite completar un título emitido incompleto conforme a los acuerdos adoptados. Sin embargo, la firma del girador es lo que crea el título. El tenedor no puede estamparla por su cuenta [a5], [conocimiento propio].\n- **D:** la ley no prevé ninguna conversión de la letra en pagaré [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14901,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 746,
+  "output_tokens_details": {
+   "thinking_tokens": 194
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 194,
+ "stop_reason": "end_turn"
+}

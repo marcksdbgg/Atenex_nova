@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q42",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** el Código Civil peruano define la hipoteca en el artículo 1097: \"Por la hipoteca, el gravamen de un bien inmueble, **sin desposeer a quien lo ofrece**, asegura el cumplimiento de cualquier obligación, propia o de un tercero\". Por eso el bien sigue en poder del hipotecante, que continúa usándolo y sirviéndose de él.\n\n**Por qué las otras opciones son incorrectas:**\n- **A)** La hipoteca recae solo sobre bienes inmuebles (art. 1097). Los bienes muebles se garantizan con la garantía mobiliaria, regulada por la Ley 28677.\n- **B)** La hipoteca no restringe el poder de disposición del propietario. El propietario puede enajenar o gravar el bien, y la hipoteca lo sigue, \"cualquiera que sea su propietario\". Además, el Código declara nulo el pacto que prohíbe enajenar o gravar el bien hipotecado (arts. 1097 y ss., en especial la regla de persecutoriedad).\n- **D)** Al conservar la posesión, el hipotecante sí puede explotar el bien y percibir sus frutos y rentas.\n\nNo recuerdo con certeza la numeración exacta de los artículos sobre la persecutoriedad y la nulidad del pacto de no enajenar, por lo que solo el art. 1097 queda citado con seguridad.",
+ "usage": {
+  "input_tokens": 283,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1350,
+  "output_tokens_details": {
+   "thinking_tokens": 852
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 852,
+ "stop_reason": "end_turn"
+}

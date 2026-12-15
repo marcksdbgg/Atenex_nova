@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El Código Civil peruano (D. Leg. N.° 295) regula el objeto del contrato en dos artículos:\n\n- **Artículo 1402:** «El objeto del contrato consiste en crear, regular, modificar o extinguir obligaciones.»\n- **Artículo 1403:** «La obligación que es objeto del contrato debe ser lícita. La prestación en que consiste la obligación y el bien que es objeto de ella deben ser posibles.»\n\nEl objeto del contrato es, por tanto, una obligación, y esta debe ser lícita.\n\n**Por qué se descartan las demás:**\n- **A)** No basta cualquier obligación. El art. 1403 exige licitud, en concordancia con los arts. 140 inc. 3 y 219 inc. 3, que sancionan con nulidad el objeto jurídicamente imposible.\n- **B)** La prestación es el objeto de la obligación, no del contrato. Además, tampoco vale cualquiera: debe ser posible.\n- **D)** La obligación natural (art. 1275) no es exigible. No es el objeto que la ley atribuye al contrato.",
+ "usage": {
+  "input_tokens": 219,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 511,
+  "output_tokens_details": {
+   "thinking_tokens": 118
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 118,
+ "stop_reason": "end_turn"
+}

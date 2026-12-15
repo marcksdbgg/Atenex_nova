@@ -1,0 +1,31 @@
+{
+ "case_id": "notarial-2026-09-13-Q38",
+ "text": "Respuesta: A\n\nEl artículo 690-D del TUO del CPC dice que la contradicción «sólo podrá fundarse según la naturaleza del título». Sus causales son tres: inexigibilidad o iliquidez (inc. 1), nulidad formal o falsedad del título (inc. 2) y extinción de la obligación (inc. 3).\n\nEl mismo artículo restringe las causales cuando el título es de ejecución judicial. En ese caso solo cabe contradecir, dentro del tercer día, alegando cumplimiento de lo ordenado o extinción de la obligación, con prueba instrumental. Cualquier otra causal se rechaza liminarmente. Por eso la nulidad formal solo puede alegarse frente a títulos de naturaleza extrajudicial, es decir, los que tienen mérito ejecutivo.\n\nEl Quinto Pleno Casatorio (Cas. 2402-2012-Lambayeque) apoya esta lectura. Dice que las causales del 690-D son cerradas y que el juez debe rechazar liminarmente la contradicción fundada en otras. También explica que la contradicción frente a un título con mérito ejecutivo admite más causales y medios probatorios que frente a uno de ejecución. El primer Pleno Casatorio (Cas. 1465-2007) dice lo mismo sobre la transacción extrajudicial.\n\nLas otras alternativas corresponden a otras causales:\n- **B)** Que la obligación ya esté cancelada es extinción de la obligación (inc. 3).\n- **D)** Que la condición o el plazo aún no se hayan cumplido es inexigibilidad (inc. 1).\n- **C)** Que el demandado no sea el señalado en el título no es un defecto de forma del documento. El Pleno Casatorio define la nulidad formal como el caso en que el documento «no acoge la forma señalada por ley». Ese supuesto se plantea más bien como falta de legitimidad o como defensa de fondo.\n\nLa elección de A se apoya en el texto del artículo y en el Pleno Casatorio, aunque la redacción de la pregunta deja algo de margen de interpretación.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "contradicción proceso único de ejecución nulidad formal del título título extrajudicial causales 690-D"
+   },
+   "chars": 7940
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "nulidad formal del título ejecutivo contradicción título de ejecución judicial solo cumplimiento o extinción; título extrajudicial nulidad formal falsedad"
+   },
+   "chars": 8104
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1280,
+  "cache_creation_input_tokens": 12325,
+  "cache_read_input_tokens": 14010
+ },
+ "usd": 0.0464,
+ "latency_s": 11.9,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

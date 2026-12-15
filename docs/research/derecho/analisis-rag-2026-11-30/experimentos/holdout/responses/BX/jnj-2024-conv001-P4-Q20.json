@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q20",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa alternativa D reproduce casi literalmente el artículo 302 del TUO del Código Procesal Civil (conocimiento sobreviniente). Si se conoce la causal de tacha u oposición después del plazo para interponerla, se informa por escrito al Juez con el documento que la sustente. El Juez, sin otro trámite que el conocimiento a la otra parte, aprecia el hecho al sentenciar [a3].\n\nLas demás alternativas contradicen el texto:\n- A es incorrecta. El artículo 300 permite la tacha contra testigos y documentos. La pericia y la inspección judicial solo admiten oposición [a1].\n- B es incorrecta. El artículo 300 dice expresamente que también pueden ser materia de tacha y de oposición los medios probatorios atípicos [a1].\n- C es incorrecta. El artículo 301 exige precisar con claridad los fundamentos y acompañar los medios probatorios respectivos [a2].",
+ "usage": {
+  "input_tokens": 13237,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 335,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

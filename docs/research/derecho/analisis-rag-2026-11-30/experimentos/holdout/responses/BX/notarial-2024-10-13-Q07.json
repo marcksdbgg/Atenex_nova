@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q07",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- La libertad de información protege la comunicación libre de hechos, pero los hechos difundidos, para merecer protección constitucional, deben ser veraces [p1][p5].\n- El Tribunal Constitucional (STC 6712-2005-HC/TC) precisó que la información veraz es el contenido esencial del derecho. No exige una verdad inobjetable, sino una actitud diligente en la búsqueda de la verdad (deber de diligencia) [p8][p16].\n- No se protege a quien transmite como hechos verdaderos rumores sin constatación o invenciones, de modo que la protección no alcanza a las fake news difundidas con dolo directo o eventual [p16]. Por eso este es el argumento que permite diseñar una ley contra las fake news sin afectar el contenido protegido del derecho.\n\nLas demás alternativas son incorrectas:\n- B: el debido proceso no es el contenido de la libertad de expresión [conocimiento propio].\n- C: no hay derechos absolutos ni irrestrictos, y la libertad de expresión no es libertinaje [p4][p9].\n- D: los límites no están fijados solo de manera expresa por la Constitución. También los establece la ley, siempre que sea necesaria y proporcional para proteger derechos como el honor, y se aplican mediante ponderación o concordancia práctica [p10][p11][p18][p20].\n\nNormas: Constitución, art. 2 incisos 4 y 7 [a1]; Convención Americana, art. 14 [a2]; Acuerdo Plenario 3-2006/CJ-116, fundamentos 8 y 12 [p1][p13].",
+ "usage": {
+  "input_tokens": 14582,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 738,
+  "output_tokens_details": {
+   "thinking_tokens": 177
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 177,
+ "stop_reason": "end_turn"
+}

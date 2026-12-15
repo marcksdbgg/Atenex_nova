@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q08",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La E.I.R.L. se rige por el Decreto Ley N.º 21621 (Ley de la Empresa Individual de Responsabilidad Limitada). Solo puede constituirla una **persona natural** (art. 5, que la limita a la persona natural; no puede hacerlo una persona jurídica). Sus órganos son el **Titular** y la **Gerencia** (art. 11 y ss.). La Gerencia puede ser ejercida por el propio titular o por un tercero que él designe, por lo que el titular puede reunir en sí mismo la calidad de titular y de gerente. De ahí la figura del «titular-gerente».\n\n- **A es incorrecta**, porque una persona jurídica no puede constituir una E.I.R.L.\n- **C es incorrecta**, porque la gestión personal no es obligatoria. El titular puede delegar la gerencia en un tercero. Además, la constitución unipersonal no impone por sí misma el deber de administrar.\n- **D es incorrecta**, porque A y C no son correctas.\n\nNo tengo el texto del decreto a la vista, así que conviene verificar la numeración exacta de los artículos, sobre todo la de los órganos (art. 11 y ss.).",
+ "usage": {
+  "input_tokens": 274,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1200,
+  "output_tokens_details": {
+   "thinking_tokens": 775
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 775,
+ "stop_reason": "end_turn"
+}

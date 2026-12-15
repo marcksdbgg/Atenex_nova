@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q21",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **C es correcta.** El artículo 11 del TUO del D. Leg. 728 dice que el contrato se suspende de modo imperfecto cuando el empleador debe abonar remuneración sin contraprestación efectiva de labores. Eso describe la alternativa: el trabajador no presta servicio, pero el empleador sigue pagando [a1][p5][p3].\n- **A es incorrecta.** La inhabilitación judicial o administrativa solo suspende el contrato si es por un período no superior a tres meses (art. 12 inc. j) o inferior a tres meses (art. 14), no hasta 12 meses [a1][p1][p4].\n- **B es incorrecta.** La invalidez absoluta permanente es causa de extinción (art. 16 inc. e). Extingue la relación de pleno derecho y automáticamente desde que se declara (art. 20), sin que el empleador pueda elegir entre suspender y extinguir [a2][p7].\n- **D es incorrecta.** La invalidez parcial temporal solo suspende el contrato si impide el desempeño normal de las labores (art. 13). No lo hace «siempre» [p1][p2].",
+ "usage": {
+  "input_tokens": 12969,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 580,
+  "output_tokens_details": {
+   "thinking_tokens": 178
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 178,
+ "stop_reason": "end_turn"
+}

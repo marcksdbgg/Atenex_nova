@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv006-M25-Q23",
+ "text": "Respuesta: A\n\n**Punto decisivo.** El art. 7.1 del D. Leg. 1373 enumera los presupuestos de procedencia de la extinción de dominio. El supuesto que mejor encaja con los hechos es el del literal f): bienes afectados dentro de un proceso penal cuyo origen o destino ilícito no se investigó, o se investigó sin decisión definitiva. Ese literal no figura entre las alternativas, así que la elección se hace por descarte. La respuesta A es la más cercana.\n\n**Por qué A.**\n- El art. 7.1.a) cubre los bienes que son objeto, instrumento, efectos o ganancias de actividades ilícitas.\n- Según el art. 3.9 del texto de publicación del decreto, los \"efectos o ganancias\" son los bienes que resultan, directa o indirectamente, de la comisión de actividades ilícitas.\n- Los S/ 50 000 reunidos y puestos a disposición del Fiscal y del Juez equivalen al exceso de pago que determinó la pericia. Ese exceso proviene de actos de corrupción: colusión, peculado y entrega de dádivas. Por eso el dinero se vincula, al menos indirectamente, con esos efectos o ganancias.\n\n**Por qué no las otras.**\n- **B:** el art. 3.11 exige un aumento patrimonial notoriamente superior a los ingresos lícitos. Aquí el dinero está identificado con un hecho ilícito concreto y cuantificado.\n- **C:** requiere bienes lícitos usados para ocultar o mezclar bienes ilícitos. El caso no plantea nada de eso.\n- **D:** requiere bienes declarados en abandono o no reclamados. Artidoro entregó el dinero voluntariamente a las autoridades, no lo abandonó.\n\n**Reserva.** Una duda razonable subsiste. El dinero salió del propio Artidoro y no consta que sea producto directo del delito. Aun así, A es la lectura más defendible entre las opciones dadas.\n\n**Fuentes.** D. Leg. 1373, arts. 3.9, 3.11 y 7.1.a) a f). La lectura se apoya en la letra de la norma y no en jurisprudencia. La sentencia del TC 135-2025 que apareció en la búsqueda es posterior al examen y no la tomé en cuenta.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1373",
+    "numero": "3"
+   },
+   "chars": 287
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "extinción de dominio bienes puestos a disposición del fiscal dinero entregado investigación penal incremento patrimonial no justificado efectos ganancias"
+   },
+   "chars": 7678
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3128,
+  "cache_creation_input_tokens": 20792,
+  "cache_read_input_tokens": 16569
+ },
+ "usd": 0.0433,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

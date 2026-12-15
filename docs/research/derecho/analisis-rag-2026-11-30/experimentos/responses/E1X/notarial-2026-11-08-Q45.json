@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q45",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La diferencia está en el Título Preliminar del Texto Único Ordenado del Reglamento General de los Registros Públicos (Res. N.° 126-2012-SUNARP/SN):\n\n- **Art. I (publicidad material):** el Registro otorga publicidad jurídica a los actos y derechos inscritos, y el contenido de las partidas registrales afecta a los terceros aun cuando no lo hayan conocido efectivamente. Esto se vincula con el **art. 2012 del Código Civil**, que presume sin admitir prueba en contrario que toda persona conoce el contenido de las inscripciones.\n- **Art. II (publicidad formal):** el Registro es público y garantiza que toda persona acceda al conocimiento efectivo del contenido de las partidas registrales y obtenga información del archivo registral.\n\nLas demás alternativas son incorrectas:\n\n- **A** confunde la publicidad material con la prioridad de rango (art. 2016 CC) y atribuye a la publicidad formal el efecto de la material.\n- **B** invierte el planteamiento. La presunción *iure et iure* de conocimiento corresponde a la publicidad material (art. 2012 CC), no a la formal.\n- **D** es falsa, porque sí hay diferencia jurídica entre ambas.",
+ "usage": {
+  "input_tokens": 409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 903,
+  "output_tokens_details": {
+   "thinking_tokens": 450
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 450,
+ "stop_reason": "end_turn"
+}

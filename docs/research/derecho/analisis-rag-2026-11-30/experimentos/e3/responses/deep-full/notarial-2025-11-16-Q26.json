@@ -1,0 +1,32 @@
+{
+ "case_id": "notarial-2025-11-16-Q26",
+ "text": "Respuesta: A\n\nLa alternativa A es la que mejor sigue el texto de los dos artículos que regulan el punto. Esta respuesta rechaza B y D por ser más estrechas o menos precisas que la regla legal; no encontré jurisprudencia que las descarte expresamente.\n\n- **Art. 608 del TUO del CPC (modificado por la Ley 29803):** el juez competente para dictar medidas cautelares es \"aquel que se encuentra habilitado para conocer de las pretensiones de la demanda\". Puede dictarlas \"antes de iniciado el proceso o dentro de éste\". Todas las medidas cautelares fuera de proceso que aseguren una misma pretensión deben pedirse ante el mismo juez, bajo sanción de nulidad. El solicitante debe expresar la pretensión que va a demandar.\n- **Art. 33 del CPC:** para dictar medida cautelar antes del proceso es competente \"el Juez competente por razón de grado para conocer la demanda próxima a interponerse\". Es decir, el juez que conocerá la demanda de fondo.\n\nPor qué se descartan las demás:\n- **B:** el art. 33 habla de \"competente por razón de grado\", no de cualquier juez del mismo rango. Además, el art. 608 exige acudir siempre al mismo juez.\n- **C:** el CPC no prevé un \"juez especializado en lo cautelar\" con competencia por el domicilio del demandado.\n- **D:** la cuantía solo determina qué juez conocerá el fondo. Esa regla es parcial: omite otras competencias, como los jueces de familia, laborales y comerciales. La regla cautelar remite al juez de la demanda, no crea un criterio propio de cuantía.\n- **E:** queda descartada porque A es correcta.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "33"
+   },
+   "chars": 316
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "medida cautelar fuera de proceso juez competente artículo 608 Código Procesal Civil juez de paz letrado cuantía"
+   },
+   "chars": 7603
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2265,
+  "cache_creation_input_tokens": 8758,
+  "cache_read_input_tokens": 4817
+ },
+ "usd": 0.0455,
+ "latency_s": 17.3,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

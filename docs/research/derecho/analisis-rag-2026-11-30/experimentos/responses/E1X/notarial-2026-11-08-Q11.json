@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q11",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl Código Civil peruano de 1984 (Libro III, Derecho de Familia, Título sobre Tutela, art. 503, por mi recuerdo del articulado) regula quién puede nombrar tutor en testamento o por escritura pública. Reconoce esa facultad a:\n\n- el padre o la madre sobrevivientes, para los hijos que estén bajo su patria potestad (alternativas A y B);\n- el abuelo o la abuela, para los nietos que estén sujetos a su **tutela legítima** (alternativa D).\n\nLa alternativa C es incorrecta porque dice que el abuelo o la abuela pueden nombrar tutor para nietos sujetos a \"tutela testamentaria u oficiosa\". La ley limita esa facultad a los nietos sujetos a la tutela legítima del abuelo o la abuela. Además, la \"tutela oficiosa\" no es una modalidad de nombramiento de tutor, sino una figura distinta.\n\nMi duda se limita al número exacto del artículo; el contenido de la norma sí lo recuerdo con seguridad.",
+ "usage": {
+  "input_tokens": 325,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2177,
+  "output_tokens_details": {
+   "thinking_tokens": 1804
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1804,
+ "stop_reason": "end_turn"
+}

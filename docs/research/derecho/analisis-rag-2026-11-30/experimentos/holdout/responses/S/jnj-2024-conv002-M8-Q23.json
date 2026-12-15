@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Romano es miembro de la Policía Nacional y, durante el operativo, solicitó S/ 200 al conductor a cambio de no intervenirlo ni intervenir su vehículo. El conductor no tenía licencia, tenía el SOAT vencido y estaba en aparente estado de ebriedad. Romano se ofreció a omitir un acto que su función le obligaba a realizar, es decir, la intervención, la papeleta y la detención. Eso es una omisión en violación de sus obligaciones, y por eso el cohecho es propio y no impropio. El cohecho impropio exige que el acto sea conforme a las obligaciones del cargo.\n\nPor ser un efectivo policial, se aplica el tipo especial del Código Penal, que como recuerdo (no pude verificarlo) es el **art. 395-A, cohecho pasivo propio en el ejercicio de la función policial**. Este tipo sanciona al policía que solicita, acepta o recibe donativo, promesa o ventaja para realizar u omitir un acto en violación de sus obligaciones. Desplaza al art. 393, cohecho pasivo propio general, por el principio de especialidad.",
+ "usage": {
+  "input_tokens": 586,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1104,
+  "output_tokens_details": {
+   "thinking_tokens": 695
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 695,
+ "stop_reason": "end_turn"
+}

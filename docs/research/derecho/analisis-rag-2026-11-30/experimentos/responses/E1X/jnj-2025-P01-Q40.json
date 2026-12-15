@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q40",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Coautoría (art. 23 CP):** es coautor quien, con otros, comete conjuntamente el hecho mediante reparto funcional de roles y dominio funcional. No se exige que cada interviniente ejecute todos los actos típicos. Si el imputado organizaba las visitas técnicas y daba instrucciones para condicionar los pagos, cumplía una función esencial dentro del plan común. La Sala debe valorar si ese aporte, dentro del reparto de roles, permite imputarle el cohecho como coautor (art. 23 CP, junto con el art. 393 CP). También debe evaluar su pertenencia o integración a la organización (art. 317 CP).\n\n- **Por qué no es A:** el art. 393 CP sanciona al funcionario que acepta, recibe o **solicita**, directa o indirectamente, donativo, promesa o ventaja para actuar en violación de sus obligaciones. El delito no exige la recepción efectiva del dinero ni la firma de una resolución. La solicitud o condicionamiento ya consuma el delito, y la defensa no puede apoyarse solo en que no recibió dinero.\n\n- **Por qué no es B:** el tipo penal no exige \"formalizar\" ningún cobro. Basta la solicitud o aceptación del beneficio.\n\n- **Por qué no es C:** el art. 317 CP, junto con el art. 2 de la Ley 30077 (Ley contra el crimen organizado), sanciona la pertenencia a una agrupación estable de tres o más personas, con reparto de tareas, creada para cometer delitos graves. Es un delito autónomo y no exige acreditar una pluralidad de delitos ya ejecutados. Además, en este caso hay pagos periódicos a varios contratistas, lo que sí muestra reiteración y estructura.",
+ "usage": {
+  "input_tokens": 482,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1550,
+  "output_tokens_details": {
+   "thinking_tokens": 919
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 919,
+ "stop_reason": "end_turn"
+}

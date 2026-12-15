@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q46",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl art. 122 del Decreto Legislativo del Notariado (D. Leg. 1049) dice que cada modalidad de poder (escritura pública, fuera de registro y carta con firma legalizada) se usa según la cuantía del encargo. Si el encargo no se puede valuar, rigen las normas del derecho común [p6]. Los topes concretos no figuran en los textos recuperados. Los tomo de mi recuerdo del reglamento (D.S. 010-2010-JUS, art. 54), que remite a ese artículo 122 [conocimiento propio].\n\nSegún ese recuerdo, la escala es:\n- Hasta media UIT: poder por carta con firma legalizada. La alternativa A es correcta.\n- Más de media UIT y hasta 3 UIT: poder fuera de registro. La alternativa B es correcta.\n- Más de 3 UIT: poder por escritura pública. La alternativa C es correcta.\n\nLa alternativa D es incorrecta. Fija en 1 UIT el tope del poder por carta con firma legalizada, y ese tope es media UIT. Los textos recuperados son coherentes con esto: el art. 120 del D. Leg. 1049 menciona la carta con firma legalizada para cantidades menores a media UIT, aunque solo en asuntos de beneficios laborales, seguridad social en salud y pensiones [p1].",
+ "usage": {
+  "input_tokens": 12132,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 944,
+  "output_tokens_details": {
+   "thinking_tokens": 472
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 472,
+ "stop_reason": "end_turn"
+}

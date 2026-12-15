@@ -1,0 +1,55 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q39",
+ "text": "Respuesta: C\n\nEsta respuesta es un juicio sobre cuál alternativa busca el examinador. No pude verificar si el caso corresponde a un criterio vinculante concreto.\n\n- **Sí hay un contexto de violencia (se descarta D).** Según el art. 6 del TUO de la Ley 30364, la violencia contra integrantes del grupo familiar es toda acción que cause daño o sufrimiento físico o psicológico. Debe darse en un contexto de responsabilidad, confianza o poder.\n  - Los tíos son parientes colaterales de tercer grado y habitan el mismo hogar, por lo que son integrantes del grupo familiar (art. 7.b).\n  - Arrojarle objetos, insultarlo y encerrarlo en el baño «para que ya no reclames» es hostigamiento y control en el hogar común. Eso configura violencia psicológica y una posible agresión física leve.\n  - La amenaza verbal de Pedro no elimina ese contexto.\n- **La vía de la Subprefectura no impide las medidas (se descarta B).** Las garantías ante la Subprefectura son una vía administrativa distinta. No sustituyen ni excluyen la competencia del juzgado de familia para dictar medidas de protección (arts. 16 y ss. de la Ley 30364).\n- **El retiro del domicilio no es la medida procedente (se descarta A).** Según el art. 32.1 del TUO, el retiro procede en caso de riesgo severo acreditado, reincidencia o violencia física. En los casos leves se evalúa la propiedad del inmueble.\n  - Aquí no hay riesgo severo acreditado ni reincidencia, y los golpes con objetos serían, como mucho, violencia física leve.\n  - El inmueble es de la madre de Pedro, no de él.\n  - Pedro también amenazó con echar a los tíos y a su familia.\n  - Retirar a los dos tíos y a sus familias sería desproporcionado.\n- **La medida adecuada es el cese de la violencia (C).** El art. 32 exige que el juzgado dicte medidas según el riesgo, la urgencia, la necesidad y el peligro en la demora. El inciso 12 permite «cualquier otra medida de protección requerida para la protección de la integridad y la vida de la víctima». Ordenar a los tíos que cesen todo acto de agresión física o psicológica contra Pedro es la medida proporcional para esta convivencia.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "violencia contra integrantes del grupo familiar contexto de relación de responsabilidad, confianza o poder; conflicto entre familiares no constituye violencia; medidas de protección improcedentes"
+   },
+   "chars": 8133
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "22"
+   },
+   "chars": 1169
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "6"
+   },
+   "chars": 621
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "32"
+   },
+   "chars": 4396
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "7"
+   },
+   "chars": 860
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 3368,
+  "cache_creation_input_tokens": 24041,
+  "cache_read_input_tokens": 37110
+ },
+ "usd": 0.0506,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

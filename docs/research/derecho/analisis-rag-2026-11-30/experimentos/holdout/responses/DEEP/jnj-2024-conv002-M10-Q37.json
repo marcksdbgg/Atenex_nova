@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M10-Q37",
+ "text": "Respuesta: C\n\nEl hecho encaja en el genocidio del art. 319 inc. 3 del Código Penal, aunque la intención de destruir al grupo es el punto más discutible.\n\n- **Tipo penal.** El art. 319 castiga con pena no menor de veinte años a quien, con intención de destruir total o parcialmente a un grupo «nacional, étnico, social o religioso», lo somete a «condiciones de existencia que hayan de acarrear su destrucción física» (inc. 3). También castiga la «matanza de miembros del grupo» (inc. 1). La búsqueda en el corpus confirmó este texto, pero no encontró jurisprudencia vinculante sobre el dolo especial, así que ese punto lo resuelvo con mi conocimiento.\n- **Aplicación al caso.** Los vecinos que no pintaron su fachada forman un grupo «social» definido por la propia autoridad. El alcalde les condicionó el acceso al único centro de salud durante una epidemia de H1N1. El presidente ronderil reforzó la medida con amenazas de muerte al personal médico. El resultado fueron 75 muertos sin atención, lo que corresponde a las condiciones de existencia del inc. 3 y a la matanza del inc. 1.\n- **Alternativa A.** El art. 321 (tortura) exige infligir dolores o sufrimientos graves para menoscabar a la víctima. Aquí el núcleo del hecho es la privación de atención médica que provoca muertes. No hay tortura, y por tanto tampoco concurso con genocidio.\n- **Alternativa B.** La obligación de los médicos de atender emergencias no excluye el delito. Fueron impedidos por amenaza de muerte, de modo que no hay atipicidad para quienes ordenaron y vigilaron el bloqueo.\n- **Alternativa D.** El art. 108 es un tipo de homicidio individual. Una afectación masiva y selectiva a un grupo mediante condiciones que causan su destrucción corresponde al tipo específico del art. 319.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "genocidio artículo 319 Código Penal grupo social intención de destruir sometimiento a condiciones de existencia"
+   },
+   "chars": 7671
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito de genocidio elemento subjetivo dolo especial destruir grupo diferencia homicidio calificado"
+   },
+   "chars": 7953
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1461,
+  "cache_creation_input_tokens": 24514,
+  "cache_read_input_tokens": 17039
+ },
+ "usd": 0.0397,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

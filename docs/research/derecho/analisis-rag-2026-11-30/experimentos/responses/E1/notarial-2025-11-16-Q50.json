@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q50",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** La Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos), en su Título VIII, regula la comprobación de la unión de hecho (arts. 45 y ss., incorporados por la Ley 29560). El procedimiento notarial parte de la solicitud conjunta de ambos convivientes, quienes deben manifestar su voluntad y cumplir los requisitos del art. 326 del Código Civil. Por eso no cabe iniciarlo ni culminarlo post mortem de uno de ellos, ni a solicitud de un solo conviviente.\n\nEn el proceso judicial, en cambio, el reconocimiento puede pedirlo uno solo de los convivientes, o sus herederos o interesados, incluso después del fallecimiento de uno de ellos. Esa es la diferencia principal.\n\nDescarto las demás alternativas:\n- **A y C:** el art. 1 de la Ley 26662 permite elegir entre la vía notarial y la judicial, pero eso no significa que ambas vías sean idénticas.\n- **D:** señala una diferencia meramente formal sobre dónde se regula cada trámite, no la diferencia sustantiva.\n- **E:** es incorrecta, porque si surge oposición el notario debe suspender el trámite y las partes acuden al juez.\n\nMi elección de B se basa en la lectura del art. 46 de la Ley 26662 que recuerdo, sin haber verificado su texto exacto.",
+ "usage": {
+  "input_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1028,
+  "output_tokens_details": {
+   "thinking_tokens": 515
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 515,
+ "stop_reason": "end_turn"
+}

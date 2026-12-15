@@ -10,6 +10,33 @@ from atenex_nova.domain.value_objects.identifiers import QueryIntent, QueryMode
 
 TOKEN_RE = re.compile(r"[\w\-]+", re.UNICODE)
 
+# Contextual cues. A bare "según", "considera", "general", "contra" or "figura" is ordinary Spanish (and ordinary
+# legal Spanish: "según el derecho vigente", "se considera", "Ley General", "violencia contra la mujer", "figura
+# jurídica"), so each one counts only inside a construction that carries the routing meaning.
+_STANCE_SUBJECT = (
+    r"autor(?:a|es|as)?|escritor(?:a|es|as)?|fil[oó]sof[oa]s?|profesor(?:a|es|as)?|ponente|conferenciante|"
+    r"entrevistad[oa]s?|cr[ií]tic[oa]s?|pensador(?:a|es|as)?|ensayista|novelista|poeta|él|ella|ell[oa]s"
+)
+_ACCORDING_TO_SUBJECT_RE = re.compile(
+    rf"(?<!\w)seg[uú]n\s+(?:(?:el|la|los|las|este|esta|estos|estas|dich[oa]s?|su|sus)\s+)?(?:{_STANCE_SUBJECT})(?!\w)"
+)
+# "Según Cervantes", "según Jesús G. Maestro": a proper name right after "según" in the text as typed.
+_ACCORDING_TO_NAME_RE = re.compile(r"(?<!\w)[Ss]eg[uú]n\s+(?P<name>[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+)")
+_NON_AUTHOR_NAMES = frozenset(
+    {
+        "acuerdo", "art", "artículo", "articulo", "casación", "casacion", "código", "codigo", "constitución",
+        "constitucion", "convención", "convencion", "convenio", "corte", "decreto", "directiva", "el", "estatuto",
+        "la", "las", "ley", "lo", "los", "norma", "ordenanza", "pleno", "reglamento", "resolución", "resolucion",
+        "sentencia", "texto", "tratado", "tribunal", "tuo", "un", "una",
+    }
+)
+_CONSIDERS_THAT_RE = re.compile(r"(?<!\w)(?P<se>se\s+(?:l[aeo]s?\s+)?)?considera\s+que(?!\w)")
+_VISUAL_FIGURE_RE = re.compile(
+    r"(?<!\w)figuras?\s+(?:(?:n[.°ºo]*|n[uú]m(?:ero)?\.?)\s*)?\d+(?!\w)"
+    r"|(?<!\w)(?:muestran?|aparecen?|ilustran?|v[eé]ase|ver|observa)\s+(?:en\s+)?la\s+figura(?!\w)"
+    r"|(?<!\w)la\s+figura\s+(?:muestra|ilustra|representa|adjunta)(?!\w)"
+)
+
 
 @dataclass(frozen=True)
 class QueryFeatures:
@@ -54,7 +81,9 @@ class QueryRoutingPolicy:
         "contradiccion",
         "contradicción",
         "contradicciones",
-        "contra",
+        "en contra",
+        "contraargumento",
+        "contraargumentos",
         "conflict",
     }
     argumentative_markers: ClassVar[set[str]] = {
@@ -84,7 +113,6 @@ class QueryRoutingPolicy:
     author_stance_markers: ClassVar[set[str]] = {
         "afirma",
         "argumenta",
-        "considera",
         "defiende",
         "dice que",
         "dicen que",
@@ -96,8 +124,6 @@ class QueryRoutingPolicy:
         "que dice",
         "qué decía",
         "qué dice",
-        "segun",
-        "según",
         "sostiene",
         "tesis",
     }
@@ -106,7 +132,13 @@ class QueryRoutingPolicy:
         "summary",
         "resumen",
         "global",
-        "general",
+        "en general",
+        "idea general",
+        "panorama general",
+        "resumen general",
+        "vision general",
+        "visión general",
+        "vista general",
         "corpus",
         "vision",
         "panorama",
@@ -115,7 +147,6 @@ class QueryRoutingPolicy:
         "table",
         "tabla",
         "figure",
-        "figura",
         "chart",
         "layout",
         "page",
@@ -141,9 +172,12 @@ class QueryRoutingPolicy:
             normalized,
             tokens,
             self.author_stance_markers,
-        )
+        ) or self._has_contextual_stance(text, normalized)
         has_global_terms = self._contains_marker(normalized, tokens, self.global_markers)
-        has_visual_terms = self._contains_marker(normalized, tokens, self.visual_markers)
+        has_visual_terms = (
+            self._contains_marker(normalized, tokens, self.visual_markers)
+            or _VISUAL_FIGURE_RE.search(normalized) is not None
+        )
         multi_clause = (
             normalized.count(" and ")
             + normalized.count(" y ")
@@ -165,7 +199,10 @@ class QueryRoutingPolicy:
             multi_clause=multi_clause,
         )
 
-    def choose_mode(self, features: QueryFeatures) -> QueryMode:
+    def choose_mode(self, features: QueryFeatures, *, route_default: str = "heuristic") -> QueryMode:
+        """Mode from lexical cues, or the factual/local path when the retrieval profile fixes it as default."""
+        if route_default == "factual_local":
+            return QueryMode.FACTUAL_LOCAL
         if features.has_visual_terms:
             return QueryMode.VISUAL
         if features.has_global_terms:
@@ -220,6 +257,16 @@ class QueryRoutingPolicy:
             reasons.append("default factual local retrieval path")
 
         return f"{mode}: " + "; ".join(reasons)
+
+    @staticmethod
+    def _has_contextual_stance(text: str, normalized: str) -> bool:
+        """``según <author>`` / ``<someone> considera que``; never ``según el derecho…`` or ``se considera que``."""
+        if _ACCORDING_TO_SUBJECT_RE.search(normalized) is not None:
+            return True
+        for match in _ACCORDING_TO_NAME_RE.finditer(" ".join(text.split())):
+            if match.group("name").lower() not in _NON_AUTHOR_NAMES:
+                return True
+        return any(match.group("se") is None for match in _CONSIDERS_THAT_RE.finditer(normalized))
 
     @staticmethod
     def normalize(text: str) -> str:

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q31",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El **artículo 1 de la Ley N.° 30403**, Ley que prohíbe el uso del castigo físico y humillante contra los niños, niñas y adolescentes (2015), establece que esta prohibición *\"abarca todos los ámbitos en los que transcurre la niñez y la adolescencia, comprendiendo el hogar, la escuela, la comunidad, lugares de trabajo, entre otros relacionados\"*.\n\nLa enumeración es meramente enunciativa, pues la fórmula \"entre otros relacionados\" deja abierta la inclusión de cualquier otro espacio vinculado a la vida del menor. Por ello se descartan las demás alternativas:\n\n- **A y C** restringen indebidamente los ámbitos.\n- **D** convierte en taxativa una lista que la ley deja abierta.\n\nSu Reglamento, aprobado por D.S. N.° 003-2018-MIMP, desarrolla esta prohibición en concordancia con el artículo 3-A del Código de los Niños y Adolescentes, incorporado por la misma ley.",
+ "usage": {
+  "input_tokens": 334,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 508,
+  "output_tokens_details": {
+   "thinking_tokens": 133
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 133,
+ "stop_reason": "end_turn"
+}

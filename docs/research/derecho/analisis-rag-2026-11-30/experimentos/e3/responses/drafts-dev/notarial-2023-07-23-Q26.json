@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q26",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Ley de Títulos Valores (Ley N.° 27287), art. 52 y las normas de la letra de cambio (arts. 81 y ss.). Cito estos artículos de memoria, así que conviene verificar la numeración exacta.\n\n- **A es correcta.** El art. 52 regula el protesto como constancia de la presentación oportuna del título y de su falta de aceptación o de pago. Admite también formalidades sustitutorias. Un ejemplo es la constancia de la empresa del sistema financiero a la que se entregó el título para su cobranza, que suple el protesto notarial. La letra de cambio es uno de los títulos en que opera esta sustitución.\n- **B es incorrecta.** El warrant no se acepta, porque contiene una promesa de pago que se hace efectiva a su vencimiento. Solo puede protestarse por falta de pago.\n- **C es incorrecta.** El cheque no está \"siempre\" sujeto a protesto. La ley admite como sustituto la constancia de rechazo puesta por la entidad bancaria (art. 52 y la regulación del cheque).\n- **D es dudosa.** El conocimiento de embarque es un título representativo de mercaderías, no de una obligación de pago. Por eso no tiene sentido protestarlo por falta de pago. Aun así, la opción A es la que mejor se sustenta en el texto de la ley, y es la que elegí.",
+ "usage": {
+  "input_tokens": 280,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1615,
+  "output_tokens_details": {
+   "thinking_tokens": 1124
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1124,
+ "stop_reason": "end_turn"
+}

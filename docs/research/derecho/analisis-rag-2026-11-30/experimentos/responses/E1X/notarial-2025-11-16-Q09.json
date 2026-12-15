@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q09",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** La descripción corresponde al conflicto constitucional **por menoscabo de interferencia**. Es una de las modalidades de conflicto competencial que el Tribunal Constitucional ha desarrollado en su jurisprudencia sobre el proceso competencial (entre otras, las SSTC 0006-2006-PCC/TC y 0001-2010-PCC/TC, que cito de memoria y conviene verificar). Allí distingue entre conflictos positivos, negativos y por menoscabo, y este último en tres formas:\n\n- **En sentido estricto:** una entidad ejerce su competencia y con ello afecta la de otra.\n- **De interferencia:** las competencias de dos o más entidades están tan relacionadas que una de ellas, o ninguna, puede ejercerlas debidamente sin la cooperación de la otra. Es la opción que describe el enunciado.\n- **Por omisión:** se incumple un acto obligatorio que impide a otro órgano ejercer su competencia.\n\nLa base normativa es el artículo 202, inciso 3, de la Constitución, que atribuye al Tribunal Constitucional conocer los conflictos de competencia. A ello se suma el Título del proceso competencial del Código Procesal Constitucional (Ley 31307, art. 108 y ss.), que desarrolla ese proceso. Las categorías de menoscabo provienen de la jurisprudencia del Tribunal, no del texto legal.",
+ "usage": {
+  "input_tokens": 333,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1787,
+  "output_tokens_details": {
+   "thinking_tokens": 1285
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1285,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q17",
+ "text": "Respuesta: D\n\n**Punto decisivo.** El art. 446.1 CPP permite incoar el proceso inmediato solo en tres supuestos: flagrancia (art. 259), confesión \"en los términos del artículo 160\" o elementos de convicción evidentes. El art. 446.2 exceptúa los casos en que se necesitan \"ulteriores actos de investigación\". Ninguno de los supuestos se cumple aquí.\n\n1. **Flagrancia (art. 259).** No hay flagrancia. Miguel no fue sorprendido en la realización del hecho, ni acababa de cometerlo, ni fue hallado dentro de las 24 horas con efectos o instrumentos del delito. Hay solo una denuncia y una grabación de una conversación pasada.\n\n2. **Confesión (art. 160).** La grabación hecha por un competidor no es una confesión válida. El art. 160.2 exige que se preste ante el Juez, el Fiscal o la Policía, con abogado defensor y registro audiovisual, y que sea sincera y espontánea. Además debe estar \"debidamente corroborada por otro u otros elementos de convicción\". Aquí no hay corroboración, porque no se sabe si la madera es shihuahuaco.\n\n3. **Elementos de convicción evidentes.** La pericia del SERFOR tardaría más de 7 días. Eso es un acto de investigación pendiente. El Acuerdo Plenario Extraordinario 2-2016/CIJ-116 exige que los actos de investigación muestren el delito \"sin el menor asomo de duda\", y el art. 446.2 excluye este caso.\n\n**Alternativas.**\n- **A** es falsa: la flagrancia no es el \"requisito único\", y además no existe en el caso.\n- **C** es falsa: el CPP no excluye los delitos ambientales del proceso inmediato.\n- **B** es incorrecta: afirma que \"sí\" es válido el pedido por una confesión que, en términos procesales, no existe.\n- **D** es la más cercana a la norma, aunque su redacción es restrictiva: lo que falta es una confesión válida y corroborada (art. 160.2.a), o prueba evidente. Por eso no procede incoar el proceso inmediato.\n\nEsta elección se apoya en el texto de los arts. 446, 447, 160 y 259 CPP y en el Acuerdo Plenario citado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "proceso inmediato confesión corroborada elementos de convicción evidentes ulteriores actos de investigación pericia flagrancia"
+   },
+   "chars": 7808
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "259"
+   },
+   "chars": 1615
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2064,
+  "cache_creation_input_tokens": 23858,
+  "cache_read_input_tokens": 19095
+ },
+ "usd": 0.0421,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

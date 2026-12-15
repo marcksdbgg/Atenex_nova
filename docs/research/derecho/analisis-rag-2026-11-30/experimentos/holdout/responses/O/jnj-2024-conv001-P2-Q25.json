@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Por qué no es \"prueba nueva\".** El art. 373.1 del Código Procesal Penal de 2004 (D. Leg. 957) solo admite como prueba nueva en juicio oral:\n- los medios de prueba de los que se haya tenido conocimiento **con posterioridad** a la audiencia de control de la acusación; y\n- los que fueron indebidamente inadmitidos en esa audiencia, mediante reexamen (art. 373.2).\n\nAquí las pruebas ya existían y eran conocidas o accesibles durante la etapa intermedia. No se ofrecieron por la inactividad del abogado anterior, y la negligencia de la defensa previa no las convierte en \"nuevas\". El ofrecimiento debió hacerse en la etapa intermedia, conforme al art. 350.1.f del CPP. Por tanto, la postura del abogado no es correcta.\n\n**Por qué sí podrían incorporarse de oficio.** Para evitar que la indefensión material afecte el derecho de defensa (art. IX del Título Preliminar del CPP y art. 139.14 de la Constitución), el juez cuenta con el art. 385.2 del CPP. Esta norma le permite, de modo excepcional y una vez culminada la recepción de las pruebas, disponer de oficio o a pedido de parte la actuación de nuevos medios probatorios. Para ello deben resultar indispensables o manifiestamente útiles para esclarecer la verdad y debe cuidar no reemplazar a las partes en su actuación.\n\n**Por qué se descartan las demás alternativas.**\n- **B** es incompleta, porque omite la vía excepcional del art. 385.\n- **C** es errónea, porque que la prueba ya exista es precisamente lo que impide calificarla como nueva.\n- **D** no resuelve la cuestión de la admisión probatoria.",
+ "usage": {
+  "input_tokens": 583,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 968,
+  "output_tokens_details": {
+   "thinking_tokens": 329
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 329,
+ "stop_reason": "end_turn"
+}

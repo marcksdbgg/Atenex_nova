@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q38",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma y artículos aplicables (Código Penal, texto vigente al 21/07/2024):**\n\n1. **Art. 399 (negociación incompatible).** Sanciona al funcionario que se interesa indebidamente, de forma directa o indirecta, en un contrato u operación en que interviene por razón de su cargo. La pena es privativa de libertad de 4 a 6 años, días-multa e **inhabilitación conforme a los incisos 1, 2 y 8 del art. 36**. Esa inhabilitación está prevista en el propio tipo penal, por lo que es **principal**, no accesoria.\n\n2. **Art. 38 (duración de la inhabilitación), modificado por el D. Leg. 1243.**\n   - Para los delitos de los arts. 382 a 401, incluido el 399, la inhabilitación principal es **temporal, de 5 a 20 años**.\n   - Solo es **perpetua (definitiva)** si el agente integra una organización criminal, si la conducta recae sobre programas asistenciales o de apoyo social, o si el valor del perjuicio supera las 15 UIT.\n\n3. **Aplicación al caso.** El monto del contrato (S/ 4,400) no supera las 15 UIT. Tampoco hay indicios de organización criminal ni de programas asistenciales. Por tanto, a Ana le corresponde una **inhabilitación principal temporal** (arts. 36 incs. 1, 2 y 8; 38; y 399 del CP).",
+ "usage": {
+  "input_tokens": 603,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1916,
+  "output_tokens_details": {
+   "thinking_tokens": 1403
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1403,
+ "stop_reason": "end_turn"
+}

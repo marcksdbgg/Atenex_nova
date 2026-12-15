@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q48",
+ "text": "Respuesta: B\n\n- **Norma decisiva:** el artículo 297 de la Ley General de Sociedades (Ley 26887) dice que el capital de la sociedad civil «debe estar íntegramente pagado al tiempo de la celebración del pacto social». Confirmé el texto vigente con la herramienta. Por eso no cabe pagar solo el 25 % al constituirse la sociedad. Esa regla del 25 % es propia de otras formas societarias, como la S.R.L. (art. 285), y no se aplica a la sociedad civil.\n- **A es incorrecta:** el artículo 295 exige un «fin común de carácter económico». La finalidad altruista corresponde a las asociaciones, no a la sociedad civil.\n- **C es incorrecta:** según el artículo 295, en la sociedad civil ordinaria los socios responden personalmente, en forma subsidiaria y con beneficio de excusión. Solo en la sociedad civil de responsabilidad limitada no responden personalmente. La expresión «en ningún caso» la vuelve falsa.\n- **D es incorrecta:** B es correcta. Los análisis previos A y B eligieron D porque dieron por permitido el pago parcial del capital, sin haber consultado el artículo 297.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "297"
+   },
+   "chars": 190
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 607,
+  "cache_creation_input_tokens": 17147,
+  "cache_read_input_tokens": 16886
+ },
+ "usd": 0.0262,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

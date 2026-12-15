@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q34",
+ "text": "Respuesta: A\n\n- **Decomiso subsidiario.** El art. 102 del Código Penal (modificado por la Tercera Disposición Complementaria Modificatoria del D. Leg. 1373) dice que el juez resuelve el decomiso «siempre que no proceda el proceso autónomo de extinción de dominio». El decomiso solo opera si no procede la extinción. Eso descarta B y también C, porque las dos vías no son intercambiables.\n- **Procedencia de la extinción.** El art. 7.1 del D. Leg. 1373 hace procedente el proceso cuando se trata de bienes que son objeto, instrumento, efectos o ganancias de actividades ilícitas (literal a). También lo hace procedente cuando se trata de bienes que se utilizan para ocultar o encubrir bienes de ilícita procedencia (literal c).\n- **Aplicación al caso.** Los inmuebles se compraron con dinero de las estafas, así que son efectos o ganancias. Además sirven de fachada del negocio criminal, así que son instrumentos.\n- **Estafa y criminalidad organizada.** La mención expresa de la estafa en el listado de actividades ilícitas viene de la Ley 32326, posterior al examen. No hace falta, porque el supuesto entra por la cláusula abierta de «otras con capacidad de generar dinero, bienes, efectos o ganancias de origen ilícito o actividades vinculadas a la criminalidad organizada». Esa cláusula la sostengo por el texto de la Ley 32326, que la reproduce, y por mi conocimiento del D. Leg. 1373 original, no por haber leído el artículo del texto de 2018. La empresa opera como organización estructurada con funciones asignadas, y eso encaja en ella.\n- **Autonomía del proceso.** La extinción es un proceso autónomo, de carácter real y patrimonial, que no depende de la condena penal (art. II del Título Preliminar del D. Leg. 1373; STC 135-2025, Exp. 00008-2024).\n- **Alternativa D.** Es incorrecta porque la extinción de dominio sí procede.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1373",
+    "numero": "7"
+   },
+   "chars": 1782
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "extinción de dominio decomiso artículo 102 Código Penal siempre que no proceda proceso autónomo; bienes utilizados como fachada organización criminal estafa"
+   },
+   "chars": 7616
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1310,
+  "cache_creation_input_tokens": 20861,
+  "cache_read_input_tokens": 16753
+ },
+ "usd": 0.0343,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

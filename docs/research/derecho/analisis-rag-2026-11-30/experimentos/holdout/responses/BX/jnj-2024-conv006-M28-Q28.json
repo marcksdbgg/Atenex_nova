@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q28",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- Según el art. 809 del Código Civil, es anulable el testamento obtenido por violencia, intimidación o dolo [p18]. Si se acredita la coacción, el testamento modificado debe declararse inválido, y el fiscal debe pedirlo. La declaración la hace el juez.\n- Al caer el testamento viciado, también cae la revocación del anterior que contenía. Por eso cabe hacer valer el testamento previo, si existía. El art. 799 dice que la revocación expresa solo opera por otro testamento, y ese testamento ya no sería válido [a5]. El art. 800 prevé la reviviscencia de las disposiciones del testamento anterior [a6]. Esta última parte es una inferencia mía; los textos no tratan el caso de un testamento revocatorio anulado. Si no hubiera testamento anterior, correspondería la sucesión intestada (art. 815) [a7].\n- Quien empleó dolo o violencia para obligar al causante a testar o a revocar un testamento es indigno de suceder (art. 667 inc. 4) [a8]. Esto refuerza la solución, pero la indignidad solo alcanza a quien tenga vocación como heredero o legatario.\n- B es incorrecta: indemnizar a quien se aprovechó del testador no tiene base legal. C es incorrecta: la mediación no resuelve un vicio de voluntad que afecta la validez del acto. D es incorrecta: la pregunta parte de que la coacción ya está determinada, y el informe médico ya consta. Además, el art. 808 trata la incapacidad como causal distinta de nulidad o anulabilidad [a1].",
+ "usage": {
+  "input_tokens": 15056,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 808,
+  "output_tokens_details": {
+   "thinking_tokens": 241
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 241,
+ "stop_reason": "end_turn"
+}

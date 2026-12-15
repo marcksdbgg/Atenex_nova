@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q43",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: E**\n\nLa alternativa E es la incorrecta. El Decreto Legislativo N.° 1049, Ley del Notariado, define en su **artículo 118** el poder fuera de registro precisamente como aquel que **no** requiere incorporarse al protocolo notarial. La alternativa afirma lo contrario, que su validez depende de esa incorporación.\n\nLas demás alternativas reproducen la misma ley:\n\n- **A y B**: corresponden al **artículo 120**, sobre el poder por carta con firma legalizada. Este se otorga en documento privado. Para el cobro de beneficios laborales, de seguridad social en salud y de pensiones, tiene una validez de tres meses para cantidades menores a media UIT.\n- **C**: recoge la regla de cuantía de los poderes regulados en los artículos 119 y 120, aplicable a esos mismos cobros. No tengo plena certeza del texto exacto ni de si se modificó posteriormente, pero eso no cambia la respuesta, porque el error de E es claro.\n- **D**: corresponde al **artículo 123**. Cuando un poder en escritura pública o fuera de registro cita normas legales sin indicar su contenido, y estas se refieren a actos de disposición u otorgamiento de facultades, el notario debe transcribirlas literalmente.",
+ "usage": {
+  "input_tokens": 511,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1422,
+  "output_tokens_details": {
+   "thinking_tokens": 969
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 969,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q10",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa multa pecuniaria no figura entre las sanciones disciplinarias del régimen general del personal al servicio del Estado.\n\n- El Decreto Supremo 021-2007-TR, art. 21, enumera solo tres sanciones para infracciones leves o graves: amonestación, suspensión sin goce de remuneraciones y despido o destitución [p1.s3][p1.s4]. No menciona la multa.\n- La Ley del Servicio Civil (Ley 30057, art. 88) prevé amonestación verbal o escrita, suspensión sin goce de compensaciones y destitución. Tampoco incluye la multa [conocimiento propio].\n- La multa solo aparece en regímenes especiales, como el de jueces y auxiliares jurisdiccionales del Poder Judicial [p13.s4][p13.s6]. No es una sanción general de los procedimientos administrativos disciplinarios.\n\nLas alternativas A, C y D sí son sanciones disciplinarias comunes. La única que no lo es en el régimen general es la B.",
+ "usage": {
+  "input_tokens": 12655,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 766,
+  "output_tokens_details": {
+   "thinking_tokens": 405
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 405,
+ "stop_reason": "end_turn"
+}

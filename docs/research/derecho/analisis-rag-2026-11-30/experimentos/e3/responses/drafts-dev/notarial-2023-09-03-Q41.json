@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q41",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:**\n- **Artículo 62, primer párrafo, de la Constitución:** los términos contractuales no pueden ser modificados por leyes ni por otras disposiciones de cualquier clase. La garantía alcanza a todo contrato, sea de derecho privado o de derecho público, y por eso la lectura de A y B es incorrecta.\n- **Artículo 62, último párrafo:** los contratos-ley no pueden ser modificados legislativamente \"sin perjuicio de la protección a que se refiere el párrafo precedente\". Es decir, los contratos-ley tienen una garantía adicional, pero no son los únicos protegidos. Los demás contratos siguen amparados por el primer párrafo. Por ello B es errónea, porque supone que los contratos que no son contratos-ley sí podrían ser modificados por ley.\n- **Artículo 103 (reforma de 2004):** la aplicación inmediata de la ley a las consecuencias de las relaciones y situaciones jurídicas existentes rige en general. No puede utilizarse para alterar los términos contractuales, que el artículo 62 blinda de modo específico. En la misma línea, el artículo 2121 del Código Civil excluye de la aplicación inmediata de la nueva ley a los contratos en curso.\n\nPor tanto, la ley no puede modificar los términos de ningún tipo de contrato. Esta conclusión se apoya en la lectura que ha hecho el Tribunal Constitucional del artículo 62.",
+ "usage": {
+  "input_tokens": 473,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1035,
+  "output_tokens_details": {
+   "thinking_tokens": 519
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 519,
+ "stop_reason": "end_turn"
+}

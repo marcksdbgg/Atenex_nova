@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q50",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa diferencia principal es quién puede iniciar y concluir el trámite. En sede notarial, la solicitud exige los nombres y firmas de ambos solicitantes. También exige su reconocimiento expreso de que conviven al menos dos años, su declaración de estar libres de impedimento matrimonial, sus certificados domiciliarios y negativos de unión de hecho, y la declaración de dos testigos [a4][p7]. Además, la escritura pública declara el reconocimiento \"entre los convivientes\" [p20]. Por eso el trámite notarial supone la voluntad concurrente y vigente de ambos convivientes, y no puede iniciarse ni culminar después de la muerte de uno de ellos.\n\nEn sede judicial, en cambio, la unión de hecho puede declararse mediante demanda, incluso después del fallecimiento de uno de los convivientes, por ejemplo contra sus herederos, con fines patrimoniales o sucesorios. Esto lo sé por [conocimiento propio]; los textos recuperados no lo desarrollan.\n\nLas demás alternativas no se sostienen:\n- A: el artículo 1 solo permite elegir la vía y no dice que ambas sean idénticas [a1].\n- C: los trámites son distintos, pues el notarial tiene solicitud, publicación, plazo de oposición y escritura pública [p20].\n- D: la distinción entre títulos y vías procesales es formal y no es la diferencia principal que plantea la pregunta.\n- E: el trámite notarial es no contencioso, pero si hay oposición se remite al Poder Judicial, así que la ausencia de contradicción no vale como regla general. Esta idea la tomo de [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15368,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1212,
+  "output_tokens_details": {
+   "thinking_tokens": 624
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 624,
+ "stop_reason": "end_turn"
+}

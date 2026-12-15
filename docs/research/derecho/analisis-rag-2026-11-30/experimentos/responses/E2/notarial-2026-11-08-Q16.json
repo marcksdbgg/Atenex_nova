@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q16",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación (Ley N.° 27287, Ley de Títulos Valores):**\n\n- **Artículo 1.2:** si al documento le falta alguno de los requisitos formales esenciales que la ley exige, no tiene carácter de título valor. Quedan a salvo los efectos del acto jurídico que le dio origen.\n- **Artículo 119.1, literal g):** entre los requisitos esenciales de la letra de cambio figura el nombre, el número del documento oficial de identidad y la **firma del girador**.\n\nPor tanto, sin la firma del girador el documento no nace como letra de cambio. Carece de eficacia cambiaria y de mérito ejecutivo. Solo podría servir como prueba de la relación causal en la vía ordinaria.\n\n**Por qué se descartan las demás:**\n\n- **A)** No existe ninguna presunción legal de que la firma del aceptante convalide la omisión de la firma del girador.\n- **C)** El título emitido incompleto o en blanco (art. 10) permite completar datos según los acuerdos adoptados. No permite que el tenedor estampe la firma de otra persona, porque la firma expresa la voluntad del obligado y es personal. Hacerlo sería una falsificación.\n- **D)** La ley no prevé la conversión de pleno derecho de una letra defectuosa en pagaré. Además, el pagaré también exige la firma del emitente (art. 158).",
+ "usage": {
+  "input_tokens": 534,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 787,
+  "output_tokens_details": {
+   "thinking_tokens": 300
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 300,
+ "stop_reason": "end_turn"
+}

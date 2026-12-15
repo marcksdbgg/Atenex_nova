@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa postura del abogado no es correcta. El artículo 373.1 del CPP solo admite en juicio nuevos medios de prueba que las partes hayan conocido después de la audiencia de control de la acusación [a1]. Los medios que presentó el nuevo defensor existían y eran conocibles desde la etapa intermedia. Lo que hubo fue inactividad del defensor anterior, y eso no los convierte en \"nuevos\". El Acuerdo Plenario 6-2010/CIJ-116 confirma el mismo criterio: la prueba debe ser nueva y haberse conocido con posterioridad a la audiencia de control [p3][p11].\n\nLa oportunidad de ofrecer prueba era la etapa intermedia, donde se ofrece prueba y se controla su admisión [a2][a3]. Esa oportunidad ya precluyó, y el cambio de abogado no la reabre.\n\nEl artículo 373.2 permite reiterar solo los medios que fueron inadmitidos en la audiencia de control, con especial argumentación [a1]. Aquí no hubo ofrecimiento previo, de modo que esa excepción no aplica.\n\nDescarto las demás alternativas:\n- **A) y la prueba de oficio:** el artículo 385.2 la permite solo de forma excepcional, cuando resulte indispensable o manifiestamente útil, y exige que el juez cuide de no reemplazar la actuación propia de las partes [a5]. No sirve para subsanar la omisión probatoria de una defensa.\n- **C) \"Sí, porque ya existían\":** contradice el requisito de novedad y de conocimiento posterior al control de la acusación [a1].\n- **D) Sanción al abogado:** no responde a la pregunta, que trata de la admisibilidad de la prueba como prueba nueva.\n\nLa falta de formación del cuaderno de debate es un defecto administrativo y no habilita la admisión de la prueba [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15739,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1257,
+  "output_tokens_details": {
+   "thinking_tokens": 589
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 589,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q03",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\nEl delito de negociación incompatible o aprovechamiento indebido del cargo está regulado en el **artículo 399 del Código Penal peruano**. Sanciona al funcionario o servidor público que, indebidamente, en forma directa o indirecta o por acto simulado, se interesa en cualquier contrato u operación en que interviene por razón de su cargo.\n\n- **Especial propio:** solo puede ser autor quien ostente la cualidad de funcionario o servidor público. Esa cualidad fundamenta la punibilidad, y no existe un delito común paralelo que sancione la misma conducta cuando la comete un particular. Por eso no es especial impropio.\n- **Infracción de deber:** según la doctrina y la jurisprudencia peruanas (por ejemplo, el Acuerdo Plenario 3-2016/CJ-116 sobre la autoría y participación en delitos contra la administración pública, y la línea de Roxin y Sánchez-Vera), los delitos de funcionarios contra la Administración Pública se fundamentan en la infracción de un deber especial del cargo, que es el deber de imparcialidad y de velar por los intereses del Estado. Lo central no es el dominio del hecho.\n- **Descarte de las demás opciones:** el delito no es común (B y C), pues requiere cualidad especial. Tampoco es de dominio del hecho (D), porque su autoría se determina por la infracción del deber del cargo. Además, se consuma con el solo interés indebido, sin exigir perjuicio patrimonial, por lo que se considera de mera actividad y no de resultado.\n\nLa opción correcta es la **A**.",
+ "usage": {
+  "input_tokens": 206,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 570,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

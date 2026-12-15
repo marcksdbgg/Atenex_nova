@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q06",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Marco normativo.** Se trata del Impuesto de Alcabala, regulado en el TUO de la Ley de Tributación Municipal (D.S. N.º 156-2004-EF).\n\n- **Art. 21 y 22.** El impuesto grava las transferencias de inmuebles, onerosas o gratuitas, y está a cargo del comprador. Solo la primera venta de inmuebles que hace una empresa constructora queda fuera del impuesto, salvo en la parte que corresponde al terreno. Como aquí es la tercera transferencia, el impuesto se aplica.\n- **Art. 23.** La tasa es del 3%.\n- **Art. 24.** La base imponible es el valor de transferencia. No puede ser menor al valor de autoavalúo del predio del ejercicio en que se transfiere, ajustado por el Índice de Precios al por Mayor (IPM) de Lima Metropolitana. Esto confirma la proposición II.\n- **Art. 25.** Está inafecto el tramo correspondiente a las primeras 10 UIT del valor del inmueble, calculado según el artículo anterior. Esto confirma la proposición III.\n\n**Análisis de las proposiciones.**\n\n- **I es incorrecta**, porque niega la inafectación de las primeras 10 UIT y omite el valor mínimo del autoavalúo.\n- **II y III son correctas.** Ambas se aplican de forma conjunta para determinar el impuesto que debe pagar el comprador.",
+ "usage": {
+  "input_tokens": 596,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1183,
+  "output_tokens_details": {
+   "thinking_tokens": 669
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 669,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,38 @@
+{
+ "case_id": "notarial-2024-10-13-Q15",
+ "text": "Respuesta: C\n\n**Punto decisivo.** Todo depende de si un expediente judicial en trámite puede ofrecerse como medio probatorio. No encontré ninguna norma que lo impida. Las demás alternativas son jurídicamente correctas.\n\n- **Pertinencia (arts. 188 y 190 CPC).** Los medios probatorios deben referirse a hechos y buscan producir certeza en el juez. Que exista otro proceso en trámite es un hecho relevante para la excepción de litispendencia (art. 446.7 CPC). El art. 190 solo declara improcedentes los medios que no se refieren a hechos, o que tienden a probar hechos no controvertidos, imposibles o notorios, hechos presumidos sin prueba en contrario o el derecho nacional. Que el expediente esté \"en trámite\" no figura entre esas causas. Por eso C, que rechaza la prueba por esa razón, carece de base legal y es la incorrecta.\n- **Exhibición (art. 260 CPC).** Cuando se trata de documentos públicos, la exhibición se cumple con copias certificadas o dando razón de la dependencia donde está el original. Un expediente judicial en trámite se puede acreditar por esa vía.\n- **A es correcta.** Graciela tiene derecho a la tutela jurisdiccional efectiva (art. I TP CPC; art. 139.3 Const.) y puede reclamar su pretensión en el segundo proceso.\n- **D es correcta.** El juez debe verificar la litispendencia, que exige identidad de partes, de petitorio y de interés para obrar (arts. 446.7 y 452 CPC). Aquí el primer proceso pide el pago de una suma y el segundo una indemnización de daños, así que probablemente no hay identidad de petitorio. Esa comprobación le corresponde al juez al resolver la excepción.\n- **B es correcta.** La existencia del proceso en trámite es el hecho que Valeria quiere acreditar y se admite por su pertinencia (art. 190 CPC). Que luego no baste para configurar litispendencia es asunto de valoración.\n\nMi conclusión sobre B y C se apoya en el texto del art. 190 y en mi criterio, sin jurisprudencia que la confirme. Una lectura posible es que B sea la incorrecta, porque el hecho de que hay un proceso en trámite no está controvertido (art. 190.1). La descarté porque C da como razón una causal de rechazo que la ley no prevé.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "exhibición de expediente judicial en trámite como medio probatorio litispendencia"
+   },
+   "chars": 7617
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "litispendencia identidad de petitorio pago de suma de dinero e indemnización daños y perjuicios mismo contrato"
+   },
+   "chars": 7817
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "437"
+   },
+   "chars": 521
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3999,
+  "cache_creation_input_tokens": 28463,
+  "cache_read_input_tokens": 19695
+ },
+ "usd": 0.0575,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

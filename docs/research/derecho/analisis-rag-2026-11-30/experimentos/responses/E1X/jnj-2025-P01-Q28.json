@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q28",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento normativo:** el artículo 384 del Código Penal peruano, que regula la colusión simple y agravada, en su redacción vigente tras el D. Leg. 1243 (2016) y la Ley 31178 (2021).\n\n- El tipo penal no se limita a la contratación regulada por la Ley de Contrataciones del Estado. Sanciona al funcionario o servidor público que, por razón de su cargo, interviene directa o indirectamente en cualquier etapa de las \"modalidades de adquisición o contratación pública de bienes, obras o servicios, concesiones o **cualquier operación a cargo del Estado**\", y se concierta con los interesados para defraudar al Estado.\n- Esa cláusula abierta (\"cualquier operación a cargo del Estado\") es la que permite aplicar el delito a contratos administrativos o civiles de naturaleza económica con participación estatal. Ejemplos son las concesiones, las asociaciones público-privadas y las operaciones patrimoniales de la entidad. Así lo ha entendido la jurisprudencia de la Corte Suprema, que exige que haya intervención estatal y un interés patrimonial del Estado, y no que exista un procedimiento de la Ley de Contrataciones.\n\n**Por qué las otras son incorrectas:**\n- A) El tipo no se restringe a la adquisición de bienes. También comprende obras, servicios, concesiones y otras operaciones.\n- B) Se descarta por la cláusula abierta del art. 384 CP.\n- D) Las operaciones civiles no están excluidas, siempre que el Estado intervenga y se pueda defraudar su patrimonio.",
+ "usage": {
+  "input_tokens": 364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1148,
+  "output_tokens_details": {
+   "thinking_tokens": 579
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 579,
+ "stop_reason": "end_turn"
+}

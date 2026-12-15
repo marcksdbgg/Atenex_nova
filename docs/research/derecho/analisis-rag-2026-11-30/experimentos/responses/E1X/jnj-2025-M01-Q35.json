@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q35",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** El enfoque descrito es el de **interseccionalidad**, previsto en el **artículo 3 de la Ley N.° 30364**, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar (numeral 5, según recuerdo). Esta norma enumera los enfoques que deben aplicar los operadores. La definición coincide casi textualmente con el enunciado: la experiencia de violencia de las mujeres está influida por factores e identidades como etnia, color, religión, opinión política, origen nacional o social, patrimonio, estado civil, orientación sexual, condición seropositiva, condición de inmigrante o refugiada, edad o discapacidad. Por ello, cuando corresponde, se incluyen medidas dirigidas a determinados grupos de mujeres.\n\nLos demás enfoques del mismo artículo son distintos:\n- El **generacional** atiende a las relaciones de poder entre grupos de edad.\n- El de **derechos humanos** reconoce a las personas como titulares de derechos.\n- El de **interculturalidad** reconoce el diálogo entre culturas y el respeto a las diferencias culturales.",
+ "usage": {
+  "input_tokens": 383,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1005,
+  "output_tokens_details": {
+   "thinking_tokens": 586
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 586,
+ "stop_reason": "end_turn"
+}

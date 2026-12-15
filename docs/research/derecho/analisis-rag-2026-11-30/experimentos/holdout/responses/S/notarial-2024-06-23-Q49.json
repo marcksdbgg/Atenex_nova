@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q49",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El artículo 333 del Código Civil peruano regula las causales de separación de cuerpos y divorcio, no de desheredación. La desheredación del cónyuge se rige por los artículos 744 y 746. La pregunta mezcla ambas figuras, pero la alternativa que no coincide con el texto del artículo 333 es la B.\n\n- **A)** La violencia física o psicológica sí es causal (art. 333, inc. 2).\n- **B)** El abandono injustificado de la casa conyugal es causal solo si dura **más de dos años continuos**, o si la suma de los períodos de abandono excede ese plazo (art. 333, inc. 5). Un año continuo no basta, así que esta situación no constituye causal.\n- **C)** El adulterio sí es causal (art. 333, inc. 1).\n- **D)** El atentado contra la vida del cónyuge sí es causal (art. 333, inc. 3).",
+ "usage": {
+  "input_tokens": 299,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 654,
+  "output_tokens_details": {
+   "thinking_tokens": 329
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 329,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q51",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Ley General de Sociedades (Ley N.º 26887), art. 115:** el aumento de capital se acuerda por la Junta General (o por el Directorio solo si el estatuto o la Junta le delegan la facultad, en los términos del art. 115 y del art. 114 sobre las modalidades). La competencia originaria sobre el aumento de capital es de la Junta.\n- **Art. 115 (aumento de capital):** exige que el acuerdo se adopte con los requisitos de convocatoria y quórum establecidos para la modificación del estatuto (arts. 126 y 127 LGS). Como regla, el aumento de capital implica una modificación estatutaria, que corresponde a la Junta General (art. 114, inc. 3, sobre las facultades de la Junta de modificar el estatuto y aumentar o reducir el capital).\n- **Art. 206 y ss. (Capital y aumentos en la sociedad anónima):** el aumento puede realizarse por nuevos aportes, por capitalización de créditos, de utilidades, de reservas, etc. No se limita a la capitalización de utilidades, lo que descarta D.\n- **Autorización judicial:** la LGS no la exige para aumentar el capital, lo que descarta B.\n- **Descarte de A:** el Directorio no tiene competencia exclusiva. Su intervención es solo por delegación (art. 115 LGS, última parte) y no es un requisito de validez cuando decide la Junta. Además, el accionista tendría derecho de suscripción preferente (art. 207 LGS), pero eso no cuestiona la competencia de la Junta.\n\nPor tanto, el acuerdo es válido si la Junta lo adoptó cumpliendo las reglas legales (convocatoria, quórum y mayorías) y estatutarias. La impugnación solo procedería por incumplimiento de esas reglas (art. 139 LGS), y no por la mera falta de intervención del Directorio.",
+ "usage": {
+  "input_tokens": 399,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 678,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

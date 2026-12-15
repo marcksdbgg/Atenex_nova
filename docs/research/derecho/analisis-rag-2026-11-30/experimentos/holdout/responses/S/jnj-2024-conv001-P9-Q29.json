@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:**\n- **Art. 336 del Código Civil:** el adulterio deja de ser causal de divorcio si el ofendido lo provoca, lo consiente o lo perdona. Mariela, al conocer la infidelidad, perdonó a Luis y siguió con él, de modo que la causal quedó sin efecto.\n- **Art. 339 del Código Civil:** la acción de divorcio por adulterio caduca a los seis meses de conocido el hecho, y en todo caso a los cinco años de producido. Mariela demandó unos 7 meses después de enterarse, es decir, fuera del plazo.\n- **Art. 427 del Código Procesal Civil:** la caducidad manifiesta podría haber llevado a declarar improcedente la demanda al calificarla. Aquí el juez la admitió y tramitó el proceso hasta sentencia. En ese estado no corresponde declararla improcedente ni inadmisible, porque la demanda ya fue calificada y el caso se resuelve sobre el fondo. Por eso la demanda se declara **infundada**, al no poder ampararse la causal por el perdón y el vencimiento del plazo.\n\nLa partida de nacimiento del hijo extramatrimonial acredita el adulterio, pero no subsana el perdón ni la caducidad.",
+ "usage": {
+  "input_tokens": 578,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1168,
+  "output_tokens_details": {
+   "thinking_tokens": 716
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 716,
+ "stop_reason": "end_turn"
+}

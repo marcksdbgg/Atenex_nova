@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q43",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **A es incorrecta.** Hacer imprescriptibles los delitos amplía el poder punitivo sin límite temporal, lo contrario de la intervención mínima o *ultima ratio*, que está implícita en el Art. IV del Título Preliminar del Código Penal.\n- **B es correcta.** La prescripción es un límite temporal al *ius puniendi* y se vincula con la seguridad jurídica, el plazo razonable y la proporcionalidad. El Art. VIII del Título Preliminar del Código Penal exige que la sanción sea proporcional al hecho. El Art. 200 de la Constitución (último párrafo) recoge la razonabilidad y proporcionalidad como criterios de actuación estatal. Una persecución indefinida, sin relación con la gravedad del delito ni con el paso del tiempo, puede resultar desproporcionada. Por eso el Art. 41 de la Constitución no establece la imprescriptibilidad para los delitos de corrupción, sino que **duplica el plazo de prescripción** en los delitos contra el patrimonio del Estado. El Art. 80 del Código Penal desarrolla ese régimen.\n- **C es incorrecta.** La imprescriptibilidad no asegura la celeridad procesal. Al eliminar el límite de tiempo, puede incluso fomentar procesos indefinidos, lo que choca con el plazo razonable del Art. 139.3 de la Constitución y del Art. I del Título Preliminar del Código Procesal Penal.\n- **D es incorrecta.** El principio de legalidad (Art. 2.24.d de la Constitución y Art. II del Título Preliminar del Código Penal) exige ley previa, escrita y estricta. No se \"garantiza\" con la imprescriptibilidad. Una aplicación retroactiva de esta, además, lo afectaría.",
+ "usage": {
+  "input_tokens": 347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1427,
+  "output_tokens_details": {
+   "thinking_tokens": 779
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 779,
+ "stop_reason": "end_turn"
+}

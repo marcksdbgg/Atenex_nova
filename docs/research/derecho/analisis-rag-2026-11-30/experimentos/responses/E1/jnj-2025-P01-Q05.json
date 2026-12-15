@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q05",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 427 del Código Penal peruano sanciona, en un mismo tipo penal, la falsificación (hacer en todo o en parte un documento falso o adulterar uno verdadero) y el uso del documento falso como si fuese legítimo. Cuando la misma persona falsifica el documento y luego lo usa, hay una sola afectación del bien jurídico, la fe pública y la seguridad del tráfico jurídico. Por eso no se aplican dos veces las penas del mismo artículo. Se trata de un concurso aparente de leyes penales: el uso posterior queda absorbido por la falsificación, por consunción o como acto posterior copenado. No hay concurso ideal ni real, porque no existen varios delitos autónomos, ni delito continuado, porque no hay una pluralidad de acciones que lesionen el mismo bien jurídico en ejecución de un plan unitario.\n\nNo cito un artículo del Código Penal que regule expresamente el concurso aparente. Esa figura se desarrolla por doctrina y jurisprudencia, y esta respuesta se apoya en el artículo 427.",
+ "usage": {
+  "input_tokens": 348,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1116,
+  "output_tokens_details": {
+   "thinking_tokens": 725
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 725,
+ "stop_reason": "end_turn"
+}

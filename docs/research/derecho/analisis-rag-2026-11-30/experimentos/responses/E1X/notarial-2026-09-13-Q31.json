@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q31",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La reducción de capital con devolución de aportes está regulada por la Ley General de Sociedades (Ley N.º 26887), en los artículos 215 a 220. El procedimiento es este:\n\n- **Publicidad (art. 218):** el acuerdo de reducción debe publicarse tres veces, con cinco días de intervalo entre cada aviso. Si la reducción implica devolver aportes, el acuerdo no puede ejecutarse sino después de 30 días contados desde la última publicación. Por eso no basta el acuerdo de la Junta ni su inscripción (descarta A).\n- **Oposición de acreedores (art. 219):** dentro de ese plazo, los acreedores pueden oponerse a la ejecución del acuerdo. La oposición es judicial y, mientras no se resuelva, no se puede devolver el aporte, salvo que se pague o se garantice el crédito. Para devolver los S/200.00, la sociedad debe esperar los 30 días sin que haya oposición judicial pendiente.\n\nLas demás alternativas no tienen respaldo legal:\n\n- **C:** la ley no exige la aprobación previa de todos los acreedores ni una cesión de créditos.\n- **D:** no se exige una nueva junta para ratificar el pago seis meses después.",
+ "usage": {
+  "input_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1360,
+  "output_tokens_details": {
+   "thinking_tokens": 913
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 913,
+ "stop_reason": "end_turn"
+}

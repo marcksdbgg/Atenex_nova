@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q21",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El artículo 1099 del Código Civil peruano fija tres requisitos de validez de la hipoteca:\n1. Que afecte el bien el propietario o quien esté autorizado para ello conforme a ley.\n2. Que asegure el cumplimiento de una obligación determinada o determinable.\n3. Que el gravamen sea de cantidad determinada o determinable y se inscriba en el registro de la propiedad inmueble.\n\n**Análisis de las alternativas:**\n\n- **B) Correcta.** El inciso 3 del art. 1099 CC exige que el gravamen tenga una cantidad determinada o determinable y que se inscriba. El monto debe constar en el asiento registral. Así se publicita frente a terceros hasta dónde responde el bien, en aplicación del principio de especialidad. Lo confirma el art. 1107 CC, según el cual la cobertura de la hipoteca se limita al monto del gravamen.\n\n- **A) Incorrecta.** La inscripción registral es constitutiva de la hipoteca (art. 1099 inc. 3 CC). La hipoteca no requiere desplazamiento posesorio y no se constituye por la posesión.\n\n- **C) Incorrecta.** Sí se exige legitimación para disponer. Solo puede gravar el bien el propietario o quien esté autorizado por ley (art. 1099 inc. 1 CC). Además, el art. 1106 CC prohíbe la hipoteca sobre bienes futuros.\n\n- **D) Incorrecta.** La ley no exige una obligación \"absolutamente determinada\". Basta que sea determinada o determinable (art. 1099 inc. 2 CC). Incluso se admite garantizar obligaciones futuras o eventuales (art. 1104 CC).",
+ "usage": {
+  "input_tokens": 332,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 980,
+  "output_tokens_details": {
+   "thinking_tokens": 369
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 369,
+ "stop_reason": "end_turn"
+}

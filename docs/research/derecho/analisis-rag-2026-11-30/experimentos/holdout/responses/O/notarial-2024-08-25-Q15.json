@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q15",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n\n- **Código Civil peruano, art. 88:** \"Ningún asociado tiene derecho por sí mismo a más de un voto.\" El voto en la asociación es personal e igualitario y no depende del monto aportado. Por eso X tiene un solo voto, igual que los demás asociados, sea cual sea su contribución al patrimonio. La asociación es una persona jurídica sin fines de lucro (art. 80 CC) y no tiene \"capital social\" que dé participaciones proporcionales, como sí ocurre en las sociedades reguladas por la Ley General de Sociedades.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) Incorrecta:** confunde la asociación con una sociedad mercantil. En la asociación no existe participación porcentual según el aporte (arts. 80 y 88 CC).\n- **B) Incorrecta:** el aporte no da preferencia para ser designado representante. La designación de directivos es competencia de la asamblea general (art. 86 CC), y cada asociado vota en igualdad de condiciones (art. 88 CC).\n- **D) Incorrecta:** al disolverse la asociación, el haber neto resultante de la liquidación no se reparte ni se devuelve a los asociados. Se entrega a las personas designadas en el estatuto (sin incluir a los asociados) o, a falta de designación, la Sala Civil de la Corte Superior lo aplica a fines análogos (art. 98 CC).",
+ "usage": {
+  "input_tokens": 480,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 594,
+  "output_tokens_details": {
+   "thinking_tokens": 84
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 84,
+ "stop_reason": "end_turn"
+}

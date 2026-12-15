@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q50",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación.** El reconocimiento notarial de la unión de hecho está regulado en el Título VIII de la Ley 26662, incorporado por la Ley 29560.\n\n- **Art. 45:** solo los convivientes pueden solicitar el reconocimiento ante notario.\n- **Art. 46:** la solicitud debe contener los nombres y las firmas de ambos convivientes, con su declaración expresa de que conviven. Es, por tanto, un trámite de mutuo acuerdo que exige que ambos estén vivos y presentes durante todo el procedimiento.\n- **Arts. 47 y 48:** el notario publica un extracto de la solicitud. Si alguien se opone, el notario debe suspender su actuación y remitir lo actuado al juez (art. 6 de la misma ley).\n- Por eso no procede el reconocimiento notarial post mortem. Si uno de los convivientes ha fallecido, o si no hay acuerdo, la declaración solo puede obtenerse en la vía judicial (art. 326 del Código Civil), en un proceso contencioso.\n\n**Descarte de las demás alternativas:**\n- **A:** la \"competencia indistinta\" del art. 1 de la Ley 26662 solo opera en asuntos no contenciosos y con el acuerdo de los interesados.\n- **C:** los actos procesales de la vía judicial y los procedimentales de la vía notarial no son los mismos.\n- **D:** describe una diferencia de vía procedimental, pero no la diferencia principal o sustantiva.\n- **E:** el proceso judicial sí admite contradicción, y en el procedimiento notarial cualquier oposición pone fin a la actuación del notario.",
+ "usage": {
+  "input_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 938,
+  "output_tokens_details": {
+   "thinking_tokens": 355
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 355,
+ "stop_reason": "end_turn"
+}

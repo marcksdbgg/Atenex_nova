@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q35",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa pregunta describe a un agente revelador, pero las alternativas versan sobre el proceso contencioso administrativo (TUO de la Ley 27584).\n\n- **B es correcta.** El art. 4 permite impugnar la actuación material sin acto que la sustente (inc. 3), la actuación material de ejecución que transgrede el ordenamiento (inc. 4) y el silencio, la inercia y cualquier otra omisión de la administración (inc. 2) [a1].\n- **A es incorrecta.** El control del Poder Judicial recae sobre las actuaciones de la administración \"sujetas al derecho administrativo\" (art. 1), no sobre \"todas\" sus actuaciones [a2]. La procedencia además exige cumplir los requisitos aplicables a cada caso (art. 4) [a1].\n- **C es incorrecta.** La competencia territorial se determina por el domicilio del demandado o el lugar donde se produjo la actuación impugnable, no por el domicilio del demandante [p14]. El pleno jurisdiccional también habla del domicilio de la entidad demandada o del lugar de la actuación o del silencio [p6].\n- **D es incorrecta.** El texto del art. 13 que se recuperó solo regula la legitimidad activa del titular de la situación jurídica y de la entidad pública facultada por ley [a4]. En los intereses difusos, la legitimación la tienen el Ministerio Público, el Defensor del Pueblo y cualquier persona natural o jurídica, no el alcalde ni el gobernador regional [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14202,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 811,
+  "output_tokens_details": {
+   "thinking_tokens": 269
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 269,
+ "stop_reason": "end_turn"
+}

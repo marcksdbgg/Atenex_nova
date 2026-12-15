@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv006-M30-Q33",
+ "text": "Respuesta: B\n\nEs una elección por descarte. B es la alternativa más coherente con el sistema, aunque su redacción es imprecisa, y ninguna norma dice expresamente qué debe evaluar el Fiscal.\n\n- **Por qué B.** La obligación alimentaria de los padres nace del vínculo de filiación (CC art. 235; CNA art. 92). El art. 402 inc. 6 del CC admite el ADN u otra prueba científica de igual o mayor certeza para acreditar la paternidad. La Ley 28457 (arts. 2 a 4, modificados por las Leyes 29821 y 30628) hace de ese examen el medio que resuelve la litis. Si el resultado es positivo, la oposición se declara infundada y se declara la paternidad. Si es negativo, la pretensión de alimentos es infundada. Por eso el Fiscal, que vela por el interés superior del niño y su derecho a la identidad, debe atender a que la paternidad cuestionada quede esclarecida.\n- **Reserva sobre la palabra «antes».** El art. 415 del CC permite fijar alimentos y luego pedir su cese si una prueba genética resulta negativa. La Ley 28457 también acumula la pretensión de alimentos con la de filiación. Por eso la exigencia de una paternidad «definitiva» previa a toda obligación es discutible.\n- **Por qué no A.** La mera negación de Carlos es solo el motivo por el que pide el ADN. No es un criterio que el Fiscal deba ponderar, y no enerva por sí sola el acta de nacimiento. Es la alternativa que más compite con B, porque la Ley 28457 art. 2 sí vincula la oposición con el ADN.\n- **Por qué no C.** Las circunstancias personales y económicas de Carlos solo sirven para fijar el monto de los alimentos (CC art. 481 y 235), no para decidir sobre el ADN.\n- **Por qué no D.** El historial de relaciones de Ana (la *exceptio plurium concubentium*) es irrelevante frente a una prueba científica que determina el vínculo biológico (CC art. 402 inc. 6).",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 28457 filiación judicial de paternidad extramatrimonial prueba de ADN oposición emplazado alimentos"
+   },
+   "chars": 7789
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "415"
+   },
+   "chars": 1014
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal de familia prueba de ADN proceso de alimentos paternidad cuestionada interés superior del niño"
+   },
+   "chars": 7756
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2151,
+  "cache_creation_input_tokens": 24497,
+  "cache_read_input_tokens": 16860
+ },
+ "usd": 0.0431,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

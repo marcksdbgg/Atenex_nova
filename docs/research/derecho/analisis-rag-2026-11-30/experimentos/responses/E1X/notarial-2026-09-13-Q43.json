@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q43",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- El Código Civil peruano, en el art. 724, enumera como herederos forzosos a los hijos y demás descendientes, a los padres y demás ascendientes, y al cónyuge o integrante sobreviviente de la unión de hecho. Los hermanos no figuran en esa lista. Christian solo puede ser heredero voluntario, y para eso necesita que Juan lo instituya en su testamento.\n- El art. 725 dispone que quien tiene cónyuge (o descendientes) solo puede disponer libremente hasta de un tercio de sus bienes. Los otros dos tercios son legítima (art. 723) y están reservados al cónyuge.\n- El art. 734 establece que la institución de heredero o legatario no puede perjudicar la legítima.\n\nPor eso:\n- **A es incorrecta**, porque Juan no puede disponer de la totalidad de su patrimonio al existir heredera forzosa.\n- **B es incorrecta**, porque la existencia de cónyuge no impide instituir heredero voluntario. Solo limita la porción disponible.\n- **D es incorrecta**, porque el testador puede instituir como heredero voluntario a cualquier persona, sea o no pariente.\n\nAunque Juan quiera dejarle a Christian el 50%, esa disposición excedería el tercio de libre disposición (art. 725). Solo sería válida hasta ese límite y el exceso sería reducible. Además, en la sociedad de gananciales la herencia de Juan solo comprende sus bienes propios y la mitad de los bienes sociales, una vez liquidada la sociedad.",
+ "usage": {
+  "input_tokens": 477,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1637,
+  "output_tokens_details": {
+   "thinking_tokens": 1080
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1080,
+ "stop_reason": "end_turn"
+}

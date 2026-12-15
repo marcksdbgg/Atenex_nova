@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q42",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- El Código Civil peruano regula la curatela de los mayores de edad incapaces en los artículos 564 y siguientes. El artículo 566 exige declaración judicial de interdicción para nombrar curador a las personas relativamente incapaces del artículo 44. Con la redacción vigente tras el D. Leg. 1384, ese artículo comprende a los pródigos, a quienes incurren en mala gestión, a los ebrios habituales, a los toxicómanos y a quienes sufren pena con interdicción civil. Cito el contenido de memoria, por lo que conviene verificar la numeración exacta de los incisos.\n- Los **pródigos (B)**, los que **incurren en mala gestión (C)** y los **ebrios habituales (D)** están entre esos supuestos. Por eso requieren interdicción judicial para que se les nombre curador.\n- Los **mayores de dieciséis y menores de dieciocho años (A)** también figuran como relativamente incapaces en el artículo 44, inciso 1. Sin embargo, son menores de edad y no se rigen por la curatela de mayores con interdicción. Su protección corresponde a la patria potestad o, en su defecto, a la tutela (artículos 502 y siguientes). Por eso esta opción no corresponde a los supuestos que requieren declaración judicial de interdicción para nombrar curador.",
+ "usage": {
+  "input_tokens": 256,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1980,
+  "output_tokens_details": {
+   "thinking_tokens": 1502
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1502,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q01",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLas partes pactaron expresamente que Carlos puede resolver el contrato si Antonio no paga una armada. Eso es una cláusula resolutoria expresa (art. 1430 CC), que permite resolver cuando una de las partes no cumple una prestación determinada \"establecida con toda precisión\". En ese caso la resolución opera de pleno derecho cuando la parte interesada comunica a la otra que quiere valerse de la cláusula [p21].\n\n- **Gravedad del incumplimiento (A):** no se exige en la cláusula resolutoria expresa, porque las partes ya valoraron el incumplimiento al pactarla [p21].\n- **Regla de las tres armadas (A):** el art. 1561 CC exige la falta de pago de tres armadas para pedir la resolución cuando no hay pacto, pero aquí las partes pactaron una cláusula específica [p3]. El pacto prevalece sobre la regla supletoria [conocimiento propio].\n- **Vía judicial (B):** no es necesaria, porque la resolución es extrajudicial [p22].\n- **Requerimiento previo de quince días (D):** corresponde a la resolución por intimación del art. 1429 CC, no a la cláusula resolutoria [p22].\n\nPor lo tanto, basta la comunicación a Antonio de que se resuelve el contrato en virtud de la cláusula pactada.",
+ "usage": {
+  "input_tokens": 17660,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 477,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn",
+ "latency_s": 3.6
+}

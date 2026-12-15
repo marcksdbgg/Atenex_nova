@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q05",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **A (correcta).** El Código Penal usa el concepto de documento en los delitos de falsedad documental (art. 427), pero no lo define. Solo equipara ciertos instrumentos a documento público en el art. 433 [a1][a2]. Por eso la doctrina acude a otras normas para definirlo.\n- **B (falsa).** El Código Procesal Civil define el documento en general como «todo escrito u objeto que sirve para acreditar un hecho» (art. 233). También define el documento público (art. 235) y el privado como el que no tiene las características del público (art. 236) [a3][a4][a5].\n- **C (falsa).** El Código Procesal Penal sí trata el tema en su art. 185, «Clases de documentos», que enumera lo que se considera documento: manuscritos, impresos, fotocopias, grabaciones y otros similares [a6]. Es una definición por enumeración, aunque no sea abstracta como la del CPC. Esta es la alternativa más discutible, pero la A es la que no admite duda.\n- **D (falsa).** La clasificación entre documento público y privado está en el Código Procesal Civil (arts. 235 y 236), no en el Código Penal [a4][a5].\n- **E (falsa).** La ley fija la distinción; no corresponde recurrir al Tribunal Constitucional [a4][a5].",
+ "usage": {
+  "input_tokens": 14033,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 742,
+  "output_tokens_details": {
+   "thinking_tokens": 277
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 277,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q53",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\nLa pregunta describe la **teoría de la equivalencia de condiciones** (*conditio sine qua non*), formulada por von Buri. Según esta teoría, todas las condiciones que concurren a producir el daño tienen el mismo valor causal. Basta suprimir mentalmente cualquiera de ellas para que el daño no se produzca, por lo que todas son igualmente \"causa\".\n\nPor qué no encajan las demás alternativas:\n- **A) Causa preponderante:** busca, entre todas las condiciones, la que tuvo mayor peso o influencia en el resultado.\n- **B) Causa eficiente:** elige la condición de mayor eficacia intrínseca para producir el daño.\n- **D) Causas inmediata y mediata:** distingue según la proximidad o el carácter directo del vínculo con el daño. No otorga igual valor a todas las condiciones.\n\n**Sustento normativo en el Perú (Código Civil de 1984):**\n- **Art. 1985:** en la responsabilidad extracontractual exige \"una relación de causalidad adecuada entre el hecho y el daño producido\". Adopta así la **causalidad adecuada**, no la equivalencia de condiciones.\n- **Art. 1321:** en la responsabilidad por inejecución de obligaciones, la indemnización comprende los daños que sean \"consecuencia inmediata y directa\" de la inejecución.\n\nEs decir, el ordenamiento peruano no acoge la equivalencia de condiciones, pero esta es la teoría doctrinal que corresponde a la definición planteada.",
+ "usage": {
+  "input_tokens": 247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 723,
+  "output_tokens_details": {
+   "thinking_tokens": 185
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 185,
+ "stop_reason": "end_turn"
+}

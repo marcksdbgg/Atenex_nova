@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q40",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **Hechos:** el caso corresponde al artículo 122-B del CP, que sanciona cualquier afectación psicológica, cognitiva o conductual contra una mujer o integrantes del grupo familiar en los contextos del artículo 108-B. Lucila fue agredida por su ex conviviente, en un contexto de violencia familiar [a1].\n- **Por qué no es la B:** la agresión \"leve\" sí se tipifica en el artículo 122-B. Este tipo comprende justamente las lesiones de menos de diez días de asistencia o descanso y la afectación psicológica que no califica como daño psíquico [a1].\n- **Por qué no es la C:** la lista \"psicológica, cognitiva o conductual\" no limita el tipo a esos dos ámbitos. El Acuerdo Plenario del X Pleno Jurisdiccional señala que la ausencia de referencia a la esfera afectiva o emocional no es una exclusión, sino una \"omisión superable\" [p4].\n- **Por qué no es la A:** el artículo 124-B dice que la afectación psicológica, cognitiva o conductual se determina por pericia u otro elemento probatorio objetivo similar, sin someterse a la equivalencia del daño psíquico [a2][p2]. No exige que la acusación precise un subtipo de afectación, y que la pericia no lo haya precisado no significa que no exista afectación.\n- **Por qué sí es la D:** según la Guía de evaluación psicológica forense citada en el Acuerdo Plenario, la afectación psicológica comprende signos y síntomas que dependen de la personalidad, el afrontamiento y el entorno, y pueden interferir en todas las áreas del funcionamiento psicosocial [p9]. Por eso no se reduce a un listado sintomatológico. La pericia que halló indicadores compatibles con violencia familiar y maltrato psicológico basta, y no procede el sobreseimiento.",
+ "usage": {
+  "input_tokens": 14471,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 997,
+  "output_tokens_details": {
+   "thinking_tokens": 329
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 329,
+ "stop_reason": "end_turn"
+}

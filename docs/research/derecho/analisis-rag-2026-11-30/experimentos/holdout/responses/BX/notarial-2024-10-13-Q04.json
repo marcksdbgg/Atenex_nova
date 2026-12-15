@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q04",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **A) Incorrecta.** El protesto no es obligatorio para ambos títulos. En los títulos sujetos a protesto puede incluirse la cláusula \"sin protesto\", que libera al tenedor de esa formalidad [a1]. En el cheque, la falta de pago también puede acreditarse con la constancia del banco girado, que sustituye al protesto [p21]. Además, los cheques de gerencia, garantizados y de viajero no requieren protesto [p7][p18][p12].\n- **B) Incorrecta.** El cheque no admite aceptación, pero el art. 180 de la Ley 27287 (cuyo texto aparece truncado en [p3]) dispone, según recuerdo, que toda mención de aceptación \"se considera no puesta\". Es decir, la cláusula simplemente se tiene por no escrita y no priva al cheque de sus efectos cambiarios [conocimiento propio]. La pérdida de efectos cambiarios solo se prevé para otros supuestos, como la recepción del cheque a sabiendas de que se infringe la prohibición de emitirlo, endosarlo o transferirlo en garantía (art. 178.3) [p3].\n- **C) Incorrecta.** El art. 176.1 c) admite expresamente el cheque \"al portador\" [p20]. En cambio, la letra de cambio se emite a la orden, de modo que la afirmación de que no se admite ninguno de los dos títulos al portador es falsa [conocimiento propio].\n- **D) Correcta.** Como A, B y C son incorrectas, la única alternativa válida es \"Ninguna de las otras alternativas es correcta\".",
+ "usage": {
+  "input_tokens": 14151,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1131,
+  "output_tokens_details": {
+   "thinking_tokens": 566
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 566,
+ "stop_reason": "end_turn"
+}

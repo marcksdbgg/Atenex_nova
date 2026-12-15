@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q50",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Norma aplicable.** El Decreto Legislativo N.° 1106, de lucha eficaz contra el lavado de activos (modificado por el D. Leg. N.° 1249), regula las conductas de Roxana:\n\n- **Art. 1 (conversión y transferencia):** depositar el dinero en cuentas de terceros.\n- **Art. 2 (ocultamiento y tenencia):** adquirir, recibir y mantener en su poder el dinero y el inmueble.\n- **Art. 3 (transporte y traslado):** conducta conexa del mismo régimen.\n\nEstos artículos exigen que el agente actúe respecto de bienes **\"cuyo origen ilícito conoce o debía presumir\"**. El delito es **doloso**: basta el dolo directo o el dolo eventual, que es lo que recoge la fórmula \"debía presumir\". En consecuencia, debe probarse que Roxana conocía, o estaba en condiciones de conocer o presumir, el origen ilícito del dinero (por ejemplo, el pago en efectivo, la informalidad del cliente o los depósitos a terceros). Ese conocimiento puede acreditarse mediante **prueba indiciaria**, según el art. 10 del D. Leg. 1106, el Acuerdo Plenario N.° 3-2010/CJ-116 y la Sentencia Plenaria Casatoria N.° 1-2017/CIJ-433.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) Incorrecta.** Recibir honorarios no exime de responsabilidad si el abogado conoce o debía presumir el origen ilícito. Además, aquí la conducta excede el ejercicio profesional: Roxana realizó depósitos a terceros y compró un inmueble a pedido del cliente.\n- **B) Incorrecta.** No existe lavado de activos culposo. La imprudencia no es suficiente.\n- **C) Incorrecta.** El origen ilícito objetivo del dinero es necesario, pero no suficiente. Falta el elemento subjetivo, el dolo, y castigar solo por el resultado objetivo vulneraría el principio de responsabilidad subjetiva del art. VII del Título Preliminar del Código Penal, que proscribe la responsabilidad objetiva.",
+ "usage": {
+  "input_tokens": 457,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 983,
+  "output_tokens_details": {
+   "thinking_tokens": 192
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 192,
+ "stop_reason": "end_turn"
+}

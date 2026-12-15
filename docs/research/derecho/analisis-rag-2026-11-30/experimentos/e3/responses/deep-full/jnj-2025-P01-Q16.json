@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2025-P01-Q16",
+ "text": "Respuesta: C\n\nEl punto decisivo es qué tipo de razonamiento justifica apartarse del trato uniforme que da una misma norma. Ni el texto de la norma ni la finalidad de la norma explican esa decisión. Lo que la explica es la igualdad material, que corrige la generalidad de la regla según las circunstancias concretas de los grupos. Esa es la función de la equidad.\n\n- **Igualdad material.** El art. 2.2 de la Constitución reconoce la igualdad y prohíbe la discriminación. El Tribunal Constitucional (STC 00048-2004-PI/TC, f. 61) y el Tercer Pleno Casatorio Civil (Cas. 4664-2010-Puno) la entienden así: se trata igual a los iguales y distinto a los diferentes, siempre que la diferencia obedezca a razones objetivas y razonables.\n- **Naturaleza de las cosas.** El art. 103 de la Constitución permite diferenciar \"por la naturaleza de las cosas\" y no \"por las diferencias de las personas\". Una condición estructural de exclusión es una diferencia de la primera clase.\n- **Papel del juez.** El art. VI del Título Preliminar del CPC (socialización del proceso) manda al juez evitar que las desigualdades afecten el resultado. Eso confirma que el juez ajusta la solución al caso concreto y no se limita a aplicar la regla general.\n\nDescarto las otras alternativas por estas razones:\n- **A (literal).** El juez se aparta del trato uniforme que da el tenor de la norma.\n- **B (dogmático).** El caso no se resuelve con construcciones doctrinales, sino con la situación fáctica de los grupos.\n- **D (teleológico).** Es la alternativa más defendible, porque la igualdad sustantiva podría verse como finalidad de la norma. Pero el enunciado describe una corrección del efecto desigual de una regla general en el caso concreto, y eso es equidad. Esta elección se apoya en el enunciado y en mi criterio, porque las fuentes no resuelven directamente entre C y D.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "razonamiento por equidad juez trato diferenciado igualdad material grupo históricamente excluido"
+   },
+   "chars": 7946
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "interpretación teleológica finalidad de la norma igualdad sustancial acción afirmativa Tribunal Constitucional"
+   },
+   "chars": 7568
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1272,
+  "cache_creation_input_tokens": 16013,
+  "cache_read_input_tokens": 9293
+ },
+ "usd": 0.0546,
+ "latency_s": 10.3,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

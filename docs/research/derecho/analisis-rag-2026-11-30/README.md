@@ -1,7 +1,68 @@
-# Análisis del RAG tras el benchmark de exámenes: traspaso (2026-11-30)
+# Análisis del RAG tras el benchmark de exámenes (2026-11-30 → 2026-12-15)
 
-**Estado.** Incompleto. El trabajo se detuvo a mitad por pedido del usuario: se había lanzado por error desde una sesión del repo de A&B. Aquí queda todo lo producido para continuarlo en una sesión de este repo.
-**No hay todavía diagnóstico final ni plan.** Lo que sigue son notas parciales; cada cifra indica si está verificada.
+**Estado.** Completo (`Verified` en las mediciones; `Implemented` en el producto). El siguiente paso está en
+[`plan-corpus-privados.md`](plan-corpus-privados.md) (`Planned`).
+
+## Resultado en una línea
+
+Hay un conjunto reservado de 1 031 ítems nunca vistos, con la clave sellada hasta congelar las respuestas. En él,
+Atenex final acierta el **83,6 %**, frente al **78,7 %** de Sonnet solo (+4,95 pp, p < 10⁻⁶) y al **82,4 %** de Opus
+solo (+1,3 pp, no demostrado). Ficha de catálogo: [`../resultados/41-atenex-final-razonamiento-y-holdout.md`](../resultados/41-atenex-final-razonamiento-y-holdout.md).
+
+## Mapa de la carpeta, en orden de lectura
+
+| Qué | Dónde | Estado |
+|---|---|---|
+| Diagnóstico causal y plan (con actualizaciones) | [`diagnostico-y-plan.md`](diagnostico-y-plan.md) | Verified / Planned |
+| Forense de los 58 errores del benchmark | [`forense/informe-forense.md`](forense/informe-forense.md) | Verified |
+| Arquitectura y tiempos del pipeline | [`pipeline/informe-arquitectura.md`](pipeline/informe-arquitectura.md) | Verified |
+| Estado del arte (informe y revisión de sus 43 afirmaciones) | [`sota/informe-sota.md`](sota/informe-sota.md), [`sota/revision-fuentes.md`](sota/revision-fuentes.md) | Verified |
+| Estado del arte actualizado (2026-12) | [`sota/actualizacion-2026-12.md`](sota/actualizacion-2026-12.md) | Verified |
+| Fase 1: E1, E2, E4 (razonamiento y juez de citas) | [`experimentos/README.md`](experimentos/README.md) | Verified |
+| E3 sobre los 424 ítems (RAG + razonamiento + contrato v3, voto y ruta profunda) | [`experimentos/e3/README.md`](experimentos/e3/README.md) | Verified (desarrollo) |
+| Auditoría del producto y cambios P0/P1 en `backend/` | [`producto/auditoria-producto.md`](producto/auditoria-producto.md) | Implemented |
+| Ampliación del corpus (585 documentos oficiales, 14 124 pasajes) | [`corpus-ext/README.md`](corpus-ext/README.md) | Implemented |
+| **Medición final en el conjunto reservado** | [`experimentos/holdout/README.md`](experimentos/holdout/README.md) | **Verified** |
+| Cómo seguir: Atenex como capa para cualquier LLM sobre corpus privados | [`plan-corpus-privados.md`](plan-corpus-privados.md) | Planned |
+
+## Lo que cambió en el producto (P0/P1, `backend/`)
+
+Lo verificado:
+- 696 pruebas unitarias pasan.
+- `ruff` está limpio.
+- `mypy` solo da los 2 errores previos de `colpali_adapter.py`.
+
+Lo que no se ha verificado:
+- Ningún servicio vivo.
+- Las cifras de exactitud salen del arnés, no del endpoint.
+
+Cambios:
+
+- **LLM:** esfuerzo y `max_output_tokens` por llamada. Por defecto: `xhigh` para responder, `high` para el borrador y
+  `low` para reformular.
+  - Riesgo operativo: el timeout del cliente es de 120 s, y con `max_tokens` de 32k puede cortar respuestas.
+- **Contrato v3:** evidencia primero y conocimiento propio marcado, que queda exento del modo estricto. El contrato v2
+  sigue siendo el predeterminado.
+- **Índice estructural:** segmentación por artículo, extracción y resolución de citas (norma, número), catálogo de
+  normas, puerto e implementación en SQLite, más `scripts/build_structural_index.py`. Incluye el flujo borrador → artículos.
+- **Recuperación por perfil:**
+  - el router manda las preguntas jurídicas a `factual_local`;
+  - fusión RRF con pesos iguales y facetas apagadas en legal-pe;
+  - BM25 en castellano con `Modifier.IDF`;
+  - denso de 768-d;
+  - reranker por perfil con ventanas;
+  - chunking que no parte artículos.
+
+## Gasto en la API
+
+- **Fase 1:** USD 4,30.
+- **E3:** 23,06.
+- **Conjunto reservado:** 57,63.
+- **Total del proyecto:** 161,54 de un tope acumulado de 170 (`../execution-progress-v2.json`).
+
+Las secciones siguientes son el traspaso original y se conservan como registro (`Historical`); sus «hallazgos parciales» quedan superados por esos informes.
+
+**Estado original.** Incompleto. El trabajo se detuvo a mitad por pedido del usuario: se había lanzado por error desde una sesión del repo de A&B.
 
 ## 1. El encargo
 

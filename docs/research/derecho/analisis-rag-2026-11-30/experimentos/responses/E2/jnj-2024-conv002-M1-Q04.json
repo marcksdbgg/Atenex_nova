@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q04",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 173 de la Constitución Política del Perú establece que, en caso de delito de función, los miembros de las Fuerzas Armadas y de la Policía Nacional están sometidos **al fuero respectivo** (el militar policial) y al Código de Justicia Militar. No los somete al fuero civil. Por eso la alternativa A altera el texto constitucional y no corresponde a la competencia del fuero privativo militar.\n\nLas demás alternativas reproducen literalmente el mismo artículo 173:\n- **B:** Las disposiciones del Código de Justicia Militar no se aplican a civiles, salvo en los delitos de traición a la patria y terrorismo que la ley determine.\n- **C:** La casación ante la Corte Suprema prevista en el artículo 141 solo procede cuando se imponga la pena de muerte.\n- **D:** Quienes infringen las normas del Servicio Militar Obligatorio también están sometidos al Código de Justicia Militar.",
+ "usage": {
+  "input_tokens": 391,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 642,
+  "output_tokens_details": {
+   "thinking_tokens": 295
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 295,
+ "stop_reason": "end_turn"
+}

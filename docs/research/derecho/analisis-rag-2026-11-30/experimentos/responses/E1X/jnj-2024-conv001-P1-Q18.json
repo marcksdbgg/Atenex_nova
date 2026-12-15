@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q18",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Bernardo Buendía no se limita a ocupar el bien. Opone su posesión, derivada de un arrendamiento, al derecho de propiedad inscrito de Ana Aliaga. Su título proviene de un tercero cuyo derecho luego fue anulado. Para que esa adquisición se mantenga frente al titular inscrito, solo podría ampararse en la fe pública registral, regulada en el **artículo 2014 del Código Civil**.\n\nEse artículo protege al tercero que adquiere de buena fe, a título oneroso, de quien aparece en el registro con facultades para otorgar el derecho, y que inscribe su propio derecho. La buena fe se presume, pero cae si se prueba que el tercero conocía la inexactitud del registro.\n\nEn el caso, la protección no opera por dos razones:\n- La demanda de nulidad estaba anotada antes de la fecha cierta del contrato de arrendamiento.\n- Se probó que el demandado conocía la nulidad del derecho de su arrendador.\n\nPor eso carece de título que justifique su posesión.\n\nLas demás alternativas fallan por lo siguiente:\n- **A** es incorrecta: si el poseedor quiere oponer su derecho a un propietario con título inscrito, sí necesita ampararse en la fe registral.\n- **B** es incorrecta: la validez del documento privado no le da oponibilidad frente al titular inscrito, y menos si hay mala fe.\n- **D** es incorrecta: la reivindicación (**art. 923 del Código Civil**) exige, además del título, que el demandado no tenga un derecho oponible que justifique su posesión.",
+ "usage": {
+  "input_tokens": 669,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1638,
+  "output_tokens_details": {
+   "thinking_tokens": 1068
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1068,
+ "stop_reason": "end_turn"
+}

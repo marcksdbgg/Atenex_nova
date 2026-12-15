@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q22",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:**\n- El art. 1 de la Convención de las Naciones Unidas contra el Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas (Viena, 1988), ratificada por el Perú, define \"bienes\" como los activos de cualquier tipo: corporales o incorporales, muebles o inmuebles, tangibles o intangibles, y los documentos o instrumentos legales que acrediten la propiedad u otros derechos sobre ellos.\n- Los arts. 1 y 2 del Decreto Legislativo N.° 1106 (conversión, transferencia, ocultamiento y tenencia) se refieren a \"dinero, bienes, efectos o ganancias\" de origen ilícito. Esos términos se interpretan con la amplitud de la Convención, es decir, como todo objeto, material o inmaterial, con valor económico. Esa es la línea de la doctrina y de la jurisprudencia peruana sobre el objeto material del lavado de activos.\n\n**Por qué descarto las demás:**\n- **B** es incorrecto porque la posibilidad de incorporar el bien al tráfico comercial no es el único requisito. Además, el tipo penal también sanciona el ocultamiento y la tenencia.\n- **C** es incorrecto porque el concepto penal no se limita al Código Civil. Es autónomo y más amplio, y proviene de la Convención.\n- **D** es incorrecto porque la norma especial no enumera los bienes de manera taxativa. Usa una fórmula abierta, por lo que no se puede excluir otros conceptos, como el societario, que ayuden a identificar bienes y derechos.",
+ "usage": {
+  "input_tokens": 402,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 929,
+  "output_tokens_details": {
+   "thinking_tokens": 354
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 354,
+ "stop_reason": "end_turn"
+}

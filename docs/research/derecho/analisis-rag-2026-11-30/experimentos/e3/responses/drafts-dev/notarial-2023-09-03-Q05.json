@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q05",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Legitimidad para obrar.** La reivindicación es la acción del propietario no poseedor contra el poseedor no propietario (arts. 923 y 927 del Código Civil). El tercero ya posee el predio y, además, no acredita propiedad alguna: alega una compra sin documento. No es el titular de la pretensión que plantea. Por eso carece de legitimidad para obrar, y la demanda es improcedente según el art. 427 inc. 1 del Código Procesal Civil.\n\n- **Interés para obrar.** El tercero está en posesión del bien, por lo que no necesita la tutela judicial reivindicatoria. Además, no agotó la conciliación extrajudicial previa. En Piura es obligatoria, y la exige el art. 6 de la Ley 26872, modificada por el D. Leg. 1070. No concurrió a la invitación de Oscar y tampoco tramitó su propia solicitud. Sin el requisito de procedibilidad, la demanda es improcedente por manifiesta falta de interés para obrar (art. 427 inc. 2 CPC y art. 6 de la Ley 26872). Esta última norma dispone expresamente esa consecuencia.\n\nPor tanto, la demanda no será admitida porque al tercero le faltan ambos presupuestos: legitimidad e interés para obrar.",
+ "usage": {
+  "input_tokens": 642,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1420,
+  "output_tokens_details": {
+   "thinking_tokens": 952
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 952,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q40",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\n**Por qué A es correcta.** El art. 12 del Código Penal dispone que «el agente de infracción culposa es punible en los casos expresamente establecidos por la ley». Sin embargo, los tipos culposos (p. ej., art. 111 homicidio culposo y art. 124 lesiones culposas) no describen la conducta prohibida. Se limitan a sancionar a quien causa el resultado «por culpa». Por eso la doctrina y la jurisprudencia peruana los consideran **tipos penales abiertos**. El juez debe completarlos determinando cuál era el deber objetivo de cuidado exigible en el caso concreto y si el agente lo infringió. La infracción de ese deber es el núcleo del injusto culposo.\n\n**Por qué las demás son incorrectas**\n\n- **B:** La infracción del deber de cuidado no convierte al delito culposo en un delito de omisión propia. Puede cometerse por acción o por omisión. Los delitos de omisión propia son tipos específicos que sancionan no realizar una acción ordenada (p. ej., art. 126 omisión de socorro).\n- **C:** Ocurre lo contrario. El menor grado de rebelión contra el ordenamiento sí implica menor intensidad de ilicitud y de culpabilidad. Por ello el delito culposo se sanciona solo excepcionalmente (art. 12) y con penas menores que el doloso.\n- **D:**\n  - La distinción no se basa en el «hombre medio», sino en si el propio agente previó o no el resultado.\n  - Es falso que el ordenamiento no sancione estos supuestos. Ambas modalidades se castigan como culpa (art. 12) en los tipos que la prevén.\n- **E:** En el delito preterintencional la acción inicial es **dolosa** y el resultado más grave es **culposo**. Por ejemplo, las lesiones seguidas de muerte del art. 121, último párrafo, que exige que el agente «pudo prever» el resultado. Además, el dolo nunca se presume, porque el art. VII del Título Preliminar del Código Penal proscribe toda forma de responsabilidad objetiva.",
+ "usage": {
+  "input_tokens": 589,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 908,
+  "output_tokens_details": {
+   "thinking_tokens": 160
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 160,
+ "stop_reason": "end_turn"
+}

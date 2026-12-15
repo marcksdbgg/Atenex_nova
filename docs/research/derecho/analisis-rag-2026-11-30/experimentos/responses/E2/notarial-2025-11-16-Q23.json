@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q23",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\nLa doctrina reconoce tres funciones de los principios generales del Derecho:\n\n1. **Informadora o creadora:** inspiran al legislador en la creación de nuevas normas (corresponde a la alternativa D, que no es la interpretativa).\n2. **Interpretativa:** orientan al operador jurídico para desentrañar el sentido de la norma. Entre varias lecturas posibles, debe preferirse la que mejor se ajuste a los principios. Esto corresponde a la alternativa A.\n3. **Integradora:** cubren los vacíos o deficiencias de la ley.\n\n**Sustento normativo en el Perú:**\n\n- **Constitución Política, art. 139, inc. 8:** consagra el principio de no dejar de administrar justicia por vacío o deficiencia de la ley; en tal caso se aplican los principios generales del derecho y el derecho consuetudinario.\n- **Código Civil, Título Preliminar, art. VIII:** establece que los jueces no pueden dejar de administrar justicia por defecto o deficiencia de la ley y que, en tales casos, deben aplicar los principios generales del derecho.\n\nEstas normas reconocen expresamente la función integradora. La función interpretativa no está definida en un artículo específico; se deriva de su vínculo con estas normas y de la jurisprudencia del Tribunal Constitucional, que exige interpretar las normas conforme a la Constitución y a sus principios.\n\n**Descarte de las demás alternativas:**\n\n- **B:** traducir principios de otros sistemas jurídicos no es una función de los principios generales.\n- **C:** deducir nuevos principios a partir de los originales tampoco lo es.\n- **D:** describe la función informadora o creadora, no la interpretativa.\n- **E:** no procede, porque la alternativa A es correcta.",
+ "usage": {
+  "input_tokens": 295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 791,
+  "output_tokens_details": {
+   "thinking_tokens": 160
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 160,
+ "stop_reason": "end_turn"
+}

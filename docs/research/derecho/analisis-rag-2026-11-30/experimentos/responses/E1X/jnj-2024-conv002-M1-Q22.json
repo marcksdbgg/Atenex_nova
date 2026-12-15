@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q22",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El antejuicio político está regulado en los artículos 99 y 100 de la Constitución Política del Perú de 1993. El artículo 99 señala que corresponde a la Comisión Permanente acusar ante el Congreso a los altos funcionarios, entre ellos los congresistas, por infracción de la Constitución y por los delitos cometidos en el ejercicio de sus funciones. Esto procede durante el cargo y hasta cinco años después de haber cesado en él.\n\nEl artículo 100 dispone que, si el Congreso aprueba una resolución acusatoria de contenido penal, el Fiscal de la Nación formula denuncia ante la Corte Suprema y el Vocal Supremo Penal abre la instrucción. Sin esa resolución acusatoria no puede iniciarse el proceso penal. El Reglamento del Congreso (art. 89) desarrolla este procedimiento.\n\nLas demás alternativas son incorrectas:\n- **B)** No se exige haber dejado el cargo. El antejuicio procede mientras el funcionario ejerce el cargo y hasta cinco años después.\n- **C)** Los indicios suficientes no sustituyen la resolución acusatoria del Congreso.\n- **D)** La denuncia constitucional no es exclusiva del agraviado. La puede presentar cualquier congresista, el Fiscal de la Nación o cualquier persona que se considere agraviada (Reglamento del Congreso, art. 89).",
+ "usage": {
+  "input_tokens": 612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1351,
+  "output_tokens_details": {
+   "thinking_tokens": 841
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 841,
+ "stop_reason": "end_turn"
+}

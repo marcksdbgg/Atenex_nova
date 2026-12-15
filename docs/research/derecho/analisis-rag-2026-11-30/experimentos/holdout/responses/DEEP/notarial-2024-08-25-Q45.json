@@ -1,0 +1,44 @@
+{
+ "case_id": "notarial-2024-08-25-Q45",
+ "text": "Respuesta: C\n\nLa regla está en el artículo 97 del TUO del Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP/SN), titulado «Inoponibilidad de la cancelación». Lo verifiqué en el texto del Compendio SUNARP y en el TUO. Dice: «La cancelación de las inscripciones y anotaciones preventivas no perjudica al tercero amparado en lo establecido por el artículo 2014 del Código Civil. Tampoco perjudicará la inscripción de los títulos pendientes cuya prioridad registral sea anterior al asiento cancelatorio».\n\n- **Primera regla:** lo cancelado no perjudica al tercero de buena fe que adquiere a título oneroso y cuyo derecho inscribe (art. 2014 CC). Esto descarta la opción A.\n- **Segunda regla:** tampoco perjudica a los títulos pendientes cuya prioridad sea anterior al asiento de cancelación. Es coherente con el principio de prioridad del art. 2016 CC. Esto descarta B y D, que dicen que sí los perjudica.\n- **La opción C** reproduce ambas reglas.\n\nEl enunciado de la pregunta (\"la información contenida en las inscripciones... canceladas\") no es literal respecto del texto que encontré, pero el sentido es el mismo.\n\nEl análisis B recordaba la regla con «posterior», y eso es erróneo. El texto del artículo 97 dice «anterior».",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento General de los Registros Públicos cancelación información inscripciones anotaciones preventivas canceladas no perjudica al tercero artículo 2014 títulos pendientes prioridad anterior asiento de cancelación"
+   },
+   "chars": 8104
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "\"La información contenida en las inscripciones y anotaciones preventivas que han sido canceladas\" no perjudica"
+   },
+   "chars": 8103
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "efectos de la cancelación publicidad registral inscripciones canceladas no perjudican títulos pendientes prioridad anterior asiento de cancelación Reglamento del Servicio de Publicidad Registral"
+   },
+   "chars": 8084
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 97 inoponibilidad de la cancelación TUO Reglamento General de los Registros Públicos modificación información canceladas no perjudican inscripciones anotaciones títulos pendientes"
+   },
+   "chars": 8087
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2419,
+  "cache_creation_input_tokens": 30959,
+  "cache_read_input_tokens": 62338
+ },
+ "usd": 0.057,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

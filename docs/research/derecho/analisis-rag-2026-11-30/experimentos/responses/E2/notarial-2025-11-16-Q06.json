@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q06",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: E\n\n**Justificación:**\n\n- **Código Civil, art. 2013 (modificado por la Ley 30313).** Establece que el contenido del asiento registral se presume cierto y produce todos sus efectos mientras no se rectifique en sede registral o se declare su invalidez por el órgano judicial o arbitral mediante resolución o laudo firme. Es la consagración legal del principio de legitimación.\n- **TUO del Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP-SN), Título Preliminar, art. VII.** Reitera que los asientos registrales se presumen exactos y válidos, producen todos sus efectos y legitiman al titular registral para actuar conforme a ellos, mientras no se rectifiquen o se declare judicialmente su invalidez.\n\n**Consecuencias:**\n- El titular inscrito queda legitimado para actuar judicial y extrajudicialmente según lo que el asiento publica.\n- La presunción recae sobre la existencia y titularidad del derecho inscrito, no sobre los hechos.\n- Es una presunción *iuris tantum*, es decir, relativa: admite prueba en contrario mediante rectificación o declaración de invalidez.\n\n**Descarte de las demás alternativas:**\n- **A:** describe los principios de prioridad y oponibilidad (arts. 2016 y 2022 CC).\n- **B:** describe el principio de tracto sucesivo (art. 2015 CC).\n- **C:** alude al principio de legalidad (art. 2011 CC). Además, su consecuencia es falsa, porque la inscripción no convalida actos nulos (art. 2013 CC) y sí puede cuestionarse judicialmente.\n- **D:** corresponde al principio de especialidad y a la publicidad, no a la legitimación.",
+ "usage": {
+  "input_tokens": 604,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 863,
+  "output_tokens_details": {
+   "thinking_tokens": 242
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 242,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M15-Q31",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa inviolabilidad del domicilio admite excepción en el caso de flagrante delito o muy grave peligro de su perpetración. Si no hay mandato judicial, nadie puede ingresar al domicilio ni efectuar registros, salvo en esos supuestos [a1]. El artículo 214.1 del CPP repite la regla: el Fiscal solicita el allanamiento \"fuera de los casos de flagrante delito o de peligro inminente de su perpetración\". Además, los motivos del ingreso sin orden judicial deben constar detalladamente en el acta [a2][p13].\n\nEn el caso, la discoteca clandestina estaba funcionando el día del operativo, con menores consumiendo alcohol y drogas y venta de licor y drogas. Eso es un delito en ejecución, es decir, flagrancia. Por eso no se necesitaba autorización judicial.\n\nLas demás alternativas no se sostienen:\n- **A:** los actos de seguimiento y comprobación previos no implican ingreso al domicilio, así que no requieren autorización judicial [conocimiento propio].\n- **C:** la excepción constitucional por flagrancia no exige el permiso de los padres ni de los ocupantes [a1].\n- **D:** la ley no condiciona el ingreso en flagrancia a una \"orden de operaciones\" policial. El operativo lo dispone y dirige el Fiscal junto con la Policía, y la Policía deja actas detalladas [p4].",
+ "usage": {
+  "input_tokens": 15345,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 958,
+  "output_tokens_details": {
+   "thinking_tokens": 455
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 455,
+ "stop_reason": "end_turn"
+}

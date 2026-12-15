@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q36",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Derecho de propiedad y reivindicación.** El art. 923 del Código Civil faculta a María a usar, disfrutar, disponer y reivindicar su bien. El art. 927 establece que la acción reivindicatoria es imprescriptible. Si se confirma la invasión, corresponde restituirle el área ocupada.\n\n- **Edificación invasora.** El art. 944 regula la construcción que invade parcialmente suelo ajeno:\n  - Si el invasor actuó de buena fe y el dueño no se opuso, puede adquirir el área ocupada pagando su valor.\n  - Si actuó de mala fe, se aplica el art. 943. Este permite al propietario exigir la demolición, es decir, la reposición al estado anterior, a costa del invasor, más la indemnización de daños y perjuicios.\n\n  María se opone y pide la demolición y la restitución. Por eso no procede imponerle la venta forzosa del área (alternativa B) ni un derecho de uso sobre la extensión (alternativa D).\n\n- **Indemnización.** Si la invasión le causó daños, como la limitación del uso y disfrute de su terreno, procede repararlos según los arts. 943 y 1969 del Código Civil.\n\n**Por qué C y no A:** la alternativa C es la más completa. Comprende la restitución del terreno a su estado original, lo que implica retirar la parte invasora. Además permite la eventual reparación de los daños. La alternativa A solo ordena la demolición.",
+ "usage": {
+  "input_tokens": 571,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1016,
+  "output_tokens_details": {
+   "thinking_tokens": 496
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 496,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q51",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El **artículo 1755 del Código Civil peruano** define el contrato de prestación de servicios así: *\"Por la prestación de servicios se conviene que éstos o su resultado sean proporcionados por el **prestador** al **comitente**.\"*\n\n- El **prestador** es el **deudor** del servicio, porque está obligado a proporcionarlo.\n- El **comitente** es el **acreedor** del servicio, porque tiene derecho a recibirlo (y, por lo general, debe pagar la retribución).\n\nLas demás alternativas son incorrectas:\n\n- **A** invierte los roles.\n- **C** usa \"prestidigitador\", término ajeno al derecho.\n- **D** usa \"prestante\", que no figura en la regulación del Código Civil.",
+ "usage": {
+  "input_tokens": 296,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 352,
+  "output_tokens_details": {
+   "thinking_tokens": 85
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 85,
+ "stop_reason": "end_turn"
+}

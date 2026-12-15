@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q34",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n- Los beneficios sociales (CTS, vacaciones truncas, gratificaciones truncas, etc.) son derechos ya devengados. No se pierden por un despido por falta grave ni por abandono, así que la A es incorrecta. Tampoco se pagan el último día de labores, por lo que la B también es incorrecta.\n- La liquidación de beneficios sociales debe pagarse dentro de las 48 horas del cese. Este plazo proviene de la normativa de CTS (D. Leg. 650, TUO aprobado por D.S. 001-97-TR) y de la Ley 9463. No pude confirmar con certeza el número exacto de artículo de este plazo.\n- Vencido ese plazo, el **interés legal laboral** se devenga de forma automática. El **artículo 3 del Decreto Ley 25920** establece que corre desde el día siguiente al incumplimiento hasta el pago efectivo, sin necesidad de que el trabajador lo exija judicial ni extrajudicialmente, ni de que pruebe daño alguno. Por eso la D es incorrecta.\n- La salvedad de las utilidades es coherente con la regla: su pago se rige por el D. Leg. 892, y la participación en utilidades tiene su propia regulación de intereses, distinta del régimen general de la Ley 25920. Esto es lo que me llevó a elegir la C.",
+ "usage": {
+  "input_tokens": 583,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2349,
+  "output_tokens_details": {
+   "thinking_tokens": 1865
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1865,
+ "stop_reason": "end_turn"
+}

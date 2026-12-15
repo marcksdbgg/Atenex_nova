@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q37",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento normativo:** El artículo 1 del TUO de la Ley del IGV e ISC (D.S. N.º 055-99-EF) establece que el IGV grava:\n- a) la venta en el país de bienes muebles;\n- b) la prestación o utilización de servicios en el país;\n- c) los contratos de construcción;\n- d) la primera venta de inmuebles que realicen los constructores de los mismos;\n- e) la importación de bienes.\n\nLa alternativa B coincide con los incisos d) y e).\n\n**Por qué las demás son incorrectas:**\n- **A)** El IGV no grava todas las ventas de inmuebles. Solo grava la primera venta hecha por el constructor (art. 1, inc. d). Las ventas posteriores de inmuebles no están gravadas, salvo que sean habituales según el reglamento.\n- **C)** Los contratos de construcción sí están gravados (art. 1, inc. c). Las exportaciones, en cambio, no se gravan: el artículo 33 de la misma ley las deja fuera del impuesto y reconoce el saldo a favor del exportador, y el Apéndice II regula las operaciones que se consideran exportación.\n- **D)** La transferencia de predios urbanos o rústicos no está gravada como regla general. Solo lo está la primera venta del constructor, y el IGV no alcanza la transferencia de terrenos sin edificar.",
+ "usage": {
+  "input_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 788,
+  "output_tokens_details": {
+   "thinking_tokens": 305
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 305,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q32",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- **Imputabilidad restringida.** El artículo 22 del Código Penal permite reducir prudencialmente la pena cuando el agente tiene más de 65 años al momento de la infracción. Mariano tenía 66 años al cometer los hechos en 2022, así que entra en ese supuesto [a1].\n- **Exclusiones.** Las exclusiones del artículo 22 (organización criminal, violación sexual, sicariato, extorsión, secuestro, robo agravado, tráfico ilícito de drogas, terrorismo, delitos con pena no menor de 25 años o cadena perpetua, etc.) no alcanzan al peculado. El peculado agravado tiene pena de 8 a 15 años, muy por debajo de ese umbral [a1][p2]. Las modificaciones de la Ley 32330 (2025) son posteriores a la fecha del examen y no cambian este razonamiento. Por tanto, es imputable relativo.\n- **Prescripción.** El artículo 81 reduce a la mitad los plazos de prescripción cuando el agente tenía menos de 21 o más de 65 años al tiempo del hecho. No distingue por tipo de delito ni por la calidad de funcionario [a2][p17]. El Acuerdo Plenario 1 señala además que no hay excepción a la aplicación del artículo 81 [p8]. La duplicación del artículo 80 para delitos de funcionarios contra el patrimonio del Estado no impide esta reducción [a3].",
+ "usage": {
+  "input_tokens": 14328,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1863,
+  "output_tokens_details": {
+   "thinking_tokens": 1347
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1347,
+ "stop_reason": "end_turn"
+}

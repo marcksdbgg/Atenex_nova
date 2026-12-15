@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q31",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación (Nuevo Código Procesal Constitucional, Ley 31307):**\n\n- **Procede el amparo contra resoluciones judiciales firmes.** El **art. 9** lo admite cuando la resolución vulnera de forma manifiesta la tutela procesal efectiva, que incluye el debido proceso, la defensa y la prueba. Por eso la **B** es incorrecta: este amparo no necesita estar previsto en las normas laborales, porque su base está en el Código Procesal Constitucional y en el **art. 200.2 de la Constitución**.\n\n- **Los derechos laborales son materia de amparo.** El **art. 44** protege, entre otros, la libertad de trabajo y los derechos laborales constitucionales. Por eso la **A** es incorrecta: la materia laboral no está excluida. El límite es otro: el juez constitucional no actúa como \"cuarta instancia\" ni vuelve a valorar la prueba ordinaria, como la suficiencia de la declaración de la víctima. Solo verifica si hubo una afectación constitucional manifiesta, por ejemplo una motivación arbitraria o una vulneración de la presunción de inocencia.\n\n- **No hay estación probatoria.** El **art. 12** establece que en los procesos constitucionales no existe etapa probatoria. Solo se admiten pruebas que no requieren actuación, salvo las que el juez considere indispensables. Por eso la **D** es incorrecta.\n\nEn consecuencia, el amparo sí puede revisar temas laborales con relevancia constitucional, pero sin etapa probatoria.",
+ "usage": {
+  "input_tokens": 492,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1157,
+  "output_tokens_details": {
+   "thinking_tokens": 606
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 606,
+ "stop_reason": "end_turn"
+}

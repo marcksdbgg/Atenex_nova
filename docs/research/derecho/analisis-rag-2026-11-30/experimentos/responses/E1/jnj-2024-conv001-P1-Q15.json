@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q15",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:**\n\n- **Art. 950 del Código Civil.** La usucapión de inmueble exige posesión continua, pacífica y pública como propietario durante 10 años. El plazo se reduce a 5 años solo si median justo título y buena fe. Luisa López poseyó de julio de 2018 a agosto de 2023, es decir, 5 años. No se menciona justo título, y la buena fe tampoco se mantuvo, como se explica a continuación. El plazo aplicable es entonces el de 10 años, que no se cumplió.\n\n- **Arts. 906 y 907 del Código Civil.** La buena fe cesa desde que el poseedor conoce que posee un bien ajeno o es citado en juicio. La Comunidad la demandó por desalojo por ocupación precaria en agosto de 2020, de modo que desde esa fecha la posesión ya no era de buena fe.\n\n- **Art. 1996 inc. 3 del Código Civil.** La citación con la demanda interrumpe la prescripción. Así, el plazo corrido hasta agosto de 2023 no basta.\n\n- **Art. 89 de la Constitución.** Las tierras de las comunidades campesinas son imprescriptibles, lo que refuerza la conclusión.\n\n- **Art. 923 del Código Civil.** La Comunidad probó su derecho de propiedad, que es lo que exige la reivindicación. Luisa López no acreditó un título oponible válido, de modo que corresponde confirmar la sentencia que declaró fundada la demanda.\n\n**Por qué no las otras:**\n\n- **B)** Declarar infundada la demanda exigiría que la usucapión fuera válida, y no lo es.\n- **C)** En un proceso de reivindicación la Sala no puede anular otro proceso. Esa vía corresponde a una acción distinta, como la nulidad de cosa juzgada fraudulenta del art. 178 del Código Procesal Civil.\n- **D)** No hace falta anular la sentencia, porque la Sala puede corregir la motivación y confirmar el fallo.\n\nEsta alternativa es la que mejor se ajusta a lo planteado, aunque la preferencia entre A y B admite discusión.",
+ "usage": {
+  "input_tokens": 730,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1986,
+  "output_tokens_details": {
+   "thinking_tokens": 1231
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1231,
+ "stop_reason": "end_turn"
+}

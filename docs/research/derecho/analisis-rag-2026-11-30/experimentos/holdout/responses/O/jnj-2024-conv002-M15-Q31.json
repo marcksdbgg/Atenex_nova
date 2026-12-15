@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M15-Q31",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación**\n\n- **Constitución Política del Perú, art. 2, inciso 9:** garantiza la inviolabilidad del domicilio. Nadie puede ingresar en él sin autorización de quien lo habita o sin mandato judicial, **salvo flagrante delito o muy grave peligro de su perpetración**. En el caso, la fiscalía había verificado previamente que en la casa se realizaba la fiesta clandestina con suministro de drogas y alcohol a menores. Por tanto, se configuraba un supuesto de flagrancia o de muy grave peligro de perpetración, que habilita el ingreso sin orden judicial.\n\n- **Código Procesal Penal (D. Leg. 957):**\n  - **Art. 259:** define la flagrancia, que permite la intervención inmediata.\n  - **Art. 214.1:** exige la orden judicial de allanamiento solo \"fuera de los supuestos de flagrante delito o de peligro inminente de su perpetración\".\n\n- **Código Penal:**\n  - **Art. 296:** tipifica la promoción o favorecimiento del tráfico ilícito de drogas.\n  - **Art. 297:** agrava la pena cuando la droga se vende o suministra a menores de edad.\n\n  Se trata, por tanto, de un delito grave en plena comisión, lo que justifica la intervención fiscal-policial inmediata.\n\n**Por qué se descartan las demás alternativas**\n\n- **A:** las acciones de seguimiento o verificación previa no requieren autorización judicial.\n- **C:** la flagrancia exceptúa tanto el mandato judicial como el consentimiento de quien habita el inmueble.\n- **D:** la Constitución no condiciona el ingreso en flagrancia a la existencia de una orden de operaciones policial. Esta es solo un documento interno de planificación.",
+ "usage": {
+  "input_tokens": 697,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 844,
+  "output_tokens_details": {
+   "thinking_tokens": 211
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 211,
+ "stop_reason": "end_turn"
+}

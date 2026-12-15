@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q29",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLuis fue designado Juez Supernumerario del Juzgado de Familia, de modo que es magistrado y funcionario público según el art. 425 inc. 6 [a4]. El expediente de tenencia estaba sometido a su conocimiento. Luis solicitó a Carlos S/ 2000 tras decirle que la pretensión no procedería, pero que \"lo ayudaría\". Es decir, pidió la ventaja con el fin de influir en la decisión del proceso, y Carlos la aceptó entregándole S/ 500.\n\nEsa conducta corresponde al art. 395 del Código Penal, cohecho pasivo específico. Su segundo párrafo sanciona al Magistrado, Árbitro, Fiscal, Perito o Miembro de Tribunal Administrativo que solicita, directa o indirectamente, donativo, promesa o cualquier otra ventaja con el fin de influir en la decisión de un asunto sometido a su conocimiento. La pena es de 8 a 15 años de prisión [a1][p7].\n\nLas demás alternativas no encajan por estas razones:\n- El cohecho pasivo propio (art. 393) y el impropio (art. 394) son tipos generales para funcionarios y servidores públicos [a2][a3]. Se desplazan por el tipo especial del magistrado, que tiene una pena mayor.\n- El \"cohecho pasivo genérico\" no corresponde a ninguna figura del Código Penal para este supuesto; el único \"genérico\" es el cohecho activo (art. 397) [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15312,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 703,
+  "output_tokens_details": {
+   "thinking_tokens": 166
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 166,
+ "stop_reason": "end_turn"
+}

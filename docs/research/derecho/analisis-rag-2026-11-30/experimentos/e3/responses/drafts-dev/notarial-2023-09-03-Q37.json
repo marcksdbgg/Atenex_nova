@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q37",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 1985 del Código Civil peruano establece que la indemnización comprende las consecuencias que deriven de la acción u omisión generadora del daño, incluyendo el lucro cesante, el daño a la persona y el daño moral. Además, debe existir una relación de causalidad adecuada entre el hecho y el daño producido.\n\nLa alternativa C reproduce casi literalmente esa fórmula. La A omite el daño moral. La B y la D enumeran categorías que no coinciden con el texto del artículo: la B omite el daño a la persona, y la D omite el daño moral.",
+ "usage": {
+  "input_tokens": 322,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 348,
+  "output_tokens_details": {
+   "thinking_tokens": 135
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 135,
+ "stop_reason": "end_turn"
+}

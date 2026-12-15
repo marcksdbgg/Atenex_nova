@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q60",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Función.** Las anotaciones preventivas por deudas impagas (embargos en forma de inscripción, medidas cautelares, demandas) aseguran la efectividad de derechos de crédito. Estos derechos, por sí mismos, no son inscribibles ni tienen eficacia real. Su resultado depende de un procedimiento en curso, que puede ser:\n- **judicial**: embargo en forma de inscripción (Código Procesal Civil, arts. 642 y 656);\n- **administrativo**: ejecución coactiva tributaria (Código Tributario, art. 118) o no tributaria (Ley 26979, art. 33).\n\n**Características.**\n- **Temporalidad.** El TUO del Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP-SN), art. 64, las define como asientos \"provisionales y transitorios\". Su finalidad es reservar la prioridad y advertir de una eventual modificación del derecho inscrito. Caducan o se convierten en inscripción definitiva.\n- **Accesoriedad.** Dependen del crédito y del proceso que garantizan. El art. 65 del mismo Reglamento enumera los supuestos anotables, entre ellos embargos y demandas.\n- **Eficacia limitada.** No otorgan derecho real ni cierran la partida. El titular puede seguir disponiendo del bien, pero el adquirente queda sujeto al resultado del proceso, por la prioridad registral (Código Civil, art. 2016) y la oponibilidad (Código Civil, art. 2012).\n\n**Por qué se descartan las demás:**\n- **A** es incorrecta porque la anotación no otorga derechos reales, no es perpetua ni principal.\n- **B** invierte función y características.\n- **C** es incorrecta porque la anotación no es constitutiva ni cierra la partida.\n- **E** es incorrecta porque la anotación no es un mecanismo de dación en pago ni tiene rango hipotecario negociable.",
+ "usage": {
+  "input_tokens": 673,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1017,
+  "output_tokens_details": {
+   "thinking_tokens": 329
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 329,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q31",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento: Ley General de Sociedades, Ley N.° 26887**\n\n- **Artículo 217 (publicidad):** el acuerdo de reducción de capital debe publicarse tres veces, con cinco días de intervalo entre cada aviso.\n- **Artículo 218 (ejecución):** la reducción que implique devolver aportes a los accionistas solo puede ejecutarse después de treinta días contados desde la última publicación del aviso. Este plazo protege a los acreedores, porque la devolución disminuye el patrimonio que respalda sus créditos.\n- **Artículo 219 (oposición):** dentro de esos treinta días, el acreedor cuyo crédito no esté adecuadamente garantizado puede oponerse judicialmente. Si lo hace, la ejecución se suspende hasta que la sociedad pague el crédito o lo garantice a satisfacción del juez. Es una protección judicial y no exige el consentimiento de los acreedores.\n- **Artículos 220 y 221:** el acuerdo se eleva a escritura pública y se inscribe en el Registro.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A** es incorrecta porque la devolución no puede ser inmediata. Debe respetarse el plazo de oposición de treinta días.\n- **C** es incorrecta porque la ley no exige la aprobación de todos los acreedores ni un contrato de cesión de créditos. Solo les reconoce un derecho de oposición.\n- **D** es incorrecta porque la ley no exige una junta ratificatoria ni un plazo de seis meses.",
+ "usage": {
+  "input_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 874,
+  "output_tokens_details": {
+   "thinking_tokens": 321
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 321,
+ "stop_reason": "end_turn"
+}

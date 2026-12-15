@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q39",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- La Ley 30424, en su texto vigente tras el Decreto Legislativo 1352 (2017) y la Ley 30835 (2018), regula la responsabilidad administrativa de las personas jurídicas por delitos. Su art. 1 incluye expresamente el lavado de activos entre ellos. Ese texto actual sustituyó al original, que solo cubría el cohecho activo transnacional.\n- Tras las modificaciones posteriores, entre ellas el Decreto Legislativo 1544 (2023), el art. 1 remite a los delitos de cohecho (arts. 384, 397, 397-A y 398 del Código Penal), colusión, tráfico de influencias, lavado de activos (arts. 1 a 4 del Decreto Legislativo 1106), financiamiento del terrorismo y otros delitos.\n- Según el art. 3, las personas jurídicas responden por delitos cometidos en su nombre o por su cuenta y en su beneficio, directo o indirecto, por socios, directores, administradores, representantes legales o apoderados. También responden por los cometidos por quienes actúan bajo su autoridad o control, cuando el hecho fue posible porque se incumplieron los deberes de supervisión y control.\n- En el caso, el dinero ilícito proviene de la corrupción de Artidoro (cohecho pasivo). Lucrecia lo canaliza hacia \"Mivan S.A.\" y \"Rutas S.A.\", que son empresas de fachada con los hijos como socios. Esa conducta puede constituir conversión, transferencia u ocultamiento, es decir, lavado de activos. Por tanto, la ley es aplicable si hay vinculación con alguna modalidad de ese delito.\n\n**Por qué no las otras:**\n\n- A es falsa, porque la Ley 30424 establece precisamente esa responsabilidad.\n- B es falsa, porque el lavado de activos sí está comprendido en el art. 1.\n- C es falsa. El art. 27 del Código Penal (actuar en lugar de otro) regula la responsabilidad penal de la persona natural que actúa como órgano o representante. No excluye la responsabilidad administrativa de la persona jurídica prevista en la Ley 30424.",
+ "usage": {
+  "input_tokens": 771,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 772,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

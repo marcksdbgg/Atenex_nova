@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q36",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento normativo:** el artículo 10 del Decreto Legislativo Nro. 1106 (texto modificado por el D. Leg. 1249) establece que el lavado de activos es un delito autónomo. Por ello, para investigarlo y procesarlo no es necesario que las actividades criminales que produjeron el dinero, los bienes, efectos o ganancias:\n- hayan sido descubiertas,\n- estén sometidas a investigación o proceso judicial, ni\n- hayan sido previamente objeto de prueba o condena.\n\n**Aplicación al caso:** Marco obtuvo dinero de la usura, un delito que genera ganancias ilegales. Luego lo convirtió en dos casas de lujo para evitar su decomiso, lo que configura actos de conversión y transferencia de los arts. 1 y 2 del D. Leg. 1106. Como el mismo autor del delito previo realiza el lavado (autolavado), la autonomía del delito permite investigarlo sin que la usura haya sido denunciada, descubierta o sentenciada.\n\n**Descarte de las demás alternativas:**\n- A, B y C exigen requisitos (descubrimiento, denuncia de las víctimas o condena previa) que el art. 10 descarta expresamente.",
+ "usage": {
+  "input_tokens": 684,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 867,
+  "output_tokens_details": {
+   "thinking_tokens": 429
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 429,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q14",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El caso describe la adulteración de un documento verdadero, que es una modalidad de falsificación material prevista en el **art. 427 del Código Penal peruano** (delito contra la fe pública, Título XIX, Capítulo III, \"Falsificación de documentos\"). El tipo sanciona a quien \"hace, en todo o en parte, un documento falso o adultera uno verdadero que pueda dar origen a derecho u obligación o servir para probar un hecho, con el objeto de utilizarlo como si fuera legítimo\". Exige además que \"de su uso pueda resultar algún perjuicio\". El segundo párrafo sanciona también el uso del documento falso o falsificado.\n\nEl elemento central es que la alteración sea fraudulenta e idónea para menoscabar la confianza en el documento como medio de prueba y producir efectos jurídicos. Es decir, que el documento pueda originar un derecho u obligación o servir para probar un hecho. Por eso C es la correcta.\n\nLas demás alternativas fallan por estas razones:\n- **A)** Presentarlo ante una entidad pública no es un elemento del tipo. Solo configura el uso del documento.\n- **B)** El art. 427 exige un perjuicio **potencial** (\"pueda resultar\"), no un perjuicio económico efectivo. Se trata de un delito de peligro.\n- **D)** La firma de un funcionario público no es necesaria. La pena se agrava según la naturaleza pública o privada del documento, pero no depende de esa firma.\n\nSi en el caso se tratara de insertar declaraciones falsas en un instrumento público, correspondería analizar la falsedad ideológica del art. 428 del Código Penal. Aun así, el criterio de idoneidad para afectar la fe pública y producir efectos jurídicos sigue siendo el eje del análisis.",
+ "usage": {
+  "input_tokens": 355,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1160,
+  "output_tokens_details": {
+   "thinking_tokens": 526
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 526,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q36",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** según el **artículo 415 del Código Civil peruano** (modificado por la Ley N.° 28439), fuera de los supuestos del artículo 402 (declaración judicial de paternidad extramatrimonial), el hijo extramatrimonial puede reclamar una pensión alimenticia, hasta los 18 años, a quien tuvo relaciones sexuales con la madre durante la época de la concepción. Si al cumplir esa edad no puede mantenerse por incapacidad física o mental, la pensión continúa.\n\nPor tanto, en el proceso de **hijo alimentista** no se prueba la paternidad ni la filiación. Por eso se descartan las alternativas B y C, que corresponden a un proceso de filiación extramatrimonial (arts. 402 CC y Ley N.° 28457). Lo que debe acreditarse es solo el **trato sexual con la madre en el período de la concepción**. Ese período se determina conforme al **artículo 362 del CC**, que lo presume en los primeros 121 días de los 300 anteriores al nacimiento.\n\nEl mismo artículo 415 permite al demandado (Félix) pedir la prueba de ADN u otra de igual o mayor certeza científica. Si el resultado es negativo, queda exento de la obligación alimentaria. Además, conforme al **artículo 417 del CC**, esta obligación alimentaria no genera vínculo de filiación.",
+ "usage": {
+  "input_tokens": 575,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 876,
+  "output_tokens_details": {
+   "thinking_tokens": 384
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 384,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q38",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** La alternativa B reproduce la regla del Código Civil peruano de 1984 que prohíbe a quienes administran bienes ajenos, por ley o por acto de autoridad pública, adquirir derechos reales sobre esos bienes. Cito de memoria el artículo 1366 para esta regla y no estoy completamente seguro de la numeración, así que conviene verificarlo en el texto del Código.\n\nLas demás alternativas son falsas:\n\n- **A) Falsa.** El artículo 1359 establece que no hay contrato mientras las partes no estén conformes sobre todas sus estipulaciones, aunque la discrepancia sea secundaria. La discrepancia no se integra al contrato como condición suspensiva.\n- **C) Falsa.** El artículo 1370 dispone que la rescisión se declara judicialmente, pero que los efectos de la sentencia se retrotraen al momento de la celebración del contrato, no al de la interposición de la demanda.\n- **D) Falsa.** Los artículos 1392 a 1396 regulan las cláusulas generales de contratación. El artículo 1393 dispone que estas son aprobadas por la autoridad administrativa, no por el Congreso de la República, y no son de obligatorio cumplimiento para todas las entidades públicas.",
+ "usage": {
+  "input_tokens": 392,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2363,
+  "output_tokens_details": {
+   "thinking_tokens": 1912
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1912,
+ "stop_reason": "end_turn"
+}

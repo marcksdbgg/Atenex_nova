@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q26",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Según el artículo 608 del Código Procesal Civil, la medida cautelar solicitada antes de iniciado el proceso corresponde al mismo juez que sería competente para conocer la demanda de fondo. Una vez iniciado el proceso, la dicta el juez que conoce el principal. Esto responde al principio de que la competencia cautelar sigue a la del proceso principal. Por eso no hay un juez \"cautelar\" separado, ni se atiende al domicilio del demandado (C) o a una regla especial de cuantía (D).\n\nCito el artículo 608 de memoria y no pude verificar su texto exacto. Mi elección de A se apoya en esa lectura.\n\nLa alternativa B es incorrecta porque no basta un juez \"del mismo rango\": debe ser el juez competente para la demanda de fondo.",
+ "usage": {
+  "input_tokens": 350,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1913,
+  "output_tokens_details": {
+   "thinking_tokens": 1620
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1620,
+ "stop_reason": "end_turn"
+}

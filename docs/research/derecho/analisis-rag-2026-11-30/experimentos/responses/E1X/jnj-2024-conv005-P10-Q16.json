@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q16",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Las modalidades formativas laborales (aprendizaje, prácticas preprofesionales y profesionales, capacitación laboral juvenil, pasantía, etc.) se rigen por la **Ley N.º 28518, Ley sobre Modalidades Formativas**, y su Reglamento (D.S. N.º 007-2005-TR). Según sus artículos iniciales (arts. 2 y 3, que cito de memoria), son convenios con finalidad formativa y no un contrato de trabajo. Por eso quedan fuera del régimen laboral, es decir, son un régimen laboral excluido. Quien las cumple recibe una subvención económica y no una remuneración, y no se le aplican los derechos laborales del régimen común, como CTS o gratificaciones, salvo los beneficios que la propia ley le reconoce.\n\nLas otras alternativas no se sostienen:\n- **A y B:** No son un régimen laboral especial ni se rigen por el régimen común de la actividad privada (D. Leg. 728). Solo si el convenio se desnaturaliza, por ejemplo cuando se asignan labores ajenas a la formación, se reconoce una relación laboral común. Eso es lo que se discute en el caso del practicante.\n- **D:** Es falsa, porque las prácticas no se limitan a estudiantes universitarios. También pueden realizarlas estudiantes de institutos, centros de educación técnico-productiva y otros, y existen prácticas profesionales para egresados.",
+ "usage": {
+  "input_tokens": 530,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2288,
+  "output_tokens_details": {
+   "thinking_tokens": 1769
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1769,
+ "stop_reason": "end_turn"
+}

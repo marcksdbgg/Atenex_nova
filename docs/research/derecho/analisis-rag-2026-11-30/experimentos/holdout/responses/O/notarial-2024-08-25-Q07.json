@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q07",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma aplicable:** Código Civil peruano, artículo 1138, que regula la teoría del riesgo en las obligaciones de dar bien cierto.\n\n**Por qué D es correcta.** En los tres supuestos de pérdida del bien que regula el artículo 1138, la consecuencia común es que la obligación del deudor queda resuelta:\n- **Pérdida por culpa del deudor (inc. 1):** la obligación queda resuelta. El acreedor deja de estar obligado a la contraprestación y el deudor debe indemnizar.\n- **Pérdida por culpa del acreedor (inc. 3):** la obligación queda resuelta, pero el deudor conserva el derecho a la contraprestación, si la hubiere.\n- **Pérdida sin culpa de las partes (inc. 5):** la obligación queda resuelta y el deudor pierde el derecho a la contraprestación. Rige el principio *res perit debitori*.\n\nLo que cambia según quién tenga la culpa es el destino de la contraprestación y la indemnización, no la resolución de la obligación del deudor.\n\n**Por qué las demás son incorrectas:**\n- **A:** El artículo 1138 se aplica solo a las obligaciones de dar bien cierto. En las de bien incierto rige el principio *genus nunquam perit*: el género no perece, por lo que no cabe hablar de pérdida del bien debido mientras no se individualice.\n- **B:** Si la pérdida ocurre sin culpa de las partes, el deudor pierde el derecho a la contraprestación (art. 1138, inc. 5).\n- **C:** Si la pérdida ocurre por culpa del deudor, su obligación sí queda resuelta, aunque queda sujeto a indemnizar (art. 1138, inc. 1).",
+ "usage": {
+  "input_tokens": 406,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 937,
+  "output_tokens_details": {
+   "thinking_tokens": 318
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 318,
+ "stop_reason": "end_turn"
+}

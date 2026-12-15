@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q03",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La negociación incompatible está tipificada en el **artículo 399 del Código Penal peruano**, dentro de los delitos contra la administración pública cometidos por funcionarios públicos (Capítulo II, Título XVIII). La conducta consiste en que el funcionario o servidor público se interese indebidamente, de forma directa, indirecta o mediante acto simulado, en provecho propio o de tercero, por un contrato u operación en el que interviene por razón de su cargo.\n\n- **Es un delito especial propio.** Solo puede ser autor quien tiene la cualidad de funcionario o servidor público, y esa cualidad fundamenta la punibilidad. No existe un tipo común equivalente para particulares. Los particulares solo pueden responder como partícipes (extraneus).\n- **Es un delito de infracción de deber.** Lo que se castiga es la vulneración del deber especial de imparcialidad y probidad que el cargo impone al funcionario, y no el dominio del hecho. Es la lectura que sigue la doctrina nacional, basada en Roxin y Jakobs, y la jurisprudencia de la Corte Suprema.\n\nLas demás opciones quedan descartadas. B y C son incorrectas porque el delito no es común, ya que exige la cualidad de funcionario. D es incorrecta porque no es un delito especial impropio, que supone un tipo común de referencia, y porque tampoco se rige por el dominio del hecho.",
+ "usage": {
+  "input_tokens": 206,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 777,
+  "output_tokens_details": {
+   "thinking_tokens": 272
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 272,
+ "stop_reason": "end_turn"
+}

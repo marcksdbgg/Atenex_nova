@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q38",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 88 de la Constitución Política del Perú de 1993 establece que \"la ley puede fijar los límites y la extensión de la tierra según las peculiaridades de cada zona\". Esta norma habilita expresamente al legislador para fijar límites y extensiones a la propiedad agraria, lo que incluye establecer extensiones máximas, y para diferenciarlos por zonas (Costa, Sierra, Selva).\n\nLas otras alternativas no se sostienen por estas razones:\n- **B:** La disposición faculta a fijar límites, no a declarar que no existen. Aunque la norma es facultativa, esta no es la lectura que el texto sustenta.\n- **C:** El artículo 88 admite límites distintos según las peculiaridades de cada zona, así que la ley sí puede fijar límites más bajos en la Costa que en la Sierra.\n- **D:** El artículo 88 no excluye a la Selva, por lo que la ley sí puede fijar límites allí.",
+ "usage": {
+  "input_tokens": 321,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 795,
+  "output_tokens_details": {
+   "thinking_tokens": 446
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 446,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q38",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 1997, inciso 3 del Código Civil establece que queda sin efecto la interrupción de la prescripción cuando \"el proceso fenece por abandono\" [a7]. El artículo 439, inciso 2 del TUO del Código Procesal Civil dice lo mismo: queda sin efecto la interrupción cuando se produce el abandono del proceso [p11]. El artículo 354 del TUO precisa el efecto: declarado el abandono, la prescripción interrumpida por el emplazamiento sigue transcurriendo, como si la interrupción no se hubiese producido [p3].\n\nLas demás alternativas no se ajustan a esas normas:\n- A) La interrupción no queda suspendida hasta que se reanude el proceso. El abandono la deja sin efecto, y el plazo sigue corriendo [a7][p3].\n- C) No corresponde. El abandono pone fin al proceso, y no se \"interrumpe hasta que se reanude la acción\" [a8].\n- D) El abandono no genera la caducidad del derecho. Pone fin al proceso sin afectar la pretensión [a8]. Solo si se declara por segunda vez entre las mismas partes y por la misma pretensión se extingue el derecho [a8].",
+ "usage": {
+  "input_tokens": 14276,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 429,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

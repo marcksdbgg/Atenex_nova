@@ -1,0 +1,30 @@
+{
+ "case_id": "notarial-2024-06-23-Q01",
+ "text": "Respuesta: A\n\nLa alternativa A es la incorrecta, porque contradice el texto del DS 012-2006-JUS. Esa norma desarrolla el art. 34 de la Ley de la Garantía Mobiliaria (Ley 28677), y verifiqué su texto con la herramienta de búsqueda.\n\n- **A (incorrecta):** el art. 1, literal d), dice que los instrumentos del Registro Notarial «se extenderán respetando el orden de la estructura de datos de los Formularios aprobados por la SUNARP». El notario no tiene libertad sobre ese orden.\n- **B (correcta):** el mismo art. 1, literal d), permite que contengan, «adicionalmente, los pactos especiales que acuerden las partes contratantes».\n- **C (correcta):** el art. 2 limita la calificación de los pactos especiales «únicamente» a lo necesario para adecuar el instrumento al antecedente registral o completar el tracto sucesivo, «sin que ello implique la evaluación del acto constitutivo o generador del acto inscribible».\n- **D (correcta):** el art. 1, literal a), dispone que la apertura del Registro Especial «deberá ser comunicada por el Notario Público ante el Colegio de Notarios correspondiente». Por eso el Análisis A se equivoca al elegir D.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Registro Notarial de garantías y otras afectaciones sobre bienes muebles apertura comunicar Colegio de Notarios"
+   },
+   "chars": 8289
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "instrumentos notariales respetando el orden de la estructura de datos de los Formularios aprobados por la SUNARP pactos especiales"
+   },
+   "chars": 8174
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 714,
+  "cache_creation_input_tokens": 22225,
+  "cache_read_input_tokens": 15131
+ },
+ "usd": 0.0329,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

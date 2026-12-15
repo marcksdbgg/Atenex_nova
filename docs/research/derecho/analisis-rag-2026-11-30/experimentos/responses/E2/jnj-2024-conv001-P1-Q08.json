@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q08",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Por qué B es correcta.** En el derecho peruano, que un concepto sea remunerativo no lo hace automáticamente computable para todos los beneficios. Cada beneficio tiene su propia regla de cómputo, y en general se exige además que el pago sea regular o periódico.\n\n- **Definición de remuneración:** el art. 6 del TUO del D. Leg. 728 (LPCL, D.S. 003-97-TR) define como remuneración todo lo que el trabajador recibe por sus servicios, en dinero o en especie y de libre disposición. El art. 7 remite a los arts. 19 y 20 del TUO de la Ley de CTS para fijar qué no es remuneración.\n- **CTS:** el TUO de la Ley de CTS (D.S. 001-97-TR), arts. 9 y 16 a 18, solo computa las remuneraciones regulares. Las remuneraciones complementarias variables o imprecisas se consideran regulares si se perciben al menos tres meses en cada período de seis. Por eso, un pago remunerativo pero ocasional no entra en el cálculo.\n- **Gratificaciones:** la Ley 27735 y su reglamento (D.S. 005-2002-TR, art. 3) siguen el mismo criterio de regularidad.\n\n**Por qué se descartan las demás.**\n\n- **A)** Es falsa porque afirma que lo remunerativo \"siempre\" es computable, y la regularidad también cuenta.\n- **C)** Es falsa porque varios conceptos no remunerativos pueden entregarse de forma periódica sin perder su naturaleza. Por ejemplo, la asignación anual por educación o las condiciones de trabajo, previstas en el art. 19 del TUO de la Ley de CTS.\n- **D)** Es falsa porque ninguna norma establece que un concepto no remunerativo se vuelva remunerativo por pagarse dos años consecutivos. La calificación depende de su naturaleza: si es contraprestativo y de libre disposición (art. 6 LPCL), es remunerativo, sin importar el tiempo durante el cual se pague.",
+ "usage": {
+  "input_tokens": 592,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1546,
+  "output_tokens_details": {
+   "thinking_tokens": 819
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 819,
+ "stop_reason": "end_turn"
+}

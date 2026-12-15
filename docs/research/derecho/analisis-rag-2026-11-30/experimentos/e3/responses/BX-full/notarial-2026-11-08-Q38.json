@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q38",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **Difamación.** El art. 132 del Código Penal sanciona a quien, ante varias personas, reunidas o separadas, de modo que la noticia pueda difundirse, atribuye a otra un hecho, cualidad o conducta que pueda perjudicar su honor o reputación [a1]. En el caso, la esposa dijo ante los demás padres de familia que su esposo es corrupto, mujeriego e infiel. Eso encaja en el tipo, y la gravedad de lo dicho refuerza esa calificación.\n- **Responsabilidad civil.** Quien causa daño a otro por dolo o culpa debe indemnizarlo (art. 1969 CC) [a3]. La indemnización comprende el daño moral y el daño a la persona (art. 1985 CC) [a4]. Por eso la responsabilidad civil puede ser dolosa si hubo intención de ofender. Además, el art. 2 inc. 7 de la Constitución protege el honor y la buena reputación [a5].\n- **A es incorrecta.** La denuncia calumniosa exige denunciar ante la autoridad competente un hecho punible a sabiendas de su falsedad (art. 402 CP; art. 1982 CC) [a6][p19]. Aquí no hubo denuncia.\n- **D es incorrecta.** La calumnia exige atribuir falsamente un delito concreto (art. 131 CP) [a8]. \"Corrupto\" y \"mujeriego\" no identifican un delito específico. Además, la responsabilidad civil extracontractual del art. 1969 CC no depende de una condena penal [a3].\n- **B es incorrecta.** La \"injuria grave\" es una causal de separación de cuerpos (art. 333 inc. 4 CC), no la calificación penal de este hecho [a7]. La injuria del art. 130 CP es la ofensa directa [a2]. Aquí hay una atribución de conductas ante terceros, que es difamación.",
+ "usage": {
+  "input_tokens": 17479,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1032,
+  "output_tokens_details": {
+   "thinking_tokens": 362
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 362,
+ "stop_reason": "end_turn"
+}

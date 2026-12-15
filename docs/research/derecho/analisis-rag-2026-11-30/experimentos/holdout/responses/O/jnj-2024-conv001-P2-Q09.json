@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q09",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación (Nueva Ley Procesal del Trabajo, Ley N.° 29497):**\n\n- **Antes de la audiencia (calificación de la demanda), art. 17:** el juez verifica los requisitos de la demanda. Si advierte una omisión o defecto subsanable, como un petitorio impreciso, concede al demandante cinco días hábiles para subsanarlo, bajo apercibimiento de concluir el proceso.\n- **En la audiencia de conciliación, art. 43, inciso 3:** si el conflicto no se solucionó o se solucionó solo en parte, el juez precisa las pretensiones que serán materia de juicio. Recién después requiere al demandado que presente su contestación. Por eso la empresa puede pedir que se aclare si se reclama la ocupación efectiva, la indemnización por despido arbitrario o el despido incausado.\n\n**Por qué se descartan las demás:**\n\n- **A:** es incorrecta porque, aunque el petitorio lo define el demandante, el juez dirige el proceso y puede exigir que se precise (arts. III del Título Preliminar, 17 y 43).\n- **B:** es incorrecta porque la audiencia de juzgamiento (art. 44 y siguientes) empieza con la exposición oral de pretensiones ya fijadas. La precisión del petitorio corresponde a una etapa anterior.\n- **D:** es incorrecta porque los efectos son distintos según el TUO del D. Leg. 728 (D.S. 003-97-TR). El despido arbitrario da derecho a una indemnización (arts. 34 y 38). El despido nulo da derecho a la reposición y al pago de las remuneraciones dejadas de percibir (arts. 29 y 34).",
+ "usage": {
+  "input_tokens": 539,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1179,
+  "output_tokens_details": {
+   "thinking_tokens": 579
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 579,
+ "stop_reason": "end_turn"
+}

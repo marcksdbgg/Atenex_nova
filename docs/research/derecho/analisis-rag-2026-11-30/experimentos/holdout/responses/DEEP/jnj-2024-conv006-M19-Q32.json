@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q32",
+ "text": "Respuesta: C\n\n**Norma decisiva.** A la fecha del examen (21/07/2024), el artículo 200 del Código Penal tenía como segundo párrafo este supuesto. Sancionaba con la pena del tipo base de extorsión (10 a 15 años) a quien, «con la finalidad de contribuir a la comisión del delito de extorsión, suministra información que haya conocido por razón o con ocasión de sus funciones, cargo u oficio, o proporciona deliberadamente los medios para la perpetración del delito».\n\n**Fuente y numeración.** El texto recuperado trae la numeración posterior a la Ley 32183 (11/12/2024), donde este supuesto pasó a ser el párrafo 200.3. La ubicación como segundo párrafo antes de esa reforma la tomo de mi conocimiento del texto anterior, no de las fuentes consultadas. La redacción del supuesto es la misma en ambas versiones.\n\n**Aplicación al caso.**\n- Fito era vigilante del centro comercial y, por ese cargo, conoció el descargue de las cajas.\n- Suministró esa información a Piña y Leo para que cometieran la extorsión.\n- El supuesto es un tipo autónomo que eleva a delito lo que sería una complicidad.\n- Por eso se le aplica el marco penal del tipo base, sin la reducción prevista para el cómplice.\n\n**Descarte de las otras alternativas.**\n- **D:** la conducta no se trata como complicidad del primer párrafo. La ley la tipifica expresamente en el segundo párrafo.\n- **A y B:** el artículo 317-A (marcaje o reglaje) también menciona «acopia o entrega información» para facilitar una extorsión (pena de 3 a 6 años). Es un concurso aparente de leyes. El artículo 200, segundo párrafo, es norma especial porque exige que la información se conozca por razón del cargo u oficio, y desplaza a la general. Sumar ambos sancionaría dos veces el mismo hecho, lo que excluye también el concurso que propone B.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 200 extorsión suministra información que haya conocido por razón o con ocasión de sus funciones, cargo u oficio segundo párrafo"
+   },
+   "chars": 7438
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reglaje marcaje 317-A concurso aparente extorsión artículo 200 suministro de información"
+   },
+   "chars": 7696
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1942,
+  "cache_creation_input_tokens": 25606,
+  "cache_read_input_tokens": 18151
+ },
+ "usd": 0.0435,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

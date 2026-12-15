@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q25",
+ "text": "Respuesta: C\n\n- **Relación laboral.** Hay prestación personal, remuneración (los depósitos quincenales) y subordinación (12 horas diarias, seis días por semana). Se presume un contrato a plazo indeterminado, aunque no estuviera en planilla (TUO del D. Leg. 728, art. 4, a1). Prohibirle regresar equivale a un despido de hecho. Ingresó en febrero de 2024, así que tiene varios meses de servicios.\n- **CTS.** La jornada supera el mínimo de 4 horas diarias (TUO de la Ley de CTS, art. 4). La CTS se devenga desde el primer mes y las fracciones se computan por treintavos (art. 2). Al cese por un período menor a un semestre, el empleador la paga directamente en 48 horas (art. 3). Si no la paga, debe además los intereses (art. 56). Es exigible.\n- **Gratificaciones.** Le corresponde la de julio por los meses completos trabajados en el semestre, o su parte trunca (Ley 27735). Esta norma no la trae el corpus, así que la cito de memoria.\n- **Vacaciones.** No cumplió el año de servicios, pero con al menos un mes de servicios tiene derecho a vacaciones truncas en dozavos y treintavos (D. Leg. 713, art. 22 y su Reglamento, D.S. 012-92-TR). Aquí también cito de memoria. El texto recuperado del art. 22 solo muestra el primer párrafo (abono íntegro tras el año de servicios y el récord) y el art. 21 solo cubre el trabajo discontinuo o de temporada. No encontré el pasaje sobre vacaciones truncas.\n- **Utilidades.** No le corresponden hoy, por dos razones:\n  - Están excluidas las empresas que no excedan de 20 trabajadores (D. Leg. 892, art. 9), y el enunciado no indica que el restaurante supere ese número.\n  - La participación se calcula sobre la renta anual y se distribuye dentro de los 30 días naturales siguientes al vencimiento de la declaración jurada anual (D. Leg. 892, art. 6 según el texto recuperado). Esa fecha aún no llega para el ejercicio 2024.\n\nPor eso A y B omiten conceptos y D incluye uno que no es exigible. La alternativa correcta es la C.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "vacaciones truncas un mes de servicios dozavos D. Leg. 713 artículo 22 cese"
+   },
+   "chars": 8383
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "participación en las utilidades empresas más de 20 trabajadores D. Leg. 892"
+   },
+   "chars": 8529
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2017,
+  "cache_creation_input_tokens": 26058,
+  "cache_read_input_tokens": 17711
+ },
+ "usd": 0.0444,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

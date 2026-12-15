@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q37",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El artículo 1 del TUO de la Ley del IGV e ISC (D.S. N.º 055-99-EF y modificatorias) enumera las operaciones gravadas:\n- a) la venta en el país de bienes muebles;\n- b) la prestación o utilización de servicios en el país;\n- c) los contratos de construcción;\n- d) la primera venta de inmuebles que realicen los constructores de los mismos;\n- e) la importación de bienes.\n\nLa alternativa B reúne dos supuestos gravados: la importación (inciso e) y la primera venta de inmuebles por el constructor (inciso d).\n\n**Por qué se descartan las demás:**\n- **A)** Es incorrecta. Las ventas de inmuebles no están gravadas en general; solo lo está la primera venta hecha por el constructor. Además, no toda venta de bienes muebles está gravada, pues existen exoneraciones (Apéndice I) y supuestos de inafectación (artículo 2).\n- **C)** Es incorrecta porque la exportación no está gravada. El artículo 33 del TUO establece que la exportación de bienes y servicios, y los contratos de construcción ejecutados en el exterior, no están afectos al IGV.\n- **D)** Es incorrecta porque la transferencia de predios no está gravada en sí misma. Por regla general está sujeta al Impuesto de Alcabala (artículo 21 del TUO de la Ley de Tributación Municipal). Solo resulta gravada con IGV cuando se trata de la primera venta efectuada por el constructor.",
+ "usage": {
+  "input_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 648,
+  "output_tokens_details": {
+   "thinking_tokens": 105
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 105,
+ "stop_reason": "end_turn"
+}

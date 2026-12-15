@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q15",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento normativo:** artículo 85 del Código Procesal Civil peruano, modificado por la Ley N.° 30293. Establece que pueden acumularse pretensiones en un proceso siempre que cumplan tres requisitos:\n1. Sean de competencia del mismo juez.\n2. **No sean contrarias entre sí, salvo que sean propuestas en forma subordinada o alternativa.**\n3. Sean tramitables en una misma vía procedimental.\n\n**Complemento:** el artículo 87 del mismo Código define estas formas de acumulación objetiva originaria:\n- **Subordinada:** la pretensión queda sujeta a la eventualidad de que la propuesta como principal sea desestimada.\n- **Alternativa:** el demandado elige cuál de las pretensiones va a cumplir.\n\nEn ambos casos el juez no ampara simultáneamente pretensiones contradictorias. Por eso la ley permite su acumulación pese a ser incompatibles.\n\n**Descarte de las demás alternativas:**\n- **A)** El planteamiento simultáneo, sin orden de prelación, es precisamente lo que prohíbe la norma cuando las pretensiones son contrarias.\n- **B)** El momento de interposición no subsana la incompatibilidad.\n- **D)** Si el demandante renuncia a una pretensión, ya no hay acumulación de pretensiones incompatibles, así que no es una excepción a la regla.",
+ "usage": {
+  "input_tokens": 306,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 765,
+  "output_tokens_details": {
+   "thinking_tokens": 265
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 265,
+ "stop_reason": "end_turn"
+}

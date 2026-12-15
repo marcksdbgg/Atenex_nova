@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q06",
+ "text": "Respuesta: C\n\nMi elección se apoya en el texto del Reglamento y en el principio de autonomía sindical. No encontré una cláusula ni una sentencia que diga expresamente que el sindicato no debe justificar el uso de la licencia. Por eso C es la opción más sólida, pero no es una certeza absoluta.\n\n- **D es incorrecta.** El art. 32 del TUO de la LRCT (DS 010-2003-TR) fija el límite supletorio en **treinta (30) días naturales** por año y por dirigente, no en veinte. Ese límite cubre los actos de concurrencia obligatoria. No se aplica si existe costumbre o convenio más favorable.\n- **A es incorrecta.** El art. 32 solo remite a la convención colectiva, o a falta de ella al Reglamento, las facilidades de reuniones, comunicaciones, permisos y licencias. No reconoce un derecho de ingreso irrestricto, en cualquier momento, a cualquier centro de trabajo.\n- **B es incorrecta.** El art. 16 del Reglamento (DS 011-92-TR, según el compendio MTPE) exige solo que, a falta de acuerdo, el sindicato comunique el uso de la licencia con al menos 24 horas de anticipación. Hay una excepción por causa imprevisible o de fuerza mayor. Eso es una comunicación, no una \"coordinación de objetivo y duración\" que dependa del empleador. El mismo art. 32 prohíbe además modificar licencias sindicales por acto administrativo.\n- **C es la correcta.** La obligación del sindicato se limita a comunicar el uso de la licencia, no a justificar su contenido ni su motivo. Condicionar o fiscalizar la actividad sindical vulneraría la autonomía sindical que protege el art. 28 de la Constitución. Esa autonomía figura también en el Convenio 87 de la OIT y en la STC 0206-2005-PA/TC (fundamentos 12 y 13). En el caso, además, el empleador concedió la licencia y luego sancionó el uso que el dirigente le dio.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "licencia sindical comunicación al empleador no requiere justificar uso de la licencia sindical dirigente"
+   },
+   "chars": 8269
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Ley de Relaciones Colectivas de Trabajo permisos y licencias sindicales comunicación 24 horas anticipación"
+   },
+   "chars": 8277
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "licencia sindical sanción disciplinaria dirigente ingresó a otro centro de trabajo actividad sindical empleador no puede exigir justificar"
+   },
+   "chars": 8057
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Constitucional licencia sindical autonomía sindical empleador control uso de licencia comunicación previa"
+   },
+   "chars": 7859
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento LRCT artículo 16 licencia sindical \"no requiere\" sustento justificación empleador comunicación uso de licencia sindicato"
+   },
+   "chars": 8134
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3066,
+  "cache_creation_input_tokens": 35198,
+  "cache_read_input_tokens": 70949
+ },
+ "usd": 0.0664,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

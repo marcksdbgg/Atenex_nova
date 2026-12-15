@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q11",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:**\n\n- **Norma aplicable.** El Decreto Legislativo N.° 1034, Ley de Represión de Conductas Anticompetitivas, cuyo TUO fue aprobado por D.S. N.° 030-2019-PCM.\n\n- **Artículo 11.1.** Define las prácticas colusorias horizontales como los \"acuerdos, decisiones, recomendaciones o **prácticas concertadas**\" entre competidores que tengan por objeto o efecto restringir, impedir o falsear la libre competencia. Por tanto, la ley sanciona también la coordinación tácita, sin necesidad de un contrato formal o de una declaración expresa.\n\n- **Prueba de la concertación tácita.** Como estas prácticas rara vez dejan prueba directa, la autoridad puede acreditarlas mediante indicios y presunciones. En la práctica de INDECOPI esto se conoce como \"paralelismo plus\". El paralelismo por sí solo no basta: se requiere un **paralelismo consciente** en las decisiones empresariales que **no tenga una explicación racional independiente**, como costos comunes, condiciones de demanda o la estructura del mercado. Si existe esa explicación, el comportamiento paralelo es una conducta lícita de adaptación al mercado.\n\n- **Descarte de las demás alternativas.**\n  - **A y B** son irrelevantes para configurar la colusión.\n  - **D** no basta: la variación simultánea de precios puede deberse a factores legítimos, como el alza de insumos o la interdependencia oligopolística. Solo se vuelve un indicio de colusión si no admite otra explicación razonable.",
+ "usage": {
+  "input_tokens": 397,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1099,
+  "output_tokens_details": {
+   "thinking_tokens": 523
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 523,
+ "stop_reason": "end_turn"
+}

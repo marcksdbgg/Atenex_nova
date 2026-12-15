@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q29",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El Decreto Supremo 004-2006-TR obliga al empleador a llevar un registro de asistencia. Ese registro debe consignar la hora de ingreso y salida y también «las horas y minutos de permanencia fuera de la jornada de trabajo» (art. 2) [p3]. El tiempo de refrigerio queda fuera de la jornada, por lo que su interrupción debe constar en el registro. La empresa que se apoya en lo leído en LinkedIn omite un dato que la norma exige.\n- El art. 7 del mismo decreto regula las presunciones cuando el registro es deficiente. El texto recuperado está truncado y empieza con «Si el trabajador se encuentra en el centro de t…» [p6]. Por eso recurro a mi recuerdo de que la omisión se resuelve a favor del trabajador, presumiendo ese lapso como tiempo de labor [conocimiento propio].\n- El art. 10-A del Decreto Supremo 008-2002-TR refuerza esta lectura. Dice que la deficiencia del sistema de registro no impide el pago del sobretiempo si el trabajador acredita por otros medios que lo trabajó [p9].\n\nLas demás alternativas son incorrectas:\n- **B** es falsa porque la norma exige registrar el tiempo fuera de la jornada [p3].\n- **C** es falsa porque el refrigerio mínimo legal es de 45 minutos (art. 7 de la Ley 854, modificada por la Ley 27671), no de 30 [conocimiento propio].\n- **D** es inexacta porque, si hay sobretiempo sin disposición expresa, se entiende otorgado tácitamente y procede su pago [p12]. Además, la omisión del registro opera en contra del empleador [p9].",
+ "usage": {
+  "input_tokens": 14045,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3708,
+  "output_tokens_details": {
+   "thinking_tokens": 3096
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 3096,
+ "stop_reason": "end_turn"
+}

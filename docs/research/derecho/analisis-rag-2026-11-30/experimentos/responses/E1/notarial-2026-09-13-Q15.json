@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q15",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa Ley del Notariado (Decreto Legislativo 1049) y la Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos) regulan la intervención del notario en la convocatoria a junta general de accionistas. En la Ley 26662 está en su artículo 1, inciso 4, que prevé la \"convocatoria a junta de accionistas\" como asunto no contencioso de competencia notarial. Este inciso se desarrolla en los artículos 41 y siguientes, hoy contenidos en el Capítulo sobre convocatoria a junta general de accionistas y obligacionistas.\n\nLa Ley General de Sociedades (Ley 26887) establece los supuestos en que procede esta convocatoria:\n\n- **Art. 117** (convocatoria judicial o notarial): si el órgano encargado no convoca a junta obligatoria anual dentro del plazo legal, o si la solicitud de los accionistas que representan al menos el 20 % de las acciones suscritas con derecho a voto no es atendida dentro de los 15 días, la convocatoria puede hacerse por el notario del domicilio de la sociedad (conforme a la modificación introducida por la Ley 26662 y su texto vigente).\n- **Art. 119** (convocatoria a pedido de accionistas): los accionistas que representen al menos el 20 % de las acciones suscritas con derecho a voto pueden solicitar la convocatoria cuando el órgano competente no la hace.\n- **Art. 168**: regula la convocatoria de obligacionistas.\n\nLa intervención notarial es por tanto **subsidiaria**: opera solo si vencido el plazo legal el órgano social (directorio o gerencia) no convoca. El mínimo de accionistas y el órgano que debía convocar son los que fija la LGS.\n\nLas demás opciones son incorrectas:\n\n- **A)** El notario no está obligado a dar fe de los acuerdos en toda junta. Esa intervención no es un requisito de forma general (solo es obligatoria en casos específicos, como cuando el estatuto lo prevé o se requiere acta notarial).\n- **B)** El notario no convoca a solicitud del propio órgano social; para eso ya tiene facultades el órgano.\n- **D)** Habla de un \"máximo\" de socios y de convocatoria sin que haya vencido el plazo, lo cual es contrario al carácter subsidiario de la intervención.",
+ "usage": {
+  "input_tokens": 630,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 839,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

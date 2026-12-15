@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q33",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa tenencia provisional está regulada en el Código de los Niños y Adolescentes (Ley N.º 27337), en su artículo 90, según recuerdo su contenido (no tengo el texto a la vista para citarlo literalmente). La figura permite al juez, mientras dura el proceso, otorgar la tenencia de manera provisional. Solo procede a solicitud del padre o la madre que no tenga al hijo bajo su custodia. El juez decide siempre atendiendo al interés superior del niño o adolescente.\n\nLas demás alternativas no corresponden. Quien ya tiene la custodia no necesita pedir la tenencia provisional (B). Los hechos sobre una \"vida insana e inmoral\" del otro progenitor (C) o un viaje al exterior (D) no son requisitos de legitimación en esa norma.",
+ "usage": {
+  "input_tokens": 303,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 769,
+  "output_tokens_details": {
+   "thinking_tokens": 480
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 480,
+ "stop_reason": "end_turn"
+}

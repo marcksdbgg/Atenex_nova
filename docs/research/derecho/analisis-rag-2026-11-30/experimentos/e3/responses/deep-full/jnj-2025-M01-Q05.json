@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2025-M01-Q05",
+ "text": "Respuesta: A\n\n- **Punto decisivo:** el artículo 427 CP tipifica en un solo precepto, con las mismas penas, dos conductas: hacer o adulterar el documento (primer párrafo) y usarlo como si fuese legítimo (segundo párrafo). El tipo exige además que la falsificación se haga \"con el propósito de utilizar el documento\". Si el mismo sujeto falsifica y luego usa, el uso solo agota esa finalidad.\n- **Por qué es concurso aparente:** ambas conductas lesionan el mismo bien jurídico, la fe pública, y son subsumibles en el mismo artículo. Concurren aparentemente dos modalidades típicas, pero solo una debe aplicarse. Se resuelve por consunción: el uso es un acto posterior copenado y la falsificación lo absorbe. Esta es la doctrina dominante, por ejemplo Salinas Siccha. Es un criterio doctrinal que cito de memoria, porque las búsquedas no encontraron jurisprudencia vinculante que lo diga expresamente.\n- **Por qué no las otras:** los artículos 48 (concurso ideal) y 50 (concurso real) CP exigen una pluralidad de delitos, y aquí hay uno solo. El delito continuado (art. 49) exige varias violaciones de la misma ley en ejecución de un mismo plan, y tampoco se da.\n- **Matiz sobre la jurisprudencia:** las ejecutorias del compendio de doctrina legal dicen que el uso es un supuesto típico distinto, de comisión instantánea, que puede concurrir con la falsificación y ser cometido por el mismo autor o por un tercero. Eso explica por qué el uso es punible autónomamente cuando lo hace un tercero. No obliga a sumar penas cuando lo hace el mismo falsificador.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "falsificación y uso de documento falso artículo 427 concurso aparente de leyes consunción acto posterior copenado"
+   },
+   "chars": 8082
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "falsedad propia y falsedad impropia mismo sujeto falsifica y usa documento concurso real o aparente"
+   },
+   "chars": 8065
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1071,
+  "cache_creation_input_tokens": 12638,
+  "cache_read_input_tokens": 5655
+ },
+ "usd": 0.0434,
+ "latency_s": 8.7,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

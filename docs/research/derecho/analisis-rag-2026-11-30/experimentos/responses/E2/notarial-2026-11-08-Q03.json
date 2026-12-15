@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q03",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nEl Código Procesal Civil permite probar los tres objetos que mencionan las alternativas:\n\n- **A) Hechos afirmados.** El art. 188 CPC dice que los medios probatorios sirven para acreditar los hechos expuestos por las partes, dar certeza al juez sobre los puntos controvertidos y fundamentar sus decisiones.\n- **B) Derecho consuetudinario.** El art. 190 CPC establece que los medios probatorios deben referirse a los hechos *y a la costumbre cuando esta sustenta la pretensión*. La costumbre, por tanto, también se prueba.\n- **C) Norma de fuente externa.** El inciso 4 del art. 190 CPC excluye de prueba el derecho nacional, que el juez aplica de oficio. En cambio, quien invoca derecho extranjero debe acreditar la existencia de la norma y su sentido. El art. 2052 del Código Civil lo confirma: las partes pueden ofrecer pruebas sobre la existencia de la ley extranjera y su sentido.\n\nUna precisión: la alternativa C no coincide con el texto legal. La ley habla de derecho *extranjero* (no \"internacional\") y de su *sentido* (no de su \"plazo de vigencia\"). Aun así, tomando la alternativa en sentido amplio, los tres supuestos son objeto de prueba. Además, como A y B son claramente correctas, ninguna de ellas podría ser por sí sola la única respuesta válida. Por eso la alternativa correcta es la D.",
+ "usage": {
+  "input_tokens": 253,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1631,
+  "output_tokens_details": {
+   "thinking_tokens": 1099
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1099,
+ "stop_reason": "end_turn"
+}

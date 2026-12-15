@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q26",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El Código Civil peruano define la fianza en el artículo 1868: «Por la fianza, el fiador se obliga frente al acreedor a cumplir determinada prestación, en garantía de una obligación ajena, si ésta no es cumplida por el deudor».\n\nSe trata de un contrato entre el fiador y el acreedor. El deudor afianzado no es parte necesaria del contrato. El artículo 1870 confirma esto al disponer que la fianza puede constituirse sin conocimiento del deudor e incluso contra su voluntad. Por eso no son parte del contrato ni el deudor ni su aprobación o consentimiento, lo que descarta las alternativas B, C y D.\n\nAdemás, el artículo 1871 exige que la fianza se otorgue por escrito, bajo sanción de nulidad. Esto no cambia quiénes son las partes: el contrato se perfecciona entre el acreedor y el fiador.",
+ "usage": {
+  "input_tokens": 249,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 328,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

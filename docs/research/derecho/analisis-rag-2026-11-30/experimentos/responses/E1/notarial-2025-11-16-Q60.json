@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q60",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nLa anotación preventiva es un asiento registral provisional y temporal. Su función es asegurar la efectividad de derechos que por sí mismos no son inscribibles, o que no tienen eficacia real, como ocurre con los derechos de crédito o con el resultado de un procedimiento judicial o administrativo en curso. Sus características son la temporalidad, la accesoriedad (depende de una pretensión o procedimiento principal) y la eficacia limitada, que consiste en una publicidad noticia o una reserva de rango, sin convertir el crédito en derecho real.\n\n**Sustento normativo:**\n- **Código Civil peruano, arts. 2019 y ss. (Libro IX, Registros Públicos)**. El art. 2019 enumera los actos inscribibles. Las medidas cautelares y las demandas se inscriben como anotaciones preventivas, sin que ello implique la constitución de un derecho real.\n- **Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP/SN)**. Regula las anotaciones preventivas en sus arts. 64 y ss., y establece que tienen carácter temporal y caducan en el plazo previsto.\n- **Texto Único Ordenado del Reglamento General de los Registros Públicos**. Las anotaciones preventivas sobre deudas impagas, como las de la SUNAT o de otras entidades administrativas por cobranza coactiva, se inscriben al amparo de la Ley de Procedimiento de Ejecución Coactiva (Ley 26979) y sus normas conexas. Operan como medidas de aseguramiento en procedimientos administrativos o judiciales en curso.\n\n**Descarte de las otras alternativas:**\n- A es incorrecta porque no otorgan derechos reales ni son perpetuas.\n- B confunde funciones con características.\n- C atribuye una inscripción constitutiva y un cierre de partida, lo que no corresponde.\n- E es incorrecta porque no son mecanismos de dación en pago ni de negociación de rango hipotecario.",
+ "usage": {
+  "input_tokens": 673,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 713,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

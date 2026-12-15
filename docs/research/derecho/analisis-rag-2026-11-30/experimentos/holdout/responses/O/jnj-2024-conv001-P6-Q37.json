@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q37",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**1. Qué integra la masa hereditaria.** La casa (S/ 5 000 000) y los ahorros (S/ 1 000 000) se adquirieron durante el matrimonio, así que son bienes sociales (Código Civil, arts. 310 y 311). Al fallecer Teófilo, la sociedad de gananciales se extingue (art. 318, inc. 3). Se liquida entregando el 50 % a la cónyuge por derecho propio (arts. 322 y 323). La masa hereditaria es, por tanto, solo la mitad del causante: S/ 3 000 000.\n\n**2. Zaraí es heredera forzosa.** Fue reconocida por el causante, por lo que es su hija con los mismos derechos sucesorios que los demás hijos (arts. 818 y 724). El testamento la omitió, lo que constituye preterición.\n\n**3. Efecto de la preterición.** El art. 806 dispone que la preterición invalida la institución de herederos \"en cuanto resulte afectada la legítima\". El testamento no cae entero: la preterida solo puede reclamar su legítima.\n\n**4. Cálculo de su cuota.**\n- Con cónyuge e hijos, la legítima es 2/3 de la herencia (art. 725).\n- Ese tercio libre (1/3) no se toca y queda para quienes el testador instituyó.\n- Concurren cuatro herederos forzosos: la cónyuge, que hereda como un hijo (art. 822), Juan, José y Zaraí.\n- Cada uno tiene una legítima de 2/3 ÷ 4 = **1/6 de la masa hereditaria**, es decir, S/ 500 000.\n\nEse sexto es lo que Zaraí puede peticionar mediante la petición de herencia (art. 664). Su minoría de edad no impide la acción; solo requiere representación.\n\n**Advertencia:** la respuesta depende de una interpretación debatible. Si se entiende que la preterición deja sin efecto toda la institución de herederos y la herencia se reparte por partes iguales entre los cuatro, la cuota sería 1/4 (alternativa A). Elijo 1/6 porque el art. 806 limita expresamente la invalidez a la parte que afecta la legítima.",
+ "usage": {
+  "input_tokens": 603,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1909,
+  "output_tokens_details": {
+   "thinking_tokens": 1138
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1138,
+ "stop_reason": "end_turn"
+}

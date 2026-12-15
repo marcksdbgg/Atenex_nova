@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q22",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nWalter es asistente de un juzgado, es decir, un auxiliar jurisdiccional. Pide S/ 1500 para agilizar la subsanación de un trámite, lo que encaja en el cohecho pasivo específico agravado del art. 396 del Código Penal, que remite al art. 395.\n\n- El art. 396 sanciona al secretario judicial, relator, especialista, auxiliar jurisdiccional o análogo con pena privativa de libertad de 5 a 8 años. Además prevé expresamente inhabilitación conforme a los incisos 1 y 2 del art. 36 y días-multa [a1]. La inhabilitación está así prevista en el propio tipo penal, como pena conjunta y no como pena accesoria.\n- El art. 426 incluye el art. 396 entre los delitos con inhabilitación principal, de 5 a 20 años. Solo sería perpetua en los supuestos agravantes que enumera: organización criminal, programas asistenciales o sociales, o calamidad pública y defensa nacional. Ninguno de ellos se da en este caso [a2].\n- La inhabilitación accesoria del art. 39 opera cuando el delito no la contempla como pena propia. Se aplica a hechos que abusan del cargo y dura lo mismo que la pena principal [a3]. Por eso no corresponde aquí.\n- La inhabilitación principal, cuando el tipo la prevé, no puede omitirse porque está indisolublemente unida al delito [p6].\n- Por lo tanto, no son correctas ni la accesoria (A), ni la indistinta (B), ni la \"definitiva\" o perpetua (D).",
+ "usage": {
+  "input_tokens": 13632,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1008,
+  "output_tokens_details": {
+   "thinking_tokens": 442
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 442,
+ "stop_reason": "end_turn"
+}

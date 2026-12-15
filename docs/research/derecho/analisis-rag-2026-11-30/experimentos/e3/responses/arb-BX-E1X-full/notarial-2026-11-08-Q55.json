@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q55",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma aplicable.** Rige el artículo 428 del Código Penal (D. Leg. 635), sobre falsedad ideológica. Sanciona al que inserta o hace insertar, en instrumento público, declaraciones falsas sobre hechos que deban probarse con el documento, con el objeto de emplearlo como verdadero, «si de su uso **puede** resultar algún perjuicio» [a1].\n\n- **A (correcta):** la cláusula «puede resultar» exige solo un perjuicio potencial, no uno efectivo. Por eso el delito se consuma con la inserción de la declaración falsa, con la finalidad de uso, aunque no se produzca daño real. El fundamento es la confianza social en el contenido de los documentos públicos, que es el bien jurídico fe pública. La alternativa no niega el perjuicio potencial; solo descarta que deba producirse un perjuicio.\n- **B (incorrecta):** la edad de la compradora no es un hecho que la escritura de compraventa esté destinada a probar. Falta, por tanto, el elemento «hechos que deban probarse con el documento».\n- **C (incorrecta):** la fecha de nacimiento es justamente el hecho que prueba la partida. Alterarla puede causar perjuicio y es típica.\n- **D (incorrecta):** la primera parte coincide con el tipo, pero la falsedad ideológica no afecta la autenticidad del documento, que es genuino. Lo que afecta es la veracidad de su contenido. Atacar la autenticidad corresponde a la falsedad material del artículo 427 [a2]. Esa afirmación final convierte la alternativa en errónea.",
+ "usage": {
+  "input_tokens": 14481,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1104,
+  "output_tokens_details": {
+   "thinking_tokens": 529
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 529,
+ "stop_reason": "end_turn"
+}

@@ -18,13 +18,18 @@ The abstention policy maps these signals to ``answer`` | ``qualified`` | ``absta
 shown with its warnings or its declared insufficiency. Structural support is not semantic support: an anchored claim
 can still misstate its quote. Defaults keep the pipeline unchanged (mode ``off``).
 
+Contract v3 lets a claim declare that it rests on the model's own knowledge. Those claims (``own_knowledge_claims``)
+are outside the citation checks: they need no citation, are not counted in the anchored ratio and are never removed
+or turned into an abstention; they only make the decision ``qualified`` (``own_knowledge_claims``; with no passage
+claim at all, ``own_knowledge_only``). Claims that rest on passages keep every check above.
+
 Pure domain code: no I/O, no model.
 """
 
 from __future__ import annotations
 
 import os
-from collections.abc import Mapping, Sequence
+from collections.abc import Collection, Mapping, Sequence
 from dataclasses import dataclass, field
 from enum import StrEnum
 from typing import Any, Literal
@@ -115,6 +120,8 @@ class AnswerAssessment:
     reasons: tuple[str, ...]
     unanchored_claim_indices: tuple[int, ...] = field(default_factory=tuple)
     judgement: Literal["not_a_correctness_judgement"] = "not_a_correctness_judgement"
+    # Contract v3: claims declared as the model's own knowledge. Not part of ``claims`` nor of the anchored ratio.
+    own_knowledge_claim_indices: tuple[int, ...] = field(default_factory=tuple)
 
     @property
     def anchored_claim_ratio(self) -> float | None:
@@ -127,6 +134,7 @@ class AnswerAssessment:
             "semantically_unsupported_claims": self.semantically_unsupported_claims,
             "insufficiency_declared": self.insufficiency_declared, "decision": self.decision,
             "reasons": list(self.reasons), "unanchored_claim_indices": list(self.unanchored_claim_indices),
+            "own_knowledge_claim_indices": list(self.own_knowledge_claim_indices),
             "citations": [{"claim_index": c.claim_index, "citation_index": c.citation_index,
                            "passage_id": c.passage_id, "anchor": c.anchor, "semantic_support": c.semantic_support,
                            "strong_numeric": c.strong_numeric,
@@ -184,11 +192,14 @@ def discrepancy_candidates(claim_index: int, cited: Sequence[tuple[str, str]]) -
 
 
 def assess_answer(response: Mapping[str, Any] | None, passages: Mapping[str, str], policy: VerificationPolicy,
-                  semantic_support: Mapping[tuple[int, int], SupportLabel] | None = None) -> AnswerAssessment:
+                  semantic_support: Mapping[tuple[int, int], SupportLabel] | None = None, *,
+                  own_knowledge_claims: Collection[int] = ()) -> AnswerAssessment:
     """Verify every listed claim and citation against the supplied passages and decide answer/qualified/abstain.
 
     ``passages`` maps the passage ids used in the response to their exact supplied text. ``semantic_support``
     (optional) maps (claim index, citation index) to a judgement produced by a separate judge port.
+    ``own_knowledge_claims`` (contract v3) lists the claim indices declared as own knowledge: they are skipped by
+    every citation check and reported apart; an answer that has them is never an abstention.
     """
     if not isinstance(response, Mapping):
         return AnswerAssessment(False, 0, 0, 0, (), (), False, "abstain", ("unparsed_response",))
@@ -200,7 +211,12 @@ def assess_answer(response: Mapping[str, Any] | None, passages: Mapping[str, str
     claim_count = 0
     unanchored: list[int] = []
     strong = False
+    exempt = set(own_knowledge_claims)
+    own_knowledge: list[int] = []
     for ci, claim in enumerate(_claims(response)):
+        if ci in exempt:
+            own_knowledge.append(ci)
+            continue
         if not isinstance(claim, dict) or not isinstance(claim.get("text"), str):
             claim_count += 1
             unanchored.append(ci)
@@ -229,13 +245,23 @@ def assess_answer(response: Mapping[str, Any] | None, passages: Mapping[str, str
     reasons: list[str] = []
     supported = anchored_claims - semantic_unsupported
     decision: Decision
-    if supported == 0:
+    if supported == 0 and own_knowledge:
+        # v3: the model answered from its own knowledge. Shown, labelled and never an abstention; passage claims
+        # without an anchor (if any) are reported and, under ``enforce``, removed.
+        decision = "qualified"
+        reasons.append("own_knowledge_claims" if claim_count else "own_knowledge_only")
+        if declared:
+            reasons.append("insufficiency_declared")
+        if unanchored:
+            reasons += ["no_anchored_claims", "unanchored_claims"]
+    elif supported == 0:
         decision = "abstain"
         reasons.append("declared_insufficiency_without_anchored_claims" if declared else "no_anchored_claims")
-    elif policy.min_anchored_claim_ratio and supported / claim_count < policy.min_anchored_claim_ratio:
+    elif (policy.min_anchored_claim_ratio and supported / claim_count < policy.min_anchored_claim_ratio
+          and not own_knowledge):
         decision = "abstain"
         reasons.append("anchored_claim_ratio_below_minimum")
-    elif strong and policy.abstain_on_strong_numeric:
+    elif strong and policy.abstain_on_strong_numeric and not own_knowledge:
         decision = "abstain"
         reasons.append("strong_numeric_warning")
     else:
@@ -250,10 +276,13 @@ def assess_answer(response: Mapping[str, Any] | None, passages: Mapping[str, str
             reasons.append("unanchored_claims")
         if semantic_unsupported:
             reasons.append("semantically_unsupported_claims")
+        if own_knowledge:
+            reasons.append("own_knowledge_claims")
         if reasons:
             decision = "qualified"
     return AnswerAssessment(True, claim_count, anchored_claims, semantic_unsupported, tuple(checks),
-                            tuple(discrepancies), declared, decision, tuple(reasons), tuple(unanchored))
+                            tuple(discrepancies), declared, decision, tuple(reasons), tuple(unanchored),
+                            own_knowledge_claim_indices=tuple(own_knowledge))
 
 
 def enforce(response: Mapping[str, Any] | None, assessment: AnswerAssessment,

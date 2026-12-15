@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q55",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Principio de legitimación (art. 2013 del Código Civil):** el contenido del asiento registral se presume cierto y produce todos sus efectos mientras no se rectifique por las instancias registrales o se declare judicialmente su invalidez. Mientras el asiento del transferente no esté rectificado ni anulado judicialmente, el registrador debe tenerlo por válido y exacto.\n- **Alcance de la calificación (art. 2011 del Código Civil y art. 32 del TUO del Reglamento General de los Registros Públicos):** el registrador califica la legalidad del título presentado, la capacidad de los otorgantes y la validez del acto, según lo que resulte del título, de sus antecedentes y de los asientos registrales. No tiene facultad para declarar la nulidad o falsedad de un asiento anterior ni de los documentos que lo originaron. Esa declaración corresponde al Poder Judicial, o a la vía de rectificación prevista en el reglamento registral (por ejemplo, las inscripciones que se cancelan por mandato judicial, art. 2013 del Código Civil).\n- **Por qué no proceden las demás alternativas:**\n  - A y B invocan los principios de legalidad y tracto sucesivo. Pero el tracto sucesivo (art. 2015 del Código Civil) se cumple, porque el transferente figura inscrito. La legalidad no autoriza a desconocer un asiento vigente.\n  - D es incorrecta: la seguridad jurídica se protege precisamente respetando la presunción de validez del asiento, no tachando el título.\n\nEn consecuencia, la tacha sustantiva sería improcedente mientras no conste inscrita la nulidad del asiento.",
+ "usage": {
+  "input_tokens": 448,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1713,
+  "output_tokens_details": {
+   "thinking_tokens": 1115
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1115,
+ "stop_reason": "end_turn"
+}

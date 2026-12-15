@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q47",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** La respuesta se apoya en el art. 2038 del Código Civil, que regula la oponibilidad frente a terceros de la extinción o revocación de un poder inscrito. No puedo reproducir su texto literal con certeza, y la elección de D descansa en este razonamiento por descarte, no en una cita textual.\n\n- **Perspectiva civil.** La compraventa es un contrato consensual. Se perfeccionó el 01.10.2007, con fecha cierta, cuando el poder seguía vigente. La revocación solo se inscribió el 04.10.2007. Por eso, civilmente, la escritura pública no era el momento relevante para medir la vigencia del poder. Esto descarta C.\n- **Perspectiva registral.** El registrador califica el título presentado, que es la escritura pública, con la información del Registro al momento de calificar. La escritura se cerró y se presentó el 23.10.2007. Para entonces la revocación ya estaba inscrita desde el 04.10.2007 y era oponible. Registralmente, el poder debe estar vigente a la fecha de la escritura de transferencia, por lo que el título no podría inscribirse. Esto sustenta D.\n- **Las otras opciones.** A y B discuten el conocimiento o desconocimiento del comprador, que no es el criterio decisivo aquí. Además, B ubica el conocimiento en el cierre de firmas, lo cual no se desprende de los hechos.",
+ "usage": {
+  "input_tokens": 622,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1379,
+  "output_tokens_details": {
+   "thinking_tokens": 876
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 876,
+ "stop_reason": "end_turn"
+}

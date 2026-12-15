@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q19",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Constitución Política del Perú, art. 28, incs. 1 y 2.** El Estado reconoce y garantiza el derecho a la negociación colectiva, además de la sindicación y la huelga. También fomenta la negociación colectiva y le da fuerza vinculante a la convención en el ámbito de lo concertado. Por eso la empresa no puede negarse unilateralmente a negociar.\n- **TUO de la Ley de Relaciones Colectivas de Trabajo (D.S. 010-2003-TR), arts. 41 y ss.** Desarrolla la negociación colectiva y exige que las partes negocien de buena fe. Cuando se presenta el pliego de reclamos, el empleador debe sentarse a negociar. No se prevé que pueda rehusarse por razones económicas, y no recuerdo con certeza el número exacto del artículo que fija la obligación.\n- **Convenios OIT 98 (art. 4) y 154**, ratificados por Perú, que promueven el procedimiento de negociación voluntaria.\n\nLa situación económica de la empresa puede discutirse dentro de la negociación, por ejemplo al sustentar su capacidad de pago, pero no la libera de negociar. Por eso son incorrectas A, B y C. La alternativa A es la más tentadora, pero la falta de capacidad financiera solo es un argumento de fondo en la mesa, no una excusa para negarse a negociar.",
+ "usage": {
+  "input_tokens": 454,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1514,
+  "output_tokens_details": {
+   "thinking_tokens": 1012
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1012,
+ "stop_reason": "end_turn"
+}

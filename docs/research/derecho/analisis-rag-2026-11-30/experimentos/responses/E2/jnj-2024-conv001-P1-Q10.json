@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q10",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Justificación:**\n\n- **Norma aplicable.** El caso es un amparo contra resoluciones judiciales: la sentencia de primera instancia y la de vista del 5 de mayo de 2024, que la confirmó.\n\n- **Regla del plazo.** El Nuevo Código Procesal Constitucional (Ley N.º 31307), en su **artículo 45**, fija una regla general para el amparo: 60 días hábiles desde producida la afectación. Pero contiene una regla especial para el amparo contra resolución judicial. En ese caso, el plazo se cuenta desde que la resolución queda firme. Concluye **treinta días hábiles** después de la notificación de la resolución que ordena que se cumpla lo decidido.\n\n- **Por qué se descartan las demás opciones.**\n  - Las alternativas A y B aplican el plazo general de 60 días, que no corresponde al amparo contra resoluciones judiciales.\n  - La alternativa C cuenta el plazo en días calendario, cuando la norma lo establece en días hábiles.\n\n- **Aplicación al caso.** Edward debe interponer su demanda dentro de los 30 días hábiles siguientes a la notificación de la resolución firme, es decir, de la que ordena cumplir lo decidido tras la sentencia de vista del 5 de mayo de 2024.",
+ "usage": {
+  "input_tokens": 761,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 779,
+  "output_tokens_details": {
+   "thinking_tokens": 316
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 316,
+ "stop_reason": "end_turn"
+}

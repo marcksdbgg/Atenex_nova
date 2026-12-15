@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q30",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 26 de la Ley N.° 30364, modificado por el D. Legislativo N.° 1386, reconoce valor probatorio a los certificados e informes de salud física y mental emitidos en el marco de la ley. Por eso el informe psicológico del CEM puede ser valorado. En lo esencial, la norma exige que el informe describa los resultados de la evaluación y que se aprecie junto con los demás medios de prueba. No exige que se precise un tipo de afectación (cognitiva, conductual o emocional) como condición de validez.\n\nLas demás alternativas fallan por lo siguiente:\n- **A y B:** El informe del CEM sí tiene valor probatorio. Que no precise el tipo de afectación no lo invalida, sino que incide, en todo caso, en su peso probatorio.\n- **D:** La Ley N.° 30364 no impone esa exigencia de detalle.\n\nEn este caso, además, el informe sí describe una afectación psicológica de tipo emocional compatible con hechos de violencia, con ansiedad, angustia, miedo y llanto. Esa descripción es coherente con la declaración de la agraviada.\n\nNo tengo el texto del artículo a la vista, por lo que conviene contrastar la redacción exacta con la norma vigente.",
+ "usage": {
+  "input_tokens": 678,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1353,
+  "output_tokens_details": {
+   "thinking_tokens": 907
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 907,
+ "stop_reason": "end_turn"
+}

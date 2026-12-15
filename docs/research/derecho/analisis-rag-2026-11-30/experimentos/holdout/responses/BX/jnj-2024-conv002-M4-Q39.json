@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M4-Q39",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Discriminación (art. 323 CP).** El tipo sanciona a quien, por sí o mediante terceros, realiza actos de distinción, exclusión, restricción o preferencia que anulan o menoscaban el reconocimiento, goce o ejercicio de un derecho, basados en motivos de edad, sexo, identidad étnica o cultural, condición de salud, entre otros [a1].\n\nEn el caso, Juana fue excluida de las decisiones comunitarias y sobre los recursos naturales, y su hijo la despojó de sus derechos sobre la tierra ancestral. Esa exclusión se funda en su edad avanzada, su género y su identidad étnica, y además en su condición de salud. Esto encaja en la conducta descrita en el art. 323 [a1].\n\n**Por qué no las otras:**\n- **A (exposición o abandono peligrosos, art. 125 CP):** exige poner en peligro de muerte o de grave e inminente daño a la salud, o abandonar, a un menor o a una persona incapaz de valerse por sí misma bajo protección o cuidado del agente [a2]. El caso solo dice que Juana depende de su familia para atención médica y cuidados, pero no describe ningún abandono ni peligro concreto e inminente.\n- **C (tortura, art. 321 CP):** exige que el autor sea funcionario o servidor público, o un particular que actúe con su consentimiento o aquiescencia, y que inflija dolores o sufrimientos graves [a3]. Ninguno de los actores del caso (el hijo, los hombres de la comunidad) tiene esa calidad.\n- **D (ningún delito):** es incorrecta porque la exclusión por edad, sexo y etnia sí configura el tipo penal de discriminación [a1].",
+ "usage": {
+  "input_tokens": 14667,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 846,
+  "output_tokens_details": {
+   "thinking_tokens": 236
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 236,
+ "stop_reason": "end_turn"
+}

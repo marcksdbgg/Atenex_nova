@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q16",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma aplicable:** Código de los Niños y Adolescentes (Ley N.° 27337), artículo 76, \"Vigencia de la Patria Potestad\". Dispone que, en los casos de separación convencional y divorcio ulterior, ninguno de los padres queda suspendido en el ejercicio de la patria potestad.\n\n**Por qué:** la separación convencional y el divorcio ulterior disuelven o afectan el vínculo conyugal, no la relación paterno-filial. Ambos progenitores conservan la titularidad y el ejercicio de la patria potestad. Lo que se regula aparte es la tenencia, el régimen de visitas y los alimentos, siempre atendiendo al interés superior del niño (artículo IX del Título Preliminar del Código).\n\n**Descarte de las demás opciones:**\n- **B, C y D:** la suspensión procede solo por las causales del artículo 75 del Código. Entre ellas están la interdicción, la ausencia judicialmente declarada, la violencia o el maltrato, entre otras. La separación convencional no figura como causal, y la ley tampoco hace distinción por sexo del progenitor.\n- **E:** el plazo previo al divorcio ulterior no suspende la patria potestad. Tampoco existe un \"período de prueba\" con ese efecto.",
+ "usage": {
+  "input_tokens": 355,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 627,
+  "output_tokens_details": {
+   "thinking_tokens": 173
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 173,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,52 @@
+{
+ "case_id": "notarial-2024-08-25-Q40",
+ "text": "Respuesta: A\n\nNo pude consultar el texto del artículo 43 del Reglamento (D.S. 010-2010-JUS). El corpus solo trae la concordancia desde el art. 94 inc. i) del D. Leg. 1049. La elección descansa en esa concordancia y en mi recuerdo del contenido del artículo 43.\n\n- **A (correcta):** el artículo 43 del Reglamento exige que, en esta acta, el notario emplee la tecnología de firmas y certificados digitales. La alternativa reproduce además las definiciones de titular de firma digital y de certificado digital de la Ley 27269. Esto concuerda con el art. 24 del D. Leg. 1049, que da fe a los instrumentos autorizados con firmas y certificados digitales.\n- **B (incorrecta):** el acta de verificación de documentos y comunicaciones electrónicas figura en el art. 94 inc. j) del D. Leg. 1049 entre las actas extraprotocolares. Según el art. 26 del mismo decreto, las actas extraprotocolares son instrumentos públicos extraprotocolares, no protocolares. Un acta extraprotocolar solo se incorpora al protocolo a solicitud de parte (art. 96).\n- **C (incorrecta):** recuerdo que el artículo 43 exige que el notario obtenga autorización expresa de la persona, además de informarle los alcances y limitaciones de su voluntad. C niega ese requisito.\n- **D (incorrecta):** recuerdo que la manifestación puede recogerse para interactuar por medios electrónicos con entidades públicas y privadas. D la limita \"exclusivamente\" a privados.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "acta de transmisión por medios electrónicos de la manifestación de voluntad de terceros notario autorización expresa firmas y certificados digitales"
+   },
+   "chars": 7916
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "96"
+   },
+   "chars": 430
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Decreto Legislativo del Notariado artículo 43 acta de transmisión por medios electrónicos manifestación de voluntad alcances y limitaciones entidades públicas"
+   },
+   "chars": 7741
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "manifestación de voluntad recogida para interacción del manifestante por medios electrónicos con entidades públicas y privadas notario autorización expresa"
+   },
+   "chars": 7867
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "D.S. 010-2010-JUS Reglamento del Decreto Legislativo del Notariado actas extraprotocolares transmisión manifestación de voluntad de terceros titular de la firma digital entidad de certificación par de claves"
+   },
+   "chars": 7941
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2817,
+  "cache_creation_input_tokens": 32418,
+  "cache_read_input_tokens": 64663
+ },
+ "usd": 0.0611,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

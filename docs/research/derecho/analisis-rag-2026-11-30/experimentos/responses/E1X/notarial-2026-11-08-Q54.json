@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q54",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** Se trata del **principio de tracto sucesivo**. Exige que el derecho de quien transfiere o constituye un derecho real conste previamente inscrito, de modo que las inscripciones formen una cadena ininterrumpida de titularidades.\n\n- **Código Civil, art. 2015:** «Ninguna inscripción, salvo la primera, se hará sin que esté inscrito o se inscriba el derecho de donde emana».\n- **TUO del Reglamento General de los Registros Públicos (Res. N.º 126-2012-SUNARP/SN), Título Preliminar, art. VI** (tracto sucesivo): reitera que, salvo la primera inscripción, debe estar inscrito el derecho o el acto previo del que emana la inscripción que se solicita.\n\n**Por qué las demás no son:**\n- **A) Especialidad:** cada bien o persona tiene su propia partida registral (art. 2009 del Código Civil y art. IV del Título Preliminar del Reglamento General).\n- **C) Legitimación:** el contenido de la inscripción se presume cierto y produce efectos mientras no se rectifique o se declare judicialmente su invalidez (art. 2013 del Código Civil).\n- **D) Prioridad excluyente:** el derecho que primero accede al registro excluye o prevalece sobre los posteriores (arts. 2016 y 2017 del Código Civil).",
+ "usage": {
+  "input_tokens": 259,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 987,
+  "output_tokens_details": {
+   "thinking_tokens": 498
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 498,
+ "stop_reason": "end_turn"
+}

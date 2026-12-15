@@ -1,0 +1,54 @@
+{
+ "case_id": "notarial-2025-11-16-Q11",
+ "text": "Respuesta: E\n\nLa opción E reproduce casi literalmente el art. 3.2 de la Ley 27333, que recuperé en la búsqueda. Dice que la regularización de edificación de un propietario que requiera saneamiento por \"rectificación de área o linderos, necesariamente se tramita ante notario público; salvo los procedimientos de regularización que tramite la COFOPRI en los procesos de formalización a su cargo, los que se sujetarán a sus propias normas\".\n\nLas demás opciones se descartan así:\n- **A)** Es incorrecta por el \"siempre\". El art. 13.1 de la Ley 27333 prevé tres vías. En el mutuo acuerdo (13.1.a) sí intervienen todos los colindantes. En el procedimiento notarial (13.1.b) los colindantes solo son notificados, y el trámite pasa a la vía judicial si hay oposición o superposición (13.1.c).\n- **B)** Es incorrecta. El marco notarial de la Ley 27157 y la Ley 27333 es para predios urbanos o ubicados en zonas urbanas. Los predios rústicos y eriazos se rigen por otra normativa, como la rectificación ante la autoridad agraria y la formalización rural de COFOPRI.\n- **C)** Es incorrecta por el \"solo\". El art. 13.1 admite también el mutuo acuerdo por escritura pública y la vía judicial.\n- **D)** Es incorrecta. El art. 5 de la Ley 27333 exige que el trámite se haga \"exclusivamente, ante el Notario de la provincia en donde se ubica el inmueble\". Ese artículo regula la prescripción adquisitiva, y para la rectificación rige por analogía, ya que el art. 13.1.b remite al mismo tipo de trámite.\n\nMi elección de E se apoya sobre todo en el art. 3.2, que es el texto más cercano a la redacción de la opción.\n\nFuente: Ley 27333, arts. 3.2, 5 y 13.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "RL27157",
+    "numero": "37"
+   },
+   "chars": 761
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "rectificación de áreas, linderos y medidas perimétricas procedimiento notarial predios urbanos COFOPRI competencia notario provincia"
+   },
+   "chars": 8067
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L27333",
+    "numero": "5"
+   },
+   "chars": 4191
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Ley 27157 rectificación de áreas linderos medidas perimétricas notario solicitud colindantes predios urbanos rústicos eriazos"
+   },
+   "chars": 7990
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento Ley 27157 procede tramitar notarialmente rectificación de áreas, linderos o medidas perimétricas predios urbanos o rústicos, COFOPRI"
+   },
+   "chars": 7944
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2203,
+  "cache_creation_input_tokens": 19441,
+  "cache_read_input_tokens": 31252
+ },
+ "usd": 0.0769,
+ "latency_s": 17.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q35",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Competencia y vía procesal.** La Nueva Ley Procesal del Trabajo (Ley N.º 29497) fija la competencia por materia y por cuantía:\n\n- **Art. 1, inciso 1:** los juzgados de paz letrados laborales conocen, en **proceso abreviado laboral**, las pretensiones de **obligaciones de dar no superiores a 50 URP** que nacen de una prestación personal de servicios de naturaleza laboral.\n- **Art. 2, inciso 1:** los juzgados especializados de trabajo conocen en proceso ordinario las pretensiones de derechos individuales, pero en las obligaciones de dar **solo cuando la cuantía supera las 50 URP**.\n\nLa indemnización por despido arbitrario es una obligación de dar (pagar una suma de dinero). Se calcula según el D.S. N.º 003-97-TR (art. 38) o, si la empresa está acogida al régimen especial de microempresa, con una tarifa aún menor. En este caso el trabajador ganaba el mínimo (S/ 1,025) y solo trabajó siete meses. Con el régimen general serían aproximadamente 1.5 remuneraciones × 7/12, unos S/ 900. Ese monto queda muy por debajo de 50 URP (50 × S/ 515 = S/ 25,750 en 2024). Por eso la demanda corresponde al **juez de paz letrado en proceso abreviado laboral**. Este proceso se regula en los arts. 48 y siguientes de la misma ley.\n\n**Sobre el abogado.** El **art. 16** de la Ley N.º 29497 permite al trabajador demandar sin abogado cuando el total reclamado no supera 10 URP (S/ 5,150 en 2024). Como la indemnización es menor a ese tope, puede comparecer por sí mismo.",
+ "usage": {
+  "input_tokens": 542,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1610,
+  "output_tokens_details": {
+   "thinking_tokens": 969
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 969,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q48",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n- El habeas corpus procede ante la amenaza o vulneración de la libertad individual y derechos conexos (art. 200 inc. 1 de la Constitución). El Nuevo Código Procesal Constitucional (Ley 31307) protege expresamente frente a la desaparición forzada en el **art. 33 inc. 12**. En el Código de 2004 (Ley 28237) era el art. 25 inc. 12.\n- Las modalidades del habeas corpus (reparador, restringido, correctivo, preventivo, traslativo, instructivo, innovativo, conexo) las ha desarrollado la jurisprudencia del Tribunal Constitucional, no el Código. En la STC Exp. 2663-2003-HC/TC (caso Eligio Ancajima) se establece que el **habeas corpus instructivo** procede cuando no se puede ubicar a la persona detenida-desaparecida. Su finalidad es esclarecer su paradero o destino y determinar responsabilidades, con una labor de investigación del juez.\n- Por tanto, ante una desaparición forzada corresponde el habeas corpus **instructivo**.",
+ "usage": {
+  "input_tokens": 218,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 870,
+  "output_tokens_details": {
+   "thinking_tokens": 469
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 469,
+ "stop_reason": "end_turn"
+}

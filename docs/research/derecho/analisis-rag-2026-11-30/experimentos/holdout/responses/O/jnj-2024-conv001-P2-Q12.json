@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q12",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Norma aplicable.** El artículo 341 del Código Procesal Penal (D. Leg. 957), modificado por el D. Leg. 1307, regula la figura del agente encubierto. Se usa en delitos cometidos por organizaciones criminales y en el tráfico ilícito de drogas (arts. 296 y siguientes del Código Penal). La Ley 30077, contra el Crimen Organizado, también reconoce esta técnica especial de investigación.\n- **Por qué es la técnica adecuada.** El problema del caso es saber quiénes participan realmente en la venta de cocaína y qué rol cumple cada uno, ya que la Policía detuvo a todo el personal de forma indiscriminada. Un agente encubierto puede infiltrarse en el bar, ganarse la confianza del entorno y presenciar las transacciones. Así identifica a los verdaderos implicados (por ejemplo, el DJ y quienes lo abastecen o encubren) y los separa de los meros trabajadores. Con autorización fiscal, también puede obtener y retener pruebas.\n- **Por qué no la videovigilancia (A).** Regulada en el art. 207 del CPP, solo registra movimientos e imágenes externas. No permite conocer la estructura interna ni la participación de cada persona.\n- **Por qué no la interceptación telefónica (C).** Regulada en el art. 230 del CPP, presupone comunicaciones relevantes que el caso no menciona. Además, es una medida subsidiaria que exige autorización judicial.\n- **Por qué no todas (D).** Las técnicas especiales se rigen por los principios de necesidad, proporcionalidad y subsidiariedad. No se aplican todas de manera indiscriminada, sino la idónea para el caso concreto.",
+ "usage": {
+  "input_tokens": 522,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 993,
+  "output_tokens_details": {
+   "thinking_tokens": 368
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 368,
+ "stop_reason": "end_turn"
+}

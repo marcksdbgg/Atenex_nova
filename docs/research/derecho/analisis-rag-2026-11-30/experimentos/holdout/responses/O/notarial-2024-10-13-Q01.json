@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q01",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**A) Correcta.** Reproduce el **artículo 1222 del Código Civil**: puede pagar cualquier persona, tenga o no interés en el cumplimiento, con o sin asentimiento del deudor, salvo que el pacto o la naturaleza de la obligación lo impidan.\n\n**B) Incorrecta.** El **artículo 1224 del CC** permite que el acreedor ratifique el pago hecho a persona no autorizada, o que se aproveche de él. En esos casos el pago es válido.\n\n**C) Incorrecta.** El **artículo 1227 del CC** dispone que no extingue la obligación el pago hecho a incapaces *sin* el asentimiento de sus representantes legales. Si existe dicho asentimiento, el pago sí es válido.\n\n**D) Incorrecta.** El **artículo 1237 del CC** permite pagar la deuda en moneda extranjera en moneda nacional, al tipo de cambio de venta del día y lugar del vencimiento, \"salvo pacto en contrario\". El pacto en contrario es válido, no nulo.",
+ "usage": {
+  "input_tokens": 420,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 763,
+  "output_tokens_details": {
+   "thinking_tokens": 388
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 388,
+ "stop_reason": "end_turn"
+}

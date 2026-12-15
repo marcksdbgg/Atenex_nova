@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q17",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El artículo 245 del Código Procesal Civil establece cuándo un documento privado adquiere fecha cierta. Entre los supuestos figura la presentación del documento ante notario público, para que certifique la fecha o legalice las firmas (inciso 3). Esto, junto con la muerte del otorgante y la presentación ante funcionario público, permite que el documento adquiera fecha cierta frente a terceros.\n\n- **A es incorrecta.** La falta de fecha cierta no excluye al documento como prueba. Solo afecta su oponibilidad respecto de la fecha. El documento sigue siendo valorable junto con los demás medios probatorios (artículo 197 del Código Procesal Civil).\n- **C es incorrecta.** Contradice el artículo 245, inciso 3, porque la presentación ante notario sí otorga fecha cierta.\n- **D es incorrecta.** El artículo 245 no prevé la elevación a escritura pública como supuesto de fecha cierta, y la alternativa no se ajusta al texto de la norma.\n\n**Reserva:** El texto de B habla de \"legalización de su contenido\", cuando el notario legaliza firmas y no el contenido. Aun así, es la alternativa que más se acerca al artículo 245, inciso 3, por lo que la elijo.",
+ "usage": {
+  "input_tokens": 555,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1107,
+  "output_tokens_details": {
+   "thinking_tokens": 652
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 652,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q37",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La conducta de Pablo encaja en el **artículo 390 del Código Penal (retardo injustificado de pago)**. Este artículo sanciona al funcionario o servidor público que, sin motivo justificado, retarda o rehúsa efectuar un pago ordenado por la autoridad competente. Esa orden puede constar en una decisión judicial, como aquí el mandato del Juzgado Laboral a favor de Juan. Pablo es tesorero, conoce el proceso, sabe que el pago ya estaba agendado y se niega a pagar sin causa que lo justifique.\n\n- **La justificación alegada no se sostiene.** Las inundaciones ocurrieron hace tres meses y ya fueron atendidas con apoyo del gobierno central, así que no existe una urgencia actual que impida pagar. Por eso la demora sigue siendo injustificada.\n- **Se descarta la alternativa A (art. 377).** El artículo 377 es una figura genérica de omisión, rehusamiento o demora de actos funcionales. El artículo 390 es la norma especial para el incumplimiento de pagos ordenados, y la norma especial desplaza a la general.\n- **Se descarta la alternativa C (art. 368).** El delito de resistencia o desobediencia a la autoridad es residual y no es la figura específica para este caso.\n- **Se descarta la alternativa D.** No hay concurso real, porque una sola conducta se subsume en el tipo especial del artículo 390.",
+ "usage": {
+  "input_tokens": 649,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 874,
+  "output_tokens_details": {
+   "thinking_tokens": 357
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 357,
+ "stop_reason": "end_turn"
+}

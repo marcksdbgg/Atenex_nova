@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q10",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** Las alternativas hablan de \"consorciados\", por lo que la pregunta se resuelve con el régimen del contrato de consorcio de la Ley General de Sociedades (Ley 26887), arts. 445 y ss. Esto se debe a que el enunciado menciona la asociación en participación (arts. 440 a 444), pero ese contrato no se refiere a consorciados.\n\n- **C (correcta):** El art. 447 de la LGS establece que los miembros del consorcio no responden solidariamente frente a terceros, salvo pacto expreso en contrario o disposición legal. Por eso la responsabilidad solidaria solo existe si el contrato o la ley la establecen. El término \"ilimitada\" es poco técnico, pero la alternativa sigue siendo la más correcta.\n- **A (incorrecta):** El consorcio (art. 445) busca que las partes participen de forma activa y directa en un negocio determinado para obtener un beneficio económico, manteniendo su autonomía. No se limita a \"solo\" complementar actividades que una empresa no puede realizar sola.\n- **B (incorrecta):** Las tareas y responsabilidades de cada parte se fijan en el contrato (art. 446). No se pueden intercambiar libremente según avance el proyecto.\n- **D y E:** Quedan descartadas porque A y B son incorrectas y C es correcta.\n\nConviene advertir que el enunciado mezcla ambas figuras. En la asociación en participación propiamente dicha, el asociante gestiona el negocio y responde frente a terceros (arts. 440 a 444 de la LGS), por lo que C es la única opción que se sostiene con la normativa.",
+ "usage": {
+  "input_tokens": 296,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1617,
+  "output_tokens_details": {
+   "thinking_tokens": 1038
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1038,
+ "stop_reason": "end_turn"
+}

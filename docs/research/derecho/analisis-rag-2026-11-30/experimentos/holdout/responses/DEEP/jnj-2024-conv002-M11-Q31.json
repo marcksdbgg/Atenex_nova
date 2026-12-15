@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q31",
+ "text": "Respuesta: A\n\n**Punto decisivo:** si el autolavado es punible y si el hurto puede ser delito fuente. Los tres análisis previos respondieron D porque trataron el envío del dinero como simple agotamiento del hurto. La norma y el Acuerdo Plenario 3-2010/CJ-116 llevan a la conclusión contraria.\n\n- **Autolavado (art. 10 del D. Leg. 1106).** El lavado es un delito autónomo. El último párrafo dice que puede ser autor \"quien ejecutó o participó en las actividades criminales generadoras del dinero, bienes, efectos o ganancias\".\n- **Acuerdo Plenario 3-2010/CJ-116 (fundamentos 14 y 15).** Dice que el agotamiento \"se ha trocado hoy en un delito de lavado de activos punible y autónomo\". Incluye el caso en que \"se proceda simplemente a su ocultamiento o traslado físico encubierto\". También incluye que intervenga \"el propio delincuente generador del ingreso ilegal\" o que contrate a terceros para lavar los recursos.\n- **Delito fuente.** El art. 10 admite cualquier delito \"con capacidad de generar ganancias ilegales\". Solo excluye los actos del art. 194 del Código Penal (receptación). Menciona expresamente el robo, y el hurto agravado de S/ 60 000 (art. 186 del Código Penal, inmueble habitado) genera ganancias ilícitas. Se trata de una cláusula abierta, aunque no encontré una fuente que confirme expresamente el hurto como fuente.\n- **Conducta de Carolina.** Entregó el dinero a un tercero que sabía de su origen ilícito. Le ordenó empaquetarlo y enviarlo a otra región del país. Ella misma viajaba en un bus hacia otro destino y, al ser detenida, negó tener el dinero. Eso encaja en la transferencia (art. 1), el ocultamiento o tenencia (art. 2) y el traslado (art. 3) del D. Leg. 1106. La finalidad es evitar la identificación del origen del dinero y su incautación o decomiso. La pena es de 8 a 15 años (arts. 1 a 3), de modo que corresponde pena efectiva.\n\n**Descarte de las otras alternativas:**\n- **B:** no hubo engaño ni ardid, que son propios de la defraudación.\n- **C:** la \"imputación a la víctima\" no excluye la tipicidad.\n- **D:** es correcta en que hubo hurto agravado, pero es errónea al decir \"No\". El hurto agravado y el lavado concurren como delitos autónomos.\n\nEsta respuesta es mi mejor lectura, no una certeza. Se apoya en el detalle del traslado a través de la madre, que sugiere que el examinador quiso plantear un caso de lavado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "autolavado actos de ocultamiento mero aprovechamiento agotamiento delito previo hurto lavado de activos"
+   },
+   "chars": 7916
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1106",
+    "numero": "10"
+   },
+   "chars": 1628
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 4544,
+  "cache_creation_input_tokens": 23482,
+  "cache_read_input_tokens": 18480
+ },
+ "usd": 0.0539,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

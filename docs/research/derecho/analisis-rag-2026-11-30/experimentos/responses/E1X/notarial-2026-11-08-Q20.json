@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q20",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n- **Norma:** TUO del Decreto Legislativo 728, Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR), **artículo 10**.\n  - La regla general es un periodo de prueba de **tres meses**.\n  - Las partes pueden pactar un plazo mayor cuando el cargo, por su naturaleza o grado de responsabilidad, es de confianza. En conjunto, el plazo no puede exceder de **seis meses** para trabajadores calificados o de confianza, y de **un año** para el personal de dirección.\n- **Calificación del cargo:** el **artículo 43** de la misma norma define como trabajadores de confianza a quienes laboran en contacto personal y directo con el empleador o con el personal de dirección, y tienen acceso a secretos industriales, comerciales o profesionales y, en general, a información de carácter reservado.\n  - El abogado trabaja directamente con el Gerente General y accede a información confidencial y reservada, por lo que es **trabajador de confianza**, no personal de dirección.\n  - Por eso el periodo de prueba que se consigna en el contrato puede ampliarse hasta un máximo de **seis meses**.\n\nLa ampliación no es automática. Debe pactarse por escrito en el contrato.",
+ "usage": {
+  "input_tokens": 276,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 992,
+  "output_tokens_details": {
+   "thinking_tokens": 540
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 540,
+ "stop_reason": "end_turn"
+}

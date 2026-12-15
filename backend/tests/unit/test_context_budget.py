@@ -131,7 +131,9 @@ def test_documentary_settings_budget() -> None:
     assert settings_evidence_budget(local) == int((16_384 - 4_096 - 2_500) * 0.85)
     remote = Settings(_env_file=None, evidence_budget_mode="window", llm_backend="anthropic",
                       llm_model="claude-opus-5-5", evidence_max_tokens=60_000)
-    assert settings_context_limits(remote).reserved_output_tokens == 4_096 + 8_000
+    assert settings_context_limits(remote).reserved_output_tokens == 32_000  # the absolute output cap
+    small_cap = remote.model_copy(update={"llm_max_output_tokens": 4_096})
+    assert settings_context_limits(small_cap).reserved_output_tokens == 4_096 + 8_000
     assert settings_evidence_budget(remote) == 60_000
     with pytest.raises(ValueError):  # a self-hosted server must declare num_ctx
         settings_evidence_budget(Settings(_env_file=None, evidence_budget_mode="window", llm_backend="ollama"))

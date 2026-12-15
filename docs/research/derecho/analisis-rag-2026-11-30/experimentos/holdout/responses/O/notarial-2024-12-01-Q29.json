@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q29",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación (Código Civil peruano):**\n\n- **Forma ológrafa (art. 707 CC).** El testamento ológrafo es válido si está totalmente escrito, fechado y firmado por el propio testador. El papel cumple los tres requisitos: es de puño y letra de Lucía, tiene fecha (Lima, 2.5.2010) y está firmado. Por tanto, tiene forma de testamento.\n\n- **Voluntad de testar.** La frase \"es mi deseo que esto se cumpla\" no es una simple sugerencia que quede a criterio de los herederos. Es una orden dirigida a ellos para que entreguen un bien a Carina, es decir, un legado a cargo de los herederos. Por eso la alternativa B es incorrecta. Además, es válido el legado de un bien determinado solo por su género, como \"un piso en Lima o en Arequipa\" (art. 761 CC).\n\n- **No revoca el testamento anterior (arts. 798, 799 y 801 CC).** La revocación expresa solo puede hacerse por otro testamento. Según el art. 801, el testamento que no revoca total y expresamente al anterior deja subsistentes las disposiciones compatibles con el nuevo. Aquí no hay revocación: el escrito complementa el testamento de 2003. Los seis sobrinos siguen siendo herederos, pero gravados con el legado a favor de Carina. Por eso la alternativa D es incorrecta.\n\n- **No es donación (art. 1621 y ss. CC).** El escrito tiene efectos después de la muerte (mortis causa), por lo que no se analiza como donación inter vivos. Como sí vale como testamento, la alternativa A es incorrecta.\n\n- **Requisito para su eficacia (arts. 707, 709 y 711 CC).** El testamento ológrafo debe presentarse para su comprobación judicial (o notarial) y protocolización dentro del año siguiente a la muerte de la testadora.",
+ "usage": {
+  "input_tokens": 642,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1240,
+  "output_tokens_details": {
+   "thinking_tokens": 567
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 567,
+ "stop_reason": "end_turn"
+}

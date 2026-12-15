@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q25",
+ "text": "Respuesta: B\n\n**Punto decisivo.** El Tribunal Constitucional distingue el hábeas corpus clásico del traslativo según el vicio que afecta a la detención:\n\n- **Clásico o principal:** la detención es arbitraria desde el origen, porque falta o es insuficiente el presupuesto habilitante, que es el mandato judicial motivado o la flagrancia.\n- **Traslativo:** la detención se ajustó originariamente a la Constitución, pero se mantiene o se prolonga de manera injustificada, por mora judicial, policial, penitenciaria u otra.\n\nLa STC Exp. 06423-2007-PHC/TC pone como ejemplo del traslativo \"la detención producida por un plazo superior al plazo máximo establecido en la norma constitucional, sin poner al detenido a disposición del juez competente\".\n\n**Aplicación al caso.**\n- La PNP invocó expresamente el art. 2, inc. 24, lit. f de la Constitución, que permite la detención policial por flagrancia. Ese literal exige poner al detenido a disposición del juzgado dentro de 24 horas o del término de la distancia. El art. 33.8 del Nuevo Código Procesal Constitucional habla de 48 horas como máximo a nivel policial. Esa diferencia no altera el resultado, porque tres días superan ambos plazos.\n- La detención duró tres días. Una detención que supera el plazo máximo sin pasar al detenido a disposición del juez se vuelve inconstitucional por la prolongación indebida. Esto encaja exactamente en el supuesto que la STC 06423-2007 describe como traslativo.\n\n**Descarte de las demás opciones.**\n- **C, preventivo:** exige una amenaza cierta e inminente, y aquí la detención ya se consumó.\n- **D, conexo:** protege derechos vinculados a la libertad, y aquí se reclama la libertad física misma.\n- **A, clásico:** habría sido la respuesta si el cuestionamiento fuera que la flagrancia nunca existió. Pero el enunciado destaca la invocación del lit. f y los tres días de duración, lo que apunta al exceso de plazo.\n\nFuentes: Constitución, art. 2 inc. 24 lit. f y art. 200 inc. 1; Nuevo Código Procesal Constitucional (Ley 31307), art. 33 inc. 8; STC Exp. 06423-2007-PHC/TC; clasificación general en la STC Exp. 2663-2003-HC/TC.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hábeas corpus traslativo mora judicial plazo detención puesto a disposición del juez Tribunal Constitucional clasificación"
+   },
+   "chars": 7443
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hábeas corpus clásico o reparador privación arbitraria de la libertad flagrancia detención policial"
+   },
+   "chars": 7560
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2893,
+  "cache_creation_input_tokens": 28270,
+  "cache_read_input_tokens": 20473
+ },
+ "usd": 0.0519,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

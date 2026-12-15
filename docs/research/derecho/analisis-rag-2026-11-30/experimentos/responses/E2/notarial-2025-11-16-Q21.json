@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q21",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** el artículo 313 del Código Civil peruano establece que la administración del patrimonio social corresponde a ambos cónyuges. Añade que cualquiera de ellos puede facultar al otro para que asuma exclusivamente esa administración respecto de todos o de algunos de los bienes. En ese caso, el cónyuge administrador indemniza al otro por los daños y perjuicios que le cause por actos dolosos o culposos.\n\n**Por qué se descartan las demás:**\n- **B:** niega la posibilidad de delegar la administración, que el artículo 313 permite expresamente.\n- **C:** atribuye la administración a \"cualquiera\" de los cónyuges, cuando corresponde a ambos. Además, limita indebidamente la delegación a \"algún bien\", aunque la ley permite delegar la totalidad.\n- **D:** contradice la regla de administración conjunta.\n- **E:** se refiere al patrimonio \"personal\", que según el artículo 303 del Código Civil administra cada cónyuge respecto de sus bienes propios, y no al social. Además, inventa una prohibición de delegar bajo sanción de nulidad.",
+ "usage": {
+  "input_tokens": 488,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 555,
+  "output_tokens_details": {
+   "thinking_tokens": 154
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 154,
+ "stop_reason": "end_turn"
+}

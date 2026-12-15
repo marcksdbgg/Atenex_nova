@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q25",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** el artículo 735 del Código Civil peruano (Libro IV, Derecho de Sucesiones) dispone:\n\n> «La institución de heredero es a título universal y comprende la totalidad de los bienes, derechos y obligaciones que constituyen la herencia o una cuota parte de ellos. La institución de legatario es a título particular y se limita a determinados bienes, salvo lo dispuesto en el artículo 756. El error del testador en la denominación de uno u otro no modifica la naturaleza de la disposición.»\n\nLa diferencia esencial es, por tanto, el título de la sucesión:\n- El **heredero** sucede en la universalidad del patrimonio o en una cuota de él, incluidas las obligaciones.\n- El **legatario** recibe bienes determinados.\n\n**Por qué se descartan las demás alternativas:**\n- **B)** Es falsa. El heredero puede ser legal o testamentario (art. 734 CC: el testador puede instituir herederos y legatarios). El legado, en cambio, solo nace por testamento.\n- **C)** Invierte la regla. El heredero es quien responde por las deudas y cargas de la herencia, hasta donde alcancen los bienes heredados (art. 661 CC). El legatario, como regla, no responde por ellas, salvo supuestos excepcionales (arts. 756 y 879 CC).\n- **D)** Es falsa, pues el propio Código distingue expresamente ambas figuras en el art. 735.",
+ "usage": {
+  "input_tokens": 317,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 817,
+  "output_tokens_details": {
+   "thinking_tokens": 304
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 304,
+ "stop_reason": "end_turn"
+}

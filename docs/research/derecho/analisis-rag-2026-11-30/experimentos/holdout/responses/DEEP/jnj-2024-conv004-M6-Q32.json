@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv004-M6-Q32",
+ "text": "Respuesta: A\n\nLa norma que rige es el art. 158.3 del CPP (D. Leg. 957). Exige que el indicio esté probado y que la inferencia se base en la lógica, la ciencia o la experiencia. Si los indicios son contingentes, deben ser plurales, concordantes y convergentes, sin contraindicios consistentes. Ese artículo no enumera tipos de indicios. La tipología (presencia, mala justificación, participación, antecedente) viene de la doctrina y de la jurisprudencia sobre prueba indiciaria, como la R.N. 1912-2005-Piura y el Acuerdo Plenario 1-2006/ESV-22. La búsqueda en el corpus no me devolvió esa clasificación, así que la respuesta se apoya en ese criterio doctrinal y no en una fuente localizada.\n\n- **D) Presencia:** concurre. Ambos viajaban en el auto donde se halló la droga, en un falso compartimiento de la cajuela.\n- **B) Mala justificación:** concurre. Pepa dice que viajó a conocer Lima y a alojarse dos semanas, pero ninguno llevaba equipaje. La explicación contradice las máximas de la experiencia.\n- **C) Participación:** concurre. Pepa acompañaba el traslado, y Pepe confesó que lo contrató \"Chayan\" para transportar el paquete.\n- **A) Antecedente:** no concurre. Estos indicios son hechos previos al delito, como antecedentes, capacidad para delinquir, móvil o preparativos probados. El caso no describe ninguno. El contacto con \"Chayan\" sale de la confesión de Pepe, que es prueba directa y solo le concierne a él.\n\nPor eso la alternativa incorrecta es la A.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "prueba indiciaria tráfico ilícito de drogas indicio de presencia, indicio de mala justificación, indicio de participación, indicio antecedente"
+   },
+   "chars": 7881
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "falso compartimiento pasta básica de cocaína vehículo indicio de mala justificación sin equipaje viaje"
+   },
+   "chars": 7937
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Recurso de Nulidad 3864-2013 Junín indicios presencia mala justificación participación antecedente concomitante posterior"
+   },
+   "chars": 7652
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "clasificación de indicios: indicio de presencia, de participación, de mala justificación, de capacidad, de móvil; indicios antecedentes concomitantes subsecuentes"
+   },
+   "chars": 7830
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "\"mala justificación\" indicio \"presencia\" transporte de droga vehículo acompañante conocimiento dolo inferencia"
+   },
+   "chars": 8000
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3295,
+  "cache_creation_input_tokens": 35526,
+  "cache_read_input_tokens": 69914
+ },
+ "usd": 0.0679,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

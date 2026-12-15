@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q37",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación (Código Civil peruano de 1984):**\n\n- **A) Correcta.** El **artículo 897** regula al servidor de la posesión con ese mismo texto: *\"No es poseedor quien, encontrándose en relación de dependencia respecto a otro, conserva la posesión en nombre de éste y en cumplimiento de órdenes e instrucciones suyas.\"*\n- **B) Incorrecta.** El **artículo 898** dispone lo contrario. El poseedor **puede** adicionar a su plazo posesorio el de quien le transmitió válidamente el bien (suma de plazos posesorios).\n- **C) Incorrecta.** El **artículo 899** permite a cada coposeedor ejercer actos posesorios, pero **siempre que no signifiquen la exclusión de los demás**.\n- **D) Incorrecta.** Según el **artículo 906**, la posesión ilegítima es de buena fe cuando el poseedor **cree en su legitimidad** por ignorancia o error de hecho o de derecho sobre el vicio que invalida su título. No depende de la intención de causar o no daño a terceros.",
+ "usage": {
+  "input_tokens": 372,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 586,
+  "output_tokens_details": {
+   "thinking_tokens": 194
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 194,
+ "stop_reason": "end_turn"
+}

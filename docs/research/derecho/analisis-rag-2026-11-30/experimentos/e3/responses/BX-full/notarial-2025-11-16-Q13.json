@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q13",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl caso describe un contrato de corretaje o mediación. Conrado no promete que Vilma venda ni se obliga a indemnizar si ella no lo hace. Solo se limita a intentar acercar a las partes y cobra 1,000 soles si la compraventa llega a celebrarse. Esa figura no está regulada entre los contratos nominados del Código Civil, por lo que es atípica en ese cuerpo normativo. Las partes pueden crearla en virtud de la libertad contractual [a1][a2].\n\nLas demás alternativas no encajan:\n- **B y E:** en la promesa de la obligación o del hecho de un tercero, el promitente queda obligado a indemnizar si el tercero no asume la obligación o no cumple el hecho prometido, y esa indemnización es prestación sustitutoria (arts. 1470-1471) [a4][a5]. Conrado no asume esa garantía, y E además afirma lo contrario de lo que dispone el art. 1470.\n- **C:** en el contrato por persona a nombrar, una parte se reserva la facultad de nombrar luego a un tercero que asuma derechos y obligaciones del contrato (art. 1473) [a7]. Aquí nadie se reserva nombrar a Vilma, que es la contraparte de la compraventa.\n- **D:** en el contrato en favor de tercero, el promitente se obliga frente al estipulante a cumplir una prestación en beneficio de un tercero (art. 1457) [a11]. Conrado no se obliga a ninguna prestación a favor de Esteban, así que esa estructura no existe en el caso.",
+ "usage": {
+  "input_tokens": 15151,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 940,
+  "output_tokens_details": {
+   "thinking_tokens": 388
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 388,
+ "stop_reason": "end_turn"
+}

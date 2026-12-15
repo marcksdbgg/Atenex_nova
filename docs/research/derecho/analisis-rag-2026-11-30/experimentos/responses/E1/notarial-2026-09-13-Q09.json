@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q09",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 77 del Código Civil peruano establece que la existencia de la persona jurídica de derecho privado comienza el día de su inscripción en el registro respectivo, salvo disposición distinta de la ley. La asociación se regula en los artículos 80 y siguientes del Código Civil. Su constitución exige escritura pública, o acto por escrito con firmas legalizadas, y su inscripción en el Registro de Personas Jurídicas (SUNARP).\n\nLa presentación de la minuta a la notaría (10 de diciembre) y la firma de la escritura pública (18 de diciembre) son actos previos. Solo la inscripción registral, realizada el 29 de diciembre de 2023, da existencia a la persona jurídica. Esta es la regla general del art. 77 C.C., sin que se haya señalado ninguna excepción legal para las asociaciones.",
+ "usage": {
+  "input_tokens": 382,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 308,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

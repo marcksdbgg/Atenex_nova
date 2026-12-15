@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q58",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\nLa alternativa C es la incorrecta porque invierte la lógica de las excepciones cambiarias. Las excepciones las opone el **deudor demandado contra el tenedor**, no el tenedor contra el deudor. El artículo 19 de la Ley N° 27287 regula los medios de contradicción del demandado. Según el artículo 19.2, el demandado puede oponer las excepciones personales que tenga contra el tenedor. Por regla general, no puede oponerle las que tenga contra tenedores anteriores, salvo que el tenedor haya adquirido el título a sabiendas en perjuicio del deudor. Esa regla protege al tenedor de buena fe y expresa el principio de autonomía. No le concede la facultad de oponer excepciones de terceros, y la \"prueba de colusión\" que menciona la alternativa no tiene sustento legal.\n\nLas demás alternativas sí describen facultades del tenedor legítimo:\n\n- **A)** Los artículos 1.1 y 18 de la Ley N° 27287 reconocen el derecho de acción cambiaria por el mérito del título. Por la literalidad y la autonomía, el tenedor no necesita probar la relación causal. El artículo 18 se complementa con el artículo 688 del Código Procesal Civil, que considera a los títulos valores como títulos ejecutivos.\n- **B)** Los artículos 26 y siguientes regulan la transferencia según la ley de circulación del título: entrega para los títulos al portador, endoso para los títulos a la orden y cesión de derechos para los nominativos. Los artículos 34 y siguientes regulan el endoso.\n- **D)** El artículo 70 dispone que el protesto o la formalidad sustitutoria es necesario para ejercitar las acciones cambiarias de regreso. El artículo 52 regula la cláusula \"sin protesto\", que libera de esa formalidad.",
+ "usage": {
+  "input_tokens": 649,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1210,
+  "output_tokens_details": {
+   "thinking_tokens": 559
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 559,
+ "stop_reason": "end_turn"
+}

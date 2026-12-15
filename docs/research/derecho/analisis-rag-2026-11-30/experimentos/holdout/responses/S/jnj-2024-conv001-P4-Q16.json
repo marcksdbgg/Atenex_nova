@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q16",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El artículo 1390 del Código Civil peruano define el contrato por adhesión como aquel en que una parte, colocada en la alternativa de aceptar o rechazar íntegramente las estipulaciones fijadas unilateralmente por la otra, declara su voluntad de aceptar. Por eso no hay negociación ni tratativas: quien adhiere no puede discutir ni modificar el contenido. Lo característico es entonces la ausencia de negociación, es decir, que el contrato no es negocial en el sentido de negociado.\n\nLas demás alternativas sí se asocian al contrato por adhesión:\n- **Preredactado (D):** el predisponente fija unilateralmente las cláusulas de antemano (art. 1390 CC).\n- **Dirigido al público en general (C):** las cláusulas generales de contratación se dirigen a una pluralidad indeterminada de personas y se aplican de modo uniforme (arts. 1392 y ss. CC).\n- **Oneroso (A):** es la modalidad habitual en la contratación masiva de bienes y servicios, como la bancaria, de seguros o de telecomunicaciones. Es la alternativa más discutible, porque la onerosidad no es un rasgo definitorio, pero no es la que el examen busca como excluida.",
+ "usage": {
+  "input_tokens": 186,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1005,
+  "output_tokens_details": {
+   "thinking_tokens": 557
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 557,
+ "stop_reason": "end_turn"
+}

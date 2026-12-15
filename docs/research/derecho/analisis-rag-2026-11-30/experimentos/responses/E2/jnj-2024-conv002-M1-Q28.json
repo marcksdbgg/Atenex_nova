@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q28",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\n1. **La recalificación no altera los hechos.** En el proceso especial por delitos de función atribuidos a altos funcionarios (art. 99 y 100 de la Constitución), el art. 100 dispone que los términos de la denuncia fiscal y del auto de apertura no pueden exceder ni reducir los términos de la acusación del Congreso. El art. 450 del Código Procesal Penal (D. Leg. 957) recoge esa misma limitación. Por eso la Fiscalía solo puede corregir la tipificación sobre el mismo hecho fijado en la resolución acusatoria del Congreso.\n\n2. **Por qué se descarta B.** Si surgen hechos nuevos, la regla del art. 450 CPP es que deben volver al Congreso para un nuevo procedimiento de acusación constitucional. No pueden incorporarse directamente en sede judicial.\n\n3. **Por qué se descartan C y D.** La desvinculación de la calificación jurídica, por aplicación supletoria del art. 374.1 CPP y del Acuerdo Plenario N.º 4-2007/CJ-116, exige dos requisitos:\n   - **Homogeneidad del bien jurídico protegido:** los delitos deben ser afines o del mismo género. Por eso C es incorrecta.\n   - **Respeto del principio acusatorio y del derecho de defensa:** se debe advertir a las partes y permitirles pronunciarse y ofrecer prueba. Esto también se funda en el art. 139.14 de la Constitución y en el art. IX del Título Preliminar del CPP. Por eso D es incorrecta.",
+ "usage": {
+  "input_tokens": 679,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1317,
+  "output_tokens_details": {
+   "thinking_tokens": 751
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 751,
+ "stop_reason": "end_turn"
+}

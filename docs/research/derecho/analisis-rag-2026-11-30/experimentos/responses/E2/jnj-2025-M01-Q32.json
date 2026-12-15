@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q32",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\nLa evaluación del desempeño de un fiscal de familia debe ser cualitativa. Debe medir la protección efectiva de derechos, no la cantidad de archivos o resoluciones ni la opinión de una de las partes. Las normas que lo sustentan son:\n\n- **Constitución Política, arts. 4 y 159:** el Estado protege especialmente al niño, al adolescente, a la madre y a la familia. El Ministerio Público defiende la legalidad, los derechos de los ciudadanos y los intereses públicos tutelados por el derecho. De ahí que el indicador relevante sea la tutela efectiva de derechos.\n- **Ley N.° 30364 (violencia contra las mujeres y los integrantes del grupo familiar):**\n  - El art. 2 recoge los principios de debida diligencia, intervención inmediata y oportuna, y sencillez y oralidad. Estos principios sustentan el indicador de tiempo de respuesta.\n  - El art. 3 establece los enfoques de derechos humanos, género, interculturalidad, integralidad, interseccionalidad y generacional, que sustentan el indicador de enfoque de derechos.\n  - El art. 10 regula los derechos de las víctimas, entre ellos la atención y la protección, lo que sustenta el indicador de calidad en la atención a víctimas.\n- **Código de los Niños y Adolescentes (Ley N.° 27337), art. IX del Título Preliminar, y Ley N.° 30466:** el interés superior del niño debe guiar toda actuación fiscal. Esto exige evaluar la calidad y la oportunidad de esa actuación.\n- **Ley de la Carrera Fiscal (Ley N.° 30483):** la evaluación del desempeño fiscal atiende a la calidad de la actuación y a la idoneidad del fiscal, no a la simple productividad numérica.\n\n**Por qué se descartan las demás alternativas**\n\n- **A y B:** miden cantidad. Además, podrían incentivar archivos indebidos o resoluciones sin motivación, lo que vulnera el deber de motivación (Constitución, art. 139.5).\n- **D:** introduce un criterio subjetivo y parcializado, ajeno a la objetividad e imparcialidad que rigen la función fiscal.",
+ "usage": {
+  "input_tokens": 281,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1436,
+  "output_tokens_details": {
+   "thinking_tokens": 641
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 641,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q22",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** El artículo 2001, inciso 1, del Código Civil peruano fija en diez años el plazo de prescripción de la acción personal, la acción real, la que nace de una ejecutoria y la de nulidad del acto jurídico.\n\nLa simulación absoluta (artículo 190 del Código Civil) hace que el acto sea nulo por falta de manifestación de voluntad. Por eso la acción para declararla es una acción de nulidad, no de anulabilidad (artículo 219, inciso 5). Le corresponde entonces el plazo de 10 años.\n\nEl plazo de 2 años del artículo 2001, inciso 4, se aplica a la acción de anulabilidad. No corresponde aquí.",
+ "usage": {
+  "input_tokens": 561,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 618,
+  "output_tokens_details": {
+   "thinking_tokens": 365
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 365,
+ "stop_reason": "end_turn"
+}

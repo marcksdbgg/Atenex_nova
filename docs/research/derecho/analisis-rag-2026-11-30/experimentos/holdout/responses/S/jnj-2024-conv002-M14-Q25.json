@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q25",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El Código Procesal Penal (D. Leg. 957), en su **artículo 335, inciso 2**, establece que la disposición de archivo impide que otro fiscal promueva u origine un proceso penal por los mismos hechos. La excepción es que se aporten **nuevos elementos de convicción**. Si se aportan, la reapertura procede, y el fiscal debe examinar nuevamente lo actuado. La cita del inciso se hace de memoria y conviene verificarla en el texto del Código.\n\nPor eso el archivo fiscal **no tiene calidad de cosa juzgada**, a diferencia de una sentencia o un sobreseimiento dictado por el juez. Esto descarta la alternativa C. La alternativa D es incorrecta porque no se requiere autorización del Juez de la Investigación Preparatoria. La alternativa A es incorrecta porque una nueva denuncia sin elementos nuevos no basta para reabrir.\n\nEn el caso, los documentos contables sobre la contratación de personas y la compra de materiales, junto con los testimonios, son elementos nuevos que la Fiscalía no conocía al archivar. Esto permite reabrir la investigación.",
+ "usage": {
+  "input_tokens": 644,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 996,
+  "output_tokens_details": {
+   "thinking_tokens": 581
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 581,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q37",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nJustificación:\n\n- **Alternativa A (correcta):** el artículo 897 del Código Civil dispone: \"No es poseedor quien, encontrándose en relación de dependencia respecto a otro, conserva la posesión en nombre de éste y en cumplimiento de órdenes e instrucciones suyas\". Es la figura del servidor de la posesión, que no es poseedor.\n\n- **Alternativa B (incorrecta):** el artículo 898 del Código Civil permite al poseedor adicionar a su plazo posesorio el de quien le transmitió válidamente el bien (accesión de posesiones). Si la transmisión es válida, el plazo se suma, así que la afirmación contradice la norma.\n\n- **Alternativa C (incorrecta):** el artículo 899 regula la coposesión: los coposeedores pueden ejercer actos posesorios sobre el bien \"siempre que no signifiquen la exclusión de los demás\". La alternativa invierte la regla al decir \"incluso cuando signifiquen la exclusión\".\n\n- **Alternativa D (incorrecta):** según el artículo 906, la posesión ilegítima es de buena fe cuando el poseedor cree en su legitimidad por ignorancia o error de hecho o de derecho sobre el vicio que invalida su título. No depende de que carezca de intención de causar daño a terceros.\n\n**Base normativa:** Código Civil peruano (D. Leg. 295), art. 897.",
+ "usage": {
+  "input_tokens": 372,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 497,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

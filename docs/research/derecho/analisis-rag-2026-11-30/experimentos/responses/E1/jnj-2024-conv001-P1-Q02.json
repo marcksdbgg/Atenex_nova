@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q02",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 10 del Decreto Legislativo 1106, sobre lucha eficaz contra el lavado de activos (modificado por el D. Leg. 1249), establece que el origen ilícito puede inferirse de los indicios concurrentes. Añade que no es necesario que la actividad criminal previa haya sido descubierta, investigada, procesada o condenada, ni que haya sido acreditada plenamente. Aun así, la doctrina y la jurisprudencia vinculante exigen un punto de partida objetivo, es decir, indicios suficientes de una actividad criminal previa capaz de generar ganancias ilícitas. Así lo señala el Acuerdo Plenario 3-2010/CJ-116. En este caso, ese punto de partida es la minería ilegal.\n\nLas demás opciones no son válidas:\n- **A** es incorrecta porque sí debe existir una actividad delictiva previa, aunque no hace falta una condena.\n- **B** es incorrecta porque el art. 10 no exige una acreditación efectiva ni una sentencia sobre el delito fuente.\n- **D** es incorrecta porque la calificación del delito fuente puede precisarse o variar durante la investigación.",
+ "usage": {
+  "input_tokens": 674,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1071,
+  "output_tokens_details": {
+   "thinking_tokens": 648
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 648,
+ "stop_reason": "end_turn"
+}

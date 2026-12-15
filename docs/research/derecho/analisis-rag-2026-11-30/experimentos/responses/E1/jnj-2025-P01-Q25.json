@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q25",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** En el derecho penal peruano, la comisión por omisión (omisión impropia) está regulada en el **artículo 13 del Código Penal**. Según este artículo, quien omite impedir la producción de un resultado típico responde como autor del delito comisivo si tenía un deber jurídico de actuar (posición de garante), por tener una obligación derivada de la ley o de un deber de actuar por un hacer precedente, y si la omisión equivale, según el texto de la ley, a la realización del tipo mediante un hacer.\n\nEn los delitos contra la administración pública (Título XVIII del Código Penal, arts. 361 y ss.), los funcionarios con deberes especiales de cargo, como jefes o autoridades jerárquicas, ocupan una posición de garante. Cuando **ignoran voluntariamente (dolosamente) ese deber** de impedir el resultado lesivo, pueden responder por comisión por omisión. Así ocurre, por ejemplo, en la colusión o el peculado por omisión del superior que, pudiendo y debiendo evitarlo, no lo impide.\n\nLas demás alternativas no encajan:\n- **A)** El incumplimiento de una orden simple por un subordinado no implica por sí mismo una posición de garante.\n- **C)** Sin una obligación legal específica no hay deber jurídico que fundamente la equivalencia del art. 13.\n- **D)** El error de procedimiento sin dolo excluye la tipicidad dolosa (art. 14 del Código Penal) y no configura omisión impropia dolosa.\n\nLa opción B es la más ajustada, pues combina el deber especial del funcionario con la omisión voluntaria (dolosa) de cumplirlo.",
+ "usage": {
+  "input_tokens": 349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 591,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

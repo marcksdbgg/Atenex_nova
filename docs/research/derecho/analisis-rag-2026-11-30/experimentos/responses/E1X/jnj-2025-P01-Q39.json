@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q39",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Organización criminal (art. 317 del Código Penal, junto con el art. 2 de la Ley 30077, modificada por la Ley 32108 de 2024).** El tipo exige una agrupación de tres o más personas, con carácter estable o permanente, que se reparten tareas o funciones para cometer delitos. Por eso el juez superior debe verificar si hay un vínculo funcional estable entre la procesada y los demás integrantes, y si ella tenía un rol dentro de la estructura. Los hechos apuntan a eso: cinco procesos de contratación con el mismo patrón y un chat privado donde se coordinaban adjudicaciones con otros funcionarios. Esto desvirtúa la tesis de que actuó sola.\n\n- **Negociación incompatible (art. 399 del Código Penal).** Sanciona al funcionario que, de forma indebida, \"directa o indirectamente o por acto simulado\", se interesa en provecho propio o de tercero en contratos u operaciones en los que interviene por razón de su cargo. Es un delito doloso. El interés a favor de la empresa del cuñado, a cambio de comisiones, encaja en el interés indirecto en beneficio de tercero.\n\n**Por qué se descartan las otras alternativas:**\n\n- **A)** El interés personal no excluye el dolo. El art. 399 exige precisamente ese interés indebido, y el dolo consiste en conocerlo y quererlo.\n- **B)** La \"tentativa impropia\" no existe como consecuencia de que el interés sea indirecto, y el art. 399 admite expresamente el interés indirecto.\n- **D)** La organización criminal no depende del número de contratos irregulares, sino de la estructura estable, la distribución de roles y la finalidad delictiva. Un solo contrato irregular no la excluye por sí mismo.",
+ "usage": {
+  "input_tokens": 450,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1407,
+  "output_tokens_details": {
+   "thinking_tokens": 769
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 769,
+ "stop_reason": "end_turn"
+}

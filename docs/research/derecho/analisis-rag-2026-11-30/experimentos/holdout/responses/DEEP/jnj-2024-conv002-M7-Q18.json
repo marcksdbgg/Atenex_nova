@@ -1,0 +1,37 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q18",
+ "text": "Respuesta: A\n\nLa pregunta no trae el supuesto de hecho, así que la resuelvo por la etapa que nombra, la preliminar, que es la anterior a la formalización de la investigación preparatoria. Las fuentes consultadas no citan el criterio de los examinadores, así que la elección descansa en el texto de los artículos.\n\n- **A (principio de oportunidad).** El art. 2.1 del CPP faculta al Fiscal a «abstenerse de ejercitar la acción penal», de oficio o a pedido del imputado y con su consentimiento. Eso solo puede ocurrir mientras la acción penal no se ha promovido, es decir, en diligencias preliminares. Los numerales 3 y 4 regulan la diligencia de acuerdo y la Disposición de Abstención ante el Fiscal. El numeral 7 prevé el trámite ante el juez solo cuando la acción ya fue promovida. La Guía UNODC confirma que, sin los requisitos, el Fiscal archiva «si se encuentra a nivel de Diligencias Preliminares».\n- **B (conclusión anticipada).** Opera en el juicio oral, cuando el juez pregunta al acusado si admite los cargos (art. 372 CPP). No es una figura preliminar.\n- **D (terminación anticipada).** El art. 468.1 CPP exige que se haya expedido la Disposición Fiscal del art. 336, es decir, la formalización, y que no se haya formulado aún el auto de enjuiciamiento. No cabe en diligencias preliminares.\n- **C (colaboración eficaz).** Es un proceso especial (arts. 472 y ss. CPP) limitado a delitos graves o de criminalidad organizada y condicionado a un convenio de beneficios. Podría iniciarse en la fase preliminar, pero no es la respuesta general para esa etapa.\n\nEl análisis previo C parte de que la Guía UNODC clasifica el principio de oportunidad como «salida alternativa» y no como «simplificación». En la práctica y en los materiales de capacitación se agrupan ambos conceptos, y en este examen el único mecanismo aplicable con claridad en la etapa preliminar es el principio de oportunidad.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "mecanismos de simplificación procesal principio de oportunidad terminación anticipada colaboración eficaz diligencias preliminares"
+   },
+   "chars": 7761
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "terminación anticipada diligencias preliminares procedencia antes de formalización investigación preparatoria"
+   },
+   "chars": 7823
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "principio de oportunidad mecanismo de simplificación procesal etapa preliminar fiscal abstenerse acción penal"
+   },
+   "chars": 7850
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3765,
+  "cache_creation_input_tokens": 31965,
+  "cache_read_input_tokens": 47651
+ },
+ "usd": 0.0636,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

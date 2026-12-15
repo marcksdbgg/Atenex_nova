@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q31",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** La Ley General de Sociedades (Ley 26887) regula la reducción de capital en los artículos 215 a 220. Cuando la reducción implica devolver aportes, como en este caso, el acuerdo de la Junta General no basta para pagar de inmediato. Hay que cumplir una protección a los acreedores:\n\n- **Publicación (art. 218):** el acuerdo de reducción se publica por tres veces, con intervalo de cinco días entre cada aviso.\n- **Oposición y espera (art. 219):** los acreedores pueden oponerse dentro de los 30 días siguientes a la última publicación. La devolución solo puede ejecutarse una vez vencido ese plazo, y si hubo oposición, solo cuando esta se resuelva o se garantice el crédito.\n\nPor eso las demás opciones son incorrectas:\n- **A:** ignora la publicidad y el plazo de oposición.\n- **C:** la ley no exige la aprobación de todos los acreedores ni una cesión de créditos.\n- **D:** la ley no prevé una segunda junta de ratificación a los 6 meses.\n\nCito los números de artículo de memoria; conviene verificarlos en el texto vigente de la LGS.",
+ "usage": {
+  "input_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1061,
+  "output_tokens_details": {
+   "thinking_tokens": 635
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 635,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M22-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nAdriana es gerente de créditos de un banco, y por eso tiene el deber funcional de comunicar las operaciones sospechosas a la UIF. Detectó un patrón inusual: el cliente obtiene préstamos para comprar bienes y los cancela en efectivo en menos de un mes, y lo ha hecho varias veces. Pese a ello, no informó a sus superiores para que reportaran el caso y prefirió aprobar el préstamo por conveniencia del banco.\n\nEsa conducta encaja en el artículo 5 del D. Leg. 1106: quien, incumpliendo sus obligaciones funcionales o profesionales, omite comunicar a la autoridad competente las transacciones u operaciones sospechosas que hubiere detectado [a1].\n\nLas demás alternativas no corresponden:\n- Los artículos 1 y 2 (conversión, transferencia, ocultamiento y tenencia) exigen realizar actos sobre bienes de origen ilícito, que además dificulten la identificación de su origen, su incautación o su decomiso [a2][a3][p7]. Adriana no convierte, transfiere ni oculta activos propios o ajenos. Solo omitió reportar.\n- El artículo 6 (rehusamiento, retardo y falsedad en el suministro de información) supone que la autoridad requirió información en una investigación o juzgamiento por lavado de activos, y que el agente se negó, la retrasó o la falseó [a4]. Aquí no hubo ningún requerimiento.",
+ "usage": {
+  "input_tokens": 14281,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 521,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q40",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La compraventa de un inmueble se inscribe en virtud de **escritura pública**, no de la minuta. La minuta es solo el documento privado, redactado y firmado por las partes y autorizado por abogado, que sirve de base para extender la escritura. Una copia certificada notarial de la minuta, aunque la expida el notario encargado de elevarla, sigue siendo la copia de un documento privado. No es instrumento público ni título inscribible.\n\n- **Art. 2010 del Código Civil:** \"La inscripción se hace en virtud de documento público, salvo disposición contraria.\"\n- **Principio de titulación auténtica**, recogido en el Título Preliminar del TUO del Reglamento General de los Registros Públicos (no he confirmado con certeza el número exacto del artículo). Los asientos registrales se extienden en virtud de instrumento público. También lo concreta el art. 2010 del Código Civil.\n- **Arts. 1411 y 1412 del Código Civil:** cuando la ley exige una forma solemne para el contrato, como la escritura pública en la transferencia de inmuebles, las partes pueden compelerse a cumplirla. Esa formalidad se cumple con la escritura pública, no con la minuta.\n\nLas demás alternativas no se sostienen:\n- **A)** La fecha cierta no es el fundamento de la observación.\n- **C)** El defecto no es que falte el original. La copia certificada notarial es un documento válido en general, pero aquí el título es insuficiente por su naturaleza.\n- **D)** La rogatoria no tiene que hacerla directamente los intervinientes. Puede presentarla cualquier persona, y el notario puede hacerlo por vía electrónica.",
+ "usage": {
+  "input_tokens": 412,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1623,
+  "output_tokens_details": {
+   "thinking_tokens": 1030
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1030,
+ "stop_reason": "end_turn"
+}

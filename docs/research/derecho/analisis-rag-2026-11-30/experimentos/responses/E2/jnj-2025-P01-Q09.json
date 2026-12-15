@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q09",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\nEl derecho de retracto está regulado en los artículos 1592 y siguientes del **Código Civil peruano**. El **artículo 1599, inciso 2**, reconoce este derecho al **copropietario en la venta a terceros de las porciones indivisas**. Así, cuando otro copropietario vende su cuota a un extraño, el copropietario puede subrogarse en el lugar del comprador. Esta regla concuerda con el artículo 989 del mismo código, que otorga a los copropietarios los derechos de preferencia y de retracto.\n\nPor qué se descartan las demás alternativas:\n\n- **A) Demandante de desalojo:** el artículo 1599 sí protege al *litigante* cuando la contraparte vende el bien que se discute judicialmente (inciso 3). Pero el desalojo discute la posesión, no la titularidad, así que su demandante no encaja en ese supuesto.\n- **B) Arrendatario:** su derecho de retracto figuraba en el antiguo inciso 1 del artículo 1599. Ese inciso fue derogado por el Decreto Legislativo N.° 1177 (2015), por lo que ya no estaba vigente a la fecha del examen.\n- **C) Acreedor hipotecario:** la ley no le reconoce derecho de retracto. Su protección es el derecho de persecución y de venta que le confiere la hipoteca (artículo 1097 del Código Civil).",
+ "usage": {
+  "input_tokens": 301,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1196,
+  "output_tokens_details": {
+   "thinking_tokens": 705
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 705,
+ "stop_reason": "end_turn"
+}

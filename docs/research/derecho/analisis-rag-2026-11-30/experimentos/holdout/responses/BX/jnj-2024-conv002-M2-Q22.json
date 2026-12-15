@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q22",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El artículo 30 del Código Penal define la expulsión del país como la **pena restrictiva de libertad**, aplicable a extranjeros [a3]. No es una pena limitativa de derechos, que es otra clase de pena [a2]. Esto descarta B y D, que la llaman \"limitativa de la libertad\".\n- El artículo 30-A lleva el título \"Aplicación de la pena restrictiva de libertad como pena accesoria\". Dispone que la expulsión se aplica **como pena accesoria**, no como principal, en los delitos que enumera [a1]. Esto descarta C.\n- El artículo 200 (extorsión) figura en esa lista [a1]. Los hechos descritos encajan en el tipo de extorsión: amenaza con una granada para obligar a Juan a entregar dinero, con cuota mensual a otros agraviados [p13].\n- Las modificaciones de la Ley 32372 son de junio de 2025, posteriores al examen. Aun así, la estructura de la regla (pena restrictiva de libertad, accesoria, con el artículo 200 incluido) es la misma [a1][a3]. Que el artículo 200 estuviera en la lista en julio de 2024 lo afirmo por [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13678,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 831,
+  "output_tokens_details": {
+   "thinking_tokens": 399
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 399,
+ "stop_reason": "end_turn"
+}

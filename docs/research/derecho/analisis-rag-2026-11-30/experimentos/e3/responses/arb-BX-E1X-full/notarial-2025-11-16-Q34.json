@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q34",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma decisiva: Ley General de Sociedades (Ley 26887).**\n\n- **A es correcta.** El art. 193 dice: «Cuando se designe gerente a una persona jurídica ésta debe nombrar a una persona natural que la represente al efecto…» ([p2]). La ley admite, por tanto, que el gerente, incluido el gerente general, sea una persona jurídica. El Análisis 2 sostiene que el cargo está reservado a personas naturales, pero ese criterio contradice el texto expreso del artículo.\n- **B es incorrecta.** El art. 191 solo hace al gerente solidariamente responsable con el directorio en dos casos: cuando participa en actos que generan responsabilidad de los directores, o cuando, conociéndolos, no informa de ellos al directorio o a la junta. La ley no le atribuye responsabilidad solidaria por la sola falta de convocatoria a junta, que corresponde al directorio según el art. 113.\n- **C es incorrecta.** El art. 187 permite remover al gerente «en cualquier momento», por el directorio o por la junta, sin exigir causa. Además, declara nula toda disposición que establezca la irrevocabilidad del cargo o exija para la remoción una mayoría superior a la absoluta.\n\nComo solo A es correcta, se descartan D y E.",
+ "usage": {
+  "input_tokens": 15459,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 614,
+  "output_tokens_details": {
+   "thinking_tokens": 151
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 151,
+ "stop_reason": "end_turn"
+}

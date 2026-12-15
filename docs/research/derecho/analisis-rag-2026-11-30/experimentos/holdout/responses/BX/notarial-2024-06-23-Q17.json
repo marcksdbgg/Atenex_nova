@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q17",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **A es incorrecta.** El art. 153 del Código Civil dice que el poder es irrevocable si se estipula para un acto especial o por tiempo limitado, o cuando se otorga en interés común del representado y del representante o de un tercero. Pero añade que \"el plazo del poder irrevocable no puede ser mayor de un año\", no de dos [a1][p1].\n- **B es correcta.** El art. 149 dispone que el poder puede ser revocado en cualquier momento [a2].\n- **D es correcta.** El art. 152 exige comunicar la revocación a cuantos intervengan o sean interesados en el acto jurídico [a3].\n- **C es imprecisa, pero no es la errónea.** El art. 148 establece la responsabilidad solidaria de los representantes frente al representado cuando son dos o más, siempre que el poder se haya otorgado por acto único y para un objeto de interés común [p2]. La alternativa omite esos requisitos, pero enuncia la regla del art. 148. La alternativa claramente falsa es la A, por el plazo de dos años.",
+ "usage": {
+  "input_tokens": 12115,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 523,
+  "output_tokens_details": {
+   "thinking_tokens": 149
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 149,
+ "stop_reason": "end_turn"
+}

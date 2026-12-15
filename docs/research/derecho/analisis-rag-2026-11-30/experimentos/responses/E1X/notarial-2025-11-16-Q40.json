@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q40",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación:**\n\n- **Norma que la sustenta:** el artículo 12 del Código Penal (segundo párrafo) dice que el agente de infracción culposa solo es punible en los casos expresamente establecidos por la ley. Ejemplos son el homicidio culposo (art. 111) y las lesiones culposas (art. 124). La ley no describe con precisión la conducta culposa. Solo menciona la \"culpa\" o el resultado causado por negligencia, y es el juez quien debe determinar, según las circunstancias, si el agente infringió el deber objetivo de cuidado. Por eso la doctrina lo trata como tipo penal abierto, y la alternativa A recoge esa idea.\n\n- **B es incorrecta.** El delito culposo puede cometerse por acción o por omisión. Que su esencia sea la infracción del deber de cuidado no lo convierte en delito de omisión propia.\n\n- **C es incorrecta.** Es contradictoria. Si hay menor desvalor de la conducta y menor reprochabilidad, no se puede afirmar que la ilicitud y la culpabilidad tengan igual intensidad que en el doloso.\n\n- **D es incorrecta.** La distinción entre culpa consciente e inconsciente no depende de la previsibilidad del hombre medio. En la culpa consciente el agente prevé el resultado y confía en evitarlo, y en la inconsciente no lo prevé. Además, el ordenamiento sí sanciona ambos supuestos (arts. 12, 111 y 124 del Código Penal).\n\n- **E es incorrecta.** En el delito preterintencional la acción inicial es dolosa y el resultado más grave es el que excede la intención del agente. Además, el Código Penal proscribe toda forma de responsabilidad objetiva (art. VII del Título Preliminar), por lo que el dolo no se presume.",
+ "usage": {
+  "input_tokens": 589,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1197,
+  "output_tokens_details": {
+   "thinking_tokens": 553
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 553,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q14",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nNinguna de las tres alternativas es jurídicamente correcta:\n\n- **A es falsa.** El art. 163 del TUO de la Ley General de Minería dispone que los contratos mineros constarán en escritura pública y deberán inscribirse en el Registro Público de Minería para surtir efecto frente al Estado y terceros. La norma no limita esa exigencia a los contratos que contengan un derecho real [p3]. El art. 41 del Reglamento de Inscripciones del Registro de Derechos Mineros tampoco hace tal distinción, y prevé incluso la inscripción de contratos innominados [p5].\n- **B es falsa.** El art. 129 del Reglamento (DS 03-94-EM) admite expresamente que los contratos mineros se celebren en el extranjero. Para tener efectos frente a terceros y al Estado peruano, deben otorgarse por escritura pública ante el Cónsul del Perú [p2]. Esto es coherente con el art. 2094 del Código Civil, que remite a la ley peruana cuando el instrumento se otorga ante funcionarios consulares [a1].\n- **C es falsa.** Esos mismos arts. 129 del Reglamento y 163 del TUO exigen escritura pública, incluso para los contratos celebrados en el extranjero. Sin ese requisito, el Registro Público no puede inscribirlos [p2][p3].\n\nComo A, B y C son falsas, la alternativa correcta es D.",
+ "usage": {
+  "input_tokens": 12986,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 716,
+  "output_tokens_details": {
+   "thinking_tokens": 209
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 209,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q40",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nLa minuta es un documento privado redactado por abogado, que sirve de base para la elevación a escritura pública. Por sí sola, aunque se presente en copia certificada notarial, no es el título que permite inscribir la compraventa de un inmueble. La razón es que el Registro exige instrumento público, es decir, la escritura pública.\n\n- **Principio de titulación auténtica:** el artículo 2010 del Código Civil dispone que la inscripción se hace en virtud de documento público, salvo disposición contraria. Esta regla se recoge en el artículo V del Título Preliminar del Reglamento General de los Registros Públicos (Resolución N.° 126-2012-SUNARP/SN), que establece que los asientos registrales se extienden con el título que contiene el acto o derecho a inscribirse.\n- **Forma de la compraventa de inmuebles:** los artículos 1411 y 1412 del Código Civil, junto con el artículo 1549 sobre la compraventa, y el artículo 2019 inciso 1, que indica qué actos son inscribibles, apoyan la exigencia de escritura pública. El artículo 144 del Código Civil fija esa forma cuando la ley la impone bajo sanción de nulidad. Además, el Decreto Legislativo N.° 1049 (Ley del Notariado) regula el instrumento público notarial.\n\nLas otras alternativas no son correctas:\n- **A)** La fecha cierta no es el fundamento de la observación.\n- **C)** El problema no es que falte el original, pues el parte notarial o la copia certificada se admiten como título. El defecto es que el documento no es escritura pública.\n- **D)** La rogatoria puede hacerla cualquier persona con interés, según el artículo 2014 del Código Civil y el artículo 9 del Reglamento General de los Registros Públicos, que regula la legitimación para solicitar la inscripción. No tiene que ser rogada directamente por los intervinientes.",
+ "usage": {
+  "input_tokens": 412,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 678,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

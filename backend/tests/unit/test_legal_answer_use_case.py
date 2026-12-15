@@ -99,7 +99,7 @@ def test_settings_from_environment_and_invalid_values():
     assert s.retrieval_policy is RetrievalPolicy.Q5 and s.answer_contract is AnswerContract.V2
     assert AnswerSettings.from_environment({}) == AnswerSettings()
     with pytest.raises(ValueError):
-        AnswerSettings.from_environment({"ATENEX_LEGAL_ANSWER_CONTRACT": "v3"})
+        AnswerSettings.from_environment({"ATENEX_LEGAL_ANSWER_CONTRACT": "v9"})
 
 
 def test_corpus_rejects_missing_roles_and_scorers_that_do_not_cover_it():

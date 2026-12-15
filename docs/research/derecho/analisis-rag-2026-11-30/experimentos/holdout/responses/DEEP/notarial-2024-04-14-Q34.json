@@ -1,0 +1,52 @@
+{
+ "case_id": "notarial-2024-04-14-Q34",
+ "text": "Respuesta: C\n\nNorma: TUO de la Ley 30225, aprobado por D.S. 082-2019-EF (texto del D. Leg. 1444, publicado el 13/03/2019), artículo 11.1. Esta era la norma vigente al 14/04/2024. La Ley 32069 no se aplica a esta fecha.\n\n- **C) Impedido.** El art. 11.1, literal a) impide ser participante, postor o contratista a los Congresistas de la República «en todo proceso de contratación mientras ejerzan el cargo y hasta doce (12) meses después de haber dejado el mismo». El impedimento no se limita a un ámbito territorial. Su cargo terminó el 27/07/2022 y el impedimento corría hasta el 27/07/2023. El concurso del Gobierno Regional de Piura se convocó el 03/03/2023, dentro de ese plazo.\n- **B) No impedido.** Según el art. 11.1, literal c), el impedimento de los consejeros regionales rige solo «en el ámbito de su competencia territorial», que aquí es la región Loreto. Una licitación de la Municipalidad Metropolitana de Lima queda fuera de ese ámbito.\n- **A) No impedido.** El art. 11.1, literal h) extiende el impedimento al cónyuge, al conviviente y a los parientes «hasta el segundo grado de consanguinidad o afinidad». Lo hace según el ámbito y el tiempo de la autoridad de la que derivan. Un primo hermano es pariente de cuarto grado colateral, así que queda fuera. Mi lectura del literal h) se apoya en el fragmento que recuperé de la norma, que dice «segundo grado». El análisis previo A cita el «cuarto grado», lo cual es incorrecto.\n- **D) Incorrecta**, porque el sujeto de la alternativa C sí está impedido.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "TUO Ley de Contrataciones del Estado artículo 11 impedimentos congresistas doce meses consejeros regionales ámbito de su competencia territorial parientes cuarto grado"
+   },
+   "chars": 7586
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGCP",
+    "numero": "30"
+   },
+   "chars": 6064
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30225 artículo 11.1 literal cónyuge, conviviente y parientes hasta el cuarto grado de consanguinidad y segundo de afinidad de las personas señaladas, en los supuestos indicados en cada caso"
+   },
+   "chars": 7517
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Artículo 11 Impedimento Decreto Legislativo 1444 \"Los Jueces de las Cortes Superiores, los Alcaldes y los Regidores\" cónyuge conviviente parientes cuarto grado, en el ámbito de su competencia territorial, durante el ejercicio del cargo"
+   },
+   "chars": 7672
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "impedidos contratar Estado cónyuge, conviviente y parientes hasta el segundo grado de consanguinidad o afinidad de las personas señaladas en los literales precedentes TUO Ley 30225 artículo 11"
+   },
+   "chars": 7624
+  }
+ ],
+ "usage": {
+  "input_tokens": 14,
+  "output_tokens": 4625,
+  "cache_creation_input_tokens": 34530,
+  "cache_read_input_tokens": 94345
+ },
+ "usd": 0.0757,
+ "turns": 5,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

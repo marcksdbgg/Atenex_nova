@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q25",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **B (correcta).** El juez Alonso Dianderas es magistrado, aceptó la promesa de dinero y resolvió a favor del procesado, en un asunto sometido a su conocimiento. Esa conducta es **cohecho pasivo específico**, previsto en el **art. 395 del Código Penal** (delitos contra la administración pública cometidos por funcionarios públicos, Título XVIII). Este artículo sanciona al magistrado, fiscal, perito, árbitro o miembro de tribunal administrativo que acepta o recibe donativo, promesa o ventaja para influir o decidir en un asunto de su competencia.\n\n- **A (incorrecta).** Roberto Méndez, el particular que ofrece o promete el beneficio al magistrado, responde por **cohecho activo específico** (**art. 398 CP**), no por el pasivo. El cohecho pasivo solo lo comete el funcionario o magistrado.\n\n- **C (incorrecta).** Martín Acero actúa como intermediario por encargo de Méndez, de modo que su aporte se vincula con el cohecho activo (art. 398). No es cómplice del juez. Su responsabilidad se analiza como partícipe (arts. 24 y 25 CP) o coautor del delito de quien lo contrató.\n\n- **D (incorrecta).** El **art. 317 CP** y la Ley 30077 exigen una agrupación de tres o más personas, con estructura estable y permanente, con reparto de roles y el fin de cometer delitos de forma reiterada. Aquí hay un acuerdo puntual para un solo hecho, por lo que no se configura una organización criminal.",
+ "usage": {
+  "input_tokens": 641,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1713,
+  "output_tokens_details": {
+   "thinking_tokens": 1137
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1137,
+ "stop_reason": "end_turn"
+}

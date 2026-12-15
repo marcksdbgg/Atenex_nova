@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-04-14-Q47",
+ "text": "Respuesta: A\n\n**Norma decisiva.** El art. 2038 del Código Civil protege al tercero que, de buena fe y a título oneroso, contrató sobre la base de un poder inscrito. A ese tercero no le perjudican las extinciones del poder que no estén inscritas. El D. Leg. 1626 solo añadió el título del artículo (derecho del tercero de buena fe) y precisó otros artículos del Registro de Mandatos y Poderes. El texto no cambió en lo sustantivo.\n\n**Aplicación al caso.**\n- La compraventa es consensual y se perfeccionó con fecha cierta el 01.10.2007. En ese momento el poder estaba inscrito y la revocación no, porque esta ingresó recién el 04.10.2007.\n- El comprador contrató confiando en la publicidad registral y se presume su buena fe. Por eso queda protegido, que es lo que dice A.\n- B es incorrecta. La buena fe se mide al contratar, no al cierre de firmas de la escritura (23.10.2007), que solo formaliza un acto ya celebrado. Tampoco hay en los hechos prueba de que el comprador conociera la revocación.\n- C es incorrecta porque el art. 2038 no exige que el poder esté vigente a la fecha de la escritura pública. En el plano civil lo decisivo es el momento de contratar.\n- D es incorrecta porque la regla registral tampoco apunta a la fecha de la escritura cuando el acto tiene fecha cierta. El art. 33.3 del Reglamento de Inscripciones del Registro de Mandatos y Poderes (Res. 00241-2026-SUNARP/SN) es posterior al examen y no fue verificado en su redacción de 2024. Dispone que, si consta inscrita la extinción del poder, el registrador observa o deniega, salvo que la fecha cierta del acto sea anterior a esa inscripción, en aplicación del art. 2038.\n- El art. 50 de ese mismo reglamento, que usó el análisis previo C para sustentar D, se refiere solo a la extinción por fallecimiento y no a la revocación.\n\nLa fecha cierta del 01.10.2007, anterior a la inscripción de la revocación, es el dato que decide la pregunta. Esta conclusión se apoya en la lectura del art. 2038 y en un reglamento posterior al examen, no en un precedente registral de 2007 que haya podido verificar. Elijo A.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "vigencia del poder a la fecha de la escritura pública de transferencia revocación inscrita Tribunal Registral artículo 2038 Código Civil"
+   },
+   "chars": 7959
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "poder revocado inscrito después de la fecha cierta del contrato compraventa tercero de buena fe 2038 calificación registral"
+   },
+   "chars": 7704
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Registral precedente de observancia obligatoria revocación del poder inscrita antes de la escritura pública fecha cierta del contrato acto celebrado por apoderado"
+   },
+   "chars": 7929
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de Inscripciones del Registro de Mandatos y Poderes vigencia del poder fecha de la escritura pública cierre de firmas fecha cierta acto de disposición"
+   },
+   "chars": 7830
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Pleno Registral precedente revocación de poder inscrita con posterioridad a la escritura pública acto celebrado por apoderado fecha cierta documento privado minuta 2038"
+   },
+   "chars": 8015
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3943,
+  "cache_creation_input_tokens": 35245,
+  "cache_read_input_tokens": 69830
+ },
+ "usd": 0.0708,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

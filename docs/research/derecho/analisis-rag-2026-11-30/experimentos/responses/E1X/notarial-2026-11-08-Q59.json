@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q59",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La Ley de Títulos Valores (Ley N.º 27287) regula el pagaré en los artículos 158 y siguientes. Entre los requisitos formales del artículo 158 figura la **promesa incondicional de pagar una suma determinada de dinero**, hecha por el propio emitente, que es quien se obliga directamente frente al tenedor. En el pagaré intervienen solo dos sujetos: emitente y beneficiario.\n\nLas demás alternativas no contienen una promesa del emitente:\n\n- **Cheque (art. 173 y ss.):** es una orden incondicional de pago dirigida a un banco, que actúa como girado.\n- **Letra de cambio (art. 119 y ss.):** es una orden incondicional de pago dirigida por el girador al girado. El girado solo se obliga si acepta.\n- **Warrant (art. 2 y ss. de la Ley 27287, y normas sobre certificados de depósito y warrants):** es un título de crédito que representa mercaderías depositadas y acredita un derecho de garantía sobre ellas. No contiene una promesa de pago.",
+ "usage": {
+  "input_tokens": 217,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 951,
+  "output_tokens_details": {
+   "thinking_tokens": 564
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 564,
+ "stop_reason": "end_turn"
+}

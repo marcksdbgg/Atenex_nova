@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q47",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **Norma aplicable.** El art. 2038 del Código Civil protege al tercero que, de buena fe y a título oneroso, contrató sobre la base de un poder inscrito. No lo perjudican las modificaciones o extinciones que no estén inscritas [a1][p4]. En la fecha del examen (14/04/2024) el texto era el mismo; el D. Leg. 1626 solo añadió el título del artículo [conocimiento propio].\n\n- **Derecho registral (D).** Al calificar, el registrador verifica la vigencia del poder y la inscripción de su extinción con referencia a la fecha de la escritura pública. Solo no deniega si esa fecha es anterior a la inscripción de la extinción [p12]. La revocación ingresó el 04.10.2007 y la escritura se cerró el 23.10.2007, es decir, después. Por eso el poder debía estar vigente a la fecha de la escritura de transferencia, y el título sería observado o denegado.\n\n- **Derecho civil (C).** En el plano civil, la protección del art. 2038 se mide al momento de contratar, no al de la escritura pública. El contrato con fecha cierta del 01.10.2007 es anterior a la inscripción de la revocación, así que C es incorrecta. Aquí se aplica la regla del art. 152 del Código Civil: la revocación no inscrita no se opone a terceros que contrataron ignorándola [p7]. Esta parte se apoya en [conocimiento propio].\n\n- **A y B.** A funda la protección en la \"ignorancia\" del comprador, pero la protección del art. 2038 depende de que la extinción no esté inscrita, y la buena fe se presume. B atribuye conocimiento de la extinción a la fecha del cierre de firmas, lo que carece de base en el art. 2038 para el plano civil. Ambas son inexactas [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12546,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2643,
+  "output_tokens_details": {
+   "thinking_tokens": 1996
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1996,
+ "stop_reason": "end_turn"
+}

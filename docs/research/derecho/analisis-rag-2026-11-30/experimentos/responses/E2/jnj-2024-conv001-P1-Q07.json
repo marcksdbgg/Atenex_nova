@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q07",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Por qué D.** El caso es una controversia laboral: discute cómo se valoran y descuentan en la boleta prestaciones vinculadas a la relación de trabajo. Por eso la tramita el juez de trabajo bajo la Nueva Ley Procesal del Trabajo, Ley N.° 29497. En el proceso ordinario laboral, si las partes no concilian o lo hacen solo en parte, el juez **precisa las pretensiones que serán materia de juicio** en la **audiencia de conciliación** (art. 43, inciso 3). Allí puede reconducir lo mal planteado por el trabajador, que pide \"devolver\" lo que ya consumió cuando en realidad cuestiona la valorización de lo descontado. Además, el art. III del Título Preliminar le encarga dirigir el proceso con un rol protagónico, privilegiar el fondo sobre la forma y compensar la desigualdad entre las partes.\n\n**Por qué no las otras:**\n- **A)** No existe una vía administrativa tributaria previa y obligatoria para reclamar conceptos laborales. Sunat solo puede ser oficiada como fuente de prueba (arts. 2 y 21 y ss. de la Ley 29497).\n- **B)** Es falsa. Las remuneraciones y prestaciones en especie deben figurar en la planilla electrónica y en la boleta de pago (D.S. N.° 018-2007-TR, arts. 18 y 19; también el D.S. N.° 001-98-TR).\n- **C)** En la audiencia de juzgamiento (arts. 44 a 47) ya no se fijan las pretensiones. En ella se confrontan posiciones, se actúan las pruebas y se formulan alegatos sobre lo ya delimitado en la conciliación.",
+ "usage": {
+  "input_tokens": 579,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1161,
+  "output_tokens_details": {
+   "thinking_tokens": 546
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 546,
+ "stop_reason": "end_turn"
+}

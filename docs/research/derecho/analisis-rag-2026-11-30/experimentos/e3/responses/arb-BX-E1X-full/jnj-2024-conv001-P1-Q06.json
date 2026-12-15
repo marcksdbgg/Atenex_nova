@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q06",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Norma decisiva: Nueva Ley Procesal del Trabajo (Ley 29497), art. 21.**\n\n- **Regla general.** Los medios probatorios se ofrecen únicamente en la demanda y en la contestación.\n- **Excepción.** Solo pueden ofrecerse después «hasta el momento previo a la actuación probatoria», y siempre que se refieran a hechos nuevos o hayan sido conocidos u obtenidos con posterioridad.\n- **Fuera de esas oportunidades.** El último párrafo del art. 21 dispone que la prueba extemporánea no acarrea la nulidad de la sentencia apelada y que esos medios probatorios «no pueden servir de fundamento de la sentencia».\n- **Segunda instancia.** El art. 33 de la misma ley regula la vista de la causa solo con exposición oral de los abogados. No abre una nueva etapa probatoria. Por eso no cabe acudir supletoriamente al art. 374 del Código Procesal Civil, ya que la ley laboral tiene regla propia.\n\n**Aplicación al caso.** La empresa presentó el certificado de defunción recién con su apelación, ya concluida la actuación probatoria. Es prueba extemporánea y no debe admitirse. Además, el documento data de 2021 y era obtenible desde antes.\n\n**Por qué no las demás:**\n- **C** es incorrecta: que la prueba sea «recién obtenida» solo habilita ofrecerla hasta antes de la actuación probatoria, no en apelación.\n- **D** es incorrecta: el propio art. 21 prevé una excepción.\n- **A** es incorrecta: ninguna norma impide aportar la historia clínica al proceso laboral. Al contrario, al demandante le corresponde probar la enfermedad y el daño (art. 23.3 de la Ley 29497 y I Pleno Jurisdiccional Supremo Laboral).",
+ "usage": {
+  "input_tokens": 15796,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1051,
+  "output_tokens_details": {
+   "thinking_tokens": 384
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 384,
+ "stop_reason": "end_turn"
+}

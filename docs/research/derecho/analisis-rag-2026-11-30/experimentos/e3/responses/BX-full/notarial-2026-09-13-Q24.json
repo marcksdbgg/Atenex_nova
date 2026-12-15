@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q24",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl silencio administrativo, positivo o negativo, es la falta de pronunciamiento de la administración dentro del plazo en un procedimiento. La doctrina del derecho administrativo peruano llama a esto **inactividad formal** o procedimental [conocimiento propio].\n\nLa inactividad material es distinta. Consiste en no ejecutar una prestación o actuación material a la que la entidad está obligada, y suele identificarse con la «inercia» u omisión material [conocimiento propio].\n\nLa Ley 27584 (art. 4.2) distingue ambas figuras al enumerar como actuaciones impugnables «el silencio administrativo, la inercia y cualquier otra omisión de la administración pública» [p8][p19]. Esto confirma que el silencio y la inercia son categorías distintas.\n\nEl silencio positivo opera cuando vence el plazo sin que la entidad notifique su pronunciamiento. La solicitud queda entonces aprobada y el silencio tiene carácter de resolución que pone fin al procedimiento (TUO de la Ley 27444, art. 188.1 y 188.2) [p2].\n\nPor eso se descartan A y D (inercia y omisión material, que corresponden a la inactividad material) y B (la inactividad procesal no es la categoría que se ocupa del silencio en el procedimiento administrativo).",
+ "usage": {
+  "input_tokens": 12847,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 804,
+  "output_tokens_details": {
+   "thinking_tokens": 345
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 345,
+ "stop_reason": "end_turn"
+}

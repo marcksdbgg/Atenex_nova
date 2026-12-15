@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q04",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** En la copropiedad regulada por el Código Civil peruano (Libro V, Derechos Reales, Sección Tercera, Título II, arts. 969 a 992), la propiedad pertenece **por cuotas ideales** a dos o más personas (art. 969: \"Hay copropiedad cuando un bien pertenece por cuotas ideales a dos o más personas\"). De ahí se derivan sus características esenciales:\n\n- **Pluralidad de sujetos** (alternativa C): dos o más titulares.\n- **Unidad de objeto** (alternativa B): un solo bien, indiviso, sobre el que recaen los derechos de todos.\n- **Cuotas ideales** (alternativa A): cada copropietario tiene una cuota abstracta o intelectual, no una porción física determinada. Según el art. 970, las cuotas se presumen iguales si no hay prueba en contrario.\n\nLa **asignación de una parte material del bien a cada titular** (alternativa D) no es característica de la copropiedad. Si cada uno tuviera una parte física determinada, habría división material y propiedad exclusiva sobre cada parte, o propiedad horizontal, pero no copropiedad. Por eso, en la copropiedad cada copropietario puede usar el bien total (art. 974) sin exclusividad sobre una parte concreta, y la partición (arts. 983 y ss.) es precisamente el acto que pone fin a la indivisión.",
+ "usage": {
+  "input_tokens": 245,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 499,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

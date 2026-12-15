@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q24",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:**\n\n- **Norma aplicable:** Nueva Ley Procesal del Trabajo, Ley N.° 29497, artículo 23, numeral 23.5. Este dispone que, si de la demanda y de la prueba actuada aparecen indicios que permitan presumir la existencia del hecho lesivo alegado, el juez debe darlo por cierto. La excepción es que el demandado aporte elementos suficientes que demuestren una justificación objetiva y razonable de las medidas adoptadas y su proporcionalidad. Los indicios pueden ser, entre otros, las circunstancias de los hechos y los antecedentes de conducta de ambas partes (por ejemplo, la condición de dirigente y su actividad crítica previa).\n\n- **Por qué no las demás:**\n  - **A) es incorrecta.** El art. 23.1 fija la regla general de que quien afirma un hecho lo prueba. Pero en actos lesivos de derechos fundamentales, como la libertad sindical, opera la prueba indiciaria del art. 23.5, que traslada la carga al empleador.\n  - **B) es incorrecta.** La ley procesal no contiene una presunción legal específica a favor de los dirigentes sindicales. Las presunciones expresas del art. 23 se refieren, por ejemplo, a la existencia de vínculo laboral (art. 23.2). El fuero sindical (TUO de la Ley de Relaciones Colectivas de Trabajo, D.S. 010-2003-TR, arts. 30 y 31) es una garantía sustantiva frente al despido sin causa justa, no una presunción procesal.\n  - **D) es incorrecta.** Una vez aportados los indicios, el demandado sí debe probar una justificación objetiva, razonable y proporcional de la medida. No le basta alegar que no tuvo ánimo antisindical.",
+ "usage": {
+  "input_tokens": 568,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1028,
+  "output_tokens_details": {
+   "thinking_tokens": 381
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 381,
+ "stop_reason": "end_turn"
+}

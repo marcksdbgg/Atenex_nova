@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q52",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl contrato accidental de suplencia sirve para sustituir a un trabajador estable de la empresa cuyo vínculo laboral está suspendido por una causa justificada prevista en la legislación o por disposiciones convencionales. El empleador debe reservar el puesto a su titular, quien conserva el derecho de readmisión, y la reincorporación oportuna extingue el contrato (art. 61 TUO D.Leg. 728) [a1].\n\nEn el caso, Rosa Elvira es trabajadora estable, con contrato indefinido desde hace 3 años. Su vínculo se suspende por dos causas sucesivas:\n- La maternidad durante el descanso pre y postnatal, que es causa de suspensión (art. 12.c) [a2].\n- La licencia sin goce de haber concedida por el empleador, que también es causa de suspensión (art. 12.k) [a2].\n\nLas demás alternativas no encajan:\n- El contrato ocasional atiende necesidades transitorias distintas a la actividad habitual del centro de trabajo, con un máximo de seis meses al año (art. 60) [p1].\n- El contrato de emergencia cubre necesidades causadas por caso fortuito o fuerza mayor (art. 62) [p2].\n- El contrato para servicio específico se celebra para un objeto previamente establecido (art. 63) [p2].\n\nEl contrato de suplencia debe consignar la fecha de su extinción [p6].",
+ "usage": {
+  "input_tokens": 14060,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 494,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

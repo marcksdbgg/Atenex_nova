@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación breve:** Lucía vive en el extranjero desde hace veinte años y no ha regresado nunca al país. Su única intervención conocida es haber firmado un papel en blanco que su madre le pidió, con el pretexto de unas declaraciones ante el órgano electoral. Una hija puede confiar razonablemente en que su madre, en un pedido aparentemente rutinario, no está usando su firma para abrir cuentas ni adquirir bienes con dinero ilícito. Su defensa es que actuó amparada en el **principio de confianza**. Esto excluye la imputación objetiva de su conducta y, con ello, el conocimiento o la posibilidad de conocer el origen ilícito de los activos que exige el tipo de lavado de activos.\n\n**Sustento normativo:**\n- Decreto Legislativo 1106, arts. 1 a 3 (actos de conversión, transferencia, ocultamiento y tenencia). Exige que el agente conozca o deba presumir el origen ilícito de los bienes.\n- Código Penal, art. VII del Título Preliminar, que establece que la responsabilidad penal es personal y proscribe la responsabilidad objetiva.\n- Código Penal, art. 11, que sanciona solo delitos y faltas dolosos o culposos, y art. 12, que castiga la culpa solo en los casos que la ley señala.\n\nEl principio de confianza no tiene un artículo expreso. Es una construcción dogmática de la imputación objetiva, aplicada por la jurisprudencia peruana a partir de esas normas.\n\n**Por qué no las otras:**\n- **Prohibición de regreso (A):** se aplica a aportes neutrales o estereotipados, propios de la vida cotidiana. Firmar un papel en blanco no es un acto neutral de ese tipo.\n- **Riesgo no permitido (B):** es el elemento que la defensa debe negar, no una tesis que la favorezca.\n- **Imputación a la víctima (C):** no hay víctima que se haya puesto en riesgo por su propia conducta.",
+ "usage": {
+  "input_tokens": 552,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1394,
+  "output_tokens_details": {
+   "thinking_tokens": 685
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 685,
+ "stop_reason": "end_turn"
+}

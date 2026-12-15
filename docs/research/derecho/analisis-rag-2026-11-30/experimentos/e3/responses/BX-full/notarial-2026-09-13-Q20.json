@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q20",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- Los instrumentos públicos notariales se extienden en castellano o en el idioma que la ley permita (art. 28 D. Leg. 1049) [p6]. Por eso la escritura no se redacta íntegramente en inglés (descarta B).\n- Si un interesado no conoce el idioma del instrumento, el notario exige un intérprete nombrado por la parte que lo ignora. El intérprete traduce simultáneamente y declara bajo su responsabilidad, en el instrumento, la conformidad de la traducción (art. 30, primer párrafo) [p6]. Además, la introducción de la escritura debe indicar la intervención del intérprete (art. 54, inc. f) [p15]. La ley no prevé la intervención del cónsul como vía para suplir el idioma, ni impone que estas personas solo puedan contratar ante su cónsul (descarta A y D).\n- A solicitud expresa y escrita del otorgante, el notario inserta el texto en el idioma del interesado o lo adhiere, en copia legalizada notarialmente, al instrumento (art. 30, segundo párrafo) [p6]. Esto es lo que describe la alternativa C: escritura en castellano, con la minuta en castellano, más el texto en inglés insertado o adherido.\n\nLa alternativa C no menciona al intérprete, pero es la única compatible con los arts. 28 y 30.",
+ "usage": {
+  "input_tokens": 13156,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 659,
+  "output_tokens_details": {
+   "thinking_tokens": 184
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 184,
+ "stop_reason": "end_turn"
+}

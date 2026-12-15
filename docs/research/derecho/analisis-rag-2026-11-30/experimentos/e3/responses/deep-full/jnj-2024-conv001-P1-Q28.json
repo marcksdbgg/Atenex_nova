@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q28",
+ "text": "Respuesta: C\n\n**Norma decisiva.** El art. 9 del TUO de la LRCT (DS 010-2003-TR) dispone que, en materia de negociación colectiva, el sindicato que afilia a la mayoría absoluta de los trabajadores del ámbito «asume la representación de la totalidad de los mismos, aunque no se encuentren afiliados». Los arts. 34 y 35 del Reglamento (DS 011-92-TR) repiten que esa representación «será ejercida por el sindicato» mayoritario. Es una regla de legitimación (representación) para negociar, y desplaza a los demás sindicatos en la representación general. Esto se apoya en el art. 28 de la Constitución, que garantiza la negociación colectiva.\n\n**Alternativas.**\n- **A) Incorrecta.** La capacidad para negociar la tienen todos los sindicatos (arts. 47 y 9 LRCT). Si ninguno es mayoritario, o si los sindicatos no se ponen de acuerdo, «cada sindicato representa únicamente a sus afiliados». Por eso la capacidad no es exclusiva. Lo que tiene el mayoritario es legitimación sobre todo el ámbito.\n- **B) Incorrecta.** Sí hay una ventaja legal: la representación de la totalidad de los trabajadores (art. 9).\n- **D) Incorrecta.** Ningún artículo de la LRCT dice que ser mayoritario dé cuotas automáticas de los no afiliados. El art. 9 solo regula la representación en la negociación.\n\n**Límite de la fuente.** Las normas no usan la expresión «legitimidad negocial excluyente». La distinción entre capacidad y legitimación negocial es doctrinal, y esa es la base de elegir C sobre A. Es la alternativa que mejor refleja el art. 9.\n\n**Sobre el caso.** El VIII Pleno Jurisdiccional Supremo en materia laboral y previsional acordó que el convenio de un sindicato minoritario no se extiende a los no afiliados, salvo pacto expreso o decisión unilateral del empleador. Eso muestra que los minoritarios conservan capacidad para negociar a favor de sus afiliados, y es otra razón para descartar A.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sindicato mayoritario legitimación negocial excluyente capacidad negocial sindicatos minoritarios negociación colectiva"
+   },
+   "chars": 8203
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sindicato mayoritario representación de todos los trabajadores ámbito artículo 9 LRCT sindicato minoritario convenio colectivo solo afiliados"
+   },
+   "chars": 8175
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "legitimidad negocial sindicato mayoritario excluyente representación de todos los trabajadores Tribunal Constitucional"
+   },
+   "chars": 7849
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1751,
+  "cache_creation_input_tokens": 17638,
+  "cache_read_input_tokens": 19975
+ },
+ "usd": 0.0656,
+ "latency_s": 14.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

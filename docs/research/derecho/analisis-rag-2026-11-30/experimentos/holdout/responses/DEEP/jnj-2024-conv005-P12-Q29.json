@@ -1,0 +1,23 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q29",
+ "text": "Respuesta: C\n\n**Punto decisivo.** La demanda es de reducción de pensión. La reducción se evalúa con dos criterios: la capacidad económica del obligado y la necesidad de los alimentistas, que aquí son hijos mayores de edad.\n\n- **Disminución de ingresos del obligado.** El art. 482 del Código Civil dice que la pensión se reduce según la disminución de las posibilidades de quien debe prestarla. El art. 481 manda atender a las obligaciones del deudor. Alfred perdió su empleo, ahora gana menos y además mantiene a Gigi y a los gemelos. El art. 483 permite pedir la exoneración \"si disminuyen sus ingresos\".\n- **Hijos mayores de edad.** Alejandra, Julio e Isabel tienen 26, 27 y 28 años. Según los arts. 424, 473 y 483 (últimos párrafos), la obligación continúa solo si el hijo es soltero y sigue con éxito estudios de una profesión u oficio, hasta los 28 años, o si tiene incapacidad física o mental debidamente comprobada. Si no estudian con éxito y no hay incapacidad, desaparece el estado de necesidad. El art. 483 también lo recoge como causal de exoneración.\n\n**Por qué no las otras.**\n- **B** invierte el criterio. Si los hijos siguen estudios exitosos, la obligación subsiste y eso va en contra de la demanda.\n- **D** incluye B, así que no es válida.\n- **A** es válida por sí sola según la letra del art. 483, que usa la conjunción \"o\". Aun así, el enunciado pide \"criterios\" en plural y fija las edades de 26 a 28 años. Esas edades remiten al requisito de estudios del art. 424. Por eso la alternativa que reúne ambos criterios es C.\n\nLa elección entre A y C descansa en esa lectura del enunciado, no en un texto que la decida. No encontré jurisprudencia vinculante que la resuelva. Las fuentes consultadas fueron el Código Civil (arts. 424, 473, 481, 482 y 483).",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reducción de alimentos hijo mayor de edad estudios exitosos disminución de ingresos del obligado artículo 483 Código Civil"
+   },
+   "chars": 7674
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1940,
+  "cache_creation_input_tokens": 20981,
+  "cache_read_input_tokens": 16671
+ },
+ "usd": 0.0376,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

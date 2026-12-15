@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q24",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Tipificación.** Miguel, un particular, entregó S/ 20.00 a una efectivo policial para que no le impusiera la papeleta. Es decir, para que omitiera un acto en violación de sus obligaciones. Esa conducta configura **cohecho activo genérico**, previsto en el **artículo 397 del Código Penal**, en su modalidad de \"dar\".\n\n**Pena de inhabilitación.** Tras la modificación del **Decreto Legislativo N.º 1243**, el art. 397 sanciona al autor con:\n- pena privativa de libertad,\n- **inhabilitación, según corresponda, conforme a los incisos 1, 2 y 8 del artículo 36**,\n- y días-multa.\n\nPor tanto, la inhabilitación es una **pena principal y conjunta**, aplicable aunque el autor no sea funcionario ni servidor público. Así lo refuerza también el **artículo 426 del CP**. Por eso se descarta la alternativa A.\n\n**Carácter temporal.** Según el **artículo 38 del CP**, la inhabilitación es por regla general **temporal**. La inhabilitación definitiva o perpetua se reserva para supuestos agravados, por ejemplo cuando el agente actúa como integrante de una organización criminal o cuando el beneficio supera las 15 UIT. Nada de eso concurre aquí: se trata de un soborno de S/ 20 en una intervención de tránsito. Por eso se descarta la alternativa C. La alternativa B tampoco procede, porque no existe una regla que excluya la inhabilitación \"por mayor gravedad\".\n\n**Error alegado.** Que Miguel diga que no sabía que el hecho era delito podría plantear un error de prohibición (art. 14 del CP). Sin embargo, eso no cambia la pena que el tipo penal contempla.",
+ "usage": {
+  "input_tokens": 719,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1233,
+  "output_tokens_details": {
+   "thinking_tokens": 597
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 597,
+ "stop_reason": "end_turn"
+}

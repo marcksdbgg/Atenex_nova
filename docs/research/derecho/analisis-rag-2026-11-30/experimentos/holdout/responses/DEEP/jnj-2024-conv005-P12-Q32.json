@@ -1,0 +1,53 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q32",
+ "text": "Respuesta: D\n\n- **Norma que decide:** el artículo 474, inciso 2, del Código Civil dice que los ascendientes y los descendientes se deben alimentos recíprocamente. Nancy es hija de Rosendo, mayor de edad y con una microempresa próspera. En principio es obligada alimentaria.\n- **Alternativa A:** el caso presenta a Rosendo como el padre. Además, que Nancy lleve solo el apellido de la madre no extingue por sí solo la obligación. La obligación depende de la filiación, no del apellido.\n- **Alternativa B:** el caso no menciona ningún hijo especial. Aunque lo hubiera, el artículo 481 solo permite ponderar las obligaciones del deudor al fijar el monto. El artículo 483 permite pedir la exoneración únicamente si los ingresos disminuyen hasta poner en peligro la propia subsistencia. Con una microempresa próspera esto no ocurre.\n- **Alternativa C:** que Rosendo tenga otros hijos solo da lugar a repartir la pensión entre los obligados según sus posibilidades (art. 477). No libera a Nancy.\n- **Efecto del abandono y del maltrato:** estos hechos no figuran entre las alternativas como causal de exoneración. En todo caso, el artículo 485 limitaría la pensión a lo estrictamente necesario para subsistir si Rosendo pudiera ser desheredado. Esa regla reduce el monto, no extingue la obligación.\n- **Ley 32006 (24/04/2024):** en las fuentes consultadas solo aparece modificando el Código Procesal Civil y derogando un párrafo del artículo 481. No encontré que cree una causal de exoneración por abandono.\n\nEsta respuesta se apoya en el texto de los artículos 474, 477, 481, 483 y 485 del Código Civil. No pude confirmar el contenido completo de la Ley 32006, y que el abandono no extinga la obligación lo afirmo por conocimiento propio.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 32006 exoneración obligación alimentaria hijos abandonados por padres"
+   },
+   "chars": 7505
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "483"
+   },
+   "chars": 830
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "485"
+   },
+   "chars": 260
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hijo exonerado de prestar alimentos a los padres que lo abandonaron durante su minoría de edad, no cumplieron obligación alimentaria"
+   },
+   "chars": 7545
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 32006 modifica Código Civil artículo 474 obligación alimentaria ascendientes abandono"
+   },
+   "chars": 7532
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2272,
+  "cache_creation_input_tokens": 27863,
+  "cache_read_input_tokens": 37386
+ },
+ "usd": 0.0499,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

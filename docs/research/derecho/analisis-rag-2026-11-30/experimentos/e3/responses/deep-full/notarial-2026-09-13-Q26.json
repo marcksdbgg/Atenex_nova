@@ -1,0 +1,52 @@
+{
+ "case_id": "notarial-2026-09-13-Q26",
+ "text": "Respuesta: C\n\nEsta conclusión se apoya en la Directiva de inmovilización temporal de la SUNARP (Directiva 008-2013-SUNARP/SN, ya incorporada al compendio registral 2000-2022) y en los arts. 155 y 156 del Código Civil. Hay una laguna: no pude confirmar que la Directiva autorice expresamente al apoderado con poder general a solicitarla. C se elige por exclusión y por la naturaleza no dispositiva del acto.\n\n- **Naturaleza del acto:** el numeral 7.4 de la Directiva dice que la inmovilización solo impide inscribir títulos que contengan actos voluntarios de disposición, carga o gravamen posteriores. No transfiere ni grava el predio. Es una medida de publicidad y protección registral, no un acto de disposición.\n- **Poder:** el art. 155 CC dispone que el poder general comprende los actos de administración. El art. 156 CC exige escritura pública y encargo indubitable, bajo nulidad, solo para disponer o gravar. Por tanto, un poder general vigente con facultades de administración basta, porque el acto no es de disposición.\n- **A es falsa:** el numeral 7.3 exige una escritura pública que contenga el acto unilateral del propietario inscrito. No impone que el notario sea de la provincia donde está el predio. Esto lo deduzco de que el texto no lo menciona.\n- **B es falsa:** se solicita por el Diario y sigue la calificación registral ordinaria. No es un procedimiento notarial no contencioso de la Ley 26662, y el notario solo otorga la escritura y responde los oficios de comprobación.\n- **D es falsa:** la autorización judicial de los arts. 447, 448 y 449 CC se exige para actos de disposición o gravamen de bienes de menores. La inmovilización no es \"en todos los casos\" un acto de disposición, así que no la requiere necesariamente.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "inmovilización temporal de partidas registrales escritura pública representante poder"
+   },
+   "chars": 8416
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "directiva inmovilización partida registral predios notario escritura pública acto unilateral titular registral"
+   },
+   "chars": 8333
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "inmovilización temporal apoderado facultades expresas representante legal menor incapaz autorización judicial"
+   },
+   "chars": 7843
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Directiva inmovilización temporal de partidas notario competencia territorial escritura pública otorgada ante notario"
+   },
+   "chars": 8326
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento inscripciones inmovilización temporal partida el poder debe facultar expresamente solicitar inmovilización; representante legal; acto de administración o protección"
+   },
+   "chars": 8416
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2826,
+  "cache_creation_input_tokens": 23973,
+  "cache_read_input_tokens": 38512
+ },
+ "usd": 0.0959,
+ "latency_s": 22.7,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

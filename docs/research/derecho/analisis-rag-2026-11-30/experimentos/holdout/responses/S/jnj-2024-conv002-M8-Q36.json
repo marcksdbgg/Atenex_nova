@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q36",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Se configura un delito continuado, regulado en el artículo 49 del Código Penal peruano. Esta figura exige varias violaciones de la misma ley penal o de una de igual naturaleza, cometidas en momentos diversos, con actos ejecutivos de una misma resolución criminal. Todas se sancionan como un solo delito, con la pena del más grave.\n\nEn el caso concurren esos elementos:\n\n- **Misma norma penal:** todos los actos encajan en el cohecho activo específico (art. 398 CP), por ofrecer y entregar una dádiva a magistrados para obtener resoluciones favorables.\n- **Unidad de resolución criminal:** hubo un solo designio, que era lograr los habeas corpus favorables para los integrantes de Clave 1.\n- **Pluralidad de actos en el tiempo:** la dádiva de US$ 25,000 se entregó de forma fraccionada entre mayo y julio de 2021, por medio de sobres llevados por el intermediario.\n\nPor eso no se trata de un concurso real, ya sea homogéneo (art. 50 CP) o heterogéneo, porque no hay varias resoluciones criminales independientes ni delitos de distinta naturaleza. Tampoco es un concurso ideal (art. 48 CP), porque no hay una única acción que infrinja varias normas.\n\nMi elección se basa en que la entrega fraccionada de un solo monto sugiere un único designio. Cabe la objeción de que son tres sentencias, lo que podría apuntar a un concurso real homogéneo, pero considero más sólida la unidad de resolución criminal.",
+ "usage": {
+  "input_tokens": 536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1030,
+  "output_tokens_details": {
+   "thinking_tokens": 467
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 467,
+ "stop_reason": "end_turn"
+}

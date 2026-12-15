@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q40",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa alternativa D reproduce casi literalmente el artículo 79 del TUO del Reglamento General de los Registros Públicos (rectificación de asientos conexos). Según ese artículo, rectificado un asiento, se rectifican también los demás asientos que hubieran emanado del mismo título, aunque estén en otras partidas, si contienen el mismo error. [p9][p16]\n\nLas otras alternativas no son correctas:\n- **A** es incorrecta. Según el art. 75, el error u omisión en un asiento o partida se rectifica en la forma establecida en el Título VI, es decir, mediante un nuevo asiento. El título modificatorio corresponde a las inexactitudes distintas de las anteriores. A invierte ambas reglas. [p1][p5]\n- **B** es incorrecta por la misma inversión. Las inexactitudes que no provienen de error u omisión se rectifican en mérito al título modificatorio. La extensión de un nuevo asiento que enmiende el error (art. 78) es la forma de rectificar los errores. [p1][p9]\n- **C** es incorrecta. El art. 77 dice que las rectificaciones pueden ser solicitadas por las personas señaladas en el artículo 12 del Reglamento, no solo por los otorgantes. [p9][p16]",
+ "usage": {
+  "input_tokens": 12039,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 449,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

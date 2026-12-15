@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q07",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **A) Falsa.** El artículo 11 del Reglamento General de los Registros Públicos admite inscripciones en mérito a documentos otorgados en el extranjero, siempre que contengan actos inscribibles conforme a la ley peruana. Deben presentarse en español o traducidos. No exige que el título sea \"expedido por el Cónsul peruano\". La legalización consular es solo uno de los medios de autenticación; también basta la apostilla del Convenio de La Haya, al que Lituania pertenece (esto último lo cito de memoria, sin confirmarlo en los textos) [p18], [conocimiento propio].\n- **B) Falsa.** El artículo 2094 del Código Civil somete la forma de los actos y de los instrumentos a la ley del lugar de otorgamiento o a la ley que rige la relación jurídica. No impone la intervención de un notario lituano ni la regla de \"dos testigos\". Esa regla no es un requisito general de forma en el derecho peruano, y la forma lituana se rige por la ley lituana [a1].\n- **C) Falsa.** Los tratados en vigor forman parte del derecho nacional (art. 55 de la Constitución). Por eso un título que los contradiga no puede \"convalidarse\" por el solo hecho de otorgarse ante un cónsul peruano. La intervención consular solo aplica a instrumentos otorgados ante funcionarios diplomáticos o consulares del Perú, donde rigen las solemnidades de la ley peruana (art. 2094 CC). No sanea una oposición a un tratado [a2], [a1].\n\nComo A, B y C son falsas, la opción correcta es D.",
+ "usage": {
+  "input_tokens": 13355,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 822,
+  "output_tokens_details": {
+   "thinking_tokens": 252
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 252,
+ "stop_reason": "end_turn"
+}

@@ -22,6 +22,14 @@ from atenex_nova.shared.exceptions.base import ServiceUnavailableError
 logger = logging.getLogger(__name__)
 
 
+class EmbeddingDimensionError(ValueError):
+    """The embedding model cannot provide the configured dimension (configuration and model do not match).
+
+    Never degraded to the hash fallback: vectors of another size would be written to, or searched in, a collection
+    created for the configured size.
+    """
+
+
 class EmbeddingGemmaAdapter(Embedder):
     """Genera embeddings con EmbeddingGemma de forma totalmente local."""
 
@@ -177,7 +185,7 @@ class EmbeddingGemmaAdapter(Embedder):
             if backend == "ollama":
                 return await self._embed_ollama(clean_texts)
             return await self._embed_sentence_transformers(clean_texts)
-        except ServiceUnavailableError:
+        except (ServiceUnavailableError, EmbeddingDimensionError):
             raise
         except Exception as exc:
             if self._required:
@@ -244,6 +252,8 @@ class EmbeddingGemmaAdapter(Embedder):
                         )
                         for vector in cast(list[list[object]], raw)
                     )
+                except EmbeddingDimensionError:
+                    raise
                 except Exception as exc:
                     raise RuntimeError(
                         f"ollama embedding batch {batch_number} failed "
@@ -261,13 +271,30 @@ class EmbeddingGemmaAdapter(Embedder):
             None,
             lambda: model.encode(texts, convert_to_numpy=True),
         )
-        return cast(list[list[float]], vectors.tolist())
+        result = cast(list[list[float]], vectors.tolist())
+        for vector in result:
+            if len(vector) != self._dim:
+                raise EmbeddingDimensionError(self._dimension_message(len(vector)))
+        return result
 
     def _truncate_normalize(self, vector: list[float]) -> list[float]:
-        """Apply Matryoshka truncation to the target dim and renormalize to unit length."""
-        truncated = vector[: self._dim] if len(vector) >= self._dim else vector
+        """Apply Matryoshka truncation to the target dim and renormalize to unit length.
+
+        A model whose output is shorter than the configured dimension is a configuration error, not something to
+        pass through: the collection was (or will be) created for ``self._dim``.
+        """
+        if len(vector) < self._dim:
+            raise EmbeddingDimensionError(self._dimension_message(len(vector)))
+        truncated = vector[: self._dim]
         norm = sqrt(sum(value * value for value in truncated)) or 1.0
         return [value / norm for value in truncated]
+
+    def _dimension_message(self, received: int) -> str:
+        return (
+            f"embedding model '{getattr(self, '_model_name', '?')}' returned {received} dimensions but "
+            f"{self._dim} are configured (ATENEX_EMBEDDING_DIMENSION_OVERRIDE / ATENEX_EMBEDDING_PROFILE); "
+            "configure a dimension the model provides and index into a collection created for it"
+        )
 
     def _fallback_embed(self, text: str) -> list[float]:
         """Deterministic hash embedding used when the local model is unavailable."""

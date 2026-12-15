@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q22",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El artículo 235 del Código Procesal Civil (Texto Único Ordenado, R.M. 010-93-JUS) define el documento público. Son documentos públicos:\n1. El otorgado por funcionario público en ejercicio de sus atribuciones.\n2. La escritura pública y demás documentos otorgados ante o por notario público, según la ley de la materia.\n3. Todo aquel al que las leyes especiales atribuyan esa condición.\n\nLa alternativa B reproduce ese contenido.\n\n**Por qué las demás son incorrectas:**\n- **A)** El documento privado no tiene fecha cierta desde su elaboración. Según el artículo 245 del CPC, la adquiere solo en ciertos supuestos, como la muerte del otorgante, la presentación del documento ante funcionario público o notario, o su transmisión por conducto oficial.\n- **C)** El reconocimiento (artículos 246 y siguientes del CPC) se aplica a los documentos privados, no a los públicos. Estos se presumen auténticos y no lo necesitan.\n- **D)** El documento privado no equivale automáticamente a uno público. Su valor probatorio depende de su autenticidad, que se establece mediante el reconocimiento u otra actuación procesal, y no tiene por sí mismo la eficacia del documento público (artículos 235 a 246 del CPC).",
+ "usage": {
+  "input_tokens": 370,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 758,
+  "output_tokens_details": {
+   "thinking_tokens": 282
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 282,
+ "stop_reason": "end_turn"
+}

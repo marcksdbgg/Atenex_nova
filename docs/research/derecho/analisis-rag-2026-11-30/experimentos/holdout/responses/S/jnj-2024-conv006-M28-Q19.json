@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q19",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n- **Causal.** El artículo 64, numeral 3, del Código Tributario (TUO aprobado por D.S. 133-2013-EF) permite a la SUNAT determinar sobre base presunta cuando el contribuyente no exhibe ni presenta los libros, registros o documentos contables que se le requirieron expresamente, dentro del plazo otorgado. Según el enunciado, SAPD EIRL no presentó los documentos en el plazo del primer requerimiento. El Tribunal Fiscal confirmó que esa causal se configuró.\n- **Procedimiento.** El Tribunal Fiscal también confirmó que SUNAT siguió correctamente el procedimiento de determinación sobre base presunta (arts. 64 y 65 del Código Tributario): requerimiento expreso, plazo otorgado, incumplimiento y habilitación para usar presunciones.\n- **El error está en otro punto.** El defecto no está en la causal ni en el procedimiento. Está en la aplicación concreta de la presunción del artículo 70, que se refiere a patrimonio no declarado o no registrado. Ese defecto afecta la sustentación del monto reparado, no la habilitación para determinar sobre base presunta.\n\nPor eso, en cuanto a la causal y al procedimiento, ambos están acreditados.",
+ "usage": {
+  "input_tokens": 1065,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1564,
+  "output_tokens_details": {
+   "thinking_tokens": 1100
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1100,
+ "stop_reason": "end_turn"
+}

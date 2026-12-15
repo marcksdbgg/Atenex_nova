@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q09",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Calificación.** Es un mandato (art. 1790 del Código Civil): Felipe se obliga a celebrar un acto jurídico, la compra de la máquina, por cuenta y en interés de Ricardo. Como Ricardo no le otorgó poder, se trata de un **mandato sin representación** (arts. 1809 a 1813 del CC).\n\n**Fundamento normativo**\n- **Art. 1809 del CC:** el mandatario que actúa en nombre propio adquiere los derechos y asume las obligaciones de los actos que celebra en interés y por cuenta del mandante, aunque los terceros conozcan el encargo. Por tanto, el poder no es indispensable. Felipe puede comprar en nombre propio, y la alternativa A es incorrecta.\n- **Art. 1810 del CC:** el mandatario queda **automáticamente obligado, en virtud del mismo mandato**, a transferir al mandante los bienes adquiridos en ejecución del encargo. Se salvan los derechos de terceros de buena fe.\n\n**Descarte de B.** No hace falta un nuevo contrato de compraventa entre Felipe y Ricardo. La obligación de transferir la máquina nace del propio mandato. Además, Ricardo ya entregó el dinero (art. 1796, inc. 1), así que no habría un nuevo precio que pactar.\n\nPor ello, la alternativa C es la correcta.",
+ "usage": {
+  "input_tokens": 650,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 691,
+  "output_tokens_details": {
+   "thinking_tokens": 201
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 201,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-06-23-Q16",
+ "text": "Respuesta: D\n\nNinguna alternativa coincide literalmente con el texto vigente. D es la única que las normas no contradicen de forma expresa, así que la elijo por descarte. No pude citar ninguna norma que diga que la calificación atenuada «no es una auténtica calificación». Mi confianza en D es moderada.\n\nLa norma aplicable es el art. 36 de la Ley 28677 (Ley de la Garantía Mobiliaria) y el Reglamento de Inscripciones del RMC (arts. 45 a 51). Ley y Reglamento seguían rigiendo los actos celebrados bajo ellos, pues el D. Leg. 1400 y el SIGM aplican a lo posterior.\n\n- **A es incorrecta.** El art. 36 dice que el Registrador «no podrá solicitar en ningún caso la presentación del acto jurídico constitutivo de la garantía mobiliaria o generador del acto inscribible». En bienes muebles registrados, solo las partes pueden presentar documentos complementarios, y el Registrador limita su calificación a lo necesario para adecuar el formulario o completar el tracto.\n- **B es incorrecta.** En el RMC la calificación es atenuada o limitada, y no plena. La legalidad, la validez del acto y la capacidad de los otorgantes se califican solo por lo que resulte del formulario y su certificación (art. 36 de la Ley y art. 46 del Reglamento). Por eso la garantía sí se recibe por formulario.\n- **C es incorrecta.** Para bienes muebles registrados, el art. 36 dispone que el Registrador «verificará además» la adecuación del formulario con los antecedentes registrales, el tracto sucesivo y la inexistencia de obstáculos. El art. 50 del Reglamento confirma la verificación del tracto.\n- **D es la menos desacertada.** El Reglamento regula la calificación atenuada con plazos propios (art. 47) y con anotación preventiva por defecto subsanable o falta de tracto (art. 51). El art. 46 dice además que implica la aplicación de plazos, principios y procedimiento especial. Esto la acerca a una calificación de alcance limitado, de modo que la frase de D es discutible, pero las otras tres son contradichas por el texto expreso.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "calificación registral Registro Mobiliario de Contratos atenuada formulario no podrá solicitar acto jurídico constitutivo"
+   },
+   "chars": 8276
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de Inscripciones del Registro Mobiliario de Contratos calificación atenuada bienes muebles registrados tracto sucesivo"
+   },
+   "chars": 8440
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento RMC artículo 50 calificación bienes muebles registrados presentante podrá presentar documentos complementarios acto jurídico constitutivo"
+   },
+   "chars": 8240
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de la Garantía Mobiliaria 28677 artículo 36 calificación registral formulario de inscripción"
+   },
+   "chars": 8013
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Artículo 50 Artículo 51 calificación atenuada tracto sucesivo anotación preventiva registrador RMC títulos mixtos calificación plena"
+   },
+   "chars": 8219
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 5150,
+  "cache_creation_input_tokens": 35689,
+  "cache_read_input_tokens": 70548
+ },
+ "usd": 0.0774,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

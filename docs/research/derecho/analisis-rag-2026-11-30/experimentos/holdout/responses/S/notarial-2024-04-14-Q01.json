@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q01",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Código Civil peruano, arts. 941 y 943, y art. 2012 (principio de publicidad registral).\n\n- **Art. 941 (edificación en terreno ajeno de mala fe):** el propietario del suelo puede hacer suyo lo edificado sin obligación de pagar su valor, o exigir al edificante la demolición de lo construido si le causa perjuicio, con costo a cargo del edificante, más la indemnización por daños y perjuicios. Esto corresponde a los enunciados I y II.\n\n- **Mala fe del edificante:** el art. 2012 establece que se presume, sin admitir prueba en contrario, que toda persona tiene conocimiento del contenido de las inscripciones. Como la propiedad del terreno estaba inscrita a favor de los esposos antes de la construcción, el poseedor no propietario no puede alegar buena fe. Por eso se descartan III y IV, que parten de la buena fe.\n\n- **Arts. 938 y 942 (buena fe):** el art. 938 regula la edificación de buena fe en terreno ajeno. El art. 942 regula la edificación de buena fe con invasión parcial del suelo vecino. Ninguno aplica aquí, porque el edificante actuó de mala fe.\n\nPor lo tanto, I y II son correctas. La alternativa correcta es la A.",
+ "usage": {
+  "input_tokens": 690,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 467,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

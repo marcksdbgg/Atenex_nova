@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q42",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El **artículo 3 de la Ley N.° 30466** regula los parámetros de aplicación del interés superior del niño, siguiendo la Observación General N.° 14 del Comité de los Derechos del Niño. Entre ellos, el **numeral 5** dispone que se tomen en cuenta *«los efectos a corto, mediano y largo plazo de las medidas relacionadas con el desarrollo del niño a lo largo del tiempo»*.\n\nLas demás alternativas mencionan solo uno o dos de esos horizontes temporales, por lo que no recogen el texto completo de la norma. Su reglamento, el D.S. N.° 002-2018-MIMP, desarrolla este parámetro.",
+ "usage": {
+  "input_tokens": 384,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 719,
+  "output_tokens_details": {
+   "thinking_tokens": 464
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 464,
+ "stop_reason": "end_turn"
+}

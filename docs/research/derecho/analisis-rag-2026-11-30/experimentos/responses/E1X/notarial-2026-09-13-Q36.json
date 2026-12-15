@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q36",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El Registro de Bienes Muebles es uno de los cuatro registros que integran el Sistema Nacional de los Registros Públicos (SUNARP), según la Ley 26366, art. 2. El Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP/SN), en su art. 2 sobre la estructura de los registros jurídicos, precisa que lo conforman los registros de:\n- Propiedad Vehicular.\n- Mobiliario de Contratos.\n- Naves y Aeronaves.\n- Embarcaciones Pesqueras y Buques.\n\nNo cito de memoria el literal exacto del art. 2, por lo que conviene verificarlo en el texto del Reglamento.\n\nLas demás alternativas son incorrectas por estas razones:\n- **A)** Los derechos mineros y las concesiones para explotar servicios públicos se inscriben en el Registro de Propiedad Inmueble.\n- **B)** Las sociedades, incluidas las de hidrocarburos y las pesqueras, se inscriben en el Registro de Personas Jurídicas, no en el de Bienes Muebles.\n- **C)** Las personas jurídicas creadas por ley y las EIRL también pertenecen al Registro de Personas Jurídicas.",
+ "usage": {
+  "input_tokens": 349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1360,
+  "output_tokens_details": {
+   "thinking_tokens": 912
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 912,
+ "stop_reason": "end_turn"
+}

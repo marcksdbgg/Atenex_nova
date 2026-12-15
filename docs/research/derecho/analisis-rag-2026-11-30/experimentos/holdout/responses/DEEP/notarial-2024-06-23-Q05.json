@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2024-06-23-Q05",
+ "text": "Respuesta: A\n\n- **I es correcta.** El art. 42 del Código Civil, modificado por la Ley 31945, dice que toda persona mayor de 18 años tiene plena capacidad de ejercicio, incluidas las personas con discapacidad. La salvedad son los supuestos de capacidad restringida del art. 44.\n- **II es correcta.** El art. 46-A, incorporado por la Ley 31945 (vigente desde el 26/11/2023), dice que la incapacidad de los mayores de 16 años cesa al obtener un título oficial que los autorice a ejercer una profesión u oficio.\n- **III es incorrecta.** El art. 46-A añade que esa cesación \"no se aplica para contraer matrimonio\". El art. 241 inc. 1 ahora impide casarse a los menores de 18 años, y la Ley 31945 derogó las dispensas de los arts. 244 a 247. El matrimonio ya no hace cesar la incapacidad de un menor de edad. El análisis B acierta en esto, aunque se equivoca al decir que la Ley 31945 suprimió el matrimonio como causa de capacidad en los arts. 42 y 46. El texto vigente no lo prevé en ninguno de ellos.\n- **IV es incorrecta.** El art. 46 vigente no concede plena capacidad a los mayores de 14 años que ejercen la paternidad. Solo hace cesar la incapacidad, a partir del nacimiento del hijo, \"únicamente\" para actos puntuales: inscribir el nacimiento, reconocer al hijo, demandar alimentos, tenencia o filiación, entre otros. Tampoco fija una edad mínima de 14 años.\n\nSolo I y II son correctas, que es la alternativa A.\n\nFuentes: Código Civil, arts. 42, 46, 46-A y 241 (texto según la Ley 31945).",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "46-A"
+   },
+   "chars": 465
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "241"
+   },
+   "chars": 871
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31945 capacidad de ejercicio título oficial profesión u oficio mayores de 16 años cesa incapacidad"
+   },
+   "chars": 7451
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1160,
+  "cache_creation_input_tokens": 20476,
+  "cache_read_input_tokens": 16216
+ },
+ "usd": 0.033,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

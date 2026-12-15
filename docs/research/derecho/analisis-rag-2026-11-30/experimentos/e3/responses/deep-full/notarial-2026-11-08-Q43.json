@@ -1,0 +1,31 @@
+{
+ "case_id": "notarial-2026-11-08-Q43",
+ "text": "Respuesta: B\n\n- **Norma decisiva:** el art. 30 del Reglamento de Inscripciones del Registro de Derechos Mineros (Res. 052-2004-SUNARP/SN) dice que el contrato de transferencia de derechos mineros, para su inscripción, \"debe contener, cuando menos, el precio o la valorización en su caso, la forma y modo de pago por cada derecho minero\". Esto lo confirmé en el Compendio SUNARP.\n- **Aplicación al caso:** el contrato omite la forma de pago, así que no cumple el contenido mínimo exigido para inscribirlo. El defecto se puede subsanar, por ejemplo con una adenda o una escritura aclaratoria. No hay un vicio insalvable que justifique una tacha.\n- **Procedimiento:** el art. 40 del TUO del Reglamento General de los Registros Públicos establece que, si el título adolece de defecto subsanable, el registrador formula la observación respectiva. El art. 2011 del Código Civil le exige calificar la legalidad del documento y la validez del acto por lo que resulta de ellos.\n- **Alternativas descartadas:**\n  - A) No procede inscribir un título que no cumple el art. 30. El Análisis B se equivoca al afirmar que la forma de pago no es requisito registral.\n  - C) El registrador no puede anular contratos. Eso corresponde al Poder Judicial o a un arbitraje.\n  - D) El archivo no es una consecuencia de la calificación. La tacha, que es lo más cercano, solo procede en supuestos taxativos o por defecto insubsanable, y aquí el defecto es subsanable.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de Inscripciones del Registro de Derechos Mineros contrato de transferencia precio forma y modo de pago por cada derecho minero"
+   },
+   "chars": 8438
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento General de los Registros Públicos observación del título defecto subsanable plazo"
+   },
+   "chars": 8282
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 873,
+  "cache_creation_input_tokens": 12498,
+  "cache_read_input_tokens": 5284
+ },
+ "usd": 0.041,
+ "latency_s": 7.8,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

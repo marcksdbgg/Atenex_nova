@@ -1,0 +1,44 @@
+{
+ "case_id": "notarial-2024-04-14-Q26",
+ "text": "Respuesta: B\n\n**Punto decisivo.** La pregunta pide ubicar cada rasgo en su sistema notarial. Las fuentes no deciden esto. El D. Leg. 1049 (arts. 2 y 24) solo describe el notariado latino que rige en el Perú: el notario es profesional del derecho y da fe pública. Las consultas al corpus no devolvieron doctrina sobre los sistemas notariales. Decido con la clasificación doctrinal clásica (latino, anglosajón y administrativo o funcionarista), de memoria.\n\n**Por qué B es la incorrecta.**\n- Estados Unidos e Inglaterra son los ejemplos típicos del sistema **anglosajón**, no del administrativo. Allí el notario es un particular que se limita a autenticar firmas.\n- El notariado administrativo corresponde a la órbita soviética y socialista (ex URSS, China, Cuba). Es el sistema del \"Notario del Estado\".\n- Es el error más evidente de las cuatro opciones.\n\n**Por qué A y D son correctas.** Ambas describen el sistema administrativo: el notario es empleado o funcionario público, depende del Estado y ejerce otras funciones.\n\n**Sobre C.** Es una afirmación propia del modelo anglosajón y, en rigor, tampoco encaja bien con el sistema administrativo. Aun así, para que fuera la clave habría que aceptar que Estados Unidos e Inglaterra aplican el notariado administrativo, y eso no lo sostiene ninguna fuente que conozca. Por eso la tomo como secundaria y elijo B. Reconozco que hay incertidumbre: dos de los tres análisis previos eligieron C.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sistema del notariado administrativo notario empleado público Notario del Estado sistema anglosajón Estados Unidos Inglaterra Suecia"
+   },
+   "chars": 8148
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notariado administrativo documento notarial no tiene ventaja sobre el documento privado"
+   },
+   "chars": 7861
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sistemas notariales: latino, anglosajón, administrativo o funcionarista; notario funcionario público dependiente del Estado"
+   },
+   "chars": 8053
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notariado anglosajón notary public Estados Unidos Inglaterra documento notarial sin ventaja frente al documento privado"
+   },
+   "chars": 7855
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 8188,
+  "cache_creation_input_tokens": 32781,
+  "cache_read_input_tokens": 38513
+ },
+ "usd": 0.0858,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

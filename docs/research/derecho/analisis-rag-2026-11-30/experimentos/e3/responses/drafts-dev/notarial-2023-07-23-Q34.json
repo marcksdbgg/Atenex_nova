@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q34",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl Código Civil peruano de 1984 distingue al heredero del legatario por la naturaleza de su llamamiento y por su responsabilidad frente a las deudas.\n\n- **Heredero (a título universal):** sucede en la totalidad o en una cuota del patrimonio del causante, es decir, en activo y pasivo. Por eso responde por las deudas y cargas de la herencia. Según el **art. 661 CC**, \"el heredero responde de las deudas y cargas de la herencia sólo hasta donde alcancen los bienes de ésta\". Sin embargo, el mismo artículo agrega que le corresponde probar la insuficiencia de la herencia, y si no hay inventario judicial, responde también con sus propios bienes (art. 662). Así, el heredero puede responder incluso con su patrimonio.\n- **Legatario (a título particular):** recibe bienes determinados, sin responder de las deudas, salvo que la herencia se haya distribuido íntegramente en legados (**art. 768 CC**), o que el legado se haya instituido con carga o gravamen. El legatario es, en esencia, sucesor en el activo.\n\n**Por qué no las demás:**\n\n- **A)** Es incorrecta. El heredero también puede ser instituido en testamento (heredero testamentario, art. 725 y ss.). El legado solo opera por testamento (art. 756), pero la afirmación de que el llamamiento del heredero es \"legal\" no lo diferencia de forma exclusiva.\n- **B)** Es incorrecta. Tanto heredero como legatario pueden ser personas naturales o jurídicas, ya que el legatario puede ser una persona jurídica (art. 734 y ss.).\n- **D)** Es incorrecta. Ambos pueden renunciar. El heredero renuncia conforme al art. 674, y el legatario puede repudiar el legado (art. 7 y ss. del Título sobre legados, arts. 756 y ss.). No es una diferencia válida.\n\nPor tanto, la alternativa que recoge una diferencia correcta es **C**, con base en los arts. 661, 662 y 768 del Código Civil.",
+ "usage": {
+  "input_tokens": 305,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 738,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q06",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación.** La doctrina penal peruana (por ejemplo, Prado Saldarriaga, entre otros autores) atribuye a la Parte Especial una **función sistemática**. Esta función consiste en explicar los delitos según el orden de su ubicación y su relevancia dentro del Código, para formar un sistema coherente de hechos punibles. Para ordenarlos se usan criterios de prevalencia como:\n\n- la naturaleza y jerarquía del bien jurídico protegido,\n- la gravedad del hecho,\n- la estructura dogmática del tipo.\n\n**Sustento normativo.** El Código Penal peruano (D. Leg. N.º 635) aplica este criterio en su **Libro Segundo, \"Parte Especial – Delitos\"**. Allí los tipos penales se agrupan en Títulos según el bien jurídico tutelado y siguiendo una jerarquía de valores. Así, el Libro empieza por el **Título I, \"Delitos contra la Vida, el Cuerpo y la Salud\"** (art. 106, homicidio simple, y siguientes). Luego continúa con el honor, la familia, la libertad y el patrimonio, y después con los bienes jurídicos colectivos e institucionales.\n\nLas otras opciones no corresponden a la definición del enunciado:\n- **Función garantista:** se vincula al principio de legalidad (art. II del Título Preliminar del Código Penal).\n- **Función dogmática:** se refiere a la interpretación de los tipos penales.\n- **Función delimitadora:** se refiere a fijar el ámbito de lo punible.",
+ "usage": {
+  "input_tokens": 336,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 815,
+  "output_tokens_details": {
+   "thinking_tokens": 263
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 263,
+ "stop_reason": "end_turn"
+}

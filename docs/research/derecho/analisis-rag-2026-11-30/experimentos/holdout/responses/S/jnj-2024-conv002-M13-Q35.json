@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M13-Q35",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** En la extinción de dominio, la jurisprudencia peruana exige individualizar tres componentes: (i) el bien que se pretende extinguir, (ii) la actividad ilícita de la que proviene o a la que sirvió, y (iii) el nexo entre ambos, que puede ser de objeto (receptor de la acción), de efecto o ganancia (causa-fuente) o de instrumento (medio a fin).\n\nEsto se apoya en el Decreto Legislativo N.° 1373, Ley de Extinción de Dominio (2018). Su art. 7 fija los presupuestos de procedencia: bienes patrimoniales que sean objeto, efectos, ganancias o instrumentos de actividades ilícitas. Sus definiciones (art. 2) delimitan qué es actividad ilícita y cada una de esas categorías. No recuerdo con certeza la numeración exacta de esos incisos.\n\nLa acción es **real** y recae sobre el bien, no sobre la persona. Por eso el demandado no es un componente esencial, lo que descarta A y B. La actividad debe ser **ilícita**, no lícita, lo que descarta D.\n\nEn el caso, la casa de Antenor sería un **instrumento** de los delitos de tráfico ilícito de drogas y trata de personas.",
+ "usage": {
+  "input_tokens": 810,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1005,
+  "output_tokens_details": {
+   "thinking_tokens": 554
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 554,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q27",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El cheque es el título valor que contiene una orden incondicional de pago (pura y simple) dirigida por el girador a una empresa del sistema financiero autorizada (el girado o banco), para que pague a su presentación una suma determinada con cargo a los fondos que el girador tiene disponibles en su cuenta corriente.\n\n- **Ley de Títulos Valores, Ley N.º 27287 (arts. 164 y ss.):** regula el cheque. El art. 171 establece sus requisitos formales, entre ellos el mandato puro y simple de pagar una suma determinada de dinero y el nombre del girado, que debe ser una empresa del sistema financiero autorizada. El art. 172 prevé que el cheque solo puede girarse contra un banco o empresa autorizada con la que el girador tenga fondos disponibles en cuenta corriente.\n- **Ley N.º 26702 (Ley General del Sistema Financiero):** complementa el régimen de las cuentas corrientes y del giro de cheques.\n\n**Por qué no las demás:**\n- **A) Pagaré:** contiene una promesa de pago del propio emitente, no una orden (arts. 158 y ss. LTV).\n- **C) Certificado bancario:** es un título que acredita depósitos o moneda extranjera. No es una orden de pago contra fondos en cuenta.\n- **D) Letra de cambio:** contiene una orden de pago dirigida a un girado, pero este puede ser cualquier persona, no necesariamente una entidad financiera, y no presupone fondos en cuenta (arts. 117 y ss. LTV).",
+ "usage": {
+  "input_tokens": 354,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 559,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

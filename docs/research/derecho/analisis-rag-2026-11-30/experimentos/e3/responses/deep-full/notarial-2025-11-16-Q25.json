@@ -1,0 +1,56 @@
+{
+ "case_id": "notarial-2025-11-16-Q25",
+ "text": "Respuesta: A\n\nNo pude localizar en las fuentes el artículo exacto que contiene la regla de la opción A. Mi respuesta se apoya en que las demás opciones son falsas y en lo que recuerdo del texto de la Ley 26662.\n\n- **Norma aplicable:** la Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos), Título VI, «Comprobación de testamentos cerrados». Verifiqué los arts. 35 y 36 (legitimación para solicitar y requisitos). El art. 36 inc. 5 exige copia del acta notarial de otorgamiento o, en su defecto, certificación de existencia del testamento emitida por el notario que lo custodia. El art. 37 regula los medios probatorios. Estos artículos no contienen la regla de la opción A. Esa regla, que el notario tramitante oficie al custodio para que lleve el testamento en la fecha de la diligencia, la recuerdo de la misma ley, pero no pude confirmar el artículo.\n- **Por qué A:** si el notario que tramita el procedimiento no es el ante quien se otorgó el testamento, debe oficiar al notario que lo custodia. Ese notario se constituye en el oficio del tramitante, en la fecha de la diligencia, llevando el testamento cerrado.\n- **Por qué no B ni E:** el procedimiento puede tramitarse ante cualquier notario competente. No está limitado al notario del otorgamiento, ni a uno distinto de él. Además, ambas opciones se contradicen entre sí.\n- **Por qué no C ni D:** la competencia es concurrente. Los interesados pueden acudir al notario o al juez. La vía judicial está en los arts. 817 y ss. del Código Procesal Civil. Allí el testamento cerrado se presenta ante el juez (art. 819), y el Código Civil (arts. 701-702) también habla del «juez competente». El «solo» las vuelve falsas. D falla además porque esa vía judicial no corresponde al Juez de Paz Letrado, según el análisis previo C, que no pude verificar.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 26662 comprobación de testamento notario distinto oficia al notario que custodia el testamento cerrado diligencia"
+   },
+   "chars": 7579
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "64"
+   },
+   "chars": 65
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "37"
+   },
+   "chars": 557
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "36"
+   },
+   "chars": 678
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "35"
+   },
+   "chars": 732
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2077,
+  "cache_creation_input_tokens": 9545,
+  "cache_read_input_tokens": 13595
+ },
+ "usd": 0.0474,
+ "latency_s": 17.0,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

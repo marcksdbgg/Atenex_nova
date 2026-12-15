@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q36",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 99 del Nuevo Código Procesal Constitucional (Ley 31307) fija el plazo prescriptorio de la demanda de inconstitucionalidad en seis años, contados desde el día siguiente de la publicación de la norma. La excepción son los tratados, para los cuales el plazo es de seis meses [p13]. Una vez vencidos esos plazos, prescribe la pretensión [p13].\n\nDescarto las demás alternativas:\n- A y B fijan seis meses, que solo rige para tratados, no para normas en general [p13].\n- A y C toman como inicio del cómputo la aprobación por el Congreso. El texto manda contar desde el día siguiente de la publicación [p13].\n\nEl caso de Juan (agente revelador, organización criminal) no influye en la respuesta, porque la pregunta solo trata el plazo para demandar la inconstitucionalidad.",
+ "usage": {
+  "input_tokens": 13555,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 310,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

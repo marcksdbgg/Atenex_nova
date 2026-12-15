@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q21",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Artículo 1099 del Código Civil peruano** (requisitos de la hipoteca): exige (1) que afecte el bien un gravamen de cantidad determinada o determinable, (2) que asegure el cumplimiento de una obligación determinada o determinable, y (3) que se inscriba en el registro de la propiedad inmueble. Los incisos 1 y 3 respaldan la opción B, porque el monto del gravamen debe constar en el asiento registral.\n- **Artículo 1097 del Código Civil**: la hipoteca otorga al acreedor los derechos de persecución, preferencia y venta judicial del bien hipotecado.\n- **Artículo 1100 del Código Civil**: se requiere que quien constituya la hipoteca sea propietario o esté autorizado por ley para ello, es decir, tener legitimación dispositiva.\n\n**Por qué se descartan las demás:**\n\n- **A)** Es incorrecta. La inscripción es requisito de constitución (art. 1099, inc. 3) y no basta la posesión.\n- **C)** Es incorrecta. Se exige legitimación para disponer o gravar (art. 1100).\n- **D)** Es incorrecta. La obligación garantizada puede ser determinada o determinable (art. 1099, inc. 2), no necesariamente \"absolutamente determinada\". Además, el art. 1104 permite garantizar obligaciones futuras o eventuales.",
+ "usage": {
+  "input_tokens": 332,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 500,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q36",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación:**\n\n- **Norma penal:** El artículo 1 de la Ley N.° 28008, Ley de los Delitos Aduaneros, tipifica el delito de contrabando cuando el valor de las mercancías es **superior a cuatro (4) UIT**. Las modalidades del artículo 2 y la receptación aduanera del artículo 6 usan el mismo umbral, que es el aplicable a mercancía extranjera en comercialización sin documentación que acredite su ingreso legal.\n- **Valor de la UIT en 2024:** El Decreto Supremo N.° 309-2023-EF fijó la UIT en S/ 5,150. Por tanto, 4 UIT equivalen a **S/ 20,600**.\n- **Aplicación al caso:** La mercancía se valoró en S/ 20,650, monto que supera las 4 UIT en S/ 50. Por ello se configura el umbral penal del contrabando y no la infracción administrativa.\n- **Descarte de C y D:** Según el artículo 33 de la Ley N.° 28008, la infracción administrativa de contrabando procede solo cuando el valor de la mercancía **no supera** las 4 UIT, lo que no ocurre aquí.\n- **Descarte de A:** Es incorrecta porque el valor sí rebasa el umbral penal.",
+ "usage": {
+  "input_tokens": 655,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 895,
+  "output_tokens_details": {
+   "thinking_tokens": 430
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 430,
+ "stop_reason": "end_turn"
+}

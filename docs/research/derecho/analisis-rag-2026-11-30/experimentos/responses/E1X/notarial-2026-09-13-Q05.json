@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q05",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El contrato de riesgo compartido (*joint venture*) es un contrato asociativo. Se rige por el Libro Quinto, \"Contratos asociativos\", de la Ley General de Sociedades (Ley N.º 26887), en particular por el **artículo 438**. Ese artículo dice que los contratos asociativos crean y regulan relaciones de participación e integración en negocios o empresas determinadas, en interés común de los intervinientes. Por eso su finalidad es unir esfuerzos para realizar una actividad económica compartiendo el riesgo.\n\nLas demás alternativas no corresponden:\n- **A)** El contrato asociativo no crea una persona jurídica, y la sociedad anónima cerrada es una forma societaria distinta (arts. 234 y ss. de la LGS).\n- **B)** Lo característico del contrato es precisamente compartir el riesgo.\n- **D)** No sirve para crear empresas públicas.\n\nNo cito de memoria un artículo de la LGS que use expresamente la denominación \"riesgo compartido\". La respuesta se apoya en el régimen general de los contratos asociativos del art. 438.",
+ "usage": {
+  "input_tokens": 251,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1373,
+  "output_tokens_details": {
+   "thinking_tokens": 974
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 974,
+ "stop_reason": "end_turn"
+}

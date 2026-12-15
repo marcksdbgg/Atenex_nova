@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q54",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** la anotación preventiva de la demanda de sucesión intestada data de 1993. Han pasado más de 30 años y, al parecer, no se renovó. Por eso el Registro puede cancelarla por caducidad, sin necesidad de acudir al Poder Judicial ni de desarchivar o rehacer el expediente. La norma que lo sustenta es la Ley N° 26639, que fija la extinción de las anotaciones preventivas de resoluciones sobre actos o contratos inscribibles cuando no se renuevan. Esa cancelación se tramita registralmente según el Reglamento General de los Registros Públicos. Una vez cancelada, el notario puede tramitar la sucesión intestada conforme a la Ley N° 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos), arts. 38 y ss.\n\nDos reservas sobre esta respuesta:\n- Recuerdo que el plazo de la Ley N° 26639 es de tres años y no de diez, como dice la alternativa B. No pude verificarlo con el texto de la ley.\n- Elijo B porque es la única que describe una solución registral por caducidad, y las demás (A, C, D y E) exigen vías judiciales innecesarias. Por eso la elección descansa en el mecanismo y no en la cifra del plazo.",
+ "usage": {
+  "input_tokens": 657,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1239,
+  "output_tokens_details": {
+   "thinking_tokens": 773
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 773,
+ "stop_reason": "end_turn"
+}

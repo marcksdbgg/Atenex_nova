@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q19",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nFundamento: el Código Procesal Civil peruano regula los medios probatorios típicos y atípicos en los artículos 192 y 193.\n\n- **Artículo 192 (medios típicos):** son la declaración de parte, la declaración de testigos, los documentos, la pericia y la inspección judicial.\n- **Artículo 193 (medios atípicos):** son los auxilios técnicos o científicos que permitan lograr la finalidad de los medios probatorios. Se actuarán y apreciarán por analogía con los medios típicos y con arreglo a lo que el juez disponga.\n\nAnálisis de las alternativas:\n\n- **A) Incorrecta.** Incluye los auxilios técnicos o científicos entre los medios típicos, cuando el art. 193 los califica como atípicos.\n- **B) Correcta.** Reproduce casi literalmente el art. 193 del CPC.\n- **C) Incorrecta.** Afirma que en ningún caso procede la analogía, lo que contradice el art. 193.\n- **D) Incorrecta.** El art. 193 admite los medios atípicos, de modo que no solo los típicos son idóneos para acreditar los hechos.\n\nConviene recordar que el art. 188 del CPC fija la finalidad de los medios probatorios: acreditar los hechos expuestos por las partes, producir certeza en el juez respecto de los puntos controvertidos y fundamentar sus decisiones.",
+ "usage": {
+  "input_tokens": 503,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 493,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

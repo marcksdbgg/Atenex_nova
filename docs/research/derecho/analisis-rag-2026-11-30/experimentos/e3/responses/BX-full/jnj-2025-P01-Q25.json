@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q25",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa comisión por omisión (omisión impropia) exige que el agente tenga un deber jurídico de impedir el resultado, es decir, una posición de garante. El artículo 13 del Código Penal sanciona al que omite impedir el hecho punible \"si tiene el deber jurídico de impedirlo o si crea un peligro inminente que fuera propio para producirlo\", y exige además que la omisión equivalga a realizar el tipo mediante un hacer [a1][p2].\n\nEn los delitos funcionariales el deber especial del funcionario o servidor público fundamenta la autoría. Esos deberes incluyen la protección y la lealtad frente a los bienes de la Administración. Quien los infringe responde como autor, sin importar el dominio fáctico del hecho [p6][p10][p16].\n\n- **A) Incorrecta.** El simple incumplimiento de una orden por un subordinado no implica por sí mismo una posición de garante ni un deber de impedir resultados lesivos [conocimiento propio].\n- **B) Correcta.** Es la alternativa que describe la infracción consciente de un deber jurídico especial, que es lo que da lugar a la omisión impropia en el funcionario garante [a1][p10].\n- **C) Incorrecta.** Sin obligaciones específicas no hay deber jurídico ni posición de garante, y sin ellos el artículo 13 no se aplica [a1].\n- **D) Incorrecta.** Un error sin dolo excluye la responsabilidad dolosa. Si es invencible, queda excluida la responsabilidad. Si es vencible, solo cabe pena por culpa cuando la ley la prevé (art. 14 CP) [a3].",
+ "usage": {
+  "input_tokens": 13213,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 727,
+  "output_tokens_details": {
+   "thinking_tokens": 149
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 149,
+ "stop_reason": "end_turn"
+}

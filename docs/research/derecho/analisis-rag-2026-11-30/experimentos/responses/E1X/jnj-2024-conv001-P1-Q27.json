@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q27",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Representación del sindicato mayoritario.** Según el TUO de la Ley de Relaciones Colectivas de Trabajo (D.S. 010-2003-TR), cuando en el ámbito existe un sindicato que afilia a la mayoría absoluta de los trabajadores, ese sindicato los representa a todos en la negociación colectiva (art. 9 y concordantes del Título sobre convención colectiva, arts. 41 y ss.). Solo si ningún sindicato alcanza esa mayoría pueden los sindicatos minoritarios negociar de forma conjunta o por separado, y entonces únicamente para sus afiliados. Por eso la alternativa B es falsa: sí existe una regla que impide que los minoritarios negocien por todo el ámbito cuando hay un sindicato mayoritario.\n\n- **Efecto sobre los convenios.** Los convenios firmados por sindicatos sin legitimación para representar al ámbito vulneran esa regla de legitimación negocial y el derecho de negociación colectiva del mayoritario (art. 28 de la Constitución). Además, la empresa que negocia con los minoritarios pasando por alto al mayoritario puede incurrir en un acto antisindical, contrario al art. 2 del Convenio 98 de la OIT. Esos convenios pueden ser declarados nulos por el juez.\n\n- **Descarte de C.** No hay conflicto de normas ni sucesión de normas en el tiempo. La condición más favorable es un principio de aplicación del derecho laboral, no el criterio que resuelve este caso.\n\n- **Descarte de D.** El art. 28 de la Constitución y el art. 42 del TUO reconocen a la convención colectiva fuerza vinculante, pero no la hacen inimpugnable. La Constitución también reconoce la tutela judicial (art. 139.3), y un convenio puede ser declarado nulo por el juez si fue celebrado por quien no tenía legitimación.",
+ "usage": {
+  "input_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3567,
+  "output_tokens_details": {
+   "thinking_tokens": 2882
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2882,
+ "stop_reason": "end_turn"
+}

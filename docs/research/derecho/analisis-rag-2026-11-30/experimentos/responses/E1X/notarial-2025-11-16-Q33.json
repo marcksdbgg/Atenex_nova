@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q33",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Ley del Notariado (Decreto Legislativo 1049), art. 27:** el notario tiene prohibido ejercer la función notarial en asuntos en los que él, su cónyuge o sus parientes dentro del cuarto grado de consanguinidad o segundo de afinidad intervengan como parte o tengan interés. Citado de memoria, el número de artículo conviene verificarlo en el texto vigente.\n- **Código Civil, arts. 236 y 237:** el parentesco colateral se cuenta por líneas y grados, y los primos hermanos son parientes consanguíneos colaterales en cuarto grado. Esto cae dentro de la prohibición, que alcanza hasta ese grado.\n\n**Por qué las demás alternativas son incorrectas:**\n\n- **A:** la prohibición no depende de que se conceda un derecho de dominio al pariente. Basta con que el pariente sea parte, y el comprador lo es.\n- **B:** afirma que el cuarto grado de consanguinidad no queda comprendido, y sí lo está.\n- **C y E:** se refieren a la afinidad. El primo hermano es pariente por consanguinidad, y la afinidad solo impide hasta el segundo grado.\n\nEl notario estaba, por tanto, impedido de autorizar la escritura. Hacerlo vulnera la ley y puede acarrearle responsabilidad disciplinaria.",
+ "usage": {
+  "input_tokens": 475,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1666,
+  "output_tokens_details": {
+   "thinking_tokens": 1175
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1175,
+ "stop_reason": "end_turn"
+}

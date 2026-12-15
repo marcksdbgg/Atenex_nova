@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q45",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\nEl delito de enriquecimiento ilícito está regulado en el **art. 401 del Código Penal peruano**. Sanciona al funcionario o servidor público que, por razón de su cargo, incrementa ilícitamente su patrimonio respecto de sus ingresos legítimos, y exige que ese incremento no tenga justificación. Esto supone un desbalance patrimonial injustificado, con relación causal con el abuso del cargo y no solo la falta de reporte o declaración.\n\nEn el caso:\n\n- El incremento de S/ 500.000 tiene un origen identificado y lícito: la venta de un inmueble heredado por Camila y su cónyuge, y la inversión de la ganancia en una empresa familiar. Existe, por tanto, justificación patrimonial, lo que excluye el elemento típico de \"enriquecimiento ilícito\".\n- La falta de reporte, por sí sola, no basta para configurar el delito. Podría tener relevancia administrativa o disciplinaria (Ley 27482 y normas sobre declaraciones juradas de bienes y rentas, y la Contraloría), pero no penal bajo el art. 401.\n- Descarto **B**, porque la colusión (art. 384 CP) exige concertación con los interesados en contratos o adquisiciones estatales. No se menciona ninguna aquí, y el uso de información privilegiada no está probado.\n- Descarto **C**, porque los delitos contra la administración de justicia (arts. 404 y ss. CP) no tipifican la omisión de declaración patrimonial.\n- Descarto **D**, porque el simple incremento no reportado no es el tipo penal. Se requiere un incremento patrimonial ilícito e injustificado.\n\nPor tanto, **no hay responsabilidad penal**, y la opción correcta es la **A**.",
+ "usage": {
+  "input_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 629,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

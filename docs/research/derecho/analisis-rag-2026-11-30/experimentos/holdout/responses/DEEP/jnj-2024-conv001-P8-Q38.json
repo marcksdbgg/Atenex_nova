@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv001-P8-Q38",
+ "text": "Respuesta: D\n\n**Norma aplicable.** Es la Ley de Represión de la Competencia Desleal (D. Leg. 1044). Los hechos son publicidad web que ofrece 1.5 litros de gaseosa y, en la modalidad \"recojo en tienda\", entrega menos. Eso es un acto de engaño sobre la cantidad y las condiciones del bien ofrecido (art. 8.1). El anunciante debe probar la veracidad de lo que anuncia (art. 8.3 y 8.4). Basta un daño potencial para sancionar (art. 7.2). La Ley de Conductas Anticompetitivas (D. Leg. 1034) no regula la publicidad engañosa, así que B y C quedan descartadas.\n\n**Principio que resguarda.**\n- El art. 1 del D. Leg. 1044 fija como finalidad reprimir los actos que afectan o impiden \"el adecuado funcionamiento del proceso competitivo\".\n- El art. 6.2 exige la buena fe empresarial en la concurrencia, y el art. 15.2 se refiere al \"proceso competitivo por eficiencia\".\n- La Segunda Disposición Complementaria Final dice que estos actos se sancionan \"independientemente de la afectación directa\" a los consumidores. La protección del consumidor es por tanto un efecto reflejo y se tutela por la vía del Código de Protección y Defensa del Consumidor, no por esta ley. Eso descarta A.\n- Por eso el principio que sustenta la represión del engaño es la competencia por eficiencia: se compite con las propias prestaciones y no con ofertas que luego no se cumplen. Esta lectura es doctrinal (la recuerdo de los lineamientos del Indecopi, sin haberla confirmado con la herramienta). Ningún artículo de la ley la formula como \"principio\" expreso.\n\n**Incertidumbre.** La parte menos segura es el principio. D es la opción mejor sustentada entre las cuatro, pero no la puedo respaldar con un texto expreso.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1044",
+    "numero": "1"
+   },
+   "chars": 282
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de Represión de la Competencia Desleal principio de competencia por eficiencia finalidad"
+   },
+   "chars": 7394
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "competencia desleal engaño publicidad principio competencia por eficiencia bienestar de los consumidores Indecopi"
+   },
+   "chars": 7533
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "licitud del daño concurrencial principio libertad empresarial competencia desleal"
+   },
+   "chars": 7373
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3266,
+  "cache_creation_input_tokens": 29206,
+  "cache_read_input_tokens": 39167
+ },
+ "usd": 0.0568,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

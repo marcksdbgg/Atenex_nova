@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q08",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación (Código Civil peruano):**\n\n- **A) Es cierta.** El art. 371 permite contestar la maternidad en los casos de parto supuesto o de suplantación del hijo.\n- **B) Es cierta.** El art. 367 reproduce casi literalmente esa regla. La acción contestatoria corresponde al marido, y sus herederos y ascendientes pueden iniciarla si murió antes de vencerse el plazo del art. 364, o continuar el juicio que él ya hubiera iniciado.\n- **C) No es cierta.** El art. 373 no limita la acción del hijo a los 23 años ni al fallecimiento del progenitor. Dice que el hijo puede pedir que se declare su filiación durante toda su vida. Esto lo cito de memoria y no pude contrastar el texto vigente del artículo. Por eso esta alternativa es la enunciada incorrectamente.\n- **D) Es cierta.** El mismo art. 373 prevé que, si el hijo muere antes de cumplir 23 años sin haber demandado, la acción pasa a sus herederos, que tienen dos años para interponerla.",
+ "usage": {
+  "input_tokens": 460,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2130,
+  "output_tokens_details": {
+   "thinking_tokens": 1735
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1735,
+ "stop_reason": "end_turn"
+}

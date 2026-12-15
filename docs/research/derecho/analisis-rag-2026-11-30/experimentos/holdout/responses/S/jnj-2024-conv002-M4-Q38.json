@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M4-Q38",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Los policías Chambi y Celis son funcionarios públicos. Mientras José Miguel estaba detenido ilegalmente en la comisaría, le causaron lesiones físicas y psicológicas para castigarlo por \"jugar con las mujeres\" y para intimidarlo. Esa conducta encaja en el **artículo 321 del Código Penal peruano**, que está en el Título XIV-A, \"Delitos contra la Humanidad\", Capítulo II, \"Tortura\".\n\nEl tipo penal sanciona al funcionario o servidor público que inflige dolor o sufrimientos graves, físicos o mentales, a otra persona. Entre los fines que prevé están castigarla, intimidarla o coaccionarla, o cualquier otro fin discriminatorio. Por eso la figura es la tortura y no las lesiones comunes (art. 121 y ss.), que no recogen esa calidad de agente ni esa finalidad. Tampoco se trata de coacción (art. 151), y el secuestro (art. 152) no describe la conducta de golpear.",
+ "usage": {
+  "input_tokens": 688,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 745,
+  "output_tokens_details": {
+   "thinking_tokens": 372
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 372,
+ "stop_reason": "end_turn"
+}

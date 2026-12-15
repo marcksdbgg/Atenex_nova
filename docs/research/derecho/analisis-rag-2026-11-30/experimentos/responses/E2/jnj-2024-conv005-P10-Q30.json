@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q30",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Vía procesal.** La rectificación judicial de partidas se tramita como proceso no contencioso, según los artículos 749 y 826 al 829 del Código Procesal Civil (CPC). El artículo 829 exige publicar un extracto de la **solicitud** antes de resolver, no del cambio ya aprobado. Por eso la alternativa B no es correcta.\n\n- **Ejecución de lo resuelto.** Si el juez ampara la solicitud, debe asegurar que la decisión se haga efectiva en los registros. Para ello cursa los partes u oficios al Registro Nacional de Identificación y Estado Civil (RENIEC) o a la oficina registral donde consta la partida. Esa entidad inscribe la rectificación, normalmente mediante anotación marginal en el acta de nacimiento.\n  - Las resoluciones que modifican el estado civil son inscribibles según el artículo 44 de la Ley 26497, Ley Orgánica del RENIEC.\n  - El procedimiento de rectificación y anotación se regula en el Reglamento de Inscripciones del RENIEC (D.S. 015-98-PCM).\n\n  Así se garantiza que todos los registros oficiales reflejen la fecha correcta, el 5 de marzo de 2015. Esto protege el derecho a la identidad de la niña, reconocido en el artículo 2, inciso 1, de la Constitución y en el artículo 6 del Código de los Niños y Adolescentes.\n\n- **Por qué no las demás alternativas:**\n  - **A:** no existe un deber legal de notificar a \"todas las partes relacionadas\", pues el proceso no es contencioso.\n  - **D:** evaluar el impacto psicológico no es un requisito para rectificar un simple error material de fecha.",
+ "usage": {
+  "input_tokens": 556,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1346,
+  "output_tokens_details": {
+   "thinking_tokens": 725
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 725,
+ "stop_reason": "end_turn"
+}

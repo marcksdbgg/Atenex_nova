@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q31",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Obligación del empleador.** El TUO de la Ley del Sistema Privado de Administración de Fondos de Pensiones (D.S. N.° 054-97-EF), en su artículo 34, obliga al empleador a retener los aportes de sus trabajadores afiliados y a pagarlos a la AFP a la que estos pertenecen, dentro del plazo legal. Si los trabajadores figuran como afiliados a una AFP, la obligación solo se cumple pagando a esa AFP.\n\n- **El pago a la ONP no libera a la empresa.** Pagar a un tercero que no es el acreedor no extingue la deuda frente a este (Código Civil, artículos 1220 y 1224, aplicados supletoriamente). El error del practicante es un problema interno de la empresa y no puede oponerse a la AFP ni al afiliado.\n\n- **Intereses.** Los aportes no pagados en el plazo legal generan intereses moratorios a cargo del empleador. Así lo establecen el régimen del SPP (TUO y su Reglamento, D.S. N.° 004-98-EF) y las normas de cobranza de aportes previsionales (Ley N.° 28470 y normas conexas), que además permiten a la AFP cobrar judicialmente la deuda.\n\n- **La vía correcta frente a la ONP.** El pago a la ONP fue indebido. La empresa debe gestionar por su cuenta la devolución o el traslado de esos montos ante la ONP. Eso no condiciona ni suspende su deuda con la AFP.\n\n**Por qué se descartan las demás alternativas**\n\n- **A:** La deuda no se limita a las comisiones. Comprende los aportes obligatorios, las primas de seguro y las comisiones.\n- **B:** La AFP no tiene que dirigirse contra la ONP. Su deudor es el empleador.\n- **D:** El pago a la ONP no se imputa al afiliado del SPP, porque no ingresó a su Cuenta Individual de Capitalización. Por tanto, el retraso sigue generando intereses.\n\nNota: los números de artículo del Reglamento y de las normas de cobranza conviene verificarlos en el texto vigente. El fundamento central, el artículo 34 del TUO, sí es el que sustenta la respuesta.",
+ "usage": {
+  "input_tokens": 611,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1519,
+  "output_tokens_details": {
+   "thinking_tokens": 725
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 725,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q35",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLos imputados ofrecieron y entregaron dinero a magistrados para que dictaran tres sentencias de habeas corpus favorables. Es decir, buscaban influir en la decisión de asuntos sometidos a la competencia de los jueces.\n\n- El artículo 398 del Código Penal, rotulado «Cohecho activo específico», sanciona a quien ofrece, da o promete donativo, ventaja o beneficio a un Magistrado, Fiscal, Perito, Árbitro o miembro de Tribunal administrativo «con el objeto de influir en la decisión de un asunto sometido a su conocimiento o competencia» [a1][p16]. Los hechos encajan en este tipo.\n- El cohecho activo genérico del artículo 397 se refiere a funcionarios o servidores públicos en general, para que realicen u omitan actos propios del cargo. Es una norma general que cede ante la específica del artículo 398 [a2].\n- La colusión (art. 384) exige un funcionario que concierta con interesados en contrataciones públicas para defraudar al Estado. Aquí no hay contratación estatal ni defraudación [a3].\n- El tráfico de influencias (art. 400) sanciona a quien invoca o tiene influencias reales o simuladas y recibe o hace dar o prometer un beneficio con el ofrecimiento de interceder ante un funcionario. Aquí hubo una entrega directa de dinero a los magistrados, no una venta de influencias [a4].\n\nEl hecho de que Juan actuara como intermediario no cambia la calificación. Su conducta sigue siendo una forma de ofrecer o dar el beneficio a los magistrados, por lo que se mantiene en el cohecho activo específico [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15140,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 603,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

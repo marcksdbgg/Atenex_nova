@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q08",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **A es incorrecta.** En el cheque el banco es el girado, es decir, el destinatario de la orden. Lo exige el art. 172.1, según el cual los cheques se emiten solo a cargo de bancos, entendidos en sentido amplio [a1][p21]. El girador o emitente es quien da la orden y es el obligado principal (art. 174 g). No tiene que ser un banco [p16]. La opción atribuye la calidad de banco al girador, no al girado.\n- **B es incorrecta.** Es cierto que el cheque es abstracto. Pero el art. 173 dice que, aunque el emitente no tenga fondos ni autorización para sobregirar, \"la inobservancia de estas prescripciones no afecta la validez del título como Cheque\" [a1]. Por eso la provisión de fondos no es imprescindible para la eficacia del título. Su falta tiene consecuencias de otro tipo: cierre de la cuenta (art. 183) y responsabilidad penal (art. 215 del Código Penal, modificado por la Ley 27287) [p11][p14].\n- **C es incorrecta.** El cheque contiene una orden de pago, como la letra de cambio, mientras que el pagaré contiene una promesa de pago. Por eso la Sección Cuarta remite a la letra de cambio como norma supletoria, no al pagaré. Esto es lo que recuerdo del art. 216 de la Ley; el texto recuperado lo menciona, pero la parte sobre la letra de cambio está cortada [p18], así que lo tomo de [conocimiento propio].\n\nComo A, B y C contienen cada una un error, la correcta es D.",
+ "usage": {
+  "input_tokens": 13143,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1842,
+  "output_tokens_details": {
+   "thinking_tokens": 1272
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1272,
+ "stop_reason": "end_turn"
+}

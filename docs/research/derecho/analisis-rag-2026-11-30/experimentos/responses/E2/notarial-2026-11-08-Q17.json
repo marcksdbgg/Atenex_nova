@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q17",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Constitución Política del Perú, art. 118, inciso 8:** corresponde al Presidente de la República \"ejercer la potestad de reglamentar las leyes sin transgredirlas ni desnaturalizarlas; y, dentro de tales límites, dictar decretos y resoluciones\".\n- **Ley Orgánica del Poder Ejecutivo (Ley N.° 29158), art. 11, numeral 3:** define los **Decretos Supremos** como \"normas de carácter general que reglamentan normas con rango de ley o regulan la actividad sectorial funcional o multisectorial funcional a nivel nacional\". Los aprueba el Presidente de la República con el refrendo de uno o más ministros. La misma ley, en su art. 13, regula el procedimiento de la potestad reglamentaria.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) Ordenanza Municipal:** es una norma de los gobiernos locales, no del Poder Ejecutivo (art. 194 de la Constitución y Ley N.° 27972).\n- **B) Ley Orgánica:** la aprueba el Congreso, no el Ejecutivo (art. 106 de la Constitución).\n- **C) Decreto Legislativo:** es una norma con rango de ley que el Ejecutivo dicta por delegación de facultades del Congreso (art. 104 de la Constitución). No es reglamentaria ni ordinaria.",
+ "usage": {
+  "input_tokens": 234,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 648,
+  "output_tokens_details": {
+   "thinking_tokens": 143
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 143,
+ "stop_reason": "end_turn"
+}

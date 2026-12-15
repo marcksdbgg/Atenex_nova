@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** En el derecho peruano, los beneficios sociales (CTS, vacaciones truncas, gratificaciones truncas, etc.) deben pagarse dentro de las 48 horas de producido el cese. Esa regla figura en el TUO de la Ley de Compensación por Tiempo de Servicios (D.S. 001-97-TR), que recoge el D. Leg. 650; no pude confirmar de memoria el número exacto del artículo (creo que es el art. 3). Vencidas las 48 horas sin pago, el empleador está en mora y el trabajador puede reclamar. Por eso la alternativa D es la correcta.\n\nLas demás alternativas no se ajustan a la norma:\n- **A:** el empleador todavía tiene plazo para pagar.\n- **B:** el plazo legal es de 48 horas, no de 72.\n- **C:** no existe un plazo de 30 días hábiles para reclamar.\n\nAdemás, la entrega del certificado de trabajo es una obligación distinta, exigible al cese conforme al D.S. 001-96-TR, y puede reclamarse por separado.",
+ "usage": {
+  "input_tokens": 536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1541,
+  "output_tokens_details": {
+   "thinking_tokens": 1155
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1155,
+ "stop_reason": "end_turn"
+}

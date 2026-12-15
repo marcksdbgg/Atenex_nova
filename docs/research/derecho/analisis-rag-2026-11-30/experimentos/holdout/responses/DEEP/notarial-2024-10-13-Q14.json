@@ -1,0 +1,45 @@
+{
+ "case_id": "notarial-2024-10-13-Q14",
+ "text": "Respuesta: D\n\n**Punto decisivo:** la autoridad que resuelve el disentimiento entre los padres no es el «Juez del Niño y Adolescente» del texto antiguo, sino el Juez de Familia.\n\n- **Código Civil, art. 419, último párrafo.** La compilación oficial conserva la redacción dada por la primera disposición modificatoria del D. Leg. 768 (Código Procesal Civil): «resuelve el Juez del Niño y Adolescente, conforme al proceso sumarísimo». Esa misma nota remite al art. 2 de la Ley 26819 (25-06-1997), que sustituye la denominación «Juzgados del Niño y del Adolescente» por «Juzgados de Familia» en todas las leyes.\n- **TUO del Código Procesal Civil (RM 010-93-JUS), primera disposición modificatoria.** Ya recoge el texto actualizado del art. 419: «En caso de disentimiento, resuelve el Juez de Familia, conforme al proceso sumarísimo».\n- **Alternativas descartadas.**\n  - A es incorrecta: la norma atribuye la decisión al juez, no a un centro de conciliación.\n  - B es incorrecta: «Juez de Menores» es la denominación original, ya superada. Los Juzgados de Menores se convirtieron en Juzgados de Familia por el D. Ley 26102.\n  - C reproduce la denominación sustituida y omite el proceso sumarísimo.\n  - D es la única que coincide con el texto vigente: Juez de Familia y proceso sumarísimo.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "419"
+   },
+   "chars": 837
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 419 Código Civil patria potestad disentimiento resuelve el Juez de Familia proceso sumarísimo"
+   },
+   "chars": 7664
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 26819 sustituye denominación Juzgados del Niño y del Adolescente por juzgados de familia"
+   },
+   "chars": 7803
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Código Procesal Civil disposición modificatoria artículo 419 Código Civil \"En caso de disentimiento, resuelve el Juez de Familia\""
+   },
+   "chars": 7682
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2106,
+  "cache_creation_input_tokens": 27298,
+  "cache_read_input_tokens": 34270
+ },
+ "usd": 0.0481,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

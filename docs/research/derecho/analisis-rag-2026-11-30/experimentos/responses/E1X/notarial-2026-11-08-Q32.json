@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q32",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El Código Civil peruano regula la lesión en los artículos 1447 a 1456, dentro del libro de Acto Jurídico y Contratos. El artículo 1447 prevé como remedio principal la acción rescisoria. Procede cuando la desproporción entre las prestaciones supera las dos quintas partes y resulta del aprovechamiento de la necesidad apremiante del otro contratante.\n\nEl reajuste del valor es un remedio excepcional, como señalan los artículos 1451 y 1452. Solo opera como alternativa a la rescisión y no de forma libre ni en igualdad de condiciones. De ahí que el lesionado pueda pedir la rescisión y, por excepción, el reajuste. No tengo certeza sobre el texto exacto de cada uno de esos dos artículos, pero la alternativa B corresponde a la regla general de la lesión.\n\n**Descarte de las demás alternativas:**\n- **A)** Es incorrecta porque la lesión no genera nulidad absoluta. Su remedio es la rescisión, que es una ineficacia estructural por vicio coetáneo a la celebración, pero distinta de la nulidad.\n- **C)** Es incorrecta porque la lesión no da opción libre entre resolución y nulidad.\n- **D)** Es incorrecta porque la indemnización no es el único remedio previsto.",
+ "usage": {
+  "input_tokens": 321,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2051,
+  "output_tokens_details": {
+   "thinking_tokens": 1576
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1576,
+ "stop_reason": "end_turn"
+}

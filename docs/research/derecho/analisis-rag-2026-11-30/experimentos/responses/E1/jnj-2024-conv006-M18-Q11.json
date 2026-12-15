@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q11",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** La responsabilidad restringida por la edad está regulada en el **art. 22 del Código Penal**, no en el art. 21. El art. 21 trata de las eximentes incompletas, es decir, de la responsabilidad atenuada cuando faltan requisitos de las causas de exención del art. 20. Por eso B y D son incorrectas.\n\nEl art. 22 permite reducir prudencialmente la pena cuando el agente tiene más de 18 y menos de 21 años al momento del hecho. Marlene tiene 19 años, así que en principio entraría en ese supuesto. Sin embargo, el mismo artículo prevé exclusiones expresas del beneficio. Entre ellas figura el **tráfico ilícito de drogas**, junto con la violación de la libertad sexual, el robo agravado, la extorsión, el secuestro y el terrorismo, entre otros, según el texto vigente tras las reformas (Ley 30076 y posteriores).\n\nMarlene envió un kilo de clorhidrato de cocaína, lo que encaja en el delito de tráfico ilícito de drogas (art. 296 CP). Por tanto, está excluida de la reducción de pena del art. 22, y la alternativa correcta es A.",
+ "usage": {
+  "input_tokens": 672,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1124,
+  "output_tokens_details": {
+   "thinking_tokens": 693
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 693,
+ "stop_reason": "end_turn"
+}

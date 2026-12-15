@@ -1,0 +1,46 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q33",
+ "text": "Respuesta: D\n\n**Criterio decisivo:** el modelo de prevención (compliance) es voluntario. La Ley 30424 no lo impone como obligación. Prevé efectos favorables para la persona jurídica que lo adopta, y no sanciona la sola falta de compliance.\n\n**Fuentes:**\n- Los considerandos del Reglamento de la Ley 30424 (D.S. 002-2019-JUS) dicen que los modelos de prevención \"son adoptados e implementados de modo voluntario, bajo el principio de autorregulación de las personas jurídicas\".\n- El art. 1 del mismo Reglamento habla de los modelos \"que las personas jurídicas de manera voluntaria pueden implementar\" y de su \"implementación voluntaria\".\n- El art. 17.1 de la Ley 30424, según el D. Leg. 1352, es una eximente. La persona jurídica \"está exenta de responsabilidad\" si adopta e implementa el modelo antes del delito. Es una opción con un beneficio, no un deber.\n\n**Por qué no las demás:**\n- **A)** Es incompleta. Solo atenúa cuando el modelo se implementa después del delito y antes del juicio oral, o cuando se acreditan solo algunos de sus elementos mínimos (art. 12, según el D. Leg. 1352). Si se implementó antes del delito, exime (art. 17). Describir el compliance solo como atenuante no recoge su naturaleza general.\n- **B)** La \"peligrosidad objetiva\" no es un presupuesto de la Ley 30424, y la ausencia de compliance no es requisito para demostrarla. Los análisis previos la vinculan con la disolución de la persona jurídica, pero no lo verifiqué en las fuentes.\n- **C)** El modelo de prevención sí rige en el Perú. Que un delito concreto esté o no en el catálogo del art. 1 de la Ley 30424 no lo vuelve inaplicable. No pude confirmar con las fuentes qué delitos añadió la Ley 31740.\n\n**Sobre el enunciado:** la Ley 30424 establece responsabilidad administrativa autónoma de la persona jurídica, no responsabilidad penal.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30424",
+    "numero": "17"
+   },
+   "chars": 5277
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30424",
+    "numero": "12"
+   },
+   "chars": 2482
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31740 modifica Ley 30424 delitos ambientales modelo de prevención voluntario"
+   },
+   "chars": 7710
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31740 responsabilidad administrativa personas jurídicas artículo 1 delitos tributarios aduaneros catálogo"
+   },
+   "chars": 7612
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2584,
+  "cache_creation_input_tokens": 27500,
+  "cache_read_input_tokens": 40028
+ },
+ "usd": 0.0513,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

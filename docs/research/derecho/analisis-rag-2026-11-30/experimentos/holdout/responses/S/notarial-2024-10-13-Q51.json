@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q51",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** En el Código Civil peruano, el contrato de prestación de servicios se regula en los artículos 1755 y siguientes (locación de servicios, arts. 1764 a 1770, y las modalidades nominadas: contrato de obra, mandato, depósito, etc.). El art. 1764 define la locación de servicios: \"Por la locación de servicios el locador se obliga, sin estar subordinado al comitente, a prestar sus servicios a este por cierto tiempo o para un trabajo determinado, a cambio de una retribución\".\n\nDe esa definición se deduce que:\n- El **comitente** es quien recibe el servicio y paga la retribución, es decir, el acreedor del servicio.\n- El **prestador** (llamado \"locador\" en el Código Civil) es quien ejecuta el servicio, es decir, el deudor del servicio.\n\nEsto coincide con la opción B. La terminología \"prestador\" y \"comitente\" también aparece en el art. 1755 y siguientes, así como en la doctrina y en la normativa de contratación de servicios no personales. Las demás opciones invierten los roles (A) o incluyen términos inexistentes en el Código, como \"prestidigitador\" y \"prestante\" (C y D).",
+ "usage": {
+  "input_tokens": 296,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 421,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

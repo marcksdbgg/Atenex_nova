@@ -1,0 +1,33 @@
+{
+ "case_id": "notarial-2026-11-08-Q33",
+ "text": "Respuesta: A\n\n- **Art. 26 de la Ley 26662:** en la constitución de patrimonio familiar, el notario \"manda publicar un extracto de la solicitud, conforme a lo dispuesto por el artículo 13 de la presente ley\". La publicación sí es obligatoria, así que B es falsa.\n- **Art. 13 de la Ley 26662** (modificado por la Ley 26809): la publicación de avisos \"se realiza por una sola vez en el diario oficial y en otro de amplia circulación del lugar donde se realiza el trámite\". Si no hay diario en ese lugar, se publica en el de la localidad más próxima. Esto coincide literalmente con A.\n- **D** es falsa porque el artículo exige además otro diario de amplia circulación, no solo El Peruano.\n- **C** es falsa porque el artículo no exige que las publicaciones sean simultáneas ni de la misma fecha. Esa exigencia no está en su texto.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "26"
+   },
+   "chars": 225
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "13"
+   },
+   "chars": 647
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 799,
+  "cache_creation_input_tokens": 5640,
+  "cache_read_input_tokens": 4827
+ },
+ "usd": 0.0231,
+ "latency_s": 6.3,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

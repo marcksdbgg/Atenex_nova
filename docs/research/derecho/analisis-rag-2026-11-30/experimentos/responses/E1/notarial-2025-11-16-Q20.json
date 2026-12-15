@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q20",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 1981 del Código Civil peruano establece que \"aquel que tenga a otro bajo sus órdenes responde por el daño causado por este último, si ese daño se realizó en el ejercicio del cargo o en cumplimiento del servicio respectivo. El autor directo y el indirecto están sujetos a responsabilidad solidaria\".\n\n- Alberto reparte los bienes de su empleador, así que actuaba en cumplimiento del servicio y bajo sus órdenes. Esto configura la responsabilidad del principal por el hecho de su dependiente.\n- Esta responsabilidad es vicaria y objetiva. El empleador responde sin que se le pruebe culpa propia, y por eso no se funda en la culpa in vigilando ni en un hecho propio. Esto descarta A y B.\n- El artículo 1981 dispone responsabilidad solidaria entre el autor directo y el indirecto. Por eso el empleador no es el único responsable (D) ni responde solo de manera subsidiaria si el conductor no paga (E).\n- El hecho de que Alberto use su propio vehículo no elimina la subordinación ni el nexo con el servicio.",
+ "usage": {
+  "input_tokens": 377,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 716,
+  "output_tokens_details": {
+   "thinking_tokens": 304
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 304,
+ "stop_reason": "end_turn"
+}

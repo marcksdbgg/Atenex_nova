@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q25",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La postura del abogado no es correcta. En el Código Procesal Penal de 2004, la admisión de pruebas se postula en la etapa intermedia, y el artículo 373.1 solo permite pedir \"nuevos medios de prueba\" en juicio oral si la parte tomó conocimiento de su existencia **después** de la audiencia de control de acusación. Aquí los medios de prueba ya existían y pudieron ofrecerse a tiempo. Lo que ocurrió fue la inactividad del defensor anterior, y eso no los convierte en \"prueba nueva\". Por tanto, la oportunidad de postulación probatoria (arts. 350.1.f y 351, con el auto de enjuiciamiento del art. 353) ya precluyó.\n\n- **Sobre la opción A:** La prueba de oficio del artículo 385.2 es excepcional y la dispone el juez, no sirve para subsanar la negligencia de la defensa. Además, el juez no puede sustituir la carga probatoria de las partes, que se rige por el principio acusatorio y de imparcialidad.\n- **Sobre la opción C:** Que la prueba ya exista no basta. El artículo 373 exige que la parte haya conocido su existencia solo después de la etapa intermedia.\n- **Sobre la opción D:** Cualquier sanción al abogado anterior es un tema distinto. No responde a si se admite o no la prueba.\n- **Sobre el cuaderno de debate:** La omisión del especialista de formarlo es una irregularidad administrativa. No reabre la etapa de postulación probatoria.",
+ "usage": {
+  "input_tokens": 583,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1038,
+  "output_tokens_details": {
+   "thinking_tokens": 485
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 485,
+ "stop_reason": "end_turn"
+}

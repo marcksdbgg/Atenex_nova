@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q38",
+ "text": "Respuesta: C\n\n**Punto decisivo:** el plazo para demandar por despido arbitrario es de caducidad, no de prescripción, y la jurisprudencia suprema lo computa en 30 días hábiles.\n\n- **Norma.** El art. 36 del TUO del D. Leg. 728 (DS 003-97-TR) dice que \"el plazo para accionar judicialmente en los casos de nulidad de despido, despido arbitrario y hostilidad caduca a los treinta días naturales de producido el hecho\". La misma norma exceptúa los casos de \"falta de funcionamiento del Poder Judicial\" y suspende el plazo mientras dure el impedimento.\n- **Reglamento.** El art. 58 del DS 001-96-TR define esa falta de funcionamiento. Incluye sábados, domingos, feriados, duelo nacional y judicial, inicio del año judicial y día del Juez.\n- **Jurisprudencia.** El Acuerdo 01-99 del Pleno Jurisdiccional Laboral de 1999 aplica íntegramente ese art. 58. El II Pleno Jurisdiccional Supremo en materia laboral (2012) concluyó que el cómputo se hace solo con días hábiles, es decir, 30 días hábiles. El VI y el IX Pleno Supremo lo reiteran y proponen modificar el art. 36 en ese sentido.\n- **Aplicación.** Ha pasado \"un mes\" desde el despido, o sea unos 22 días hábiles. El plazo de 30 días hábiles todavía no vence, por lo que la demanda aún puede presentarse.\n\n**Descarte de las otras alternativas:**\n- **A.** El plazo de 30 días naturales es el texto literal del art. 36, pero la jurisprudencia lo computa en días hábiles. Además, no es un \"plazo de pago\" y el reclamo no estaría prescrito.\n- **B.** No existe un plazo de 15 días hábiles.\n- **D.** La conciliación previa no es exigible en materia laboral. Lo dice la Tercera Disposición Complementaria Final del D. Leg. 1070 y la jurisprudencia (Pleno Jurisdiccional Nacional Laboral, ponencia sobre el acta de conciliación). Tampoco explica por qué el plazo seguiría vigente.\n\n**Salvedad:** una declaración jurada no es transacción judicial ni título ejecutivo laboral, así que la vía ejecutiva sería discutible. Eso no cambia la conclusión sobre el plazo.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31165 conciliación extrajudicial materia laboral obligatoria indemnización despido arbitrario"
+   },
+   "chars": 7897
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LPCL",
+    "numero": "36"
+   },
+   "chars": 63
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "plazo de caducidad 30 días naturales despido arbitrario indemnización reconocida por el empleador prescripción cuatro años Ley 27321"
+   },
+   "chars": 8007
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "II Pleno Jurisdiccional Supremo laboral plazo de caducidad treinta días hábiles despido artículo 58 Reglamento falta de funcionamiento del Poder Judicial"
+   },
+   "chars": 7787
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3348,
+  "cache_creation_input_tokens": 28792,
+  "cache_read_input_tokens": 41076
+ },
+ "usd": 0.0568,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

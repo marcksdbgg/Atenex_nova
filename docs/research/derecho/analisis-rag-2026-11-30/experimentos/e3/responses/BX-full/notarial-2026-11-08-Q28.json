@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q28",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El artículo 6 de la Ley 26662 exige el consentimiento unánime de los interesados como requisito indispensable. Si alguno manifiesta oposición \"en cualquier momento de la tramitación\", el notario debe suspender su actuación y remitir lo actuado al juez [a1].\n- La ley no fija un plazo de caducidad para oponerse. Los quince días del artículo 43 son el plazo mínimo que debe transcurrir desde la última publicación antes de extender el acta que declara herederos [p12]. No son un plazo preclusivo para oponerse. Por eso la oposición sigue siendo posible mientras el notario no haya extendido y suscrito el acta, aunque la escrituración esté pendiente (A, B y C descartadas) [a1][p12].\n- Tras la Ley 32377 (2025), en la sucesión intestada la oposición debe acreditarse con los documentos del artículo 834 del CPC. Si no se acredita, el notario la rechaza y continúa el trámite [a1]. Esto condiciona la admisión de la oposición, pero no la hace extemporánea. D es la única alternativa que reconoce que, mientras no se firme el acta, cabe oponerse por faltar el consentimiento unánime.",
+ "usage": {
+  "input_tokens": 13501,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 606,
+  "output_tokens_details": {
+   "thinking_tokens": 175
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 175,
+ "stop_reason": "end_turn"
+}

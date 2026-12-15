@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q42",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\nLos mayores de dieciséis y menores de dieciocho años sí tienen capacidad de ejercicio restringida (art. 44, inc. 1 del Código Civil, modificado por el D. Leg. 1384). Sin embargo, no se les nombra curador previa interdicción. Como menores de edad, su protección se da mediante la patria potestad o, en su defecto, la tutela (arts. 418 y 502 del CC). La interdicción y la curatela son instituciones para mayores de edad.\n\nEn cambio, el art. 565 del CC establece la curatela para las personas de los numerales 4 a 8 del art. 44. Entre ellas están:\n- los pródigos (inc. 4),\n- los que incurren en mala gestión (inc. 5),\n- los ebrios habituales (inc. 6).\n\nSegún el art. 566 del CC, en estos casos el nombramiento del curador debe ir precedido de la declaración judicial de interdicción.\n\nPor eso, las alternativas B, C y D sí corresponden a supuestos que exigen interdicción judicial, y la A no.",
+ "usage": {
+  "input_tokens": 256,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 815,
+  "output_tokens_details": {
+   "thinking_tokens": 442
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 442,
+ "stop_reason": "end_turn"
+}

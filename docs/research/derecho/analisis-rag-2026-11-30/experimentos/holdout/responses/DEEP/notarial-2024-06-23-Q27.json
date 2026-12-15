@@ -1,0 +1,44 @@
+{
+ "case_id": "notarial-2024-06-23-Q27",
+ "text": "Respuesta: C\n\n**Punto decisivo.** El inmueble pertenece a un partido político inscrito. El artículo 17 del TUO de la Ley de Tributación Municipal (D.S. 156-2004-EF) lo declara inafecto al Impuesto Predial.\n\n**Verificación.**\n- **Artículo 17, inciso j).** En el texto recuperado, el inciso j) dice: «Los predios cuya titularidad correspondan a organizaciones políticas como: partidos, movimientos o alianzas políticas, reconocidos por el órgano electoral correspondiente». Un partido inscrito en el Jurado Nacional de Elecciones cumple ese supuesto. Por eso C es verdadera.\n- **Alternativa A, falsa.** El artículo 7 de la misma ley sigue obligando a los notarios a requerir que se acredite el pago de los impuestos de los incisos a), b) y c) del artículo 6. Esos son Predial, Alcabala y Patrimonio Vehicular. El texto fue modificado por la Ley 29566 y por el D. Leg. 1520, y la obligación se mantiene.\n- **Alternativa B, falsa.** El «impuesto al patrimonio predial» es la denominación antigua. La Ley de Tributación Municipal (D. Leg. 776) la sustituyó por «Impuesto Predial». El artículo 6 enumera los impuestos municipales de forma taxativa y ese nombre no figura. Además, el predio está inafecto.\n- **Alternativa D, falsa.** C es verdadera.\n\n**Sobre el análisis previo C.** Concluyó D porque no recordaba que las organizaciones políticas figuraran en el artículo 17. El inciso j) existe en el texto recuperado, de modo que esa conclusión es errónea.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "inafectación impuesto predial partidos políticos organizaciones políticas régimen tributario"
+   },
+   "chars": 7722
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de Tributación Municipal artículo 17 inafectos impuesto predial predios de propiedad de"
+   },
+   "chars": 7488
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "TUO Ley de Tributación Municipal artículo 7 notarios deben requerir que se acredite el pago impuesto predial alcabala"
+   },
+   "chars": 7542
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Estarán inafectos al impuesto predial los predios cuya titularidad corresponda a organizaciones políticas reconocidos por el órgano electoral"
+   },
+   "chars": 7453
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2636,
+  "cache_creation_input_tokens": 29882,
+  "cache_read_input_tokens": 37938
+ },
+ "usd": 0.0543,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

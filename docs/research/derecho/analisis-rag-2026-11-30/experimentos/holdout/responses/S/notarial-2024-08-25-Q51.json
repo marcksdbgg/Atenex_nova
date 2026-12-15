@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q51",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El joint venture minero no está tipificado en el TUO de la Ley General de Minería (D.S. 014-92-EM). Se lo trata como un contrato asociativo atípico, cercano al consorcio y a la asociación en participación. La Ley General de Sociedades (Ley 26887) regula los contratos asociativos en su Libro V, sección Cuarta (arts. 438 y ss.).\n\n- **Por qué B es correcta:** el art. 438 de la LGS dispone que los contratos asociativos no crean una persona jurídica. Por eso el joint venture contractual no genera un nuevo sujeto de derecho, y cada parte conserva su autonomía y su personalidad.\n- **Por qué A es incorrecta:** es una regla de mi lectura de la actividad minera, no de un artículo concreto. La actividad minera exige un título habilitante, como la concesión (arts. 9 y ss. del TUO). En el joint venture, al menos una de las partes suele aportar ese título, de modo que no es cierto que ninguna deba contar con él.\n- **Por qué C es incorrecta:** el contrato asociativo no implica transformación societaria de las partes ni genera una tercera persona jurídica temporal (art. 438 LGS).\n- **Por qué D es incorrecta:** la solidaridad no se presume (art. 1183 del Código Civil). En el consorcio, que es el contrato asociativo más cercano, las partes responden de forma individual salvo pacto en contrario (art. 447 LGS). La regla de la alternativa D está invertida.",
+ "usage": {
+  "input_tokens": 378,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1215,
+  "output_tokens_details": {
+   "thinking_tokens": 672
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 672,
+ "stop_reason": "end_turn"
+}

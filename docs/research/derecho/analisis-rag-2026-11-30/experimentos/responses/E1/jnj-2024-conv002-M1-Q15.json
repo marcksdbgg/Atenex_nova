@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q15",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El caso corresponde a la **imputación a la víctima** (o \"autopuesta en peligro\" / competencia de la víctima), figura de la teoría de la imputación objetiva. Miguel decidió voluntariamente cruzar corriendo una carretera en lugar de usar el puente peatonal, y calculó mal la velocidad del autobús. Con ello creó, por sí mismo, el riesgo que se concretó en su muerte. El conductor Javier no generó un riesgo jurídicamente desaprobado, o al menos el resultado se explica por el comportamiento de la propia víctima. Por eso no se le puede imputar objetivamente la muerte.\n\n**Base normativa:**\n- Código Penal peruano, **art. 111** (homicidio culposo), que exige la creación de un riesgo típico atribuible al autor. Aquí la conducta no le es imputable a Javier, así que no hay homicidio culposo (descarta A).\n- Código Penal, **art. 11** (son delitos las acciones u omisiones dolosas o culposas penadas por la ley) y **art. 12** (los hechos culposos solo se sancionan en los casos expresamente previstos). La ausencia de imputación objetiva excluye la tipicidad, y con ella la punibilidad (descarta C).\n- La alternativa B es incorrecta porque el problema se resuelve en el plano de la **tipicidad** (imputación objetiva), no de la antijuridicidad. No se trata de una causa de justificación del **art. 20** del Código Penal.\n\nLa imputación a la víctima, como criterio de imputación objetiva, se ha reconocido en la doctrina y la jurisprudencia peruanas, por ejemplo en el Acuerdo Plenario 5-2006/CJ-116 sobre imputación objetiva y en la jurisprudencia de la Corte Suprema.",
+ "usage": {
+  "input_tokens": 428,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 642,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

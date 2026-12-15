@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q28",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:**\n\n- **Código Civil, art. 2018.** Exige que el título tenga una antigüedad no menor de cinco años ininterrumpidos solo cuando se inscribe por primera vez un inmueble en mérito a títulos no judiciales (actos privados). No se aplica a resoluciones judiciales.\n\n- **Precedente de observancia obligatoria del Tribunal Registral de la SUNARP sobre «Inmatriculación de predio adjudicado judicialmente».** Establece que procede la inscripción de primera de dominio de un predio adjudicado judicialmente en un proceso de remate, sin exigir la antigüedad de cinco años del art. 2018 del CC. La razón es que la adjudicación proviene de un mandato judicial que transfiere el dominio. Lo recoge también el Reglamento de Inscripciones del Registro de Predios (Res. N.° 097-2013-SUNARP/SN), que admite la inmatriculación en mérito a resoluciones judiciales firmes.\n\n**Por qué se descartan las demás:**\n\n- **B** es falsa, porque sí procede la inmatriculación por adjudicación en remate.\n- **C** es falsa, porque no se exige la antigüedad de cinco años.\n- **D** es falsa porque la sentencia de prescripción adquisitiva es título judicial y por sí sola permite inmatricular. Lo confirma el art. 2018 del CC, cuyo requisito de antigüedad no rige para títulos judiciales.",
+ "usage": {
+  "input_tokens": 524,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 984,
+  "output_tokens_details": {
+   "thinking_tokens": 464
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 464,
+ "stop_reason": "end_turn"
+}

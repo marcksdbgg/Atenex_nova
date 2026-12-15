@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q54",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Se elige B porque la Ley 32377 modificó el régimen de la oposición en los asuntos no contenciosos de competencia notarial. Esta opción está respaldada por mi recuerdo de esa reforma, no por una verificación del texto de la ley, así que conviene contrastarla con la norma.\n\n- La Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos) incluye la facción de inventarios entre los asuntos de competencia notarial (art. 1) y le dedica un capítulo propio. Antes de la reforma, cualquier oposición obligaba al notario a suspender el trámite y remitir lo actuado al juez.\n- Con la Ley 32377, que modifica la Ley 26662 (en particular su artículo sobre oposición) y el Código Procesal Civil, el notario evalúa la documentación que presenta el opositor. Si la oposición carece de sustento, puede declararla inadmisible y continuar con el trámite. Esto equipara el tratamiento de la oposición con el de la vía judicial, regulada en los arts. 765 y ss. del Código Procesal Civil, donde el juez también califica la oposición.\n- A no es correcta, porque tras la reforma el notario ya no está obligado a abandonar el trámite ante cualquier oposición.\n- C es incorrecta, porque el argumento de la competencia territorial no es el que responde a la pregunta sobre la oposición.\n- D es incorrecta por incompleta: ambos procedimientos son no contenciosos, pero ese no es el fundamento que resuelve la cuestión planteada.",
+ "usage": {
+  "input_tokens": 447,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1973,
+  "output_tokens_details": {
+   "thinking_tokens": 1414
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1414,
+ "stop_reason": "end_turn"
+}

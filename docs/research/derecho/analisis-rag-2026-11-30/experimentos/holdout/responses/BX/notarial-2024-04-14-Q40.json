@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q40",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa revocación del testamento sigue siendo posible aunque ya esté inscrito, por lo siguiente:\n\n- El testador puede revocar sus disposiciones testamentarias en cualquier tiempo, y toda declaración en contrario carece de valor [a1]. La revocación expresa se hace mediante otro testamento, cualquiera que sea su forma [a2]. Esto descarta la alternativa A.\n- El Decreto Legislativo del Notariado prevé expresamente la revocatoria en el trámite registral. El notario, al pedir la inscripción, debe indicar en el parte esta circunstancia [p1]. El Reglamento de Inscripciones del Registro de Testamentos regula además el asiento de \"Modificaciones o revocaciones\" [p3] y el título para inscribir la revocatoria [p9].\n- La inscripción de un testamento anterior no impide inscribir uno posterior del mismo causante [p2].\n- La alternativa C es falsa, porque el notario solicita la inscripción mediante un parte [p1].\n- La alternativa D es falsa, porque el parte debe contener datos determinados: fecha de otorgamiento, fojas del registro, nombre del notario, del testador y de los testigos, con la constancia de su suscripción [p1]. No queda a criterio del notario.",
+ "usage": {
+  "input_tokens": 14826,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 449,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

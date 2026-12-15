@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **Régimen aplicable.** El trabajador presta servicios en una pequeña empresa, por lo que rige el régimen laboral especial de la Ley MYPE (D.Leg. 1086 / TUO aprobado por D.S. 013-2013-PRODUCE). Ese régimen reconoce 15 días calendario de descanso vacacional por año, y no los 30 del régimen general. Los 30 días del art. 10 del D.Leg. 713 [p4] no se aplican a este caso, lo que descarta A y B [conocimiento propio].\n- **Indemnización vacacional.** El art. 23 del D.Leg. 713 dispone que, si el descanso no se goza dentro del año siguiente a aquel en que se generó el derecho, el trabajador percibe además una indemnización equivalente a una remuneración. Esa regla se aplica también al régimen MYPE [conocimiento propio]. Con cuatro años de servicios, los períodos de los años 1, 2 y 3 ya superaron el año adicional para gozarlo, de modo que generan indemnización. El período del cuarto año todavía está dentro de su plazo para el goce y no la genera. Por eso corresponde la indemnización por los tres primeros años y no por los cuatro, lo que descarta B [conocimiento propio].\n- **Sobre D.** La alternativa D es incorrecta porque los derechos laborales son irrenunciables (art. 26.2 de la Constitución) [p2]. Además, el D.Leg. 713 solo permite acuerdos escritos para fraccionar, acumular o reducir el descanso con compensación [p5][p16]. No permite acordar que no se pague.\n- **Prescripción.** La acción por beneficios sociales prescribe a los 4 años contados desde el cese (Ley 27321), no se limita al último año. Esto contradice lo que le dijeron al trabajador [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12944,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1387,
+  "output_tokens_details": {
+   "thinking_tokens": 730
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 730,
+ "stop_reason": "end_turn"
+}

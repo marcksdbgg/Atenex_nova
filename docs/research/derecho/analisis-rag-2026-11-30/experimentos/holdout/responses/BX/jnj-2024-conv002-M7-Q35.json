@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q35",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- **A es incorrecta.** En el contraexamen la regla básica es evitar que el testigo repita ante los jueces lo que ya declaró, porque eso solo refuerza esa versión [p18]. El contraexamen no repite el directo. Sirve para controlar al declarante y tratar solo los puntos que interesan a la teoría del caso [p18].\n- **B y C son incorrectas.** El contraexamen exige preparación y una línea de interrogatorio definida. No se debe improvisar ni \"salir a pescar\", porque se pierde el control del testigo [p15][p16][p11]. Por eso no se hacen preguntas investigativas ni abiertas, sino sugestivas, cerradas y de un solo punto [p11][p18]. El art. 378.4 CPP exige además que el interrogatorio sea sin presiones indebidas y sin ofender la dignidad de las personas [a1].\n- **D es la correcta.** El contraexamen es una herramienta estratégica y no una obligación. Si el testigo no perjudicó la teoría del caso, interrogarlo sin objetivo solo da la oportunidad de que refuerce o amplíe lo dicho en el directo. Esto se deduce de que el contraexamen exige una finalidad y una preparación previas, y de que hacer preguntas sin saber la respuesta crea el riesgo de recibir información perjudicial para la que no hay preparación [p15][p16]. En el caso, las preguntas abiertas de la defensa a Maximiliano Mucho (\"¿cuál es su relación…?\") ilustran ese riesgo [conocimiento propio].\n\nNinguno de los textos recuperados enuncia D de forma literal. La elección se apoya en el criterio de litigación oral que esos textos desarrollan sobre la finalidad y la preparación del contraexamen.",
+ "usage": {
+  "input_tokens": 14938,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 894,
+  "output_tokens_details": {
+   "thinking_tokens": 267
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 267,
+ "stop_reason": "end_turn"
+}

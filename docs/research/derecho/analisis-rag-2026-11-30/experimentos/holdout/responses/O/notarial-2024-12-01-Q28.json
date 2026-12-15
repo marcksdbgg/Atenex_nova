@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q28",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento normativo:** el artículo 64 del Texto Único Ordenado del Reglamento General de los Registros Públicos (Resolución N.º 126-2012-SUNARP-SN) define las anotaciones preventivas como «asientos provisionales y transitorios que tienen por finalidad reservar la prioridad y advertir la existencia de una eventual causa de modificación del acto o derecho inscrito».\n\n**Por qué se descartan las demás:**\n- **B y C** califican las anotaciones como \"permanentes\" o \"definitivas\". Eso contradice su naturaleza provisional, pues caducan o se convierten en inscripción definitiva. Además, su función es *reservar* la prioridad, no *atribuirla*.\n- **D** las llama \"efímeras\" y vuelve a hablar de \"atribuir\" la prioridad. Ninguna de esas expresiones corresponde al texto legal.",
+ "usage": {
+  "input_tokens": 425,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 315,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

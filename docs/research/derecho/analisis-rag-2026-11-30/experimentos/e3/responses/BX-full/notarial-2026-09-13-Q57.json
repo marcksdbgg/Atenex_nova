@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q57",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 696 del Código Civil, en su numeral 5, dispone que el testamento sea leído clara y distintamente \"por el notario, el testador o el testigo testamentario que éste elija\" [a1][p2.s5]. La lectura la hace una sola de esas personas, a elección del testador. La alternativa A dice que la hacen el notario, los testigos y el testador, como si todos debieran leer. Esa exigencia no figura en la norma. Solo el analfabeto debe escuchar dos lecturas, una del notario y otra del testigo que designe (art. 697) [p16.s5].\n\nLas demás alternativas sí corresponden a formalidades del artículo 696:\n- B: el numeral 1 exige que el testador, el notario y dos testigos hábiles estén reunidos en un solo acto, desde el principio hasta el fin [a1].\n- C: el numeral 2 exige que el testador exprese por sí mismo su voluntad y, si es persona con discapacidad, que lo haga con ajustes razonables o apoyos cuando los requiera [a1].\n- D: el numeral 4 exige que cada página sea firmada por el testador, los testigos y el notario [a1].",
+ "usage": {
+  "input_tokens": 13792,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 554,
+  "output_tokens_details": {
+   "thinking_tokens": 147
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 147,
+ "stop_reason": "end_turn"
+}

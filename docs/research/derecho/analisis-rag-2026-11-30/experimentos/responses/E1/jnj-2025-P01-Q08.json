@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q08",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Marco normativo.** El Código de los Niños y Adolescentes (Ley 27337) regula la tenencia en el art. 81. Tras la modificatoria de la Ley 31590 (2022), establece que, cuando los padres están separados de hecho, la tenencia se determina de común acuerdo y se prioriza la tenencia compartida. Si no hay acuerdo, decide el juez, quien debe tener en cuenta el interés superior del niño (art. IX del Título Preliminar del CNA y art. 3 de la Convención sobre los Derechos del Niño). La Ley 31590 incorporó expresamente la tenencia compartida y reconoció la posibilidad de que el juez la disponga. El art. 84 del CNA ya contemplaba reglas para la tenencia compartida.\n\n- **Jurisprudencia.** La Casación 4189-2015-Lima (reiterada en pronunciamientos posteriores) y el Tercer Pleno Casatorio Civil, entre otros, establecen que el juez debe analizar el interés superior del menor y la idoneidad de los progenitores, no solo el acuerdo entre ellos. El Tribunal Constitucional (por ejemplo, el Exp. 01817-2009-PHC/TC) ha afirmado que el interés superior del niño y su derecho a mantener relaciones con ambos padres justifican considerar la tenencia compartida. Esta línea jurisprudencial se basa en la coparentalidad efectiva, el bienestar integral y la corresponsabilidad parental.\n\n- **Descarte de las demás alternativas.**\n  - A) Es incorrecta porque el art. 81 del CNA no condiciona la tenencia compartida a que ambos padres la soliciten; el juez puede disponerla aun sin acuerdo.\n  - B) Es incorrecta porque el conflicto entre los padres no la prohíbe de forma absoluta. Se evalúa caso por caso, y solo la inviabilidad concreta o el riesgo para el menor la excluyen, como en casos de violencia.\n  - C) Es incorrecta porque el juez sí debe evaluar la idoneidad de los padres y las circunstancias del caso, con independencia del acuerdo.\n\nLa tenencia compartida es, por tanto, preferente pero no automática: se impone judicialmente cuando es lo más favorable al interés superior del menor.",
+ "usage": {
+  "input_tokens": 466,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 823,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

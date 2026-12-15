@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q26",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Calificación de los hechos.** Juan, docente de una universidad pública, es funcionario o servidor público. Al exigir S/ 250 a los alumnos desaprobados para aprobarlos, solicita un beneficio indebido para realizar un acto contrario a sus obligaciones. Eso configura **cohecho pasivo propio** (art. 393 del Código Penal).\n\n**Situación de Pedro.** Pedro actúa como intermediario: gestiona y cobra el dinero a cambio de una comisión. Es un extraneus que interviene como partícipe del delito especial de Juan. Según el art. 25 del CP, modificado por el D. Leg. 1351, al cómplice o partícipe se le aplica la misma pena prevista para el autor, aunque no tenga la cualidad especial exigida por el tipo. La intervención de Pedro se ubica dentro del mismo marco punitivo.\n\n**Inhabilitación.**\n- El art. 393 CP, según su redacción vigente tras el D. Leg. 1243, sanciona directamente con pena privativa de libertad **y con inhabilitación conforme a los incisos 1, 2 y 8 del art. 36 CP**. La inhabilitación integra así la penalidad conminada en el propio tipo; por tanto, es **principal** y no accesoria.\n- La inhabilitación **accesoria** del art. 426 CP opera solo de manera residual, para los delitos de los capítulos II y III que no prevén expresamente inhabilitación. No es el caso del art. 393.\n- Como Pedro responde con la pena prevista para el autor (art. 25), también le corresponde la inhabilitación principal. Esto es coherente con el Acuerdo Plenario N.° 2-2008/CJ-116 sobre la naturaleza de la inhabilitación.\n\n**Descarte de alternativas.** Las opciones B y C fallan porque la inhabilitación es principal y alcanza al partícipe. La D falla porque el tipo penal prevé expresamente la inhabilitación.",
+ "usage": {
+  "input_tokens": 650,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2315,
+  "output_tokens_details": {
+   "thinking_tokens": 1617
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1617,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q18",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Principio de oportunidad (correcta).** Lo regula el **artículo 2 del Código Procesal Penal (D. Leg. 957)**. El fiscal puede aplicarlo de oficio o a pedido del imputado durante las **diligencias preliminares**, antes de formalizar la investigación preparatoria, y abstenerse de ejercer la acción penal en los supuestos legales: agente afectado gravemente por el delito, delitos de mínima lesividad o mínima culpabilidad. Es el mecanismo previsto para la etapa preliminar. Si ya se formalizó la investigación, solo procede como criterio de oportunidad ante el juez, hasta antes de la acusación (art. 2.7).\n\n- **B) Conclusión anticipada.** Procede en la etapa de **juicio oral**, tras la instalación del juicio y antes de la actuación probatoria (art. 372 del CPP; Ley 28122). No corresponde a la etapa preliminar.\n\n- **C) Colaboración eficaz.** Es un proceso especial premial (arts. 472 y siguientes del CPP), orientado a obtener información para desarticular organizaciones o esclarecer delitos graves. No es el mecanismo típico de simplificación en sede preliminar.\n\n- **D) Terminación anticipada.** Solo procede **una vez formalizada la investigación preparatoria y hasta antes de la acusación** (art. 468 del CPP). Por tanto, no cabe en diligencias preliminares.",
+ "usage": {
+  "input_tokens": 228,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 706,
+  "output_tokens_details": {
+   "thinking_tokens": 181
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 181,
+ "stop_reason": "end_turn"
+}

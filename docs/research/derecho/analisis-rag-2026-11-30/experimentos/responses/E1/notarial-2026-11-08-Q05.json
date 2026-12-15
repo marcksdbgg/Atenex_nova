@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q05",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Los poderes fuera de registro son instrumentos extraprotocolares. Se otorgan mediante certificación de firmas o con formalidad notarial, pero no se extienden en el protocolo notarial. Por eso no hay una matriz archivada en el protocolo del notario que lo autorizó, y la renuncia no exige una \"modificación\" de esa matriz ni, por tanto, la intervención del mismo notario. Cualquier notario puede certificar la firma del apoderado que renuncia y la renuncia puede comunicarse al poderdante por conducto notarial (carta notarial).\n\n**Base normativa (referencial, de memoria, sin verificar el texto vigente):**\n- Decreto Legislativo N.º 1049, Ley del Notariado: el art. 94 regula los instrumentos públicos extraprotocolares, entre ellos las certificaciones de firmas, y el art. 95 regula los instrumentos protocolares. Las normas sobre el poder fuera de registro y su revocación o renuncia se ubican en el régimen de actos extraprotocolares, y la renuncia se tramita por vía notarial, como la comunicación por carta notarial.\n- Código Civil, arts. 149 y 153: la renuncia del representante extingue el poder y se comunica al representado. La renuncia no exige formalidad ligada al notario original.\n\n**Por qué descarto las otras:**\n- A) No existe una \"competencia universal automática\" para modificar registros de otras provincias.\n- B) No existe una \"mutabilidad absoluta\" que prescinda de formalidad. La renuncia debe comunicarse fehacientemente.\n- C) Los colegios de notarios no centralizan estos poderes en un registro único que extinga la competencia del notario.\n\nDado que la cita exacta de artículos la hago de memoria, conviene verificarla en el texto vigente del D. Leg. 1049 antes del examen.",
+ "usage": {
+  "input_tokens": 514,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 656,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

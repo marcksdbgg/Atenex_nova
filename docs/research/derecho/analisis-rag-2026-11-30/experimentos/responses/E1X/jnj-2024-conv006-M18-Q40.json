@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q40",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: D**\n\n**Justificación:**\n\n- **Por qué D es correcta.** El artículo 8, literal b), de la Ley 30364 define el daño psíquico como la afectación o alteración de funciones mentales o capacidades de la persona, que produce un menoscabo del funcionamiento integral previo. Por eso la pericia psicológica valora el impacto en todo el funcionamiento psicológico de la víctima, y no puede reducirse a un listado de síntomas o a una etiqueta como \"cognitiva\" o \"conductual\". Sostengo esta lectura sobre la definición legal; no pude confirmar si la alternativa reproduce literalmente algún pronunciamiento de la Corte Suprema.\n- **Por qué la defensa se equivoca.** El artículo 124-B del Código Penal remite al instrumento técnico oficial (la Guía de valoración del daño psíquico) para determinar el nivel de daño. La conclusión pericial de \"indicadores de afectación psicológica compatibles con violencia familiar y/o maltrato psicológico\" es válida, y no exige precisar si la afectación es cognitiva o conductual para que exista afectación.\n- **Por qué A es incorrecta.** La imputación necesaria exige describir los hechos y su calificación jurídica (artículo 349 del Código Procesal Penal). No exige que el fiscal clasifique el tipo de daño psicológico.\n- **Por qué B es incorrecta.** El artículo 122-B del Código Penal sí tipifica este caso. Sanciona las lesiones leves y \"algún tipo de afectación psicológica, cognitiva o conductual que no califique como daño psíquico\", cuando ocurren en contexto de violencia contra la mujer o el grupo familiar (artículo 108-B). Una exconviviente es integrante del grupo familiar según el artículo 7 de la Ley 30364.\n- **Por qué C es incorrecta.** Los términos \"cognitiva o conductual\" no limitan la afectación a esos dos ámbitos. El concepto es más amplio y se valora de forma integral, como indica el artículo 8 de la Ley 30364.",
+ "usage": {
+  "input_tokens": 690,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1613,
+  "output_tokens_details": {
+   "thinking_tokens": 882
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 882,
+ "stop_reason": "end_turn"
+}

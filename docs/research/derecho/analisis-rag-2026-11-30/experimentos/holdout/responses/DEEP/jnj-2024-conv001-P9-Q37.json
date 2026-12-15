@@ -1,0 +1,56 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q37",
+ "text": "Respuesta: A\n\nNo pude verificar la jurisprudencia ni la doctrina porque se agotó el límite de consultas. La elección entre A y D es discutible y la hago por descarte, con el texto del TUO de la Ley 30364 que sí pude traer.\n\n- **Hay violencia familiar.** Iris tiene 12 años y síndrome de Down, y convive con sus tíos. Los insultos (\"fea, bruta\") y la imposición de labores de limpieza son violencia psicológica dentro de una relación de poder y responsabilidad. Esto descarta C, que niega el contexto de violencia y deriva al Juez de Paz Letrado.\n- **El juzgado debe actuar aunque la comisaría no le remitiera los actuados.** El art. 15 permite denunciar ante la PNP o ante las fiscalías. El art. 17 dice que la fiscalía remite los actuados al juzgado de familia dentro de 24 horas y solicita las medidas de protección y cautelares. El art. 16 obliga a la PNP a remitir copias a la fiscalía penal y al juzgado de familia, pero su incumplimiento no exime al juzgado. Una vez que el caso le llega por la fiscalía, debe pronunciarse sobre las medidas según el riesgo y la urgencia (art. 32, párrafo 2). Esto descarta B.\n- **La medida existe.** El art. 32, numeral 2, del TUO (antes art. 22 de la Ley 30364, texto del D. Leg. 1386 y Ley 31715) prevé el impedimento de acercamiento o proximidad a la víctima. Otras medidas posibles son el tratamiento psicológico (num. 10) y la prohibición de retirar a la víctima del cuidado familiar (num. 8).\n\n**Debilidad de A.** Los agresores conviven con la víctima, así que el retiro del agresor del domicilio (art. 32, num. 1) sería más idónea. Esa medida exige riesgo severo, reincidencia o violencia física, y el enunciado no los indica. Además, el caso ya viene de la Fiscalía, por lo que el \"remite a la Fiscalía\" de A es poco preciso. Aun así, A es la única alternativa que combina dictar medidas de protección y mantener el trámite penal ante la Fiscalía.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "16"
+   },
+   "chars": 1828
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "22"
+   },
+   "chars": 1169
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "15"
+   },
+   "chars": 2044
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "17"
+   },
+   "chars": 743
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "32"
+   },
+   "chars": 4396
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 3444,
+  "cache_creation_input_tokens": 22011,
+  "cache_read_input_tokens": 35554
+ },
+ "usd": 0.0483,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

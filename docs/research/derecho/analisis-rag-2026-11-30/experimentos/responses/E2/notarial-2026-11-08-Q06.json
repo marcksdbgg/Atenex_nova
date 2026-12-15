@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q06",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación (Código Civil peruano):**\n\n- **A es incorrecta.** El saneamiento no es un elemento esencial ni imprescindible. Es un elemento natural de los contratos que transfieren la propiedad, la posesión o el uso de un bien (art. 1484). Opera aunque no se pacte, pero las partes pueden ampliarlo, restringirlo o suprimirlo (art. 1489). Si fuera esencial, su supresión desnaturalizaría el contrato, y eso no ocurre.\n\n- **B es correcta.** En la donación puede haber saneamiento por evicción. La regla general es que el donante no responde, pero sí lo hace si lo pactó, si actuó de mala fe o si la donación es con cargo o remuneratoria (normas de la donación, en concordancia con los arts. 1484 y ss.).\n\n- **C es correcta.** El arrendamiento transfiere el uso de un bien, por lo que queda comprendido en el art. 1484.\n\n- **D se considera correcta.** En la compraventa se puede pactar la exclusión del saneamiento (art. 1489).\n  - Advertencia: el art. 1528 declara nulo ese pacto cuando el transferente actúa con dolo o culpa inexcusable. Por eso la expresión «en todos los casos» es discutible.\n  - Aun así, el error conceptual más evidente que busca la pregunta es el de la alternativa A: presentar como esencial lo que es un elemento natural.",
+ "usage": {
+  "input_tokens": 285,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1348,
+  "output_tokens_details": {
+   "thinking_tokens": 840
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 840,
+ "stop_reason": "end_turn"
+}

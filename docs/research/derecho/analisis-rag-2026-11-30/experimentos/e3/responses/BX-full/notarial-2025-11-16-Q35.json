@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q35",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El artículo 165 de la Constitución dice que las Fuerzas Armadas \"asumen el control del orden interno de conformidad con el artículo 137\" [a2][p4.s5].\n- El artículo 137 exige que el Presidente decrete el estado de excepción \"con acuerdo del Consejo de Ministros\", por plazo determinado, \"y dando cuenta al Congreso o a la Comisión Permanente\" [a1].\n- Dentro de esos estados, es en el de emergencia donde \"las Fuerzas Armadas asumen el control del orden interno si así lo dispone el Presidente de la República\" [a1][p14.s4]. La reforma de la Ley 31988 solo cambia \"Congreso\" por \"Senado\" y entra en vigor desde las próximas elecciones generales [a1], por lo que a la fecha del examen sigue rigiendo el texto anterior.\n- La norma de desarrollo confirma que el empleo de la fuerza procede \"luego de la declaración del Estado de Emergencia, disponiendo que éstas asuman el control del orden interno\" [p5.s2][p3.s1].\n\nDescarto las demás alternativas:\n- A) El Consejo Nacional de la Magistratura no interviene en esta decisión [conocimiento propio].\n- B) La decisión no es unilateral, porque requiere decreto con acuerdo del Consejo de Ministros [a1].\n- D) La Constitución no exige una solicitud de la PNP. Esa solicitud corresponde al apoyo a la Policía, donde la PNP mantiene el control del orden interno [p6.s4].\n- E) La Constitución no exige una ley orgánica para este fin [a1].\n\nLa alternativa C menciona también el estado de sitio. Con todo, es la única que recoge el requisito fundamental: declaración previa del estado de excepción, acuerdo del Consejo de Ministros y dar cuenta al Congreso.",
+ "usage": {
+  "input_tokens": 14160,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 859,
+  "output_tokens_details": {
+   "thinking_tokens": 203
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 203,
+ "stop_reason": "end_turn"
+}

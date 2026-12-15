@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q59",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La alternativa C es la incorrecta porque el plazo de espera no es de diez días útiles sino de quince. Cito de memoria el contenido de la Ley N.° 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos) y de la Ley N.° 29227, que regula la sucesión intestada en sede notarial. No he podido verificar los números exactos de los artículos, por lo que conviene contrastarlos con el texto vigente. En el procedimiento notarial de sucesión intestada (arts. 38 a 43 de la Ley 26662, con las precisiones de la Ley 29227), el notario manda publicar un aviso con el extracto de la solicitud. Esa publicación se hace una sola vez, en el diario oficial y en otro diario de amplia circulación del lugar. Si no hay oposición, el notario puede extender el acta de declaración de herederos una vez transcurridos quince días útiles desde la publicación del último aviso.\n\n- **A** es correcta: el aviso se publica una sola vez en el diario oficial y en otro diario de amplia circulación.\n- **B** es correcta: la publicación busca dar publicidad al trámite y permitir que otros con vocación hereditaria se apersonen.\n- **C** es incorrecta: el plazo es de quince días útiles, no de diez.\n- **D** es correcta: el plazo se cuenta desde la publicación del último aviso.",
+ "usage": {
+  "input_tokens": 425,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1440,
+  "output_tokens_details": {
+   "thinking_tokens": 944
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 944,
+ "stop_reason": "end_turn"
+}

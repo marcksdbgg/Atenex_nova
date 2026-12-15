@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q10",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** El artículo 725 del Código Procesal Civil (modificado por el D. Leg. 1069) establece que la ejecución forzada se realiza mediante dos formas: **1) remate** y **2) adjudicación**.\n\n**Por qué se descartan las demás:**\n- **A) Incorrecta.** Sí pueden intervenir terceros. Pueden hacerlo como postores en el remate. También pueden intervenir mediante tercería de propiedad o de derecho preferente (arts. 533 y ss. del CPC). Además, el art. 726 regula la intervención de acreedores no ejecutantes con derecho sobre el bien.\n- **B) Incorrecta.** La tasación es, como regla, necesaria para fijar el valor del bien a rematar (art. 728 del CPC). Solo se prescinde de ella en supuestos excepcionales, como cuando las partes ya convinieron el valor o el bien tiene cotización en bolsa. No puede afirmarse que \"no es necesaria\" en general.\n- **C) Incorrecta.** La adjudicación no procede automáticamente tras la primera convocatoria del remate. Se rige por sus propios supuestos y oportunidad (arts. 744 y 745 del CPC). Si en la primera convocatoria no hay postores, lo que corresponde es una nueva convocatoria con reducción de la base (arts. 742 y 746 del CPC).",
+ "usage": {
+  "input_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 877,
+  "output_tokens_details": {
+   "thinking_tokens": 387
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 387,
+ "stop_reason": "end_turn"
+}

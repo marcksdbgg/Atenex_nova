@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q22",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** el Código Civil peruano de 1984, en su artículo 619 (Libro III, Derecho de Familia, Título III \"Consejo de Familia\"), dispone que el consejo de familia se compone de al menos cuatro miembros. Los designa el juez entre los parientes más cercanos del sujeto a protección, según su aptitud y la proximidad del parentesco. La cifra mínima la cito de memoria, por lo que conviene verificarla en el texto del artículo.\n\nEn este caso, Nando es un incapaz con hermanos adultos que son sus parientes más cercanos. Por eso el juez puede integrar el consejo con ellos, siempre que se cumpla el mínimo de cuatro miembros.",
+ "usage": {
+  "input_tokens": 604,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 809,
+  "output_tokens_details": {
+   "thinking_tokens": 555
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 555,
+ "stop_reason": "end_turn"
+}

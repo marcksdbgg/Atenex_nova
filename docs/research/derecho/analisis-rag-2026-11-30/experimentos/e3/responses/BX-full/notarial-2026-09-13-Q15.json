@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q15",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- La convocatoria notarial es subsidiaria. Primero se pide al directorio, notarialmente, que convoque. Si el pedido se deniega o pasan más de quince días sin convocar, los accionistas que acrediten el porcentaje exigido pueden pedir al notario y/o al juez del domicilio que ordene la convocatoria [a3].\n- El mínimo de socios y el órgano obligado a convocar son los que fija la Ley General de Sociedades. El art. 117 exige el 20 % de las acciones suscritas con derecho a voto y se dirige al directorio [a3]. Para la junta obligatoria anual, el art. 119 basta con el titular de una sola acción con derecho a voto [a4]. Los fragmentos del texto reformado por la Ley 29560 prevén además una solicitud con el 5 % de las acciones, cuando el directorio haya denegado el pedido de forma expresa o tácita [p4].\n- La alternativa A es incorrecta. El notario da fe de los acuerdos y protocoliza el acta solo cuando él tramitó la convocatoria; no ocurre en toda junta convocada conforme a la ley [p1].\n- La B es incorrecta. El notario no convoca a pedido del órgano social, sino de los socios ante la omisión o la denegatoria de ese órgano [a3].\n- La D es incorrecta. La ley fija un mínimo de socios, no un máximo, y la vía notarial solo procede tras la denegatoria o el vencimiento del plazo, no antes [a3].",
+ "usage": {
+  "input_tokens": 14999,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 765,
+  "output_tokens_details": {
+   "thinking_tokens": 235
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 235,
+ "stop_reason": "end_turn"
+}

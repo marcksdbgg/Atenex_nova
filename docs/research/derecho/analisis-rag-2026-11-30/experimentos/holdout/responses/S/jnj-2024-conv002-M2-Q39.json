@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q39",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Según el Acuerdo Plenario N.° 10-2019/CIJ-116 (asunto \"Organización criminal y técnicas especiales de investigación\"), las técnicas especiales de investigación se rigen por principios como legalidad, especialidad, pertinencia, necesidad, idoneidad, subsidiariedad y proporcionalidad. El de **economía** exige que, una vez autorizada la técnica, su ejecución considere la relación costo-beneficio y la complejidad de la investigación. Por eso no se confunde con los demás:\n- La especialidad vincula la medida al delito y a la persona investigados.\n- La pertinencia exige relación con el objeto de la investigación.\n- La celeridad no es un principio propio de estas técnicas.\n\nEsta respuesta la elegí por ajuste con el enunciado y por lo que recuerdo del Acuerdo Plenario, sin haber verificado el texto del fundamento. La base normativa de las técnicas es la Ley N.° 30077 (Ley contra el Crimen Organizado), art. 13 y ss., y el Código Procesal Penal de 2004, arts. 340 y 341 (agente encubierto y especial) y 341-A (remisión de bienes delictivos).",
+ "usage": {
+  "input_tokens": 600,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1110,
+  "output_tokens_details": {
+   "thinking_tokens": 677
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 677,
+ "stop_reason": "end_turn"
+}

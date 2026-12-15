@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa facilidad circulatoria depende de las formalidades que exige cada mecanismo de transmisión:\n\n1. **Simple tradición** es el mecanismo más sencillo. El título valor al portador se transmite sin más formalidad que su tradición o entrega (art. 22.1 LTV) [p14].\n2. **Endoso** es intermedio. Es la forma de transmisión de los títulos a la orden y debe constar en el reverso del título o en hoja adherida. Exige nombre del endosatario, clase, fecha, y nombre, documento de identidad y firma del endosante (art. 34.1 LTV) [p7]. Es más formal que la tradición, pero el endosatario queda protegido: el tenedor legítimo no puede ser privado del título sin mala fe (art. 45.4), y el título adquirido de buena fe no está sujeto a reivindicación (art. 15) [p13][p18].\n3. **Cesión de derechos** es la más rígida. Es el mecanismo propio de los títulos nominativos (art. 29.1 LTV). Para surtir efectos frente al emisor y a terceros debe comunicarse al emisor para su anotación en la matrícula, o inscribirse si el valor está en anotación en cuenta (art. 29.2) [p6]. Además, el cesionario queda sujeto a todas las excepciones personales que el obligado podía oponer al cedente (art. 27.1) [p3]. El Código Civil permite la cesión incluso sin el asentimiento del deudor (art. 1206) [a3].\n\nEl orden de mayor a menor facilidad circulatoria es entonces simple tradición, endoso y cesión de derechos, que corresponde a la alternativa A.",
+ "usage": {
+  "input_tokens": 14488,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 700,
+  "output_tokens_details": {
+   "thinking_tokens": 117
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 117,
+ "stop_reason": "end_turn"
+}

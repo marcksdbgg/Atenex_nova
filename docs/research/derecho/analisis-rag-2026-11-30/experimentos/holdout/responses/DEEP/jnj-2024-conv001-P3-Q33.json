@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv001-P3-Q33",
+ "text": "Respuesta: C\n\nLa excepción de improcedencia de acción (art. 6.1.b CPP) procede cuando \"el hecho no constituye delito o no es justiciable penalmente\". Es un control jurídico de tipicidad, no una discusión sobre la prueba.\n\n- **Casación 160-2014/Del Santa:** el examen del juez es \"siempre y exclusivamente un juicio jurídico de tipicidad\". Consiste en comparar el hecho imputado con el supuesto normativo del tipo penal. Esa casación considera que valorar hechos y pruebas para negar la calidad de sujeto activo o la posición de garante \"desnaturaliza la excepción\". Esa valoración corresponde a la etapa procesal correspondiente.\n- **Casación 760-2016/La Libertad:** en este medio de defensa \"queda fuera\" determinar si existen medios probatorios que sustenten los hechos imputados. Eso lo verifica otra etapa del proceso.\n- **Aplicación al caso:** el Gerente General quiere probar con audios y documentos que no tramitaba ni presentaba esos permisos. Eso niega su vinculación y responsabilidad en el hecho, es decir, un asunto de fondo. No es una cuestión de atipicidad, y la excepción no es el cauce para discutirlo.\n- **Alcance del art. 8 CPP:** el artículo solo permite adjuntar \"de ser el caso\" elementos de convicción y mencionarlos en la audiencia. No prevé una etapa de actuación probatoria. La Guía de litigación en audiencias preliminares (Secretaría Técnica de la Comisión Especial de Implementación del CPP) tampoco la admite. Lo que cabe es valorar las actuaciones que ya constan en la carpeta fiscal, \"cuidando de no realizar actuación probatoria propiamente dicha\".\n\nDescarto las otras alternativas:\n- **A y B:** admiten actividad probatoria, lo que contradice la naturaleza jurídica de la excepción.\n- **D:** la excepción no es un proceso sumarísimo ni se equipara al hábeas corpus. Es un incidente dentro del proceso penal. D llega a la misma conclusión que C, pero con una razón errónea.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "excepción de improcedencia de acción actividad probatoria elementos de convicción audiencia"
+   },
+   "chars": 7683
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "excepción de improcedencia de acción casación no cabe actuación de pruebas juicio de tipicidad"
+   },
+   "chars": 7734
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "medios de defensa técnicos excepciones audiencia: se admite actividad probatoria pertinente a los supuestos de la excepción, relación con los hechos investigados"
+   },
+   "chars": 7681
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "improcedencia de acción prueba documental acreditar atipicidad juez puede valorar elementos de convicción con límite sin debate de fondo"
+   },
+   "chars": 7742
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "excepción de improcedencia de acción \"actividad probatoria\" Corte Suprema artículo 8 CPP elementos de convicción hechos investigados"
+   },
+   "chars": 7805
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2578,
+  "cache_creation_input_tokens": 34231,
+  "cache_read_input_tokens": 69977
+ },
+ "usd": 0.0627,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

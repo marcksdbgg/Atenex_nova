@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q30",
+ "text": "Respuesta: C\n\n**Punto decisivo.** El concurso ideal (art. 48 CP) exige unidad de acción. El concurso real (art. 50 CP) exige pluralidad de acciones independientes que configuran delitos autónomos (RN 2116-2014 y Compendio MINJUSDH, que citan a Villavicencio). Aquí hay dos acciones distintas:\n- Falsificar la cédula, o usarla como si fuera legítima, es un hecho distinto: art. 427 CP, que protege la fe pública.\n- Captar, trasladar y acoger a la adolescente es el delito de trata, que protege la libertad y la dignidad.\n\nLa cédula es solo un medio instrumental para el traslado. Eso no funde las dos conductas en una sola acción.\n\n**Por qué se descartan las otras alternativas.**\n- **A) Concurso aparente.** No hay relación de especialidad, consunción ni subsidiariedad. Los bienes jurídicos son distintos y ninguno de los tipos abarca al otro.\n- **B) Concurso ideal.** Falta la unidad de acción que exige el art. 48 CP.\n- **D) Concurso real retrospectivo.** El art. 51 CP presupone una sentencia condenatoria previa y el descubrimiento posterior de otro hecho cometido antes de ella. El enunciado no plantea ese supuesto.\n\n**Apoyo jurisprudencial.** El Acuerdo Plenario 6-2019/CIJ-116 (fundamentos 26 y ss.) trata la trata y los delitos conexos como acciones independientes. Descarta el concurso medial entre ellos y los resuelve como concurso real heterogéneo con las reglas del art. 50 CP. El Acuerdo Plenario 3-2011/CJ-116 reconoce lo mismo. Ambos se refieren a delitos de explotación sexual, no a la falsedad documental, así que se aplican aquí por analogía. La calificación concreta de este caso como concurso real la tomo de mi conocimiento, no de una fuente que lo diga expresamente.\n\nEl análisis B se apoya en la expresión «valiéndose de». Esa expresión describe el medio, pero no hace que haya una sola acción.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "trata de personas falsificación de documentos concurso real o ideal"
+   },
+   "chars": 7913
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "trata de personas documento falso concurso de delitos acuerdo plenario"
+   },
+   "chars": 7917
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "trata de personas adolescente cédula de identidad falsa traslado prostíbulo concurso real falsificación de documentos"
+   },
+   "chars": 7942
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 6-2019 concurso medial trata de personas explotación sexual concurso real fundamento"
+   },
+   "chars": 7957
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1612,
+  "cache_creation_input_tokens": 30951,
+  "cache_read_input_tokens": 41066
+ },
+ "usd": 0.0509,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

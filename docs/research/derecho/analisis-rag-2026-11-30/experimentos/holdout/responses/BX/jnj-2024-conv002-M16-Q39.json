@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M16-Q39",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl fiscal no actuó conforme a ley. El Reglamento de la Ley 30364 (art. 20) dispone que el Ministerio Público debe gestionar y coordinar la participación de un intérprete o traductor al recibir la denuncia. Para personas extranjeras, el art. 20.3 ordena coordinar de inmediato con el Consulado respectivo para que proporcione un traductor [p2][p3]. La norma no exige que la víctima concurra con su propio intérprete.\n\nOtras normas refuerzan esta conclusión:\n- El art. 114 del CPP obliga a brindar la ayuda necesaria y a proveer traductor o intérprete a quien no comprenda el idioma [a2][p4][p6].\n- El art. 2 inc. 19 de la Constitución reconoce a los extranjeros el derecho a usar su propio idioma ante la autoridad mediante un intérprete cuando son citados [p10].\n- El principio de intervención inmediata y oportuna de la Ley 30364 prohíbe dilatar la actuación por razones procedimentales o formales [p19].\n\nLas alternativas A, B y C trasladan a la víctima una carga que la ley pone en la autoridad.",
+ "usage": {
+  "input_tokens": 15369,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 416,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

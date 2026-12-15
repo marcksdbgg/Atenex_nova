@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q39",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl artículo 190 del CPC y el artículo 240 del mismo código no dan una sola alternativa falsa. Varias lo son, y elijo D por ser la más claramente contraria a la norma. El artículo 240 dispone lo siguiente:\n- Es improcedente ofrecer como prueba expedientes judiciales en trámite, y la parte puede presentar en su lugar copias certificadas [p20].\n- Si se ofrece un expediente fenecido, basta acreditar su existencia con documento [p20].\n\nEl expediente 1372-2023 sigue en trámite. Hubo sentencia de primera instancia y Blanca aún está dentro del plazo para impugnarla, así que no es firme.\n\n- **A) Correcta.** El juez debe respetar el debido proceso y la tutela jurisdiccional efectiva de las partes, incluida Herminia [a3][a2].\n- **B) También es inexacta.** Es cierto que el expediente en trámite no procede. Pero afirmar que tampoco procede el fenecido es falso, porque este sí se admite acreditando su existencia con documento [p20].\n- **C) También es incorrecta.** El expediente no está fenecido por el solo hecho de no haber sido apelado todavía. Mientras corra el plazo de impugnación sigue en trámite y su ofrecimiento es improcedente [p20].\n- **D) Incorrecta.** Invierte la regla del artículo 240. La norma declara improcedentes los expedientes en trámite, de modo que el juez no puede admitir \"solo\" esos. Lo que corresponde es que Herminia presente copias certificadas [p20].",
+ "usage": {
+  "input_tokens": 15120,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 4584,
+  "output_tokens_details": {
+   "thinking_tokens": 4025
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 4025,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q26",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa incorrecta es la B, porque en la transformación de sociedades la Ley General de Sociedades (Ley N.º 26887) no reconoce a los acreedores un derecho de oposición. Cito los artículos de memoria, así que conviene verificar su numeración en el texto de la ley.\n\n- **Transformación (alternativa B):** el Libro Cuarto, Título I (arts. 333 y ss.) solo prevé el derecho de separación de los socios que no votaron a favor. Los acreedores no pueden oponerse. Su protección consiste en que la transformación no modifica la responsabilidad de los socios ni los derechos de terceros frente a la sociedad. Por eso la afirmación de la alternativa B es falsa.\n- **Fusión (alternativa C):** los acreedores de cada sociedad participante pueden oponerse dentro del plazo legal tras la publicación de los avisos (art. 355).\n- **Escisión (alternativa A):** se aplican las reglas de la fusión y los acreedores de las sociedades participantes pueden ejercer oposición (arts. 367 y ss.).\n- **Reducción de capital (alternativa D):** el acreedor cuyo crédito no esté adecuadamente garantizado puede oponerse a la ejecución del acuerdo (art. 218).",
+ "usage": {
+  "input_tokens": 370,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2381,
+  "output_tokens_details": {
+   "thinking_tokens": 1928
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1928,
+ "stop_reason": "end_turn"
+}

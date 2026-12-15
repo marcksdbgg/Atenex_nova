@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M10-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\nLos hechos encajan en el delito de **parricidio**, previsto en el **artículo 107 del Código Penal peruano**. Este artículo sanciona a quien, a sabiendas, mata a su ascendiente, entre otros vínculos. Percy, sabiendo que Juliana era su madre, la estranguló dolosamente: la cogió del cuello por detrás y apretó hasta asfixiarla. Se cumplen así el vínculo de parentesco, el conocimiento de ese vínculo y el dolo homicida.\n\n**Por qué se descartan las demás alternativas**\n\n- **A) Eutanasia (homicidio piadoso, art. 112 CP):** El tipo exige que la víctima sea un **enfermo incurable**, que sufra **dolores intolerables** y que la petición sea **expresa y consciente**. Una infección urinaria no es una enfermedad incurable, y no se acreditan dolores intolerables. Tampoco hay una petición consciente y seria: fueron expresiones de desánimo de una persona con alteraciones de conducta (intentaba agredir a las enfermeras y armó un escándalo). Por tanto, no se configura este tipo privilegiado.\n\n- **B) Inimputabilidad (art. 20, inc. 1 CP):** Nada indica que Percy sufriera una anomalía psíquica, una grave alteración de la conciencia o una alteración de la percepción que le impidiera comprender lo ilícito de su conducta. Además, la inimputabilidad no vuelve atípico el hecho, sino que excluye la culpabilidad. Su conducta posterior (ocultar el cuerpo, huir a Cusco y luego arrepentirse) muestra que comprendía lo que había hecho.\n\n- **D) Emoción violenta (art. 109 CP y párrafo final del art. 107):** La emoción violenta no hace atípico el hecho; solo atenúa la pena. Además, en el caso no hay un estímulo externo que la provoque ni circunstancias que la hagan excusable. El \"pánico\" que describe el enunciado fue posterior a la muerte.",
+ "usage": {
+  "input_tokens": 742,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 882,
+  "output_tokens_details": {
+   "thinking_tokens": 153
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 153,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q14",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n\n- **Declaración Universal de Derechos Humanos, artículo 14.** El numeral 1 reconoce el derecho de toda persona perseguida a buscar asilo y a disfrutar de él en cualquier país. El numeral 2 establece el límite: este derecho *\"no podrá ser invocado contra una acción judicial realmente originada por delitos comunes o por actos opuestos a los propósitos y principios de las Naciones Unidas\"*.\n\n- **En el derecho peruano**, la DUDH es pauta obligatoria de interpretación de los derechos fundamentales según la **Cuarta Disposición Final y Transitoria de la Constitución de 1993**. El **artículo 36** de la Constitución reconoce el asilo político y excluye a quien no es perseguido por motivos políticos. En materia de refugio, la **Ley N.° 27891, Ley del Refugiado (art. 4)**, recoge cláusulas de exclusión análogas: delitos graves comunes y actos contrarios a los propósitos y principios de la ONU.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) Ingreso ilegal:** no anula el derecho. El principio de no sanción por ingreso irregular está en el art. 31 de la Convención de 1951.\n- **B) Razones económicas:** el motivo no encaja en la figura, pero no es la causal de exclusión que prevé el art. 14.2.\n- **D) Falta de documentos:** no impide solicitar asilo o refugio.",
+ "usage": {
+  "input_tokens": 329,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 698,
+  "output_tokens_details": {
+   "thinking_tokens": 170
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 170,
+ "stop_reason": "end_turn"
+}

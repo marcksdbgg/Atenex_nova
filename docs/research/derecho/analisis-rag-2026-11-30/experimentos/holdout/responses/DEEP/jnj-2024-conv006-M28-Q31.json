@@ -1,0 +1,53 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q31",
+ "text": "Respuesta: A\n\nLa conciliación está prohibida en los procesos por violencia contra las mujeres y los integrantes del grupo familiar, sin excepciones.\n\n- **Norma decisiva:** el TUO de la Ley 30364, art. 40, dice que \"en el trámite de los procesos por violencia contra las mujeres y los integrantes del grupo familiar está prohibida la confrontación y la conciliación entre la víctima y el agresor\". El texto vigente en el TUO es el art. 40. El Acuerdo Plenario 9-2019/CIJ-116 lo cita como art. 25 de la Ley 30364 en su numeración original.\n- **Refuerzo normativo:** el Reglamento de la Ley de Justicia de Paz, art. 35.3, dispone que \"no procede la conciliación en los casos de violencia familiar\". El art. 7 de la Ley 26872 limita las materias conciliables a derechos disponibles, y la norma citada impide conciliar en estos casos. El art. 326 del Código Procesal Civil excluye también la audiencia de conciliación judicial \"en los casos de violencia familiar\".\n- **Jurisprudencia:** el Acuerdo Plenario 9-2019/CIJ-116 (§7.5) explica que la prohibición responde a la desventaja estructural de la víctima. Según el análisis previo C, que cita ese acuerdo y que no pude comprobar, el acuerdo también descarta los acuerdos conciliatorios ante jueces de paz que intervienen por mandato de la Ley 30364.\n- **Alternativas descartadas:**\n  - B es incorrecta porque no hay excepción ante el Juzgado de Paz Letrado.\n  - C es incorrecta porque la prohibición no distingue entre falta y delito.\n  - D es incorrecta porque tampoco cabe conciliar ante notario.\n\nEn el caso, José no puede acordar con Delia ante un Juez de Paz Letrado que ella no iniciará proceso alguno.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30364 prohibición de conciliación proceso por faltas violencia contra la mujer integrantes del grupo familiar"
+   },
+   "chars": 7968
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30364",
+    "numero": "25"
+   },
+   "chars": 1125
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26872",
+    "numero": "7"
+   },
+   "chars": 1493
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "no procede la conciliación ni la confrontación entre víctima y agresor; conciliación en procesos de faltas contra la persona derivados de violencia"
+   },
+   "chars": 8134
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 9-2019/CIJ-116 conciliación jueces de paz faltas violencia familiar"
+   },
+   "chars": 7908
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2247,
+  "cache_creation_input_tokens": 28542,
+  "cache_read_input_tokens": 36062
+ },
+ "usd": 0.0505,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q58",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **Acción reivindicatoria:** la ejerce el propietario, y exige acreditar la propiedad, que el demandado posea sin derecho y que el bien esté identificado [p4][p7]. García es poseedor sin título. Su posesión de \"más de nueve años\" aún no completa los diez años de la prescripción adquisitiva del art. 950 [a3], de modo que no es propietario. Por eso no puede reivindicar [a2][a3].\n- **Interdicto de recobrar:** procede contra el despojo, pero la pretensión interdictal prescribe al año de iniciado el hecho que la funda (art. 601 CPC) [a6][p5]. El despojo ocurrió el 24.12.2022 y la consulta es del 31.12.2023, es decir, un año y siete días después. El plazo ya venció. Vencido el plazo, solo queda la vía del proceso de conocimiento (acciones posesorias) [a6][p2][p8].\n- **Interdicto de retener (B):** procede cuando el poseedor es perturbado, no cuando es despojado [p1]. Además, el plazo anual también lo alcanza [a6].\n- **Interdicto de recobrar (D):** no es viable por la prescripción anual ya vencida [a6].\n\nPor tanto, García no puede usar ni la reivindicación ni el interdicto de recobrar, que es lo que dice la alternativa C.",
+ "usage": {
+  "input_tokens": 13096,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 667,
+  "output_tokens_details": {
+   "thinking_tokens": 185
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 185,
+ "stop_reason": "end_turn"
+}

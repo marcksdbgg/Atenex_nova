@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q59",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El pagaré es el título valor que contiene una promesa incondicional del propio emitente (girador) de pagar una suma determinada de dinero al beneficiario o a su orden. En el derecho peruano está regulado por la **Ley de Títulos Valores, Ley N.º 27287**, en sus **artículos 158 y siguientes**, donde se establecen los requisitos formales del pagaré. El **art. 158.1** exige la denominación de «pagaré» y la **promesa incondicional de pagar una suma determinada de dinero**, y el **art. 158.2** prevé que el emitente es quien se obliga directamente. Además, el **art. 160** dispone que, en lo no previsto, se aplican al pagaré las disposiciones de la letra de cambio en lo que sea compatible.\n\nLas demás alternativas no corresponden:\n- **Cheque (A):** contiene una orden incondicional de pago dirigida a una institución bancaria (arts. 173 y ss. de la Ley 27287), no una promesa.\n- **Letra de cambio (B):** contiene una orden de pago dirigida a un girado, y no una promesa del propio emitente (arts. 117 y ss.).\n- **Warrant (D):** es un título que acredita la constitución de un derecho de garantía sobre mercaderías depositadas en un almacén, emitido por el almacén general de depósito (Ley N.º 28677, Ley de Garantía Mobiliaria, y la Ley 27287, arts. 202 y ss., sobre los documentos de depósito y warrants), y no contiene una promesa de pago del emitente.",
+ "usage": {
+  "input_tokens": 217,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 556,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

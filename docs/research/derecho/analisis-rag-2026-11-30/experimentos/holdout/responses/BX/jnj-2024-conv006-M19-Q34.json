@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q34",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El artículo 102 del Código Penal, modificado por el D. Leg. 1373, dispone que el juez resuelve el decomiso «siempre que no proceda el proceso autónomo de extinción de dominio» [a1]. El decomiso es entonces residual, y las alternativas B y C quedan descartadas porque no son aplicables de forma principal ni indistinta.\n- El D. Leg. 1373 (texto vigente en julio de 2024) permite la extinción de dominio sobre bienes, efectos o ganancias de origen o destino ilícito derivados de actividades ilícitas. Esto incluye las «otras con capacidad de generar dinero, bienes, efectos o ganancias de origen ilícito o actividades vinculadas a la criminalidad organizada» [p16].\n- En el caso, los inmuebles se compraron con dinero de estafas y sirven de fachada de una empresa que funciona como organización estructurada, con tareas y funciones asignadas. Eso encaja en ese supuesto abierto, de modo que procede la extinción de dominio.\n- La mención expresa de la estafa en la lista aparece solo con la Ley 32326, posterior al examen [p10]. No era necesaria, porque el caso entra por la cláusula de criminalidad organizada.\n- La extinción de dominio es un proceso autónomo, de carácter real y patrimonial, y no depende de un proceso penal [p11][p17].\n- D es incorrecta porque sí procede la extinción de dominio.",
+ "usage": {
+  "input_tokens": 13666,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 918,
+  "output_tokens_details": {
+   "thinking_tokens": 402
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 402,
+ "stop_reason": "end_turn"
+}

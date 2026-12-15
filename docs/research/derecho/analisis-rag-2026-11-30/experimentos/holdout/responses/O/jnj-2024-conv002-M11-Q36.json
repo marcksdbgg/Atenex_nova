@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q36",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El artículo 10 del Decreto Legislativo N.º 1106, modificado por el D. Leg. N.º 1249, establece que el lavado de activos es un **delito autónomo**. Por ello, para su investigación, procesamiento y sanción **no es necesario** que las actividades criminales que produjeron el dinero, bienes, efectos o ganancias:\n\n- hayan sido descubiertas,\n- se encuentren sometidas a investigación o proceso judicial, o\n- hayan sido previamente objeto de prueba o de condena.\n\nEsta regla descarta las alternativas A y C. La B también queda descartada, porque la investigación por lavado no depende de que las víctimas de la usura denuncien a Marco.\n\n**Sobre el auto-lavado:** El mismo artículo 10 dispone que también puede ser autor del delito, y por tanto investigado y juzgado por lavado de activos, quien ejecutó o participó en las actividades criminales que generaron el dinero. Es el caso de Marco, autor de la usura (art. 214 del Código Penal), que compró las casas para evitar el decomiso de esas ganancias. La conducta encaja en los actos de conversión y transferencia del artículo 1 del D. Leg. 1106.\n\nBasta con que el origen ilícito pueda inferirse de indicios concurrentes en cada caso. Además, el delito fuente puede ser cualquiera con capacidad de generar ganancias ilegales, como la usura.",
+ "usage": {
+  "input_tokens": 684,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 771,
+  "output_tokens_details": {
+   "thinking_tokens": 261
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 261,
+ "stop_reason": "end_turn"
+}

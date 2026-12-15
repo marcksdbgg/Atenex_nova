@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q59",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 219 de la LGS le da al acreedor el derecho de oponerse a la **ejecución** del acuerdo de reducción de capital si su crédito no está adecuadamente garantizado. No busca declarar la invalidez del acuerdo. La oposición se tramita por proceso sumarísimo y suspende la ejecución hasta que la sociedad pague o garantice el crédito [a1]. La impugnación (art. 139) y la nulidad (art. 150) sí buscan invalidar el acuerdo [a2][a3].\n\nLas demás alternativas son incorrectas:\n- **A)** Es falsa, porque cualquier persona con legítimo interés puede interponer la acción de nulidad del art. 150, y eso incluye a terceros [a3].\n- **C)** Es falsa, porque tanto la impugnación como la nulidad tienen plazo de caducidad. La nulidad caduca al año de adoptado el acuerdo [a3]. La oposición caduca a los 30 días de la última publicación [a1].\n- **D)** Es falsa, porque la oposición se tramita por proceso sumarísimo, no ejecutivo [a1]. La nulidad se tramita por proceso de conocimiento [a3]. La impugnación va por proceso abreviado, o sumarísimo si se funda en defectos de convocatoria o falta de quórum [a5]. La alternativa invierte estas reglas.",
+ "usage": {
+  "input_tokens": 14275,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 487,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

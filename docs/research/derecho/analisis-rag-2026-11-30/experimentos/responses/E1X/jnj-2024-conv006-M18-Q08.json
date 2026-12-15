@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q08",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** El artículo 158 de la Constitución Política del Perú de 1993 dispone que el Ministerio Público es autónomo y que lo preside el Fiscal de la Nación, elegido por la Junta de Fiscales Supremos. Añade que el cargo de Fiscal de la Nación dura tres años y es prorrogable, por reelección, solo por otros dos. Por último, establece que el nombramiento de los miembros del Ministerio Público \"está sujeto a requisitos y procedimientos idénticos a los de los miembros del Poder Judicial en su respectiva categoría\".\n\n- **A, B y D** reproducen el texto constitucional, así que son correctas.\n- **C** lo contradice al decir que el nombramiento \"no está sujeto\" a requisitos y procedimientos idénticos a los del Poder Judicial. Por eso es la alternativa incorrecta.",
+ "usage": {
+  "input_tokens": 328,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 874,
+  "output_tokens_details": {
+   "thinking_tokens": 564
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 564,
+ "stop_reason": "end_turn"
+}

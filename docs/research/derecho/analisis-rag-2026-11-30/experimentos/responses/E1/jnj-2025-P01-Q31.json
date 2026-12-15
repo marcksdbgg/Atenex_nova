@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q31",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El tráfico de influencias (art. 400 del Código Penal peruano) sanciona a quien, \"invocando o teniendo influencias reales o simuladas\", recibe, hace dar o prometer un donativo, promesa u otra ventaja, ofreciendo interceder ante un funcionario o servidor público que conozca, esté conociendo o haya conocido un caso judicial o administrativo. El delito se consuma con la invocación de la influencia y la recepción o promesa de la ventaja. No exige un acuerdo con el funcionario ni un contacto efectivo con él, y la influencia puede ser incluso simulada. Por eso no es un mero acto preparatorio del cohecho.\n\nEl cohecho (arts. 393 a 398 del Código Penal) tiene otra estructura. Exige un pacto o ventaja que involucra al funcionario como sujeto activo (cohecho pasivo) o como destinatario (cohecho activo), vinculado a un acto de su función. Esa diferencia explica por qué los dos delitos no pueden equipararse.\n\nLas demás alternativas son incorrectas:\n- **A)** El origen administrativo no es el fundamento de la distinción típica.\n- **C)** El cohecho también puede ser cometido por particulares, en la modalidad activa (arts. 397 y 398).\n- **D)** El tráfico de influencias no exige un resultado económico: basta la ventaja \"o beneficio\" o su promesa.",
+ "usage": {
+  "input_tokens": 348,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1036,
+  "output_tokens_details": {
+   "thinking_tokens": 533
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 533,
+ "stop_reason": "end_turn"
+}

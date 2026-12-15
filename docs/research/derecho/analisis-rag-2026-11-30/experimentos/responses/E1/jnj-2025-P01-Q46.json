@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q46",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Norma aplicable:** el lavado de activos está tipificado en los arts. 1 (actos de conversión y transferencia), 2 (actos de ocultamiento y tenencia) y 3 (transporte, traslado, ingreso o salida de dinero de origen ilícito) del Decreto Legislativo 1106. El art. 10 del mismo decreto establece su autonomía respecto del delito fuente.\n- **Bien jurídico:** el delito no protege el patrimonio de las víctimas del delito previo (opción B). La doctrina y la jurisprudencia peruanas lo consideran un delito pluriofensivo, cuyo bien jurídico central es el orden socioeconómico. En concreto, protege la estabilidad, la transparencia y la libre competencia del sistema económico-financiero frente a la introducción de capitales ilícitos. Así lo desarrolla el Acuerdo Plenario 3-2010/CJ-116, que ubica el bien jurídico en el orden socioeconómico. La opción D es la que más se acerca a esa formulación.\n- **Sobre el argumento de la defensa:** no se requiere una víctima concreta ni un perjuicio patrimonial identificable. El injusto consiste en poner en riesgo el orden económico al dar apariencia de legalidad a bienes de origen delictivo. Por eso el art. 10 del D. Leg. 1106 permite sancionar el lavado sin que el delito fuente esté sentenciado, bastando que se acredite su origen ilícito.\n- **Descarte de las demás opciones:**\n  - A) El honor y la reputación no son el bien protegido.\n  - B) El patrimonio de las víctimas del delito fuente no es el bien protegido, como se explicó arriba.\n  - C) La opción dice \"únicamente la economía del Estado\", y esa exclusividad la hace incorrecta, porque el bien protegido es el orden económico en sentido amplio.",
+ "usage": {
+  "input_tokens": 312,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1048,
+  "output_tokens_details": {
+   "thinking_tokens": 373
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 373,
+ "stop_reason": "end_turn"
+}

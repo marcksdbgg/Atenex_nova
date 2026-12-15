@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q26",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación (breve):**\n\n- **A) Incorrecta.** Que el notario deba ser de la provincia del predio es una exigencia territorial que no encuentro en la regulación. Según recuerdo, la inmovilización se formaliza por escritura pública, sin esa restricción. No pude verificar el texto de la norma.\n- **B) Incorrecta.** No es un procedimiento notarial no contencioso en el que el notario \"declare\" si corresponde inmovilizar. Es un acto voluntario del titular registral, formalizado en escritura pública. Los asuntos no contenciosos notariales de la Ley 26662 son otra cosa.\n- **C) Correcta.** La inmovilización temporal no transfiere ni grava el predio. Es una medida de protección registral, por lo que se la trata como acto de administración y no de disposición. Por eso basta un poder general vigente con facultades de administración. Esto se sustenta en el Código Civil: el art. 156 exige poder especial solo para disponer o gravar, y los actos de administración quedan cubiertos por el poder general (art. 155). Reitero que no pude confirmar la norma específica que regula la inmovilización (Decreto Legislativo 1049 y su normativa complementaria), así que la elección se apoya también en descartar las demás.\n- **D) Incorrecta.** Decir que requiere \"necesariamente\" autorización judicial \"en todos los casos\" por ser acto de disposición es un error. La inmovilización no es un acto de disposición. La autorización judicial del art. 449 del Código Civil se exige para actos de disposición o gravamen de bienes del menor.",
+ "usage": {
+  "input_tokens": 419,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1534,
+  "output_tokens_details": {
+   "thinking_tokens": 976
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 976,
+ "stop_reason": "end_turn"
+}

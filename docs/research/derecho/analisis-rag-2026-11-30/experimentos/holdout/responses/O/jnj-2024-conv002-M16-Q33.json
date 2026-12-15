@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M16-Q33",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Base normativa.** El Decreto Legislativo N.° 1384 (2018) modificó el Código Civil (arts. 3, 42 y 45-B, entre otros). Con ello reconoce la capacidad de ejercicio plena de las personas con discapacidad, elimina la interdicción por discapacidad y crea el sistema de apoyos y salvaguardias (arts. 659-A y siguientes del Código Civil).\n\n- **Régimen de transición.** Su Segunda Disposición Complementaria Transitoria establece que las personas declaradas interdictas antes de su vigencia, que tengan curador, pueden pedir al juez la restitución de su capacidad de ejercicio. Esto deja sin efecto la interdicción y el nombramiento del curador y permite, si corresponde, designar apoyos y salvaguardias.\n\n- **Curador fallecido.** Según recuerdo, el reglamento (D.S. N.° 016-2019-MIMP) y la regulación posterior precisan que el procedimiento procede incluso si el curador ha fallecido. Esto es coherente con la finalidad de la norma: lo que se busca es dejar sin efecto la interdicción, que sigue inscrita y vigente aunque el curador haya muerto. No he podido verificar el texto exacto del artículo que hace esta precisión; conviene contrastarlo con la norma vigente.\n\n- **Por qué se descartan las demás:**\n  - **A y C** son incorrectas. La muerte del curador no extingue la declaración de interdicción, que debe dejarse sin efecto judicialmente. La norma tampoco prevé una \"caducidad del nombramiento\" que haga innecesaria la restitución.\n  - **D** es incorrecta. El proceso busca restituir un derecho reconocido por ley, y la intervención del Ministerio Público no le permite oponerse a dejar sin efecto el nombramiento de un curador fallecido.",
+ "usage": {
+  "input_tokens": 447,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1198,
+  "output_tokens_details": {
+   "thinking_tokens": 529
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 529,
+ "stop_reason": "end_turn"
+}

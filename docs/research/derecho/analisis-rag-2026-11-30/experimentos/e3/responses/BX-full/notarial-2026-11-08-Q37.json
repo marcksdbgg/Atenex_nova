@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q37",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 1 del TUO de la Ley del IGV (D.S. 055-99-EF) grava, entre otras operaciones, la venta en el país de bienes muebles, la prestación o utilización de servicios en el país, los contratos de construcción, la primera venta de inmuebles que realicen los constructores de los mismos y la importación de bienes. [p13] y [p20] recogen los incisos c), d) y e) de ese artículo, que incluyen los contratos de construcción, la primera venta de inmuebles por los constructores y la importación de bienes.\n\n- A es incorrecta. No se gravan todas las ventas de inmuebles, solo la primera venta que realiza el constructor; la venta posterior de inmuebles entre sujetos no vinculados está fuera del campo del IGV. [p20]\n- C es incorrecta. Los contratos de construcción sí están gravados, pero las exportaciones no están afectas al IGV, pues el artículo 33 las deja fuera. [p15]\n- D es incorrecta. La transferencia de predios en general no está gravada con IGV, sino con el Impuesto de Alcabala, salvo la primera venta del constructor. [p16] [p6]\n- B es correcta. Las importaciones y la primera venta de inmuebles de los constructores son operaciones gravadas. [p13] [p20]",
+ "usage": {
+  "input_tokens": 12907,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 459,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

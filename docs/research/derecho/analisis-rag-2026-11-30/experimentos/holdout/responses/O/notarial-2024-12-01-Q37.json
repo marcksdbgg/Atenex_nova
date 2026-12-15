@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q37",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Base normativa: Código Civil peruano, artículos 1300 y 1301.**\n\n- **Artículo 1300:** \"La consolidación puede producirse respecto de toda la obligación o de parte de ella.\" Por eso la **B es incorrecta**: la consolidación también puede ser parcial.\n\n- **Artículo 1301:** \"Si la consolidación cesa, se restablece la separación de las calidades de acreedor y deudor reunidas en la misma persona. En tal caso, la obligación extinguida renace con todos sus accesorios, sin perjuicio del derecho de terceros.\"\n  - **La A es incorrecta.** Renacen los accesorios que se extinguieron *por* la consolidación. No renacen los que ya se habían extinguido *antes* de ella por otra causa.\n  - **La C es correcta.** La frase \"sin perjuicio del derecho de terceros\" protege los derechos que terceros adquirieron mientras la consolidación estuvo vigente. Por ejemplo, quien adquirió un bien libre del gravamen que se había extinguido. El renacimiento de la obligación no puede afectarlos.\n\n- **La D es incorrecta** porque la C es correcta.",
+ "usage": {
+  "input_tokens": 337,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 899,
+  "output_tokens_details": {
+   "thinking_tokens": 489
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 489,
+ "stop_reason": "end_turn"
+}

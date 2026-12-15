@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**1. Defraudación de rentas de aduana (empresa \"Textiles Global\").** La empresa presentó facturas falsas con valores reducidos para pagar menos tributos de importación. Esa conducta encaja en el art. 4 de la Ley de los Delitos Aduaneros, Ley N.° 28008: comete este delito quien, mediante trámite aduanero y empleando artificio, engaño, astucia, ardid u otra forma fraudulenta, deja de pagar en todo o en parte los tributos que gravan la importación. La subvaluación mediante facturas falsas es el supuesto típico (art. 5, inciso a).\n\nNo es receptación aduanera (art. 6 de la misma ley). Ese delito sanciona a quien adquiere, recibe, oculta o comercializa mercancías sabiendo que provienen de contrabando o de defraudación. Aquí la empresa es la autora directa del fraude, no quien recibe bienes de origen ilícito. Por eso se descartan B y D.\n\n**2. Cohecho pasivo propio (funcionario de aduanas).** El funcionario alteró documentos oficiales para que reflejaran un menor valor. Es decir, actuó en violación de sus obligaciones funcionales. Eso corresponde al art. 393 del Código Penal (cohecho pasivo propio). El cohecho pasivo impropio (art. 394) supone un acto propio del cargo realizado *sin* faltar a sus obligaciones, lo que no ocurre aquí. Por eso se descartan A y B.\n\nEl enunciado no menciona expresamente una dádiva o ventaja. Sin embargo, la pregunta da por supuesto el cohecho y la \"complicidad\" retribuida, y la única calificación compatible con el quebrantamiento de deberes es la del art. 393.\n\n**3. Cohecho activo genérico (empresa).** El particular que ofrece, da o corrompe a un funcionario para que actúe en violación de sus obligaciones comete el delito del art. 397 del Código Penal. El cohecho activo específico (art. 398) está reservado a quien corrompe a magistrados, fiscales, árbitros, peritos, miembros de tribunales administrativos u otros análogos. Un funcionario de aduanas no está entre ellos.\n\nPor lo tanto, la alternativa correcta es la C: cohecho pasivo propio, cohecho activo genérico y defraudación de rentas de aduana.",
+ "usage": {
+  "input_tokens": 660,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1122,
+  "output_tokens_details": {
+   "thinking_tokens": 286
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 286,
+ "stop_reason": "end_turn"
+}

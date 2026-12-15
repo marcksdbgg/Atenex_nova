@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q41",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación**\n\nLa capacidad de goce (o capacidad jurídica) es la aptitud para ser **titular** de derechos y obligaciones. Es inherente a toda persona por el solo hecho de serlo.\n\n**Norma aplicable:** Código Civil peruano, artículo 3, modificado por el Decreto Legislativo N.º 1384 (2018): *\"Toda persona tiene capacidad jurídica para el goce y ejercicio de sus derechos. La capacidad de ejercicio solo puede ser restringida por ley. Las personas con discapacidad tienen capacidad de ejercicio en igualdad de condiciones en todos los aspectos de la vida.\"*\n\nEste artículo debe leerse junto con:\n- el **artículo 1**, que reconoce al concebido como sujeto de derecho \"para todo cuanto le favorece\";\n- el **artículo 42**, sobre la plena capacidad de ejercicio.\n\n**Por qué las demás son incorrectas:**\n- **A)** Describe la capacidad de **ejercicio**, es decir, la aptitud para ejercer derechos por sí mismo. No describe la de goce.\n- **B)** Describe la capacidad de **goce**. La de ejercicio no consiste en ser titular, sino en actuar personalmente los derechos.\n- **D)** La capacidad de goce es inherente a la persona y no se pierde por decisión judicial. Solo la ley puede establecer prohibiciones puntuales para casos concretos. Lo que el artículo 3 permite restringir por ley es la capacidad de **ejercicio** (artículos 43 y 44 del Código Civil). Además, tras el D. Leg. 1384, el juez ya no \"interdicta\" a las personas con discapacidad, sino que designa apoyos o salvaguardias (artículos 659-A y siguientes).",
+ "usage": {
+  "input_tokens": 296,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 847,
+  "output_tokens_details": {
+   "thinking_tokens": 213
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 213,
+ "stop_reason": "end_turn"
+}

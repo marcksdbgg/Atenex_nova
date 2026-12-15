@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q34",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n- **Extinción de dominio.** El Decreto Legislativo N° 1373 y su Reglamento (D.S. N° 007-2019-JUS) permiten extinguir el dominio de bienes que son objeto, instrumento, efecto o ganancia de actividades ilícitas. Aquí los inmuebles se compraron con dinero de las estafas y sirven de fachada del negocio criminal. Esto encaja en el art. 7 (actividades ilícitas, que incluye la criminalidad organizada y los delitos que generan ganancias ilegales) y en el art. 8 (bienes susceptibles de extinción). Es un proceso autónomo, real y patrimonial, independiente del proceso penal (art. II del Título Preliminar y art. 4). Esto no me resulta del todo claro respecto de la estafa, que no figura expresamente en la lista de delitos del art. 7, y lo asumo por el contexto de organización criminal.\n- **Decomiso.** El art. 102 del Código Penal permite decomisar los instrumentos, efectos y ganancias del delito, y los bienes con que se adquirieron. Se dicta dentro del proceso penal contra Héctor y requiere sentencia condenatoria. El art. 105-A también lo contempla.\n\nAmbas vías son aplicables, cada una con sus propios requisitos y su propio proceso. Por eso no cabe afirmar que solo procede una de ellas (A o B), ni que ninguna procede (D).",
+ "usage": {
+  "input_tokens": 715,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1484,
+  "output_tokens_details": {
+   "thinking_tokens": 967
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 967,
+ "stop_reason": "end_turn"
+}

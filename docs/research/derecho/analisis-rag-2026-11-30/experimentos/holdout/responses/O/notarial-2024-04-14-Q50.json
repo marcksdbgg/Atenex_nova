@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q50",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** Código Procesal Civil, Sección Sexta (procesos no contenciosos), Subcapítulo de Comprobación de Testamento.\n\n- **Legitimidad de Adrián (descarta A):** el art. 817 del CPC permite pedir la comprobación a quien tenga legítimo interés. Además, el art. 703 del Código Civil obliga a quien tenga en su poder un testamento ológrafo a presentarlo al juez dentro de los 30 días de conocida la muerte del testador. Adrián recibió el sobre, por lo que está legitimado.\n\n- **Aparición de un heredero no citado (fundamenta C):** el art. 819 del CPC regula la apertura del sobre por el juez. Si de la lectura aparecen herederos o legatarios no indicados en la solicitud, el juez requiere al solicitante que señale su domicilio en un plazo breve. Si lo ignora o no responde a tiempo, se les notifica por edictos. Es exactamente el caso de Lucas.\n\n- **Por qué no B ni D:** la omisión de Lucas no genera improcedencia (art. 427 del CPC) ni nulidad de lo actuado. La ley prevé un mecanismo de subsanación para integrarlo al proceso. Esto es coherente con el principio de trascendencia de las nulidades (art. 171 del CPC). Además, Adrián desconocía la existencia de Lucas al presentar la solicitud.",
+ "usage": {
+  "input_tokens": 774,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1208,
+  "output_tokens_details": {
+   "thinking_tokens": 705
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 705,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q40",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nSegún el artículo 447.6 del Código Procesal Penal (modificado por el D. Leg. 1307), una vez pronunciada la decisión que dispone la incoación del proceso inmediato, el Fiscal procede a formular acusación dentro de 24 horas, bajo responsabilidad. Recibido el requerimiento, el Juez de la Investigación Preparatoria lo remite en el día al Juez Penal. Este dicta acumulativamente el auto de enjuiciamiento y de citación a juicio [a1][p14]. El Acuerdo Plenario Extraordinario 2-2016/CIJ-116 confirma que, dictado el auto de incoación en la audiencia, el fiscal emite la acusación escrita dentro de las 24 horas [p17].\n\nLos plazos distintos de 3, 5 y 120 días hábiles de los numerales 8 y 9 provienen del D. Leg. 1735, publicado el 12 de febrero de 2026 [p8][p12]. No estaban vigentes el 21/07/2024, por lo que no alteran la respuesta [a1].\n\nLas demás alternativas fallan por lo siguiente:\n- **B:** la medida coercitiva se solicita junto con el requerimiento de incoación (art. 447.2) y el juez la resuelve en la audiencia (art. 447.4 f), no después de autorizado el proceso [a1].\n- **C y D:** el auto de enjuiciamiento lo dicta el Juez Penal después de la acusación. El Fiscal no espera su notificación para acusar, y las observaciones formales corresponden a la etapa de control de la acusación, no a este momento [a1][p13].",
+ "usage": {
+  "input_tokens": 14400,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 734,
+  "output_tokens_details": {
+   "thinking_tokens": 161
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 161,
+ "stop_reason": "end_turn"
+}

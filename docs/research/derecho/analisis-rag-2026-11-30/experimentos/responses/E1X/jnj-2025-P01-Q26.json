@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q26",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Art. 425 del Código Penal peruano.** Define quiénes son \"funcionarios o servidores públicos\" solo para efectos penales. Incluye a:\n  - los comprendidos en la carrera administrativa;\n  - quienes desempeñan cargos políticos o de confianza, incluso si emanan de elección popular;\n  - todo aquel que, **independientemente del régimen laboral**, mantiene vínculo laboral o contractual de cualquier naturaleza con entidades u organismos del Estado, incluidas las empresas del Estado, y ejerce funciones en ellos;\n  - los administradores y depositarios de caudales embargados o depositados por autoridad competente;\n  - los miembros de las Fuerzas Armadas y de la Policía Nacional;\n  - los demás señalados por la Constitución y la ley.\n\n- **Por qué es la C.** El concepto penal es **autónomo y funcional**: lo decisivo es el ejercicio de una función pública, no el régimen laboral, el nombramiento por concurso ni la estabilidad del vínculo. Por eso el tipo penal puede alcanzar a quienes no tienen un vínculo formal clásico.\n\n- **Por qué no las demás:**\n  - A) El art. 425 no exige concurso. Incluye también cargos políticos, de confianza y de elección popular.\n  - B) La duración del vínculo es irrelevante. Basta con el ejercicio de funciones, aunque el vínculo sea de cualquier naturaleza.\n  - D) No se limita al Poder Ejecutivo, porque abarca a todas las entidades y organismos del Estado, incluidas las empresas estatales y las Fuerzas Armadas y la Policía.\n\n- **Apoyo complementario.** La Convención Interamericana contra la Corrupción (art. I) y la Convención de las Naciones Unidas contra la Corrupción (art. 2) también adoptan una noción amplia y funcional de funcionario público.",
+ "usage": {
+  "input_tokens": 316,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1215,
+  "output_tokens_details": {
+   "thinking_tokens": 533
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 533,
+ "stop_reason": "end_turn"
+}

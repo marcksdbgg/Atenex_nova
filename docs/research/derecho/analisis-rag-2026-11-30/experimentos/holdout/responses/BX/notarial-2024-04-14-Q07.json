@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q07",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 15 del TUO del Reglamento General de los Registros Públicos, en el texto modificado por la Resolución N° 146-2020-SUNARP-SN, regula la formalidad de la solicitud de inscripción. Contrastado con cada alternativa:\n\n- **A es incorrecta.** El artículo 15 exige la \"previa verificación biométrica de la identidad del presentante\" [p2][p3].\n- **B es incorrecta.** El artículo no pide copia simple del DNI ni constancia de sufragio. Solo exige el formato aprobado y la verificación biométrica [p2].\n- **C es correcta.** El segundo párrafo del artículo 15 dispone que, excepcionalmente, cuando el presentante no sepa o no pueda escribir y firmar, el servidor encargado completa la solicitud, y el usuario imprime su huella digital en el formato [p2][p3].\n- **D es incorrecta.** En la presentación masiva por entidades de titulación, formalización o saneamiento de propiedad, \"no se requerirá la presentación del formato de solicitud de inscripción\". Basta una rogatoria por oficio con los datos en medio magnético [p2].",
+ "usage": {
+  "input_tokens": 12569,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 478,
+  "output_tokens_details": {
+   "thinking_tokens": 69
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 69,
+ "stop_reason": "end_turn"
+}

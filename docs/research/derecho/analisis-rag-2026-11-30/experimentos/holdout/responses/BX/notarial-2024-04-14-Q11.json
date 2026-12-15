@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q11",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLos textos recuperados solo tratan las medidas de la Directiva de fraude registral (bloqueo, anotación, etc.) y no traen el texto del procedimiento de cancelación de la Ley 30313. Por eso baso la respuesta en mi conocimiento de esa ley y su reglamento.\n\n- **A es incorrecta.** El notario no resuelve la cancelación. La decide el Jefe Zonal de la Zona Registral, que emite una resolución motivada. El notario solo actúa como solicitante o informante, por ejemplo en la Sexta Disposición Complementaria del D. Leg. 1049 [p9] [conocimiento propio].\n- **B es incorrecta.** La solicitud no la presenta solo el presentante. También pueden hacerlo el notario, el funcionario, la autoridad o el afectado, según los documentos que sustentan la falsedad [conocimiento propio].\n- **C es incorrecta.** Las declaraciones que sustentan la solicitud generan responsabilidad civil, administrativa y penal para quien las formula (denunciante, funcionario, autoridad o notario), no una responsabilidad exclusiva del notario [p14] [conocimiento propio].\n- **D es la correcta.** Según recuerdo, la resolución del Jefe Zonal que dispone la cancelación se impugna en sede administrativa ante el Superintendente Nacional, en el procedimiento de la Ley 30313 y su reglamento [conocimiento propio]. No pude contrastar este punto con el texto literal.",
+ "usage": {
+  "input_tokens": 11951,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2468,
+  "output_tokens_details": {
+   "thinking_tokens": 1938
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1938,
+ "stop_reason": "end_turn"
+}

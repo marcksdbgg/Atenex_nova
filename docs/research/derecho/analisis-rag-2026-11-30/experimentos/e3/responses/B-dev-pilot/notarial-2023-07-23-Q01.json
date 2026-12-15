@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q01",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLas partes pactaron expresamente una cláusula resolutoria: Carlos puede resolver si Antonio no paga una armada. El artículo 1430 del Código Civil permite convenir que el contrato se resuelva cuando una de las partes no cumple una prestación determinada, establecida con toda precisión. La resolución opera de pleno derecho cuando la parte interesada comunica a la otra que quiere valerse de la cláusula [a1].\n\nEl artículo 1561 (falta de pago de tres armadas) es una regla supletoria para cuando no hay pacto. Aquí hay pacto expreso, que prevalece [p3].\n\nLas demás alternativas fallan por lo siguiente:\n- A) El incumplimiento queda determinado por el pacto, sin necesidad de que sea grave [a1].\n- B) No es necesario demandar, porque la resolución se produce con la comunicación [a1].\n- D) La carta notarial con plazo de quince días corresponde a la resolución por intimación del artículo 1429, no a la cláusula resolutoria expresa [a3].",
+ "usage": {
+  "input_tokens": 13613,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 370,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn",
+ "latency_s": 3.08
+}

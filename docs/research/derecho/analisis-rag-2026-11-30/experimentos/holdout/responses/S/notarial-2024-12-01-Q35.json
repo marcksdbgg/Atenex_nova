@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q35",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl Código Civil peruano de 1984 regula la desheredación en los artículos 744 a 754. La revocación de la desheredación está en el art. 749 (cito el número de memoria y no lo he comprobado en el texto). Según esa norma, la desheredación queda revocada por declaración expresada en testamento o en escritura pública.\n\nPor eso el padre no necesita hacer un nuevo testamento ni instituir heredero a Juan, como sugiere B. Basta una declaración suya en escritura pública o en testamento, que son los dos medios que prevé la norma.\n\n- **A** es incorrecta, porque una carta notarial no es testamento ni escritura pública.\n- **C** es demasiado genérica. La ley no admite cualquier forma solemne, sino solo esas dos.\n- **B** es incorrecta, porque la revocación no exige instituir heredero a Juan. Al quedar sin efecto la desheredación, Juan recupera su condición de heredero forzoso.",
+ "usage": {
+  "input_tokens": 383,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1409,
+  "output_tokens_details": {
+   "thinking_tokens": 1072
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1072,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q34",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl acuerdo de confidencialidad (NDA) es un contrato por el cual una parte se obliga a no divulgar ni usar fuera del fin pactado la información sensible o secreta que la otra le entrega, por ejemplo durante una negociación de fusión.\n\n- La obligación nace del propio contrato, que es obligatorio en cuanto se haya expresado en él (art. 1361 CC) [a1]. Las negociaciones, la celebración y la ejecución deben ajustarse a la buena fe (art. 1362 CC) [a2].\n- Quien incumple por dolo o culpa responde por daños y perjuicios (art. 1321 CC) [a3]. Eso explica la demanda de \"Empresa A\".\n- La información reservada se entiende como la que no es accesible al público, tiene valor comercial y su titular la trata como confidencial. Así lo describen las normas de confidencialidad de los reglamentos arbitrales y del INDECOPI [p3][p8].\n- Divulgar o explotar sin autorización secretos empresariales a los que se tuvo acceso legítimamente con deber de reserva es un acto de violación de secretos empresariales (art. 13 D. Leg. 1044) [p4].\n\nLas demás alternativas no corresponden:\n- A) contradice la finalidad de restringir la circulación de la información [conocimiento propio].\n- B) es demasiado amplia, porque el NDA no protege la propiedad intelectual \"en todas sus formas\" [conocimiento propio].\n- D) se refiere a las condiciones laborales, que son otra materia [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12985,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 548,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

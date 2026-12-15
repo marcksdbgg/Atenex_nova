@@ -61,7 +61,9 @@ from atenex_nova.domain.services.sentence_citation import (
     EvidencePassage,
     build_prompt,
     build_response,
+    build_response_v3,
     index_passages,
+    own_knowledge_claim_indices,
     render_v1,
     render_v2,
 )
@@ -226,7 +228,9 @@ class AnswerWithEvidence:
             body: object = json.loads(raw)
         except ValueError:
             body = None
-        if contract is AnswerContract.V2:
+        if contract is AnswerContract.V3:
+            response, traces = build_response_v3(body, index)
+        elif contract is AnswerContract.V2:
             response, traces = build_response(body, index)
         else:
             response, traces = (body if isinstance(body, dict) else None), []
@@ -249,7 +253,9 @@ class AnswerWithEvidence:
         passages = {p.id: p.text for p in packed}
         judged = (self.support_judge.judge_response(response, passages)
                   if policy.use_semantic_support and self.support_judge is not None else None)
-        assessment = assess_answer(response, passages, policy, judged)
+        own_knowledge = (own_knowledge_claim_indices(response)
+                         if self.settings.answer_contract is AnswerContract.V3 else ())
+        assessment = assess_answer(response, passages, policy, judged, own_knowledge_claims=own_knowledge)
         if policy.mode is VerificationMode.REPORT:
             return assessment.to_dict(), response, None
         return assessment.to_dict(), enforce(response, assessment, policy), response

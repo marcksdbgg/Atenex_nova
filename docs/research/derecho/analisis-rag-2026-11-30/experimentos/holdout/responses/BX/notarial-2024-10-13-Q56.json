@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q56",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **Regla aplicable.** El artículo 5 del TUO del D.Leg. 854 (D.S. 007-2002-TR) dispone que no están comprendidos en la jornada máxima los trabajadores de dirección, los que no se encuentran sujetos a fiscalización inmediata y los que prestan servicios intermitentes de espera, vigilancia o custodia [p5]. Sin jornada máxima no hay sobretiempo computable.\n- **Teletrabajo.** Las exclusiones de la jornada máxima de las normas del sector privado se aplican también al teletrabajo (D.S. 017-2015-TR, art. 3) [p13]. Alfonso no está sujeto a fiscalización inmediata, por lo que queda excluido del cómputo de horas extras. Esto confirma la alternativa C.\n\nLas demás alternativas son incorrectas:\n- **A)** Es falsa. El sobretiempo es el trabajo efectivo fuera de la jornada ordinaria vigente en el centro de trabajo, \"aun cuando se trate de una jornada reducida\" [p14]. Los trabajadores a tiempo parcial no están excluidos por esa condición.\n- **B)** No consta en los textos ese tope de \"cuatro quintos de la jornada ordinaria semanal\". Con mi conocimiento, no recuerdo que la norma lo establezca [conocimiento propio].\n- **D)** Es falsa. El sobretiempo es voluntario, pero se paga el efectivamente prestado en beneficio del empleador, no solo el pactado expresamente [p14]. Esto último lo complemento con [conocimiento propio]: el pago procede cuando el empleador dispone el sobretiempo de forma expresa o tácita.",
+ "usage": {
+  "input_tokens": 12592,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1165,
+  "output_tokens_details": {
+   "thinking_tokens": 564
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 564,
+ "stop_reason": "end_turn"
+}

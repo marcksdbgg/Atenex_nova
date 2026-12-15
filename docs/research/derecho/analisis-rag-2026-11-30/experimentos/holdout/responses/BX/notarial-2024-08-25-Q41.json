@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q41",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- La Ley General de Sociedades solo reconoce el derecho de oposición de los acreedores en la reducción de capital (art. 219) [a1]. La fusión y la escisión remiten a ese mismo artículo 219: el art. 359 regula la fusión y el art. 383 la escisión [p2][p8].\n- Esto descarta B y C, porque ambos supuestos sí admiten oposición. En consecuencia, D también es incorrecta.\n- La transformación no extingue la personalidad jurídica ni transmite patrimonios. La sociedad sigue siendo la misma, con la misma deudora frente a sus acreedores. Por eso la Ley no le confiere oposición a los acreedores; solo da derecho de separación a los socios y mantiene su responsabilidad por las deudas anteriores. Esta regla proviene de mi recuerdo del régimen de transformación (arts. 337 y ss.), que no figura en los textos [conocimiento propio].\n- El fragmento [p1] menciona oposición en la transformación, pero pertenece a otra norma, un reglamento de \"Empresas\" y no la Ley General de Sociedades. No es aplicable aquí.",
+ "usage": {
+  "input_tokens": 13055,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1049,
+  "output_tokens_details": {
+   "thinking_tokens": 644
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 644,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q06",
+ "text": "Respuesta: B\n\n**Norma decisiva.** Nueva Ley Procesal del Trabajo (Ley 29497), art. 21.\n\n- La regla general es que los medios probatorios se ofrecen únicamente en la demanda y en la contestación.\n- La excepción es solo \"hasta el momento previo a la actuación probatoria\", y únicamente para hechos nuevos o pruebas conocidas u obtenidas con posterioridad.\n- La empresa presentó el certificado de defunción con su apelación. Eso es posterior a la audiencia de actuación probatoria y a la sentencia, así que queda fuera de la excepción.\n- El último párrafo del art. 21 dice que la prueba extemporánea no anula la sentencia y que \"no puede servir de fundamento de la sentencia\". Por eso no debe admitirse.\n- El art. 33 regula la segunda instancia como audiencia de vista con exposición oral. No abre una nueva oportunidad para ofrecer pruebas.\n\n**Por qué C no es correcta.** Que la prueba sea \"recién obtenida\" no basta. Esa circunstancia solo habilita el ofrecimiento hasta antes de la actuación probatoria, no en la apelación. Además, el certificado de defunción de 2021 ya existía al demandar, lo que hace menos plausible que fuera \"recién obtenido\".\n\n**Por qué las otras no lo son.**\n- **A** es falsa. La historia clínica puede aportarse al proceso por los familiares o sucesores, y el poder inscrito respalda esa facultad. No hay prohibición en el proceso laboral.\n- **D** es falsa. El propio art. 21 prevé una excepción.\n\n**Reserva.** Mi razonamiento no es del todo seguro. El Pleno Jurisdiccional Laboral 2018, que cita el Décimo Pleno Casatorio Civil, admite excepcionalmente pruebas en segunda instancia. Esto aplica a la prueba de oficio y a la prueba \"definitoria de la controversia\", y exige no interpretar el art. 21 de modo cerrado. Ese criterio no es el texto literal del art. 21 ni un acuerdo supremo vinculante. Con el texto literal, la respuesta es B.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Nueva Ley Procesal del Trabajo prueba nueva en apelación segunda instancia medios probatorios extemporáneos artículo 21"
+   },
+   "chars": 7705
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "pleno jurisdiccional laboral admisión de medios probatorios en segunda instancia apelación de sentencia NLPT"
+   },
+   "chars": 7991
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2502,
+  "cache_creation_input_tokens": 14497,
+  "cache_read_input_tokens": 6743
+ },
+ "usd": 0.0626,
+ "latency_s": 53.0,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

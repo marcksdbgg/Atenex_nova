@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q31",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl caso corresponde al contrato temporal por necesidades del mercado (art. 58 del TUO del D. Leg. 728, aprobado por D.S. 003-97-TR). Este contrato se celebra «para atender incrementos coyunturales de la producción originados por variaciones sustanciales de la demanda en el mercado», aunque se trate de labores ordinarias de la empresa que no pueden ser satisfechas con personal permanente [a2]. La causa objetiva debe sustentarse en un «incremento temporal e imprevisible del ritmo normal de la actividad productiva» [a2]. El enunciado habla de un «incremento imprevisible de la demanda», que coincide casi literalmente con esa definición.\n\nLas demás alternativas no encajan:\n- **Inicio o incremento de actividad (A y C):** exige una nueva actividad empresarial, como la apertura de establecimientos o mercados o el inicio de nuevas actividades [a2]. Aquí la actividad ya existía y lo que subió fue la demanda.\n- **Reconversión empresarial (B):** exige sustitución, ampliación o modificación de actividades, o una variación tecnológica en maquinaria o procesos [a3]. El caso no menciona nada de eso.\n- **Ocasional (E):** atiende necesidades transitorias distintas de la actividad habitual del centro de trabajo [a3]. Producir vacunas era la actividad habitual del laboratorio.",
+ "usage": {
+  "input_tokens": 14033,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 500,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

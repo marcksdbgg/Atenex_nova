@@ -1,0 +1,2372 @@
+{
+ "notarial-2026-11-08-Q03": {
+  "kind": "norma",
+  "base": "CPC 190 (hechos y costumbre) + CC 2051/2052 (prueba de la ley extranjera)",
+  "pack_size": 52,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-120007$",
+      "Art[íi]culo190[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-b46f23d5f0a9487c0dcf",
+      "doc": "EP-120007",
+      "bm25_q": 678,
+      "dense_q": 49,
+      "bm25_rw": 4,
+      "dense_rw": 30,
+      "rrf": 6,
+      "in_pool": true,
+      "rrf_in_pool": 6,
+      "rerank_rank": 7,
+      "final_rank": 5,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   },
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo205[12][°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-7ea79e6f38ee1eca233b",
+      "doc": "EP-60",
+      "bm25_q": 3,
+      "dense_q": 2,
+      "bm25_rw": 1,
+      "dense_rw": 1,
+      "rrf": 1,
+      "in_pool": true,
+      "rrf_in_pool": 1,
+      "rerank_rank": 27,
+      "final_rank": 24,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2026-11-08-Q07": {
+  "kind": "norma",
+  "base": "LGS 153",
+  "pack_size": 52,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "AJ08-EMP-01",
+      "elegidoporlajuntageneral"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-90276bd24279f6b65f1e",
+      "doc": "AJ08-EMP-01-F02",
+      "bm25_q": 1,
+      "dense_q": 1,
+      "bm25_rw": 2,
+      "dense_rw": 4,
+      "rrf": 1,
+      "in_pool": true,
+      "rrf_in_pool": 1,
+      "rerank_rank": 15,
+      "final_rank": 15,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2026-11-08-Q19": {
+  "kind": "norma",
+  "base": "CC 167/155, CPC 75 (poder especial para transigir)",
+  "pack_size": 52,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo167[°º]?\\.?[-–—]"
+     ],
+     [
+      "EP-60$",
+      "Art[íi]culo155[°º]?\\.?[-–—]"
+     ],
+     [
+      "EP-120007$",
+      "Art[íi]culo75[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 4,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-649f0e98df8ea7663098",
+      "doc": "EP-60",
+      "bm25_q": 10150,
+      "dense_q": 24926,
+      "bm25_rw": 59,
+      "dense_rw": 909,
+      "rrf": 307,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-e8c41a65a416348b6b08",
+      "doc": "EP-60",
+      "bm25_q": 1609,
+      "dense_q": 2128,
+      "bm25_rw": 76,
+      "dense_rw": 341,
+      "rrf": 260,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-e3f47541194ae18680e2",
+      "doc": "EP-60",
+      "bm25_q": 44730,
+      "dense_q": 15648,
+      "bm25_rw": 254,
+      "dense_rw": 1273,
+      "rrf": 918,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-516b4ed6ac2b64315c93",
+      "doc": "EP-120007",
+      "bm25_q": 22040,
+      "dense_q": 29641,
+      "bm25_rw": 171,
+      "dense_rw": 872,
+      "rrf": 640,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "notarial-2026-11-08-Q26": {
+  "kind": "c1",
+  "base": "LGS 383 (oposición en escisión, remite al 219)",
+  "pack_size": 54,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "AJ08-EMP-01",
+      "Art[íi]culo383\\.?-Derechodeoposici"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-be0164f74340c21bf821",
+      "doc": "AJ08-EMP-01-F02",
+      "bm25_q": 3,
+      "dense_q": 2157,
+      "bm25_rw": 6,
+      "dense_rw": 33,
+      "rrf": 10,
+      "in_pool": true,
+      "rrf_in_pool": 10,
+      "rerank_rank": 13,
+      "final_rank": 13,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2026-11-08-Q44": {
+  "kind": "c1",
+  "base": "LGS 265, 270: B y C son ambas incorrectas",
+  "pack_size": 53,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ },
+ "notarial-2026-11-08-Q50": {
+  "kind": "norma",
+  "base": "CPC 673 (anotación de demanda, partes)",
+  "pack_size": 53,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-120007$",
+      "Art[íi]culo673[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-9097fbab26fd8d7360e5",
+      "doc": "EP-120007",
+      "bm25_q": 13,
+      "dense_q": 8142,
+      "bm25_rw": 6,
+      "dense_rw": 229,
+      "rrf": 13,
+      "in_pool": true,
+      "rrf_in_pool": 13,
+      "rerank_rank": 3,
+      "final_rank": 2,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2026-11-08-Q55": {
+  "kind": "norma",
+  "base": "CP 428",
+  "pack_size": 53,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "Art[íi]culo428[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-840cb163d22e00268f8c",
+      "doc": "EP-2",
+      "bm25_q": 1,
+      "dense_q": 1,
+      "bm25_rw": 1,
+      "dense_rw": 2,
+      "rrf": 1,
+      "in_pool": true,
+      "rrf_in_pool": 1,
+      "rerank_rank": 7,
+      "final_rank": 7,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-af766a5fe97f8f6011df",
+      "doc": "EP-2",
+      "bm25_q": 2,
+      "dense_q": 90,
+      "bm25_rw": 445,
+      "dense_rw": 192,
+      "rrf": 18,
+      "in_pool": true,
+      "rrf_in_pool": 18,
+      "rerank_rank": 28,
+      "final_rank": 27,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2026-09-13-Q11": {
+  "kind": "norma",
+  "base": "CC 1265 dación en pago",
+  "pack_size": 50,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo1265[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-ded1113bb3fae754d027",
+      "doc": "EP-60",
+      "bm25_q": 61,
+      "dense_q": 677,
+      "bm25_rw": 8,
+      "dense_rw": 112,
+      "rrf": 24,
+      "in_pool": true,
+      "rrf_in_pool": 24,
+      "rerank_rank": 10,
+      "final_rank": 10,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2026-09-13-Q12": {
+  "kind": "norma",
+  "base": "CPC 93",
+  "pack_size": 52,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-120007$",
+      "Art[íi]culo93[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-8eaf1bb7b013efc911d8",
+      "doc": "EP-120007",
+      "bm25_q": 2,
+      "dense_q": 48,
+      "bm25_rw": 2,
+      "dense_rw": 18,
+      "rrf": 4,
+      "in_pool": true,
+      "rrf_in_pool": 4,
+      "rerank_rank": 3,
+      "final_rank": 3,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-691d476fffbd703b6382",
+      "doc": "EP-120007",
+      "bm25_q": 4,
+      "dense_q": 95,
+      "bm25_rw": 6,
+      "dense_rw": 15,
+      "rrf": 6,
+      "in_pool": true,
+      "rrf_in_pool": 6,
+      "rerank_rank": 6,
+      "final_rank": 6,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2026-09-13-Q16": {
+  "kind": "norma",
+  "base": "Ley 26662 art. 6 (oposición: el notario suspende)",
+  "pack_size": 52,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-120008",
+      "Art[íi]culo6\\.?-?Consentimiento"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-3f27b69b9da1e7ac5d52",
+      "doc": "EP-120008",
+      "bm25_q": 8682,
+      "dense_q": 1276,
+      "bm25_rw": 75,
+      "dense_rw": 139,
+      "rrf": 165,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "notarial-2026-09-13-Q19": {
+  "kind": "norma",
+  "base": "CC 1972",
+  "pack_size": 53,
+  "stage": 2,
+  "stage_name": "pool_cortado",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo1972[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 2,
+    "passages": [
+     {
+      "pid": "p-547933170e2aeefa2593",
+      "doc": "EP-60",
+      "bm25_q": 2883,
+      "dense_q": 2644,
+      "bm25_rw": 7,
+      "dense_rw": 60,
+      "rrf": 36,
+      "in_pool": true,
+      "rrf_in_pool": 36,
+      "rerank_rank": 61,
+      "final_rank": 61,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2025-11-16-Q05": {
+  "kind": "norma",
+  "base": "CPP 185 (el CPP sí define documento)",
+  "pack_size": 53,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-70003$",
+      "Art[íi]culo185[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-29ce0022ddb27ff2f67a",
+      "doc": "EP-70003",
+      "bm25_q": 38012,
+      "dense_q": 202,
+      "bm25_rw": 11,
+      "dense_rw": 18,
+      "rrf": 10,
+      "in_pool": true,
+      "rrf_in_pool": 10,
+      "rerank_rank": 11,
+      "final_rank": 10,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-29fa3e6c1942081acd4a",
+      "doc": "EP-70003",
+      "bm25_q": 35843,
+      "dense_q": 1101,
+      "bm25_rw": 721,
+      "dense_rw": 76,
+      "rrf": 235,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2025-11-16-Q10": {
+  "kind": "c1",
+  "base": "LGS 440-447: las tres opciones hablan de consorciados",
+  "pack_size": 55,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ },
+ "notarial-2025-11-16-Q20": {
+  "kind": "norma",
+  "base": "CC 1981",
+  "pack_size": 52,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo1981[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-e813cdce53249ef66e33",
+      "doc": "EP-60",
+      "bm25_q": 2,
+      "dense_q": 2,
+      "bm25_rw": 2,
+      "dense_rw": 31,
+      "rrf": 1,
+      "in_pool": true,
+      "rrf_in_pool": 1,
+      "rerank_rank": 14,
+      "final_rank": 14,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-a08dc93049437d7255b7",
+      "doc": "EP-60",
+      "bm25_q": 5,
+      "dense_q": 45,
+      "bm25_rw": 1,
+      "dense_rw": 1,
+      "rrf": 2,
+      "in_pool": true,
+      "rrf_in_pool": 2,
+      "rerank_rank": 13,
+      "final_rank": 13,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2025-11-16-Q22": {
+  "kind": "norma",
+  "base": "Const. 206 reformado por Ley 31988 (bicameral)",
+  "pack_size": 54,
+  "stage": 2,
+  "stage_name": "pool_cortado",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EX-CON",
+      "Art[íi]culo206\\.?-Todareformaconstitucionaldebeseraprobadaconmayor[ií]aabsolutadeln[uú]merolegaldemiembrosdecadac[aá]mara"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 2,
+    "passages": [
+     {
+      "pid": "p-2e6406a79cebdd2476d1",
+      "doc": "EX-CON-MINJUS-21ED-F02",
+      "bm25_q": 1,
+      "dense_q": 17,
+      "bm25_rw": 34,
+      "dense_rw": 125,
+      "rrf": 4,
+      "in_pool": true,
+      "rrf_in_pool": 4,
+      "rerank_rank": 77,
+      "final_rank": 77,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     },
+     {
+      "pid": "p-ef87c283efb7193088e2",
+      "doc": "EX-CON-MINJUS-21ED-F02",
+      "bm25_q": 2,
+      "dense_q": 306,
+      "bm25_rw": 124,
+      "dense_rw": 973,
+      "rrf": 54,
+      "in_pool": true,
+      "rrf_in_pool": 54,
+      "rerank_rank": 96,
+      "final_rank": 96,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2025-11-16-Q26": {
+  "kind": "norma",
+  "base": "CPC 608 / 33",
+  "pack_size": 52,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-120007$",
+      "Art[íi]culo608[°º]?\\.?[-–—]"
+     ],
+     [
+      "EP-120007$",
+      "Art[íi]culo33[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-f125da9c8e97f8688242",
+      "doc": "EP-120007",
+      "bm25_q": 4,
+      "dense_q": 760,
+      "bm25_rw": 12,
+      "dense_rw": 118,
+      "rrf": 12,
+      "in_pool": true,
+      "rrf_in_pool": 12,
+      "rerank_rank": 6,
+      "final_rank": 6,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-a64b92060e424fd56508",
+      "doc": "EP-120007",
+      "bm25_q": 499,
+      "dense_q": 2024,
+      "bm25_rw": 7,
+      "dense_rw": 17,
+      "rrf": 18,
+      "in_pool": true,
+      "rrf_in_pool": 18,
+      "rerank_rank": 4,
+      "final_rank": 4,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2025-11-16-Q27": {
+  "kind": "norma",
+  "base": "Ley 26662 art. 1 num. 11 (solo apoyos de pensionistas) + DS 016-2019-MIMP (ausente)",
+  "pack_size": 52,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-120008",
+      "11\\.Designaci[oó]ndeapoyoparapersonasadultasmayores"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-709a3da0d519f5658d10",
+      "doc": "EP-120008",
+      "bm25_q": 41099,
+      "dense_q": 1089,
+      "bm25_rw": 17057,
+      "dense_rw": 1116,
+      "rrf": 2260,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "notarial-2025-11-16-Q34": {
+  "kind": "c1",
+  "base": "LGS 187: el gerente es removible en cualquier momento, C es falsa y D no puede ser la clave",
+  "pack_size": 52,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ },
+ "notarial-2025-11-16-Q40": {
+  "kind": "norma",
+  "base": "doctrina: el delito culposo como tipo abierto (ausente)",
+  "pack_size": 51,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "tipos?(penal(es)?)?abiertos?"
+     ],
+     [
+      ".",
+      "(delito|tipo)culposo.{0,200}deberobjetivodecuidado"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "notarial-2025-11-16-Q45": {
+  "kind": "norma",
+  "base": "CC 1346",
+  "pack_size": 50,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo1346[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-ab840c0b4e2aa180692d",
+      "doc": "EP-60",
+      "bm25_q": 3,
+      "dense_q": 12,
+      "bm25_rw": 1,
+      "dense_rw": 1,
+      "rrf": 1,
+      "in_pool": true,
+      "rrf_in_pool": 1,
+      "rerank_rank": 13,
+      "final_rank": 13,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2025-11-16-Q47": {
+  "kind": "norma",
+  "base": "Reglamento de Testamentos y Sucesiones Intestadas art. 11 (parte notarial)",
+  "pack_size": 53,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EX-REG",
+      "Art[íi]culo11\\.?-?T[ií]tuloparalaampliaci[oó]ndeasiento"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-9676611c89c196701966",
+      "doc": "EX-REG-SUNARP-COMPENDIO-2022-F01",
+      "bm25_q": 2,
+      "dense_q": 19,
+      "bm25_rw": 1,
+      "dense_rw": 1,
+      "rrf": 2,
+      "in_pool": true,
+      "rrf_in_pool": 2,
+      "rerank_rank": 12,
+      "final_rank": 12,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2025-11-16-Q50": {
+  "kind": "norma",
+  "base": "Ley 26662 art. 46",
+  "pack_size": 52,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-120008",
+      "Art[íi]culo46[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-13a450a873f2d5dedd72",
+      "doc": "EP-120008",
+      "bm25_q": 21,
+      "dense_q": 6,
+      "bm25_rw": 19,
+      "dense_rw": 2,
+      "rrf": 4,
+      "in_pool": true,
+      "rrf_in_pool": 4,
+      "rerank_rank": 7,
+      "final_rank": 7,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "notarial-2025-11-16-Q56": {
+  "kind": "c1",
+  "base": "Const. 162: proponer medidas al Congreso cabe en A y en B",
+  "pack_size": 53,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ },
+ "notarial-2025-11-16-Q60": {
+  "kind": "norma",
+  "base": "RGRP art. 64 (anotaciones preventivas)",
+  "pack_size": 53,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "Art[íi]culo64\\.?-?Definici[oó]nLasanotacionespreventivas"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-9048ff86e038988f5fb2",
+      "doc": "AJ08-EMP-08-F02",
+      "bm25_q": 286,
+      "dense_q": 2928,
+      "bm25_rw": 2014,
+      "dense_rw": 299,
+      "rrf": 519,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-2d7290eb6e30cfb64b41",
+      "doc": "AJ08-EMP-08-F02",
+      "bm25_q": 67,
+      "dense_q": 31,
+      "bm25_rw": 111,
+      "dense_rw": 12,
+      "rrf": 4,
+      "in_pool": true,
+      "rrf_in_pool": 4,
+      "rerank_rank": 12,
+      "final_rank": 12,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2025-P01-Q17": {
+  "kind": "aplicacion",
+  "base": "ponderación (proporcionalidad) frente a mínima intervención: criterio",
+  "pack_size": 54,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ },
+ "jnj-2025-P01-Q21": {
+  "kind": "norma",
+  "base": "DL 1106 art. 3 + Ley 28306 6.ª DCTF (umbral US$ 10 000)",
+  "pack_size": 52,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-20001",
+      "Art[íi]culo3\\.?-"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-0bc4a4e3eade08db8000",
+      "doc": "EP-20001",
+      "bm25_q": 778,
+      "dense_q": 245,
+      "bm25_rw": 1743,
+      "dense_rw": 201,
+      "rrf": 311,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-0dcdf695ad7ad4ddae33",
+      "doc": "EP-20001",
+      "bm25_q": 64671,
+      "dense_q": 1543,
+      "bm25_rw": 79083,
+      "dense_rw": 2018,
+      "rrf": 3604,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "patterns": [
+     [
+      "EP-20001",
+      "Sexta:?Obligaci[óo]ndedeclarar"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 2,
+    "passages": [
+     {
+      "pid": "p-a609666d97e42d8c0df5",
+      "doc": "EP-20001",
+      "bm25_q": 1,
+      "dense_q": 10,
+      "bm25_rw": 1,
+      "dense_rw": 128,
+      "rrf": 2,
+      "in_pool": true,
+      "rrf_in_pool": 2,
+      "rerank_rank": 66,
+      "final_rank": 66,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2025-P01-Q36": {
+  "kind": "norma",
+  "base": "CP 386 (árbitros)",
+  "pack_size": 53,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "Art[íi]culo386[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-9bb2b0c03bb8116dcb5f",
+      "doc": "EP-2",
+      "bm25_q": 29826,
+      "dense_q": 77,
+      "bm25_rw": 28019,
+      "dense_rw": 860,
+      "rrf": 320,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2025-M01-Q42": {
+  "kind": "norma",
+  "base": "Ley 30466 art. 2.5 (ausente)",
+  "pack_size": 54,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "30466.{0,400}(corto|mediano)plazo"
+     ],
+     [
+      ".",
+      "efectosacorto,medianoylargoplazo"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "jnj-2024-conv001-P1-Q06": {
+  "kind": "c1",
+  "base": "NLPT 21 admite excepciones: D («no existen excepciones») contradice la norma",
+  "pack_size": 53,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-48",
+      "Art[íi]culo21[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-9c58f1b1cdf2ee2e8847",
+      "doc": "EP-48",
+      "bm25_q": 788,
+      "dense_q": 1491,
+      "bm25_rw": 2356,
+      "dense_rw": 82,
+      "rrf": 288,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2024-conv001-P1-Q15": {
+  "kind": "norma",
+  "base": "CC 927",
+  "pack_size": 51,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo927[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-b64c4415c98d10996219",
+      "doc": "EP-60",
+      "bm25_q": 1329,
+      "dense_q": 1487,
+      "bm25_rw": 4698,
+      "dense_rw": 3420,
+      "rrf": 2255,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-c48029f6986a6e9949b6",
+      "doc": "EP-60",
+      "bm25_q": 17868,
+      "dense_q": 7050,
+      "bm25_rw": 865,
+      "dense_rw": 4369,
+      "rrf": 2817,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2024-conv001-P1-Q18": {
+  "kind": "norma",
+  "base": "CC 2022 / 2014",
+  "pack_size": 51,
+  "stage": 2,
+  "stage_name": "pool_cortado",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo2022[°º]?\\.?[-–—]"
+     ],
+     [
+      "EP-60$",
+      "Art[íi]culo2014\\.?Principiodebuenafe"
+     ]
+    ],
+    "n_passages": 3,
+    "stage": 2,
+    "passages": [
+     {
+      "pid": "p-f4194525425c2ab96190",
+      "doc": "EP-60",
+      "bm25_q": 3456,
+      "dense_q": 2407,
+      "bm25_rw": 168,
+      "dense_rw": 690,
+      "rrf": 526,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-2fbc14ab186a0d8d65df",
+      "doc": "EP-60",
+      "bm25_q": 966,
+      "dense_q": 1073,
+      "bm25_rw": 283,
+      "dense_rw": 421,
+      "rrf": 488,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-cd9ebd9f3893a5ab0c62",
+      "doc": "EP-60",
+      "bm25_q": 121,
+      "dense_q": 60,
+      "bm25_rw": 9,
+      "dense_rw": 128,
+      "rrf": 21,
+      "in_pool": true,
+      "rrf_in_pool": 21,
+      "rerank_rank": 92,
+      "final_rank": 92,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv001-P1-Q19": {
+  "kind": "norma",
+  "base": "CPDC 50 (cláusulas abusivas) — base parcial",
+  "pack_size": 50,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-17$",
+      "Art[íi]culo50[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-732c6757e7c20c6d5d6a",
+      "doc": "EP-17",
+      "bm25_q": 45370,
+      "dense_q": 24099,
+      "bm25_rw": 411,
+      "dense_rw": 914,
+      "rrf": 1288,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2024-conv001-P1-Q20": {
+  "kind": "aplicacion",
+  "base": "aliud pro alio (doctrina; CC 1503-1513 en el paquete)",
+  "pack_size": 50,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ },
+ "jnj-2024-conv001-P1-Q22": {
+  "kind": "c1",
+  "base": "la creencia de licitud es error de prohibición, no de tipo",
+  "pack_size": 52,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ },
+ "jnj-2024-conv001-P1-Q27": {
+  "kind": "norma",
+  "base": "TUO LRCT 9",
+  "pack_size": 53,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EX-LAB",
+      "Art[íi]culo9\\.?-?Enmateriadenegociaci[oó]ncolectiva"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-abfd2095223892de5d0e",
+      "doc": "EX-LAB-LRCT-CONGRESO-F01",
+      "bm25_q": 19,
+      "dense_q": 2232,
+      "bm25_rw": 37,
+      "dense_rw": 59,
+      "rrf": 18,
+      "in_pool": true,
+      "rrf_in_pool": 18,
+      "rerank_rank": 18,
+      "final_rank": 18,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-8572d33bef17e7d5669c",
+      "doc": "EX-LAB-MTPE-COMPENDIO-F01",
+      "bm25_q": 27,
+      "dense_q": 209,
+      "bm25_rw": 12,
+      "dense_rw": 35,
+      "rrf": 6,
+      "in_pool": true,
+      "rrf_in_pool": 6,
+      "rerank_rank": 10,
+      "final_rank": 9,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv001-P1-Q33": {
+  "kind": "norma",
+  "base": "Reglamento del Código de Ética Parlamentaria 2023-2025 (ausente)",
+  "pack_size": 54,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "ReglamentodelC[oó]digode[EÉ]ticaParlamentaria"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "jnj-2024-conv002-M1-Q12": {
+  "kind": "norma",
+  "base": "jurisprudencia: negociación incompatible como peligro abstracto (ausente)",
+  "pack_size": 52,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "negociaci[oó]nincompatible.{0,600}peligro|peligro.{0,300}negociaci[oó]nincompatible"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "jnj-2024-conv002-M1-Q14": {
+  "kind": "norma",
+  "base": "CP 384 + CP 426",
+  "pack_size": 51,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "Art[íi]culo384[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-e8d3eda7dba1e4683bba",
+      "doc": "EP-2",
+      "bm25_q": 29,
+      "dense_q": 29,
+      "bm25_rw": 169,
+      "dense_rw": 45,
+      "rrf": 6,
+      "in_pool": true,
+      "rrf_in_pool": 6,
+      "rerank_rank": 27,
+      "final_rank": 26,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-ef81713312921a35756b",
+      "doc": "EP-2",
+      "bm25_q": 49,
+      "dense_q": 268,
+      "bm25_rw": 1110,
+      "dense_rw": 634,
+      "rrf": 121,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   },
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "Art[íi]culo426[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-fe04ea02b2ad376f8234",
+      "doc": "EP-2",
+      "bm25_q": 670,
+      "dense_q": 2081,
+      "bm25_rw": 1459,
+      "dense_rw": 1903,
+      "rrf": 1356,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2024-conv002-M1-Q15": {
+  "kind": "norma",
+  "base": "doctrina: imputación a la víctima (ausente)",
+  "pack_size": 51,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "(imputaci[oó]nalav[ií]ctima|autopuestaenpeligro|competenciadelav[ií]ctima|acci[oó]napropioriesgo)"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "jnj-2024-conv002-M1-Q17": {
+  "kind": "norma",
+  "base": "CP 20.2",
+  "pack_size": 52,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "2\\.Elmenordedieciochoa[ñn]os"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-8ff2f5cc8c7a37fed73a",
+      "doc": "EP-2",
+      "bm25_q": 948,
+      "dense_q": 3527,
+      "bm25_rw": 144,
+      "dense_rw": 775,
+      "rrf": 427,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2024-conv002-M1-Q26": {
+  "kind": "norma",
+  "base": "CPP 469 (salvo que la acumulación resulte indispensable)",
+  "pack_size": 53,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-70003$|MINJUS-CPP",
+      "acumulaci[oó]nresultaindispensable"
+     ]
+    ],
+    "n_passages": 3,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-a74f9a06c22f25f7cc80",
+      "doc": "EP-70003",
+      "bm25_q": 877,
+      "dense_q": 9975,
+      "bm25_rw": 2,
+      "dense_rw": 88,
+      "rrf": 24,
+      "in_pool": true,
+      "rrf_in_pool": 24,
+      "rerank_rank": 43,
+      "final_rank": 41,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-a362f6782ab877c65887",
+      "doc": "MINJUS-CPP-2024",
+      "bm25_q": 1039,
+      "dense_q": 2793,
+      "bm25_rw": 5,
+      "dense_rw": 224,
+      "rrf": 38,
+      "in_pool": true,
+      "rrf_in_pool": 38,
+      "rerank_rank": 74,
+      "final_rank": 71,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     },
+     {
+      "pid": "p-7181e128ab3cebd11307",
+      "doc": "MINJUS-CPP-2024",
+      "bm25_q": 8565,
+      "dense_q": 93,
+      "bm25_rw": 335,
+      "dense_rw": 847,
+      "rrf": 215,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv002-M1-Q34": {
+  "kind": "norma",
+  "base": "AP 04-2023/CIJ-112 (ausente)",
+  "pack_size": 51,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "(0?4-2023/CIJ|AcuerdoPlenarioN?[°º.]*0?4-2023)"
+     ],
+     [
+      ".",
+      "(traspaso|entrega)(del)?(control|dominio)"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "jnj-2024-conv002-M1-Q35": {
+  "kind": "norma",
+  "base": "AP 06-2019 / 3-2011: trata como delito de tendencia interna trascendente",
+  "pack_size": 52,
+  "stage": 2,
+  "stage_name": "pool_cortado",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EX-PJ-AP-06-2019|EX-PJ-PPEN-VII-2011|EX-JUR-DLJV-PENAL1",
+      "tendenciainternatrascendente"
+     ]
+    ],
+    "n_passages": 8,
+    "stage": 2,
+    "passages": [
+     {
+      "pid": "p-28bc5acf3d5746997f24",
+      "doc": "EX-JUR-DLJV-PENAL1-F02",
+      "bm25_q": 32411,
+      "dense_q": 36957,
+      "bm25_rw": 15699,
+      "dense_rw": 3628,
+      "rrf": 11821,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-967c9d0353fee93c410a",
+      "doc": "EX-JUR-DLJV-PENAL1-F02",
+      "bm25_q": 8401,
+      "dense_q": 15404,
+      "bm25_rw": 4054,
+      "dense_rw": 2346,
+      "rrf": 4834,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-da31ec34dba0ef385b5d",
+      "doc": "EX-JUR-DLJV-PENAL1-F02",
+      "bm25_q": 14820,
+      "dense_q": 14098,
+      "bm25_rw": 2566,
+      "dense_rw": 2657,
+      "rrf": 4524,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-08bb7a99aa3a15dff05e",
+      "doc": "EX-JUR-DLJV-PENAL1-F02",
+      "bm25_q": 78,
+      "dense_q": 1155,
+      "bm25_rw": 13,
+      "dense_rw": 25,
+      "rrf": 21,
+      "in_pool": true,
+      "rrf_in_pool": 21,
+      "rerank_rank": 77,
+      "final_rank": 76,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     },
+     {
+      "pid": "p-b4b0a6461590d22c4c15",
+      "doc": "EX-PJ-AP-06-2019-F01",
+      "bm25_q": 188,
+      "dense_q": 131,
+      "bm25_rw": 96,
+      "dense_rw": 7,
+      "rrf": 31,
+      "in_pool": true,
+      "rrf_in_pool": 31,
+      "rerank_rank": 88,
+      "final_rank": 86,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     },
+     {
+      "pid": "p-644bd8311ba17f517508",
+      "doc": "EX-PJ-PPEN-VII-2011-F01",
+      "bm25_q": 834,
+      "dense_q": 375,
+      "bm25_rw": 124,
+      "dense_rw": 64,
+      "rrf": 146,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-0af09d3ed7dc591562d3",
+      "doc": "EX-PJ-PPEN-VII-2011-F01",
+      "bm25_q": 749,
+      "dense_q": 1368,
+      "bm25_rw": 240,
+      "dense_rw": 50,
+      "rrf": 192,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-ee56d07625f178cf2a1b",
+      "doc": "EX-PJ-PPEN-VII-2011-F01",
+      "bm25_q": 186,
+      "dense_q": 331,
+      "bm25_rw": 30,
+      "dense_rw": 89,
+      "rrf": 67,
+      "in_pool": true,
+      "rrf_in_pool": 67,
+      "rerank_rank": 56,
+      "final_rank": 55,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv005-P10-Q04": {
+  "kind": "norma",
+  "base": "CP 442",
+  "pack_size": 52,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "Art[íi]culo442[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-425c96663800a39fb919",
+      "doc": "EP-2",
+      "bm25_q": 10060,
+      "dense_q": 52,
+      "bm25_rw": 290,
+      "dense_rw": 32,
+      "rrf": 27,
+      "in_pool": true,
+      "rrf_in_pool": 27,
+      "rerank_rank": 1,
+      "final_rank": 1,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv005-P10-Q06": {
+  "kind": "norma",
+  "base": "CC 482",
+  "pack_size": 51,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo482[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-e4b8c6b22fa1a5399b76",
+      "doc": "EP-60",
+      "bm25_q": 7,
+      "dense_q": 11,
+      "bm25_rw": 1,
+      "dense_rw": 1,
+      "rrf": 1,
+      "in_pool": true,
+      "rrf_in_pool": 1,
+      "rerank_rank": 1,
+      "final_rank": 1,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv005-P10-Q09": {
+  "kind": "norma",
+  "base": "DL 822, Ley sobre el Derecho de Autor (ausente)",
+  "pack_size": 51,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "(setentaa[ñn]os|70a[ñn]os).{0,200}(muerte|fallecimiento)delautor"
+     ],
+     [
+      ".",
+      "(cesi[oó]n|transferencia)dederechospatrimoniales"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "jnj-2024-conv005-P10-Q12": {
+  "kind": "norma",
+  "base": "CC 1680 / 1682",
+  "pack_size": 52,
+  "stage": 2,
+  "stage_name": "pool_cortado",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-60$",
+      "Art[íi]culo168[02]\\.?-"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 2,
+    "passages": [
+     {
+      "pid": "p-0286da3a36655b292350",
+      "doc": "EP-60",
+      "bm25_q": 658,
+      "dense_q": 1816,
+      "bm25_rw": 5,
+      "dense_rw": 91,
+      "rrf": 52,
+      "in_pool": true,
+      "rrf_in_pool": 52,
+      "rerank_rank": 74,
+      "final_rank": 74,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     },
+     {
+      "pid": "p-073d86dd390e535e3f1f",
+      "doc": "EP-60",
+      "bm25_q": 3875,
+      "dense_q": 1370,
+      "bm25_rw": 9,
+      "dense_rw": 127,
+      "rrf": 68,
+      "in_pool": true,
+      "rrf_in_pool": 68,
+      "rerank_rank": 85,
+      "final_rank": 85,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv005-P10-Q16": {
+  "kind": "norma",
+  "base": "Ley 28518 art. 3",
+  "pack_size": 52,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EX-LAB",
+      "noest[áa]nsujetasalanormativ"
+     ]
+    ],
+    "n_passages": 3,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-1436ff10771e53d60707",
+      "doc": "EX-LAB-MTPE-COMPENDIO-F01",
+      "bm25_q": 23,
+      "dense_q": 281,
+      "bm25_rw": 3,
+      "dense_rw": 38,
+      "rrf": 7,
+      "in_pool": true,
+      "rrf_in_pool": 7,
+      "rerank_rank": 6,
+      "final_rank": 6,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     },
+     {
+      "pid": "p-29e28aaa7c1039195b58",
+      "doc": "EX-LAB-MTPE-COMPENDIO-F01",
+      "bm25_q": 1923,
+      "dense_q": 1518,
+      "bm25_rw": 127,
+      "dense_rw": 493,
+      "rrf": 362,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-8f7b92b12ae40d82d5c9",
+      "doc": "EX-LAB-MTPE-COMPENDIO-F01",
+      "bm25_q": 10,
+      "dense_q": 4394,
+      "bm25_rw": 7,
+      "dense_rw": 228,
+      "rrf": 21,
+      "in_pool": true,
+      "rrf_in_pool": 21,
+      "rerank_rank": 63,
+      "final_rank": 63,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv005-P10-Q23": {
+  "kind": "norma",
+  "base": "CP 444",
+  "pack_size": 51,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "Art[íi]culo444[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 2,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-f0c326a2e73e6ba25b84",
+      "doc": "EP-2",
+      "bm25_q": 4116,
+      "dense_q": 1207,
+      "bm25_rw": 47,
+      "dense_rw": 188,
+      "rrf": 114,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     },
+     {
+      "pid": "p-77835f2e4254d7438457",
+      "doc": "EP-2",
+      "bm25_q": 4106,
+      "dense_q": 599,
+      "bm25_rw": 91,
+      "dense_rw": 144,
+      "rrf": 132,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2024-conv006-M18-Q13": {
+  "kind": "norma",
+  "base": "CP 151",
+  "pack_size": 51,
+  "stage": 2,
+  "stage_name": "pool_cortado",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "Art[íi]culo151[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 2,
+    "passages": [
+     {
+      "pid": "p-db78e987f951fc0725cd",
+      "doc": "EP-2",
+      "bm25_q": 2878,
+      "dense_q": 731,
+      "bm25_rw": 9,
+      "dense_rw": 191,
+      "rrf": 41,
+      "in_pool": true,
+      "rrf_in_pool": 41,
+      "rerank_rank": 72,
+      "final_rank": 68,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv006-M18-Q14": {
+  "kind": "norma",
+  "base": "doctrina: prohibición de regreso / conducta neutral (ausente)",
+  "pack_size": 52,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "(prohibici[oó]nderegreso|conductaneutral|conductasneutrales|rolinocuo)"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "jnj-2024-conv006-M18-Q17": {
+  "kind": "aplicacion",
+  "base": "aplicación temporal del CPP 339.1 (AP 1-2010 y 3-2012 en el corpus, no deciden)",
+  "pack_size": 53,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ },
+ "jnj-2024-conv006-M18-Q18": {
+  "kind": "norma",
+  "base": "Cas. 383-2012 (citada en AP 02B-2023)",
+  "pack_size": 53,
+  "stage": 2,
+  "stage_name": "pool_cortado",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "383-2012"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 2,
+    "passages": [
+     {
+      "pid": "p-c9cb4274228db5ff9b3f",
+      "doc": "EX-PJ-AP-02B-2023-F02",
+      "bm25_q": 1270,
+      "dense_q": 13,
+      "bm25_rw": 211,
+      "dense_rw": 5,
+      "rrf": 18,
+      "in_pool": true,
+      "rrf_in_pool": 18,
+      "rerank_rank": 66,
+      "final_rank": 66,
+      "in_pack_24k": false,
+      "in_pack_46k": true,
+      "stage": 2
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv006-M18-Q23": {
+  "kind": "norma",
+  "base": "CP 20.3 (en cualquier documento que lo transcriba)",
+  "pack_size": 51,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "agresi[oó]nileg[ií]tima.{0,300}necesidadracional"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-d3aff1303b17dc29a7a0",
+      "doc": "SPIJ-DL1094",
+      "bm25_q": 34900,
+      "dense_q": 15971,
+      "bm25_rw": 1,
+      "dense_rw": 449,
+      "rrf": 25,
+      "in_pool": true,
+      "rrf_in_pool": 25,
+      "rerank_rank": 12,
+      "final_rank": 10,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv006-M18-Q24": {
+  "kind": "norma",
+  "base": "CP 151-A",
+  "pack_size": 50,
+  "stage": 3,
+  "stage_name": "paquete24k",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-2$",
+      "Art[íi]culo151-A"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 3,
+    "passages": [
+     {
+      "pid": "p-db78e987f951fc0725cd",
+      "doc": "EP-2",
+      "bm25_q": 1904,
+      "dense_q": 353,
+      "bm25_rw": 15,
+      "dense_rw": 114,
+      "rrf": 27,
+      "in_pool": true,
+      "rrf_in_pool": 27,
+      "rerank_rank": 39,
+      "final_rank": 38,
+      "in_pack_24k": true,
+      "in_pack_46k": true,
+      "stage": 3
+     }
+    ]
+   }
+  ],
+  "stage_46k": 3
+ },
+ "jnj-2024-conv006-M18-Q27": {
+  "kind": "norma",
+  "base": "CPP 159",
+  "pack_size": 53,
+  "stage": 1,
+  "stage_name": "corpus_fuera_pool",
+  "groups": [
+   {
+    "patterns": [
+     [
+      "EP-70003$",
+      "Art[íi]culo159[°º]?\\.?[-–—]"
+     ]
+    ],
+    "n_passages": 1,
+    "stage": 1,
+    "passages": [
+     {
+      "pid": "p-6816eb1b4574c603af88",
+      "doc": "EP-70003",
+      "bm25_q": 5515,
+      "dense_q": 2111,
+      "bm25_rw": 189,
+      "dense_rw": 380,
+      "rrf": 428,
+      "in_pool": false,
+      "rrf_in_pool": null,
+      "rerank_rank": null,
+      "final_rank": null,
+      "in_pack_24k": false,
+      "in_pack_46k": false,
+      "stage": 1
+     }
+    ]
+   }
+  ],
+  "stage_46k": 1
+ },
+ "jnj-2024-conv006-M18-Q29": {
+  "kind": "norma",
+  "base": "Cas. 458-2020/Huancavelica (ausente)",
+  "pack_size": 52,
+  "stage": 0,
+  "stage_name": "ausente",
+  "groups": [
+   {
+    "patterns": [
+     [
+      ".",
+      "458-2020/Huancavelica|Casaci[oó]nN?[°º.]*458-2020"
+     ]
+    ],
+    "n_passages": 0,
+    "stage": 0,
+    "passages": []
+   }
+  ],
+  "stage_46k": 0
+ },
+ "jnj-2024-conv006-M18-Q32": {
+  "kind": "aplicacion",
+  "base": "reparto de roles en peculado (AP 2-2011, extraneus: criterio)",
+  "pack_size": 52,
+  "stage": null,
+  "stage_name": "sin_base_especifica",
+  "groups": [],
+  "stage_46k": null
+ }
+}

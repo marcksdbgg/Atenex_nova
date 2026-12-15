@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q48",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n\n- **Norma aplicable:** el Decreto Legislativo N.º 1106, Ley de lucha eficaz contra el lavado de activos y otros delitos relacionados con la minería ilegal y el crimen organizado. Su **artículo 10** regula la autonomía del delito y la prueba indiciaria.\n- **Contenido del artículo 10:**\n  - El lavado de activos es un delito autónomo.\n  - Para investigarlo y sancionarlo no es necesario que el delito fuente (aquí, la minería ilegal, que la propia norma incluye entre las actividades criminales previas) haya sido descubierto, esté en investigación o proceso, o haya terminado en sentencia condenatoria.\n  - Basta acreditar, incluso por prueba indiciaria, el origen ilícito de los bienes y el conocimiento o la posibilidad de conocer ese origen.\n- **Tipo penal aplicable a Luis:** el **artículo 1** del D. Leg. 1106 sanciona los actos de conversión y transferencia. Luis transfiere dinero de origen ilícito al extranjero y usa una sociedad offshore constituida con testaferros para dificultar su identificación y decomiso.\n- **Sujeto activo:** el tipo penal no exige haber participado en el delito fuente. Puede ser autor un tercero ajeno a él, y también quien participó en el delito previo (autolavado). El delito fuente es un elemento normativo del tipo, no un requisito de punibilidad vinculado a la condena.\n- **Jurisprudencia:** esta es la tesis de los Acuerdos Plenarios 3-2010/CJ-116 y 7-2011/CJ-116 de la Corte Suprema.\n\n**Por qué se descartan las demás:**\n\n- **A** contradice expresamente el artículo 10, que no exige condena previa.\n- **B y D** contradicen la autonomía del delito y la posibilidad de imputar a terceros que no intervinieron en el delito fuente.",
+ "usage": {
+  "input_tokens": 455,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1310,
+  "output_tokens_details": {
+   "thinking_tokens": 614
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 614,
+ "stop_reason": "end_turn"
+}

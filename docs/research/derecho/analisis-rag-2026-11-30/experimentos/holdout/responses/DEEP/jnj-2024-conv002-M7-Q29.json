@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q29",
+ "text": "Respuesta: A\n\n**Punto decisivo.** La diferencia entre las alternativas A y C está en el tipo de estado de necesidad. Es justificante si el bien protegido es predominante sobre el dañado (art. 20.4 CP). Es exculpante si los bienes tienen igual jerarquía y se excluye la culpabilidad por inexigibilidad (art. 20.5 CP).\n\n- **Alternativa A (la correcta).** Carla enfrenta un peligro actual y no evitable de otro modo para su vida, su integridad y su libertad. Tres sujetos armados salen a la pista para detenerla, y la única vía de escape es acelerar. Lo que está en conflicto es su vida frente a la de Armando, que son bienes de igual jerarquía. Por eso no hay \"bien predominante\" y el hecho sigue siendo antijurídico. Se le exime por el art. 20.5, ya que no puede exigírsele que soporte el peligro y ella no lo causó. La Exposición de Motivos del Código Penal describe el art. 20.5 como un caso de no exigibilidad de otra conducta (fuente alemana, § 35 StGB). Lo distingue del estado de necesidad justificante, que se basa en la colisión de bienes de distinta jerarquía.\n- **Alternativa C.** El art. 20.4 exige que el bien protegido sea predominante, y aquí no lo es. La figura que realmente justificaría la conducta sería la legítima defensa (art. 20.3), pero no figura entre las opciones.\n- **Alternativa B.** El art. 14 CP exige un error sobre un elemento del tipo. Carla vio que alguien se atravesaba en su camino y continuó, así que no hay error excluyente.\n- **Alternativa D.** El art. 126 CP exige omitir socorro a una persona a la que el agente \"ha herido o incapacitado, poniendo en peligro su vida o su salud\". Armando murió en el acto, así que no había a quién socorrer. Además, volver donde quedaban sujetos armados no le era exigible. Tampoco se configura el art. 127, que exige poder auxiliar \"sin riesgo propio o de tercero\".\n\nLa búsqueda en el corpus solo confirmó el texto del art. 126 y la Exposición de Motivos del art. 20.5. No encontré jurisprudencia vinculante sobre este caso; el resto lo resolví con el texto de los arts. 14, 20 y 126 CP y con doctrina general.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "estado de necesidad exculpante artículo 20 inciso 5 vida contra vida inexigibilidad diferencia estado de necesidad justificante"
+   },
+   "chars": 7936
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "omisión de socorro artículo 126 Código Penal víctima fallecida en el acto imposibilidad de auxilio dolo eventual"
+   },
+   "chars": 7911
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2986,
+  "cache_creation_input_tokens": 26312,
+  "cache_read_input_tokens": 18014
+ },
+ "usd": 0.0496,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q27",
+ "text": "Respuesta: C\n\nLa norma decisiva es el artículo 450.6 del Código Procesal Penal (D. Leg. 957), en el texto modificado por la Ley 31308. Ese inciso tiene dos reglas:\n- **Hechos nuevos:** ampliar el objeto de la investigación por nuevos hechos delictivos sí requiere resolución acusatoria del Congreso. El Fiscal de la Investigación Preparatoria se dirige al Fiscal de la Nación para que formule la denuncia constitucional. Esto descarta A.\n- **Tipificación distinta:** si de la investigación se advierte que la tipificación es diferente a la de la resolución acusatoria, el Fiscal emite una Disposición. Luego pide al Vocal de la Investigación Preparatoria la resolución aprobatoria, que se dicta previa audiencia con las partes. El inciso añade: «En este caso no se requiere la intervención del Congreso». Esto confirma C y descarta B y D, porque la recalificación sí es posible.\n\nEn el caso, la Fiscalía cambia de patrocinio ilegal a cohecho activo sin variar los hechos de la resolución acusatoria. Por eso basta el control judicial por audiencia y no hace falta el Congreso. El artículo 349.2 del CPP apunta en el mismo sentido: la acusación puede darse con una calificación jurídica distinta sobre los mismos hechos.\n\nEl artículo 450.3 dice que la Disposición del Fiscal de la Nación y el auto del Vocal Supremo respetan los hechos y la tipificación de la resolución del Congreso. Esa regla rige solo al formalizar la investigación. El inciso 6 contiene la regla específica para el cambio posterior de tipificación.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "450"
+   },
+   "chars": 4250
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 698,
+  "cache_creation_input_tokens": 10743,
+  "cache_read_input_tokens": 8908
+ },
+ "usd": 0.0356,
+ "latency_s": 7.4,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

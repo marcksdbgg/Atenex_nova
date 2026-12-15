@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q40",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl hecho encaja en el soborno internacional pasivo (art. 393-A CP), por tres razones:\n\n- **Sujeto activo.** El art. 393-A sanciona al «funcionario o servidor público extranjero» que acepta, recibe o solicita, directa o indirectamente, un donativo, promesa u otra ventaja para realizar u omitir un acto en el ejercicio de sus funciones oficiales, en violación de sus obligaciones [a1]. Según mi recuerdo del art. 425-A, ese concepto incluye también a quien ejerce funciones en organismos públicos internacionales. La parte visible de ese artículo en los textos recuperados está cortada, así que esto lo apoyo en [p1.s5] y [conocimiento propio]. Juan, que ejerce funciones en un organismo internacional, queda comprendido.\n- **Conducta.** Juan recibió directamente una suma de dinero de una empresa china para actuar violando sus obligaciones, lo que coincide con el verbo típico «recibe» y con la violación del deber [a1].\n- **Finalidad y ámbito.** El tipo exige que sea «para obtener o retener un negocio u otra ventaja indebida, en la realización de actividades económicas internacionales» [a1]. Entre las labores del organismo figura la cooperación económica, y la dádiva proviene de una empresa extranjera. Eso cumple el requisito del ámbito internacional. La pena es de 5 a 8 años, con inhabilitación y 365 a 730 días-multa [a1].\n\nLas demás alternativas no corresponden:\n\n- **B) Cohecho pasivo impropio (art. 394).** Supone un acto propio del cargo, sin faltar a la obligación [a3]. Aquí hay violación de obligaciones.\n- **C) Cohecho pasivo propio (art. 393).** Se refiere al funcionario o servidor público nacional [a2]. Para el funcionario extranjero en actividades económicas internacionales existe el tipo especial del art. 393-A.\n- **D) Cohecho pasivo internacional.** No existe con ese nombre en el Código Penal; la figura es el «soborno internacional pasivo» [a1].",
+ "usage": {
+  "input_tokens": 14281,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1183,
+  "output_tokens_details": {
+   "thinking_tokens": 427
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 427,
+ "stop_reason": "end_turn"
+}

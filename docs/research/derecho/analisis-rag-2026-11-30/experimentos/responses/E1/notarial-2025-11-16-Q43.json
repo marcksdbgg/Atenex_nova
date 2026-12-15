@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q43",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: E\n\n**Justificación:** La opción E es incorrecta porque el poder fuera de registro es un acto notarial extraprotocolar. Se otorga ante notario, pero no se incorpora al protocolo notarial, y esa incorporación no es requisito de su validez. Así lo establece, según recuerdo, el Decreto Legislativo 1049 (Ley del Notariado), en sus artículos 116 a 120 sobre poderes notariales, en particular el art. 117 (poder fuera de registro).\n\nLas demás opciones son coherentes con esa regulación:\n- **A:** el poder por carta con firma legalizada se otorga en documento privado (art. 120).\n- **B y C:** para cobrar beneficios laborales, de seguridad social en salud y de pensiones, el poder por carta con firma legalizada procede solo para montos menores a media UIT y tiene vigencia de tres meses (art. 120). Estas dos las doy por correctas de memoria, sin haber verificado el texto de la norma.\n- **D:** si el poder en escritura pública o fuera de registro cita normas legales sin indicar su contenido y se refiere a actos de disposición o a otorgamiento de facultades, el notario debe transcribirlas literalmente (art. 116).",
+ "usage": {
+  "input_tokens": 511,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1187,
+  "output_tokens_details": {
+   "thinking_tokens": 757
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 757,
+ "stop_reason": "end_turn"
+}

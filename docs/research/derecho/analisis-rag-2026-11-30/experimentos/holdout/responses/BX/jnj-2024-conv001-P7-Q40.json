@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P7-Q40",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl derecho de autor protege las obras del ingenio, literarias o artísticas, que sean creaciones intelectuales originales y puedan expresarse o reproducirse de alguna forma. Esto surge del artículo 3 y del artículo 2, inciso 17, del Decreto Legislativo 822, resumidos en [p15] y [p17]. Protege la forma de expresión, no las ideas ni los descubrimientos.\n\n- **A) Novela:** es una obra literaria, el caso típico de objeto protegido por el derecho de autor [p15].\n- **B) Canción original grabada:** es una obra musical original, protegida por el derecho de autor, además de los derechos conexos sobre la grabación [conocimiento propio].\n- **C) Receta de cocina:** su redacción original podría protegerse como texto. La receta es un caso discutible, pero no el más claro de exclusión [conocimiento propio].\n- **D) Descubrimiento de un elemento químico:** es el hallazgo de algo que ya existe en la naturaleza, no una creación expresiva. El derecho de autor no protege ideas, descubrimientos ni contenido científico en sí [conocimiento propio]. La legislación de propiedad industrial lo confirma al excluir de las invenciones los \"descubrimientos, teorías científicas y métodos matemáticos\" (artículo 25-B, literal a, de la Decisión 486 en la redacción de la Ley 29316) [p10]. Por tanto, no es materia de derecho de autor.",
+ "usage": {
+  "input_tokens": 12624,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1098,
+  "output_tokens_details": {
+   "thinking_tokens": 580
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 580,
+ "stop_reason": "end_turn"
+}

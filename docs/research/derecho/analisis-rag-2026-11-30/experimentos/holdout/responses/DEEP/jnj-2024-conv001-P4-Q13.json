@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q13",
+ "text": "Respuesta: C\n\nEl decisivo es el art. 636 del TUO del CPC, modificado por el D. Leg. 1070. Este artículo regula la medida cautelar fuera de proceso. Dice que, ejecutada la medida, el beneficiario debe demandar dentro de los diez días siguientes. Si la conciliación extrajudicial es necesaria para la procedencia de la demanda, el beneficiario debe iniciarla dentro de los cinco días hábiles de haber tomado conocimiento de la ejecución de la medida. El plazo para demandar se cuenta desde que concluye ese procedimiento. Si no acude al centro de conciliación en ese plazo, la medida caduca de pleno derecho.\n\nPor tanto, la conciliación se exige después de ejecutada la medida y antes de la demanda, no como requisito para pedirla.\n\nEl art. 608 del CPC permite pedir la cautelar antes de iniciado el proceso. Solo exige que el solicitante exprese claramente la pretensión a demandar. El acta de conciliación no figura entre los requisitos cautelares, que son los de los arts. 610 y 611: fundamentos, forma, bienes, contracautela, verosimilitud del derecho y peligro en la demora. La falta del acta no es defecto de forma que haga inadmisible la solicitud, ni causal de improcedencia. El juez debe admitirla y evaluarla por sus propios presupuestos.\n\nNo procede dar un plazo adicional para presentar el acta (D), porque la ley no la exige en este momento. Solo cuando se interponga la demanda de otorgamiento de escritura pública hará falta el acta. La conciliación no está exceptuada para esa demanda en el art. 9 de la Ley 26872, que no lista las materias de otorgamiento de escritura pública.\n\nNo encontré en el art. 9 una exclusión expresa de las medidas cautelares. Mi conclusión se apoya en el sistema del art. 636 del CPC, que difiere la conciliación a un momento posterior a la ejecución de la medida.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26872",
+    "numero": "9"
+   },
+   "chars": 1862
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "636"
+   },
+   "chars": 1040
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "conciliación extrajudicial no es exigible medida cautelar fuera de proceso Ley 26872 excepciones"
+   },
+   "chars": 7696
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1198,
+  "cache_creation_input_tokens": 20697,
+  "cache_read_input_tokens": 15687
+ },
+ "usd": 0.0334,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

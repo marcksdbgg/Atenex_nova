@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Naturaleza del acto:** David Dongo transfirió el inmueble a título gratuito. Aunque la escritura se llamó \"compraventa\", el acto real es una donación (simulación relativa, art. 191 del Código Civil), pues dice \"lo dona\".\n- **Acción del Banco:** La vía del Banco es la acción pauliana o revocatoria (art. 195 CC). Pedro adquirió de buena fe, pero a título gratuito, así que la protección del art. 197 CC (que ampara solo a terceros de buena fe que adquieren a título oneroso) no le alcanza.\n- **Pérdida del bien:** Al ser embargado y rematado el bien, Pedro sufre la evicción, es decir, pierde el bien por un derecho anterior o por una causa ajena a él.\n- **Acción de Pedro:** En la donación, el donante no está obligado al saneamiento por evicción. Sin embargo, si actuó con dolo o culpa inexcusable, debe indemnizar al donatario por los daños y perjuicios (art. 1635 CC, en concordancia con los arts. 1969 y 1321 CC sobre responsabilidad por dolo o culpa). David Dongo donó el único bien que tenía con el fin de eludir a su acreedor, por lo que actuó con dolo.\n- **Descarte de las otras alternativas:**\n  - La resolución del contrato (A) y la restitución (B) no proceden porque el bien ya fue rematado y la donación es un acto gratuito.\n  - El enriquecimiento indebido (C) no procede porque el donante no se enriqueció a costa del donatario. Además, la acción por enriquecimiento es subsidiaria (art. 1954 CC) y aquí existe otra vía específica.\n\nPor tanto, Pedro Paredes puede iniciar la acción de resarcimiento por daños y perjuicios contra David Dongo.",
+ "usage": {
+  "input_tokens": 652,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1382,
+  "output_tokens_details": {
+   "thinking_tokens": 718
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 718,
+ "stop_reason": "end_turn"
+}

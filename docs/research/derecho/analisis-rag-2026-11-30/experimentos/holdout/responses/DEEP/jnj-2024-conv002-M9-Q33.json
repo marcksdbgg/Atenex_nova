@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M9-Q33",
+ "text": "Respuesta: A\n\n**Punto decisivo.** La pregunta se resuelve con el orden de los fueros del art. 21 CPP y con la ubicuidad restrictiva que fija la jurisprudencia. El art. 5 CP dice que el lugar de comisión es donde el autor actuó o donde se producen sus efectos.\n\n**Fuentes.**\n- **Art. 21 CPP.** La competencia territorial sigue un orden. El primer fuero es el lugar donde se cometió el hecho, y los efectos del delito son solo el segundo fuero.\n- **Compendio oficial MINJUSDH de jurisprudencia vinculante (p. 74).** Los fueros no son equivalentes: el *forum commissi delicti* es preferente y los demás son subsidiarios. Para fijar el fuero preferente se aplica el art. 5 CP con una ubicuidad restrictiva. Basta que un elemento constitutivo del delito se ejecute en un ámbito territorial concreto. No cuentan los actos preparatorios, los posteriores a la consumación ni los efectos extratípicos.\n- **Tipo penal (art. 4-A del D.L. 25475, citado de memoria).** El financiamiento del terrorismo castiga a quien aporta, recolecta o provee fondos, y se consuma con esa conducta. No exige que el dinero llegue a la organización ni que se use en Ayacucho.\n\n**Aplicación.** María Teresa captó los S/ 50 000 y los recibió en Lima, mediante el engaño al empresario. Allí se ejecutó toda la acción típica. Que el dinero fuera luego a Ayacucho o a la organización es un destino posterior, no un elemento del tipo. Por eso el fuero preferente es Lima y el de los efectos no compite con él.\n\n**Descarte.**\n- **B** es incorrecta: en Ayacucho no se realiza ningún acto típico ni se consuma el delito.\n- **C** es incorrecta: la ubicuidad aquí es restrictiva y el fuero de los efectos es subsidiario, así que no hay competencia alternativa.\n- **D** no procede, porque A es correcta. Que las fiscalías de terrorismo tengan alcance nacional no cambia el criterio territorial que plantea la pregunta.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "competencia territorial principio de ubicuidad artículo 5 Código Penal forum delicti commissi artículo 21 CPP"
+   },
+   "chars": 7714
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "financiamiento del terrorismo artículo 4-A Decreto Ley 25475 consumación recolecta fondos"
+   },
+   "chars": 7860
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2038,
+  "cache_creation_input_tokens": 23084,
+  "cache_read_input_tokens": 16143
+ },
+ "usd": 0.0407,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

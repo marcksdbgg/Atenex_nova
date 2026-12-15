@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q40",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Constitución, art. 2, inc. 24, literal f:** nadie puede ser detenido sino por mandamiento escrito y motivado del juez o por las autoridades policiales en caso de flagrante delito. La detención policial no puede durar más de 48 horas, o 15 días naturales en los casos de terrorismo, espionaje y tráfico ilícito de drogas. Aunque el delito de Pataz se vincule con minería ilegal y crimen organizado, la regla general es de 48 horas. Los 3 días de detención de Juan exceden ese plazo, y no se invocó flagrancia, sino una mera \"sospecha\" por estar en la zona.\n\n- **Constitución, art. 2, inc. 24, literal h, y art. 139, inc. 14:** el derecho de defensa y a la comunicación con un abogado desde que se es detenido. La incomunicación y la falta de acceso a un abogado o a un juez lo vulneran.\n\n- **Constitución, art. 137, inc. 1:** durante el estado de emergencia pueden restringirse o suspenderse solo la libertad y seguridad personales, la inviolabilidad del domicilio, la libertad de reunión y de tránsito (art. 2, incs. 9, 11 y 12, y inc. 24, lit. f). Esto no autoriza detenciones arbitrarias ni la afectación del derecho de defensa. Además, el **art. 200 de la Constitución** y el **art. 23 del Código Procesal Constitucional (Ley 31307)** establecen que el control del juez constitucional sobre las restricciones de derechos en estados de excepción atiende a la razonabilidad y proporcionalidad de la medida.\n\n- **Código Procesal Constitucional, art. 33, incs. 1, 5, 11 y 14:** el hábeas corpus protege la libertad individual, el derecho a no ser detenido sin mandato judicial o flagrancia, a no ser detenido más allá del plazo legal y el derecho de defensa. Por eso la demanda es fundada.\n\n**Por qué no las otras:**\n- **A:** el hábeas corpus no exige agotar vías previas.\n- **C:** no hay separación del lugar de residencia, sino una detención.\n- **D:** la inconstitucionalidad de una norma se discute en un proceso de inconstitucionalidad, no en un hábeas corpus. Además, el estado de emergencia en sí es constitucional (art. 137).",
+ "usage": {
+  "input_tokens": 735,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 845,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

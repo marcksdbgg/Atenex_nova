@@ -1,0 +1,40 @@
+{
+ "case_id": "notarial-2024-06-23-Q23",
+ "text": "Respuesta: D\n\nLa norma decisiva es el art. 532 inc. 5 del Código Civil. Este exige que el tutor tenga autorización judicial, concedida previa audiencia del consejo de familia, para «celebrar contrato de locación de servicios». Es justo el acto que Juan quiere celebrar en nombre de Adolfo, y la alternativa D recoge ese requisito.\n\n- **A es incorrecta.** El notario no sustituye la autorización judicial que exige el art. 532.\n- **B es incorrecta.** La norma no prevé un proceso contencioso. Pide la autorización judicial previa audiencia del consejo de familia, y B omite esa audiencia.\n- **C es incorrecta.** Mezcla el art. 531, que trata de enajenar o gravar bienes, con un acto que no es de gravamen: la locación de servicios no grava ningún bien. Además, el art. 533 solo exige que el juez oiga al menor cuando tiene 16 años cumplidos y no le da voz y voto, y Adolfo tiene 13.\n- **D es la única sin un error normativo.** El plazo de 4 años es un dato accesorio que no invalida la respuesta. La alternativa es la que se ajusta al art. 532 inc. 5.\n\nMi lectura es que el examinador buscaba el art. 532 inc. 5, y D es la alternativa que lo recoge.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "532"
+   },
+   "chars": 790
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1764"
+   },
+   "chars": 252
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "533"
+   },
+   "chars": 526
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1344,
+  "cache_creation_input_tokens": 17448,
+  "cache_read_input_tokens": 32729
+ },
+ "usd": 0.0318,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q59",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 118, inciso 19, de la Constitución Política del Perú faculta al Presidente de la República a dictar medidas extraordinarias, mediante decretos de urgencia con fuerza de ley, en materia económica y financiera, cuando así lo requiere el interés nacional. Estos decretos no requieren una ley autoritativa previa del Congreso, como sí ocurre con los decretos legislativos (art. 104). Esa facultad va acompañada de un control político posterior. El mismo inciso 19 dispone que el Presidente debe \"dar cuenta al Congreso\", y el Reglamento del Congreso (art. 91) regula el examen y control de esos decretos por parte de la Comisión de Constitución y Reglamento. Por eso la ausencia de una ley de autorización previa no representa un déficit del control político: el control es posterior, y el Congreso puede modificar o derogar los decretos.\n\nLas demás alternativas son incorrectas por estas razones:\n- **A y D:** el control existe y la vigencia de los decretos no queda al arbitrio del Ejecutivo, porque el Congreso puede derogarlos o modificarlos.\n- **B:** el control judicial o de constitucionalidad (art. 200, inc. 4, que incluye los decretos de urgencia entre las normas con rango de ley) es de naturaleza jurídica, no política. Además, los jueces no los \"dejan sin efecto\" por la vía del control político.",
+ "usage": {
+  "input_tokens": 495,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 505,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

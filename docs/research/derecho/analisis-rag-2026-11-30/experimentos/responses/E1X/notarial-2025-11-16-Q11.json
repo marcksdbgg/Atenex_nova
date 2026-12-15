@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q11",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: E\n\n**Sustento:** La competencia notarial para rectificar áreas, linderos o medidas perimétricas de un predio inscrito proviene de la Ley 27333, Ley complementaria a la Ley 26662 (Ley de Asuntos No Contenciosos de Competencia Notarial), en su art. 13 y modificatorias. Esa norma establece que el trámite se hace ante notario. Quedan fuera los procedimientos de formalización o regularización a cargo de COFOPRI, que tienen su propia normativa y autoridad.\n\nRespondo de memoria, sin haber verificado el texto vigente del art. 13. Las demás opciones las descarto así:\n\n- **A)** Es incorrecta por el \"siempre\". La intervención de los colindantes solo se exige en ciertos supuestos, como cuando la rectificación afecta o invade áreas o linderos de terceros. No se exige en todo caso.\n- **B)** Es incorrecta porque el procedimiento notarial está pensado para predios urbanos inscritos. Los predios rústicos y eriazos siguen otras vías.\n- **C)** Es incorrecta por el \"solo\". La rectificación también puede hacerse por la vía registral o la judicial.\n- **D)** Es incorrecta porque el notario competente es el de la provincia donde se ubica el predio. No puede ser cualquier notario del país.",
+ "usage": {
+  "input_tokens": 411,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3069,
+  "output_tokens_details": {
+   "thinking_tokens": 2599
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2599,
+ "stop_reason": "end_turn"
+}

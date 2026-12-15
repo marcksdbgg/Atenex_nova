@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q22",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n1. **Principio de territorialidad (art. 1 del Código Penal).** La ley penal peruana se aplica a todo hecho punible cometido en el territorio de la República, sin importar la nacionalidad del autor. El aborto ocurrió en Perú, así que rige la ley peruana y no la belga. Que en Bélgica el aborto sea libre durante las primeras semanas es irrelevante.\n\n2. **Tipicidad.**\n   - Beatriz incurre en autoaborto (art. 114 CP).\n   - Maurice, al convencerla de abortar, responde como instigador de ese delito (art. 24 CP), con la pena del autor.\n   - Si además interviniera en la práctica abortiva con el consentimiento de ella, encajaría en el aborto consentido (art. 115 CP).\n   - En Perú solo es impune el aborto terapéutico (art. 119 CP), es decir, el que es el único medio para salvar la vida de la gestante o evitarle un mal grave y permanente. No es el caso.\n\n3. **Descarte de las demás alternativas.**\n   - **A) Error de comprensión culturalmente condicionado (art. 15 CP):** se aplica a quien, por su cultura o costumbres, no puede comprender el carácter delictuoso de su acto. Un extranjero de cultura occidental que solo desconoce la legislación peruana no está en esa situación. A lo sumo podría alegar un error de prohibición (art. 14, segundo párrafo, CP), que no es lo que plantea la alternativa y difícilmente sería invencible.\n   - **B) Error de tipo (art. 14, primer párrafo, CP):** supone desconocer un elemento objetivo del tipo. Maurice sabía perfectamente que se trataba de interrumpir un embarazo.\n   - **C):** es falsa, porque el propio enunciado indica que en Bélgica el aborto es libre hasta los tres meses.",
+ "usage": {
+  "input_tokens": 543,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 847,
+  "output_tokens_details": {
+   "thinking_tokens": 177
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 177,
+ "stop_reason": "end_turn"
+}

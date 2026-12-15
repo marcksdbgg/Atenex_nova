@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q11",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nEn el desalojo por falta de pago (causal de vencimiento de plazo o resolución de contrato por incumplimiento), el demandante debe acreditar dos cosas: (i) la existencia de la relación arrendaticia, y (ii) el incumplimiento en el pago de la renta durante el periodo reclamado. La alternativa B describe este segundo requisito, que es el hecho central de la causal invocada.\n\n**Normas aplicables:**\n\n- **Código Civil, art. 1697, inc. 1:** el arrendador puede pedir la resolución del contrato si el arrendatario no ha pagado la renta de dos meses y quince días. Si el pacto fija un periodo mayor, se estará a lo pactado, aunque en la práctica se exige el periodo de pago pendiente. Este artículo contempla además el requerimiento previo mediante carta notarial, con un plazo no menor de 15 días, para el cumplimiento del pago.\n- **Código Civil, art. 1699:** la resolución por falta de pago exige requerimiento previo por carta notarial. Si el arrendatario no paga en el plazo otorgado, el contrato queda resuelto de pleno derecho.\n- **Código Procesal Civil, art. 585 y ss.:** regulan el desalojo como pretensión de restitución del bien. El art. 586 establece que pueden demandar el arrendador, el administrador o todo aquel que considere tener derecho a la restitución. El art. 591 regula la tramitación en el proceso sumarísimo.\n- **Ley 30201 (Ley que crea el Registro de Deudores Judiciales Morosos)** no es relevante aquí. En cambio, el **Decreto Legislativo 1177** y la **Ley 30933** (desalojo con intervención notarial y de conciliadores) son vías especiales que no cambian el elemento probatorio esencial.\n\nLas demás alternativas son irrelevantes jurídicamente. El historial de \"inquilino problemático\" (A), la necesidad de reparaciones (C) y la necesidad de uso personal (D) no constituyen causales de desalojo por falta de pago.",
+ "usage": {
+  "input_tokens": 614,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 734,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

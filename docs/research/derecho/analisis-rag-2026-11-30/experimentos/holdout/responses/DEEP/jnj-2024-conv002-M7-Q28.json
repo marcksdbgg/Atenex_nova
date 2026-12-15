@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q28",
+ "text": "Respuesta: D\n\n**Calificación del hecho.** Alberto sí realizó la comisión de servicio a Cajamarca. Lo que hizo fue sustentar los gastos con facturas falsas. El Acuerdo Plenario 7-2019/CIJ-116 (doctrina legal sobre viáticos) establece, en su fundamento 43, que simular con documentos espurios gastos que no se hicieron configura falsedad documental o uso de documento falso (art. 427 CP, primer y segundo párrafo), «y no delito de peculado por apropiación». También señala que no rendir cuentas, o rendirlas mal, no basta por sí solo para el peculado. Por eso descarto el art. 387 CP, que sirve de base a las alternativas A y B.\n\n**Pena.** Las facturas de gastos son comprobantes de pago emitidos por privados, es decir, documentos privados. El art. 427 CP sanciona el documento privado con pena de 2 a 4 años. La pena de 2 a 10 años corresponde a documentos públicos, registros públicos, títulos auténticos o títulos transmisibles por endoso, y no encaja aquí. Esto descarta la alternativa C (10 años).\n\n**Plazo ordinario.** El art. 80 CP fija la prescripción en un tiempo igual al máximo de la pena, que aquí es de 4 años.\n\n**Sin duplicación.** El último párrafo del art. 80 CP duplica el plazo solo para delitos de funcionarios «contra el patrimonio del Estado» o cometidos por organizaciones criminales. La falsedad documental afecta la fe pública y no se da ninguno de esos supuestos. La duplicación por delitos contra la Administración Pública que recoge el art. 41 de la Constitución se incorporó con la Ley 32145, de octubre de 2024, posterior al examen (21/07/2024). Además, el art. 80 manda que cada hecho prescriba por separado, de modo que el de 2022 no altera el cómputo del de 2023.\n\n**Cómputo.** El art. 82 CP cuenta el plazo desde la consumación. La falsedad por uso es un delito instantáneo y el uso fue en marzo de 2023 (Queja 1678-2006). Cuatro años desde marzo de 2023 dan marzo de 2027.\n\nLa duda restante es si el examinador trató las facturas como documento público, lo que llevaría a la C. Lo considero improbable.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 7-2019/CIJ-116 viáticos facturas falsas peculado falsedad documental rendición de cuentas"
+   },
+   "chars": 7976
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "viáticos rendición de cuentas con documentos falsos no constituye peculado sino falsedad; documento privado factura"
+   },
+   "chars": 7877
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 7-2019 fundamento 45 viáticos comisión de servicio cumplida rinde cuentas con documentos falsos delito de falsedad documental no peculado"
+   },
+   "chars": 7926
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "factura documento privado falsificación artículo 427 segundo párrafo uso de documento falso rendición de viáticos prescripción"
+   },
+   "chars": 7825
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 3407,
+  "cache_creation_input_tokens": 33829,
+  "cache_read_input_tokens": 72392
+ },
+ "usd": 0.0666,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

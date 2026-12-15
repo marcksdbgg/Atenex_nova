@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q22",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** La Nueva Ley Procesal del Trabajo (Ley 29497) regula la conciliación como forma especial de conclusión del proceso en su **artículo 30**. Según ese artículo, las partes pueden conciliar en cualquier etapa del proceso, hasta antes de la sentencia, y el juez aprueba el acuerdo siempre que no afecte derechos indisponibles. Esto no depende de que se realice la audiencia de conciliación del **artículo 43**. Por eso no se puede sostener que la conciliación solo proceda en esa audiencia (B).\n\nLas demás alternativas son incorrectas por estas razones:\n- **A:** Ofrecer el 75% de la indemnización no hace nula la conciliación por sí solo. Una transacción sobre una indemnización por despido es posible, porque ese monto es disponible. Lo irrenunciable son los derechos reconocidos por la Constitución y la ley (art. 26.2 de la Constitución), no el monto de una controversia ya surgida.\n- **D:** La conciliación no es solo judicial. También puede ser extrajudicial o administrativa, por ejemplo ante el Ministerio de Trabajo, y puede además ser privada.",
+ "usage": {
+  "input_tokens": 523,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1048,
+  "output_tokens_details": {
+   "thinking_tokens": 623
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 623,
+ "stop_reason": "end_turn"
+}

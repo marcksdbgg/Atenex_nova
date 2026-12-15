@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q06",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **D. Leg. N.º 713, art. 22:** el trabajador que cesa sin haber completado el año de servicios tiene derecho al pago del **récord trunco vacacional**. Este se calcula a razón de tantos dozavos y treintavos de la remuneración como meses y días haya laborado. El único requisito es acreditar al menos un mes de servicios.\n- **D.S. N.º 012-92-TR (Reglamento):** desarrolla el mismo cálculo proporcional de las vacaciones truncas.\n\n**Aplicación al caso:** Gonzalo trabajó 5 meses completos (del 01.01.2023 al 31.05.2023). Supera el mes mínimo, así que le corresponden **5/12 de su remuneración vacacional** como vacaciones truncas.\n\n**Por qué se descartan las demás:**\n- **B:** no se trata de un \"adelanto de vacaciones\". Es una compensación por el récord trunco al término del vínculo.\n- **C:** no se exige el año completo para percibir el pago proporcional.\n- **D:** los 30 días íntegros solo corresponden si se cumple el año de servicios con el récord vacacional exigido (art. 10 del D. Leg. 713).",
+ "usage": {
+  "input_tokens": 412,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 944,
+  "output_tokens_details": {
+   "thinking_tokens": 513
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 513,
+ "stop_reason": "end_turn"
+}

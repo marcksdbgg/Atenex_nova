@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q31",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Código Civil, art. 1351:** define el contrato como el acuerdo de dos o más partes para crear, regular, modificar o extinguir una relación jurídica patrimonial. El contrato minero aplica ese concepto general a la actividad minera. Por eso, en lo no previsto por la ley especial, se rige supletoriamente por el Código Civil (art. IX del Título Preliminar del Código Civil).\n\n- **TUO de la Ley General de Minería (D.S. N.º 014-92-EM), Título Noveno «Contratos Mineros» (arts. 162 y siguientes):** regula los contratos sobre concesiones y derechos mineros, como la transferencia, la opción, la cesión minera, la hipoteca y la prenda. Exige que consten en escritura pública e inscribirse en el Registro Público de Minería (art. 162). Se trata, por tanto, de acuerdos de voluntad privados de contenido patrimonial.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A:** el contrato no es un mecanismo judicial de solución de conflictos.\n- **C:** no es una obligación impuesta unilateralmente por el Estado, sino un acuerdo voluntario entre partes.\n- **D:** la concesión minera se otorga mediante resolución administrativa en un procedimiento ordinario (TUO, arts. 9 y 117 y siguientes). Ese acto administrativo es distinto del contrato.",
+ "usage": {
+  "input_tokens": 280,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 668,
+  "output_tokens_details": {
+   "thinking_tokens": 159
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 159,
+ "stop_reason": "end_turn"
+}

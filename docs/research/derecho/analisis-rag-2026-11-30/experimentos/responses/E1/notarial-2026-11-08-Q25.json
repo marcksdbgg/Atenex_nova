@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q25",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación (breve):**\n- La convocatoria notarial a junta obligatoria anual y a junta general está regulada en la Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos), artículo 1, que incluye este asunto entre los de competencia notarial, y en su Título sobre la convocatoria a junta. Este se incorporó con la Ley 27333.\n- Las reglas sobre convocatoria de la junta general de la Ley General de Sociedades (Ley 26887, arts. 117 y 119) se aplican supletoriamente a la SRL, conforme a su art. 294. Por eso los socios de una SRL pueden pedir notarialmente la convocatoria.\n\n**Por qué descarto las demás (de memoria, sin haber contrastado el texto vigente):**\n- **A) Falsa.** Se debe acreditar que se solicitó la convocatoria al órgano competente (directorio o gerencia) y que se negó o no la hizo en el plazo legal.\n- **C) Falsa.** Para la junta obligatoria anual, el art. 117 de la LGS permite que la pida cualquier accionista. El 20% no es el requisito, y el 5% corresponde a la junta general (art. 119).\n- **D) Falsa.** Si hay oposición, el notario suspende el trámite y remite lo actuado al juez (art. 6 de la Ley 26662). No la resuelve él.",
+ "usage": {
+  "input_tokens": 398,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1698,
+  "output_tokens_details": {
+   "thinking_tokens": 1204
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1204,
+ "stop_reason": "end_turn"
+}

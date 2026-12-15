@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q39",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El estado de necesidad está regulado en el artículo 1971, inciso 3, del Código Civil peruano de 1984, entre los supuestos de «inexistencia de responsabilidad». En ellos el ordenamiento autoriza o justifica el daño causado para remover un peligro inminente. Por eso se lo califica como un caso de daño autorizado o justificado.\n\nLas demás alternativas son incorrectas:\n- **B)** El ejercicio regular de un derecho es un supuesto distinto, previsto en el art. 1971, inc. 1.\n- **C)** La legítima defensa también es un supuesto distinto, previsto en el art. 1971, inc. 2. No se confunde con el estado de necesidad, aunque ambos excluyen la responsabilidad.\n- **D)** No se exige paridad estricta entre el bien salvado y el bien dañado. La exigencia es de proporcionalidad: el daño debe ser el necesario y el bien salvado de valor igual o superior al sacrificado. Esta alternativa es la más discutible, y no pude confirmar de memoria el texto literal del inciso 3 sobre este punto.\n- **E)** La carga de la prueba no corresponde a la víctima. Quien invoca la causa de justificación debe acreditar sus presupuestos, conforme a la regla general de prueba del art. 196 del Código Procesal Civil.",
+ "usage": {
+  "input_tokens": 294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 6360,
+  "output_tokens_details": {
+   "thinking_tokens": 5878
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 5878,
+ "stop_reason": "end_turn"
+}

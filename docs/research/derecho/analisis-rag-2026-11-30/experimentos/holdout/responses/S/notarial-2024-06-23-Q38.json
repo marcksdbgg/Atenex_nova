@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q38",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl artículo 200.2 de la Constitución dispone que el amparo \"no procede contra normas legales\". El Tribunal Constitucional y el Código Procesal Constitucional han interpretado esta cláusula de forma restrictiva, y no como una prohibición absoluta.\n\n- **Norma autoaplicativa.** El artículo 3 del Nuevo Código Procesal Constitucional (Ley 31307, vigente desde 2021) establece que, cuando se invoca la amenaza o violación de un derecho a partir de una norma autoaplicativa, la demanda procede contra esa norma. Son autoaplicativas las normas cuya aplicabilidad, una vez que han entrado en vigencia, es inmediata e incondicionada. Esto desvirtúa la A, que habla de prohibición \"siempre y en todo caso\".\n- **Control difuso.** El artículo 138, segundo párrafo, de la Constitución obliga al juez a preferir la norma constitucional sobre la legal. Por eso, en un amparo cuyo acto lesivo se funda en una ley inconstitucional, el juez puede inaplicarla al caso concreto. El artículo VII del Título Preliminar del Código Procesal Constitucional recoge esta facultad.\n- **Por qué no las demás.**\n  - La B es falsa: la ilegalidad de una norma no basta para habilitar el amparo, que protege derechos constitucionales y no la mera legalidad. Además, \"siempre y en todo caso\" es una afirmación absoluta.\n  - La D es falsa: el amparo sí puede dirigirse contra una ley que vulnera un derecho fundamental, ya sea por ser autoaplicativa o por aplicarse mediante un acto concreto, y el efecto es la inaplicación de la ley.\n\nPor lo tanto, la alternativa correcta es la **C**: es posible plantear un amparo contra una ley inconstitucional para lograr su inaplicación al caso concreto.",
+ "usage": {
+  "input_tokens": 387,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 683,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

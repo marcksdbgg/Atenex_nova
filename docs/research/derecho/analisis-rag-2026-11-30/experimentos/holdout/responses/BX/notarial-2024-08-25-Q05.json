@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q05",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **C (incorrecta).** El certificado que emite la entidad bancaria por el pago de la suscripción (art. 59) no es un título valor. El art. 87 solo permite que esos certificados \"podrán transferirse libremente sujetos a las reglas que regulan la cesión de derechos\" [p11]. Es una cesión de derechos y no una negociación cartular. El texto del art. 59 no está en los textos recuperados; para esa parte me apoyo en mi recuerdo [conocimiento propio].\n- **B (correcta).** El programa se deposita en el Registro, lo que abre una partida preventiva [p10]. Según mi recuerdo del art. 58, solo después de ese depósito puede comunicarse a terceros [conocimiento propio].\n- **A (correcta).** Según recuerdo el art. 63, las decisiones de la asamblea se toman, como mínimo, por mayoría absoluta de las acciones suscritas. El fragmento [p21] solo trae el final de esa regla, que se refiere a la modificación del programa de fundación [conocimiento propio].\n- **D (la tomo como correcta, con menos seguridad).** No logré confirmar el plazo de 18 meses para la asamblea cuando el programa no fija fecha. Los textos recuperados no traen el artículo. Descarto D porque C contradice con claridad el art. 87 [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13835,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 7269,
+  "output_tokens_details": {
+   "thinking_tokens": 6790
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 6790,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q05",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** En el sistema notarial anglosajón (common law), el notary public es un simple fedatario de firmas. Se limita a dar fe de la identidad de los firmantes y de la autenticidad de sus firmas. No es necesariamente jurista, no asesora a las partes ni redacta o da forma al documento, y no conserva el protocolo. Esa es la característica que recoge la alternativa A.\n\nLas demás alternativas no son correctas:\n- **B** describe el notariado de tipo latino, que \"da fe y da forma\" y cumple una función de asesoría, autenticidad y seguridad jurídica.\n- **C** es incorrecta porque el Perú sigue el sistema latino. El Decreto Legislativo N.º 1049 (Ley del Notariado), en su artículo 2, define al notario como profesional del derecho que ejerce la función pública de dar fe, formalizar y autorizar los actos jurídicos, lo que corresponde al modelo latino.\n- **D** es incorrecta porque la colegiación obligatoria en un Colegio de Notarios es propia del sistema latino (en el Perú, arts. 136 y ss. del D. Leg. 1049). En el sistema anglosajón los notarios no suelen estar organizados en colegios, sino que son nombrados o autorizados por una autoridad estatal.\n\n**Base normativa:** D. Leg. 1049, art. 2 (función notarial latina, que contrasta con el modelo anglosajón). La caracterización del sistema anglosajón proviene de la doctrina del derecho notarial comparado, no de una norma peruana.",
+ "usage": {
+  "input_tokens": 360,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 551,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

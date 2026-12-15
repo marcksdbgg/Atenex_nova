@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q02",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El lavado de activos es autónomo. Para investigarlo y sancionarlo no es necesario que la actividad criminal previa haya sido descubierta, investigada, juzgada o condenada [a1]. Por eso B es incorrecta: no se exige acreditar efectivamente el delito fuente para imputar el conocimiento del origen ilícito.\n- Autonomía no significa ausencia de delito fuente. El Pleno Casatorio exige convicción sobre \"una actividad criminal previa idónea para generar determinados activos\" [p17]. Basta acreditar la actividad criminal de modo genérico, sin precisar un delito concreto, su cronología ni sus agentes [p3]. También basta una acreditación que, según las circunstancias, permita excluir otros orígenes posibles, sin prueba plena de un acto delictivo específico [p17][p2]. Por eso A, que dice que no se requiere acreditar la existencia de un delito previo, es inexacta.\n- Debe haber un punto de partida objetivo, como vínculos con actividades delictivas previas, incremento patrimonial injustificado o señales de alerta, que permita determinar la naturaleza del ilícito que produjo el dinero [p2][p7]. En el caso, ese punto de partida es la minería ilegal, que el artículo 10 enumera como actividad criminal generadora de ganancias [a1]. Esto respalda C.\n- D es incorrecta porque la jurisprudencia no impide ajustar el delito fuente durante la investigación; basta la actividad criminal genérica [p3] [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13599,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1171,
+  "output_tokens_details": {
+   "thinking_tokens": 623
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 623,
+ "stop_reason": "end_turn"
+}

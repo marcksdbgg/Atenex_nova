@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q55",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma aplicable.** El art. 428 del Código Penal peruano sanciona a quien inserta o hace insertar, en instrumento público, declaraciones falsas sobre hechos que deban probarse con ese documento, con el fin de emplearlo como si fuera veraz, \"si de su uso puede resultar algún perjuicio\".\n\n**Por qué A es correcta.** La falsedad ideológica es un delito de peligro. Se consuma con la inserción de la declaración falsa y no exige un perjuicio efectivo; basta que el perjuicio sea posible. El bien jurídico protegido es la fe pública, es decir, la confianza social en la veracidad de los documentos públicos, que deriva de sus formalidades. Así lo entiende la doctrina y jurisprudencia nacional mayoritaria.\n\n**Por qué las demás son incorrectas.**\n- **B:** la edad del comprador no es un hecho que la escritura de compraventa esté destinada a probar. Esa escritura acredita el acto de transferencia, no la edad, por lo que falta el elemento típico.\n- **C:** la fecha de nacimiento es precisamente lo que acredita la partida de nacimiento. Alterarla sí puede causar perjuicio (por ejemplo, en capacidad, derechos o pensiones), así que sí hay delito, con la agravante del segundo párrafo del art. 428.\n- **D:** la falsedad ideológica no afecta la autenticidad del documento, que es genuino en su forma y origen. Afecta la veracidad de su contenido. La afectación de la autenticidad corresponde a la falsedad material (art. 427 del CP).",
+ "usage": {
+  "input_tokens": 476,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1104,
+  "output_tokens_details": {
+   "thinking_tokens": 536
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 536,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q18",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 1723 del Código Civil dice que el huésped debe comunicar al hospedante la sustracción, pérdida o deterioro de los bienes introducidos \"tan pronto tenga conocimiento de ello\" [p1][p2]. La norma no fija un plazo en días, sino un momento: el del conocimiento del hecho. Por eso son incorrectas las alternativas A y B, que fijan 5 y 8 días contados desde la pérdida o deterioro.\n\nSi el huésped no comunica, queda excluida la responsabilidad del hospedante, salvo que los hechos se produzcan por dolo o culpa inexcusable de este último [p1][p2]. La alternativa C recoge esta regla, y por tanto D tampoco es correcta.",
+ "usage": {
+  "input_tokens": 12756,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 265,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

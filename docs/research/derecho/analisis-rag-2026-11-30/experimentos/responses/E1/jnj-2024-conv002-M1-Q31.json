@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q31",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n- El artículo 425, inciso 2, del Código Procesal Penal impide que la Sala Superior dé un valor probatorio distinto a la prueba personal que el juez de primera instancia valoró con inmediación, salvo que otra prueba actuada en segunda instancia la cuestione. Esta restricción no impide controlar la motivación ni la logicidad del razonamiento probatorio. La Sala sí puede revisar si las inferencias del a quo respetan la lógica, las máximas de la experiencia y el conocimiento científico, y si hay errores de motivación. Por eso la D es correcta y la A es incorrecta.\n- La B es falsa. El artículo 425, inciso 3, literal b, del CPP permite que la Sala, al revocar una absolutoria, dicte condena. Lo que se garantiza es el derecho a impugnar esa condena, no se la prohíbe. En el CPP no existe una \"proscripción\" de la condena al absuelto.\n- La C es falsa. La limitación a revalorar prueba personal se funda en el principio de inmediación (y en el derecho de defensa y el contradictorio), no en el de relevancia.",
+ "usage": {
+  "input_tokens": 834,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 958,
+  "output_tokens_details": {
+   "thinking_tokens": 553
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 553,
+ "stop_reason": "end_turn"
+}

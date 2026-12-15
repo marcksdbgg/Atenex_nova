@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q06",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Delito especial propio:** el peculado doloso está tipificado en el **artículo 387 del Código Penal peruano** (Capítulo II, Título XVIII, delitos contra la administración pública, cometidos por funcionarios públicos). Solo puede ser autor el funcionario o servidor público que tiene los caudales o efectos por razón de su cargo (percepción, administración o custodia). La cualidad del sujeto fundamenta la punibilidad, y no existe un delito común equivalente, por lo que la doctrina dominante lo trata como delito especial propio. Reconozco que algunos autores lo discuten, por la cercanía con la apropiación ilícita del artículo 190.\n- **Elemento subjetivo:** el tipo doloso exige, además del dolo, el *animus rem sibi habendi*, es decir, la finalidad de apropiarse o utilizar los bienes para sí o para otro (primer párrafo del art. 387).\n- **Figura culposa:** el peculado culposo está en el **tercer párrafo del art. 387**, donde el agente da ocasión a que otro sustraiga los bienes por negligencia. Es incompatible con el *animus rem sibi habendi*, que es un elemento subjetivo propio del dolo. Por eso ese ánimo no alcanza a la figura culposa.\n\nLas alternativas A y D hablan de delito especial impropio, y la B sostiene que el ánimo alcanza a la figura culposa. Por eso la correcta es la C.",
+ "usage": {
+  "input_tokens": 413,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 858,
+  "output_tokens_details": {
+   "thinking_tokens": 334
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 334,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q25",
+ "text": "Respuesta: C\n\n- **Art. 948 CC.** Adonis no adquiere el vehículo por buena fe (adquisición *a non domino*). La norma exceptúa los bienes «adquiridos con infracción de la ley penal», y este vehículo fue robado en 2017.\n- **Art. 951 CC.** La prescripción adquisitiva de un bien mueble exige posesión continua, pacífica y pública como propietario durante 2 años si hay buena fe, o 4 si no la hay. Este artículo no repite la excepción del art. 948 para bienes de origen delictivo.\n- **Aplicación al caso.** Adonis posee el vehículo desde junio de 2018 y fue intervenido en julio de 2024, es decir, más de 6 años después. Ese lapso supera incluso el plazo de 4 años de la posesión de mala fe. Por eso puede pedir la declaración judicial de prescripción adquisitiva (art. 952 CC), o invocarla frente a la reivindicación de Penélope Pinto. Esta lectura se apoya en que el enunciado fija fechas con una diferencia de 6 años.\n- **A) Incorrecta.** El art. 920 CC no permite la defensa posesoria contra el propietario, salvo que haya operado la prescripción. Esa prescripción todavía no está declarada.\n- **B) Descartada.** El saneamiento por evicción (arts. 1491 y ss. CC) requiere que el adquirente sea privado del bien por resolución judicial o administrativa firme. Eso no ha ocurrido. Además, si el bien se adquiere por prescripción, no hay evicción. Un reclamo de daños contra Darwin Donoso podría existir en general, pero no es el derecho principal que busca la pregunta.\n- **D) Incorrecta.** Adonis sí tiene un derecho: la prescripción adquisitiva.\n\nLa búsqueda en el corpus confirmó el texto literal de los arts. 948 y 951. No encontré jurisprudencia que limite la usucapión del art. 951 para bienes de origen delictivo. La conclusión se apoya en el texto de los artículos y en el diseño del enunciado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "prescripción adquisitiva bien mueble robado artículo 951 Código Civil buena fe dos años infracción ley penal"
+   },
+   "chars": 7594
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "adquisición a non domino artículo 948 bien mueble robado reivindicación tercero de buena fe saneamiento por evicción"
+   },
+   "chars": 7614
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1890,
+  "cache_creation_input_tokens": 24187,
+  "cache_read_input_tokens": 16899
+ },
+ "usd": 0.0414,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

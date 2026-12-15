@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q23",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** La Ley Orgánica del Poder Ejecutivo (Ley 29158) regula los Organismos Públicos dentro del Poder Ejecutivo, en sus artículos 28 y siguientes. Los clasifica en Organismos Públicos Ejecutores y Organismos Públicos Especializados (reguladores y técnicos). Según esa regulación, los Organismos Públicos Ejecutores se crean cuando se requiere una entidad con administración propia, por la magnitud de sus operaciones o por la especialización de las actividades que desarrolla, para implementar las políticas públicas del sector. Esto coincide con el supuesto de la pregunta.\n\n**Por qué no las otras:**\n- **A)** Un ministerio se crea para diseñar y supervisar políticas nacionales y sectoriales. No se crea para ejecutar actividades especializadas puntuales.\n- **B) y C)** Los organismos reguladores y los técnicos especializados pertenecen a la categoría de Organismos Públicos Especializados. Se crean para funciones de regulación, supervisión o de carácter técnico especializado, no para ejecutar actividades de gran magnitud.\n\nNo he podido verificar el número exacto del artículo con la numeración actual de la ley, tras las modificaciones del D. Leg. 1446. Por eso cito el bloque de los arts. 28 y ss. de la Ley 29158.",
+ "usage": {
+  "input_tokens": 367,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1529,
+  "output_tokens_details": {
+   "thinking_tokens": 1040
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1040,
+ "stop_reason": "end_turn"
+}

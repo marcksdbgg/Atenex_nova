@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q31",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** En la autorización judicial de viaje al exterior de un menor, cuando falta el consentimiento de uno de los padres, el juez decide según el **interés superior del niño**. Este principio está en el **art. IX del Título Preliminar del Código de los Niños y Adolescentes (Ley 27337)**, en concordancia con el **art. 3 de la Convención sobre los Derechos del Niño**. Lo que debe verificar el juez es si el viaje representa un beneficio claro para el bienestar del niño. Esto incluye que existan condiciones seguras y favorables en el destino, además de las razones del padre para negar su consentimiento. Las reglas sobre el permiso de viaje al exterior están en el Capítulo del Código dedicado a esa materia (arts. 110 y ss.). No recuerdo con certeza el número exacto del artículo que fija la competencia del Juez de Paz Letrado, así que conviene confirmarlo en el texto del Código.\n\nLas demás alternativas son solo elementos parciales de esa evaluación:\n- **A** se refiere a la situación de la madre, no al beneficio para el niño.\n- **B** es un dato que puede pesar en la decisión, pero no es el criterio rector.\n- **D** la opinión del niño debe ser escuchada y considerada (art. 9 del Código), pero no es el eje de la decisión.",
+ "usage": {
+  "input_tokens": 609,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1326,
+  "output_tokens_details": {
+   "thinking_tokens": 851
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 851,
+ "stop_reason": "end_turn"
+}

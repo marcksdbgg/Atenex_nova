@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q22",
+ "text": "Respuesta: A\n\nLos dos tipos penales son aplicables al mismo hecho. Lo que decide la pregunta es cómo se relacionan: no hay dos delitos en concurso, sino un solo delito.\n\n- **Art. 310 CP (delitos contra los bosques o formaciones boscosas).** Castiga a quien, \"sin contar con permiso, licencia, autorización o concesión otorgada por autoridad competente\", destruye, quema, daña o tala bosques o formaciones boscosas. Raúl taló 4 hectáreas. La autorización de la Municipalidad de Vilcatoma no cuenta, porque no es la autoridad competente en materia forestal. La anuencia de la población tampoco sustituye el permiso. El estudio de impacto ambiental no equivale a la autorización de tala.\n- **Art. 313 CP (alteración del ambiente o paisaje).** Castiga a quien, \"contraviniendo las disposiciones de la autoridad competente\", altera el ambiente natural o modifica la flora \"mediante la construcción de obras o tala de árboles\". La Casación 74-2014 (Amazonas), que trata un caso casi idéntico de carretera, desarrolla este tipo. Exige que la disposición contravenida provenga de una autoridad con competencia ambiental. La misma tala para la obra encaja formalmente aquí.\n- **Relación entre ambos.** Hay un solo hecho y una sola lesión al mismo bien jurídico, el ambiente y el recurso forestal. El art. 310 es la norma especial y el art. 313 la genérica. Por el principio de especialidad se aplica solo el art. 310, y el art. 313 queda desplazado. Eso es un concurso aparente de leyes. Un concurso ideal (art. 48 CP) exigiría que un solo hecho lesionara bienes jurídicos distintos, y aquí el desvalor queda cubierto por el art. 310. Esta calificación viene de la doctrina penal general y no de un texto de las fuentes consultadas.\n- **Art. 314-B CP.** Sanciona la información falsa o inexacta en estudios, planes de manejo forestal u otros documentos de gestión forestal. El caso no plantea ninguna falsedad, así que C se descarta.\n- **Alternativa D.** La descarto porque sí hay convergencia normativa con el art. 313, aunque sea aparente, y la alternativa A la nombra expresamente.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "concurso aparente de leyes artículo 310 y 313 Código Penal tala de árboles alteración del ambiente"
+   },
+   "chars": 7640
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Casación delito de depredación de bosques artículo 310 concurso ideal artículo 313 alteración del ambiente o paisaje"
+   },
+   "chars": 7394
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2090,
+  "cache_creation_input_tokens": 24256,
+  "cache_read_input_tokens": 17017
+ },
+ "usd": 0.0425,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,47 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q33",
+ "text": "Respuesta: A\n\n**Alternativa A (correcta).** A la fecha del examen (21/07/2024) aún no regía la Ley 32130, publicada el 10/10/2024. El texto vigente era el anterior:\n- El art. 159.4 de la Constitución dispone que el fiscal conduce desde su inicio la investigación del delito y que la Policía está obligada a cumplir los mandatos del Ministerio Público en el ámbito de su función.\n- El art. 60.2 del CPP, en su versión previa, repetía esa regla: el fiscal conduce desde su inicio la investigación y la Policía cumple sus mandatos.\n- El art. 67.2 anterior solo obligaba a la Policía a apoyar al Ministerio Público en la investigación preparatoria. La cláusula \"no genera relación de subordinación\" la introdujo la Ley 32130 y no regía en julio de 2024.\n\nPor eso la Policía estaba supeditada a la dirección del fiscal. Esa cláusula posterior no cambia la clave, porque se fija con la norma vigente a la fecha del examen.\n\n**Alternativa B (incorrecta).** El art. 66 del CPP prevé la conducción compulsiva del omiso por la Policía, no una aprehensión. Las 24 horas son el límite para que el fiscal levante la medida, bajo responsabilidad. Además, la medida cesa una vez realizada la diligencia que se frustró.\n\n**Alternativa C (incorrecta).** El art. 70 del CPP dice que la Policía \"podrá informar a los medios de comunicación social acerca de la identidad de los imputados\". Solo para la víctima, los testigos u otras personas vinculadas a la investigación exige la autorización previa del fiscal.\n\n**Alternativa D (incorrecta).** Los arts. 242 y 325 del CPP no exigen que en todo acto de prueba anticipada o preconstituida participen siempre el fiscal y el policía que hizo la diligencia. La prueba anticipada se actúa ante el Juez de la Investigación Preparatoria y basta que se reciba conforme a los arts. 242 y siguientes.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "69"
+   },
+   "chars": 671
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "68"
+   },
+   "chars": 5336
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPP",
+    "numero": "70"
+   },
+   "chars": 451
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 67 Código Procesal Penal policías obligados a cumplir los mandatos del Ministerio Público relación de subordinación Ley 32130"
+   },
+   "chars": 7719
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3755,
+  "cache_creation_input_tokens": 28929,
+  "cache_read_input_tokens": 44834
+ },
+ "usd": 0.0594,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

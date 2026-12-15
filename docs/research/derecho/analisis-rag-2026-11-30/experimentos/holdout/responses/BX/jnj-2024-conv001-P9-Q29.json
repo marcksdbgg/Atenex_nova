@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q29",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El perdón del ofendido es un obstáculo legal. El art. 336 del Código Civil dice que no puede intentarse la separación de cuerpos por adulterio si el ofendido lo perdonó, y que la cohabitación posterior al conocimiento del adulterio impide iniciar o proseguir la acción [a1]. Mariela perdonó a Luis, de modo que su pretensión ya no podía plantearse.\n- La acción además caducó. Según el art. 339, la acción por adulterio (art. 333 inc. 1) caduca a los seis meses de conocida la causa por el ofendido [a2]. Mariela conoció el adulterio y, unos 7 meses después, demandó. El plazo de seis meses ya había vencido.\n- La consecuencia procesal es la improcedencia. El art. 427 inc. 3 del CPC ordena al juez declarar improcedente la demanda cuando advierte la caducidad del derecho [a3].\n- La partida de nacimiento del hijo extramatrimonial prueba el adulterio, pero no revive una acción ya caducada y perdonada [conocimiento propio].\n- La demanda no es inadmisible, porque no se advierte omisión de requisitos formales. Tampoco corresponde \"fundada\" ni \"infundada\", ya que el juez no llega al fondo del adulterio [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13271,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1219,
+  "output_tokens_details": {
+   "thinking_tokens": 750
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 750,
+ "stop_reason": "end_turn"
+}

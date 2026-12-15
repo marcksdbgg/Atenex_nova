@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q34",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El principio de tracto sucesivo está en el art. 2015 del Código Civil y en el art. VI del Título Preliminar del Reglamento General de los Registros Públicos (RGRP). Según ellos, ninguna inscripción, salvo la primera, se hace sin que esté inscrito el derecho de donde emana. En principio, entonces, habría que inscribir primero la sucesión en la partida del predio.\n\nSin embargo, la normativa registral admite una excepción. Cuando los sucesores transfieren un predio del causante y la sucesión intestada ya está inscrita en el Registro de Sucesiones Intestadas, que forma parte del Registro Personal, el registrador puede inscribir la compraventa sin inscribir antes la sucesión en la partida del predio. Verifica la legitimación de los herederos con esa inscripción en el Registro Personal. Esta regla está en el Reglamento de Inscripciones del Registro de Predios (Resolución N.º 097-2013-SUNARP/SN), cuyo número de artículo no recuerdo con certeza, en concordancia con el art. 2015 CC y el art. VI del RGRP.\n\n**Por qué no las otras:**\n- **A)** La publicidad formal (expedición de certificados y copias, arts. 127 y ss. del RGRP) no es un requisito para inscribir.\n- **B)** La fe pública registral (art. 2014 CC) protege al tercero adquirente de buena fe y no se vulnera aquí.\n- **D)** La anotación preventiva no es requisito para este supuesto.",
+ "usage": {
+  "input_tokens": 364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1318,
+  "output_tokens_details": {
+   "thinking_tokens": 771
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 771,
+ "stop_reason": "end_turn"
+}

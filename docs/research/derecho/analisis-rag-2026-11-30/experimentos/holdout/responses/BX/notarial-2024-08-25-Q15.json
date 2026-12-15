@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q15",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 88 del Código Civil dispone que ningún asociado tiene derecho por sí mismo a más de un voto [p12]. La asociación es una organización de personas con fin no lucrativo (art. 80) [a1]. Por eso el voto en la asamblea no depende del capital aportado. Cada asociado vale un voto, sea cual sea su contribución al patrimonio social. El Quinto Pleno Casatorio explica que esta regla salvaguarda la igualdad de los asociados y el respeto a la decisión de la mayoría [p4].\n\nLas demás alternativas fallan por lo siguiente:\n- A es incorrecta porque en la asociación no existe voto proporcional al capital, que es propio de las sociedades [p4].\n- B es incorrecta porque el voto no tiene \"mayor peso\" según el aporte, y la representación en asamblea se rige por el artículo 87, sin preferencia por aportes [a3].\n- D es incorrecta porque, al disolverse la asociación y concluir la liquidación, el haber neto se entrega a las personas designadas en el estatuto, con exclusión de los asociados (art. 98) [a4]. Los asociados tampoco pueden reclamar el reembolso de sus aportaciones (art. 91) [p12].",
+ "usage": {
+  "input_tokens": 13119,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 439,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

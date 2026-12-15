@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El tutor necesita autorización judicial, concedida previa audiencia del consejo de familia, para celebrar un contrato de locación de servicios (art. 532 inc. 5 CC) [p1][p7]. La alternativa D recoge exactamente este requisito.\n- La A es incorrecta porque la escritura pública ante notario no sustituye la autorización judicial exigida por el art. 532 [p1].\n- La B es incorrecta porque la autorización se tramita como proceso no contencioso, no contencioso-judicial en sentido estricto. El texto del art. 532 solo exige autorización judicial con audiencia del consejo de familia, sin mencionar un proceso contencioso [p7]. Además, el consejo de familia sí debe ser oído, y la B lo omite.\n- La C tiene dos errores. El contrato de locación de servicios no implica «gravar» un bien; el art. 531 trata de enajenar o gravar bienes, que es otro supuesto [p7]. Tampoco es seguro que Adolfo, con 13 años, tenga voz y voto: el art. 646 CC solo da voz sin voto al sujeto a tutela mayor de 14 años [p5], aunque el art. 102 del Código de los Niños y Adolescentes reconoce voz y voto al adolescente [p13].\n- En la D, el plazo de 4 años no hace inválido el pacto. El art. 1768 fija un máximo de 6 años para servicios profesionales y de 3 años para otros servicios, y si se pacta un plazo mayor, el límite solo puede invocarlo el locador [p3]. Aun así, la D es la única alternativa sin un error manifiesto.",
+ "usage": {
+  "input_tokens": 13123,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1207,
+  "output_tokens_details": {
+   "thinking_tokens": 632
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 632,
+ "stop_reason": "end_turn"
+}

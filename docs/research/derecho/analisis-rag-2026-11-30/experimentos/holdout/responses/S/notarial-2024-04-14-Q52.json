@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q52",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:**\n- **D es correcta.** La Ley 27269, Ley de Firmas y Certificados Digitales, regula en su art. 9 la cancelación del certificado digital. Entre las causales de revocación por la entidad de certificación está el fallecimiento del titular. Su Reglamento (D.S. 052-2008-PCM) desarrolla este supuesto, que además deja sin sustento la titularidad de la clave privada. Cito de memoria el contenido de estas normas, por lo que conviene verificar el numeral exacto.\n- **A es incorrecta.** El art. 1 de la Ley 27269 y el art. 141-A del Código Civil reconocen la validez de la manifestación de voluntad por medios electrónicos. Por eso una institución privada no puede rechazar sin más un documento firmado digitalmente.\n- **B es incorrecta.** La Ley 27269 (arts. 1 y 3) establece que la firma electrónica, y en particular la digital, tiene la misma validez y eficacia jurídica que la firma manuscrita u otra análoga que conlleve manifestación de voluntad.\n- **C es incorrecta.** El art. 2 de la Ley 27269 define la firma electrónica como cualquier símbolo basado en medios electrónicos, utilizado o adoptado por una parte con la intención de vincularse o autenticar un documento. No exige que el legislador lo haya establecido previamente, por lo que la palabra «sólo» y esa condición son erróneas.",
+ "usage": {
+  "input_tokens": 372,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1246,
+  "output_tokens_details": {
+   "thinking_tokens": 726
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 726,
+ "stop_reason": "end_turn"
+}

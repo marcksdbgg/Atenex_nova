@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M14-Q40",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** el Código Procesal Penal (D. Leg. 957), en su artículo 447, numeral 1, regula el proceso inmediato tras la reforma del D. Leg. 1194. Dispone que, notificado el auto que incoa el proceso inmediato, el Fiscal debe formular su acusación al día siguiente, es decir, dentro de las 24 horas. La acusación debe cumplir los requisitos del artículo 349 del mismo código.\n\nEl juez de la investigación preparatoria remite luego lo actuado al juez penal competente, que dicta el auto de enjuiciamiento. Por eso el Fiscal no espera ese auto para acusar (descarta D), ni hace observaciones formales sobre él en este momento (descarta C). Tampoco es un deber automático solicitar una medida coercitiva (descarta B). Cito el plazo de memoria, por lo que conviene contrastarlo con el texto vigente del artículo.",
+ "usage": {
+  "input_tokens": 580,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 976,
+  "output_tokens_details": {
+   "thinking_tokens": 644
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 644,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q53",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación (Código Civil peruano):**\n\n- **Art. 1681, inciso 2:** el arrendatario está obligado a usar el bien para el destino que se le concedió en el contrato. Aquí el destino pactado fue casa habitación.\n- **Art. 1697, inciso 3:** el contrato de arrendamiento puede resolverse si el arrendatario da al bien un destino diferente de aquel para el que se le concedió, expresa o tácitamente. Abrir un pub-discoteca encaja en este supuesto.\n- **Art. 1371:** la resolución deja sin efecto un contrato válido por una causal sobreviniente a su celebración. Este es el caso, pues el incumplimiento ocurrió un mes después de celebrado el contrato.\n\n**Por qué se descartan las demás alternativas:**\n\n- **Nulidad (art. 219) y anulabilidad (art. 221):** suponen vicios presentes al celebrar el acto, y aquí no los hay.\n- **Rescisión (art. 1370):** procede por una causal existente al momento de celebrar el contrato, como la lesión, lo que no ocurre en este caso.",
+ "usage": {
+  "input_tokens": 342,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 525,
+  "output_tokens_details": {
+   "thinking_tokens": 127
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 127,
+ "stop_reason": "end_turn"
+}

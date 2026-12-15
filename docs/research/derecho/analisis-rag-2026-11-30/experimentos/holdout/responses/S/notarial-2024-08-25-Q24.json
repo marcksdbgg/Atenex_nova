@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- En el Código Civil peruano de 1984, la colación se regula en el Libro de Sucesiones, dentro del Título sobre la partición (arts. 831 y ss.). El art. 831 la define como el deber de los herederos forzosos que concurren con otros de la misma clase de traer a la masa hereditaria lo recibido del causante por donación u otro título lucrativo. Por eso es una operación propia de la partición.\n- La computación y la imputación pertenecen a la fijación y el cálculo de la legítima y de la porción disponible (arts. 723 y ss., sobre legítima y porción disponible, y arts. 1629 y ss., sobre la reducción de donaciones).\n- B es incorrecta por imprecisa. Lo que importa no es toda distribución que el causante haya hecho en vida a hijos y otros parientes, sino las liberalidades recibidas por herederos forzosos. Además, la colación opera sobre ellas solo si el causante no dispensó (art. 831).\n- C es incorrecta. La colación no es de orden imperativo (*ius cogens*), porque el causante puede dispensarla.\n- D es incorrecta. Su fundamento se explica por la voluntad presunta del causante de mantener la igualdad entre los herederos forzosos, es decir, un fundamento subjetivo y no objetivo.",
+ "usage": {
+  "input_tokens": 327,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1066,
+  "output_tokens_details": {
+   "thinking_tokens": 599
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 599,
+ "stop_reason": "end_turn"
+}

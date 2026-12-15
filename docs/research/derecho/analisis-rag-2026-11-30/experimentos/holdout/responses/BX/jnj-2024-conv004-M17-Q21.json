@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv004-M17-Q21",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nViviana es la particular que ofrece dinero a un miembro de la Policía Nacional (Tania Rodríguez) para que la deje libre pese a una orden de captura vigente. Esa conducta corresponde al cohecho activo en el ámbito de la función policial.\n\n- El art. 398-A del Código Penal sanciona al que «ofrece, da o promete a un miembro de la Policía Nacional donativo o cualquier ventaja o beneficio para que realice u omita actos en violación de sus obligaciones derivadas de la función policial», con pena de 4 a 8 años [a1].\n- Dejar en libertad a una persona con requisitoria vigente viola los deberes policiales, de modo que se aplica el primer párrafo del 398-A y no el segundo, que se refiere a actos sin faltar a las obligaciones [a1][conocimiento propio].\n- El delito se consuma con el solo ofrecimiento. Que no hubiera acuerdo, porque la policía pidió S/ 10 000, no lo excluye, pues el tipo castiga «ofrece, da o promete» [a1][conocimiento propio].\n- Las demás alternativas no encajan:\n  - A) El cohecho pasivo propio (art. 393) es del funcionario que acepta, recibe o solicita; Viviana es la particular que ofrece [a2].\n  - B) El cohecho pasivo específico (art. 395) es de magistrados, fiscales, árbitros y peritos que reciben o solicitan [a3].\n  - C) El cohecho activo específico (art. 398) se refiere a ofrecer a magistrados, fiscales, peritos y similares, no a policías [a4].",
+ "usage": {
+  "input_tokens": 14900,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 694,
+  "output_tokens_details": {
+   "thinking_tokens": 121
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 121,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q23",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:**\n- **Constitución Política del Perú, art. 105:** ningún proyecto de ley puede sancionarse sin haber sido aprobado previamente por la comisión dictaminadora, salvo excepción prevista en el Reglamento del Congreso. El mismo artículo dispone que tienen **preferencia** los proyectos con carácter de urgencia enviados por el Poder Ejecutivo.\n- **Bicameralidad:** la Ley 31988 restableció el Congreso bicameral (Cámara de Diputados y Senado), vigente desde el periodo parlamentario 2026-2031. La preferencia para los proyectos urgentes del Ejecutivo no suprime el trámite bicameral ni el dictamen de comisión.\n- **Reglamento del Congreso:** regula la prioridad en la agenda y las excepciones al dictamen, como la exoneración por acuerdo de la Junta de Portavoces u órgano equivalente. Esto es lo que recoge la expresión \"salvo las excepciones reglamentarias aplicables\".\n\n**Por qué las otras son incorrectas:**\n- **A y C:** la urgencia da prioridad en la tramitación, pero no autoriza a aprobar el proyecto sin debate ni a votarlo directamente sin pasar por el procedimiento legislativo.\n- **D:** el Consejo de Ministros no condiciona la tramitación en el Congreso. Su aprobación es un requisito para que el Ejecutivo presente el proyecto (art. 125 de la Constitución), no para que el Congreso lo tramite.",
+ "usage": {
+  "input_tokens": 328,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1041,
+  "output_tokens_details": {
+   "thinking_tokens": 491
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 491,
+ "stop_reason": "end_turn"
+}

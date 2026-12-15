@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q02",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación (Código Procesal Civil peruano):**\n\n- **A) Correcta.** El contrato de compraventa celebrado entre particulares es un documento privado. El art. 236 CPC dispone que la legalización o certificación de un documento privado no lo convierte en público. Por tanto, la copia legalizada sigue siendo documento privado; el art. 235 solo equipara al original las copias certificadas de documentos públicos.\n\n- **B) Correcta.** Los medios probatorios documentales pueden cuestionarse mediante tacha (arts. 242 y 300 y ss. CPC), por falsedad o nulidad.\n\n- **C) Correcta.** Ante la tacha, la autenticidad puede verificarse mediante el cotejo con el original o con otros documentos indubitables (arts. 246, 247 y 302 CPC).\n\n- **D) Incorrecta.** El reconocimiento (arts. 252 y ss. CPC) es un medio para acreditar la autenticidad de un documento privado, pero no es un requisito obligatorio. Si el demandado no formula tacha dentro del plazo (art. 301 CPC), el documento conserva su eficacia probatoria. El juez lo valora conjunta y razonadamente (art. 197 CPC), sin necesidad de reconocimiento previo.",
+ "usage": {
+  "input_tokens": 524,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 892,
+  "output_tokens_details": {
+   "thinking_tokens": 441
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 441,
+ "stop_reason": "end_turn"
+}

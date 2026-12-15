@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q31",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Amparo y temas laborales.** La Constitución (art. 200, inc. 2) protege con el amparo los derechos constitucionales no tutelados por hábeas corpus. El Código Procesal Constitucional (Ley 31307, art. 44) incluye entre ellos el derecho al trabajo. Por eso el amparo puede conocer materias laborales, como el despido fraudulento, siempre que no exista una vía procedimental igualmente satisfactoria (art. 7, inc. 2). Esto rebate la alternativa A.\n\n- **Amparo contra resoluciones judiciales.** Está expresamente regulado en el Código Procesal Constitucional (art. 9 en la numeración de la Ley 31307; art. 4 del Código de 2004). Procede solo ante un agravio manifiesto que afecte de modo directo, negativo y grave la tutela procesal efectiva u otro derecho constitucional, y exige haber agotado los recursos internos. Esto rebate la alternativa B. No es una \"cuarta instancia\", así que el juez constitucional no reevalúa la prueba ni los hechos, como la suficiencia de la versión de la víctima. Solo controla la vulneración manifiesta de derechos, por ejemplo la motivación o la presunción de inocencia.\n\n- **Etapa probatoria.** El proceso de amparo no tiene etapa probatoria. Solo se admiten medios probatorios que no requieren actuación, y el juez puede ordenar las actuaciones indispensables que no afecten la duración del proceso. Esta regla está en el Código Procesal Constitucional (art. 9 del Código de 2004; en la Ley 31307 su numeración cambió y no la recuerdo con certeza). Esto rebate la alternativa D.",
+ "usage": {
+  "input_tokens": 492,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 5482,
+  "output_tokens_details": {
+   "thinking_tokens": 4867
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 4867,
+ "stop_reason": "end_turn"
+}

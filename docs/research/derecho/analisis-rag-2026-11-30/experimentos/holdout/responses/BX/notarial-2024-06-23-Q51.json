@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q51",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl caso corresponde a la resolución por intimación del artículo 1429 del Código Civil. María, como parte perjudicada por el incumplimiento, envió carta notarial a Juan. Le concedió un plazo de 15 días, que no es menor al mínimo legal, y le advirtió que el contrato quedaría resuelto si no cumplía [a1].\n\nSegún el segundo párrafo del artículo 1429, si la prestación no se cumple dentro del plazo señalado, el contrato se resuelve de pleno derecho. Esto significa que opera automáticamente, sin sentencia, y el deudor queda obligado a indemnizar los daños y perjuicios [a1]. El Noveno Pleno Casatorio confirma que esta vía es extrajudicial, por declaración unilateral del acreedor, y que no requiere sentencia [p2][p16].\n\nLas demás alternativas fallan por estas razones:\n- B y C exigen intervención judicial. Eso corresponde a la vía del artículo 1428, que es la resolución judicial, y no a la del artículo 1429 [a2].\n- D es incorrecta porque, vencido el plazo, el contrato ya está resuelto y Juan responde por daños y perjuicios [a1].",
+ "usage": {
+  "input_tokens": 12811,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 426,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

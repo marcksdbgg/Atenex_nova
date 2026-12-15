@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q33",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl primo hermano es pariente consanguíneo colateral en cuarto grado: se sube dos grados hasta el abuelo común y se baja otros dos. El Decreto Legislativo del Notariado impide al notario ejercer la función notarial en actos en que él, su cónyuge o sus parientes dentro del cuarto grado de consanguinidad o segundo de afinidad tengan interés o sean parte. Como el comprador es parte del contrato, el notario estaba impedido de autorizar la escritura [conocimiento propio].\n\nLos TEXTOS recuperados no traen ese artículo. El único texto aplicable, el art. 27 del D. Leg. 1049, trata del deber de advertir los efectos legales de los instrumentos y no resuelve el caso [a1]. La regla del «cuarto grado de consanguinidad y segundo de afinidad» sí aparece en otros textos como fórmula de parentesco y de impedimento, por ejemplo en el impedimento de testigos de la ley notarial [p2], pero ninguno de ellos recoge el artículo que rige al notario.\n\nLas demás alternativas fallan por estas razones:\n- A es incorrecta porque el impedimento no depende de que se conceda derecho de dominio, sino de que el pariente tenga interés en el acto.\n- B y C son incorrectas porque el límite de consanguinidad es el cuarto grado, que incluye al primo hermano, y concluyen que no había prohibición.\n- E es incorrecta porque el primo hermano es pariente por consanguinidad, no por afinidad, y en afinidad el límite es el segundo grado.",
+ "usage": {
+  "input_tokens": 13105,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1272,
+  "output_tokens_details": {
+   "thinking_tokens": 716
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 716,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q08",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación.** La pretensión reivindicatoria expresa el *ius persequendi*, es decir, el carácter **persecutorio** de los derechos reales. El titular puede ir tras el bien y recuperarlo de cualquier tercero que lo posea, sin importar en manos de quién se encuentre.\n\n**Sustento normativo (Código Civil peruano):**\n\n- **Art. 923:** la propiedad incluye la facultad de *reivindicar* el bien. El propietario puede recuperarlo de quien lo posea indebidamente.\n- **Art. 927:** la acción reivindicatoria es **imprescriptible**, lo que refuerza la persecución del bien en el tiempo. No procede contra quien lo adquirió por prescripción.\n\nLas demás opciones no encajan. La oponibilidad *erga omnes* (absoluta), la exclusividad y la inmediatez son también rasgos de los derechos reales. Sin embargo, la que se plasma propiamente en la reivindicación es la **persecutoria**.",
+ "usage": {
+  "input_tokens": 233,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 436,
+  "output_tokens_details": {
+   "thinking_tokens": 79
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 79,
+ "stop_reason": "end_turn"
+}

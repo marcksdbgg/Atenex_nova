@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q24",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Constitución Política del Perú, art. 55:** los tratados celebrados por el Estado y en vigor forman parte del derecho nacional. Por eso el fiscal debe aplicarlos junto con la Constitución y no puede limitarse a ella (descarta B) ni a los códigos Civil y Penal (descarta A).\n- **Constitución, Cuarta Disposición Final y Transitoria:** las normas sobre derechos y libertades se interpretan de conformidad con la Declaración Universal de Derechos Humanos y con los tratados y acuerdos internacionales sobre la materia ratificados por el Perú. Esta cláusula es la base del bloque de constitucionalidad en materia de derechos humanos.\n- **Constitución, arts. 1, 2 inc. 19 y 149:** protegen la dignidad de la persona, la identidad étnica y cultural, y la jurisdicción especial comunal, que tiene como límite el respeto de los derechos fundamentales. Esto da el enfoque intercultural sin tolerar la violencia.\n- **Tratados aplicables:**\n  - Convenio 169 de la OIT (derechos colectivos de los pueblos indígenas).\n  - Convención sobre los Derechos del Niño.\n  - Convención de Belém do Pará (violencia contra la mujer, incluidas las niñas).\n  - CEDAW.\n- **Nuevo Código Procesal Constitucional (Ley 31307), Título Preliminar, art. VIII:** los derechos se interpretan conforme a los tratados y a la jurisprudencia de los tribunales internacionales, entre ellos la Corte IDH.\n- **Normas internas complementarias:** Ley 30364 y su reglamento, y Código de los Niños y Adolescentes (Ley 27337), con su principio del interés superior del niño.\n\nLa alternativa C es incorrecta porque el bloque de constitucionalidad y el control de convencionalidad rigen en todo proceso, incluidos los de familia y los penales, y el fiscal debe aplicarlos.",
+ "usage": {
+  "input_tokens": 357,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1470,
+  "output_tokens_details": {
+   "thinking_tokens": 754
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 754,
+ "stop_reason": "end_turn"
+}

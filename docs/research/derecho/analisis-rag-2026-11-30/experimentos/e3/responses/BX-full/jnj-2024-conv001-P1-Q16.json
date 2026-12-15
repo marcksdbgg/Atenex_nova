@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q16",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl caso trata de un inmueble, por lo que se aplica el artículo 950 del Código Civil. La propiedad inmueble se adquiere por prescripción mediante posesión continua, pacífica y pública como propietario durante diez años. Ese es el plazo de la usucapión extraordinaria, que no exige buena fe ni justo título [a1]. Solo cuando median justo título y buena fe el plazo se reduce a cinco años (usucapión ordinaria) [a1][p6].\n\nLos otros plazos no corresponden:\n- Cinco años (A) es el plazo con buena fe y justo título [a1].\n- Dos y cuatro años son los plazos del artículo 951 para bienes muebles, no inmuebles [a3].\n- Treinta años (C) no está previsto para inmuebles en el Código Civil vigente [conocimiento propio].\n- \"No es posible\" (D) apunta a la imprescriptibilidad de las tierras de comunidades campesinas (art. 89 de la Constitución). Eso afectaría el resultado del caso, pero la pregunta es general y pide el plazo sin buena fe [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13514,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 962,
+  "output_tokens_details": {
+   "thinking_tokens": 567
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 567,
+ "stop_reason": "end_turn"
+}

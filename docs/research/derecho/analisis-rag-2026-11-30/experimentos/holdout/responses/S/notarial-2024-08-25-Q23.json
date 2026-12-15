@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** TUO de la Ley de Tributación Municipal (D.S. 156-2004-EF).\n\n- **Art. 21:** el impuesto de alcabala grava las transferencias de propiedad de inmuebles, urbanos o rústicos, a título oneroso **o gratuito**, cualquiera sea su forma o denominación. La donación de un inmueble está entonces afecta. El contribuyente es el adquirente, es decir, el donatario.\n- **Art. 27:** establece las inafectaciones. Entre ellas figuran las transferencias a favor de ciertas entidades (Gobierno Central, gobiernos regionales y locales, entidades religiosas, universidades, entre otras), las que se producen por causa de muerte y los **anticipos de legítima**. Una donación entre personas sin vínculo familiar, como la del caso, no encaja en ninguna de ellas, por lo que no está inafecta.\n- **Art. 24:** las 10 UIT no son un umbral de inafectación. Son un monto que se deduce de la base imponible, de modo que el impuesto se calcula sobre el exceso. Esto descarta la alternativa B.\n\n**Por qué las demás son incorrectas:**\n- **A:** es falsa, porque solo ciertas donaciones están inafectas.\n- **B:** confunde la deducción de 10 UIT con una inafectación.\n- **D:** la inafectación para constructores se refiere a la primera venta de inmuebles que realizan las empresas constructoras, no a una donación entre particulares.",
+ "usage": {
+  "input_tokens": 489,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1559,
+  "output_tokens_details": {
+   "thinking_tokens": 1028
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1028,
+ "stop_reason": "end_turn"
+}

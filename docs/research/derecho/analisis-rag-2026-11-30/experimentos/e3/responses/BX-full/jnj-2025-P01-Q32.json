@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q32",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- Los artículos 1 y 2 del D. Leg. 1106 describen conductas de conversión, transferencia, ocultamiento y tenencia que recaen sobre \"dinero, bienes, efectos o ganancias\" de origen ilícito, conocido o presumible [a2][a3].\n- El artículo 3 añade el transporte, ingreso o salida del país de \"dinero en efectivo o instrumentos financieros negociables emitidos al portador\", es decir, títulos valores [a4].\n- Según el artículo 10, ese origen ilícito debe corresponder a \"actividades criminales\" con capacidad de generar ganancias ilegales, sin exigir un umbral de gravedad [a1]. El I Pleno Casatorio Penal lo reafirma [p1][p5].\n- La alternativa B reúne todos esos objetos: dinero, bienes, efectos, ganancias y títulos valores. Las demás son incompletas: A limita el objeto al dinero, C solo menciona dinero y efectos, y D omite el dinero y las ganancias.",
+ "usage": {
+  "input_tokens": 14272,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 504,
+  "output_tokens_details": {
+   "thinking_tokens": 139
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 139,
+ "stop_reason": "end_turn"
+}

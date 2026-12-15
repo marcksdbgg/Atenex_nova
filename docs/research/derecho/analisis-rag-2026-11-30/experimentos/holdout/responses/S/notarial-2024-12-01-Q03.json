@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q03",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **C es correcta.** El sistema español organiza el registro por folio real, es decir, por cada finca. Su régimen de inscripción es en general declarativo (voluntario). La inscripción no crea el derecho, que nace del título, y la excepción es la hipoteca, que sí es constitutiva. Es un esquema muy cercano al peruano, donde la transferencia de inmuebles se perfecciona por el solo consentimiento (art. 949 del Código Civil) y la inscripción es declarativa. El Código Civil peruano regula sus efectos en los arts. 2012 (publicidad), 2013 (legitimación) y 2014 (fe pública registral). El Reglamento General de los Registros Públicos desarrolla el sistema de folio real.\n- **A es incorrecta.** El sistema francés es de folio personal, pues indexa por nombre de los titulares, y es declarativo, no constitutivo.\n- **B es incorrecta.** El sistema alemán no se llama Torrens, que es el sistema australiano. El alemán es de inscripción constitutiva, no declarativa.\n- **D es incorrecta,** porque A y B son falsas.",
+ "usage": {
+  "input_tokens": 325,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 699,
+  "output_tokens_details": {
+   "thinking_tokens": 292
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 292,
+ "stop_reason": "end_turn"
+}

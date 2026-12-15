@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **Sujeto activo.** Juan es docente de una universidad nacional, es decir, mantiene un vínculo laboral con una entidad del Estado y ejerce funciones en ella. Por eso es funcionario o servidor público según el art. 425 inc. 3 del Código Penal [a3].\n- **Tipo penal.** Juan solicita, por medio de Pedro, un pago de S/ 250 a cambio de aprobar a alumnos que ya habían desaprobado. Aprobar a quien no alcanzó la nota exigida es un acto en violación de sus obligaciones, no un acto propio del cargo realizado sin faltar al deber. Esto corresponde al cohecho pasivo propio del art. 393, y su segundo párrafo sanciona expresamente al funcionario que solicita, directa o indirectamente, la ventaja [a1]. El art. 394 (cohecho pasivo impropio) exige que el acto sea propio del cargo y se realice \"sin faltar a su obligación\", lo que no ocurre aquí [a2].\n- **Concurso.** Hay cuatro solicitudes y cuatro pagos, a Roger, Armando, Miguel y Peter, en fechas distintas (1, 4, 8 y 12 de agosto). Son varios hechos punibles independientes que infringen el mismo precepto, de modo que hay un concurso real homogéneo (art. 50 CP) [a4].\n- **Habitualidad.** Las alternativas C y D son incorrectas. La condición de delincuente habitual no surge de la pluralidad de delitos en un mismo concurso. Exige condenas o cumplimientos de pena previos, conforme al art. 46-C CP [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15124,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 991,
+  "output_tokens_details": {
+   "thinking_tokens": 399
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 399,
+ "stop_reason": "end_turn"
+}

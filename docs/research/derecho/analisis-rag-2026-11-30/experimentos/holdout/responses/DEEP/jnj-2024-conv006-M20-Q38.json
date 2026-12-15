@@ -1,0 +1,54 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q38",
+ "text": "Respuesta: D\n\n- **Art. 336.1 CPP.** Para formalizar se exigen cuatro elementos: indicios reveladores del delito, acción penal no prescrita, imputado individualizado y, si corresponde, requisitos de procedibilidad satisfechos. Los hechos cumplen los cuatro.\n  - Hay indicios del delito: Juan copió el código fuente, lo vendió atribuyéndose la autoría y lo distribuyó sin autorización. Esto encaja en el plagio (art. 219 CP) y en la reproducción y distribución no autorizadas (arts. 217 y 218 CP).\n  - Juan está individualizado.\n  - La acción penal no ha prescrito. Los hechos son de 2021 y 2022, y las penas de 3 a 6 años o más fijan plazos que siguen corriendo en julio de 2024. Esto descarta la B.\n- **Falta de registro.** El software está protegido por derecho de autor desde su creación. El registro ante INDECOPI es declarativo, no constitutivo (Decisión Andina 351 y D. Leg. 822). Esta parte la sustento con mi conocimiento, porque las herramientas no la confirmaron. Por eso la omisión del practicante no afecta la persecución penal.\n- **Informe fundamentado de INDECOPI.** En los delitos contra los derechos de autor, el art. 221 CP, modificado por la Ley 29263, solo regula la incautación preventiva, el allanamiento y el comiso. No contiene ningún requisito de procedibilidad. Tampoco hallé otra norma que lo exija en este capítulo. El art. 4 CPP (cuestión previa) solo opera cuando se omite un requisito de procedibilidad explícitamente previsto en la ley, y aquí no hay ninguno. Esto descarta la C.\n- **Entre A y D.** Ambas afirman que se cumplen los requisitos del art. 336. La D es la más precisa, porque aclara que el informe de INDECOPI no es exigible, y esa es la cuestión que decide la pregunta.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "221"
+   },
+   "chars": 1531
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delitos contra los derechos de autor informe fundamentado INDECOPI requisito de procedibilidad artículo 221 Código Penal"
+   },
+   "chars": 7874
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "220"
+   },
+   "chars": 1860
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "225"
+   },
+   "chars": 1186
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sólo se procederá previo informe fundamentado del INDECOPI sobre la materia del proceso delitos propiedad industrial"
+   },
+   "chars": 7571
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2813,
+  "cache_creation_input_tokens": 30202,
+  "cache_read_input_tokens": 44147
+ },
+ "usd": 0.0562,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

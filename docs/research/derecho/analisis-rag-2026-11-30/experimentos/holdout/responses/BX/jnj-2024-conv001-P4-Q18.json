@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q18",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 178 del Código Procesal Civil (TUO, texto modificado por la Ley 27101) regula la nulidad de cosa juzgada fraudulenta. Cada alternativa se contrasta con su texto así:\n\n- **A) Incorrecta.** El plazo es de seis meses, no de un año, y la vía es un proceso de conocimiento, no abreviado [a1].\n- **B) Correcta.** El segundo párrafo dice que puede demandar la nulidad \"la parte o el tercero ajeno al proceso que se considere directamente agraviado por la sentencia\". El primer párrafo exige alegar que el proceso fue seguido con fraude o colusión, afectando el debido proceso, por una o ambas partes, por el Juez, o por éste y aquéllas. La alternativa reproduce esa regla [a1][p11].\n- **C) Incorrecta.** El tercero ajeno al proceso sí está legitimado cuando se considere directamente agraviado [a1].\n- **D) Incorrecta.** En este proceso \"sólo se pueden conceder medidas cautelares inscribibles\", no todas las previstas para los procesos contenciosos [a1].",
+ "usage": {
+  "input_tokens": 13247,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 489,
+  "output_tokens_details": {
+   "thinking_tokens": 83
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 83,
+ "stop_reason": "end_turn"
+}

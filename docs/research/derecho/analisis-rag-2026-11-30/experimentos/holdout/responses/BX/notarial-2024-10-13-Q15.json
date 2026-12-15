@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q15",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl segundo proceso busca una indemnización por daños y perjuicios y el primero el pago de una suma de dinero. Por eso el petitorio no es el mismo y no hay identidad plena de procesos (art. 452 CPC) [a7]. El Juez debe comprobar si existe litispendencia o no (art. 446.7 CPC) [a6]. Esa verificación es la que describe la alternativa D, que es correcta.\n\n- **A (correcta):** Toda persona tiene derecho a la tutela jurisdiccional efectiva, y Graciela puede ejercerlo en el segundo proceso (art. I TP CPC; art. 139.3 Const.) [a1][a2].\n- **B (correcta):** Los medios probatorios deben referirse a los hechos y buscan acreditarlos y producir certeza en el Juez (arts. 188 y 190 CPC) [a3][a4]. La existencia de otro proceso en trámite es un hecho relevante para evaluar la litispendencia. Por eso el medio de prueba es pertinente y puede admitirse. Esta opción no se afecta por el hecho de que el petitorio sea distinto, porque ese punto lo resuelve el Juez al valorar la excepción.\n- **C (incorrecta):** Ninguna norma procesal impide ofrecer o exhibir un expediente por estar en trámite. El art. 190 solo declara improcedentes los medios que no se refieren a los hechos, o que buscan probar hechos no controvertidos, imposibles, notorios, presumidos sin prueba en contrario o de derecho nacional [a4]. El estado \"en trámite\" no figura entre esas causas [conocimiento propio]. Además, probar que hay un proceso en trámite es justamente lo que permite analizar la litispendencia.",
+ "usage": {
+  "input_tokens": 16460,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1785,
+  "output_tokens_details": {
+   "thinking_tokens": 1171
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1171,
+ "stop_reason": "end_turn"
+}

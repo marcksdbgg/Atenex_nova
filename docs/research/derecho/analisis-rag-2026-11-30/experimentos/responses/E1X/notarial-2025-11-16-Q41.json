@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q41",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Es la regla del Código Civil peruano de 1984 (Libro III, Derecho de Familia, Sección Cuarta, Título II \"Tutela\"). Cuando los padres o el tercero legitimado nombran varios tutores por testamento o escritura pública, el cargo no se ejerce de forma simultánea ni indistinta. Lo desempeña el primero nombrado, y los demás lo asumen **sucesivamente, en el orden de su nombramiento**, si el anterior falta por muerte, incapacidad, excusa o remoción.\n\nCito de memoria y no estoy seguro del número del artículo: creo que es el art. 507, dentro de los arts. 502 y siguientes, y conviene verificarlo en el texto oficial. Por eso no corresponden las opciones B (indistintamente), C (conjuntamente) ni D (aleatoriamente).",
+ "usage": {
+  "input_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2692,
+  "output_tokens_details": {
+   "thinking_tokens": 2382
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2382,
+ "stop_reason": "end_turn"
+}

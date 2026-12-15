@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv006-M29-Q30",
+ "text": "Respuesta: A\n\nNingún artículo del Código de los Niños y Adolescentes (CNA) prevé expresamente que el fiscal sugiera una medida concreta. Elijo A por encaje con el régimen de tenencia compartida y por descarte de las otras tres.\n\n- **Art. 81 CNA (modificado por la Ley 31590):** la tenencia compartida se define primero por acuerdo de los padres, que se formaliza con conciliación extrajudicial. Solo si no hay acuerdo decide el juez, siempre bajo el interés superior del niño (art. IX del Título Preliminar). Los padres ya aceptan la modalidad y solo discrepan en cómo repartir el tiempo. Una vía continua de mediación o conciliación es la medida que más facilita aplicar el acuerdo y evita volver al litigio. El art. 82 también prevé variar la tenencia mediante una nueva conciliación.\n- **D:** el art. 84 permite modificar la tenencia compartida \"en función de las necesidades del hijo\". Sin embargo, el texto dice \"ordenar\", y ordenar corresponde al juez; el fiscal solo dictamina o sugiere. Además, una evaluación periódica es una medida de seguimiento, no de implementación.\n- **B:** la esfera laboral de los padres queda fuera de lo que puede sugerir el fiscal en este caso. El art. 84 solo menciona factores como la distancia entre domicilios, las vacaciones y las fechas importantes.\n- **C:** las actividades conjuntas son una recomendación genérica, sin carácter jurídico ni efecto sobre la implementación.\n\nLa búsqueda en el corpus no encontró norma, acuerdo plenario ni casación que decida entre A y D.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "84"
+   },
+   "chars": 1096
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CNA",
+    "numero": "82"
+   },
+   "chars": 1600
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tenencia compartida seguimiento evaluación periódica equipo multidisciplinario fiscal de familia medidas"
+   },
+   "chars": 7748
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1424,
+  "cache_creation_input_tokens": 21109,
+  "cache_read_input_tokens": 16212
+ },
+ "usd": 0.0351,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

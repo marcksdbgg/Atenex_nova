@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q31",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- El amparo en materia laboral no está excluido. El Tribunal Constitucional ha admitido que protege el derecho al trabajo (art. 22 de la Constitución) frente al despido incausado, fraudulento y nulo. Esto surge de la STC 976-2001-AA/TC (Llanos Huasco) y de la STC 206-2005-PA/TC (Baylón Flores). La vía ordinaria laboral y el amparo son distintos: este último procede cuando se alega una afectación manifiesta de derechos fundamentales. Por eso la alternativa A es incorrecta.\n\n- El amparo contra resoluciones judiciales sí está previsto. Lo regula el art. 12 del Nuevo Código Procesal Constitucional (Ley 31307), que lo admite contra resoluciones judiciales firmes que vulneran de modo manifiesto la tutela procesal efectiva. Esto descarta la alternativa B.\n\n- Ese amparo no sirve como una instancia adicional para reexaminar los hechos. El juez constitucional no vuelve a valorar la prueba del acoso, y solo controla si hubo una vulneración manifiesta, como una motivación arbitraria o una violación de la presunción de inocencia.\n\n- La alternativa D es incorrecta porque el amparo carece de etapa probatoria. Según el art. 9 del Nuevo Código Procesal Constitucional, solo se admiten medios probatorios que no requieren actuación, y el juez puede ordenar las actuaciones que considere indispensables.",
+ "usage": {
+  "input_tokens": 492,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1324,
+  "output_tokens_details": {
+   "thinking_tokens": 787
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 787,
+ "stop_reason": "end_turn"
+}

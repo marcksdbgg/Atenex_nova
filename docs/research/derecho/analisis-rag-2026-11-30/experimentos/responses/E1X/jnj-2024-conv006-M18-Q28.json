@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q28",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Art. VIII, numerales 1 y 2 del Título Preliminar del Código Procesal Penal (D. Leg. 957):** los medios de prueba solo se valoran si fueron obtenidos e incorporados por un procedimiento constitucionalmente legítimo. Las pruebas obtenidas, directa o indirectamente, con violación del contenido esencial de los derechos fundamentales «carecen de efecto legal». Es decir, no pueden valorarse ni sustentar una decisión.\n- **Art. 159 del CPP:** el juez no puede utilizar, directa ni indirectamente, las fuentes o medios de prueba obtenidos con vulneración del contenido esencial de los derechos fundamentales. Esto es la regla de exclusión, que se extiende a la prueba derivada.\n- **Art. 2 incs. 9 y 10 de la Constitución:** protegen la inviolabilidad del domicilio y de las comunicaciones y documentos privados. Es la base constitucional de la regla.\n\n**Por qué se descartan las otras alternativas:**\n\n- **A** es incorrecta. La prueba ilícita exige la vulneración del contenido esencial de un derecho fundamental. La mera inobservancia de formalidades procesales es prueba irregular o defectuosa, que puede subsanarse y no genera automáticamente la exclusión.\n- **B** es incorrecta. Disuadir a la policía es la justificación de la *exclusionary rule* estadounidense, pero no es la finalidad que el CPP peruano asigna a la institución. Aquí la regla garantiza los derechos fundamentales y la legitimidad constitucional de la prueba.\n- **C** es incorrecta. Ningún artículo del CPP autoriza al Estado a usar prueba ilícita; el art. 159 prohíbe expresamente que el juez la utilice.",
+ "usage": {
+  "input_tokens": 633,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1682,
+  "output_tokens_details": {
+   "thinking_tokens": 1032
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1032,
+ "stop_reason": "end_turn"
+}

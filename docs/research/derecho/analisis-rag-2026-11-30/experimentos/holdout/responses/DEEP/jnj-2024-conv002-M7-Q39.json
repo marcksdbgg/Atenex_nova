@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q39",
+ "text": "Respuesta: B\n\n**Punto decisivo.** El art. 279-G del Código Penal castiga a quien, \"sin estar debidamente autorizado\", fabrica, almacena, porta o \"tiene en su poder, de manera individual o compartida, armas de fuego de cualquier tipo\". Lo que se sanciona es la posesión sin autorización, aunque no haya daño ni peligro concreto. Por eso se trata como delito de peligro abstracto contra la seguridad pública. Esa calificación es la doctrina y jurisprudencia habituales, que cito de memoria. Las fuentes consultadas la confirman solo en parte, porque ninguna decide el punto.\n\n**Por qué B.** La expresión \"de cualquier tipo\" no hace distinción por la finalidad de la posesión. Un arma de colección operativa y sin licencia sigue siendo un arma de fuego sin autorización. La licencia de colección o de posesión es personal. La Ley 30299 exige licencia en esos casos, pero esta norma no la recuperé con las herramientas y la cito de memoria. El IX Pleno Jurisdiccional de 2015 (f. 18) solo exige verificar que el arma sea auténtica y funcional. Eso apunta a las armas inoperativas, no a las de colección operativas.\n\n**Por qué no las demás.**\n- **A** es incorrecta. La legítima defensa del art. 20.3 CP exige agresión actual, ilegítima y real, necesidad racional del medio y falta de provocación suficiente. No es un derecho a poseer armas sin licencia, y la falta de licencia es precisamente lo que hace típica la conducta.\n- **C** es incorrecta. El tipo abarca la tenencia \"compartida\" y no exige ser propietario. La licencia de otra persona no autoriza a quien guarda el arma, y guardarla encaja en \"almacena\" o \"tiene en su poder\". No encontré jurisprudencia vinculante que excluya la tipicidad por una custodia provisional.\n- **D** es incorrecta. Su premisa no tiene base normativa. El delito se fundamenta en la falta de autorización, no en la imposibilidad de devolver el arma.\n\n**Fuente.** Código Penal, art. 279-G, junto con el art. 20.3 del mismo código para descartar A.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tenencia ilegal de armas peligro abstracto arma de colección sin licencia"
+   },
+   "chars": 7859
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tenencia ilegal de armas posesión transitoria custodia provisional arma de tercero con licencia atipicidad"
+   },
+   "chars": 7885
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30299 armas de fuego de colección licencia SUCAMEC coleccionista"
+   },
+   "chars": 7809
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito de tenencia ilegal de armas es de peligro abstracto seguridad pública no requiere resultado"
+   },
+   "chars": 7834
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2248,
+  "cache_creation_input_tokens": 33560,
+  "cache_read_input_tokens": 44646
+ },
+ "usd": 0.0577,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

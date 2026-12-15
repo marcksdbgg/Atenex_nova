@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q11",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: E\n\n**Fundamento**\n\n- **Ley 27333, art. 13**: el saneamiento (rectificación o determinación) de área, linderos y medidas perimétricas se tramita ante notario. Se rige, en lo pertinente, por el procedimiento de su art. 5, que remite al art. 504 del Código Procesal Civil.\n- **Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos), art. 1**: incluye estos asuntos entre los de competencia notarial.\n- **Excepción**: este régimen deja a salvo los procedimientos de formalización y regularización a cargo de COFOPRI, que se rigen por su normativa especial. Por eso la alternativa E es la correcta.\n\n**Por qué se descartan las demás**\n\n- **A)** El procedimiento no exige *siempre* la intervención de los colindantes como partes. Basta con notificarlos y publicar los avisos (art. 5 de la Ley 27333). Si alguien se opone, el asunto pasa a ser contencioso y se remite al Poder Judicial.\n- **B)** El procedimiento notarial de la Ley 27333 está pensado principalmente para predios urbanos. Los predios rústicos y eriazos tienen regímenes propios, como la formalización rural.\n- **C)** No es exclusivamente notarial. El interesado también puede acudir a la vía judicial (art. 504 del CPC), y existen procedimientos administrativos como los de COFOPRI.\n- **D)** La competencia es territorial. Debe intervenir un notario de la provincia donde se ubica el inmueble (art. 5 de la Ley 27333, aplicable por remisión del art. 13).",
+ "usage": {
+  "input_tokens": 411,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1828,
+  "output_tokens_details": {
+   "thinking_tokens": 1246
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1246,
+ "stop_reason": "end_turn"
+}

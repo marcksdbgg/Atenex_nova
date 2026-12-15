@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q28",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** La recalificación jurídica es posible, pero solo sobre los mismos hechos. Esto se sustenta en el principio de correlación entre acusación y sentencia y en la desvinculación de la calificación jurídica, regulados en el Código Procesal Penal (D. Leg. 957):\n\n- **Art. 374.1 CPP:** el juez puede apartarse de la calificación jurídica de la acusación, pero sin modificar los hechos ni vulnerar el principio acusatorio. En el mismo sentido, el art. 397.1 limita la sentencia a los hechos y circunstancias de la acusación.\n- **Art. 387.2 CPP:** el fiscal puede modificar, aclarar o subsanar la acusación, pero la recalificación debe respetar el hecho acusado.\n- **Proceso especial contra altos funcionarios (arts. 449 y ss. CPP) y art. 99 de la Constitución:** en estos casos los hechos ya han sido delimitados por la resolución acusatoria del Congreso, que declara haber lugar a la formación de causa. La Fiscalía y el juez quedan vinculados a esos hechos y no pueden ampliarlos.\n\n**Por qué las otras son incorrectas:**\n- **B)** No se pueden ampliar los hechos aprobados por el Congreso. Hacerlo vulneraría el límite que impone la resolución acusatoria y el principio de correlación.\n- **C)** El cambio de calificación debe mantenerse dentro de tipos homogéneos, y eso incluye el bien jurídico. Así lo plantea la jurisprudencia vinculante sobre desvinculación, como el Acuerdo Plenario 4-2007/CJ-116.\n- **D)** El art. 374.2 CPP exige advertir a las partes sobre la posible recalificación. Las partes deben poder pronunciarse y ofrecer prueba, así que el derecho de defensa debe ejercerse.",
+ "usage": {
+  "input_tokens": 679,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1208,
+  "output_tokens_details": {
+   "thinking_tokens": 531
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 531,
+ "stop_reason": "end_turn"
+}

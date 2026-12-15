@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q24",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **A (correcta).** En la sistemática del Código Civil, la colación está en la Sección Cuarta (Masa Hereditaria, Título I) y se completa en la partición. El art. 858 prevé cómo partir cuando hay desacuerdo \"sobre la obligación de colacionar o acerca del valor de los bienes colacionables\" [p6]. La computación y la imputación, en cambio, pertenecen a la regulación de la legítima y al cálculo de la porción disponible. Esa regulación está en los arts. 723 y siguientes, y en el art. 1629, que mide el exceso de la donación sobre lo que se puede disponer por testamento [a2][a3]. Esta distinción es doctrina corriente [conocimiento propio].\n- **B (incorrecta).** La colación solo alcanza a lo recibido por los herederos forzosos [a1]. No comprende a \"otros parientes\" en general.\n- **C (incorrecta).** La colación no es de orden público (*ius cogens*), porque el causante puede dispensarla (arts. 831 y 832) dentro de la porción disponible [a1][p1]. La imputación y la legítima sí son imperativas, pero la afirmación atribuye ese carácter a ambas figuras.\n- **D (incorrecta).** El fundamento de la colación se explica por la voluntad presunta del causante, que considera lo donado como anticipo de herencia salvo dispensa [a1]. Ese fundamento es más subjetivo que objetivo [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 863,
+  "output_tokens_details": {
+   "thinking_tokens": 341
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 341,
+ "stop_reason": "end_turn"
+}

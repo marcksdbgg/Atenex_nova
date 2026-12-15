@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** En el Código Procesal Civil, la tercería excluyente de propiedad (arts. 533 y ss.) la interpone quien alega ser dueño del bien embargado o rematado. Debe presentarse antes de iniciado el remate y acompañarse de prueba escrita de la propiedad. Según el art. 536, una vez admitida la demanda de tercería de propiedad se suspende la tramitación del proceso principal y, con ella, el remate del bien. Cito de memoria el contenido de estos artículos y no he podido verificar su numeración exacta.\n\n- **A es incorrecta:** la nulidad de la subasta no es lo único que la suspende. La admisión de la tercería también lo hace.\n- **C es incorrecta:** la prescripción adquisitiva no tiene ese efecto suspensivo sobre el remate.\n- **D es incorrecta:** la mera interposición de la demanda no basta. El efecto suspensivo se produce con su **admisión**.",
+ "usage": {
+  "input_tokens": 634,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1345,
+  "output_tokens_details": {
+   "thinking_tokens": 1003
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1003,
+ "stop_reason": "end_turn"
+}

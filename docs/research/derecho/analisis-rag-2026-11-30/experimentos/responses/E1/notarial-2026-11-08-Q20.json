@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q20",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El artículo 10 del TUO del Decreto Legislativo 728 (Ley de Productividad y Competitividad Laboral, D.S. 003-97-TR) fija como regla general un periodo de prueba de tres meses. Prevé una ampliación para dos supuestos:\n\n- **Trabajadores calificados o de confianza:** el periodo puede extenderse hasta seis meses.\n- **Personal de dirección:** el periodo puede extenderse hasta un año.\n\nLa ampliación debe constar por escrito en el contrato, y el plazo máximo para cada categoría es un límite, no un plazo automático.\n\nEl abogado trabaja directamente con el Gerente General y accede a información confidencial, sensible y reservada. Eso lo ubica en la categoría de **trabajador de confianza** (arts. 43 y 44 del mismo TUO). Si se aplicara solo el artículo 10, el plazo sería de seis meses (opción C).\n\nSin embargo, el enunciado pide el periodo que \"deberá consignar\" y pone énfasis en el acceso a información reservada. Esa descripción corresponde a la lectura del examen: el trabajador de confianza que tiene contacto directo con la dirección y acceso a secretos de la empresa se asimila al personal de dirección. Con esa lectura, el periodo aplicable es de **doce meses**.\n\nDebo advertir que esta respuesta tiene cierta incertidumbre. La literalidad del artículo 10 distingue entre \"confianza\" (6 meses) y \"dirección\" (1 año). La definición de personal de dirección está en el artículo 43, segundo párrafo, y exige representar al empleador o ejercer funciones de administración y control. Un abogado asesor, aunque sea de confianza, no necesariamente cumple ese requisito. Aun así, la opción B es la que mejor se ajusta al planteamiento de la pregunta.",
+ "usage": {
+  "input_tokens": 276,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 655,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q38",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- La discriminación salarial no se configura por cualquier diferencia de trato remunerativo. Solo ocurre cuando la diferenciación se basa en motivos prohibidos (art. 2.2 de la Constitución y art. 1 del Convenio 111 de la OIT) o carece de una justificación objetiva y razonable. Eso obliga a analizar cada situación concreta ([p16], [a1]).\n- El Tribunal Constitucional señala que la igualdad no garantiza un trato idéntico en todos los casos. No todo trato diferente es discriminatorio, y hay que verificar si las situaciones comparadas son sustancialmente iguales ([p19]).\n- La Ley 30709 también define la discriminación remunerativa por la ausencia de criterios objetivos, lo que exige una evaluación fáctica ([p11]).\n\nDescarto las demás:\n- B es falsa: la comparación dentro de una misma empresa es precisamente el escenario típico de análisis de discriminación salarial ([p16], [p11]).\n- C describe el contenido de la igualdad, no de la discriminación. Discriminar es tratar desigual a los iguales, así que la alternativa está mal formulada como definición ([p19]).\n- D es falsa: la Ley 30709 y su reglamento regulan la discriminación remunerativa en el régimen privado ([p7], [p11]).",
+ "usage": {
+  "input_tokens": 15097,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 986,
+  "output_tokens_details": {
+   "thinking_tokens": 513
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 513,
+ "stop_reason": "end_turn"
+}

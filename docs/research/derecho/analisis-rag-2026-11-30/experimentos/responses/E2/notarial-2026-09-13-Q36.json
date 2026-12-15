@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q36",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Norma aplicable:** la Ley N.° 26366, Ley de creación del Sistema Nacional y de la Superintendencia Nacional de los Registros Públicos. Su **artículo 2** fija los registros que integran el Sistema: Personas Naturales, Personas Jurídicas, Propiedad Inmueble y Bienes Muebles.\n- **Registro de Bienes Muebles:** según el literal correspondiente de ese artículo, en su texto modificado, agrupa el de Propiedad Vehicular, el Mobiliario de Contratos, el de Naves y Aeronaves, y el de Embarcaciones Pesqueras y Buques. El Registro Mobiliario de Contratos procede de la Ley N.° 28677 de Garantía Mobiliaria, hoy reemplazada por el Decreto Legislativo N.° 1400.\n\n**Por qué se descartan las demás**\n\n- **A):** los Derechos Mineros y las Concesiones para la explotación de Servicios Públicos pertenecen al **Registro de Propiedad Inmueble**.\n- **B):** las Sociedades de Hidrocarburos y las Sociedades Pesqueras no son registros autónomos dentro de Bienes Muebles. Son sociedades y, como tales, se inscriben en el **Registro de Personas Jurídicas** (Registro de Sociedades).\n- **C):** las Personas Jurídicas creadas por Ley y las E.I.R.L. se inscriben en el **Registro de Personas Jurídicas**.",
+ "usage": {
+  "input_tokens": 349,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1135,
+  "output_tokens_details": {
+   "thinking_tokens": 595
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 595,
+ "stop_reason": "end_turn"
+}

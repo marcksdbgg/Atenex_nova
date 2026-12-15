@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q27",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento**\n\n- **Por qué A es correcta.** El art. 301 del Código Procesal Civil, modificado por la Ley 30293, dispone que la interposición de una tacha no impide la actuación del medio probatorio. También establece que su eficacia se resuelve en la sentencia, salvo decisión debidamente fundamentada e inimpugnable. Por eso la copia legalizada puede actuarse y el juez decidirá sobre la tacha al sentenciar.\n\n- **Por qué B es incorrecta.** Sostiene lo contrario de lo que manda el art. 301 CPC vigente.\n\n- **Por qué C es incorrecta.** El art. 242 CPC señala que, si se declara fundada la tacha por haberse probado la falsedad del documento, este no tendrá eficacia probatoria. El documento no se declara \"nulo\". La nulidad del documento es otro supuesto, regulado en el art. 243 CPC, que se refiere a la ausencia de una formalidad esencial prescrita bajo sanción de nulidad.\n\n- **Por qué D es incorrecta.** La tacha no sirve solo para cuestionar la nulidad del documento. También procede por falsedad (arts. 242 y 300 CPC), que es lo que alega Lucía.",
+ "usage": {
+  "input_tokens": 616,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 907,
+  "output_tokens_details": {
+   "thinking_tokens": 467
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 467,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q28",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Fundamento.** En la sede notarial de asuntos no contenciosos rige un principio esencial: el consentimiento unánime de los interesados.\n\n- **Ley 26662, artículo 6.** Exige como requisito indispensable el consentimiento unánime de los interesados. Si alguno manifiesta oposición *\"en cualquier momento de la tramitación\"*, el notario debe suspender de inmediato su actuación. Debe además remitir lo actuado al juez correspondiente, bajo responsabilidad.\n\n- **Ley 26662, artículo 41.** Señala que, transcurridos 15 días útiles desde la publicación del último aviso, el notario extiende el acta de declaración de herederos. Ese plazo no es de caducidad para oponerse. Solo marca el momento a partir del cual el notario puede concluir el trámite. Mientras el acta no se extienda y suscriba, el procedimiento sigue en curso.\n\n**Consecuencia.** Si llega una oposición antes de que se extienda y firme el acta, aunque ya hayan vencido los 15 días, ya no hay consentimiento unánime. El notario no puede declararla extemporánea. Debe suspender el trámite y remitirlo al Poder Judicial.\n\n**Por qué se descartan las demás.**\n- **A y C:** tratan el plazo como perentorio para oponerse, lo que contradice la expresión \"en cualquier momento\" del artículo 6.\n- **B:** precisamente porque la escrituración está pendiente, el trámite no ha concluido y la oposición sí procede.",
+ "usage": {
+  "input_tokens": 523,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 758,
+  "output_tokens_details": {
+   "thinking_tokens": 220
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 220,
+ "stop_reason": "end_turn"
+}

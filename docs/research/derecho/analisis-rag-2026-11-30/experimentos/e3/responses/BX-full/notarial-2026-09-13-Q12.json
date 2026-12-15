@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q12",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa pregunta no distingue entre parte activa y pasiva, así que la elección entre A y B es una inferencia.\n\n- Hay litisconsorcio cuando dos o más personas litigan en forma conjunta como demandantes o demandados (art. 92 TUO CPC) [a2].\n- Es necesario cuando la decisión afecta de manera uniforme a todos los litisconsortes. En ese caso, la sentencia solo se expide válidamente si todos comparecen o son emplazados, según sea litisconsorcio activo o pasivo (art. 93 TUO CPC) [a1].\n- La participación obligatoria de varios sujetos como una sola parte corresponde, por tanto, al litisconsorcio necesario. Las alternativas C y D no encajan:\n  - La acumulación objetiva sucesiva se refiere a pluralidad de pretensiones, no de sujetos (art. 83) [a3].\n  - La denuncia civil es una facultad del demandado, no una integración obligatoria de una misma parte (art. 102) [a4].\n- Entre A y B, elijo A. La idea de participación «obligatoria» se ajusta mejor al caso pasivo, donde el sujeto es emplazado y debe integrar la relación procesal. Nadie puede ser compelido a demandar, de modo que en el activo la comparecencia es más bien una carga de los demandantes [conocimiento propio].\n- La doctrina del Segundo Pleno Casatorio también menciona la necesidad de que todos los litisconsortes estén presentes en el proceso para que la sentencia sea eficaz [p13].",
+ "usage": {
+  "input_tokens": 13575,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1389,
+  "output_tokens_details": {
+   "thinking_tokens": 839
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 839,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q29",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:**\n- **Norma:** el artículo 384 del Código Penal, en el texto modificado por el Decreto Legislativo 1243 (2016), regula la colusión simple y la agravada.\n- **Colusión simple (primer párrafo):** sanciona al funcionario o servidor público que, por razón de su cargo, interviene en contrataciones u operaciones a cargo del Estado y **concierta con los interesados \"para defraudar al Estado\"**. El tipo exige la concertación con finalidad defraudatoria, no un perjuicio efectivo. Es un delito de peligro, que se consuma con el acuerdo colusorio idóneo.\n- **Colusión agravada (segundo párrafo):** es la que exige una **defraudación patrimonial efectiva**. Por eso, en el tipo base, el perjuicio no es necesario.\n- **Jurisprudencia:** el Acuerdo Plenario 3-2015/CIJ-116 distingue entre ambas modalidades: la simple es de peligro y la agravada es de resultado.\n\n**Por qué se descartan las demás:**\n- **A:** el pago del contrato no es el momento de consumación de la colusión simple.\n- **B y D:** el perjuicio económico concreto o un informe de control que determine pérdida solo importan para la forma agravada. No son indispensables en la simple.",
+ "usage": {
+  "input_tokens": 328,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 917,
+  "output_tokens_details": {
+   "thinking_tokens": 449
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 449,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El artículo 310 del Código Civil peruano de 1984 dispone que son bienes sociales todos los no comprendidos en el artículo 302, incluidos \"los frutos y productos de todos los bienes propios y de la sociedad\". Los alquileres son frutos civiles (art. 891 del Código Civil). Por eso son bienes sociales o gananciales, aunque el inmueble fuera propio de Mario, por haberlo adquirido por contrato privado el 14/07/1999, antes del matrimonio (art. 302). Si en cambio se considerara social, los frutos también serían sociales.\n\n**Por qué no las otras:**\n- **A y C:** Aplican el principio de que lo accesorio sigue la suerte de lo principal. El artículo 310 lo excluye de forma expresa para los frutos de bienes propios.\n- **D:** Al ser bienes sociales, su disposición requiere la intervención de ambos cónyuges (art. 315 del Código Civil).",
+ "usage": {
+  "input_tokens": 683,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 762,
+  "output_tokens_details": {
+   "thinking_tokens": 417
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 417,
+ "stop_reason": "end_turn"
+}

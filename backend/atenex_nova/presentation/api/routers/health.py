@@ -5,6 +5,7 @@ from __future__ import annotations
 import httpx
 from fastapi import APIRouter
 
+from atenex_nova.application.passage_rerankers import effective_reranker_model
 from atenex_nova.infrastructure.embeddings.embedding_adapter import EmbeddingGemmaAdapter
 from atenex_nova.infrastructure.embeddings.reranker_adapter import RerankerAdapter
 from atenex_nova.presentation.api.dto.schemas import (
@@ -179,7 +180,12 @@ async def _probe_passage_reranker(settings: Settings) -> DependencyHealthRespons
     """The generic passage reranker of the chat path (``passage_reranker != none``); no model is loaded here."""
     if settings.passage_reranker == "none":
         return None
-    models = [settings.passage_reranker_model]
+    try:  # the checkpoint of the active evidence profile, when one is configured
+        first_model = effective_reranker_model(settings) or settings.passage_reranker_model
+    except ValueError as exc:
+        return DependencyHealthResponse(name="passage_reranker", endpoint=settings.passage_reranker_model,
+                                        available=False, detail=str(exc), fallback=True)
+    models = [first_model]
     if settings.passage_reranker == "two_stage" and settings.passage_reranker_second_model:
         models.append(settings.passage_reranker_second_model)
     endpoint = " -> ".join(models)

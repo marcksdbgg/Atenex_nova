@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q56",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Código Tributario, Norma II del Título Preliminar:** define la contribución como el tributo cuyo hecho generador son los beneficios derivados de la realización de obras públicas o de actividades estatales. El impuesto, en cambio, no genera una contraprestación directa del Estado. La tasa, de la cual el derecho es una especie, se paga por la prestación efectiva de un servicio público individualizado en el contribuyente.\n- **TUO de la Ley de Tributación Municipal (D. Leg. 776; D.S. 156-2004-EF), art. 62 y ss.:** regula la Contribución Especial de Obras Públicas. Es el tributo que grava los beneficios (valorización de los inmuebles) derivados de obras públicas ejecutadas por la municipalidad. Se calcula con base en el costo de la obra que se decida recuperar, por lo que sirve para financiar total o parcialmente la obra.\n- **Constitución, art. 74, y Ley Orgánica de Municipalidades (Ley 27972), art. 40:** las municipalidades pueden crear contribuciones mediante ordenanza dentro de los límites que fija la ley. En el caso de Lima Metropolitana, la ordenanza debe ser ratificada conforme a la ley.\n\n**Descarte de las demás alternativas:**\n\n- Un **impuesto (A)** no puede asignarse a una obra por el beneficio recibido, y las municipalidades no pueden crear impuestos propios.\n- Un **derecho (B)** es una tasa por un servicio administrativo o por el uso de bienes públicos, no por una obra.\n- Un **precio público (D)** no es tributo, y la consigna pide expresamente un tributo.",
+ "usage": {
+  "input_tokens": 263,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1364,
+  "output_tokens_details": {
+   "thinking_tokens": 766
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 766,
+ "stop_reason": "end_turn"
+}

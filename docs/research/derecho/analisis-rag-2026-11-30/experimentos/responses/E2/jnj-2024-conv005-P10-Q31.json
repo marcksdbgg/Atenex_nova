@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q31",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma central del viaje.** El Código de los Niños y Adolescentes (Ley N.° 27337), artículo 111, exige el consentimiento de ambos padres para que un menor viaje al extranjero con uno de ellos. Si un padre no lo da, la autorización la otorga el juez, quien debe resolver según lo que convenga al menor.\n\n- **Criterio decisivo.** El Título Preliminar del mismo Código, artículo IX, establece el principio del interés superior del niño. Lo desarrolla la Ley N.° 30466 y su reglamento (D.S. N.° 002-2018-MIMP), en concordancia con el artículo 4 de la Constitución y el artículo 3 de la Convención sobre los Derechos del Niño. En consecuencia, el juez debe determinar si el viaje supone un beneficio claro para el bienestar integral del niño.\n\n- **Por qué no las demás alternativas.**\n  - **A:** la situación laboral y la capacidad de cuidado de Sofía son solo elementos de prueba que sirven para ese juicio, no el criterio en sí.\n  - **B:** la relación con el padre también es un elemento de valoración, porque debe ponderarse el derecho del niño a mantener contacto con Miguel. Pero tampoco es el criterio rector.\n  - **D:** la opinión del niño debe ser escuchada (CNA, arts. 9 y 85), pero no es vinculante ni determina por sí sola la decisión.\n\nTodos estos factores se subordinan a la evaluación de si el viaje beneficia el bienestar del menor.",
+ "usage": {
+  "input_tokens": 609,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1007,
+  "output_tokens_details": {
+   "thinking_tokens": 450
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 450,
+ "stop_reason": "end_turn"
+}

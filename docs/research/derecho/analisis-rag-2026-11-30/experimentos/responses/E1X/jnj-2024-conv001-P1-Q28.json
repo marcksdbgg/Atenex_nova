@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q28",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma aplicable:** el TUO de la Ley de Relaciones Colectivas de Trabajo (D.S. 010-2003-TR), en sus artículos sobre la representación de los trabajadores en la negociación colectiva (art. 9, y arts. 41 y ss. sobre la convención colectiva). Se apoya en el art. 28 de la Constitución, que reconoce la negociación colectiva. Cito de memoria y no he podido verificar la numeración exacta de los artículos.\n- **Regla:** si en el ámbito hay varios sindicatos, el que afilia a la mayoría absoluta de los trabajadores tiene la legitimidad para negociar en nombre de todos ellos, sean afiliados o no. Los sindicatos minoritarios solo representan a sus propios afiliados. Si ninguno alcanza la mayoría, los sindicatos pueden unirse para negociar en conjunto, o cada uno negocia solo para sus afiliados. Esa es la ventaja legal del sindicato mayoritario: su legitimidad negocial desplaza a la de los minoritarios respecto de la generalidad de los trabajadores.\n- **Por qué no las otras:**\n  - **A)** La capacidad negocial la tienen todos los sindicatos (la libertad sindical, art. 28 de la Constitución, la reconoce a todos). Lo que distingue al mayoritario es la legitimidad, no la capacidad. Además, los minoritarios pueden negociar para sus afiliados, así que no hay exclusividad absoluta.\n  - **B)** Es falsa, porque la ley sí otorga una ventaja: la representación extensiva a todos los trabajadores del ámbito.\n  - **D)** Es falsa. La cuota sindical se descuenta solo a los afiliados, y a los no afiliados solo se les puede aplicar una cuota de solidaridad si el convenio la prevé y ellos la aceptan. No hay descuento automático por ser mayoritario.",
+ "usage": {
+  "input_tokens": 536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 4684,
+  "output_tokens_details": {
+   "thinking_tokens": 3990
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 3990,
+ "stop_reason": "end_turn"
+}

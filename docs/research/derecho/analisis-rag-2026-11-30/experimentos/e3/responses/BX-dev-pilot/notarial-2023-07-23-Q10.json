@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q10",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 32.3 del TUO de la Ley 30225 dice que los contratos incluyen \"necesariamente y bajo responsabilidad\" las cláusulas de: a) Garantías, b) Anticorrupción, c) Solución de controversias y d) Resolución de contrato por incumplimiento [p11].\n\n- Las cláusulas II (solución de controversias), III (resolución por incumplimiento) y IV (anticorrupción) figuran en esa lista [p11].\n- La cláusula I (indemnización por daños y perjuicios) no figura en ella. La indemnización es un efecto de la resolución, no una cláusula obligatoria del contrato [conocimiento propio].\n- Esto se corresponde con el reglamento de la ley vigente [p4: art. 138.2 del Reglamento del DS 344-2018-EF, que lista las mismas cláusulas].\n\nPor tanto, la opción correcta es \"Sólo II, III y IV\".",
+ "usage": {
+  "input_tokens": 12708,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 492,
+  "output_tokens_details": {
+   "thinking_tokens": 161
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 161,
+ "stop_reason": "end_turn",
+ "latency_s": 3.72
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q08",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **A) Incorrecta.** El título supletorio sirve para obtener la primera inscripción (inmatriculación) de un predio que no está inscrito. Por eso no procede respecto de predios ya inscritos. Esto se desprende de la Ley 27333, que regula la titulación supletoria notarial como asunto no contencioso, y de su articulación con la Ley 26662.\n- **B) Incorrecta.** El trámite notarial no procede para \"cualquier predio\". Exige que el predio no esté inmatriculado, por lo que la opción no es exacta al decir \"esté o no inmatriculado\".\n- **C) Incorrecta.** La escritura o acta notarial que concluye el trámite sí tiene acceso al Registro de Predios y es el medio para lograr la inmatriculación. Su calificación se rige por el Reglamento de Inscripciones del Registro de Predios de SUNARP.\n- **D) Correcta.** El artículo 2018 del Código Civil, modificado por la Ley 27333, exige para la primera inscripción de dominio títulos que acrediten una antigüedad de cinco años. Esa norma exceptúa de la exigencia los supuestos de títulos supletorios, prescripción adquisitiva y similares, pues en ellos la propiedad se acredita por la posesión y no por una cadena de títulos. El Reglamento de Inscripciones del Registro de Predios desarrolla esta excepción para el formulario registral de formación de títulos supletorios. No he podido verificar el número exacto del artículo del Reglamento, y llego a esta opción en buena parte por descarte de A, B y C.",
+ "usage": {
+  "input_tokens": 323,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1642,
+  "output_tokens_details": {
+   "thinking_tokens": 1075
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1075,
+ "stop_reason": "end_turn"
+}

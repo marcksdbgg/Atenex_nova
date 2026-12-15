@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q33",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl Código Procesal Civil, en las normas sobre el remate dentro del proceso de ejecución (en torno al art. 738, que regula el pago del precio), establece que el adjudicatario debe depositar el precio dentro del tercer día de realizado el remate. Si el adjudicatario es el propio ejecutante, aplica su crédito al pago y solo abona la diferencia, es decir, el excedente, en ese mismo plazo de 3 días. Si no paga en ese plazo, se deja sin efecto la adjudicación y pierde el depósito (garantía) que hubiera efectuado.\n\nNo tengo certeza sobre el número exacto del artículo ni sobre el texto vigente a la fecha del examen, así que conviene verificarlos en el CPC actualizado. El plazo de 3 días es el que recuerdo con mayor seguridad.",
+ "usage": {
+  "input_tokens": 224,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1487,
+  "output_tokens_details": {
+   "thinking_tokens": 1191
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1191,
+ "stop_reason": "end_turn"
+}

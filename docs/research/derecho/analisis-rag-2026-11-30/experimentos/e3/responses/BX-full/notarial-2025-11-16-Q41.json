@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q41",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 505 del Código Civil regula la pluralidad de tutores. Si se nombran dos o más tutores en testamento o por escritura pública, el cargo se desempeña \"en el orden del nombramiento, salvo disposición contraria\" [a1][p1.s5]. Solo cuando el instituyente dispone otra cosa y no fija el modo de ejercer las atribuciones, la tutela es mancomunada [a1][p1.s6].\n\nEn el caso, los tres tutores fueron nombrados por escritura pública y no se menciona disposición contraria. Por tanto, el cargo se ejerce en el orden del nombramiento. La tutela conjunta (C) es solo la regla supletoria cuando hay disposición contraria sin modo de ejercicio, y no se aplica aquí.",
+ "usage": {
+  "input_tokens": 13359,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 390,
+  "output_tokens_details": {
+   "thinking_tokens": 112
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 112,
+ "stop_reason": "end_turn"
+}

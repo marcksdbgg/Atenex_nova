@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q59",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Fundamento:** Según la Ley N.° 27287, Ley de Títulos Valores, el pagaré es el título que contiene una **promesa** de pago hecha por el propio emitente. El art. 158 (158.1) exige que contenga la *promesa incondicional de pagar* una cantidad determinada o determinable de dinero. Por ello el emitente es el obligado principal y directo frente al tenedor, conforme al art. 162 de la misma ley. No hay un tercero al que se le ordene pagar.\n\n**Descarte de las demás alternativas:**\n\n- **A) Cheque:** contiene una **orden** incondicional de pago que el emitente dirige a un banco (girado), según el art. 174 de la Ley N.° 27287. No es una promesa del propio emitente.\n- **B) Letra de cambio:** contiene una **orden** incondicional de pago que el girador dirige al girado, según el art. 119 de la Ley N.° 27287. Es una relación triangular, no una promesa propia.\n- **D) Warrant:** lo emite un almacén general de depósito junto con el certificado de depósito, según los arts. 224 y siguientes de la Ley N.° 27287. Representa la garantía prendaria sobre los bienes depositados, no una promesa de pago del emitente.",
+ "usage": {
+  "input_tokens": 217,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 909,
+  "output_tokens_details": {
+   "thinking_tokens": 462
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 462,
+ "stop_reason": "end_turn"
+}

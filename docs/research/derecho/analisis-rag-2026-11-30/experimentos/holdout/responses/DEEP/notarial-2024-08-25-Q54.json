@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-08-25-Q54",
+ "text": "Respuesta: C\n\nNo pude contrastar el texto literal. Las búsquedas no devolvieron la Ley N° 30313 ni el D.S. N° 010-2016-JUS, y me quedé sin llamadas antes de poder consultar los artículos. Elijo C por mi recuerdo de la norma y por descarte, y la confianza es moderada.\n\n- **C (correcta).** En la oposición regulada por la Ley N° 30313 y su Reglamento (D.S. N° 010-2016-JUS), quien evalúa la denuncia es el notario o cónsul. Si se invoca suplantación de identidad, la evalúa con la partida de defunción o el certificado de movimiento migratorio del supuesto otorgante. Esos documentos deben acreditar indubitablemente la imposibilidad material de su intervención. También puede usar cualquier otro medio que estime pertinente. Esto coincide con lo que recuerdo del Reglamento.\n- **B (incorrecta).** Las verificaciones de firma, rúbrica, signo y sellos de seguridad, y la confrontación con el instrumento matriz, corresponden al notario o cónsul, que es quien tiene la matriz. No las hace la Policía Nacional, y el oficio al registro para la tacha tampoco parte de ella. Parece una alternativa alterada para cambiar al sujeto.\n- **A y D (descartadas).** No recuerdo que la norma disponga que el formulario esté en los despachos notariales (A) ni que exija autorización de abogado colegiado hábil (D). Ambas tienen la apariencia de detalles añadidos como distractores.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 oposición procedimiento de inscripción registral en trámite formulario denuncia suplantación de identidad notario"
+   },
+   "chars": 8169
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Supremo 010-2016-JUS reglamento Ley 30313 oposición falsificación de documento Policía Nacional tacha del título"
+   },
+   "chars": 7793
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "formulario de solicitud de oposición firmado por el solicitante con huella digital autorizado por abogado colegiado hábil"
+   },
+   "chars": 7679
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "partida de defunción o certificado de movimiento migratorio imposibilidad material de su intervención en el instrumento notario o cónsul evalúa la denuncia"
+   },
+   "chars": 8146
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "oposición registral denuncia Policía Nacional verifica firma, rúbrica, signo, sellos de seguridad confronta instrumento matriz oficio Oficina Registral tacha"
+   },
+   "chars": 8210
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3865,
+  "cache_creation_input_tokens": 34594,
+  "cache_read_input_tokens": 68359
+ },
+ "usd": 0.0694,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

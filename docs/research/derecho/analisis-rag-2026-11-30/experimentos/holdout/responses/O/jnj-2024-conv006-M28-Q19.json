@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M28-Q19",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Justificación**\n\nSegún el Código Tributario (TUO, D.S. 133-2013-EF), la determinación sobre base presunta exige dos requisitos sucesivos:\n\n1. **Causal habilitante (art. 64).** Primero debe acreditarse alguno de los supuestos que permiten a la Administración determinar sobre base presunta (art. 63, num. 2). En el caso, el Tribunal Fiscal confirmó la causal del **numeral 3 del art. 64**: SAPD EIRL no presentó los documentos contables requeridos dentro del plazo. **La causal está acreditada.**\n\n2. **Procedimiento de presunción (arts. 65 a 72).** Luego, la determinación debe hacerse aplicando correctamente alguna de las presunciones legales. Aquí se usó la del **art. 70** (patrimonio no declarado o no registrado): si el patrimonio real es mayor al declarado, la diferencia se presume como ingresos omitidos. El Tribunal Fiscal constató que la SUNAT aplicó mal esta presunción, pues el cálculo del mayor patrimonio no se ajustó a la norma. Por eso revocó y levantó el reparo de S/ 156,000. **El procedimiento no está acreditado.**\n\nPor tanto, solo se ha acreditado la causal, no la correcta aplicación del procedimiento de presunción. Esto coincide con el criterio reiterado del Tribunal Fiscal: el reparo se mantiene solo si concurren ambos requisitos; si falta el segundo, el reparo se levanta.",
+ "usage": {
+  "input_tokens": 1065,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 721,
+  "output_tokens_details": {
+   "thinking_tokens": 173
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 173,
+ "stop_reason": "end_turn"
+}

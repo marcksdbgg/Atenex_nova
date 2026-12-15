@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M22-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El comportamiento de Adriana encaja en el delito de omisión de comunicación de operaciones o transacciones sospechosas, previsto en el **artículo 5 del Decreto Legislativo N.° 1106** (Decreto Legislativo de lucha eficaz contra el lavado de activos y otros delitos relacionados con la minería ilegal y el crimen organizado, de 2012). Este artículo sanciona al que, estando obligado por ley a informar a la autoridad competente (la UIF-Perú) sobre transacciones u operaciones sospechosas, omite hacerlo dolosamente. La pena es privativa de libertad no menor de 4 ni mayor de 8 años, además de días-multa e inhabilitación.\n\nLos elementos del tipo se cumplen así:\n\n- **Sujeto obligado:** Adriana es gerente de créditos de un banco, que es una entidad del sistema financiero y sujeto obligado a informar conforme a la Ley N.° 27693, que crea la UIF-Perú.\n- **Operación sospechosa:** El cliente obtuvo reiteradamente préstamos para comprar bienes y los canceló en efectivo y en poco tiempo, lo que es un patrón atípico y característico de señal de alerta de lavado de activos.\n- **Omisión dolosa:** Adriana conocía la situación y debía informar a sus superiores para que remitieran el caso a la UIF. Optó por no hacerlo por conveniencia económica del banco.\n\nLas demás alternativas no corresponden:\n\n- **A) Actos de conversión y transferencia (art. 1 del D. Leg. 1106) y B) Actos de ocultamiento y tenencia (art. 2):** exigen realizar actos sobre bienes de origen ilícito para dificultar su identificación, decomiso o incautación. Adriana no hizo eso, solo omitió comunicar.\n- **D) Rehusamiento, retardo y falsedad en el suministro de información (art. 6 del D. Leg. 1106):** se refiere a no proporcionar, o hacerlo con retardo o falsedad, información solicitada por autoridades. Aquí no había un requerimiento de información previo, sino un deber de reportar por iniciativa propia.",
+ "usage": {
+  "input_tokens": 605,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 774,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

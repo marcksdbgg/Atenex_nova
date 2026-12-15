@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q37",
+ "text": "Respuesta: A\n\n**Norma decisiva.** El art. III del Título Preliminar del CPP (D. Leg. 957) dispone que nadie puede ser procesado ni sancionado más de una vez por un mismo hecho cuando se trate del mismo sujeto y fundamento. Añade que el principio rige para las sanciones penales y administrativas. El art. 248.11 del TUO de la Ley 27444 prohíbe imponer sucesiva o simultáneamente una pena y una sanción administrativa si hay identidad de sujeto, hecho y fundamento.\n\n**Aplicación al caso.**\n- Hay identidad de sujeto (Ruperta) y de hecho (poseer el mismo mono).\n- La posesión de fauna silvestre sin autorización es también el tipo penal del art. 308-C del Código Penal.\n- La identidad de fundamento depende de la teoría del injusto. Con la teoría cuantitativa, el ilícito administrativo y el penal solo difieren en grado de gravedad. Ambos protegen entonces el mismo bien, la fauna silvestre, y hay identidad de fundamento.\n- Ruperta ya recibió multa de 4 UIT e incautación por ese hecho, así que una persecución penal posterior vulneraría el *ne bis in idem*.\n\n**Descarte de las otras alternativas.**\n- La B es incoherente. La teoría cualitativa separa la naturaleza de ambos ilícitos, lo que permitiría la doble sanción y no la impediría.\n- La C también es incoherente. La teoría cuantitativa lleva a prohibir la nueva persecución, no a permitirla.\n- La D es falsa. El art. III del Título Preliminar del CPP prohíbe la persecución múltiple.\n\n**Matiz.** El Acuerdo Plenario 1-2007 admite acumular sanciones de distinto orden cuando obedecen a fundamentos o bienes jurídicos distintos. Esa salvedad no cambia la respuesta. La pregunta pide aplicar la teoría cuantitativa, y con ella no hay fundamento distinto.\n\nA es la única alternativa coherente con el art. III del Título Preliminar del CPP. No encontré una fuente que dé la clave oficial, así que la elección se apoya en el texto de la norma y en la coherencia interna de las alternativas.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "ne bis in idem sanción administrativa y pena teoría del injusto cuantitativo cualitativo identidad de fundamento"
+   },
+   "chars": 7930
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "tráfico ilegal de especies de fauna silvestre posesión artículo 308 Código Penal sanción administrativa multa ne bis in idem"
+   },
+   "chars": 7750
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2528,
+  "cache_creation_input_tokens": 26386,
+  "cache_read_input_tokens": 18453
+ },
+ "usd": 0.0475,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

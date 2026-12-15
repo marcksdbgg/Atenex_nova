@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q11",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- El artículo 200, inciso 5 de la Constitución dispone que la acción popular procede contra reglamentos, normas administrativas y resoluciones y decretos de carácter general, \"cualquiera sea la autoridad de la que emanen\", si infringen la Constitución o la ley. El Decreto Supremo N° 042-2024-PCM es un decreto de carácter general del Poder Ejecutivo, dictado en aplicación del artículo 137 de la Constitución. Por eso es susceptible de control mediante este proceso.\n- La frase \"no corresponde al juez cuestionar la declaración del estado de emergencia ni de sitio\" está en el último párrafo del artículo 200. Esa disposición regula los procesos de hábeas corpus y amparo durante los regímenes de excepción. En ellos el juez solo examina la razonabilidad y proporcionalidad de la restricción del derecho en el caso concreto. No está dirigida a la acción popular, que es un proceso de control normativo abstracto. Por eso la Constitución no prohíbe este control, lo que descarta A y C.\n- Respecto de D, el Código Procesal Constitucional (Ley 31307, art. 84) reconoce que cualquier persona puede interponer la demanda de acción popular. La Defensoría del Pueblo, además, tiene legitimidad de acuerdo con su rol constitucional de defensa de los derechos fundamentales (arts. 161 y 162 de la Constitución). No hay, pues, falta de legitimidad activa.\n- Corresponde entonces admitir y tramitar la demanda. La Sala debe evaluar si la prórroga cumple los presupuestos del artículo 137 y respeta la razonabilidad y proporcionalidad de las restricciones a los derechos.",
+ "usage": {
+  "input_tokens": 1105,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1693,
+  "output_tokens_details": {
+   "thinking_tokens": 1075
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1075,
+ "stop_reason": "end_turn"
+}

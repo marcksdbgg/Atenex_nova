@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q07",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** Es la consecuencia que establece la Ley General de Sociedades (Ley N.º 26887) para la fusión por constitución de una nueva sociedad. Esta forma de fusión está regulada en el art. 344, y los efectos de la fusión en el art. 353. No tengo certeza sobre el número exacto del artículo de efectos.\n\n- La nueva sociedad (Corporación Gamma S.A.) asume **a título universal y en bloque** los patrimonios de las sociedades que se extinguen. Eso significa que se subroga en todos sus activos, pasivos, derechos y obligaciones.\n- Las sociedades fusionadas **se extinguen sin liquidarse**.\n- Los socios de las sociedades extinguidas **pasan a ser socios de la nueva sociedad**, y reciben acciones o participaciones en ella.\n\n**Por qué se descartan las demás:**\n- **A)** La transmisión es de todo el patrimonio, activos y pasivos. La nueva sociedad no puede rechazar pasivos.\n- **B)** Las sociedades fusionadas pierden su personalidad jurídica al extinguirse. No siguen existiendo como filiales.\n- **C)** La transmisión es una sucesión universal por efecto de la ley y de la inscripción de la fusión. No se hace mediante compraventas ni cesiones de deuda individuales.\n- **E)** Los accionistas no pierden su calidad de socios. Reciben acciones o participaciones de la nueva sociedad, según la relación de canje del proyecto de fusión.",
+ "usage": {
+  "input_tokens": 636,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2680,
+  "output_tokens_details": {
+   "thinking_tokens": 2137
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2137,
+ "stop_reason": "end_turn"
+}

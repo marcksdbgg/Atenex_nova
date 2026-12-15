@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q40",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\nLa alternativa A sigue el régimen de cancelación de la hipoteca del Título de Crédito Hipotecario Negociable previsto en la **Ley de Títulos Valores, Ley N.° 27287 (arts. 240 a 245)**. La cita de artículos se hace de memoria y conviene verificarla con el texto oficial.\n\n- **Correcta (A):** Según el **art. 245** (numeración aproximada), si el bien se ejecuta, el registrador cancela la hipoteca con dos requisitos: las constancias del juez o de la empresa del sistema financiero que realizó la enajenación, y la devolución del título cuando corresponda. Con ello se levanta el gravamen y también todas las cargas, gravámenes y derechos inscritos después de la emisión del título. Así se protege la preferencia del tenedor y del adquirente.\n- **B es incorrecta:** las constancias no bastan por sí solas. La ley exige además la devolución del título, \"en su caso\".\n- **C es incorrecta:** la hipoteca que respalda el título no bloquea la partida. El propietario puede transferir el bien y constituir nuevas hipotecas, cargas o gravámenes, e incluso se pueden anotar medidas cautelares (art. 243 de la misma ley). Todos ellos quedan subordinados al título y se levantan si este se ejecuta.\n- **D es incorrecta:** la salvedad no se refiere a derechos anteriores a la inscripción de la propiedad del adquirente. Se refiere a los derechos inscritos antes de la emisión del título, es decir, antes de la hipoteca. Solo esos subsisten.",
+ "usage": {
+  "input_tokens": 633,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1267,
+  "output_tokens_details": {
+   "thinking_tokens": 701
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 701,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q15",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El Tribunal de Fiscalización Laboral, al resolver la apelación, incorporó un hecho nuevo (el incumplimiento del número de capacitaciones mensuales) que la primera instancia no había imputado ni sancionado, y con ello agravó la sanción de 300 a 1000 UIT. Esto vulnera varias garantías del procedimiento sancionador:\n\n- **Reformatio in peius.** El artículo 258.3 del TUO de la Ley 27444 (aprobado por D.S. 004-2019-JUS), que recoge el artículo 257 en la numeración anterior, y el artículo 227 del mismo TUO sobre la resolución de recursos, prohíben agravar la sanción inicial cuando el administrado es el único que impugna. Esa prohibición se complementa con el artículo 220 del TUO, que dispone que no se puede empeorar la situación del recurrente.\n- **Derecho de defensa y debido procedimiento.** El artículo 248, numerales 2 (debido procedimiento) y 3 (tipicidad), del TUO de la Ley 27444 exige que se notifique al administrado los hechos imputados, la norma infringida y la sanción posible, para que pueda ejercer su defensa. Además, el artículo 254.1.b del TUO exige separar la fase instructora de la sancionadora y notificar la imputación de cargos. Aquí no hubo imputación ni descargos sobre el nuevo hecho, y se sancionó en segunda instancia sin posibilidad de defenderse ni de acudir a una instancia revisora.\n- **Base constitucional.** El artículo 139, incisos 3 y 14, de la Constitución protege el debido proceso y el derecho de defensa, y se aplica también en sede administrativa.\n\nLa alternativa A es incorrecta, porque también se afecta la tipicidad y la legalidad al sancionar un hecho no imputado. La C tiene un fundamento menos directo, porque el vicio central es la falta de imputación y de defensa. La D es evidentemente incorrecta.",
+ "usage": {
+  "input_tokens": 640,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 713,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

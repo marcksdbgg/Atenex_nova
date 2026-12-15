@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q40",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Código Civil, art. 798 y 799:** el testamento es esencialmente revocable. El testador puede revocar sus disposiciones en cualquier momento, y esta facultad es indelegable y no admite renuncia. La inscripción en el Registro de Testamentos (art. 2030 y ss. del Código Civil y su Reglamento) sirve para publicidad y ubicación del testamento, pero no lo vuelve irrevocable. La propia normativa registral prevé la inscripción de actos de revocación, modificación o ampliación del testamento. Por eso A es falsa y B es correcta.\n\n- **Ley del Notariado (D. Leg. 1049), art. 59 y concordantes:** el notario no solicita directamente la inscripción. Debe remitir un **parte** al registro. Ese parte tiene el contenido que fija la ley (datos del testador, fecha, notario, etc.) y no el que el notario estime conveniente. Por eso C es falsa, porque sí se requiere parte, y D también, porque su contenido está tasado.",
+ "usage": {
+  "input_tokens": 310,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1000,
+  "output_tokens_details": {
+   "thinking_tokens": 629
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 629,
+ "stop_reason": "end_turn"
+}

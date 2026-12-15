@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q24",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El delito de patrocinio ilegal está en el **artículo 385 del Código Penal peruano**, dentro de los delitos contra la administración pública cometidos por funcionarios. Sanciona al funcionario o servidor público que, **valiéndose de su calidad**, patrocina intereses de particulares ante la administración pública. Lo reprochable es que el funcionario use su cargo para favorecer intereses privados ajenos a los del Estado, lo que afecta el correcto y regular funcionamiento de la administración pública y el deber de imparcialidad. Por eso D es correcta.\n\nLas demás alternativas son incorrectas:\n- **A** es falsa, porque el tipo exige actos concretos de patrocinio, es decir, de representación, defensa o gestión de los intereses del particular ante la administración.\n- **B y C** son falsas, porque el simple consejo o asesoramiento, sin intervención ante la administración, no configura el verbo típico \"patrocinar\".",
+ "usage": {
+  "input_tokens": 686,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1678,
+  "output_tokens_details": {
+   "thinking_tokens": 1335
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1335,
+ "stop_reason": "end_turn"
+}

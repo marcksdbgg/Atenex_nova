@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nCarlos ofreció, entregó y prometió dinero (S/ 500 entregados y el saldo pendiente) a Luis, juez supernumerario del Juzgado de Familia, para que lo favoreciera en el proceso de tenencia que Luis conocía. Esa conducta configura el cohecho activo específico.\n\n- El artículo 398 del Código Penal sanciona a quien, bajo cualquier modalidad, ofrece, da o promete donativo, ventaja o beneficio a un Magistrado, Fiscal, Perito, Árbitro o Miembro de Tribunal administrativo, con el objeto de influir en la decisión de un asunto sometido a su conocimiento o competencia [a1]. Este es el cohecho activo específico, y su pena es de 5 a 8 años [p10].\n- Aunque Luis es juez supernumerario, ejerce función jurisdiccional y tiene a su cargo el expediente. Por eso es sujeto pasivo del tipo específico [conocimiento propio].\n- El cohecho activo genérico del artículo 397 se refiere a un funcionario o servidor público en general, y exige que realice u omita actos en violación de sus obligaciones o propios del cargo [a2]. Al existir una norma especial para magistrados, esta desplaza a la genérica [conocimiento propio].\n- \"Cohecho activo propio\" y \"cohecho activo impropio\" no son denominaciones de tipos activos del Código Penal. Los términos \"propio\" e \"impropio\" corresponden al cohecho pasivo [p2][p20].",
+ "usage": {
+  "input_tokens": 13805,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 782,
+  "output_tokens_details": {
+   "thinking_tokens": 244
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 244,
+ "stop_reason": "end_turn"
+}

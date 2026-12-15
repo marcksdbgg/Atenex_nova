@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q22",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** Los congresistas son altos funcionarios con derecho a antejuicio político. El artículo 99 de la Constitución dispone que la Comisión Permanente acusa ante el Congreso por infracción de la Constitución y por los delitos cometidos en el ejercicio de sus funciones, hasta cinco años después de que cesen en ellas. El artículo 100 establece que el Congreso decide si suspende, inhabilita o destituye al acusado. Si aprueba una resolución acusatoria de contenido penal, el Fiscal de la Nación formula la denuncia ante la Corte Suprema y el Vocal Supremo Penal abre la instrucción. Por tanto, sin esa resolución acusatoria del Congreso no puede iniciarse el proceso penal. El procedimiento está desarrollado en el artículo 89 del Reglamento del Congreso.\n\nLas demás alternativas son incorrectas:\n- **B:** el antejuicio puede ejercerse mientras el funcionario está en el cargo y hasta cinco años después de dejarlo. Haber dejado el cargo no es un requisito.\n- **C:** los indicios suficientes son un estándar de la investigación fiscal ordinaria, no el requisito para procesar a un alto funcionario.\n- **D:** la denuncia constitucional puede ser presentada por congresistas, por el Fiscal de la Nación o por ciudadanos, no solo por el agraviado.",
+ "usage": {
+  "input_tokens": 612,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1022,
+  "output_tokens_details": {
+   "thinking_tokens": 521
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 521,
+ "stop_reason": "end_turn"
+}

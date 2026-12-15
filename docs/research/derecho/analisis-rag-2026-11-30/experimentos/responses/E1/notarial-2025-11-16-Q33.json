@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q33",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** El Decreto Legislativo N.º 1049, Ley del Notariado, regula los impedimentos del notario para ejercer la función notarial (art. 27, inc. a, según recuerdo; conviene verificar la numeración). Impide que el notario intervenga cuando el acto o contrato se refiere a derechos propios, de su cónyuge o conviviente, o de sus parientes dentro del cuarto grado de consanguinidad o segundo de afinidad.\n\nLos primos hermanos son parientes colaterales en cuarto grado de consanguinidad. Se cuentan dos grados hasta el tronco común (los abuelos) y otros dos hasta el primo. Por eso el notario estaba impedido de autorizar la escritura de compraventa en la que el comprador era su primo hermano.\n\nLas demás opciones son incorrectas:\n- **A:** el impedimento no depende de que se le conceda un derecho de dominio al notario.\n- **B:** el cuarto grado de consanguinidad sí está comprendido en el impedimento.\n- **C:** el límite de segundo grado rige solo para la afinidad, no para la consanguinidad.\n- **E:** el parentesco del primo hermano es por consanguinidad, no por afinidad.",
+ "usage": {
+  "input_tokens": 475,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1110,
+  "output_tokens_details": {
+   "thinking_tokens": 676
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 676,
+ "stop_reason": "end_turn"
+}

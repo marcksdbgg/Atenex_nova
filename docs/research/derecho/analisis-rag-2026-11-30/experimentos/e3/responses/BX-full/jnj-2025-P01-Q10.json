@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q10",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl pacto prohíbe destinar el inmueble a un uso (restaurante). No impide enajenar ni gravar. Es una restricción convencional de la propiedad, admitida por el artículo 926 del Código Civil.\n\n- El artículo 926 dispone que las restricciones de la propiedad establecidas por pacto deben inscribirse en el registro para que surtan efecto respecto de terceros [a1]. Por eso el pacto obliga a Pablo, que lo suscribió, y para oponerlo a quien después le compre el bien, Juan debe inscribirlo [a1].\n- El artículo 1361 establece que los contratos son obligatorios en cuanto se haya expresado en ellos [a4]. Esto respalda que Pablo debe respetar el pacto.\n- La alternativa B es incorrecta. Afirma que podría pactarse la prohibición de vender el bien, pero el artículo 882 prohíbe establecer contractualmente la prohibición de enajenar o gravar, salvo que la ley lo permita [a3]. El Pleno del Tribunal Registral lo confirma [p3].\n- La alternativa A es incorrecta. La propiedad debe ejercerse dentro de los límites de la ley (art. 923) [a2], y las restricciones por pacto están admitidas, salvo las de enajenar o gravar. No hay inconstitucionalidad.\n- La alternativa D es incorrecta. La inscripción condiciona la oponibilidad frente a terceros, no la eficacia entre las partes [a1].",
+ "usage": {
+  "input_tokens": 13671,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 527,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q01",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nMarco pide información que está en poder de una entidad estatal (los correos del titular del Ministerio de Energía y Minas, en una cuenta institucional, sobre un asunto de interés público como el Nuevo Reglamento Nacional de Hidrocarburos). El hábeas data que presenta ante la denegatoria protege, en este caso, el **derecho de acceso a la información pública**.\n\n**Sustento normativo:**\n\n- **Constitución Política del Perú, art. 2, inciso 5:** toda persona tiene derecho a solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal y con el costo que suponga el pedido. Quedan excluidas las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.\n- **Código Procesal Constitucional (Ley 31307, vigente en 2024), art. 59 y ss.:** el hábeas data procede en defensa de los derechos reconocidos en los incisos 5 y 6 del art. 2 de la Constitución. El inciso 5 corresponde al acceso a la información pública y el inciso 6 a la autodeterminación informativa.\n- **TUO de la Ley 27806, de Transparencia y Acceso a la Información Pública (D.S. 021-2019-JUS), arts. 3 y 10:** se presume pública la información en poder del Estado, incluida la que se haya creado u obtenido con recursos públicos. Las excepciones de los arts. 15 a 17 son taxativas y de interpretación restrictiva.\n\n**Por qué no son las otras:**\n\n- **C (autodeterminación informativa):** protege los datos personales del propio solicitante (conocerlos, actualizarlos, rectificarlos o suprimirlos). Marco no pide datos suyos.\n- **A (libertad de información):** es el derecho a comunicar y recibir información a través de los medios. No es el derecho que se invoca para exigir documentos a una entidad pública.\n- **D (petición):** es el derecho a formular solicitudes, y no se tutela por hábeas data.\n\nEl Tribunal Constitucional ha señalado que los correos institucionales, cuando versan sobre asuntos de la gestión pública, no quedan amparados por el secreto de las comunicaciones ni por la intimidad. La Administración puede reservar solo lo estrictamente personal o lo que se encuentre dentro de las excepciones legales. Por eso la denegatoria basada en el informe jurídico no justifica negar todo el acceso.",
+ "usage": {
+  "input_tokens": 495,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 892,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

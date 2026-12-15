@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv001-P8-Q22",
+ "text": "Respuesta: A\n\nLa alternativa A es la única defendible. Mi conclusión se apoya en el texto del art. 13 y en el art. 40 del D. Leg. 276, que sí recuperé. No localicé una casación que decida este caso concreto.\n\n- **Art. 13 del TUO de la Ley 27584.** El primer párrafo da legitimidad activa a quien afirme ser titular de la situación jurídica vulnerada por la actuación impugnable. El segundo párrafo se la da a la entidad pública «facultada por ley» para impugnar actos que declaren derechos subjetivos, previa resolución motivada que identifique el agravio a la legalidad y al interés público.\n- **Art. 40 del D. Leg. 276.** Las resoluciones del Tribunal del Servicio Civil «podrán ser impugnadas por el interesado o por el Estado en la vía judicial» mediante la acción contencioso-administrativa. Esa es la habilitación legal que exige el art. 13, segundo párrafo, y alcanza a la entidad empleadora, que aquí es ESSALUD.\n- **Aplicación al caso.** La Resolución N° 04544-2012-SERVIR/TSC declaró fundado el recurso de la servidora y reconoció incrementos remunerativos con cargo a ESSALUD. ESSALUD no puede anularla de oficio, porque no es acto suyo. Por eso puede demandar su nulidad como entidad facultada por ley.\n\nLas demás alternativas fallan por estas razones:\n\n- **B** es incorrecta. ESSALUD no es un tercero. Fue la entidad empleadora cuyo acto se revocó y sufre el agravio de la resolución del TSC. La figura de «tercero legitimado» no corresponde.\n- **C** es incorrecta. El art. 13 no limita la legitimidad activa a quien inició el procedimiento administrativo.\n- **D** es incorrecta. Según el art. 15.1, la legitimidad pasiva recae en la entidad que expidió el acto en última instancia, que es SERVIR/TSC. Nada impide que ESSALUD sea demandante.\n\nLa fecha de la demanda (14/12/2012, más de tres meses después del 31/07/2012) plantea un problema de plazo de caducidad en la demanda de lesividad. Ese problema no afecta la legitimidad, que es lo que pregunta el enunciado.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "legitimidad para obrar activa entidad demanda nulidad resolución Tribunal del Servicio Civil SERVIR contencioso administrativo ESSALUD"
+   },
+   "chars": 7833
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "entidad pública empleadora impugnar resolución del Tribunal del Servicio Civil lesividad legitimidad activa"
+   },
+   "chars": 7721
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Casación proceso contencioso administrativo ESSALUD Red Asistencial demanda contra SERVIR nulidad resolución Tribunal del Servicio Civil incrementos remunerativos"
+   },
+   "chars": 7805
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "resoluciones del Tribunal del Servicio Civil agotan la vía administrativa impugnación judicial por la entidad lesividad facultada por ley"
+   },
+   "chars": 7717
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Estado puede impugnar resolución Tribunal Servicio Civil proceso contencioso administrativo legitimidad activa entidad empleadora artículo 13 Ley 27584 segundo párrafo"
+   },
+   "chars": 7859
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 4355,
+  "cache_creation_input_tokens": 35784,
+  "cache_read_input_tokens": 70419
+ },
+ "usd": 0.0736,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

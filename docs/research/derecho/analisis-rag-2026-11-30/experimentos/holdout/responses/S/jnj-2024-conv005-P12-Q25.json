@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q25",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento (con reservas):** elijo A por descarte y por mi recuerdo del Código de los Niños y Adolescentes (CNA), Ley 27337. No pude contrastar el texto exacto de los artículos, así que conviene verificarlos.\n\n- Los arts. 110 y 111 del CNA regulan el permiso de viaje al exterior de menores y la autorización judicial cuando falta el consentimiento de uno de los padres o hay desacuerdo. Ese trámite está pensado para viajes temporales, con retorno.\n- Aquí el viaje es sin retorno, para residir y cursar toda la secundaria en España, y la filiación del padre está en discusión en otro proceso. Por eso no es un simple permiso de viaje. En la práctica supone fijar la residencia del menor en el extranjero, que afecta la patria potestad y la tenencia y exige un examen de fondo. Ese examen corresponde al juez de familia, con intervención del Ministerio Público, y no al Juez de Paz Letrado, cuya competencia en estos casos se limita a la autorización de viaje ordinaria (art. 547 CPC y normas del CNA sobre competencia).\n- Si el Juez de Paz Letrado carece de competencia por la materia, la demanda es **improcedente** (art. 427 inc. 2 CPC, falta de competencia o manifiesta imposibilidad jurídica de la pretensión). No procede declararla inadmisible, porque no se trata de un defecto subsanable. Tampoco cabe declararla infundada, que exige un pronunciamiento sobre el fondo, ni autorizar el viaje (D).\n- La alternativa B no corresponde, porque un juez no puede pedir a otro juzgado que resuelva su pretensión y la inadmisibilidad no es la vía para remitir el caso.",
+ "usage": {
+  "input_tokens": 605,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1948,
+  "output_tokens_details": {
+   "thinking_tokens": 1316
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1316,
+ "stop_reason": "end_turn"
+}

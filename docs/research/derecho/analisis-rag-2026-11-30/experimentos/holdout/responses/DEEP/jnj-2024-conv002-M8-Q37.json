@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q37",
+ "text": "Respuesta: A\n\n**Peligro abstracto.** El art. 399 CP castiga al funcionario que \"se interesa\" indebidamente, en provecho propio o de tercero, por un contrato u operación en que interviene por razón de su cargo. La CAS 23-2016/Ica, en el voto que la califica, lo trata como delito de peligro abstracto, en la línea de la CAS 841-2015/Ayacucho. El tipo no exige lesión patrimonial ni peligro concreto. Basta el interés indebido orientado al provecho. Por eso B y C quedan descartadas. En el caso, Ana ordenó el servicio sin procedimiento de contratación y antes del requerimiento y la cotización. Eso encaja en el tipo sin necesidad de probar perjuicio.\n\n**Tipo subjetivo.** La CAS 23-2016/Ica, fundamento 4.56, dice que la tipicidad subjetiva tiene dos elementos: 1) el dolo, y 2) \"el elemento de trascendencia interna\", que es el interés de obtener un provecho propio o de tercero. La CAS 841-2015, fundamento 36, lo describe como la \"búsqueda de un provecho propio o de un tercero\", exigida además del dolo.\n\n**Por qué A y no D.** Ninguna fuente que encontré usa la expresión «tendencia intensificada». La que más se acerca al texto es A, que habla de \"tendencia interna\". Esta elección entre A y D es la parte menos firme. Se apoya en la coincidencia literal con la casación y no en una regla expresa que fije la fórmula exacta.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "negociación incompatible delito de peligro abstracto elemento subjetivo tendencia interna intensificada provecho propio o de tercero"
+   },
+   "chars": 7699
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Casación 23-2016 Ica negociación incompatible tipicidad subjetiva dolo trascendencia interna"
+   },
+   "chars": 7699
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "negociación incompatible \"tendencia interna trascendente\" delito de peligro abstracto no se exige resultado de lesión ni de peligro"
+   },
+   "chars": 7818
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 399 delito de mera actividad peligro abstracto elemento subjetivo distinto del dolo tendencia interna intensificada residente de obra"
+   },
+   "chars": 7849
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Casación 841-2015 Ayacucho negociación incompatible delito de peligro abstracto tendencia final elemento subjetivo"
+   },
+   "chars": 7696
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2492,
+  "cache_creation_input_tokens": 34367,
+  "cache_read_input_tokens": 69913
+ },
+ "usd": 0.0624,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

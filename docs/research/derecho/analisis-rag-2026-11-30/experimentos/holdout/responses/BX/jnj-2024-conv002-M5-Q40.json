@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q40",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa retribución del tutor testamentario está prevista en el Código Civil: quien lo nombra puede fijarla, y el tope legal es un porcentaje de los frutos o rentas del menor. Esto lo respondo de memoria, porque los textos recuperados no traen ese artículo [conocimiento propio]. Tampoco recuerdo con certeza la cifra exacta del tope, y el 10% fijado en el caso podría estar justo en el límite, o por encima si el tope fuera 8%. Elijo A por descarte de las otras tres alternativas.\n\n- **B es incorrecta.** El tope del 4% corresponde a los albaceas, no a los tutores, y no se les aplica por analogía [conocimiento propio].\n- **C es incorrecta.** El Código exige como requisitos previos el inventario judicial, la garantía y el discernimiento del cargo. No exige dictamen favorable del Fiscal de Familia [conocimiento propio].\n- **D es incorrecta.** La garantía sí es requisito previo, pero el dictamen fiscal no lo es. Además, el artículo 520 solo remite al artículo 426 para el tutor legítimo [p20].\n\nEl tutor ejerce sus deberes de alimentar, educar y proteger según las reglas de la patria potestad y bajo vigilancia del consejo de familia [a1].",
+ "usage": {
+  "input_tokens": 13032,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3452,
+  "output_tokens_details": {
+   "thinking_tokens": 2988
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2988,
+ "stop_reason": "end_turn"
+}

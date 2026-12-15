@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q28",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La Ley del Notariado (Decreto Legislativo 1049) reconoce al notario la función de dar fe. Esta incluye la conservación de documentos con firma digital mediante microformas o microarchivos, los servicios notariales a los Prestadores de Servicios de Valor Añadido (PSVA) y la intervención en transacciones electrónicas, siempre que la ley lo faculte. La norma que recuerdo para esto es el art. 24 del D. Leg. 1049 y la normativa de microformas (D. Leg. 681), pero no puedo confirmar con certeza el artículo exacto. Por eso conviene verificarlo en el texto de la ley.\n\nLas demás alternativas no se sostienen:\n- **A y E:** Ni la Ley 27269 (Ley de Firmas y Certificados Digitales) ni la Ley del Notariado prohíben al notario intervenir en estas materias.\n- **B:** Dice \"sin restricción alguna\", lo cual es incorrecto porque la intervención depende de que la ley lo faculte.\n- **D:** El notario no da fe de que los documentos con firma digital hayan sido firmados por quienes aparecen firmándolos. Esa función corresponde al sistema de certificación digital, es decir, a las entidades de certificación y de registro.",
+ "usage": {
+  "input_tokens": 487,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1503,
+  "output_tokens_details": {
+   "thinking_tokens": 1049
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1049,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q56",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 5 del TUO de la Ley de Jornada de Trabajo, Horario y Trabajo en Sobretiempo (D.S. N.° 007-2002-TR) excluye de la jornada máxima a tres grupos: los trabajadores de dirección, los que no están sujetos a fiscalización inmediata y los que prestan servicios intermitentes de espera, vigilancia o custodia. Como no tienen jornada máxima, no generan horas extras. El artículo 11 de su Reglamento (D.S. N.° 008-2002-TR) desarrolla esta exclusión. Alfonso no está sujeto a fiscalización inmediata, cumple objetivos semanales y tiene horario flexible, por lo que encaja en este supuesto.\n\n**Por qué no las demás:**\n- **A:** Ninguna norma excluye por sí misma a los trabajadores a tiempo parcial del pago de sobretiempo. Si exceden la jornada pactada, el exceso se rige por las reglas generales.\n- **B:** La legislación peruana no fija un tope mensual de \"cuatro quintos\" de la jornada semanal. Esa regla no existe en el D.S. N.° 007-2002-TR.\n- **D:** Según el artículo 9 del D.S. N.° 007-2002-TR, modificado por la Ley N.° 27671, si se acredita trabajo en sobretiempo sin disposición expresa del empleador, se entiende que este lo autorizó tácitamente y debe pagarlo. Por tanto, el pacto expreso no es requisito para el pago.",
+ "usage": {
+  "input_tokens": 473,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1065,
+  "output_tokens_details": {
+   "thinking_tokens": 511
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 511,
+ "stop_reason": "end_turn"
+}

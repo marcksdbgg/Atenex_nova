@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q32",
+ "text": "Respuesta: D\n\n**Criterio decisivo.** La Sentencia Plenaria N.° 1-2005/DJ-301-A es doctrina legal vinculante sobre el momento consumativo del robo agravado. Adopta la disponibilidad potencial del bien, que puede ser momentánea o fugaz. Establece tres reglas:\n- Si el agente tuvo posibilidad de disponer del bien y aun así fue detenido, el delito ya está consumado.\n- Hay tentativa solo si el agente es sorprendido in situ, perseguido de inmediato y sin interrupción, y capturado con el botín íntegro.\n- Si, perseguidos los participantes, uno o más son detenidos pero otro u otros logran escapar con el producto del robo, \"el delito se consumó para todos\" (regla c). Recuperé el texto de esta regla con la herramienta de búsqueda.\n\n**Aplicación al caso.**\n- **Denzel.** Huyó con el celular y se escondió en una quinta. Lo capturaron unos quince minutos después, por aviso de los vecinos. No hubo persecución inmediata e ininterrumpida, así que tuvo disponibilidad potencial del bien y el robo quedó consumado respecto de él. Parto de que el \"celular sustraído\" es el de Carlos, porque el enunciado no lo precisa.\n- **Adalberto y Bruno.** Los tres son coautores: acordaron el plan y se repartieron funciones (art. 23 CP). Por la imputación recíproca, la consumación lograda por Denzel alcanza a los otros dos, aunque la policía los detuviera mientras atacaban a Carlos. Es el supuesto de la regla (c).\n- **Tipo penal.** El hecho es robo agravado (arts. 188 y 189, incs. 2 y 4 CP): violencia, noche y concurso de dos o más personas.\n- **Artículo 16 CP.** No cambia el resultado. Regula la penalidad de la tentativa, pero aquí no hay tentativa.\n\nPor tanto, el delito quedó consumado respecto de los tres. Quedan descartadas A, B y C.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "robo consumación disponibilidad potencial coautores uno huye con el botín otros capturados tentativa consumado para todos"
+   },
+   "chars": 8003
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Sentencia Plenaria 1-2005/DJ-301-A robo agravado consumación persecución inmediata pluralidad de agentes"
+   },
+   "chars": 8025
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2077,
+  "cache_creation_input_tokens": 25707,
+  "cache_read_input_tokens": 17570
+ },
+ "usd": 0.0443,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

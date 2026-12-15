@@ -1,0 +1,52 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q21",
+ "text": "Respuesta: C\n\nEl enunciado pide los delitos aduaneros, es decir, los de la Ley de los Delitos Aduaneros (Ley 28008, modificada por el D. Leg. 1541, vigente desde el 1.1.2023). No pude traer el texto de los arts. 5, 6 y 8, así que esa parte se apoya en mi conocimiento de la ley y en la jurisprudencia de la CAS 385-2012-Tacna, que aplica el art. 4 con el inc. a) del art. 5.\n\n- **Tráfico de mercancías prohibidas o restringidas (art. 8):** se introdujeron 500 pistolas y 300,000 municiones. Son bienes de importación restringida, sujetos a la autorización de la SUCAMEC (Ley 30299). Es el tipo más evidente.\n- **Defraudación de rentas de aduana (arts. 4 y 5 a):** se declararon televisores y se usó documentación falsificada para eludir el control aduanero. El art. 5 a) incluye importar mercancías amparadas en documentos falsos o adulterados. La CAS 385-2012-Tacna aplica esa modalidad.\n- **Receptación aduanera (A y B):** supone adquirir o recibir mercancía que ya proviene de un delito aduanero. \"Electrónica Avanzada\" es la propia importadora, no una receptora.\n- **Contrabando (A):** el art. 1 castiga sustraer, eludir o burlar el control aduanero, y exige un valor mayor a 4 UIT. Aquí la mercancía sí pasó por el control, pero con declaración falsa, lo que corresponde a la defraudación. Además, A lo combina con receptación, que no encaja.\n- **Falsificación de documentos (D):** es un delito del Código Penal (art. 427, [a1]), no un delito aduaneros. Aquí la falsedad documental queda subsumida en la modalidad del art. 5 a) de la defraudación.\n\nLa alegación de Pérez de haber sido víctima de fraude no lo exime. Es una defensa sobre el dolo, que debe probarse en el proceso.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de los Delitos Aduaneros Ley 28008 tráfico de mercancías prohibidas o restringidas defraudación de rentas de aduana contrabando"
+   },
+   "chars": 7008
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1542 modifica Ley 28008 delitos aduaneros armas de fuego municiones tráfico mercancías prohibidas"
+   },
+   "chars": 7407
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1541",
+    "numero": "2"
+   },
+   "chars": 235
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Artículo 8 Tráfico de mercancías prohibidas o restringidas introduce al país mercancías cuya importación está prohibida o restringida Ley 28008"
+   },
+   "chars": 7471
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 28008 artículo 5 modalidades de defraudación de rentas de aduana documentos falsos o adulterados; artículo 8 tráfico de mercancías prohibidas o restringidas"
+   },
+   "chars": 7029
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 2926,
+  "cache_creation_input_tokens": 31589,
+  "cache_read_input_tokens": 67475
+ },
+ "usd": 0.0609,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

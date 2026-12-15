@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q29",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa B reproduce casi literalmente el presupuesto de procedencia del artículo 7.1.d) del Decreto Legislativo 1373: \"bienes declarados en abandono o no reclamados\" respecto de los cuales \"se tenga información suficiente\" de que \"guardan relación directa o indirecta con una actividad ilícita\" [a1].\n\nLas demás alternativas son incorrectas:\n- A: la competencia corresponde a juzgados y salas especializados en extinción de dominio, no al juez de paz letrado. El propio decreto dispone la creación de esos órganos especializados y, mientras tanto, que los procesos los conozcan los órganos que veían la pérdida de dominio o los designados para ello [p19].\n- C: está mal redactada y desfigura la regla. No recuerdo el texto del artículo de competencia con precisión; según mi conocimiento, si los bienes están en distintos distritos judiciales, es competente el juez del distrito donde se inició la indagación patrimonial, no una \"tercera indagación\" [conocimiento propio].\n- D: la Policía Nacional no tiene prohibido ayudar al Ministerio Público, sino que debe colaborar en la indagación bajo la conducción jurídica del fiscal especializado [p13].",
+ "usage": {
+  "input_tokens": 12778,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 601,
+  "output_tokens_details": {
+   "thinking_tokens": 165
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 165,
+ "stop_reason": "end_turn"
+}

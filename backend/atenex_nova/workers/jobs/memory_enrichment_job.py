@@ -23,6 +23,7 @@ from atenex_nova.domain.entities.job import Job
 from atenex_nova.domain.entities.proposition import Proposition
 from atenex_nova.domain.entities.relation_edge import RelationEdge
 from atenex_nova.domain.entities.summary_node import SummaryNode
+from atenex_nova.domain.services.discourse_markers import sentence_pair_relation
 from atenex_nova.domain.value_objects.identifiers import JobType, RelationType, new_id
 from atenex_nova.infrastructure.db.repositories.sql_chunk_repo import SqlChunkRepository
 from atenex_nova.infrastructure.db.repositories.sql_collection_repo import SqlCollectionRepository
@@ -30,7 +31,11 @@ from atenex_nova.infrastructure.db.repositories.sql_document_repo import SqlDocu
 from atenex_nova.infrastructure.db.repositories.sql_job_repo import SqlJobRepository
 from atenex_nova.infrastructure.db.repositories.sql_proposition_repo import SqlPropositionRepository
 from atenex_nova.infrastructure.db.repositories.sql_summary_repo import SqlSummaryRepository
-from atenex_nova.infrastructure.embeddings.bm25_encoder import StableSparseEncoder
+from atenex_nova.infrastructure.embeddings.bm25_encoder import (
+    StableSparseEncoder,
+    select_sparse_encoder,
+    sparse_collection_options,
+)
 from atenex_nova.infrastructure.embeddings.embedding_adapter import EmbeddingGemmaAdapter
 from atenex_nova.infrastructure.graph.graph_store import GraphStore
 from atenex_nova.infrastructure.qdrant.qdrant_adapter import QdrantAdapter, QdrantDocument
@@ -560,7 +565,7 @@ class EmbedPropositionsJobHandler(BaseJobHandler):
                     dimension=settings.embedding_dimensions,
                 )
 
-                sparse_encoder = StableSparseEncoder()
+                sparse_encoder = select_sparse_encoder(settings, legacy_factory=StableSparseEncoder)
                 sparse_encodings = sparse_encoder.encode_documents(
                     [prop.text for prop in propositions]
                 )
@@ -577,6 +582,7 @@ class EmbedPropositionsJobHandler(BaseJobHandler):
                         collection_name,
                         embedder.embedding_dim,
                         dense_enabled=store_dense_in_qdrant,
+                        **sparse_collection_options(settings),
                     )
                     await qdrant.upsert(
                         collection_name,
@@ -832,7 +838,7 @@ class EmbedSummariesJobHandler(BaseJobHandler):
                     dimension=settings.embedding_dimensions,
                 )
 
-                sparse_encoder = StableSparseEncoder()
+                sparse_encoder = select_sparse_encoder(settings, legacy_factory=StableSparseEncoder)
                 sparse_encodings = sparse_encoder.encode_documents(
                     [summary.text for summary in summaries]
                 )
@@ -850,6 +856,7 @@ class EmbedSummariesJobHandler(BaseJobHandler):
                         collection_name,
                         embedder.embedding_dim,
                         dense_enabled=store_dense_in_qdrant,
+                        **sparse_collection_options(settings),
                     )
                     await qdrant.upsert(
                         collection_name,
@@ -1156,13 +1163,14 @@ class EmbedCollectionMemoryJobHandler(BaseJobHandler):
                     dimension=settings.embedding_dimensions,
                 )
 
-                sparse_encoder = StableSparseEncoder()
+                sparse_encoder = select_sparse_encoder(settings, legacy_factory=StableSparseEncoder)
                 sparse_indices, sparse_values = sparse_encoder.encode_document(summary.text)
                 store_dense_in_qdrant = dense_goes_to_qdrant(settings)
                 await qdrant.init_collection(
                     qdrant_collection,
                     embedder.embedding_dim,
                     dense_enabled=store_dense_in_qdrant,
+                    **sparse_collection_options(settings),
                 )
                 await qdrant.upsert(
                     qdrant_collection,
@@ -1279,14 +1287,8 @@ class BuildGraphJobHandler(BaseJobHandler):
                         )
                     )
                 for left, right in itertools.pairwise(propositions):
-                    relation = RelationType.ELABORATES.value
-                    lower = f"{left.text} {right.text}".lower()
-                    if any(marker in lower for marker in ("however", "but", "sin embargo")):
-                        relation = RelationType.CONTRADICTS.value
-                    elif any(marker in lower for marker in ("means", "defines", "se define")):
-                        relation = RelationType.DEFINES.value
-                    elif any(marker in lower for marker in ("because", "causes", "provoca")):
-                        relation = RelationType.SUPPORTS.value
+                    # whole-word Spanish/English markers: "but" inside "tributario" is not a contrast
+                    relation = RelationType(sentence_pair_relation(left.text, right.text)).value
                     edges.append(
                         RelationEdge(
                             id=new_id(),

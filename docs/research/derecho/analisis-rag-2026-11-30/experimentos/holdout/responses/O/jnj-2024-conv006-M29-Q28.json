@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M29-Q28",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Art. 350 del Código Civil.** Si el divorcio se declara por culpa de un cónyuge (aquí, abandono injustificado según el art. 333, inc. 5), el otro puede pedir alimentos cuando carece de bienes o ingresos suficientes o **está imposibilitado de trabajar**. Por eso, la capacidad laboral de Laura después del divorcio es el dato central.\n\n- **Arts. 351 y 345-A del Código Civil.** El juez debe velar por la estabilidad económica del cónyuge perjudicado y puede fijar una indemnización. Lo que determina esa reparación es la situación desventajosa en que queda el cónyuge afectado. El fiscal interviene en estos procesos y su opinión se orienta a los mismos criterios.\n\n- **Tercer Pleno Casatorio Civil (Casación N.º 4664-2010-Puno).** Entre los criterios para fijar la indemnización están la dedicación al hogar y si el cónyuge **quedó en una situación económica manifiestamente desventajosa** frente al otro y frente a la que tenía durante el matrimonio. Esto exige evaluar sus posibilidades de generar ingresos propios.\n\n**Por qué no las demás:**\n\n- **A y D:** el salario total de Carlos y sus bienes en el extranjero no determinan la compensación. Su capacidad económica solo importa para fijar el monto, y los bienes se rigen por las reglas de liquidación de la sociedad de gananciales.\n- **B:** la contribución de Carlos al hogar sirve para discutir si hubo o no abandono (la causal). No mide el perjuicio de Laura ni sus necesidades tras el divorcio.",
+ "usage": {
+  "input_tokens": 620,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1329,
+  "output_tokens_details": {
+   "thinking_tokens": 734
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 734,
+ "stop_reason": "end_turn"
+}

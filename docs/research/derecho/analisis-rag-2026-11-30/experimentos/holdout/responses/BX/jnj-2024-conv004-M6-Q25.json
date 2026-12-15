@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv004-M6-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El parricidio (art. 107 CP) se configura cuando el agente mata, a sabiendas, a su ascendiente o descendiente, natural o adoptivo, o a una persona con quien sostiene o haya sostenido una relación conyugal o de convivencia [a1].\n- A) Matar al padre adoptivo es matar a un ascendiente adoptivo, así que es parricidio [a1].\n- C) Matar al conviviente es matar a quien sostiene una relación de convivencia, así que es parricidio [a1]. La víctima es varón, por lo que no entra en el feminicidio.\n- D) Matar al ex cónyuge es matar a quien \"haya sostenido\" una relación conyugal, así que es parricidio [a1]. Aquí también la víctima es varón.\n- B) La madre que mata a su hijo recién nacido, durante el parto o bajo la influencia del estado puerperal, comete infanticidio (art. 110 CP), un tipo privilegiado con pena de uno a cuatro años o servicio comunitario [a2]. El enunciado no precisa el estado puerperal. Aun así, la mención al \"recién nacido\" apunta al supuesto del art. 110 y no al parricidio [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12627,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 672,
+  "output_tokens_details": {
+   "thinking_tokens": 245
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 245,
+ "stop_reason": "end_turn"
+}

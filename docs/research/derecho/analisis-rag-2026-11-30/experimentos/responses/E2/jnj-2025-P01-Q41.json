@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q41",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:**\n\n- **Tipo penal (art. 384 del Código Penal, modificado por la Ley 30111):** la colusión agravada (segundo párrafo) exige que el funcionario, al intervenir en una contratación estatal, concierte con los interesados y **defraude patrimonialmente** al Estado. La pena es de 6 a 15 años, más inhabilitación y multa. En el caso, la obra se paralizó con 15 % de avance y se pagaron valorizaciones irregulares. Ese perjuicio patrimonial es real, por lo que no cabe recalificar a colusión simple. Por eso la **B es incorrecta**.\n\n- **Prueba indiciaria (art. 158.3 del Código Procesal Penal de 2004):** la concertación es por naturaleza clandestina y rara vez deja prueba directa. Puede acreditarse con indicios plurales, probados, concordantes y convergentes, con un razonamiento explícito conforme a las reglas de la lógica y las máximas de la experiencia. Así lo sostienen también el Acuerdo Plenario 1-2006/ESV-22 y la jurisprudencia de la Corte Suprema (p. ej., Casación 661-2016-Piura). En el caso hay varios indicios:\n  - tres reuniones previas a la licitación en casa de un regidor;\n  - buena pro otorgada a una empresa sin experiencia en saneamiento;\n  - paralización de la obra con escaso avance;\n  - pagos de valorizaciones irregulares.\n\n  Estos indicios configuran comportamientos colusorios que la Sala debe valorar.\n\n- **Por qué se descartan las otras opciones:**\n  - La **A** es incorrecta porque la falta de prueba directa no obliga a absolver.\n  - La **D** es incorrecta porque la colusión suele ocultarse tras procedimientos formalmente regulares. Lo relevante es el acuerdo ilícito y sus efectos, no la apariencia formal del contrato.",
+ "usage": {
+  "input_tokens": 457,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 973,
+  "output_tokens_details": {
+   "thinking_tokens": 282
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 282,
+ "stop_reason": "end_turn"
+}

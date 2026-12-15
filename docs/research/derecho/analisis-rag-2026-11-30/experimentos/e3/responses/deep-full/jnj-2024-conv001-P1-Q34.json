@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q34",
+ "text": "Respuesta: D\n\n**Punto decisivo.** Hay que separar los derechos que la congresista invoca de los que los hechos realmente comprometen.\n\n- **Libre desarrollo (art. 2.1 de la Constitución).** La denuncia por \"escándalo público\" y la petición de suspender 120 días castigan su participación voluntaria y lícita en la marcha del orgullo LGTBI+, como activista. Eso es una decisión sobre su proyecto de vida y su forma de expresarse, y la protege el derecho \"a su libre desarrollo y bienestar\". El Código Procesal Constitucional lo lista entre los derechos protegidos por el amparo (NCPCo, art. 44.2, \"libre desenvolvimiento de la personalidad\"). Esta parte la verifiqué en las fuentes.\n- **Igualdad y no discriminación (art. 2.2; NCPCo, art. 44.1).** La imputación no se basa en que sea mujer. Se basa en su conducta pública. Los hechos tampoco dan un término de comparación ni muestran un trato desigual frente a otro congresista en la misma situación. La congresista califica los hechos como discriminación \"por razón de género\", pero esa calificación suya no basta para que el derecho esté realmente comprometido. Esto descarta A y B. Aquí razono con el texto del artículo y no con una sentencia concreta.\n- **Derecho de defensa (art. 139.14).** No hay lesión, porque la Comisión la citó precisamente para que ejerza su defensa. Esto descarta C.\n- **Identidad (art. 2.1).** Los hechos no la cuestionan de forma autónoma. En todo caso, queda comprendida en el libre desarrollo. Esto descarta A.\n\n**Límite de esta conclusión.** Ninguna alternativa combina el libre desarrollo con la igualdad, que son los dos derechos que la congresista alega. Por eso la clave del examen es una inferencia mía. No pude confirmarla con una fuente, y las búsquedas no encontraron jurisprudencia que resuelva este caso. D es la opción que mejor se sostiene.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "libre desarrollo de la personalidad orientación sexual derecho fundamental artículo 2 inciso 1 Tribunal Constitucional"
+   },
+   "chars": 7580
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "amparo contra Comisión de Ética del Congreso amenaza cierta e inminente procedimiento sancionador congresista"
+   },
+   "chars": 7722
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2424,
+  "cache_creation_input_tokens": 18137,
+  "cache_read_input_tokens": 10417
+ },
+ "usd": 0.0717,
+ "latency_s": 19.8,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

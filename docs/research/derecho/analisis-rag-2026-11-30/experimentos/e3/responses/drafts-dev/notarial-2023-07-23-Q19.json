@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q19",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** el Código Civil peruano de 1984 regula la colación en el Libro IV (Derecho de Sucesiones), a partir del art. 831. Según esa norma, solo deben colacionar los herederos forzosos que concurren a la sucesión con otros herederos forzosos. Deben traer a la masa hereditaria los bienes o valores que recibieron en vida del causante, salvo que este los haya dispensado de ello. Por tanto, la obligación no es absoluta: no existe si el causante dispensó la colación o si el heredero no concurre con otros herederos forzosos.\n\n**Por qué no las otras:**\n- **A) y C)** son incorrectas. La ley fija el modo de colacionar, y no depende del testador ni de uno de los legitimarios. El causante solo puede dispensar la colación.\n- **B)** es incorrecta tal como está formulada. El heredero elige entre devolver el bien en especie o reintegrar su valor, no ambas cosas a la vez. Además, la colación no existe \"para aumentar el quantum\" como finalidad libre del colacionante. Esta redacción de B y la cita exacta de los artículos sobre el modo de colación (posteriores al 831) las recuerdo con menos seguridad que la regla de la dispensa.",
+ "usage": {
+  "input_tokens": 329,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1891,
+  "output_tokens_details": {
+   "thinking_tokens": 1449
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1449,
+ "stop_reason": "end_turn"
+}

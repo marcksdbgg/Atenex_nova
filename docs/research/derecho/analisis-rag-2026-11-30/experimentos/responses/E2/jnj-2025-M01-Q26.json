@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q26",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento normativo:** el artículo 15 de la Ley N.° 30364, *Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar*, modificado entre otros por el Decreto Legislativo N.° 1386 y la Ley N.° 30862, regula la denuncia. Dispone que esta puede presentarse por escrito o verbalmente y que, **cuando se trata de una denuncia verbal, se levanta acta sin otra exigencia que la de suministrar una sucinta relación de los hechos**. La misma regla aparece en el Reglamento de la Ley, aprobado por el D.S. N.° 009-2016-MIMP.\n\nLa norma se rige por los principios de sencillez y oralidad (art. 2 de la Ley), que buscan eliminar formalismos que obstaculicen el acceso a la justicia de la víctima.\n\n**Por qué se descartan las demás alternativas:**\n- **A:** la ley no exige que el oficial tenga una antigüedad mínima. La denuncia puede presentarse ante la Policía Nacional, el Ministerio Público o el Juzgado de Familia.\n- **C:** la ley no exige entregar una grabación de la denuncia oral.\n- **D:** la denuncia verbal no tiene que presentarse ante el fiscal penal para ser válida. Basta el acta levantada ante cualquiera de las instancias competentes.",
+ "usage": {
+  "input_tokens": 364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 596,
+  "output_tokens_details": {
+   "thinking_tokens": 94
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 94,
+ "stop_reason": "end_turn"
+}

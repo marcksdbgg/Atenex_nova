@@ -1,0 +1,793 @@
+{
+ "by_system": {
+  "GPT": {
+   "citations": 1309,
+   "inexistente": 1,
+   "inexistente:sufijo -A sin encabezado en el documento": 1,
+   "no_resoluble": 269,
+   "no_resoluble:atribucion_no_explicita": 6,
+   "no_resoluble:hueco_del_indice": 2,
+   "no_resoluble:norma_fuera_del_indice": 114,
+   "no_resoluble:norma_incompleta": 16,
+   "no_resoluble:norma_no_identificada": 80,
+   "no_resoluble:numeracion_no_comparable": 50,
+   "no_resoluble:rango_largo": 1,
+   "resuelta": 1039,
+   "resuelta:": 1039,
+   "coverage_resolved": 0.7937,
+   "coverage_decided": 0.7945
+  },
+  "CL": {
+   "citations": 2023,
+   "inexistente": 3,
+   "inexistente:sufijo -A sin encabezado en el documento": 2,
+   "inexistente:sufijo -H sin encabezado en el documento": 1,
+   "no_resoluble": 371,
+   "no_resoluble:atribucion_no_explicita": 25,
+   "no_resoluble:norma_fuera_del_indice": 155,
+   "no_resoluble:norma_incompleta": 21,
+   "no_resoluble:norma_no_identificada": 84,
+   "no_resoluble:numeracion_no_comparable": 76,
+   "no_resoluble:rango_largo": 10,
+   "resuelta": 1649,
+   "resuelta:": 1649,
+   "coverage_resolved": 0.8151,
+   "coverage_decided": 0.8166
+  }
+ },
+ "by_norm": {
+  "CC": {
+   "CL": {
+    "resuelta": 371,
+    "no_resoluble": 2
+   },
+   "GPT": {
+    "resuelta": 244
+   }
+  },
+  "CP": {
+   "CL": {
+    "resuelta": 331,
+    "inexistente": 3,
+    "no_resoluble": 3
+   },
+   "GPT": {
+    "resuelta": 196,
+    "inexistente": 1
+   }
+  },
+  "CONST": {
+   "CL": {
+    "resuelta": 249,
+    "no_resoluble": 2
+   },
+   "GPT": {
+    "resuelta": 129,
+    "no_resoluble": 3
+   }
+  },
+  "CPC": {
+   "CL": {
+    "resuelta": 128,
+    "no_resoluble": 2
+   },
+   "GPT": {
+    "resuelta": 61
+   }
+  },
+  "LGS": {
+   "CL": {
+    "resuelta": 88,
+    "no_resoluble": 1
+   },
+   "GPT": {
+    "resuelta": 58
+   }
+  },
+  "CPP": {
+   "CL": {
+    "resuelta": 83,
+    "no_resoluble": 3
+   },
+   "GPT": {
+    "resuelta": 40
+   }
+  },
+  "CNA": {
+   "CL": {
+    "resuelta": 74
+   },
+   "GPT": {
+    "no_resoluble": 2,
+    "resuelta": 52
+   }
+  },
+  "DL1049": {
+   "CL": {
+    "resuelta": 59
+   },
+   "GPT": {
+    "resuelta": 42
+   }
+  },
+  "OTRA": {
+   "CL": {
+    "no_resoluble": 49
+   },
+   "GPT": {
+    "no_resoluble": 36
+   }
+  },
+  "DL1106": {
+   "CL": {
+    "resuelta": 47
+   },
+   "GPT": {
+    "resuelta": 43
+   }
+  },
+  "L26662": {
+   "CL": {
+    "resuelta": 43,
+    "no_resoluble": 4
+   },
+   "GPT": {
+    "resuelta": 44,
+    "no_resoluble": 1
+   }
+  },
+  "REGL": {
+   "GPT": {
+    "no_resoluble": 41
+   },
+   "CL": {
+    "no_resoluble": 17
+   }
+  },
+  "LPAG": {
+   "CL": {
+    "no_resoluble": 40
+   },
+   "GPT": {
+    "no_resoluble": 31
+   }
+  },
+  "L30364": {
+   "CL": {
+    "no_resoluble": 36,
+    "resuelta": 1
+   },
+   "GPT": {
+    "no_resoluble": 19,
+    "resuelta": 4
+   }
+  },
+  "NCPCO": {
+   "CL": {
+    "resuelta": 36
+   },
+   "GPT": {
+    "resuelta": 18
+   }
+  },
+  "LTV": {
+   "GPT": {
+    "resuelta": 28
+   },
+   "CL": {
+    "resuelta": 28
+   }
+  },
+  "CADH": {
+   "CL": {
+    "resuelta": 7,
+    "no_resoluble": 20
+   },
+   "GPT": {
+    "resuelta": 6,
+    "no_resoluble": 7
+   }
+  },
+  "DL-822": {
+   "CL": {
+    "no_resoluble": 26
+   },
+   "GPT": {
+    "no_resoluble": 21
+   }
+  },
+  "LPCL": {
+   "CL": {
+    "resuelta": 18,
+    "no_resoluble": 7
+   },
+   "GPT": {
+    "resuelta": 11,
+    "no_resoluble": 5
+   }
+  },
+  "RGRP": {
+   "CL": {
+    "no_resoluble": 21
+   },
+   "GPT": {
+    "no_resoluble": 11
+   }
+  },
+  "NLPT": {
+   "CL": {
+    "resuelta": 18,
+    "no_resoluble": 1
+   },
+   "GPT": {
+    "resuelta": 6
+   }
+  },
+  "RES": {
+   "CL": {
+    "no_resoluble": 18
+   },
+   "GPT": {
+    "no_resoluble": 3
+   }
+  },
+  "LGM": {
+   "CL": {
+    "resuelta": 10,
+    "no_resoluble": 1
+   },
+   "GPT": {
+    "no_resoluble": 1,
+    "resuelta": 7
+   }
+  },
+  "LEY-28518": {
+   "GPT": {
+    "no_resoluble": 9
+   },
+   "CL": {
+    "no_resoluble": 8
+   }
+  },
+  "CT": {
+   "GPT": {
+    "resuelta": 4,
+    "no_resoluble": 5
+   },
+   "CL": {
+    "resuelta": 4,
+    "no_resoluble": 5
+   }
+  },
+  "LEY-31146": {
+   "GPT": {
+    "no_resoluble": 8
+   },
+   "CL": {
+    "no_resoluble": 3
+   }
+  },
+  "L26366": {
+   "CL": {
+    "resuelta": 8
+   },
+   "GPT": {
+    "resuelta": 5
+   }
+  },
+  "LRCT": {
+   "CL": {
+    "resuelta": 7
+   },
+   "GPT": {
+    "resuelta": 2
+   }
+  },
+  "DL1373": {
+   "GPT": {
+    "resuelta": 6
+   },
+   "CL": {
+    "resuelta": 3
+   }
+  },
+  "LEY-26520": {
+   "CL": {
+    "no_resoluble": 6
+   }
+  },
+  "CPDC": {
+   "GPT": {
+    "resuelta": 5
+   },
+   "CL": {
+    "resuelta": 2
+   }
+  },
+  "DL-1384": {
+   "GPT": {
+    "no_resoluble": 5
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DS-009-2016-MIMP": {
+   "CL": {
+    "no_resoluble": 5
+   },
+   "GPT": {
+    "no_resoluble": 3
+   }
+  },
+  "LEY-28611": {
+   "CL": {
+    "no_resoluble": 5
+   },
+   "GPT": {
+    "no_resoluble": 3
+   }
+  },
+  "DS-156-2004-EF": {
+   "CL": {
+    "no_resoluble": 5
+   }
+  },
+  "LEY-27693": {
+   "GPT": {
+    "no_resoluble": 4
+   }
+  },
+  "DL1034": {
+   "GPT": {
+    "resuelta": 4
+   },
+   "CL": {
+    "resuelta": 2
+   }
+  },
+  "L30483": {
+   "GPT": {
+    "resuelta": 4
+   }
+  },
+  "LEY-30466": {
+   "GPT": {
+    "no_resoluble": 4
+   },
+   "CL": {
+    "no_resoluble": 4
+   }
+  },
+  "LEY-21621": {
+   "GPT": {
+    "no_resoluble": 4
+   },
+   "CL": {
+    "no_resoluble": 3
+   }
+  },
+  "LOMP": {
+   "CL": {
+    "resuelta": 4
+   },
+   "GPT": {
+    "resuelta": 2
+   }
+  },
+  "LEY-27972": {
+   "CL": {
+    "no_resoluble": 4
+   }
+  },
+  "DL813": {
+   "CL": {
+    "no_resoluble": 2,
+    "resuelta": 2
+   },
+   "GPT": {
+    "resuelta": 1
+   }
+  },
+  "LEY-29158": {
+   "CL": {
+    "no_resoluble": 4
+   },
+   "GPT": {
+    "no_resoluble": 3
+   }
+  },
+  "L27806": {
+   "CL": {
+    "resuelta": 4
+   },
+   "GPT": {
+    "resuelta": 2
+   }
+  },
+  "DS-016-2019-MIMP": {
+   "GPT": {
+    "no_resoluble": 3
+   }
+  },
+  "DL-1232": {
+   "GPT": {
+    "no_resoluble": 3
+   }
+  },
+  "RIRP": {
+   "GPT": {
+    "resuelta": 3
+   },
+   "CL": {
+    "resuelta": 1
+   }
+  },
+  "LEY-30057": {
+   "GPT": {
+    "no_resoluble": 3
+   },
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "DL-776": {
+   "GPT": {
+    "no_resoluble": 3
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LCTS": {
+   "CL": {
+    "resuelta": 3
+   },
+   "GPT": {
+    "resuelta": 2
+   }
+  },
+  "LEY-27942": {
+   "CL": {
+    "no_resoluble": 3
+   }
+  },
+  "DS-007-2019-JUS": {
+   "CL": {
+    "no_resoluble": 3
+   }
+  },
+  "L27584": {
+   "CL": {
+    "resuelta": 3
+   },
+   "GPT": {
+    "resuelta": 2
+   }
+  },
+  "LOPJ": {
+   "CL": {
+    "resuelta": 3
+   },
+   "GPT": {
+    "resuelta": 2
+   }
+  },
+  "LEY-30111": {
+   "CL": {
+    "no_resoluble": 3
+   }
+  },
+  "LEY-31112": {
+   "CL": {
+    "no_resoluble": 3
+   },
+   "GPT": {
+    "no_resoluble": 2
+   }
+  },
+  "L30077": {
+   "CL": {
+    "no_resoluble": 3
+   },
+   "GPT": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-31988": {
+   "CL": {
+    "no_resoluble": 3
+   }
+  },
+  "CRPA": {
+   "GPT": {
+    "resuelta": 2
+   },
+   "CL": {
+    "resuelta": 2
+   }
+  },
+  "L26872": {
+   "GPT": {
+    "resuelta": 2
+   },
+   "CL": {
+    "resuelta": 2
+   }
+  },
+  "LEY-26497": {
+   "GPT": {
+    "no_resoluble": 2
+   },
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "LEY-26300": {
+   "GPT": {
+    "no_resoluble": 2
+   },
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "DL-1297": {
+   "GPT": {
+    "no_resoluble": 2
+   }
+  },
+  "DS-010-2016-JUS": {
+   "GPT": {
+    "no_resoluble": 2
+   }
+  },
+  "LEY-32377": {
+   "GPT": {
+    "no_resoluble": 2
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-25129": {
+   "GPT": {
+    "no_resoluble": 2
+   },
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "CPMP": {
+   "CL": {
+    "resuelta": 2
+   }
+  },
+  "DS-002-2018-MIMP": {
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "LEY-30862": {
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "L27333": {
+   "CL": {
+    "resuelta": 2
+   },
+   "GPT": {
+    "resuelta": 1
+   }
+  },
+  "DS-179-2004-EF": {
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "LEY-26639": {
+   "CL": {
+    "no_resoluble": 2
+   },
+   "GPT": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-28301": {
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "DS-055-99-EF": {
+   "CL": {
+    "no_resoluble": 2
+   }
+  },
+  "LEY-29824": {
+   "GPT": {
+    "no_resoluble": 1
+   }
+  },
+  "DS-003-2008-TR": {
+   "GPT": {
+    "no_resoluble": 1
+   }
+  },
+  "DL-1323": {
+   "GPT": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-27891": {
+   "GPT": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-30403": {
+   "GPT": {
+    "no_resoluble": 1
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "L30424": {
+   "GPT": {
+    "resuelta": 1
+   },
+   "CL": {
+    "resuelta": 1
+   }
+  },
+  "LEY-32138": {
+   "GPT": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-29785": {
+   "GPT": {
+    "no_resoluble": 1
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DL-713": {
+   "GPT": {
+    "no_resoluble": 1
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DL-892": {
+   "GPT": {
+    "no_resoluble": 1
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-27735": {
+   "GPT": {
+    "no_resoluble": 1
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-30313": {
+   "GPT": {
+    "no_resoluble": 1
+   },
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-27755": {
+   "GPT": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-29783": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-26842": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DS-005-2002-TR": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DS-042-2024-PCM": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-30076": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-29038": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "CPPEN40": {
+   "CL": {
+    "resuelta": 1
+   }
+  },
+  "LEY-32228": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DL-757": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DS-039-2021-PCM": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-27840": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "L27157": {
+   "CL": {
+    "resuelta": 1
+   }
+  },
+  "LEY-27269": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-26481": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DL1071": {
+   "CL": {
+    "resuelta": 1
+   }
+  },
+  "DL-1023": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DS-040-2014-PCM": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DS-005-90-PCM": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "LEY-27332": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  },
+  "DS-001-96-TR": {
+   "CL": {
+    "no_resoluble": 1
+   }
+  }
+ }
+}

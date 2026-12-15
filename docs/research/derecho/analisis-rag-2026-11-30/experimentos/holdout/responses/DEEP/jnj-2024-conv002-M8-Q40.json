@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q40",
+ "text": "Respuesta: A\n\n**Tipo aplicable.** Los hechos son del 18/01/2023, antes de que la Ley 31676 modificara el art. 381 (27/01/2023). Según el enunciado, la versión anterior preveía solo 60 a 120 días-multa. Su segundo párrafo sancionaba a quien acepta el cargo \"con las mismas penas\". En un delito de encuentro, Raúl y Luis responden por igual. El texto de esa versión anterior lo tomo del enunciado, no lo verifiqué en las fuentes.\n\n**Origen de la inhabilitación.** El art. 426 CP, vigente en enero de 2023 tras la Ley 31178, dispone que los delitos de los capítulos II y III del Título XVIII \"que no contemplan la pena de inhabilitación, son sancionados, además, conforme a los incisos 1, 2, 4 y 8 del artículo 36. La inhabilitación en este caso es de uno a cinco años\". El art. 381 está en el Capítulo II y no prevé inhabilitación, así que esta se impone por el art. 426.\n\n**Naturaleza principal y conjunta.** El Acuerdo Plenario 2-2008/CJ-116 distingue las dos clases así:\n- La inhabilitación principal es autónoma, está fijada en el tipo legal y puede imponerse conjuntamente con la pena privativa de libertad o con la multa.\n- La accesoria no tiene existencia propia, solo acompaña a una pena principal y depende del art. 39 CP, es decir, del abuso de cargo o la violación de un deber inherente a la función pública. Se extiende por igual tiempo que esa pena principal.\n\nEl art. 426 fija a la inhabilitación una duración propia de uno a cinco años y la llama \"principal\" en su segundo párrafo. Por eso funciona como pena principal conjunta con la multa, no como accesoria del art. 39. Además, el art. 426 se aplica al delito, no al sujeto, y alcanza a Raúl y a Luis.\n\n**Descarte de las demás.** B excluye a Luis sin fundamento. C y D la califican de accesoria, o de accesoria solo para Luis, cuando es principal para ambos.\n\nLos análisis previos A y B coinciden en C, pero parten de que el art. 426 establece una inhabilitación accesoria. Esa premisa contradice el texto del artículo y el Acuerdo Plenario 2-2008.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 426 Código Penal inhabilitación principal conjunta delitos cometidos por funcionarios públicos que no contemplan la pena de inhabilitación"
+   },
+   "chars": 7834
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "nombramiento o aceptación ilegal artículo 381 delito de encuentro inhabilitación"
+   },
+   "chars": 7681
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2163,
+  "cache_creation_input_tokens": 24401,
+  "cache_read_input_tokens": 16827
+ },
+ "usd": 0.043,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

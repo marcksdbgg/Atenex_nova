@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q14",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento normativo:** Código Penal peruano, Título XIX \"Delitos contra la Fe Pública\", en especial el **artículo 427** (falsificación de documentos) y, de forma complementaria, el **artículo 428** (falsedad ideológica).\n\n**Justificación:**\n\n- El art. 427 sanciona a quien hace, en todo o en parte, un documento falso o **adultera uno verdadero** que pueda dar origen a un derecho u obligación o servir para probar un hecho, con el propósito de usarlo. Lo decisivo es, por tanto, que la alteración sea **idónea para producir efectos jurídicos** (valor probatorio o capacidad de generar derechos u obligaciones) y, con ello, **lesionar o poner en peligro la fe pública**, que es la confianza colectiva en la autenticidad y veracidad de los documentos. Por eso la alternativa C es la correcta.\n- **B es incorrecta:** la norma exige que del uso \"pueda resultar algún perjuicio\". Basta un **perjuicio potencial**, no uno económico efectivo. Así lo entiende la doctrina y la jurisprudencia de la Corte Suprema.\n- **A es incorrecta:** que el documento se presente ante una entidad pública es una circunstancia de uso, no el núcleo del injusto. La falsificación puede configurarse aunque el documento se use ante particulares.\n- **D es incorrecta:** la firma de un funcionario no es un elemento típico. Solo sirve para distinguir el documento público del privado, distinción que afecta la pena, no la existencia del delito.\n\nSi la falsedad consistió en insertar declaraciones falsas en un instrumento público (y no en alterar materialmente el documento), el análisis se haría bajo el art. 428 (falsedad ideológica). En ese caso también rige el mismo criterio de idoneidad para probar hechos y causar un perjuicio potencial.",
+ "usage": {
+  "input_tokens": 355,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 880,
+  "output_tokens_details": {
+   "thinking_tokens": 214
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 214,
+ "stop_reason": "end_turn"
+}

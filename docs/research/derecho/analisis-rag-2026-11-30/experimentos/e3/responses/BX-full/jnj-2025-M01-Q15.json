@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-M01-Q15",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 85, inciso 2 del TUO del Código Procesal Civil exige que las pretensiones acumuladas \"no sean contrarias entre sí, salvo que sean propuestas en forma subordinada o alternativa\" [a1]. El texto se repite en [p3] y [p5].\n\nEl artículo 87 del mismo Código precisa ambas formas. La acumulación es subordinada cuando la pretensión queda sujeta a la eventualidad de que la principal sea desestimada. Es alternativa cuando el demandado elige cuál de las pretensiones va a cumplir [p8].\n\nLas demás alternativas no figuran como excepción en la norma. Plantearlas de forma simultánea, en días diferentes o renunciando a una no hace compatibles pretensiones que son contrarias [a1].",
+ "usage": {
+  "input_tokens": 13308,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 280,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q08",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La persecutoriedad (*ius persequendi*) es la característica de los derechos reales por la cual su titular puede seguir el bien y reclamarlo de quien lo tenga, sea quien sea y a cualquier título. La pretensión reivindicatoria expresa exactamente eso. El propietario no poseedor recupera el bien de manos del poseedor no propietario, aunque el bien haya pasado a un tercero.\n\n- **Código Civil, art. 923:** define la propiedad como el poder jurídico que permite usar, disfrutar, disponer y **reivindicar** un bien.\n- **Código Civil, art. 927:** regula la acción reivindicatoria, que es imprescriptible y no procede contra quien adquirió el bien por prescripción.\n\nLa oponibilidad *erga omnes* (opción A) es la característica de la que parte la reivindicación. Sin embargo, lo que esta pretensión plasma de manera específica es el poder de perseguir el bien. La opción D (inmediatez) se refiere a la relación directa entre la persona y la cosa, sin intermediarios. Las opciones C y E no corresponden a la reivindicación.\n\nEsta elección se basa en la doctrina, no en un texto legal que enumere las características de los derechos reales. Los artículos citados regulan la reivindicación, pero no la vinculan expresamente con la persecutoriedad.",
+ "usage": {
+  "input_tokens": 233,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 883,
+  "output_tokens_details": {
+   "thinking_tokens": 402
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 402,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q18",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa B reproduce casi literalmente el tercer párrafo del artículo 83 de la LGS: «Puede concederse a determinadas acciones el derecho a un rendimiento máximo, mínimo o fijo, acumulable o no, siempre sujeto a la existencia de utilidades distribuibles» [p1][p4].\n\nLas demás alternativas son incorrectas:\n- **A:** el artículo 82 dice que las acciones dan derecho a un voto «con la excepción prevista en el artículo 164 y las demás contempladas en la presente Ley». Por eso no es cierto que lo den «en todos los casos». Las acciones sin derecho a voto de los artículos 94 y 97 son una de esas excepciones [a5][a3].\n- **C:** el artículo 88 establece que todas las acciones de una clase gozan de los mismos derechos y tienen a su cargo las mismas obligaciones [a2].\n- **D:** es incorrecta porque B sí es correcta.",
+ "usage": {
+  "input_tokens": 14036,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 344,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

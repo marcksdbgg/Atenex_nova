@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q09",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEn el Código Civil peruano de 1984, el Libro II regula el acto jurídico y distingue dos formas de invalidez:\n\n- **Nulidad (art. 219 CC):** el acto es nulo cuando falta la manifestación de voluntad del agente, cuando el agente es absolutamente incapaz, cuando su objeto es física o jurídicamente imposible o indeterminable, cuando su fin es ilícito, cuando adolece de simulación absoluta, cuando no reviste la forma prescrita bajo sanción de nulidad, cuando la ley lo declara nulo, o cuando es contrario a las leyes que interesan al orden público o a las buenas costumbres (art. V del Título Preliminar). Es un defecto grave y estructural que afecta el acto desde su origen. Puede ser alegada por quienes tengan interés o por el Ministerio Público, el juez puede declararla de oficio cuando resulte manifiesta (art. 220), y no es susceptible de confirmación.\n\n- **Anulabilidad (art. 221 CC):** el acto es anulable por incapacidad relativa del agente, por vicios de la voluntad (error, dolo, violencia o intimidación), por simulación relativa cuando el acto real perjudica el derecho de tercero, o cuando la ley lo declara anulable. El acto produce efectos hasta que se declara judicialmente su anulación (art. 222). Solo pueden alegarla las personas en cuyo beneficio la establece la ley, no puede ser declarada de oficio y es susceptible de confirmación (arts. 230 y ss.), además de estar sujeta a un plazo de caducidad de dos años (art. 2001, inc. 4).\n\n**Descarte de las demás alternativas:**\n- A) Falsa: ambas instituciones se aplican a todo acto jurídico, sea unilateral o plurilateral.\n- B) Invertida: la nulidad protege el orden público o intereses generales, y la anulabilidad protege intereses particulares.\n- D) Falsa: el Código regula por separado sus causales, legitimación, efectos, confirmación y plazos.\n\nLa alternativa C es la que describe correctamente la distinción esencial.",
+ "usage": {
+  "input_tokens": 333,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 758,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q14",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** La Certificación Compendiosa es una forma de publicidad formal. El Reglamento del Servicio de Publicidad Registral (Resolución N.° 281-2015-SUNARP/SN) establece un trámite previo cuando el usuario considera que la publicidad expedida es poco clara, incompleta o no corresponde a lo solicitado. Debe pedir la aclaración o rectificación al mismo funcionario (certificador) que la expidió. Esa solicitud es la vía ordinaria para corregir una publicidad formal.\n\nSi el usuario apela directamente sin haber pedido antes esa aclaración, el Tribunal Registral declara improcedente la apelación. Luego deriva el escrito al certificador para que se pronuncie sobre la aclaración, como indica la alternativa D.\n\nNo puedo confirmar el número exacto del artículo del Reglamento del Servicio de Publicidad Registral. Lo que sí sustenta con seguridad la respuesta es el mecanismo de aclaración previa y la remisión al certificador.\n\nLas demás alternativas no se sostienen:\n- **A y B:** el Tribunal no declara fundada una apelación ni aclara él mismo el certificado, porque esa función corresponde al certificador.\n- **C:** la apelación no es procedente al no haberse agotado la aclaración previa.\n- **E:** no existe cosa decidida administrativa, pues la vía administrativa registral no se ha agotado.",
+ "usage": {
+  "input_tokens": 630,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1647,
+  "output_tokens_details": {
+   "thinking_tokens": 1141
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1141,
+ "stop_reason": "end_turn"
+}

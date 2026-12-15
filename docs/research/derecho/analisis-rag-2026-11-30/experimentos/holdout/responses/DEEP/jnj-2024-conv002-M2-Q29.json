@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q29",
+ "text": "Respuesta: B\n\nLa trata de personas agravada está en el art. 129-B del Código Penal. La Ley 31146 reubicó allí el antiguo art. 153-A, y yo consulté el texto vigente en la herramienta. Ese artículo prevé dos supuestos que interesan aquí:\n\n- **Primer párrafo (pena de 12 a 20 años), inciso 6:** \"El hecho es cometido por dos o más personas\".\n- **Segundo párrafo (pena no menor de 25 años), inciso 3:** \"El agente es parte de una organización criminal\".\n\nCon esto, las alternativas se resuelven así:\n\n- **C y D** son falsas, porque el tipo sí agrava la pena cuando el agente integra una organización criminal. La D tampoco se sostiene en cuanto a la banda criminal: el art. 129-B no menciona esa figura. La banda es el tipo autónomo del art. 317-B, y el Acuerdo Plenario 6-2019/CIJ-116 solo la cita al tratar los concursos con delitos de explotación sexual.\n- **A** es falsa, porque la pluralidad simple exige \"dos o más\" personas. La cifra de \"tres o más\" pertenece al concepto de organización criminal del art. 317.2, no a la agravante de pluralidad de agentes del art. 129-B.\n- **B** coincide con el texto de ambos supuestos.\n\nFuente: Código Penal, art. 129-B, incs. 6 y 3 del segundo párrafo, según texto modificado por las Leyes 28950 y 31146.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "129-B"
+   },
+   "chars": 1596
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "trata de personas agravantes \"el agente es parte de una organización criminal\" \"dos o más personas\" artículo 129-B"
+   },
+   "chars": 7872
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 708,
+  "cache_creation_input_tokens": 21016,
+  "cache_read_input_tokens": 16819
+ },
+ "usd": 0.0315,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q44",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\nLa afirmación B es incorrecta. La Ley General de Sociedades (Ley N.º 26887) no exige que los socios de una sociedad colectiva sean solo personas naturales. Una persona jurídica también puede ser socia. Además, el término «titular» corresponde a la Empresa Individual de Responsabilidad Limitada (Decreto Ley N.º 21621, art. 4), que sí solo admite personas naturales. No corresponde a una sociedad colectiva, que exige pluralidad de socios (art. 4 de la LGS).\n\nRevisión de las demás alternativas:\n\n- **A) Correcta.** El art. 265 de la LGS establece que los socios responden en forma solidaria e ilimitada por las obligaciones sociales. Un pacto en contrario no surte efecto frente a terceros.\n- **D) Correcta.** El art. 271 de la LGS dispone que las participaciones no pueden transmitirse sin el consentimiento de los demás socios.\n- **C) También tiene una imprecisión.** El art. 270 de la LGS señala que, salvo régimen distinto en el pacto social, la administración corresponde *separada e individualmente* a cada socio, no a todos conjuntamente. Aun así, el error central y deliberado del enunciado es la alternativa B, por lo que la elijo como respuesta.",
+ "usage": {
+  "input_tokens": 345,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1291,
+  "output_tokens_details": {
+   "thinking_tokens": 829
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 829,
+ "stop_reason": "end_turn"
+}

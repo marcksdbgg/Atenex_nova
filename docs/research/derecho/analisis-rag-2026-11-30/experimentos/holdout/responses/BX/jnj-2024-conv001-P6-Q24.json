@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q24",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n- El inmueble se compró por contrato privado el 14/07/1999, antes del matrimonio (16/08/1999). La escritura pública solo formalizó esa compra. La causa de adquisición precedió al régimen de gananciales, así que el bien es propio de Mario según el art. 302 inc. 2 [a2].\n- El alquiler es un fruto civil, porque el bien lo produce como consecuencia de una relación jurídica (art. 891) [a3].\n- El art. 310 dispone que son bienes sociales «los frutos y productos de todos los bienes propios y de la sociedad». Por tanto, las rentas del inmueble propio de Mario son gananciales, pertenecen a la sociedad conyugal y corresponden a ambos cónyuges [a1].\n\nLas demás alternativas son incorrectas:\n- A y C son falsas porque el principio de que lo accesorio sigue la suerte de lo principal no se aplica aquí, ya que el art. 310 establece expresamente la calidad social de los frutos de bienes propios [a1].\n- D es falsa porque, al ser bienes sociales, su disposición exige la intervención de ambos cónyuges (art. 315) [a4].",
+ "usage": {
+  "input_tokens": 13528,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 586,
+  "output_tokens_details": {
+   "thinking_tokens": 174
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 174,
+ "stop_reason": "end_turn"
+}

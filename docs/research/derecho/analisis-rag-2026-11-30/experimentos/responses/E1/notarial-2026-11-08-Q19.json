@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q19",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento (Código Civil peruano):**\n\n- **B es correcta.** Transigir implica disponer de derechos. El art. 1305 exige capacidad para disponer de los derechos que se comprometen. Por eso, quien actúa como apoderado de la empresa necesita facultades expresas para transigir. En esa línea, el art. 156 CC exige poder especial para los actos de disposición, y el art. 155 CC aclara que el poder general no los comprende. Es lo que deben verificar las partes. No tengo plena certeza de que el art. 1305 sea la numeración exacta de la exigencia de capacidad.\n- **A es incorrecta.** La transacción que evita un pleito solo requiere constar por escrito (art. 1304 CC). No se exige legalización notarial.\n- **C es incorrecta.** La presentación al juez mediante escrito solo corresponde cuando se transige para finalizar un proceso ya iniciado (art. 1304 CC). Aquí se busca evitarlo, por lo que no hace falta aprobación judicial.\n- **D es incorrecta.** El art. 1302 CC, segundo párrafo, permite que las partes, mediante la transacción, creen, regulen, modifiquen o extingan relaciones jurídicas distintas de las que fueron objeto de la controversia. Por tanto, no es obligatorio que solo contenga relaciones propias de esta.",
+ "usage": {
+  "input_tokens": 389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1883,
+  "output_tokens_details": {
+   "thinking_tokens": 1400
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1400,
+ "stop_reason": "end_turn"
+}

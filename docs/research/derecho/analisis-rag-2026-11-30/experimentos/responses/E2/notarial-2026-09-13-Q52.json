@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q52",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La medida es inconstitucional porque supera el plazo máximo que fija el **artículo 127 de la Constitución Política del Perú de 1993**. Este artículo dispone:\n\n- **No hay ministros interinos.**\n- El Presidente de la República puede encomendar a un ministro que, **conservando su propia cartera**, se encargue de otra **por impedimento del titular** (por ejemplo, una enfermedad).\n- Ese encargo **no puede prolongarse por más de treinta días** ni transmitirse a otros ministros.\n\nPor tanto, un encargo de 45 días excede el límite constitucional.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A)** Es incorrecta, porque la Constitución sí fija un límite temporal (30 días).\n- **C)** Es incorrecta, porque la norma no prevé que el Congreso autorice ampliar el plazo. Es una facultad del Presidente, sujeta al límite de 30 días.\n- **D)** Es incorrecta, porque el encargo corresponde al Presidente de la República, no al Consejo de Ministros.\n\nHasta donde tengo conocimiento, la reforma constitucional de 2024 que restableció la bicameralidad (Ley 31988) no modificó el artículo 127, por lo que la regla seguiría vigente a la fecha del examen.",
+ "usage": {
+  "input_tokens": 270,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 647,
+  "output_tokens_details": {
+   "thinking_tokens": 177
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 177,
+ "stop_reason": "end_turn"
+}

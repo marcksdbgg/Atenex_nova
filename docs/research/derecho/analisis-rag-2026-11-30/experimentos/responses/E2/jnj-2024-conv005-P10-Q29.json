@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q29",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación**\n\n- **Vía y competencia.** La rectificación de partidas es un asunto no contencioso (art. 749, inc. 7, del Código Procesal Civil). Su conocimiento corresponde al Juez de Paz Letrado (art. 750 CPC). Se tramita según el subcapítulo específico de rectificación de partidas (arts. 826 y ss. CPC).\n\n- **Objeto de verificación.** Este proceso solo sirve para corregir un error u omisión en un dato de la partida, en este caso la fecha de nacimiento. Por eso, lo que el juez debe verificar es que el error exista y esté acreditado. Las pruebas deben generar certeza sobre el dato verdadero (art. 188 CPC). Aquí son idóneas:\n  - el certificado del hospital (certificado de nacido vivo), como prueba documental principal;\n  - los testimonios de los familiares, como prueba complementaria.\n\n- **Formalidades.** La solicitud debe adjuntar la partida cuya rectificación se pide y los medios probatorios. Además, debe cumplir los requisitos y la publicidad que exige la ley (arts. 751 y 826 y ss. CPC).\n\n**Por qué se descartan las demás alternativas**\n\n- **B:** la opinión de la escuela no es un requisito legal ni determina si el dato registral es verdadero.\n- **C:** la existencia de solicitudes anteriores no es un presupuesto de procedencia.\n- **D:** el perjuicio social de la niña explica el interés en pedir la corrección, pero no es lo que el juez verifica. Lo determinante es la prueba de la fecha real de nacimiento.",
+ "usage": {
+  "input_tokens": 574,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1220,
+  "output_tokens_details": {
+   "thinking_tokens": 644
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 644,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q16",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** Según la Ley de Títulos Valores (Ley N.° 27287), los títulos valores son formales. Para tener ese carácter deben cumplir los requisitos esenciales que la ley fija para cada uno (art. 4). El art. 119 enumera los requisitos esenciales de la letra de cambio, y entre ellos está la firma del girador. Sin esa firma el documento no llega a nacer como letra de cambio. No es un título valor, no tiene mérito ejecutivo cambiario y no da acción cambiaria. Esto no impide que el acto subyacente que dio origen al documento pueda reclamarse por la vía ordinaria o por otra vía que corresponda.\n\nLas demás alternativas son incorrectas por estas razones:\n- **A)** La firma del aceptante no convalida la omisión de un requisito esencial del girador.\n- **C)** El título en blanco o incompleto del art. 10 solo puede completarse conforme a los acuerdos del obligado. Además, la firma del girador es la que origina la letra y no puede suplirla el tenedor.\n- **D)** La ley no prevé conversión automática de una letra de cambio en pagaré. Son títulos distintos, con requisitos propios.\n\nNo he podido verificar el numeral exacto de cada artículo, así que conviene confirmarlo en el texto de la ley.",
+ "usage": {
+  "input_tokens": 534,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1677,
+  "output_tokens_details": {
+   "thinking_tokens": 1210
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1210,
+ "stop_reason": "end_turn"
+}

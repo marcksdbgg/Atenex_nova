@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q48",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Fundamento:** Ley N.° 27287, Ley de Títulos Valores, artículo 224.\n\n- **D (correcta):** Según el art. 224.1, el endoso conjunto del certificado de depósito y del warrant transfiere la plena propiedad de los bienes depositados. Eso equivale a su libre disposición, porque no queda ningún gravamen prendario separado.\n- **A (incorrecta):** Atribuye al certificado de depósito los efectos que corresponden al warrant. El art. 224.3 dispone que el endoso del certificado de depósito separado del warrant transfiere la propiedad de los bienes, con la limitación derivada de la prenda. Transferir el derecho de prenda y el crédito es efecto del endoso del warrant (art. 224.4).\n- **B (incorrecta):** El primer endoso del warrant separado no transfiere la propiedad. Conforme al art. 224.2, confiere al endosatario el derecho de prenda sobre los bienes depositados, en garantía del crédito señalado en ese endoso. La propiedad gravada con prenda se transmite con el endoso del certificado de depósito (art. 224.3).\n- **C (incorrecta):** La prenda se constituye con el primer endoso del warrant (art. 224.2). Los endosos posteriores no constituyen una nueva prenda; solo transfieren la prenda ya constituida y el crédito incorporado en el título (art. 224.4).",
+ "usage": {
+  "input_tokens": 430,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 831,
+  "output_tokens_details": {
+   "thinking_tokens": 330
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 330,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q33",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nEl GAFI describe el lavado de activos como un proceso en tres fases. Esta tipología la ha recogido la doctrina y la jurisprudencia peruana, en especial el **Acuerdo Plenario N.º 3-2010/CJ-116** (fundamento 9 y siguientes):\n\n1. **Colocación:** el dinero o los bienes de origen ilícito ingresan al sistema financiero o económico, por ejemplo mediante depósitos fraccionados o compra de bienes.\n2. **Ensombrecimiento (también llamado intercalación o estratificación):** se realizan múltiples operaciones para ocultar el origen ilícito y cortar el rastro documental (transferencias, operaciones con sociedades de fachada, etc.).\n3. **Integración:** los activos, ya con apariencia legítima, se reincorporan a la economía formal como si procedieran de fuentes lícitas.\n\nLa alternativa A describe solo dos fases, y las alternativas B y C omiten la fase inicial de colocación. Por eso solo la D recoge el modelo completo.\n\n**Base normativa:** el **Decreto Legislativo N.º 1106**, de lucha eficaz contra el lavado de activos y otros delitos relacionados con la minería ilegal y el crimen organizado, tipifica conductas que corresponden a estas fases:\n\n- **Art. 1:** actos de conversión y transferencia, vinculados a la colocación y el ensombrecimiento.\n- **Art. 2:** actos de ocultamiento y tenencia, vinculados al ensombrecimiento y la integración.\n- **Art. 3:** transporte y traslado de dinero o títulos valores de origen ilícito.\n- **Art. 10:** consagra la autonomía del delito.",
+ "usage": {
+  "input_tokens": 319,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 783,
+  "output_tokens_details": {
+   "thinking_tokens": 171
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 171,
+ "stop_reason": "end_turn"
+}

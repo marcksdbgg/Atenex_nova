@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El domicilio es inviolable. Nadie puede ingresar ni hacer registros sin autorización de quien lo habita o sin mandato judicial, salvo flagrante delito o muy grave peligro de su perpetración (Const. art. 2.9) [a1].\n- Fuera de flagrancia o peligro inminente, el allanamiento y registro de casas de negocio, dependencias cerradas o cualquier otro lugar cerrado lo solicita el Fiscal y lo autoriza el juez (CPP art. 214.1). La solicitud debe indicar el lugar, la finalidad y las diligencias a practicar (art. 214.2) [a2].\n- En el caso, los policías rompieron el portón de los almacenes de Iván, que es un tercero. Los vehículos estaban guardados y no se cometía delito en ese lugar, de modo que no había flagrancia ni peligro inminente. Faltó entonces la orden judicial previa, por lo que el allanamiento no es válido [a1][a2].\n- Para la incautación, si el tenedor se niega a entregar el bien, el Fiscal debe pedir al Juez de la Investigación Preparatoria la incautación o exhibición forzosa (CPP art. 218.1). La Policía solo actúa sin orden en flagrancia o peligro inminente, y luego se requiere resolución confirmatoria (art. 218.2) [a3].\n- A) y B) son incorrectas porque la utilidad para la investigación o el vínculo del bien con el delito no sustituyen la autorización judicial [a1][a2].\n- D) es incorrecta porque un vehículo usado para transportar la droga sí es instrumento del delito (*instrumenta scaeleris*), y el defecto está en el procedimiento, no en la naturaleza del bien [p9][p20].",
+ "usage": {
+  "input_tokens": 15789,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 938,
+  "output_tokens_details": {
+   "thinking_tokens": 315
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 315,
+ "stop_reason": "end_turn"
+}

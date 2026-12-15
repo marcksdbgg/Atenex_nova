@@ -1,0 +1,45 @@
+{
+ "case_id": "jnj-2024-conv001-P3-Q22",
+ "text": "Respuesta: C\n\n**Punto decisivo.** El artículo 232 del Código Penal, según la Ley 31775, solo sanciona participar en un acuerdo o práctica anticompetitiva sujeto a una «prohibición absoluta» del D. Leg. 1034, es decir, los cárteles. El texto del artículo no exige opinión ni dictamen de ninguna comisión de Indecopi como elemento del tipo ni para sancionar.\n\n**Lo que sí exige la Ley 31775.**\n- Incorpora el numeral 36.4 al artículo 36 del D. Leg. 1034. Indecopi u Osiptel deben comunicar al Ministerio Público, en 5 días hábiles, la resolución firme sobre la existencia del cártel.\n- Su Segunda Disposición Complementaria Final dispone que el Ministerio Público inicia la investigación preparatoria cuando toma conocimiento de esa resolución.\n- Esa resolución proviene de la autoridad de libre competencia (Comisión de Defensa de la Libre Competencia), no de la Comisión de Protección del Consumidor. Esta última aplica el Código de Protección y Defensa del Consumidor y no es la autoridad competente en conductas anticompetitivas. Por eso no puede exigirse su opinión.\n- Además, la resolución firme del numeral 36.4 es un requisito para iniciar la investigación preparatoria, no una opinión vinculante que determine la responsabilidad penal.\n\n**Valoración de la prueba.** Una opinión técnica de Indecopi, incluida la de esa comisión, sería un elemento de prueba más. El juez la valora con las reglas de la lógica, la ciencia y las máximas de la experiencia (art. 158.1 CPP). No es imprescindible ni vinculante.\n\n**Descarte de las demás alternativas.**\n- A y B suponen una opinión obligatoria o vinculante que el tipo penal no prevé.\n- D es incorrecta porque la actuación administrativa sí tiene relevancia penal. La propia Ley 31775 vincula el inicio de la investigación a una resolución de Indecopi, y una opinión técnica puede servir como prueba.\n\n**Salvedad.** Mi elección de C descansa en que la pregunta nombra a la Comisión de Protección del Consumidor. Si hubiera nombrado a la Comisión de Defensa de la Libre Competencia, su resolución firme sí sería condición previa para la investigación penal. Además, los hechos descritos (abuso de posición de dominio) no encajan en el tipo vigente, que solo cubre cárteles.\n\n**Fuentes:** Código Penal, art. 232 (Ley 31775); Ley 31775, art. 2 (numeral 36.4 del art. 36 del D. Leg. 1034) y Segunda DCF; CPP, art. 158.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31775 abuso de poder económico investigación preparatoria resolución INDECOPI artículo 36.4 Decreto Legislativo 1034"
+   },
+   "chars": 7496
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L31775",
+    "numero": "2"
+   },
+   "chars": 64
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito abuso de poder económico artículo 232 pronunciamiento previo INDECOPI prejudicialidad administrativa no es requisito"
+   },
+   "chars": 7671
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31775 numeral 36.4 resolución firme Comisión Defensa de la Libre Competencia Ministerio Público delator reserva identidad"
+   },
+   "chars": 7488
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 4253,
+  "cache_creation_input_tokens": 29362,
+  "cache_read_input_tokens": 36841
+ },
+ "usd": 0.0617,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

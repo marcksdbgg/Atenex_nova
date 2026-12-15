@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q35",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Norma aplicable:** artículo 753 del Código Civil peruano, que dice: *\"La desheredación queda revocada por instituir heredero al desheredado o por declaración expresada en el testamento o en escritura pública. En tal caso, son nulos los actos jurídicos por los que el ascendiente hubiera dispuesto de su porción disponible en favor de otras personas.\"*\n\n- **Por qué D es correcta:** el padre puede revocar la desheredación de Juan, que se basó en el art. 744 inc. 4 (vida deshonrosa o inmoral), mediante una declaración expresa en un testamento o en una escritura pública. Así lo dice literalmente el art. 753.\n\n- **Por qué se descartan las demás:**\n  - **A)** Una carta notarial no es una de las formas que admite el art. 753. La revocación exige testamento o escritura pública.\n  - **B)** Instituir heredero a Juan es una vía válida, pero no la única. Decir que \"debe\" hacerlo excluye indebidamente la declaración expresa en testamento o escritura pública.\n  - **C)** Es imprecisa. La ley no exige una \"forma solemne\" genérica, sino las formas concretas que señala el art. 753.\n\n- **Efecto adicional:** al revocarse la desheredación, son nulos los actos por los que el padre hubiera dispuesto de su porción disponible en favor de otras personas (segunda parte del art. 753).",
+ "usage": {
+  "input_tokens": 383,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 801,
+  "output_tokens_details": {
+   "thinking_tokens": 297
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 297,
+ "stop_reason": "end_turn"
+}

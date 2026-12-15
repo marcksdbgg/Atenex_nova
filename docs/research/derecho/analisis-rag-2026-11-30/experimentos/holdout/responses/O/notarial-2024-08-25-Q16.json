@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q16",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Base normativa:** Decreto Ley N.º 21621, Ley de la Empresa Individual de Responsabilidad Limitada.\n\n- **Art. 22:** el capital de la EIRL está constituido por aportes en **dinero y/o bienes muebles o inmuebles** del titular.\n  - **I. Suma de dinero:** es aporte dinerario. Procede.\n  - **III. Derecho de patente:** es un bien mueble (Código Civil, art. 886, que califica como muebles los derechos patrimoniales de autor, de inventor, de patentes y similares). Procede como aporte no dinerario, previa valorización.\n  - **IV. Inmueble con hipoteca:** es un bien inmueble. La hipoteca no impide transferirlo, ya que es un gravamen que sigue al bien. Procede. Su valor de aporte deberá considerar el gravamen.\n- **II. Servicios financieros:** el art. 22 solo admite dinero y bienes. Los servicios no son bienes, así que no pueden integrar el capital de la EIRL. No procede.\n\nPor tanto, son aportables solo I, III y IV.",
+ "usage": {
+  "input_tokens": 280,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 895,
+  "output_tokens_details": {
+   "thinking_tokens": 500
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 500,
+ "stop_reason": "end_turn"
+}

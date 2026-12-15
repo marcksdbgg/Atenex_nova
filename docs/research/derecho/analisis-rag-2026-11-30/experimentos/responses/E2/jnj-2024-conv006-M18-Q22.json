@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q22",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Base normativa.** El proceso inmediato se regula en los arts. 446 a 448 del Código Procesal Penal (D. Leg. 957), modificados por los D. Leg. 1194 y 1307. Su interpretación vinculante está en el **Acuerdo Plenario Extraordinario N.° 2-2016/CIJ-116**. Este acuerdo precisa que el proceso inmediato es una vía de simplificación, legítima solo si se respetan las garantías del debido proceso y el derecho de defensa. Por eso admite que, si durante el juicio inmediato surge un **problema insuperable de incorporación de prueba**, el juez dicte el **auto de transformación del proceso inmediato en proceso común**. Esto es coherente con el art. 447 CPP, que permite al juez rechazar la incoación y ordenar que se siga la vía común cuando no concurren los presupuestos (por ejemplo, la evidencia delictiva).\n\n- **B es incorrecta.** El proceso inmediato no debe continuar \"en todos los casos\". Si desaparecen sus presupuestos o la prueba no puede actuarse válidamente, corresponde reconducirlo al proceso común.\n\n- **C es incorrecta.** El art. 448 CPP faculta al juez de juicio inmediato a pronunciarse en la audiencia única sobre la **constitución de las partes procesales** (por ejemplo, el actor civil), junto con otros aspectos como la admisión de pruebas y las convenciones probatorias.\n\n- **D es incorrecta.** El supuesto de \"prueba evidente\" o \"evidencia delictiva\" del art. 446.1 CPP ha sido ampliamente discutido por la jurisprudencia. El Acuerdo Plenario 2-2016 le dedica un desarrollo específico y exige una evidencia delictiva clara, sin necesidad de mayor investigación. En casos como el planteado (delitos sexuales con versiones contradictorias), esa evidencia suele ser objeto de controversia.",
+ "usage": {
+  "input_tokens": 705,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1218,
+  "output_tokens_details": {
+   "thinking_tokens": 515
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 515,
+ "stop_reason": "end_turn"
+}

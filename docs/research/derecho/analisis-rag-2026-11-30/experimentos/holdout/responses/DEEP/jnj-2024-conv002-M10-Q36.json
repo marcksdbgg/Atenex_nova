@@ -1,0 +1,37 @@
+{
+ "case_id": "jnj-2024-conv002-M10-Q36",
+ "text": "Respuesta: C\n\n**Punto decisivo.** Hay que determinar a título de qué responde cada uno. El gerente actuó sin dolo, por culpa. Leonal, en cambio, no actuó con dolo ni con culpa.\n\n**Norma aplicable.**\n- El art. 304 CP, tanto en su versión original de 2003 como en la vigente, castiga la contaminación ambiental por infracción de leyes, reglamentos o límites máximos permisibles. Su segundo párrafo prevé expresamente la modalidad culposa.\n- El art. 12 CP permite castigar la culpa solo cuando la ley lo dice expresamente, y aquí lo hace.\n- Las muertes por el cianuro encajan además en las formas agravadas del art. 305 CP.\n\n**Por qué el gerente es autor.**\n- Le correspondía el deber de control sobre los efluentes y no verificó que excedían los límites máximos permisibles. Infringió el deber objetivo de cuidado.\n- En el delito imprudente rige un concepto unitario de autor: quien infringe el deber de cuidado y causa el resultado responde como autor (art. 23 CP).\n\n**Por qué no procede B.** El art. 25 CP exige que el cómplice preste auxilio «dolosamente», y la complicidad es accesoria a un hecho principal doloso. No cabe complicidad en un delito culposo. Además, nada indica que Leonal supiera que se superaban los límites.\n\n**Por qué no procede A.** Leonal solo cumplía una tarea rutinaria. No consta que conociera el exceso, ni que le correspondiera verificarlo. Sin dolo ni culpa propios no responde, porque el art. VII del Título Preliminar del CP prohíbe la responsabilidad objetiva.\n\n**Por qué no procede D.** Sí puede determinarse la intervención: la imputación recae en el gerente como autor culposo.\n\n**Límite de esta conclusión.** Depende de que el enunciado no atribuya a Leonal conocimiento ni deber de verificación propios, y el enunciado no lo precisa. Elegí C por ser la lectura que mejor encaja con los datos del caso. La búsqueda en el corpus (Acuerdo Plenario 02.B-2023/CIJ-112 y jurisprudencia sobre homicidio culposo) no trató la intervención delictiva en este supuesto. Por eso la decisión se apoya en el texto de los arts. 12, 23, 25, 304 y 305 CP y en la doctrina general de la autoría en el delito culposo.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito culposo autoría no cabe participación complicidad delito de contaminación ambiental trabajador ejecutor gerente deber de cuidado"
+   },
+   "chars": 7742
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "contaminación ambiental artículo 304 responsabilidad del gerente ambiental y del operario que vierte residuos; prohibición de regreso conducta neutral"
+   },
+   "chars": 7891
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 02.B-2023/CIJ-112 autoría y participación en delitos ambientales gerente trabajador ejecutor responsabilidad"
+   },
+   "chars": 7852
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2427,
+  "cache_creation_input_tokens": 28705,
+  "cache_read_input_tokens": 41302
+ },
+ "usd": 0.0522,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

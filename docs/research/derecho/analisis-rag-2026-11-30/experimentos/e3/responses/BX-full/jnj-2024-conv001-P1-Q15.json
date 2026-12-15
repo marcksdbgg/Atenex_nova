@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q15",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa demanda de reivindicación no puede prosperar, por dos razones. Esto lleva a revocar y declarar infundada la demanda.\n\n1. **Cosa juzgada.** Luisa López ya fue declarada propietaria en un proceso de usucapión que tiene calidad de cosa juzgada. La sentencia de usucapión es título para inscribir la propiedad y cancelar el asiento del antiguo dueño ([p3], art. 952 CC). La propiedad también se disputa por reivindicación (art. 923 CC) [a6], pero esa acción no sirve para desconocer una sentencia firme. Una sentencia firme solo se revisa mediante la nulidad de cosa juzgada fraudulenta ([p7]; art. 178 CPC [a7]). Esa acción se promueve en proceso de conocimiento y dentro de seis meses de ejecutada la sentencia o de que adquirió calidad de cosa juzgada. El agravio que alega la Comunidad (falta de notificación) es precisamente un vicio que se ataca por esa vía.\n\n2. **Prueba insuficiente de la propiedad.** Quien reivindica debe acreditar su dominio. El supuesto \"título\" expedido por la Municipalidad desde tiempos inmemoriales y los recibos de impuestos no prueban propiedad [conocimiento propio]. La demanda de desalojo de 2020 no interrumpe la posesión pacífica ni anula la sentencia ya dictada [p4], [p9].\n\nLas demás alternativas fallan por estas razones:\n- **A:** La sentencia de primera instancia se apoya en la mala fe, pero eso no es suficiente. Hay una sentencia firme de usucapión que no se puede revisar por reivindicación. Aunque la imprescriptibilidad de las tierras comunales (art. 89 Const. [a5]) y el plazo de cinco años sin justo título cuestionarían la usucapión, eso debía alegarse en el propio proceso de usucapión o mediante la nulidad de cosa juzgada.\n- **C:** En un proceso de reivindicación el juez no puede anular otro proceso. Esa nulidad exige una demanda autónoma [a7].\n- **D:** El plazo de prescripción aplicable no resuelve el problema, que es la cosa juzgada y la vía elegida.",
+ "usage": {
+  "input_tokens": 15016,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2320,
+  "output_tokens_details": {
+   "thinking_tokens": 1516
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1516,
+ "stop_reason": "end_turn"
+}

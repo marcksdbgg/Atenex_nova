@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q36",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nLa acción que ejerce María es una acción reivindicatoria (o, según la doctrina, de restitución por invasión). Está amparada en el derecho de propiedad, que es un derecho erga omnes y oponible a terceros.\n\n- **Código Civil peruano, art. 923:** la propiedad es el poder jurídico que permite usar, disfrutar, disponer y reivindicar un bien. El propietario puede reclamar la restitución del bien invadido.\n- **Código Civil, art. 927:** la acción reivindicatoria es imprescriptible y procede contra quien no tiene título para poseer. Su efecto natural es la restitución del bien a su propietario.\n- **Código Civil, art. 1969 (responsabilidad extracontractual):** quien por dolo o culpa causa un daño a otro está obligado a indemnizarlo. Esto sustenta la \"posible compensación por daños\", como el lucro cesante o el daño emergente por la limitación del uso y disfrute.\n- **Código Civil, art. 938 (edificación en terreno parcialmente ajeno):** si se edifica de buena fe en suelo parcialmente ajeno, el dueño del terreno puede pedir que se le pague el valor del terreno invadido, siempre que no se haya opuesto oportunamente y que la edificación no perjudique la estructura. Esta norma depende de la buena fe y de la falta de oposición, circunstancias que el enunciado no menciona. Por eso no se debe imponer como regla general la opción B.\n\nLa opción C es la más adecuada porque la consecuencia principal de la invasión probada con título y levantamiento topográfico es la restitución del terreno al propietario. La indemnización por daños es accesoria y se concede si se prueba el perjuicio.\n\nLas otras opciones son menos adecuadas por estas razones:\n- **A:** la demolición es solo un medio para lograr la restitución. Es una medida más gravosa, y el art. 938 puede limitarla si hay buena fe.\n- **B:** obligar a María a vender su terreno, aunque sea mediante pago, no corresponde al derecho de propiedad. Solo procede en los supuestos excepcionales del art. 938.\n- **D:** otorgar a María derechos de uso sobre la extensión no tiene sustento legal y no restituye su derecho pleno de propiedad.",
+ "usage": {
+  "input_tokens": 571,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 807,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

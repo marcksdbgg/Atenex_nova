@@ -1,0 +1,52 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q30",
+ "text": "Respuesta: B\n\nLa norma que decide es el artículo 43 de la Ley Orgánica del Ministerio Público (D. Leg. 052). Dice que los fiscales «pueden contar con el auxilio de Fiscales Adjuntos en el ejercicio de sus atribuciones cuando las necesidades del cargo lo requieran y según las posibilidades del Pliego Presupuestal correspondiente». Los artículos 44 a 49 fueron derogados por la Ley 30483, y ninguna otra norma que encontré fija un número de adjuntos.\n\n- **Los dos casos del enunciado:** ambos se apoyan en criterios que la ley no prevé. El primero supone una cifra fija de quince adjuntos. El segundo usa el espacio físico del despacho. El criterio legal es la necesidad del cargo, es decir, que el fiscal requiera auxilio para ejercer sus atribuciones, con el límite presupuestal.\n- **B** es la alternativa que más se acerca al texto, porque recoge la necesidad de apoyo para cumplir eficientemente las funciones, que es la «necesidad del cargo». La mención a la «importancia de las decisiones» no aparece en la ley, pero no contradice ese criterio.\n- **A** habla de «vocal superior», término del Poder Judicial y no del Ministerio Público, y de necesidades «específicas» de cada uno, lo que la ley no dice.\n- **C** se parece al límite presupuestal, pero la ley habla de las «posibilidades del Pliego Presupuestal» y no de una «optimización» de recursos del «sistema judicial». Además, «siempre» la vuelve absoluta.\n- **D** repite el criterio del espacio físico, que es justamente el error del segundo caso.\n\nMi elección de B tiene algo de duda. C refleja la otra mitad del artículo 43, el límite presupuestal, y la clave oficial podría apuntar a ella. Me decido por B porque el criterio central del artículo es la necesidad del cargo y C tiene el defecto del «sistema judicial» y del «siempre».",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOMP",
+    "numero": "43"
+   },
+   "chars": 453
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fiscales adjuntos número fiscal superior fiscal provincial necesidades del cargo Pliego Presupuestal"
+   },
+   "chars": 7699
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "número de fiscales adjuntos que puede tener cada fiscal superior, fiscal provincial; criterios para determinar"
+   },
+   "chars": 7819
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fiscal adjunto superior auxilio del fiscal superior necesidades del servicio disponibilidad presupuestal"
+   },
+   "chars": 7738
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Fiscal Superior puede contar con fiscales adjuntos superiores hasta; Fiscal Provincial adjuntos número máximo"
+   },
+   "chars": 7731
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 4396,
+  "cache_creation_input_tokens": 32160,
+  "cache_read_input_tokens": 60433
+ },
+ "usd": 0.0682,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

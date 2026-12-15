@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q35",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** En el Código Civil peruano, la graduación de la culpa en **dolo, culpa inexcusable y culpa leve** es propia del régimen de la **inejecución de obligaciones** (Libro VI, Sección Segunda, Título IX), es decir, de la responsabilidad contractual u obligacional:\n\n- **Art. 1318 CC**: define el dolo (quien deliberadamente no ejecuta la obligación).\n- **Art. 1319 CC**: define la culpa inexcusable (negligencia grave en la ejecución de la obligación).\n- **Art. 1320 CC**: define la culpa leve (omisión de la diligencia ordinaria exigida por la naturaleza de la obligación y las circunstancias de las personas, del tiempo y del lugar).\n- **Art. 1321 CC**: el resarcimiento procede por dolo, culpa inexcusable o culpa leve, y regula el alcance de la indemnización, con limitaciones en caso de culpa leve (solo daño previsible).\n- **Art. 1328 CC**: es nula toda estipulación que excluya o limite la responsabilidad por dolo o culpa inexcusable, mientras que la culpa leve puede ser objeto de pacto de exoneración o limitación.\n\nEn cambio, la responsabilidad extracontractual (Arts. 1969 y 1970 CC) se funda en dolo o culpa (sin distinguir grados, salvo para el caso de la atenuación del Art. 1973 y 1980) o en riesgo, y no maneja esas categorías graduadas como propias. Por ello, la alternativa correcta es la **D**.",
+ "usage": {
+  "input_tokens": 265,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 565,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

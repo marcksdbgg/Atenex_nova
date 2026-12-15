@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M16-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl Fiscal Provincial de Familia solo interviene en las materias que le asigna la ley, y las disputas por propiedad de bienes no están entre ellas.\n\n- El art. 96-A de la LOMP le atribuye intervenir como parte en nulidad de matrimonio, separación de cuerpos y divorcio, y como dictaminador en procesos sobre estado y capacidad de la persona. También le atribuye conciliar en alimentos, tenencia, régimen de visitas y patria potestad, siempre que no se haya iniciado proceso judicial, e intervenir en todos los asuntos del Código de los Niños y Adolescentes y de la normativa sobre violencia familiar [p1][p18]. Las controversias sobre propiedad de bienes son materia patrimonial civil, ajena a esa lista [conocimiento propio].\n- La A queda descartada porque el Reglamento de la Ley 30364 prevé que, en casos de violencia contra niños, niñas y adolescentes, la Fiscalía de Familia participa en la audiencia, y el art. 96-A inc. 4 le asigna los asuntos de violencia familiar [p20][p18].\n- La B y la D son materias de protección de los derechos del niño. El art. 138 del Código de los Niños y Adolescentes le encarga velar por esos derechos y garantías [p6]. El art. 144 lo faculta a intervenir de oficio desde la etapa inicial en todo procedimiento policial y judicial de protección [p5][p17]. El art. 143 le da libre acceso a todo lugar donde se presuma violación de derechos del niño, en especial en casos de riesgo o desprotección familiar [p2][p5]. El desamparo y la negligencia médica hacia menores encajan en esas funciones.",
+ "usage": {
+  "input_tokens": 15125,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 794,
+  "output_tokens_details": {
+   "thinking_tokens": 184
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 184,
+ "stop_reason": "end_turn"
+}

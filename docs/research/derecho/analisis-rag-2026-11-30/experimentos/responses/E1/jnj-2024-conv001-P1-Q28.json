@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q28",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** En el derecho peruano, el sindicato que afilia a la mayoría de los trabajadores del ámbito tiene legitimidad para negociar en representación de todos ellos, sean afiliados o no. Esto se desprende del art. 9 del TUO de la Ley de Relaciones Colectivas de Trabajo (D.S. 010-2003-TR). Ese artículo prevé que, cuando hay varios sindicatos, la representación en la negociación corresponde al que afilie a la mayoría. Si ninguno la tiene, los sindicatos deben actuar conjuntamente. La convención que celebra ese sindicato alcanza a todos los trabajadores del ámbito (art. 9 y art. 34 del TUO, y art. 28 de la Constitución).\n\nPor eso la legitimidad negocial es excluyente: los sindicatos minoritarios no pueden negociar por el conjunto de trabajadores del ámbito.\n\n**Por qué las otras opciones son incorrectas:**\n- **A)** La capacidad negocial es la aptitud general que tiene todo sindicato para negociar. No es exclusiva del mayoritario.\n- **B)** Falsa, porque la condición de mayoritario sí otorga una ventaja legal: la representación de todos los trabajadores del ámbito.\n- **D)** Falsa, porque las cuotas sindicales no se obtienen automáticamente de los no afiliados. Requieren afiliación o autorización, salvo la cuota por beneficio de la negociación, que exige acuerdo o autorización individual.",
+ "usage": {
+  "input_tokens": 536,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1502,
+  "output_tokens_details": {
+   "thinking_tokens": 961
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 961,
+ "stop_reason": "end_turn"
+}

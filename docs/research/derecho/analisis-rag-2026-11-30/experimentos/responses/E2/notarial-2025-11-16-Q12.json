@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q12",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\nEl principio de identidad exige que el deudor cumpla exactamente con la prestación debida y no con otra distinta. El acreedor no está obligado a recibir algo diferente, aunque sea de igual o mayor valor. Se sustenta en el Código Civil peruano:\n\n- **Art. 1132:** \"El acreedor de bien cierto no puede ser obligado a recibir otro, aunque éste sea de mayor valor.\" Aunque está ubicado en las obligaciones de dar, es la expresión clásica del principio y se proyecta al pago en general.\n- **Art. 1220:** el pago se entiende efectuado solo cuando se ha ejecutado la prestación, es decir, la debida.\n- **Art. 1265 (dación en pago):** el pago queda efectuado cuando el acreedor recibe, *con su asentimiento*, una prestación diferente a la debida. Esto confirma, a contrario, que sin ese consentimiento rige la identidad.\n\n**Descarte de las demás alternativas:**\n\n- **A y D:** describen el principio de **integridad**. El acreedor no puede ser obligado a recibir pagos parciales, salvo que la ley o el contrato lo autoricen (art. 1221).\n- **B:** alude a la **oportunidad o tiempo** del pago (arts. 1240 y ss.), no a la identidad.\n- **E:** recoge una excepción a la integridad. Si la deuda tiene una parte líquida y otra ilíquida, puede exigirse el pago de la parte **líquida** sin esperar la liquidación de la otra (art. 1221). Además, la alternativa invierte los términos.",
+ "usage": {
+  "input_tokens": 299,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 718,
+  "output_tokens_details": {
+   "thinking_tokens": 150
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 150,
+ "stop_reason": "end_turn"
+}

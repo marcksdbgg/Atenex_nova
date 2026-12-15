@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q22",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nLa alternativa B reproduce el contenido del **artículo 235 del Código Procesal Civil peruano**, que define como documentos públicos:\n\n1. El otorgado por funcionario público en ejercicio de sus atribuciones.\n2. La escritura pública y demás documentos otorgados ante o por notario público, según la ley de la materia.\n3. Todo aquel documento al que las leyes especiales le atribuyan dicha condición.\n\n(El mismo artículo agrega que la copia del documento público tiene el mismo valor que el original si está certificada por auxiliar jurisdiccional, notario público o fedatario, según corresponda).\n\n**Por qué las demás son incorrectas:**\n\n- **A)** Es falsa. Según el **artículo 245 del CPC**, un documento privado adquiere fecha cierta desde situaciones concretas: el fallecimiento del otorgante, la presentación ante funcionario público, la certificación notarial, entre otras. No la tiene desde su elaboración.\n- **C)** Es falsa. El reconocimiento (**artículos 336 y siguientes del CPC**) está previsto para los **documentos privados**, no para los públicos. Estos últimos gozan de presunción de autenticidad.\n- **D)** Es falsa. El documento privado no equivale automáticamente a uno público. Su eficacia depende del reconocimiento, de que no se discuta su autenticidad o de otra actuación procesal. El documento privado reconocido sí tiene el valor del documento público, conforme al **artículo 245 del CPC** y a las normas sobre reconocimiento.",
+ "usage": {
+  "input_tokens": 370,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 552,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

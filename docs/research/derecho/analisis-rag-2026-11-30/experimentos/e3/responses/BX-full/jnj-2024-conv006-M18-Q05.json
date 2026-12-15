@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q05",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nTechHub Ltd. vendía copias no autorizadas del software \"SoftManage Pro\", que es una obra protegida por el derecho de autor. Esa conducta corresponde al delito del artículo 217 del Código Penal, titulado «Reproducción, difusión, distribución y circulación de la obra sin la autorización del autor».\n\n- El artículo 217 sanciona a quien, sin autorización previa y escrita del autor o titular, distribuye la obra mediante venta, alquiler o préstamo (literal b), o la reproduce o distribuye en mayor número que el autorizado (literal e) [a1].\n- El texto citado es el vigente en 2025, pero en la fecha del examen (21/07/2024) ya tipificaba la distribución no autorizada de la obra [conocimiento propio].\n- La defensa de haber adquirido el programa \"como consumidor\" no sirve. Comprar un ejemplar para uso propio no autoriza a reproducirlo ni a venderlo, porque para ello hace falta autorización escrita del titular [a1].\n- No es plagio (A), porque el artículo 219 exige difundir la obra como propia, atribuyéndose la autoría o atribuyéndola a otro [a3]. Aquí no se dice que TechHub se atribuyera la autoría; solo vendía copias piratas.\n- No es \"robo de propiedad intelectual\" (C), porque esa figura no existe como delito en el Código Penal [conocimiento propio].\n- No es uso indebido de la marca (D). Los hechos no hablan de una marca, y el artículo 222 se refiere a propiedad industrial (patentes, marcas, diseños), no a derecho de autor sobre software [a4].",
+ "usage": {
+  "input_tokens": 15153,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 744,
+  "output_tokens_details": {
+   "thinking_tokens": 161
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 161,
+ "stop_reason": "end_turn"
+}

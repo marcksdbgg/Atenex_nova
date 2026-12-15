@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q39",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El hecho encaja en el **contrabando fraccionado** de la Ley de los Delitos Aduaneros, Ley N.º 28008, **artículo 3**, en el texto modificado por el Decreto Legislativo N.º 1542 (2022). Cito el artículo de memoria, así que conviene verificar su numeración y su texto exacto.\n\n- **Fraccionamiento:** la empresa hizo tres importaciones, una cada dos meses, entre enero y junio de 2023. Todas caen dentro del periodo de acumulación que exige el tipo penal.\n- **Valor:** la suma de las mercancías es S/ 125,000. Supera con holgura las 4 UIT (con la UIT de 2023, S/ 4,950, serían unos S/ 19,800), que es el umbral para configurar el delito en lugar de la infracción administrativa.\n- **Elusión del control aduanero:** consignó destinatarios y direcciones inexistentes en cada envío, usó proveedores distintos y pagó mediante cuentas en el extranjero. Con ello ocultó la identidad del real importador y evadió el control de la aduana.\n\nLas otras opciones no encajan:\n- **A (defraudación de rentas de aduana):** exige declarar ante la aduana con engaño (falsedad en valor, cantidad o clasificación) para pagar menos tributos. Aquí no hubo una declaración regular, sino una evasión del control.\n- **B (receptación aduanera):** la figura de receptación no se denomina \"fraccionada\". Además, la empresa es la importadora, no quien adquiere o recibe mercancía ya ingresada de forma ilícita.\n- **D (tráfico de mercancías prohibidas o restringidas):** los bienes (microprocesadores, tarjetas gráficas, discos SSD y placas base) no son mercancías prohibidas ni restringidas, y esa figura no es \"sistemática\".",
+ "usage": {
+  "input_tokens": 637,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1464,
+  "output_tokens_details": {
+   "thinking_tokens": 800
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 800,
+ "stop_reason": "end_turn"
+}

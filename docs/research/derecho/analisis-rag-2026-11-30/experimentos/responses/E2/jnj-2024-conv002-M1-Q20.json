@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q20",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación**\n\n- **B) Incorrecta.** El artículo 36 de la Constitución Política del Perú de 1993 dice lo contrario: *\"En caso de expulsión, **no** se entrega al asilado al país cuyo gobierno lo persigue.\"* Es la regla de no devolución que protege al asilado.\n- **A) Correcta.** Reproduce el artículo 32 de la Constitución. Este enumera las materias que pueden someterse a referéndum y excluye la supresión o disminución de derechos fundamentales, las normas tributarias y presupuestales y los tratados internacionales en vigor.\n- **C) Correcta.** Corresponde al artículo 35 de la Constitución, modificado por la Ley N.° 30905 (2019). Este establece que el financiamiento de las organizaciones políticas puede ser público y privado, bajo criterios de transparencia y rendición de cuentas.\n- **D) Correcta.** Reproduce el artículo 37 de la Constitución: la extradición la concede el Poder Ejecutivo, previo informe de la Corte Suprema, conforme a la ley, los tratados y el principio de reciprocidad.",
+ "usage": {
+  "input_tokens": 525,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 696,
+  "output_tokens_details": {
+   "thinking_tokens": 292
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 292,
+ "stop_reason": "end_turn"
+}

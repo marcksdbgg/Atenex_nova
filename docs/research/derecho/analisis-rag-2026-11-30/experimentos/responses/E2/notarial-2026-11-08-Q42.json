@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q42",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:** La condición es un hecho futuro e incierto del que depende la eficacia de un acto jurídico. Por su conformidad con el derecho, se clasifica en **lícita** o **ilícita**. Es lícita la que no contraviene normas imperativas, el orden público ni las buenas costumbres. Esta clasificación la recoge el **Código Civil peruano**:\n\n- **Artículo 171:** regula las consecuencias de la condición ilícita. La condición suspensiva ilícita o imposible invalida el acto. La condición resolutoria ilícita o imposible se considera no puesta. Por contraste, solo la condición lícita (y posible) produce sus efectos normales.\n- **Artículo V del Título Preliminar:** es nulo el acto jurídico contrario a las leyes que interesan al orden público o a las buenas costumbres. Este es el parámetro de licitud.\n- **Artículo 140, inciso 4:** exige el fin lícito como requisito de validez del acto jurídico.\n\nLas demás alternativas no corresponden:\n\n- **Suspensiva y resolutoria** (arts. 171 y siguientes) clasifican la condición según su efecto: si posterga el nacimiento de la eficacia del acto o si la extingue.\n- **Negativa** la clasifica según su contenido: si consiste en que algo no ocurra.\n\nNinguna de las tres atiende a la conformidad de la condición con el ordenamiento jurídico.",
+ "usage": {
+  "input_tokens": 232,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 709,
+  "output_tokens_details": {
+   "thinking_tokens": 203
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 203,
+ "stop_reason": "end_turn"
+}

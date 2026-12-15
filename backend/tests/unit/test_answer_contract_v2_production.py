@@ -48,6 +48,9 @@ def test_build_prompt_without_history_is_byte_identical():
         for history in (None, [], [("user", "  ")]):
             again, index = build_prompt(contract, "¿Pregunta?", passages, instruction=instruction, history=history)
             assert again == base and index == base_index
+        if contract is AnswerContract.V3:  # evidence first, question last (tests/unit/test_answer_contract_v3.py)
+            assert base.startswith("TEXTOS:\n[p1] ") and base.endswith("\n\nPREGUNTA:\n¿Pregunta?")
+            continue
         expected_head = instruction + "\n\nPREGUNTA:\n¿Pregunta?\n\nPASAJES:\n"
         assert base.startswith(expected_head)
 
@@ -225,9 +228,10 @@ async def test_window_mode_v2_uses_full_passages_titles_schema_and_history(monke
 @pytest.mark.asyncio
 async def test_history_is_dropped_oldest_first_when_the_window_is_full(monkeypatch):
     gateway = _SchemaGateway(BODY)
-    orchestrator = _orchestrator(monkeypatch, gateway, llm_context_tokens=9200, evidence_answer_reserve_tokens=512)
-    # anthropic reserve = 512 + 8000 thinking headroom: 688 prompt tokens (chars3) are left; the prompt without
-    # history takes about 450, the long turn 300
+    orchestrator = _orchestrator(monkeypatch, gateway, llm_context_tokens=9200, evidence_answer_reserve_tokens=512,
+                                 llm_max_output_tokens=8512)
+    # anthropic reserve = 512 + 8000 thinking headroom (= the output cap set here): 688 prompt tokens (chars3) are
+    # left; the prompt without history takes about 450, the long turn 300
     long_turn = {"role": "user", "content": "x" * 900}
     recent = {"role": "assistant", "content": "breve"}
     bundle = await orchestrator.compose(_search(_items(1)), chat_history=[long_turn, recent])

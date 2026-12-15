@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q24",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Fundamento:** el **artículo 315 del Código Civil peruano** dispone que, para disponer o gravar bienes sociales, se requiere la intervención del marido y la mujer. Uno solo de ellos puede hacerlo únicamente si tiene **poder especial** del otro. Por tanto, la venta válida del inmueble social exige la intervención y manifestación de voluntad de Juan y María.\n\nEl **VIII Pleno Casatorio Civil (Casación N.° 3006-2015-Junín)** reforzó esta regla. Estableció que el acto de disposición de un bien social realizado por un solo cónyuge, sin intervención del otro, es **nulo** por falta de manifestación de voluntad del titular, según el **artículo 219, inciso 1, del Código Civil**.\n\n**Por qué se descartan las demás:**\n- **A)** Un poder general con facultades de administración no basta. El artículo 315 exige poder especial, y el **artículo 156** del Código Civil exige que la facultad de disponer conste expresamente y por escritura pública.\n- **B)** El **artículo 240** regula la promesa recíproca de matrimonio (esponsales), no la disposición de bienes sociales. Además, no existe una autorización judicial que supla la negativa del cónyuge para vender un bien social.\n- **D)** El **artículo 314** regula la administración de los bienes de un cónyuge por el otro en supuestos específicos. No exige autorización de los hijos para disponer bienes sociales, ni contiene regla alguna sobre la edad de 60 años.",
+ "usage": {
+  "input_tokens": 458,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 828,
+  "output_tokens_details": {
+   "thinking_tokens": 286
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 286,
+ "stop_reason": "end_turn"
+}

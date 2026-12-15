@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q25",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Cohecho pasivo propio (art. 393 del Código Penal):** el funcionario de aduanas ayudó a alterar documentos oficiales para reflejar un valor menor de las mercancías. Eso implica actuar en violación de sus obligaciones, que es lo que tipifica el cohecho propio. El cohecho impropio (art. 394) exige que el funcionario actúe sin infringir sus deberes, lo que aquí no ocurre.\n- **Cohecho activo genérico (art. 397 del Código Penal):** corresponde a quien, en este caso la empresa, ofrece o da a un funcionario una ventaja para que realice un acto en violación de sus obligaciones. El cohecho activo específico (art. 398) se aplica solo cuando el destinatario es un magistrado, fiscal, perito, árbitro o similar, y el funcionario de aduanas no lo es.\n- **Defraudación de rentas de aduana (art. 4 de la Ley de Delitos Aduaneros, Ley 28008, vigente cuando ocurrieron los hechos de 2017-2019; hoy art. 4 del D. Leg. 1542):** se configura por presentar documentación falsa o con valores reducidos para eludir el pago de tributos aduaneros. La receptación aduanera (art. 6) no encaja, porque supone adquirir o recibir mercancía ya introducida ilegalmente.",
+ "usage": {
+  "input_tokens": 660,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 818,
+  "output_tokens_details": {
+   "thinking_tokens": 323
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 323,
+ "stop_reason": "end_turn"
+}

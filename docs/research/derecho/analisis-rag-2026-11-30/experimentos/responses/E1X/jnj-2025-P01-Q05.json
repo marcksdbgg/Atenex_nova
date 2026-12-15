@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q05",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 427 del Código Penal peruano tipifica en un mismo precepto dos modalidades: la falsedad propia (hacer en todo o en parte un documento falso, o adulterar uno verdadero) y la falsedad impropia (hacer uso del documento falso o adulterado como si fuese legítimo). Ambas conductas protegen el mismo bien jurídico, la fe pública y la seguridad del tráfico jurídico, y tienen una misma finalidad. Quien falsifica un documento para utilizarlo y luego lo usa realiza una sola línea de ataque a ese bien jurídico.\n\nPor eso no hay pluralidad de delitos. Hay un solo delito, porque el uso posterior es un acto posterior copenado, que queda absorbido por la falsificación según el principio de consunción. Esto es un concurso aparente de leyes penales, ya que varias modalidades típicas parecen aplicables pero solo una desplaza a las demás. No procede el concurso ideal ni el real, que exigen una verdadera pluralidad de delitos (artículos 48 y 50 del Código Penal), ni el delito continuado del artículo 49.\n\nEsta respuesta se apoya en la doctrina y en la jurisprudencia sobre el artículo 427. Que yo recuerde, el Código Penal no regula expresamente el concurso aparente de leyes, y no he verificado un pronunciamiento concreto de la Corte Suprema sobre este punto.",
+ "usage": {
+  "input_tokens": 348,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1145,
+  "output_tokens_details": {
+   "thinking_tokens": 632
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 632,
+ "stop_reason": "end_turn"
+}

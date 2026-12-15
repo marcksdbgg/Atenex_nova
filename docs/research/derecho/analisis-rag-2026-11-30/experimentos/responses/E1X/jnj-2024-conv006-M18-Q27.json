@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q27",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación:**\n\n- **Inviolabilidad del domicilio (Const. art. 2 inc. 9):** el ingreso al domicilio, que incluye la habitación de hospedaje, requiere autorización del titular o mandato judicial. La propia Constitución exceptúa los casos de flagrante delito o muy grave peligro de su perpetración.\n- **Allanamiento sin autorización judicial (CPP art. 214):** la Policía puede ingresar sin orden judicial ni fiscal cuando hay flagrancia delictiva. Así, la negativa de los extranjeros y el ingreso con fuerza no vuelven ilícito el ingreso.\n- **Flagrancia (CPP art. 259):** la venta y posesión de PBC y marihuana con fines de tráfico es un delito de ejecución permanente. La situación de flagrancia continúa mientras se mantiene la posesión ilícita. Por eso la intervención policial sí procede.\n- **Por qué no es A (CPP art. 159 y art. VIII del Título Preliminar):** la prueba es ilícita solo si se obtiene con vulneración de derechos fundamentales. Aquí el hallazgo de las balanzas y la droga proviene de una intervención legítima. El que firmaran el acta sin entender el español (derecho al intérprete, CPP art. 71 y Convención Americana, art. 8.2.a) afecta la validez o el valor del acta, pero no contamina lo hallado, que puede acreditarse con la pericia y la declaración de los policías.\n- **Por qué no es C:** la fuente independiente supone que hubo una prueba ilícita de la que se deriva otra, y aquí no la hay.\n- **Por qué no es D (Const. art. 2 inc. 24 lit. e y CPP art. II del Título Preliminar):** rige la presunción de inocencia. La carga de la prueba corresponde al Ministerio Público, y los imputados no deben demostrar su inocencia.",
+ "usage": {
+  "input_tokens": 633,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2071,
+  "output_tokens_details": {
+   "thinking_tokens": 1388
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1388,
+ "stop_reason": "end_turn"
+}

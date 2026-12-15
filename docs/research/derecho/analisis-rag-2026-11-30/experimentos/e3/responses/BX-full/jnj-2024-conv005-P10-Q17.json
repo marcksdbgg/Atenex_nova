@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q17",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El Juez de Paz Letrado solo es competente en procesos de alimentos (fijación, aumento, reducción, extinción o prorrateo) [a1]. La tenencia no figura entre esas materias.\n- La tenencia pertenece a los Juzgados de Familia, que conocen las pretensiones de la sociedad paterno-filial reguladas en el Libro Tercero del Código de los Niños y Adolescentes, entre ellas la tenencia [a3][a5]. El Código también atribuye al Juez especializado la facultad de resolver los procesos de tenencia [p7].\n- Alejandro pide la tenencia exclusiva de Ana y no una pretensión alimentaria. Por eso el Juez de Paz Letrado carece de competencia por razón de materia.\n- No procede declarar la demanda fundada o infundada, porque eso exige pronunciarse sobre el fondo, y un juez incompetente no puede hacerlo [conocimiento propio].\n- Tampoco procede la inadmisibilidad. Los defectos del art. 426 CPC son subsanables (requisitos, anexos, petitorio impreciso o indebida acumulación) [a7]. La incompetencia por materia no se subsana dentro de un plazo.\n- La demanda debe rechazarse liminarmente como improcedente [a6]. Esto se apoya en la regla del CPC sobre incompetencia por razón de materia, que no figura en los textos proporcionados [conocimiento propio].",
+ "usage": {
+  "input_tokens": 16788,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1242,
+  "output_tokens_details": {
+   "thinking_tokens": 731
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 731,
+ "stop_reason": "end_turn"
+}

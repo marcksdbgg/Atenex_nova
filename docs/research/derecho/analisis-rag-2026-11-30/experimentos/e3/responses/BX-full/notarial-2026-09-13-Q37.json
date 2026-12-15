@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q37",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- La causal de disolución por pérdidas es la del art. 407 inc. 4 de la LGS. Se produce cuando las pérdidas reducen el patrimonio neto a una cantidad inferior a la tercera parte del capital pagado, salvo que sean resarcidas o que el capital se aumente o reduzca en cuantía suficiente [a1].\n- La alternativa A describe ese supuesto. Si la junta no aumenta ni reduce el capital y las pérdidas siguen bajando el patrimonio por debajo del límite legal (un tercio), se configura la causal. El mecanismo de saneamiento que la ley prevé como salvedad no se habría usado [a1].\n- Una vez configurada la causal, el directorio, o en su defecto el gerente, debe convocar a junta en un plazo máximo de 30 días para decidir la disolución o las medidas que correspondan. Si la junta no se reúne o no decide, cualquier socio, director o gerente puede pedir al juez que declare la disolución [a2].\n- La D es incorrecta. Con un patrimonio de S/ 40,000 sobre un capital de S/ 100,000, el patrimonio sigue por encima de un tercio (S/ 33,333). La ley no impone la disolución inmediata por caer por debajo del 50% [a1]. Ese porcentaje activa otras reglas: el deber del directorio de convocar a la junta para informar la pérdida de la mitad o más del capital (art. 176) y la reducción obligatoria del capital por pérdidas (art. 220) [p15][p3].\n- La B es incorrecta. Las pérdidas continuas, sin importar el monto del patrimonio resultante, no están previstas como causal [a1].\n- La C es incorrecta. Un informe unilateral de la gerencia declarando inviable el negocio no es una causal legal. La disolución requiere una causal del art. 407 o un acuerdo de junta [a1].",
+ "usage": {
+  "input_tokens": 14435,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1008,
+  "output_tokens_details": {
+   "thinking_tokens": 344
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 344,
+ "stop_reason": "end_turn"
+}

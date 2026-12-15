@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q15",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** Código Civil peruano, art. 786, que regula el plazo para la aceptación del albaceazgo. Si el designado no acepta el cargo ni se excusa, el juez competente para conocer de la sucesión, a solicitud de parte interesada, le señala un plazo prudencial para que acepte. Vencido ese plazo, el cargo se tiene por rehusado.\n\nLas otras alternativas son incorrectas:\n- **A)** El albaceazgo es indelegable (art. 784). El albacea solo puede actuar mediante apoderados, bajo su responsabilidad, en los actos que no pueda ejecutar personalmente. No puede delegar el cargo.\n- **B)** El cargo es voluntario (art. 785), de modo que nadie está obligado a aceptarlo.\n- **C)** Es cierto que puede excusarse y que, una vez aceptado, solo puede renunciar por justa causa (art. 785). Pero esa justa causa se califica \"a juicio del juez\", no del heredero, y por eso la alternativa es falsa.\n\nCito de memoria la numeración exacta de los artículos 784 a 786, así que conviene verificarla en el texto del Código.",
+ "usage": {
+  "input_tokens": 485,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1409,
+  "output_tokens_details": {
+   "thinking_tokens": 994
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 994,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q22",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Territorialidad (art. 1 del Código Penal).** El hecho ocurrió en Cusco, así que se aplica la ley penal peruana a nacionales y extranjeros. Que en Bélgica el aborto sea libre hasta los 3 meses no tiene efecto, porque la ley aplicable es la del lugar de comisión. Por eso C es incorrecta: parte de una premisa falsa, ya que en Bélgica ese aborto no es delito.\n- **Tipo penal (art. 115 del Código Penal).** Sanciona a quien causa el aborto con el consentimiento de la gestante. Maurice persuadió a Beatriz y promovió el aborto, por lo que responde como autor o partícipe según cómo se haya ejecutado. El consentimiento de la gestante no elimina la tipicidad. Ella también sería sancionable conforme al art. 114, aunque eso no afecta la punibilidad de Maurice.\n- **Única excepción legal (art. 119 del Código Penal).** Solo se permite el aborto terapéutico, cuando es el único medio para salvar la vida de la gestante o evitar un mal grave y permanente en su salud. Aquí no se da ese supuesto.\n- **Descarte de A y B.**\n  - **A (error de comprensión culturalmente condicionado, art. 15).** No procede, porque Maurice no estaba impedido de comprender el carácter delictivo de su acto. Esa figura se pensó para diferencias culturales profundas, no para quien simplemente conoce otra regulación.\n  - **B (error de tipo, art. 14).** No hay error sobre ningún elemento del tipo: sabía del embarazo y de que buscaba interrumpirlo.",
+ "usage": {
+  "input_tokens": 543,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1091,
+  "output_tokens_details": {
+   "thinking_tokens": 489
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 489,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q41",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\nLa Ley General de Sociedades (Ley N.° 26887) no concede a los acreedores derecho de oposición frente a un acuerdo de transformación. Sí lo concede en los otros dos supuestos.\n\n- **Transformación (arts. 333 a 345):** la sociedad conserva su personalidad jurídica (art. 333). Por eso los acreedores siguen teniendo como deudora a la misma persona jurídica. La ley solo protege a los socios mediante el derecho de separación (art. 338) y regula la responsabilidad de los socios por las deudas anteriores (art. 334). No hay oposición de acreedores.\n- **Reducción de capital (art. 219):** el acreedor puede oponerse si su crédito no está garantizado, dentro de los 30 días siguientes a la última publicación del aviso del acuerdo.\n- **Fusión (art. 359):** el acreedor de cualquiera de las sociedades participantes puede oponerse dentro de los 30 días siguientes a la última publicación del aviso.\n\nPor tanto, la alternativa D es falsa, y B y C describen supuestos en los que sí existe derecho de oposición.",
+ "usage": {
+  "input_tokens": 273,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 596,
+  "output_tokens_details": {
+   "thinking_tokens": 198
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 198,
+ "stop_reason": "end_turn"
+}

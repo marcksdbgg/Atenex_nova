@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q51",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación (Ley General de Sociedades, Ley N.° 26887):**\n\n- **Art. 115, inc. 3:** compete a la Junta General acordar el aumento o la reducción del capital social. Es una atribución propia de la Junta, no del Directorio.\n- **Art. 201:** el aumento de capital se acuerda por la Junta General con los requisitos de la modificación del estatuto. Por eso se aplican los **arts. 198 y 199**, con el quórum calificado del **art. 126** y la mayoría del **art. 127**, salvo que el estatuto exija más.\n- **Art. 202, inc. 1:** el aumento de capital puede hacerse mediante nuevos aportes. La capitalización de utilidades (inc. 4) es solo una de varias modalidades, por lo que la alternativa D es incorrecta.\n- **Art. 206:** la Junta *puede* delegar en el Directorio la facultad de acordar o ejecutar el aumento. Es una facultad, no un requisito. La intervención del Directorio no es condición de validez, lo que descarta la alternativa A.\n- Ninguna norma exige autorización judicial previa para aumentar el capital, lo que descarta la alternativa B.\n\nPor tanto, el acuerdo es válido si la Junta lo adoptó respetando el quórum, la mayoría y las formalidades legales y estatutarias. La sola falta de intervención del Directorio no lo invalida.",
+ "usage": {
+  "input_tokens": 399,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 717,
+  "output_tokens_details": {
+   "thinking_tokens": 217
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 217,
+ "stop_reason": "end_turn"
+}

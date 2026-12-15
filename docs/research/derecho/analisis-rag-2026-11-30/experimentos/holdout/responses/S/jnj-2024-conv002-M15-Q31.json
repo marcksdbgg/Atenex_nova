@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M15-Q31",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El ingreso al domicilio exige, por regla general, autorización del morador o mandato judicial. La excepción es el flagrante delito o el muy grave peligro de su perpetración. Así lo establece el art. 2, inc. 9 de la Constitución Política del Perú.\n\nEl Código Procesal Penal de 2004 desarrolla esa excepción en su art. 214 (allanamiento). Fuera de los casos de flagrancia o peligro inminente de perpetración de un delito, el Fiscal o la Policía deben pedir autorización judicial. Por tanto, si hay flagrancia, esa autorización no es necesaria. El art. 259 del mismo código define la flagrancia.\n\nEn este caso, la fiesta clandestina con menores, donde se vendía y consumía licor y drogas, constituía una actividad delictiva en ejecución. Por eso el Fiscal podía intervenir sin autorización judicial.\n\nLas demás alternativas no se sostienen:\n- **A** es incorrecta porque el seguimiento externo no es un ingreso al domicilio.\n- **C** es incorrecta porque el permiso de los padres no es exigible en flagrancia.\n- **D** es incorrecta porque la orden de operaciones policial es un trámite interno, no un requisito constitucional ni legal para ingresar.",
+ "usage": {
+  "input_tokens": 697,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1171,
+  "output_tokens_details": {
+   "thinking_tokens": 712
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 712,
+ "stop_reason": "end_turn"
+}

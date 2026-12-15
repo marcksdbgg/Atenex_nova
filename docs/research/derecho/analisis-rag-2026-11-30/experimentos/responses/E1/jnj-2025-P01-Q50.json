@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q50",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nEl delito de lavado de activos está regulado en el Decreto Legislativo N.° 1106 (Ley de lucha eficaz contra el lavado de activos y otros delitos relacionados con la minería ilegal y el crimen organizado). Sus tipos penales son:\n\n- **Art. 1:** actos de conversión y transferencia.\n- **Art. 2:** actos de ocultamiento y tenencia.\n- **Art. 3:** transporte, traslado, ingreso o salida de dinero o títulos valores de origen ilícito.\n\nLos artículos 1, 2 y 3 sancionan a quien realiza estos actos \"cuyo origen ilícito **conoce o debía presumir**\". Por tanto, el tipo admite el dolo directo (conocimiento) y también el dolo eventual, que equivale al \"debía presumir\". Este último supuesto no es culpa o imprudencia.\n\nEl artículo 10 del mismo decreto legislativo establece que el origen ilícito es un elemento objetivo del tipo que puede inferirse de indicios, y que el conocimiento también puede acreditarse por prueba indiciaria. Además, el art. 10 dispone que el delito es autónomo y no requiere que las actividades criminales previas hayan sido objeto de sentencia o investigación previa. Allí se prevé que el agente pueda ser autor del delito aunque sea quien cometió el delito fuente.\n\nLa opción D es la correcta porque exige acreditar el elemento subjetivo: conocimiento o posibilidad de conocer (presumir) el origen ilícito.\n\nLas demás alternativas no son correctas:\n\n- **A)** El pago de honorarios no excluye la responsabilidad penal si hay conocimiento o debía presumirse el origen ilícito.\n- **B)** La mera imprudencia no basta, porque el tipo es doloso y no existe una modalidad culposa.\n- **C)** La verificación objetiva del origen ilícito no es suficiente, pues también se requiere el elemento subjetivo.",
+ "usage": {
+  "input_tokens": 457,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 698,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

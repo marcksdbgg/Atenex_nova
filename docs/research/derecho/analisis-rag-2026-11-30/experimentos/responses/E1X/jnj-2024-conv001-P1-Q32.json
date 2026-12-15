@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q32",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **D es correcta.** La Ley 27942 y su Reglamento (D.S. 014-2019-MIMP, modificado por el D. Leg. 1410) regulan las medidas de protección que el empleador debe dictar ante una queja o denuncia. Entre ellas está la rotación o el cambio de lugar de trabajo del presunto hostigador, la suspensión temporal con o sin goce de haber y el impedimento de acercamiento a la víctima. Se aplican a la persona denunciada, no a la víctima. Cito de memoria el artículo del Reglamento que las enumera (art. 17 o cercano), así que conviene verificar el número.\n- **A es falsa.** El hostigamiento sexual es falta grave y causal justificada de despido. Así lo establece el art. 25 del TUO de la LPCL (D.S. 003-97-TR), en concordancia con la Ley 27942.\n- **B es falsa.** El procedimiento de investigación lo conduce el propio empleador, a través del Comité de Intervención frente al Hostigamiento Sexual, conforme al Reglamento. La autoridad de trabajo no lo aprueba. Su rol es de fiscalización (SUNAFIL) y no de aprobación previa.\n- **C es falsa.** Las medidas no deben perjudicar a la víctima. Su cambio de lugar de trabajo solo procede si ella lo solicita o lo consiente, y nunca es una consecuencia obligatoria de la denuncia.",
+ "usage": {
+  "input_tokens": 551,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2243,
+  "output_tokens_details": {
+   "thinking_tokens": 1720
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1720,
+ "stop_reason": "end_turn"
+}

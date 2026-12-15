@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q05",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** El artículo 427° del Código Penal peruano tipifica en un mismo precepto dos modalidades:\n\n- hacer, en todo o en parte, un documento falso, o adulterar uno verdadero, con el propósito de utilizarlo (falsedad propia);\n- hacer uso del documento falso o adulterado como si fuera legítimo (falsedad impropia).\n\nAmbas modalidades se sancionan con la misma pena y protegen el mismo bien jurídico, la fe pública y la seguridad del tráfico jurídico con documentos. Cuando quien falsifica el documento es también quien lo usa, no se trata de varios delitos que concurren. La conducta de uso agota el mismo injusto que ya está previsto en el tipo, porque la falsificación se realiza \"con el propósito de utilizar el documento\".\n\nPor eso hay un solo hecho punible y una sola norma aplicable, el artículo 427°, de modo que no corresponde sumar penas conforme al concurso real del artículo 50° ni al concurso ideal del artículo 48°. Estamos ante un concurso aparente de leyes penales, resuelto por el principio de consunción (el uso del documento sería un acto posterior copenado) o por la lógica del tipo mixto alternativo.\n\nEsta es la solución que me parece correcta según la doctrina y la jurisprudencia que conozco. No he verificado una cita jurisprudencial concreta que la respalde.",
+ "usage": {
+  "input_tokens": 347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 950,
+  "output_tokens_details": {
+   "thinking_tokens": 450
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 450,
+ "stop_reason": "end_turn"
+}

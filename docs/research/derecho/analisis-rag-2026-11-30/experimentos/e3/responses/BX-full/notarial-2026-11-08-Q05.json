@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q05",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El poder fuera de registro se rige por las reglas del poder por escritura pública, pero **no requiere para su validez ser incorporado al protocolo notarial** (art. 119 del D. Leg. 1049) [p2].\n- Por eso el notario solo lleva un índice cronológico de los poderes otorgados fuera de registro (art. 117) [p5]. No existe una escritura matriz archivada que deba modificarse o revocarse.\n- El deber de informar al notario donde se extendió la escritura de poder se prevé para la modificatoria o revocatoria de poderes en escritura pública (art. 118) [p2]. Esa lógica de matriz en protocolo no opera para el poder fuera de registro.\n- Las demás alternativas no tienen base normativa. No hay competencia universal automática (A), ni mutabilidad absoluta sin certificación (B), ni registro único del Colegio que extinga la competencia del notario (C) [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14129,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 461,
+  "output_tokens_details": {
+   "thinking_tokens": 127
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 127,
+ "stop_reason": "end_turn"
+}

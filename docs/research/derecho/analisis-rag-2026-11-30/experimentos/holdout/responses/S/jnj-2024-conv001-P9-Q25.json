@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q25",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El Código Civil peruano regula la sustitución del régimen patrimonial así:\n\n- **Art. 295 CC:** los cónyuges pueden sustituir el régimen de sociedad de gananciales por el de separación de patrimonios durante el matrimonio, de común acuerdo, mediante escritura pública inscrita en el registro personal. Esa es la vía convencional, y exige acuerdo de ambos.\n- **Art. 296 CC:** si uno de los cónyuges **no** consiente, la sustitución debe pedirse judicialmente. Esta norma dispone que durante el matrimonio, en caso de que uno de los cónyuges **abuse de las facultades** que le corresponden o actúe con **dolo o culpa** (negligencia), el otro puede recurrir al juez para que se dé por terminada la sociedad de gananciales y se pase al régimen de separación de patrimonios.\n- **Art. 319 CC:** para los efectos de las relaciones entre cónyuges, la separación de patrimonios produce sus efectos desde la fecha de la inscripción de la demanda en el registro.\n\nEn el caso, Carlin administra \"La Casita\" de forma negligente y causa un grave detrimento al patrimonio familiar. Es previsible que no consienta el cambio de régimen, y la causal del art. 296 CC aplica por su negligencia en la administración. Por tanto, Liz puede pedir la sustitución del régimen, que **procede por la vía judicial** y no por acuerdo ni por mandato automático de la ley.\n\nLas demás opciones no corresponden:\n- La B exige acuerdo mutuo (art. 295 CC), que aquí no se da.\n- La C se refiere a supuestos de cambio automático (por ejemplo, la declaración de quiebra, art. 297 CC), que no ocurren en el caso.\n- La D es incorrecta porque sí procede la sustitución.",
+ "usage": {
+  "input_tokens": 585,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 659,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q10",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Base legal:** el artículo 53 del TUO de la Ley de Productividad y Competitividad Laboral (D.S. 003-97-TR) admite los contratos sujetos a modalidad solo cuando lo exijan las necesidades del mercado o una mayor producción de la empresa, o la naturaleza temporal, ocasional o transitoria del servicio. Es el principio de causalidad de la contratación temporal. La regla general es el contrato a plazo indeterminado (art. 4 de la LPCL), y el contrato temporal debe consignar por escrito la causa objetiva (art. 72). Si no existe esa causa, se desnaturaliza y se convierte en contrato indeterminado (art. 77).\n- **B es falsa:** una causa temporal inexistente o mal consignada en el primer contrato no se subsana en las prórrogas. El vicio se arrastra y opera la desnaturalización (art. 77 de la LPCL).\n- **C es falsa:** la LPCL regula nueve modalidades (arts. 54 a 71), pero no son las únicas válidas. Existen otras previstas en normas especiales, como el D.L. 22342 para exportación no tradicional.\n- **D es falsa:** el sector agrario no tiene prohibida la contratación temporal. La Ley 31110 (régimen laboral agrario) remite a las reglas de contratación de la LPCL y exige causa objetiva. Por eso aquí no basta alegar \"servicios intermitentes\" si en la práctica la prestación fue continua.",
+ "usage": {
+  "input_tokens": 517,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1048,
+  "output_tokens_details": {
+   "thinking_tokens": 512
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 512,
+ "stop_reason": "end_turn"
+}

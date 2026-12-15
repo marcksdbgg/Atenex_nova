@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q27",
+ "text": "Respuesta: A\n\n**Punto decisivo.** Carlos es fiscal adjunto y solicitó y aceptó dinero para influir en un asunto de su competencia. Eso es cohecho pasivo específico (art. 395 CP), que alcanza al «Fiscal». El último párrafo del art. 57 CP declara inaplicable la suspensión de la ejecución de la pena a los funcionarios o servidores públicos condenados por delitos dolosos de los arts. 384, 387, 389 (segundo párrafo), 395, 396, 399 y 401.\n\n**Verificación y límites.**\n- El texto del art. 57 que obtuve con las herramientas es la redacción del D. Leg. 1695 (enero de 2026), posterior al examen. No pude recuperar la redacción vigente en julio de 2024.\n- Mi conocimiento propio es que el art. 395 ya figuraba en esa lista antes de 2026. La prohibición viene de la reforma sobre funcionarios condenados por corrupción (creo que Ley 30304, de 2015) y se mantuvo con la Ley 30710. Esto no lo confirmé en las fuentes.\n- No pude abrir el art. 395 con la herramienta `articulo` (límite de llamadas), pero la búsqueda sí mostró que ese artículo comprende al Fiscal.\n\n**Alternativas.**\n- **B** es incorrecta: sí existe prohibición expresa para el art. 395.\n- **D** es incorrecta: la prohibición no alcanza a todos los cohechos. El cohecho pasivo propio (art. 393) y el impropio (art. 394) no figuran en la lista.\n- **C** es la duda real. Los análisis previos A y B no coinciden sobre el tope: el A dice 4 años y el B dice 5. Los textos que recuperé dicen 5 años (DL 1695, 2026), pero creo que en julio de 2024 el tope era de 4 años. Si es así, una condena de 5 años también excedía el límite y C sería cierta. Aun así elijo A. La prohibición del art. 395 opera sea cual sea la pena impuesta. La alternativa A es además la que el enunciado construye con el delito exacto de la lista, frente a B y D, que son sus contrastes. Esta elección es una inferencia sobre cómo se armó el examen, no algo que las fuentes decidan.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 57 Código Penal suspensión de la ejecución de la pena no mayor de cuatro años inaplicable funcionarios servidores públicos delitos 384, 387, 395, 396, 399, 401"
+   },
+   "chars": 7589
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30710 modifica artículo 57 Código Penal suspensión de la ejecución de la pena reincidente habitual"
+   },
+   "chars": 7905
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "suspensión de la ejecución de la pena inaplicable a funcionarios o servidores públicos condenados delitos dolosos artículos 384, 387, 389, 395, 396, 399 y 401 Ley 30304"
+   },
+   "chars": 7608
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "cohecho pasivo específico artículo 395 suspensión de la ejecución de la pena prohibición artículo 57 último párrafo fiscal condena"
+   },
+   "chars": 7729
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1695 modifica artículo 57 Código Penal suspensión de la ejecución de la pena cinco años texto anterior"
+   },
+   "chars": 7730
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 12415,
+  "cache_creation_input_tokens": 45145,
+  "cache_read_input_tokens": 82789
+ },
+ "usd": 0.1268,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

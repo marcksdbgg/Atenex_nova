@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M24-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n- Marcos realiza varias conductas autónomas que lesionan bienes jurídicos distintos. Primero, mediante engaño, retiene a Micaela y cierra la puerta con llave, lo que configura el delito de secuestro (art. 152 del Código Penal), que afecta la libertad ambulatoria. Luego la ultraja sexualmente mediante violencia, lo que configura violación sexual (art. 170 CP), que afecta la libertad sexual. El forcejeo para impedir la llamada es violencia que queda absorbida por estos delitos.\n- No hay concurso ideal (art. 48 CP), porque no se trata de una sola acción que infrinja varias normas. Hay varias acciones y varios delitos independientes entre sí.\n- Tampoco es delito continuado (art. 49 CP), porque no hay una misma resolución criminal ni una pluralidad de acciones que vulneren la misma norma o normas de igual naturaleza. Los delitos son distintos y protegen bienes jurídicos diferentes.\n- El «delito masa» exige una pluralidad de perjuicios patrimoniales, lo que aquí no ocurre.\n- «Delitos independientes» no es una figura concursal. Es la expresión que usa el art. 50 CP para definir el concurso real, y las penas se suman con el límite que ese artículo fija.\n\nLa figura aplicable es el **concurso real de delitos (art. 50 del Código Penal)**.",
+ "usage": {
+  "input_tokens": 474,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 922,
+  "output_tokens_details": {
+   "thinking_tokens": 413
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 413,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q03",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El Reglamento de Inscripciones del Registro de Derechos Mineros (art. 35) dispone que la transferencia de derechos mineros por sucesión hereditaria se inscribe previa verificación de que la sucesión intestada o la ampliación del testamento ya esté inscrita en el Registro de Personas Naturales del lugar de ubicación de la concesión [p15]. Otras normas registrales, como el art. 43 del reglamento del registro de bienes muebles y el art. 104 del Reglamento del Registro de Predios, exigen lo mismo para las transferencias mortis causa [p19][p20]. Por eso, antes de presentar el título ante SUNARP debe estar inscrita la sucesión intestada, y la alternativa A es correcta.\n- La alternativa B es incorrecta. El art. 130 del Reglamento de la Ley General de Minería establece que la transferencia comprende las partes integrantes de la concesión y, en su caso, las accesorias solo \"cuando así se pacte expresamente\". Los elementos accesorios no son obligatorios [p1]. El art. 9 del TUO de la LGM señala que las partes integrantes siguen la condición de inmueble de la concesión, pero eso no vuelve obligatorio incluir las accesorias [a4].\n- La alternativa C es incorrecta porque B no es válida.\n- La alternativa D es incorrecta porque la transferencia por sucesión hereditaria intestada sí se inscribe, con el requisito previo señalado [p15].",
+ "usage": {
+  "input_tokens": 14169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 674,
+  "output_tokens_details": {
+   "thinking_tokens": 151
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 151,
+ "stop_reason": "end_turn",
+ "latency_s": 5.36
+}

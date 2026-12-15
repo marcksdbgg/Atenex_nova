@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q28",
+ "text": "Respuesta: A\n\n**Tipo penal.** Reik es funcionario. Habría abusado de su cargo para obligar o inducir a los trabajadores a entregarle parte de sus remuneraciones, como condición para contratarlos, promoverlos o renovarles el contrato. Eso es concusión, tipificada en el art. 382 del Código Penal (CP). Que Li retire el dinero con las tarjetas solo plantea su participación en el mismo hecho. No crea un delito distinto para Reik.\n\n**Unidad de delito.** El art. 49 CP considera \"un solo delito continuado\" las varias violaciones de la misma ley penal, cometidas en momentos diversos con actos ejecutivos de la misma resolución criminal. Aquí se cumplen los requisitos que reconoce la jurisprudencia (Casación 1121-2016 Puno; V Pleno Jurisdiccional 2009):\n- Hay pluralidad de acciones: los cobros se repiten cada mes entre 2022 y 2024.\n- Se afecta el mismo bien jurídico: la correcta administración pública, con el patrimonio de los trabajadores como bien afectado.\n- Hay un mismo sujeto activo.\n- Hay unidad de designio y de modus operandi.\n\n**Pluralidad de agraviados.** El art. 49 solo excluye el delito continuado cuando se afectan \"bienes jurídicos de naturaleza eminentemente personal pertenecientes a sujetos distintos\". El patrimonio y la administración pública no son bienes eminentemente personales. Por eso la pluralidad de víctimas no rompe la continuidad. Solo activa la agravante del \"delito masa\", que aumenta la pena en un tercio de la máxima prevista. El V Pleno Jurisdiccional 2009 trata esa agravante como parte del mismo delito continuado, con un marco penal propio.\n\n**Alternativas descartadas.**\n- B (concurso ideal, art. 48 CP): no hay un solo hecho que infrinja varias disposiciones, sino acciones reiteradas.\n- C (concurso real, art. 50 CP, más delito continuado): no hay otro delito autónomo que concurra con la concusión continuada. Todo se absorbe en ella.\n- D (concurso aparente de leyes): solo es aplicable un tipo penal, el art. 382 CP, y no hay normas que compitan.\n\nEsta conclusión se apoya en los arts. 382 y 49 CP y en la jurisprudencia citada. No pude contrastarla con la clave oficial del examen.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "concusión mochasueldos delito continuado pluralidad de agraviados artículo 382 artículo 49 Código Penal"
+   },
+   "chars": 7851
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito continuado bienes jurídicos eminentemente personales concurso real pluralidad de víctimas funcionario exige entregar parte de remuneración"
+   },
+   "chars": 7778
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2270,
+  "cache_creation_input_tokens": 24418,
+  "cache_read_input_tokens": 16984
+ },
+ "usd": 0.0436,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q30",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** En el derecho peruano, la rectificación judicial de partidas se tramita como proceso sumarísimo según el Código Procesal Civil (art. 546, inc. 6, y arts. 826 y ss.). Cuando la sentencia que declara fundada la demanda queda consentida o ejecutoriada, el juez debe ordenar que se remitan los partes judiciales al registro correspondiente, es decir, a la RENIEC o al registro civil. Esa entidad inscribe la rectificación en la partida, y con ello los registros oficiales reflejan el dato corregido. Esto se apoya también en la Ley 26497 (Ley Orgánica del RENIEC), que le encarga mantener actualizado el registro de identificación.\n\nLas demás alternativas no corresponden:\n- **A:** no existe un deber general de informar a \"todas las partes relacionadas\".\n- **B:** la publicación en un diario no es un trámite posterior a la sentencia. Ya la memoria no la recuerdo con certeza, pero en todo caso no es la actuación central que ordena el juez tras aprobar la rectificación.\n- **D:** la ley no exige evaluar el impacto psicológico para rectificar un error material de fecha.\n\nCito los artículos de memoria. Conviene verificar la numeración exacta en el texto vigente del Código Procesal Civil.",
+ "usage": {
+  "input_tokens": 556,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1426,
+  "output_tokens_details": {
+   "thinking_tokens": 955
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 955,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q02",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación (Ley N.° 26662, Ley de Competencia Notarial en Asuntos No Contenciosos):**\n\n- **D es correcta.** El artículo 14 regula los requisitos de la solicitud y exige que las solicitudes de inicio del trámite y los escritos presentados durante el procedimiento lleven firma de abogado. Que el asunto sea no contencioso no elimina la defensa letrada.\n\n- **A es incorrecta.** Contradice directamente esa exigencia de firma de abogado.\n\n- **B es incorrecta.** La oposición también es un escrito presentado en el procedimiento, por lo que requiere autorización de abogado. Además, según el artículo 6, la oposición vuelve contencioso el asunto: el notario debe suspender el trámite y remitir lo actuado al juez.\n\n- **C es incorrecta.** La oposición solo procede mientras el procedimiento está en trámite. Una vez suscrita la escritura o el acta que lo concluye, ya no cabe oposición. El notario no tiene facultad para declarar la ineficacia de sus instrumentos ya extendidos; cualquier cuestionamiento posterior corresponde a la vía judicial.\n\nNota: cito los artículos 6 y 14 de memoria y sin verificar el texto actualizado de la ley. Conviene contrastar la numeración y la redacción con la versión vigente.",
+ "usage": {
+  "input_tokens": 409,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1147,
+  "output_tokens_details": {
+   "thinking_tokens": 667
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 667,
+ "stop_reason": "end_turn"
+}

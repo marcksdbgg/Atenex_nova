@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q17",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Según el TUO de la Ley General de Minería (D.S. 014-92-EM), los contratos mineros (transferencia, opción, cesión, hipoteca, etc.) deben constar en escritura pública. Para surtir efectos frente al Estado y ser oponibles a terceros, deben además inscribirse en el Registro Público de Minería, hoy integrado a la SUNARP. La inscripción tiene efecto constitutivo y de oponibilidad. Esto se complementa con la Ley 26615 (Registro de Derechos Mineros) y su reglamento.\n\nNo recuerdo con certeza el número exacto del artículo del TUO que contiene esta regla. Creo que se ubica en el título sobre contratos mineros (en torno al art. 163), pero conviene verificarlo en el texto vigente.\n\nLas demás opciones no bastan:\n- **A y C:** no cumplen la forma de escritura pública.\n- **B:** la escritura pública sola no da oponibilidad, porque falta la inscripción.",
+ "usage": {
+  "input_tokens": 308,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1367,
+  "output_tokens_details": {
+   "thinking_tokens": 1008
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1008,
+ "stop_reason": "end_turn"
+}

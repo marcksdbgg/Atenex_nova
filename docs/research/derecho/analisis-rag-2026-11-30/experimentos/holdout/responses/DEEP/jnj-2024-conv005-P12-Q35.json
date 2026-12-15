@@ -1,0 +1,39 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q35",
+ "text": "Respuesta: A\n\nEl punto decisivo es si la falta de reconocimiento y la negativa de Félix llevan el caso al Juez de Familia. Según el texto vigente, no lo hacen.\n\n- **Art. 96 del Código de los Niños y Adolescentes, modificado por la Ley 29824 (2012):** el Juez de Paz Letrado es competente para las demandas de fijación, aumento, reducción, extinción o prorrateo de alimentos \"sin perjuicio de la cuantía de la pensión, la edad o la prueba sobre el vínculo familiar\". La única excepción es que la pretensión de alimentos se proponga accesoriamente a otras. Aquí Miri demanda solo alimentos, como hijo alimentista del art. 415 del Código Civil, sin acumular filiación. El art. 96 también dice que el Juez de Familia conoce estos procesos en segundo grado, es decir, en apelación.\n- **Art. 547 del Código Procesal Civil, en relación con el art. 546 inc. 1:** los Jueces de Paz Letrados conocen los procesos sumarísimos de alimentos.\n- **Art. 57 de la Ley Orgánica del Poder Judicial:** exige \"prueba indubitable del vínculo familiar\" y, si falta, atribuye la competencia a los Juzgados de Familia. Ese texto viene de la Ley 27155 (1999). El art. 96, posterior, especial y expreso, lo deja sin efecto en lo que se oponga. Por eso el Análisis A, que se apoya en esa exigencia, no es correcto.\n\nLas demás alternativas no corresponden:\n- **Juez de Paz:** solo conoce a elección del demandante cuando el entroncamiento está acreditado de manera indubitable. Aquí no lo está.\n- **Juez de Familia:** actúa en apelación de lo resuelto por el Juez de Paz Letrado, no en primera instancia.\n- **Sala de Familia:** es órgano de segunda instancia.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOPJ",
+    "numero": "57"
+   },
+   "chars": 3472
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "546"
+   },
+   "chars": 693
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hijo alimentista artículo 415 Código Civil competencia Juez de Paz Letrado alimentos vínculo familiar no acreditado"
+   },
+   "chars": 7476
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1519,
+  "cache_creation_input_tokens": 23743,
+  "cache_read_input_tokens": 18220
+ },
+ "usd": 0.0391,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

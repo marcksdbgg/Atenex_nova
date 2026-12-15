@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q27",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl abogado se apoya en una restricción que ya no existe. El texto original del Decreto Ley 21621 (Ley de la EIRL), en su artículo 2, decía que la EIRL se constituía \"para el desarrollo exclusivo de actividades económicas de Pequeña Empresa\". Esa limitación fue eliminada por la Ley N.º 30056 (2013), que modificó la Ley de la EIRL para facilitar la inversión y el desarrollo empresarial. Desde entonces, la EIRL puede constituirse para actividades de cualquier tamaño, sin el tope de ventas de la pequeña empresa.\n\nEsta conclusión se basa en mi recuerdo de esa reforma, que no he podido contrastar con el texto vigente de la norma.\n\nLas otras alternativas quedan descartadas por lo siguiente:\n- **B) y C)** parten de que el límite de ventas sigue condicionando a la EIRL, lo que ya no es cierto.\n- **C)** además es errónea porque la responsabilidad limitada del titular se mantiene: la EIRL responde solo con su patrimonio (art. 4 del D.L. 21621), sin que el exceso de ventas la altere.\n- **D)** es incorrecta porque la alternativa A sí es correcta.",
+ "usage": {
+  "input_tokens": 706,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1766,
+  "output_tokens_details": {
+   "thinking_tokens": 1323
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1323,
+ "stop_reason": "end_turn"
+}

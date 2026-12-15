@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Mínimo de acciones (descarta B):** el art. 117 de la Ley General de Sociedades (LGS) permite que los accionistas titulares de no menos del 20% de las acciones suscritas con derecho a voto soliciten la convocatoria a junta. Silvia tiene exactamente el 20%, así que cumple el requisito. Como la sociedad no tiene directorio, la solicitud se dirige al gerente general (art. 255 LGS, sobre la convocatoria en la S.A.C.). Si este se niega o no atiende el pedido, se puede acudir a la vía judicial o notarial (art. 119 LGS).\n\n- **Representación en la S.A.C. (descarta C):** el art. 245 LGS dice que el estatuto *puede* limitar la representación a otro accionista, al cónyuge o a ascendientes o descendientes en primer grado. No es una restricción legal automática. En este caso el estatuto permite apoderar a terceros ajenos al círculo familiar, de modo que Felipe puede representar a Silvia.\n\n- **Facultades del apoderado (descarta D):** el poder se otorgó por escritura pública (art. 122 LGS) y faculta expresamente a Felipe para solicitar la convocatoria a junta \"proponiendo cualquier asunto\". La remoción del gerente general es un asunto que cabe dentro de esa facultad. Solicitar la convocatoria es un acto distinto de votar en la junta, así que la falta de facultad expresa para votar la remoción no impide pedir que se convoque. Esa limitación solo afectaría el voto de Felipe en la junta, no la solicitud.",
+ "usage": {
+  "input_tokens": 966,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1004,
+  "output_tokens_details": {
+   "thinking_tokens": 430
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 430,
+ "stop_reason": "end_turn"
+}

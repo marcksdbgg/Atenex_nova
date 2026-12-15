@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q23",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** El artículo 390 del Código Civil peruano, sobre las formas de reconocimiento, establece: *\"El reconocimiento se hace constar en el registro de nacimientos, en escritura pública o en testamento.\"*\n\n- **A** es incompleta, porque el registro de nacimientos no es la única forma.\n- **B** es incorrecta. La sentencia judicial corresponde a la declaración judicial de filiación extramatrimonial (arts. 386, 387 y 402 CC), que es un supuesto distinto del reconocimiento voluntario.\n- **C** es incompleta, porque omite el registro de nacimientos.\n\nPor tanto, la alternativa correcta es **D**, que recoge las tres formas previstas en la norma.",
+ "usage": {
+  "input_tokens": 305,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 317,
+  "output_tokens_details": {
+   "thinking_tokens": 54
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 54,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q38",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Por qué es difamación.** El artículo 132 del Código Penal tipifica la difamación como atribuir a una persona, ante varias personas reunidas o separadas y de modo que la noticia pueda difundirse, un hecho, una cualidad o una conducta que perjudique su honor o reputación. Eso ocurre en el caso: la esposa llama a su esposo \"corrupto\" y \"mujeriego\" y le atribuye infidelidades en una reunión social, ante varios padres de familia que fueron testigos.\n\n**Por qué no son las otras figuras.**\n- La injuria (artículo 130 del Código Penal) consiste en ofender o ultrajar sin atribuir hechos o conductas concretas ante terceros. Aquí sí hay atribución de conductas en público, por lo que encaja mejor en la difamación.\n- La calumnia (artículo 131 del Código Penal) exige atribuir falsamente un delito concreto. Decir \"corrupto\" de forma genérica no lo es.\n- La denuncia calumniosa (artículo 1982 del Código Civil) requiere una denuncia ante una autoridad, lo que no ocurre en el caso.\n\n**Responsabilidad civil.** El artículo 1969 del Código Civil dispone que quien, por dolo o culpa, causa un daño a otro debe indemnizarlo. Las expresiones fueron deliberadas, por lo que la esposa puede responder civilmente a título de dolo, incluido el daño moral (artículos 1984 y 1985 del Código Civil). Esa responsabilidad no depende de una condena penal previa, lo que también descarta la alternativa D.\n\n**Matiz.** Entre cónyuges, estos hechos podrían además configurar la causal de \"injuria grave\" del artículo 333, inciso 4, del Código Civil. Sin embargo, la alternativa B afirma que \"acarrea\" responsabilidad civil de forma automática, y la indemnización por divorcio (artículo 351 del Código Civil) requiere otros presupuestos. Por eso la alternativa C es la más precisa.",
+ "usage": {
+  "input_tokens": 448,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1257,
+  "output_tokens_details": {
+   "thinking_tokens": 543
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 543,
+ "stop_reason": "end_turn"
+}

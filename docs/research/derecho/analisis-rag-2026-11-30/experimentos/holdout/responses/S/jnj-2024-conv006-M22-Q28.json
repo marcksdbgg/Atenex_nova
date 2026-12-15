@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M22-Q28",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nEl delito de transporte, traslado, ingreso o salida por territorio nacional de dinero o títulos valores de origen ilícito está tipificado en el **artículo 3 del Decreto Legislativo N.° 1106** (Ley de lucha eficaz contra el lavado de activos y otros delitos relacionados a la minería ilegal y crimen organizado). Este artículo sanciona a quien \"transporta o traslada consigo o por cualquier medio dentro del territorio nacional dinero o títulos valores cuyo origen ilícito conoce o debía presumir, con la finalidad de evitar la identificación de su origen, su incautación o decomiso\".\n\nEl tipo penal emplea la fórmula \"consigo o por cualquier medio\". Por tanto:\n\n- No exige un vehículo determinado (taxi, autobús o vehículo propio), lo que descarta A, B y C.\n- Incluso se configura cuando el agente lleva el dinero consigo, como ocurre con los paquetes adheridos al cuerpo y las mochilas.\n- El elemento esencial es la finalidad de evitar la identificación del origen, la incautación o el decomiso. Esa finalidad se evidencia en el ocultamiento del dinero con medias de nylon y papel.\n\nCabe notar que, además, el dinero proviene de un delito previo (estafa), lo que constituye el delito fuente. Conforme al artículo 10 del D. Leg. 1106, el lavado de activos es autónomo y no exige que el delito fuente esté sentenciado.",
+ "usage": {
+  "input_tokens": 716,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 535,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

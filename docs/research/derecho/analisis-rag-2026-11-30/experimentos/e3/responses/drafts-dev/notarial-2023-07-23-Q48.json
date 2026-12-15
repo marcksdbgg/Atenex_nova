@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q48",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** El factoring es un contrato típico regulado en la legislación peruana, pero no en el Código Civil. Está en la Ley de Títulos Valores (Ley 27287) y en normas especiales; también aparece en el ámbito de la Ley General del Sistema Financiero (Ley 26702), que regula las empresas de factoring. Para este caso, la norma pertinente es el **artículo 1353 del Código Civil**:\n\n> «Todos los contratos de derecho privado, inclusive los innominados, quedan sometidos a las reglas generales contenidas en esta sección, salvo en cuanto resulten incompatibles con las reglas particulares de cada contrato.»\n\nPor tanto, las reglas generales de la sección de \"contratos en general\" (Libro VII, Sección Primera) se aplican a todos los contratos, incluso a los atípicos, salvo que sean incompatibles con las reglas particulares de cada contrato. En ese supuesto prevalece la regla específica del contrato (principio de especialidad). Esto corresponde a la alternativa D.\n\nLa alternativa A invierte la regla. La B es incorrecta porque la cesión de créditos (arts. 1206 y ss. del Código Civil) es una figura distinta, aunque pueda aplicarse supletoriamente al factoring. La C es incorrecta porque sí existe la regla de prevalencia, que es el art. 1353.",
+ "usage": {
+  "input_tokens": 426,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 485,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

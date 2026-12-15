@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q28",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Norma que sustenta D:** el art. VIII del Título Preliminar del Código Procesal Penal de 2004 (D. Leg. 957), en sus incisos 1 y 2, dispone que los medios de prueba solo se valoran si se obtuvieron por un procedimiento constitucionalmente legítimo. Además, \"carecen de efecto legal\" las pruebas obtenidas, directa o indirectamente, con violación del contenido esencial de los derechos fundamentales. El art. 159 del mismo Código dice que el juez no puede utilizar, directa ni indirectamente, esas fuentes o elementos de prueba. La consecuencia es, por tanto, la exclusión o inutilización de la prueba en el proceso, incluida la prueba derivada.\n\n- **Por qué no A:** la prueba ilícita exige la vulneración del contenido esencial de un derecho fundamental. No basta cualquier irregularidad formal, pues la inobservancia de reglas legales de prueba es otro supuesto, regulado en el art. VIII.3 y en el régimen de nulidades.\n\n- **Por qué no B:** la disuasión de la conducta policial es una justificación doctrinal comparada de la regla de exclusión, no la finalidad que fija la norma peruana. El fundamento normativo es la garantía de los derechos fundamentales y la legitimidad del proceso.\n\n- **Por qué no C:** la regla de exclusión opera frente a la obtención ilícita en general, y el art. VIII no distingue entre Estado y privados. La afirmación de que el Estado sí puede usarla es incorrecta.",
+ "usage": {
+  "input_tokens": 633,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1136,
+  "output_tokens_details": {
+   "thinking_tokens": 572
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 572,
+ "stop_reason": "end_turn"
+}

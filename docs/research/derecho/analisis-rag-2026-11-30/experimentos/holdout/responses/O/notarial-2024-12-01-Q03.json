@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q03",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **A es incorrecta.** El sistema francés es de **folio personal**: organiza el registro por titulares, no por fincas. Además, es **declarativo** y de transcripción. Por eso la inscripción solo sirve para oponer el derecho a terceros, ya que el contrato transfiere la propiedad por sí solo (*solo consensu*).\n- **B es incorrecta.** El sistema alemán no es el Torrens; este último es de origen australiano (Robert Torrens). El sistema alemán es de **inscripción constitutiva**, con folio real, y no declarativo.\n- **C es correcta.** El sistema español organiza el registro por **folio real**: cada finca tiene su propio historial. La inscripción es, como regla general, **declarativa**, pues la transmisión se produce por título y modo (art. 609 del Código Civil español). Solo la hipoteca es constitutiva.\n- **D es incorrecta**, porque A y B son falsas.\n\n**Sustento en el derecho peruano**\n\nEl Perú sigue el modelo español:\n\n- **Folio real:** el principio de **especialidad** del art. IV del Título Preliminar del TUO del Reglamento General de los Registros Públicos (Res. N.° 126-2012-SUNARP-SN) dispone que por cada bien o persona jurídica se abre una partida registral independiente.\n- **Carácter declarativo:** el **art. 949 del Código Civil** establece que la sola obligación de enajenar un inmueble hace al acreedor propietario. La inscripción no es constitutiva, aunque otorga oponibilidad y protección a terceros (arts. 2012, 2014 y 2022 del Código Civil).",
+ "usage": {
+  "input_tokens": 325,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 839,
+  "output_tokens_details": {
+   "thinking_tokens": 256
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 256,
+ "stop_reason": "end_turn"
+}

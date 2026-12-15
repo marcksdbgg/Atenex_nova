@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q21",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: D**\n\n**Justificación:**\n\n- **Constitución, artículo 200, inciso 6:** la acción de cumplimiento procede contra la autoridad o funcionario renuente a acatar una **norma legal** o un **acto administrativo**. No comprende las normas constitucionales.\n\n- **Nuevo Código Procesal Constitucional (Ley 31307), artículo 65:** el objeto del proceso es ordenar que el funcionario o autoridad renuente cumpla una norma legal o ejecute un acto administrativo firme, o emita una resolución o reglamento.\n\n- **Aplicación al caso:** el presidente de la comunidad exige el cumplimiento directo del artículo 14-A de la Constitución. Esa pretensión está fuera del objeto del proceso de cumplimiento, por lo que la demanda es **improcedente**. La exigencia de un derecho constitucional, como la educación vinculada al acceso a internet, debe canalizarse por otra vía, por ejemplo el amparo (artículo 200, inciso 2).\n\n**Por qué se descartan las demás alternativas:**\n\n- **A y B:** que la Constitución tenga fuerza normativa directa no convierte al proceso de cumplimiento en la vía idónea para exigirla.\n- **C:** apunta a los requisitos del mandato exigible (cierto, claro, no sujeto a controversia compleja, incondicional), establecidos en la STC 0168-2005-PC/TC. Esos requisitos solo se analizan cuando el objeto es una norma legal o un acto administrativo. Aquí el problema es previo: el objeto mismo (una norma constitucional) no es exigible por esta vía.",
+ "usage": {
+  "input_tokens": 1062,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1506,
+  "output_tokens_details": {
+   "thinking_tokens": 932
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 932,
+ "stop_reason": "end_turn"
+}

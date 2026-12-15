@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q16",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** La Ley N.º 28518, Ley sobre Modalidades Formativas Laborales, regula estas modalidades como convenios de capacitación teórico-práctica. Su artículo 1 las define y su artículo 2 precisa que no generan vínculo laboral. Por eso no se rigen por la legislación laboral común del D. Leg. 728, y se las ubica doctrinalmente como un régimen excluido de la relación laboral. Tampoco son un régimen laboral especial. No cito de memoria el numeral exacto de esa regla, así que conviene verificarlo en el texto de la ley.\n\n**Por qué se descartan las otras opciones:**\n- **A y B:** el beneficiario no es trabajador, así que no se aplica el régimen común ni uno laboral especial. Reciben una subvención y beneficios propios de la ley, no una remuneración.\n- **D:** la ley no limita las prácticas a quienes cursan estudios universitarios. Las prácticas preprofesionales alcanzan también a estudiantes de institutos, escuelas superiores y otros centros de formación.\n\n**Nota sobre el caso:** Si el estudiante hizo labores ajenas a su formación (informática, entrenador de fútbol) y excedió la jornada, podría alegarse la desnaturalización del convenio por el art. 43 de la Ley 28518 y el principio de primacía de la realidad. En ese caso se le reconocería una relación laboral común.",
+ "usage": {
+  "input_tokens": 530,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1262,
+  "output_tokens_details": {
+   "thinking_tokens": 756
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 756,
+ "stop_reason": "end_turn"
+}

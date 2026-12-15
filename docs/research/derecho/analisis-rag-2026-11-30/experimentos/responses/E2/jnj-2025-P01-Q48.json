@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q48",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento normativo: Decreto Legislativo N.° 1106**, Decreto Legislativo de lucha eficaz contra el lavado de activos y otros delitos relacionados a la minería ilegal y crimen organizado.\n\n- **Artículo 10 (autonomía del delito y prueba indiciaria):** el lavado de activos es un delito autónomo. Para su investigación, procesamiento y sanción no hace falta que las actividades criminales que generaron el dinero hayan sido descubiertas, estén bajo investigación o proceso judicial, ni hayan sido antes objeto de prueba o condena. La misma norma incluye expresamente la **minería ilegal** entre las actividades criminales precedentes. Además, permite procesar por lavado a quien ejecutó o participó en el delito fuente (autolavado). Por tanto, esa participación es una posibilidad, no un requisito.\n- **Artículos 1 y 2:** sancionan a quien convierte, transfiere, oculta o mantiene en su poder bienes cuyo origen ilícito conoce o debía presumir. No exigen que el agente haya intervenido en el delito previo. Transferir dinero a una offshore constituida mediante testaferros encaja en los actos de transferencia y ocultamiento.\n\n**Respaldo jurisprudencial:** el Acuerdo Plenario N.° 3-2010/CJ-116 y la Sentencia Plenaria Casatoria N.° 1-2017/CIJ-433 reafirman la autonomía sustantiva y procesal del lavado. Para condenar basta acreditar el origen delictivo de los bienes, incluso mediante prueba indiciaria, sin necesidad de condena ni de identificar a los autores del delito fuente.\n\n**Por qué se descartan las demás:**\n- **A** es incorrecta porque no se exige condena por el delito fuente.\n- **B y D** son incorrectas porque el lavado puede imputarse a terceros ajenos al delito previo, como Luis.\n\nPor ello, la defensa de Luis carece de sustento.",
+ "usage": {
+  "input_tokens": 455,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1078,
+  "output_tokens_details": {
+   "thinking_tokens": 366
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 366,
+ "stop_reason": "end_turn"
+}

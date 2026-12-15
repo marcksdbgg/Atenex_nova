@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M25-Q29",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\nLa alternativa B es la incorrecta porque contradice la regla de prevención. Según el **Decreto Legislativo N.º 1373**, Decreto Legislativo sobre Extinción de Dominio, en el artículo de competencia (a mi entender, el **art. 11**; conviene verificar la numeración en el texto oficial):\n\n- **Regla general (A, correcta):** es competente el Juez Especializado en Extinción de Dominio del distrito judicial donde se encuentra el bien materia de indagación.\n- **Bienes en distintos distritos judiciales (D, correcta):** es competente el juez del distrito judicial donde se inició la **primera** indagación a cargo del Ministerio Público. B dice \"la última\", por lo que es incorrecta.\n- **Bienes vinculados conocidos después de iniciado el proceso (C, correcta):** si están ubicados en otros lugares, **mantiene la competencia el juez que conoce la primera demanda**.\n\nEstas reglas se desarrollan también en el Reglamento del D. Leg. 1373, aprobado por **D.S. N.º 007-2019-JUS**.",
+ "usage": {
+  "input_tokens": 827,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1072,
+  "output_tokens_details": {
+   "thinking_tokens": 680
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 680,
+ "stop_reason": "end_turn"
+}

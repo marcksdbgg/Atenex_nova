@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-10-13-Q25",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 3 del TUO de la Ley de Tributación Municipal (D.S. 156-2004-EF) enumera cuatro fuentes de ingresos tributarios municipales:\n- los impuestos municipales del Título II;\n- las contribuciones y tasas que determinen los Concejos Municipales, dentro de los límites del Título III;\n- los impuestos nacionales creados en favor de las Municipalidades y recaudados por el Gobierno Central (Título IV);\n- los contemplados en las normas del Fondo de Compensación Municipal [p1][p3].\n\nContraste de las alternativas:\n- **A** es falsa. La lista del artículo 3 tiene cuatro fuentes, de modo que los impuestos nacionales recaudados por el Gobierno Central no son la única [p1].\n- **C** es falsa. Esos impuestos nacionales están expresamente incluidos en el literal c) del artículo 3 [p1].\n- **B** es correcta. Entre las contribuciones, la norma solo reconoce como ingreso municipal las que determinan los Concejos Municipales (art. 3 b). Las contribuciones del régimen tributario nacional, que no crea el Concejo Municipal, no forman parte de ese rubro [p1][p2]. Este razonamiento sobre B es una inferencia mía a partir del texto del artículo 3, que no menciona de forma expresa a las contribuciones nacionales [conocimiento propio].\n- **D** es falsa, porque B es correcta.",
+ "usage": {
+  "input_tokens": 13222,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1295,
+  "output_tokens_details": {
+   "thinking_tokens": 777
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 777,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,53 @@
+{
+ "case_id": "notarial-2025-11-16-Q46",
+ "text": "Respuesta: C\n\nEl punto decisivo es la forma de la donación de inmuebles. El resultado se apoya en esa norma y en el Noveno Pleno Casatorio. No pude confirmar una resolución del Tribunal Registral sobre bloqueo y donación, y tampoco el texto de la Ley 26481.\n\n- **Forma solemne.** El art. 1625 del Código Civil exige escritura pública para donar inmuebles, \"bajo sanción de nulidad\". El Noveno Pleno Casatorio (Cas. 4442-2015-Moquegua) lo trata como forma solemne legal. Según ese Pleno, la minuta de donación inmobiliaria es un contrato nulo (art. 219.6 CC) que no produce ningún efecto jurídico.\n- **Bloqueo.** El Reglamento de Inscripciones del Registro de Predios (art. 135) permite extender el bloqueo con la solicitud del notario y la minuta. Su art. 136 dispone que, una vez inscrito el acto cuya prioridad se resguardaba, su eficacia se retrotrae a la fecha del asiento de presentación del bloqueo. Esa retroacción supone un acto que ya exista y sea válido. En la donación de inmuebles, la minuta sola no es un acto con efectos que puedan retrotraerse. La donación nace con la escritura pública.\n- **Tacha.** La falta de la forma solemne es un defecto insubsanable que afecta la validez del acto. Esto encaja en la tacha sustantiva del art. 42 del Reglamento General de los Registros Públicos. Ese artículo no lo verifiqué en esta sesión.\n- **Alternativas descartadas.**\n  - B cita bien la regla general del bloqueo, pero ignora la forma solemne de la donación.\n  - A falla porque el parte notarial presupone una escritura ya extendida, y el bloqueo se pide justamente con la minuta.\n  - D y E describen mal el bloqueo: no produce un \"cierre parcial\" de la partida ni una \"rogación cautiva\".",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "bloqueo registral notario minuta donación de inmueble Ley 26639 Ley 26481"
+   },
+   "chars": 8029
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento de Inscripciones del Registro de Predios bloqueo registral presentación copia certificada de la minuta"
+   },
+   "chars": 8356
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "RIRP",
+    "numero": "135"
+   },
+   "chars": 694
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "bloqueo registral Ley 26639 notario minuta actos y contratos constituyan amplíen o modifiquen derechos reales adquirientes"
+   },
+   "chars": 8256
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Tribunal Registral bloqueo registral donación de inmueble minuta escritura pública forma solemne tacha"
+   },
+   "chars": 8107
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3780,
+  "cache_creation_input_tokens": 22153,
+  "cache_read_input_tokens": 35684
+ },
+ "usd": 0.1003,
+ "latency_s": 31.6,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

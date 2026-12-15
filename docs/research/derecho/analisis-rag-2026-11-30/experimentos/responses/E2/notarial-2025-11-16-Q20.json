@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q20",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** el artículo 1981 del Código Civil peruano regula la responsabilidad vicaria del principal. Dispone que *\"aquel que tenga a otro bajo sus órdenes responde por el daño causado por este último, si ese daño se realizó en el ejercicio del cargo o en cumplimiento del servicio respectivo. El autor directo y el autor indirecto están sujetos a responsabilidad solidaria.\"*\n\n- **Por qué se aplica:** Alberto, dependiente del empleador, causó el daño mientras cumplía el servicio encomendado (repartir los bienes vendidos). Que el vehículo sea suyo no altera la relación de subordinación.\n- **Naturaleza de la responsabilidad:** es objetiva, porque no exige probar culpa del empleador. Se funda en la relación de dependencia y en el riesgo y beneficio de la actividad. Además, la conducción de un vehículo es actividad riesgosa (art. 1970 CC).\n\n**Descarte de las demás alternativas:**\n- **A) Incorrecta.** El empleador no responde por un hecho propio, sino por el hecho de su dependiente (responsabilidad indirecta).\n- **B) Incorrecta.** El Código de 1984 abandonó la culpa *in vigilando* o *in eligendo*. No se presume ni se exige culpa del principal.\n- **D) Incorrecta.** La norma establece responsabilidad solidaria entre el autor directo (Alberto) y el indirecto (el empleador), no exclusiva del empleador.\n- **E) Incorrecta.** No es una responsabilidad subsidiaria condicionada a la insolvencia del conductor. Es solidaria, y la víctima puede dirigirse contra cualquiera de los dos.\n\nPor último, la eventual ruptura del nexo causal por el hecho de un tercero (el vehículo que sobreparó, art. 1972 CC) podría eximir a ambos de responsabilidad. Sin embargo, la pregunta se centra en la naturaleza de la responsabilidad del empleador, que es objetiva.",
+ "usage": {
+  "input_tokens": 377,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 961,
+  "output_tokens_details": {
+   "thinking_tokens": 237
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 237,
+ "stop_reason": "end_turn"
+}

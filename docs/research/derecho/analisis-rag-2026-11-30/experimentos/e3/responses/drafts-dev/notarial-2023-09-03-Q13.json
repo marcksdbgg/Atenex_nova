@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q13",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** Las partes pactaron una cláusula resolutoria expresa, que según el **artículo 1430 del Código Civil** permite resolver el contrato cuando una de las partes no cumple una prestación determinada, establecida con precisión en el contrato. En este caso la prestación es el pago de la renta mensual. La resolución opera de pleno derecho cuando la parte interesada comunica a la otra que quiere valerse de esa cláusula. Manuel solo necesita comunicar a Julián que resuelve el contrato por la falta de pago de la quinta mensualidad. No requiere intimación previa ni intervención judicial.\n\n**Por qué no las demás:**\n- **B)** Describe la resolución por intimación del **artículo 1429**, que exige carta notarial con un plazo no menor de 15 días. Ese mecanismo se aplica cuando no hay cláusula resolutoria expresa. Tampoco coincide con el **artículo 1698**, que regula la resolución del arrendamiento por falta de pago y exige un plazo de 30 días.\n- **C)** Cuando hay cláusula resolutoria expresa, las partes ya han valorado la importancia de esa prestación. No se exige un juicio de gravedad del incumplimiento.\n- **D)** La resolución por cláusula expresa es extrajudicial. El juez solo interviene si el deudor cuestiona la resolución.",
+ "usage": {
+  "input_tokens": 647,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1334,
+  "output_tokens_details": {
+   "thinking_tokens": 849
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 849,
+ "stop_reason": "end_turn"
+}

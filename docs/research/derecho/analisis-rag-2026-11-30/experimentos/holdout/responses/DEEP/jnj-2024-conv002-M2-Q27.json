@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q27",
+ "text": "Respuesta: A\n\nEl hecho de Luis Miguel es un caso de concurso aparente de leyes, no de concurso ideal ni real. Se aplica solo el artículo 200 del Código Penal.\n\n- **Tipo especial.** El artículo 200 (en el texto de julio de 2024, su segundo párrafo; hoy figura como 200.3) castiga con la pena del tipo básico, de 10 a 15 años, a quien suministra información que conoció por razón o con ocasión de sus funciones, cargo u oficio, con la finalidad de contribuir a la extorsión. Eso es exactamente lo que se le atribuye. La extorsión además se consumó, porque Juana entregó la ventaja económica.\n- **Tipo general.** El artículo 317-A (marcaje o reglaje) castiga con 3 a 6 años a quien, para cometer o facilitar la extorsión u otros delitos, acopia o entrega información. No exige que la información se haya conocido por razón de funciones, cargo u oficio. Ese elemento adicional hace del artículo 200 la norma especial.\n- **Una sola conducta.** Hay un único hecho, entregar información para la misma extorsión, y una sola afectación del bien jurídico. Aplicar ambos tipos sancionaría dos veces lo mismo (*ne bis in idem*). Por eso se descartan el concurso ideal (B) y el real (D), y también el reglaje como figura única (C).\n- **Fuente.** El artículo 8 del Título Preliminar del Código Penal no dice expresamente «especialidad»; el principio viene de la doctrina y de la jurisprudencia penal. Mi conclusión sigue ese criterio general. No encontré un acuerdo plenario que resuelva este caso concreto. Lo que sí confirmé en el texto de los artículos 200 y 317-A es la diferencia de elementos y de penas entre ambos tipos.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "317-A"
+   },
+   "chars": 1402
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "reglaje o marcaje artículo 317-A concurso aparente extorsión artículo 200 suministra información"
+   },
+   "chars": 7725
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1518,
+  "cache_creation_input_tokens": 22498,
+  "cache_read_input_tokens": 17961
+ },
+ "usd": 0.0375,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

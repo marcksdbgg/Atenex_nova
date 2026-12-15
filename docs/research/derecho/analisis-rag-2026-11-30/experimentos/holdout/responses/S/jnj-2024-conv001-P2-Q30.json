@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q30",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El allanamiento y descerraje de un inmueble o local cerrado, como el almacén de Iván, exige autorización judicial previa. Se admiten solo excepciones tasadas, como el delito flagrante o el peligro inminente.\n\n- **Constitución, art. 2 inc. 9:** garantiza la inviolabilidad del domicilio. Nadie puede ingresar ni registrar un domicilio sin autorización de quien lo habita o mandato judicial motivado, salvo flagrante delito o muy grave peligro de su perpetración.\n- **Código Procesal Penal (D. Leg. 957), art. 214 y ss.:** el Fiscal solicita al Juez la orden de allanamiento y descerraje cuando hay motivos plausibles de que en el inmueble hay bienes delictivos. La Policía solo puede actuar sin orden en los supuestos excepcionales de flagrancia o peligro inminente.\n- **Código Procesal Penal, arts. 218 y ss.:** la incautación de bienes también requiere orden judicial motivada, salvo urgencia o peligro en la demora.\n\nEn el caso, los vehículos estaban guardados en el almacén de Iván, que no estaba siendo intervenido en flagrancia. La Policía rompió el portón sin orden judicial. Por eso el allanamiento no es válido.\n\nLas demás alternativas no son correctas:\n- **A y B:** la vinculación del bien con el delito, o la utilidad para la investigación, no sustituye la autorización judicial.\n- **D:** el vehículo sí puede ser instrumento del delito. El defecto del allanamiento es la falta de orden judicial, no la naturaleza de los bienes.",
+ "usage": {
+  "input_tokens": 602,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1643,
+  "output_tokens_details": {
+   "thinking_tokens": 1052
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1052,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q22",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nEl Código Civil peruano, en el artículo 113, que regula el comité como persona jurídica no lucrativa, encarga al Ministerio Público vigilar, de oficio o a pedido de parte, que los aportes recaudados por el comité se conserven y se destinen a la finalidad propuesta. Cito el artículo de memoria y no lo he contrastado con el texto vigente.\n\nEl Consejo de Supervigilancia (alternativa A) es un órgano propio de las fundaciones, previsto en los artículos 99 y siguientes, y no cumple esta función respecto del comité. Las alternativas B y C no corresponden a ninguna institución prevista por la norma para esta vigilancia.",
+ "usage": {
+  "input_tokens": 279,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 780,
+  "output_tokens_details": {
+   "thinking_tokens": 537
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 537,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q04",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento normativo:** Código Penal peruano (Decreto Legislativo 635), **artículo 20, inciso 8**. Está exento de responsabilidad penal quien obra por disposición de la ley, en cumplimiento de un deber o en el ejercicio legítimo de un derecho, oficio o cargo. La alternativa C reproduce esta causa de justificación. Su cláusula final (\"siempre que no se utilicen medios prohibidos por la ley\") no figura en el texto del inciso, pero es coherente con él, porque el ejercicio de un derecho o el cumplimiento de un deber solo son legítimos dentro de los límites legales. Es la única alternativa que no contradice la norma.\n\n**Por qué las demás son incorrectas:**\n- **A)** El **artículo 20, inciso 3** exige como requisito de la legítima defensa la *falta de provocación suficiente* de quien se defiende. La alternativa dice lo contrario.\n- **B)** El **artículo 20, inciso 4** (estado de necesidad justificante) exige que el bien protegido sea de *mayor interés* que el bien dañado. Si el daño causado es ostensiblemente mayor, no hay justificación.\n- **D)** La fuerza física irresistible, regulada también en el **artículo 20**, debe provenir de un tercero o de la naturaleza. No opera si el propio agente la provocó voluntaria o negligentemente.",
+ "usage": {
+  "input_tokens": 489,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2174,
+  "output_tokens_details": {
+   "thinking_tokens": 1681
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1681,
+ "stop_reason": "end_turn"
+}

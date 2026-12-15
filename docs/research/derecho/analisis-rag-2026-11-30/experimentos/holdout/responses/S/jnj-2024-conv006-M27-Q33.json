@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q33",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **A es incorrecta.** Afirma que los hechos ocurrieron en Lima, pero el enunciado dice que la invasión se produjo en Máncora, Piura.\n- **B es incorrecta.** El artículo 9 del Código Penal regula el *momento* de comisión del delito, no el lugar ni la competencia. El lugar de comisión está en el artículo 5 del Código Penal.\n- **C es incorrecta.** Ninguna norma hace depender la competencia de la Fiscalía de Lima de un proceso judicial previo en esa ciudad.\n- **La competencia territorial.** Según el artículo 21 del Código Procesal Penal (D. Leg. 957), la competencia territorial se determina en primer lugar por el lugar donde se cometió el hecho. Eso apunta a Piura. Si hubiera conexión con una organización criminal, podrían intervenir fiscalías especializadas (Ley 30077 y normas orgánicas del Ministerio Público).\n- **La Fiscalía de Prevención del Delito.** Según la Ley Orgánica del Ministerio Público (D. Leg. 52), su función es preventiva y no investiga ni persigue el delito.\n\nPor todo ello, ninguna de las tres primeras alternativas es correcta, y corresponde marcar D.",
+ "usage": {
+  "input_tokens": 571,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1257,
+  "output_tokens_details": {
+   "thinking_tokens": 796
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 796,
+ "stop_reason": "end_turn"
+}

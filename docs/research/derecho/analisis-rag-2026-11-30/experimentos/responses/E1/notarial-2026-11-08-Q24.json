@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q24",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 315 del Código Civil peruano establece que, para disponer de los bienes sociales o gravarlos, se requiere la intervención del marido y de la mujer. Esto significa que ambos cónyuges deben manifestar su voluntad, ya sea de manera conjunta o mediante poder especial. La regla se aplica porque el inmueble se adquirió durante el matrimonio y con recursos generados después de este, por lo que es un bien social conforme al artículo 310. La administración del patrimonio social es, además, conjunta (artículo 313 y siguientes).\n\n**Por qué las otras alternativas no son correctas:**\n- **A)** El artículo 315 exige poder especial para actos de disposición, y un poder general de administración no basta. El artículo 292 y la doctrina refuerzan que los actos de disposición requieren facultades expresas.\n- **B)** El artículo 240 se refiere a la dispensa judicial en materia de impedimentos matrimoniales y no regula la venta de bienes sociales. Cuando un cónyuge se niega, la vía es la autorización judicial prevista en el artículo 315 (último párrafo, según el supuesto) o la que corresponda, pero esa autorización no se sustenta en el artículo 240.\n- **D)** El artículo 314 trata de la administración de los bienes propios y de los sociales en ciertos casos, y no exige autorización de los hijos. Estos no intervienen en la disposición de bienes sociales.",
+ "usage": {
+  "input_tokens": 458,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 512,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

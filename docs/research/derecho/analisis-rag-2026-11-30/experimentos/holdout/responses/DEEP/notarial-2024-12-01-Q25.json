@@ -1,0 +1,51 @@
+{
+ "case_id": "notarial-2024-12-01-Q25",
+ "text": "Respuesta: C\n\nNo pude consultar el texto exacto del Reglamento de la Ley 30313 (D.S. 010-2016-JUS). Esta respuesta se apoya en lo que recuerdo de esa norma y en descartar las otras tres alternativas.\n\n- **Norma aplicable:** la materia se rige por la Ley 30313, que modificó el art. 2013 del Código Civil y la Sexta disposición complementaria del D. Leg. 1049, y por su Reglamento. El art. 2013 del Código Civil dispone que el asiento se cancela en sede administrativa cuando se acredita suplantación de identidad o falsedad documentaria. Este punto sí lo vi en las fuentes consultadas.\n- **C (correcta):** recuerdo que el Reglamento atribuye la solicitud a la Oficina Registral de la sede principal de la Zona Registral. El jefe de esa Zona Registral resuelve la cancelación. No pude confirmar el artículo exacto. La Directiva de SUNARP sobre falsificación que encontré dice que la Jefatura Zonal competente es la que tiene a su cargo la oficina donde se inscribió el asiento. Eso va en la misma línea, aunque no es el texto literal de la alternativa.\n- **A (incorrecta):** la legitimación para pedir la cancelación de un asiento sustentado en instrumento consular no corresponde a \"cualquier persona\". Corresponde al Ministerio de Relaciones Exteriores, mediante su presentante acreditado.\n- **B (incorrecta):** el juez o funcionario sí oficia al Registro cuando la falsificación recae en una decisión judicial o un acto administrativo. El error está en la segunda frase, que atribuye la presentación al presentante del Ministerio de Relaciones Exteriores. Esa figura pertenece al supuesto del instrumento consular.\n- **D (incorrecta):** el adverbio \"solo\" restringe indebidamente la legitimación al Consejo de Arbitraje de la Cámara de Comercio. Para la decisión arbitral están legitimados también el árbitro o tribunal arbitral y la institución arbitral.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 cancelación del asiento registral por suplantación de identidad o falsificación de documentación; instrumento consular, decisión judicial, laudo arbitral legitimidad solicitud de cancelación"
+   },
+   "chars": 8164
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Reglamento D.S. 010-2016-JUS solicitud de cancelación asiento registral irregular Oficina Registral sede principal Jefe de la Zona Registral"
+   },
+   "chars": 8353
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "falsificación instrumento consular solicitud de cancelación presentante del Ministerio de Relaciones Exteriores acreditado ante el Registro"
+   },
+   "chars": 7935
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo del Notariado Sexta disposición complementaria suplantación otorgantes notario presentar solicitud de cancelación del asiento registral Oficina Registral competente"
+   },
+   "chars": 7908
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 30313 cancelación en sede administrativa del asiento registral; decisión judicial o acto administrativo falsificado; juez o funcionario público oficia; instrumento consular; laudo arbitral; Jefe Zonal resuelve"
+   },
+   "chars": 8028
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3555,
+  "cache_creation_input_tokens": 34031,
+  "cache_read_input_tokens": 68448
+ },
+ "usd": 0.0672,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

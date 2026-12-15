@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-07-23-Q01",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Las partes pactaron una cláusula resolutoria expresa, que el Código Civil peruano regula en el **artículo 1430**. Según este artículo, el contrato se resuelve de pleno derecho cuando la parte interesada comunica a la otra que quiere valerse de la cláusula. La resolución opera con esa comunicación, sin necesidad de acudir al juez, y el juez solo declara lo que ya ocurrió si hay controversia.\n\n- **A) Incorrecta.** Cuando la cláusula resolutoria es expresa y señala la obligación incumplida (aquí, el pago de una armada), no se exige que el incumplimiento sea grave. Basta con que ocurra el supuesto pactado.\n- **B) Incorrecta.** No hace falta demanda judicial, porque la resolución se produce por comunicación (art. 1430). La vía judicial corresponde a la resolución por incumplimiento del **artículo 1428**, que es distinta.\n- **D) Incorrecta.** Ese es el mecanismo de la resolución por intimación del **artículo 1429**, con carta notarial y plazo no menor de 15 días. No se aplica cuando existe cláusula resolutoria expresa, que se rige por el artículo 1430.",
+ "usage": {
+  "input_tokens": 684,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1604,
+  "output_tokens_details": {
+   "thinking_tokens": 1165
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1165,
+ "stop_reason": "end_turn"
+}

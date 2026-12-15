@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q23",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación**\n\n- **Norma aplicable.** El artículo 398-A del Código Penal (incorporado por el Decreto Legislativo N.° 1351, de 2017) tipifica el *cohecho activo en el ámbito de la función policial*. Sanciona a quien, bajo cualquier modalidad, ofrece, da o promete a un miembro de la Policía Nacional un donativo, ventaja o beneficio para que realice u omita actos propios de su función.\n - Si el acto viola sus obligaciones, la pena es privativa de libertad de 4 a 6 años, más inhabilitación y días-multa.\n - Si el acto no viola sus obligaciones, la pena es de 3 a 5 años.\n\n- **Subsunción del caso.** Miguel entregó S/ 20.00 dentro de su libreta a María, efectivo policial, para que no le impusiera la papeleta. Ese acto le correspondía a María por su función de control del tránsito. El pago buscaba que omitiera un acto debido, por lo que encaja en el primer párrafo del art. 398-A.\n\n- **Por qué no las otras alternativas.**\n - **A) Art. 398:** se refiere a magistrados, fiscales, peritos, árbitros, miembros de tribunales administrativos y similares, no a policías.\n - **B) Art. 397:** es el tipo genérico, aplicable a cualquier funcionario o servidor público. Queda desplazado por el tipo especial del art. 398-A, conforme al principio de especialidad.\n - **D) Art. 398-B:** no tipifica un \"cohecho activo propio\". El cohecho propio y el impropio son modalidades dentro de cada tipo, no un artículo autónomo.\n\n- **Sobre \"no sabía que era delito\".** Esta alegación plantea un posible error de prohibición (art. 14, segundo párrafo, del Código Penal). No cambia la tipicidad del hecho. Además, el error sería claramente vencible, pues es notorio que sobornar a un policía es ilícito, y a lo sumo atenuaría la pena.",
+ "usage": {
+  "input_tokens": 641,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1272,
+  "output_tokens_details": {
+   "thinking_tokens": 552
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 552,
+ "stop_reason": "end_turn"
+}

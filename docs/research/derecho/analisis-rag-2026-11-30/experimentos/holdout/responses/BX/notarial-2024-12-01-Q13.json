@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q13",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa responsabilidad de los socios de la sociedad colectiva es solidaria e ilimitada, y todo pacto en contrario no surte efecto contra terceros (LGS, art. 265) [a1][p9]. Es subsidiaria porque el art. 273 de la LGS les da el beneficio de excusión. Según ese artículo, el socio requerido de pago de deudas sociales puede oponer, incluso con la sociedad en liquidación, la excusión del patrimonio social, indicando los bienes con los que el acreedor puede cobrar [p5].\n\nLas demás alternativas no explican el carácter subsidiario:\n- A) Todos los socios responden con su patrimonio, no solo el administrador [a1].\n- B) Que los socios sean gestores natos no guarda relación con la subsidiariedad. La administración corresponde a cada socio salvo régimen distinto en el pacto social (art. 270) [p5].\n- D) La restricción sobre títulos valores es otro tema. Aunque la sociedad civil sí la prevé (art. 298) [p19], no fundamenta la subsidiariedad de la responsabilidad.",
+ "usage": {
+  "input_tokens": 12382,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 391,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

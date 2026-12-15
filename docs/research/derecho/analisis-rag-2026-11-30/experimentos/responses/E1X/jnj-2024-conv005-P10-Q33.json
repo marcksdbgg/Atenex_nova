@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q33",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n- El **Código de los Niños y Adolescentes (Ley 27337), Artículo IX del Título Preliminar**, exige que en toda medida o decisión judicial que afecte a un niño se aplique el principio del **interés superior del niño**. Lo recoge también el art. 3 de la Convención sobre los Derechos del Niño y el art. 4 de la Constitución.\n- El **art. 81 del mismo Código** regula la tenencia cuando los padres están separados. Si no hay acuerdo o este perjudica al hijo, el juez la resuelve. Debe valorar, entre otros criterios, con qué progenitor convivió más tiempo el niño y qué le resulte más favorable, así como el parecer del niño. Ese análisis se orienta al bienestar del menor. Por eso comprende la capacidad de cada progenitor para ofrecer un entorno estable y seguro, y su compromiso real en el cuidado, la salud y la educación. Las pruebas de Ana sobre inasistencia a citas médicas, falta de participación y estabilidad del hogar se valoran bajo este criterio.\n\n**Por qué no las demás:**\n- **B:** los ingresos no son un criterio decisivo ni comparativo. La obligación alimentaria se reparte según las posibilidades de cada padre y no condiciona la tenencia.\n- **C:** el juez debe escuchar la opinión del niño según su edad y madurez (art. 85 del Código y art. 12 de la Convención sobre los Derechos del Niño), pero no está vinculado por su preferencia. A los 5 años no es determinante.\n- **D:** las horas de trabajo de Roberto son un dato accesorio. Lo relevante es su compromiso y su capacidad efectiva de cuidado, no una cifra aislada.",
+ "usage": {
+  "input_tokens": 651,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1543,
+  "output_tokens_details": {
+   "thinking_tokens": 920
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 920,
+ "stop_reason": "end_turn"
+}

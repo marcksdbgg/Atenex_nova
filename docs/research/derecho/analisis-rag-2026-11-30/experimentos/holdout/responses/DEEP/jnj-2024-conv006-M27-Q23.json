@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv006-M27-Q23",
+ "text": "Respuesta: C\n\n**Punto decisivo.** El art. 202 inc. 2 del Código Penal sanciona a quien, «con violencia, amenaza, engaño o abuso de confianza, despoja a otro, total o parcialmente, de la posesión o tenencia de un inmueble». Las alternativas se distinguen por el medio comisivo (engaño frente a amenaza) y por el grado de ejecución (consumación frente a tentativa).\n\n**Por qué no son A ni B**\n- **B (turbación, inc. 3).** Exige violencia o amenaza. Anunciar «acciones legales» es el uso de una vía legítima y no una amenaza típica. Tampoco hubo violencia sobre personas ni sobre bienes.\n- **A (ejercicio legítimo de un derecho).** Reclamar la propiedad por la vía judicial sí sería legítimo. Aquí los dos señores fueron más lejos. Exigieron a la trabajadora del hogar que abandonara el predio en una fecha fija y le exhibieron documentos que solo «aparentemente» acreditaban su propiedad. Con ello la indujeron a error para que dejara el inmueble, que es lo que el inc. 2 llama engaño. Por eso la afirmación de que no hay ningún supuesto de usurpación es demasiado categórica.\n\n**Por qué es C**\n- El poseedor es José Alva. La trabajadora del hogar es solo servidora de la posesión (art. 897 CC), de modo que su salida no desposee a su empleador.\n- El despojo es un delito instantáneo de resultado. Se consuma cuando el agente, por esos medios, desplaza efectivamente al poseedor. Así lo recogen la Cas. 458-2015 Cajamarca y la jurisprudencia suprema sobre la naturaleza instantánea del delito.\n- Los reclamantes no ocuparon el predio y José Alva retornó el viernes. Hubo actos de ejecución dirigidos al despojo mediante engaño, pero el resultado no se produjo. Eso es tentativa conforme al art. 16 CP. La modificación de la Ley 32258 de 2025 es posterior al examen y no cambia esta conclusión.\n\nLas fuentes que encontré confirman la estructura del tipo y su carácter instantáneo, pero no resuelven este caso concreto. La elección de C se apoya en esa lectura de los hechos y no en un precedente directo.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "usurpación despojo engaño servidor de la posesión tentativa inmueble artículo 202 inciso 2"
+   },
+   "chars": 7687
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "usurpación turbación de la posesión violencia o amenaza ejercicio legítimo de un derecho acciones legales"
+   },
+   "chars": 7732
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2093,
+  "cache_creation_input_tokens": 23420,
+  "cache_read_input_tokens": 16192
+ },
+ "usd": 0.0414,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

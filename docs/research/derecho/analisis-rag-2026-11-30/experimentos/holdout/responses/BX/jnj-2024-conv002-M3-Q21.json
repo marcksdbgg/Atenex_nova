@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q21",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **Conducta típica.** Walter, asistente del Juzgado, solicitó S/. 1500 para \"proveer más rápido\" la subsanación de las copias devueltas por la Fiscalía, dentro de un proceso sometido a su conocimiento. Eso es una solicitud de ventaja a cambio de actuar sobre un asunto de su competencia, que corresponde al cohecho pasivo específico del artículo 395 (segundo párrafo, que sanciona a quien \"solicite, directa o indirectamente\" una ventaja). [a1]\n- **Agravante o tipo privilegiado por el cargo.** El artículo 396 no describe una conducta propia. Opera \"si en el caso del artículo 395\" el agente es \"secretario judicial, relator, especialista, auxiliar jurisdiccional o cualquier otro análogo\", y fija una pena distinta, de 5 a 8 años. Por eso la calificación correcta combina ambos artículos y no se limita al 396 solo (descarta B). [a2]\n- **Descarte de C.** La alternativa C omite el artículo 396, que es el que recoge la condición de auxiliar del agente. [a2]\n- **Descarte de D.** El cargo de \"asistente\" no figura expresamente en el artículo 396, cuya lista es secretario judicial, relator, especialista, auxiliar jurisdiccional \"o cualquier otro análogo\". El asistente entra por analogía, como auxiliar de la función jurisdiccional, y no por mención expresa. [a2]\n\nResumen: el delito es cohecho pasivo específico (art. 395) en concordancia con el art. 396, porque el asistente es un auxiliar jurisdiccional \"análogo\".",
+ "usage": {
+  "input_tokens": 14275,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1609,
+  "output_tokens_details": {
+   "thinking_tokens": 1022
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1022,
+ "stop_reason": "end_turn"
+}

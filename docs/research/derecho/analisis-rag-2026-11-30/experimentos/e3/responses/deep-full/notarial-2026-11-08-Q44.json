@@ -1,0 +1,41 @@
+{
+ "case_id": "notarial-2026-11-08-Q44",
+ "text": "Respuesta: B\n\nLa alternativa B es la incorrecta. La Ley General de Sociedades (Ley 26887) no limita la sociedad colectiva a personas naturales.\n\n- **B (incorrecta):** el art. 4 dice que la sociedad se constituye con al menos dos socios, «que pueden ser personas naturales o jurídicas». Los arts. 265 y siguientes, sobre la sociedad colectiva, no establecen ninguna excepción. La palabra «titular» corresponde a la EIRL, no a la colectiva.\n- **A (correcta):** el art. 265 dispone que los socios responden de forma solidaria e ilimitada, y que el pacto en contrario no produce efecto frente a terceros.\n- **D (correcta):** el art. 271 dice que ningún socio puede transmitir su participación sin el consentimiento de los demás.\n- **C (imprecisa):** el art. 270 dice que, salvo régimen distinto en el pacto social, la administración corresponde «separada e individualmente» a cada socio. «Conjuntamente» no es exacto, y el pacto se hace en el pacto social, no en el «estatuto». Con todo, el enunciado se parece al art. 270 en lo esencial, que es la administración por todos los socios salvo pacto distinto. Su defecto es de redacción, mientras que B contradice de frente el art. 4.\n\nElijo B porque es la única afirmación que contradice de forma clara el texto legal. La imprecisión de C parece una redacción descuidada del examinador y no el error buscado.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "270"
+   },
+   "chars": 233
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "271"
+   },
+   "chars": 363
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "4"
+   },
+   "chars": 465
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1209,
+  "cache_creation_input_tokens": 5456,
+  "cache_read_input_tokens": 4608
+ },
+ "usd": 0.0267,
+ "latency_s": 9.1,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

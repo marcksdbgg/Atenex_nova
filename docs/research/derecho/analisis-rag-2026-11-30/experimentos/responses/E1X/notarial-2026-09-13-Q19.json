@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q19",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** En el Código Civil peruano, la fractura del nexo causal se regula en el **artículo 1972**, en concordancia con el artículo 1970 y el artículo 1315 (caso fortuito o fuerza mayor). Según el artículo 1972, el autor **no está obligado a la reparación** cuando el daño fue consecuencia de caso fortuito o fuerza mayor, de hecho determinante de tercero o de la imprudencia de quien padece el daño.\n\n- La alternativa A es incorrecta porque la fractura causal **no limita** la responsabilidad del agente de la causa inicial, sino que lo **exonera por completo**, al quedar roto el vínculo entre su conducta y el daño. La responsabilidad solo se limita o reduce en la concausa o concurrencia de culpas, como en el artículo 1973. Esa es otra figura.\n- La B es correcta, pues la fractura supone una causa inicial y una causa ajena que la interrumpe.\n- La C es correcta en lo esencial, porque el daño se atribuye a la causa ajena y responde su autor cuando lo hay, como el tercero.\n- La D es correcta, porque la fractura es un tema de causalidad, es decir, del nexo entre la conducta y el daño.\n\nEste criterio se apoya en una lectura doctrinal del artículo 1972, que no usa la expresión «fractura causal».",
+ "usage": {
+  "input_tokens": 254,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1834,
+  "output_tokens_details": {
+   "thinking_tokens": 1352
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1352,
+ "stop_reason": "end_turn"
+}

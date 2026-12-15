@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q04",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **A** es incorrecta. El art. 20 inc. 3 CP exige, para la legítima defensa, la «falta de provocación suficiente de quien hace la defensa». La alternativa pide lo contrario, una provocación previa y suficiente [a1].\n- **B** es incorrecta. El estado de necesidad justificante (art. 20 inc. 4) exige que el bien protegido sea «predominante sobre el interés dañado» y que se emplee un medio adecuado. No ampara un daño ostensiblemente mayor al mal evitado [a1].\n- **C** es la alternativa correcta. El art. 20 inc. 8 exime a quien obra «por disposición de la ley, en cumplimiento de un deber o en el ejercicio legítimo de un derecho, oficio o cargo» [a1]. La condición «que no se utilicen medios prohibidos por la ley» no figura en el texto, pero es coherente con la exigencia de que el ejercicio o cumplimiento sea legítimo y conforme a derecho, por lo que no contradice la norma [p3] [conocimiento propio].\n- **D** es incorrecta. El art. 20 inc. 6 exime a quien obra por una fuerza física irresistible «proveniente de un tercero o de la naturaleza». No ampara la fuerza que el propio agente provocó voluntaria o negligentemente [a1].",
+ "usage": {
+  "input_tokens": 15220,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 730,
+  "output_tokens_details": {
+   "thinking_tokens": 255
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 255,
+ "stop_reason": "end_turn"
+}

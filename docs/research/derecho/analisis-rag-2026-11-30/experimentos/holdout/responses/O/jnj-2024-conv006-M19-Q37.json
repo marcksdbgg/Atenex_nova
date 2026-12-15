@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M19-Q37",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Norma aplicable:** artículo 200 del Código Penal peruano (Extorsión), en la modalidad conocida como **secuestro extorsivo**. El párrafo pertinente del artículo sanciona con pena no menor de veinte ni mayor de treinta años al agente que, para obtener una ventaja económica indebida o de cualquier otra índole, **mantiene en rehén a una persona**.\n\n- **Subsunción del caso:** los sujetos privaron de libertad a Andrea de forma violenta y con armas. Luego exigieron una fuerte suma de dinero como condición para liberarla, y la liberaron tras recibir el pago. La privación de libertad fue el medio para obtener una ventaja patrimonial indebida. Esto configura el secuestro extorsivo del art. 200 y no un simple secuestro.\n\n- **Agravante:** el mismo art. 200, en su último párrafo, prevé **cadena perpetua** cuando el rehén es menor de edad. Concurren además la pluralidad de agentes y el uso de armas.\n\n**Descarte de las demás alternativas:**\n- **B)** El secuestro del art. 152 (\"cualquiera sea el móvil\") es un tipo residual. Cuando la privación de libertad busca una ventaja económica, rige por especialidad el art. 200.\n- **C)** El primer párrafo del art. 200 regula la extorsión básica mediante violencia o amenaza. No regula la toma de rehenes, que es una modalidad específica con pena mayor.\n- **D)** El chantaje (art. 201) consiste en obtener un provecho amenazando con revelar o difundir hechos que dañen el honor de alguien. No incluye la privación de libertad.",
+ "usage": {
+  "input_tokens": 624,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 838,
+  "output_tokens_details": {
+   "thinking_tokens": 240
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 240,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q16",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Sustento:** El artículo 950 del Código Civil peruano regula la usucapión de bienes inmuebles. Establece que la propiedad inmueble se adquiere por prescripción mediante la posesión continua, pacífica y pública como propietario durante **diez años**. Ese es el plazo de la prescripción adquisitiva **ordinaria o larga**, que no exige buena fe ni justo título. Solo se reduce a **cinco años** cuando median justo título y buena fe.\n\nEn el caso, la poseedora alegó una posesión de cinco años, de julio de 2018 a agosto de 2023. Ese plazo corto solo le habría servido si hubiera tenido justo título y buena fe. La demanda de desalojo notificada en agosto de 2020 y la mala fe declarada por el juzgado la dejan fuera de ese supuesto, por lo que necesitaba diez años.\n\n**Observación:** Como el inmueble pertenecería a una comunidad campesina, también habría que considerar el artículo 89 de la Constitución, que declara imprescriptibles las tierras comunales salvo abandono. Pero la pregunta se refiere al plazo general de prescripción sin buena fe, que según el artículo 950 del Código Civil es de diez años.",
+ "usage": {
+  "input_tokens": 542,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 842,
+  "output_tokens_details": {
+   "thinking_tokens": 407
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 407,
+ "stop_reason": "end_turn"
+}

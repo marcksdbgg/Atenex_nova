@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q46",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- La donación de inmuebles debe constar en escritura pública, con indicación individual del inmueble, su valor real y las cargas, \"bajo sanción de nulidad\" (CC art. 1625) [a1][p7]. Esa escritura es forma solemne legal. La minuta de donación inmobiliaria incumple esa forma y es nula conforme al art. 219.6 CC, por lo que no produce efectos jurídicos [p5][p9].\n- La eficacia del bloqueo registral se retrotrae a la fecha del asiento de presentación del bloqueo, una vez inscrito el acto cuya prioridad se resguarda [p20]. Si el acto solo existe con la escritura pública, la minuta no puede sustentar esa retroacción.\n- La tacha sustantiva procede cuando el título adolece de defecto insubsanable que afecta la validez de su contenido (Reglamento General de los Registros Públicos, art. 42.1.a) [p6]. La falta de forma solemne es un defecto de ese tipo.\n- A es incorrecta porque la razón de fondo no es solo que se debió presentar otro documento, sino que el acto sin escritura es nulo y el defecto es insubsanable.\n- B es incorrecta porque no tiene en cuenta la forma solemne y cita la Ley 26481, cuando el bloqueo lo regula la Ley 26639 [conocimiento propio].\n- D y E no responden al problema de forma solemne y atribuyen al bloqueo efectos o una rogación \"cautiva\" que no existen [conocimiento propio].\n\nMi elección de C se apoya en estas normas y en recordar que la Ley 26639 admite la minuta para el bloqueo, lo cual no está en los textos recuperados. No pude confirmar ese punto.",
+ "usage": {
+  "input_tokens": 12884,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2939,
+  "output_tokens_details": {
+   "thinking_tokens": 2327
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2327,
+ "stop_reason": "end_turn"
+}

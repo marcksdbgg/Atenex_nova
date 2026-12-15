@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q39",
+ "text": "Respuesta: C\n\n- Antes de la Ley 31676 (publicada el 27/01/2023), el art. 381 del CP sancionaba solo con 60 a 120 días-multa y no preveía inhabilitación. Los hechos son del 18/01/2023, así que rige ese texto anterior.\n- El art. 381 está en el Capítulo II del Título XVIII (delitos cometidos por funcionarios públicos). El art. 426 CP, según la Ley 31178 vigente al examen, dice que los delitos de los capítulos II y III \"que no contemplan la pena de inhabilitación, son sancionados, además, conforme a los incisos 1, 2, 4 y 8 del artículo 36. La inhabilitación en este caso es de uno a cinco años\".\n- Esa inhabilitación es principal y conjunta con la multa, no accesoria. El Acuerdo Plenario 2-2008/CJ-116 define la inhabilitación principal como la que se impone de forma autónoma y \"es la establecida en el tipo legal pertinente\". La accesoria, en cambio, solo acompaña a otra pena principal y se rige por el art. 39 CP, con la misma duración que esa pena.\n- El art. 426 la establece como pena propia del delito. El art. 38 lo confirma: fija el rango general de 6 meses a 10 años, pero exceptúa \"los supuestos del artículo 426\".\n- A es incorrecta, porque el plazo aplicable no es el del art. 38 sino el especial de uno a cinco años del art. 426.\n- B es incorrecta, porque califica la inhabilitación de accesoria cuando es principal.\n- D es incorrecta, porque omite la inhabilitación que impone el art. 426.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 426 Código Penal inhabilitación principal conjunta delitos capítulos II y III nombramiento ilegal 381"
+   },
+   "chars": 7595
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "37"
+   },
+   "chars": 167
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1755,
+  "cache_creation_input_tokens": 22689,
+  "cache_read_input_tokens": 18487
+ },
+ "usd": 0.039,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

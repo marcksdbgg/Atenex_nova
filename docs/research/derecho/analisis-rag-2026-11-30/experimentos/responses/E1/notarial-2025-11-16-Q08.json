@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q08",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La acción reivindicatoria (art. 927 del Código Civil peruano: «La acción reivindicatoria es imprescriptible y no procede contra aquel que adquirió el bien por prescripción») permite al propietario no poseedor recuperar el bien de quien lo posee, en manos de quien se encuentre. Esto es el *ius persequendi* o derecho de persecución: el titular puede seguir la cosa y reclamarla de cualquier tercero que la detente, sin importar quién sea.\n\n- La **absolutez o eficacia erga omnes** (A) se manifiesta en la oponibilidad general del derecho, y se concreta sobre todo en el deber general de respeto y en la tutela de la propiedad (art. 923 del CC). La reivindicatoria, en cambio, expresa más específicamente el poder de perseguir el bien.\n- La **inmediatez** (D) se refiere a la relación directa entre el titular y la cosa, sin intermediario.\n- La **exclusividad** (C) alude a que el derecho excluye a otros, y la **autonomía** (E) a que existe por sí mismo.\n\nLa característica que se plasma en la pretensión reivindicatoria es, por tanto, la **persecutoriedad** (B), sustentada en los arts. 923 y 927 del Código Civil.",
+ "usage": {
+  "input_tokens": 233,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 457,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

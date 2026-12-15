@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q15",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Sistema peruano (art. 949 del Código Civil):** la sola obligación de enajenar un inmueble determinado hace al acreedor propietario de él, salvo disposición legal o pacto en contrario. Es un sistema consensual, de transferencia por efecto del contrato, y la inscripción no es constitutiva. Por eso la regla es general y admite excepciones, lo que descarta la expresión \"sin excepción\" de la alternativa B.\n\n- **Oponibilidad (arts. 2012, 2013, 2014 y 2022 del Código Civil):** el Registro se rige por los principios de publicidad, legitimación (se presume que el contenido del asiento es exacto y válido mientras no se rectifique o declare judicialmente su invalidez) y fe pública registral. Para oponer derechos reales a terceros, el derecho debe estar inscrito (art. 2022).\n\n- **Sistema francés:** es también consensual (arts. 1196 y 1583 del Code civil; antes art. 1138). La publicidad inmobiliaria (*publicité foncière*, Decreto de 4 de enero de 1955) tiene efecto de oponibilidad a terceros y no es constitutiva. El registro francés es de transcripciones de documentos, con efecto negativo: garantiza que quien aparece como titular no ha transmitido, pero no garantiza que sea el verdadero titular. Por ello se relaciona con el peruano en el carácter consensual de la transferencia y en la tradición espiritual (*traditio ficta*, consentimiento), junto con el principio de legitimación.\n\n- **Descarte de las demás alternativas:**\n  - A es incorrecta porque ni el sistema peruano ni el francés exigen la inscripción como constitutiva.\n  - B es incorrecta por el \"sin excepción\" y por referirse a la *traditio* física y a la rogación.\n  - D es incorrecta porque el bloqueo registral (reserva de rango, arts. 2016 y 2017 del Código Civil, prioridad registral) no es requisito para transferir el dominio.",
+ "usage": {
+  "input_tokens": 873,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 717,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q21",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** Walter es asistente de un juzgado, es decir, auxiliar jurisdiccional, y exigió S/. 1500 a la litigante para acelerar la subsanación del expediente, algo que debía hacer sin cobro alguno. Esa conducta corresponde a la corrupción pasiva de auxiliares jurisdiccionales del **artículo 396 del Código Penal**.\n\n- El artículo 396 enumera expresamente al secretario, relator, especialista, perito, depositario, interventor, traductor e intérprete. No menciona al \"asistente\", pero cierra la lista con la fórmula \"o cualquier otro análogo\". Por eso el asistente jurisdiccional entra por analogía en esa cláusula, como señala la alternativa B. Esto descarta la alternativa D, que sostiene que el cargo está previsto de manera expresa.\n- El artículo 395 (cohecho pasivo específico) se refiere al magistrado, fiscal, perito, árbitro o miembro de tribunal administrativo. No regula a los auxiliares jurisdiccionales, que tienen un tipo especial propio en el artículo 396. Por eso no corresponde calificar el hecho conforme al 395 ni \"en concordancia\" con él, lo que descarta las alternativas A, C y D.\n\nCito de memoria el texto de los artículos 395 y 396 y no lo he cotejado con la norma vigente al 21/07/2024.",
+ "usage": {
+  "input_tokens": 785,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1341,
+  "output_tokens_details": {
+   "thinking_tokens": 841
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 841,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q30",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación (Código Civil peruano):**\n\n- **Art. 302, inc. 3:** son bienes propios de cada cónyuge los que adquiera durante la vigencia del régimen a título gratuito, como una herencia. El dinero heredado es, por tanto, propio.\n- **Subrogación real:** si el inmueble se compra exclusivamente con ese dinero propio, conserva la misma naturaleza. El Código no lo enuncia expresamente, pero la doctrina lo acepta y el **art. 311, inc. 3** lo recoge al presumir que un bien adquirido con el producto de otro lo reemplaza.\n- **Art. 311, inc. 1:** todos los bienes se presumen sociales, pero solo mientras no se pruebe lo contrario. Acreditar que el inmueble se pagó únicamente con fondos heredados destruye esa presunción.\n\n**Por qué se descartan las demás:**\n\n- **A)** Adquirir el bien durante el matrimonio solo genera una presunción de bien social, que admite prueba en contrario.\n- **C)** La calificación de propio o social no depende de un pacto inscrito en Registros Públicos.\n- **D)** Destinar el inmueble a vivienda familiar no cambia su naturaleza jurídica.",
+ "usage": {
+  "input_tokens": 396,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 888,
+  "output_tokens_details": {
+   "thinking_tokens": 444
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 444,
+ "stop_reason": "end_turn"
+}

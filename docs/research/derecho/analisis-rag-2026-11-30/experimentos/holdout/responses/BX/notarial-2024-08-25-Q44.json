@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q44",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- **C es correcta.** El art. 1295 del Código Civil dispone que, de cualquier modo que se pruebe la condonación efectuada de común acuerdo entre acreedor y deudor, se extingue la obligación. La alternativa omite la cláusula final \"sin perjuicio del derecho de tercero\", pero no altera el sentido de la regla [a1][p14].\n- **A es incorrecta.** El art. 1296 establece que la condonación a uno de los garantes no extingue la obligación del deudor principal ni la de los demás garantes [p2].\n- **B es incorrecta.** El art. 1313 dispone que, si el mutuo disenso perjudica el derecho de tercero, \"se tiene por no efectuado\". No conserva su validez ni obliga a indemnizar [a3][p10].\n- **D es incorrecta**, porque C es correcta.",
+ "usage": {
+  "input_tokens": 13188,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 500,
+  "output_tokens_details": {
+   "thinking_tokens": 200
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 200,
+ "stop_reason": "end_turn"
+}

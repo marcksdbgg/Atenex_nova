@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M3-Q37",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** La parte in fine del artículo 41 de la Constitución Política del Perú, modificada por la Ley N° 30650 (20/08/2017), establece que el plazo de prescripción de la acción penal se duplica en los delitos cometidos contra la Administración Pública o el patrimonio del Estado. Esta regla rige tanto para funcionarios o servidores públicos como para particulares. Antes de la reforma, la duplicación se aplicaba solo a los delitos contra el patrimonio del Estado y, según el texto previo, a los funcionarios.\n\nLa opción A reproduce este texto. Las demás son incorrectas por lo siguiente:\n- B limita la duplicación a los funcionarios públicos, pero la norma incluye también a los particulares.\n- C y D omiten uno de los dos bienes jurídicos protegidos: el patrimonio del Estado en C y la Administración Pública en D.\n\nEl delito de nombramiento ilegal (art. 381 del Código Penal) es un delito contra la Administración Pública, por lo que se le aplica la duplicación del plazo. Los hechos ocurrieron en 2023, cuando la reforma constitucional ya estaba vigente, de modo que no hay problema de irretroactividad.",
+ "usage": {
+  "input_tokens": 827,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 840,
+  "output_tokens_details": {
+   "thinking_tokens": 408
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 408,
+ "stop_reason": "end_turn"
+}

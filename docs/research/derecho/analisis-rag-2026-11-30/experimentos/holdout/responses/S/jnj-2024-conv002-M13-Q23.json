@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M13-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La frase citada reproduce casi literalmente el principio de **nulidad** del Decreto Legislativo 1373, Decreto Legislativo sobre extinción de dominio, en su Título Preliminar (artículo II, \"Principios\"). Cito el artículo de memoria, así que conviene verificar el numeral exacto. Según ese principio, los actos jurídicos sobre bienes de origen o destino ilícito son nulos de pleno derecho. Por eso no generan efectos ni se consolidan con el paso del tiempo, y el bien puede ser objeto de extinción de dominio en cualquier momento. Esto vale aunque los presupuestos hayan ocurrido antes de la vigencia de la norma.\n\nLas otras opciones no encajan:\n- **Cosa juzgada y buena fe procesal:** no corresponden al contenido de la frase.\n- **Aplicación en el tiempo:** la norma tiene un principio propio con ese nombre, pero la frase se apoya en la nulidad de los actos sobre bienes ilícitos, no en reglas de vigencia temporal.",
+ "usage": {
+  "input_tokens": 782,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1409,
+  "output_tokens_details": {
+   "thinking_tokens": 1025
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1025,
+ "stop_reason": "end_turn"
+}

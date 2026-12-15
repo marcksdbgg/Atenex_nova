@@ -1,0 +1,53 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q28",
+ "text": "Respuesta: C\n\nNo pude confirmar el texto literal de la regla en las fuentes. Respondo por descarte y por mi conocimiento de la Ley Orgánica del Ministerio Público (D. Leg. 052).\n\n- **Lo que sí verifiqué.** El artículo 43 dice que los fiscales «pueden contar con el auxilio de Fiscales Adjuntos» cuando las necesidades del cargo lo requieran y el presupuesto lo permita. Así, el adjunto es auxiliar del fiscal titular y no tiene competencia propia. Los artículos 27, 28 y 44 a 49 figuran como derogados por la Ley 30483, de modo que el texto antiguo sobre los adjuntos no aparece en las fuentes.\n- **Por qué C.** Por esa condición de auxiliar, los adjuntos ejercen sus funciones por delegación del fiscal titular, y eso es lo que afirma la alternativa C. Se apoya también en el artículo 5 de la misma ley: el Ministerio Público es un cuerpo jerárquicamente organizado, y sus fiscales deben sujetarse a las instrucciones de sus superiores. Que la alternativa diga «fiscales» y no «fiscales adjuntos» parece una imprecisión de redacción de la pregunta.\n- **Por qué no D.** Es falsa, porque la subordinación al titular existe.\n- **Por qué no A.** La fuente de su actuación no es una «autorización legal» propia, sino la delegación del titular.\n- **Por qué no B.** La ley no fija el número de adjuntos «al inicio de cada Año Judicial». Para fiscales superiores y provinciales, el artículo 42 dice que el número lo determina «periódicamente» la Junta de Fiscales Supremos, según las necesidades y el presupuesto.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOMP",
+    "numero": "28"
+   },
+   "chars": 306
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley Orgánica del Ministerio Público fiscales adjuntos actúan por delegación de los fiscales titulares"
+   },
+   "chars": 7612
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LOMP",
+    "numero": "29"
+   },
+   "chars": 626
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "fiscales adjuntos ejercen sus funciones por delegación del fiscal titular; subordinados; número de fiscales adjuntos"
+   },
+   "chars": 7635
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de la Carrera Fiscal fiscal adjunto actúa por delegación auxilio del fiscal titular"
+   },
+   "chars": 7697
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2676,
+  "cache_creation_input_tokens": 27179,
+  "cache_read_input_tokens": 34562
+ },
+ "usd": 0.0508,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

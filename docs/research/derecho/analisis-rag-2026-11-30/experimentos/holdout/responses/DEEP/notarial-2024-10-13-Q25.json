@@ -1,0 +1,30 @@
+{
+ "case_id": "notarial-2024-10-13-Q25",
+ "text": "Respuesta: B\n\n**Norma decisiva:** el artículo 3 del TUO de la Ley de Tributación Municipal (D.S. 156-2004-EF) enumera cuatro fuentes de ingresos tributarios municipales. Lo verifiqué en el texto oficial recuperado con la búsqueda:\n- a) los impuestos municipales creados y regulados por el Título II;\n- b) las contribuciones y tasas que determinen los Concejos Municipales, dentro de los límites del Título III;\n- c) los impuestos nacionales creados en favor de las Municipalidades y recaudados por el Gobierno Central, conforme al Título IV;\n- d) los contemplados en las normas del Fondo de Compensación Municipal.\n\nLa Ley Orgánica de Municipalidades (Ley 27972) va en el mismo sentido. Su artículo 69 dice que son rentas municipales los tributos creados por ley a su favor y las contribuciones, tasas, arbitrios, licencias, multas y derechos creados por el Concejo Municipal. El artículo 196 de la Constitución recoge la misma lógica, con los tributos creados por ley a favor de las municipalidades y las contribuciones y tasas creadas por ordenanza.\n\n**Alternativas:**\n- **A es falsa.** El artículo 3 tiene cuatro fuentes. Decir que los impuestos nacionales recaudados por el Gobierno Central son «sólo y exclusivamente» el ingreso tributario municipal ignora las demás.\n- **C es falsa.** El literal c) del artículo 3 incluye expresamente esos impuestos nacionales como ingreso tributario municipal.\n- **B es verdadera.** Entre las contribuciones, el literal b) solo reconoce como municipales las que determinan los Concejos Municipales. Las contribuciones creadas bajo el régimen tributario nacional, como las de EsSalud o SENCICO, no son ingreso municipal. Esta última parte es inferencia mía a partir del texto del artículo 3 y de mi conocimiento del sistema tributario; la norma no las menciona de forma expresa.\n- **D es falsa**, porque B es correcta.\n\nEl análisis B (que eligió D) lee B como si negara toda contribución municipal. La alternativa dice «creadas bajo el régimen nacional tributario», que es una restricción distinta y coherente con el literal b).",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley de Tributación Municipal artículo 3 ingresos tributarios de las municipalidades impuestos nacionales creados en favor de las Municipalidades recaudados por el Gobierno Central"
+   },
+   "chars": 7494
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley Orgánica de Municipalidades artículo 69 rentas municipales contribuciones tasas impuestos creados por ley a favor de las municipalidades"
+   },
+   "chars": 7461
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2103,
+  "cache_creation_input_tokens": 23066,
+  "cache_read_input_tokens": 15720
+ },
+ "usd": 0.0409,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

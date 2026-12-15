@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q30",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** Según el **artículo 100 del Código Civil peruano**, la fundación se constituye mediante escritura pública, \"por una o varias personas naturales o jurídicas, indistintamente, o por testamento\". Por tanto, puede crearla un solo fundador, sea persona natural o jurídica.\n\nEsto la distingue de otras personas jurídicas civiles, como la asociación o el comité, que por su naturaleza requieren pluralidad de miembros. Se explica porque la fundación no es una organización de personas, sino de bienes: el **artículo 99 del Código Civil** la define como una organización no lucrativa instituida mediante la afectación de uno o más bienes a fines religiosos, asistenciales, culturales u otros de interés social.\n\nLas alternativas A, B y D son incorrectas porque exigen pluralidad de constituyentes o niegan la constitución unipersonal, en contra del artículo 100.",
+ "usage": {
+  "input_tokens": 307,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 464,
+  "output_tokens_details": {
+   "thinking_tokens": 142
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 142,
+ "stop_reason": "end_turn"
+}

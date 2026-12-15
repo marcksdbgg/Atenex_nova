@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q18",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\nEl demandado no tiene título propio: su posesión deriva de un arrendamiento celebrado con un tercero que figuraba como propietario registral. Para oponer esa posesión a la propietaria con título inscrito, solo podía ampararse en la fe registral.\n\n- **Art. 2014 del Código Civil (modificado por la Ley 30313):** protege al tercero que de buena fe adquiere a título oneroso algún derecho de quien en el registro aparece con facultades para otorgarlo. Ese tercero mantiene su adquisición aunque luego se anule el derecho del otorgante, siempre que la causa de nulidad no conste en los asientos registrales. La buena fe se presume mientras no se pruebe que conocía la inexactitud del registro.\n\n- **Por qué no aplica en el caso:**\n  - La demanda de nulidad estaba anotada antes de la fecha cierta del arrendamiento (art. 245 del Código Procesal Civil). La fecha consignada en el documento privado no es oponible a terceros.\n  - Por el art. 2012 del Código Civil, se presume que todos conocen el contenido de las inscripciones.\n  - Además, se acreditó que el demandado conocía la anulación del derecho de su arrendador.\n  - En consecuencia, no hay buena fe registral y su posesión carece de título que la justifique. Es precario según el art. 911 del Código Civil.\n\n- **Normas complementarias:**\n  - Art. 2022 del Código Civil: regla de oponibilidad entre derechos sobre inmuebles.\n  - Arts. 923 y 927 del Código Civil: facultad del propietario de reivindicar y carácter imprescriptible de la acción reivindicatoria.\n\n**Por qué se descartan las demás**\n\n- **A) Falsa.** Cuando la posesión deriva de un titular registral y se opone al propietario inscrito, sí debe ampararse en la fe registral.\n- **B) Falsa.** Un documento privado sin fecha cierta anterior a la anotación de la demanda no es oponible al propietario, aunque no se haya declarado su nulidad.\n- **D) Falsa.** La reivindicación exige acreditar la propiedad, no su inscripción, porque en el Perú la inscripción no es constitutiva (art. 949 del Código Civil). También exige que el demandado posea sin derecho.",
+ "usage": {
+  "input_tokens": 669,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1261,
+  "output_tokens_details": {
+   "thinking_tokens": 447
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 447,
+ "stop_reason": "end_turn"
+}

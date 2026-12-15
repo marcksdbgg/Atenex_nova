@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q13",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n- Esteban y Conrado pactan que Conrado cobre una comisión de S/ 1,000 si logra que Vilma celebre la compraventa con Esteban. Es un contrato de corretaje o mediación: Conrado solo acerca a las partes y cobra si el negocio se concluye. No se obliga a que Vilma venda.\n- El Código Civil peruano no regula este contrato en su Libro VII (Fuentes de las Obligaciones). Es, por tanto, un contrato atípico en el ámbito civil, sustentado en la libertad contractual (art. 1354 CC) y en la facultad de celebrar contratos atípicos (art. 1353 CC). El Código de Comercio (arts. 99 y ss.) solo trata la figura del corredor en el ámbito mercantil.\n- Las demás alternativas no encajan:\n  - **B y E** (promesa de hecho o de obligación de tercero, arts. 1470-1472 CC): en esa figura el promitente se obliga a que el tercero acepte o cumpla, y responde por indemnización si no lo logra (art. 1470 CC). Conrado no promete nada, así que no hay obligación ni responsabilidad que pueda agravarse con una prestación sustitutoria. La alternativa E, además, dice lo contrario de lo que establece el art. 1470.\n  - **C** (contrato por persona a nombrar, arts. 1473-1476 CC): lo celebra una parte que se reserva designar después a quien asumirá su posición. Aquí no hay reserva de designación.\n  - **D** (contrato en favor de tercero, arts. 1457-1459 CC): el contrato no se celebra para que Esteban adquiera un derecho frente a un promitente. Esteban es una de las partes de la comisión, no un tercero beneficiario.",
+ "usage": {
+  "input_tokens": 490,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1090,
+  "output_tokens_details": {
+   "thinking_tokens": 460
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 460,
+ "stop_reason": "end_turn"
+}

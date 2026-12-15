@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q06",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa función descrita es la **sistemática**. Consiste en ordenar y explicar los delitos de la Parte Especial como un sistema coherente, siguiendo una secuencia de ubicación y relevancia. Para ello se toman en cuenta la naturaleza y jerarquía del bien jurídico, la gravedad del hecho y la estructura dogmática del tipo [conocimiento propio].\n\nLas otras alternativas no encajan con esa descripción:\n- La función garantista se relaciona con el principio de legalidad y la prohibición de analogía (art. II del Título Preliminar del CP) [a2].\n- La función delimitadora no tiene que ver con ordenar los delitos por jerarquía.\n- La función dogmática se refiere a la construcción de los tipos y no a su ordenación jerárquica [conocimiento propio].\n\nLos textos recuperados no traen esta clasificación de funciones. Solo muestran la estructura de la Parte Especial, con tipos básicos (art. 106 CP) [a1], derivados (arts. 107 y 109) y catálogos de agravantes [p3][p20]. Por eso la respuesta se apoya en la doctrina.",
+ "usage": {
+  "input_tokens": 13322,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 724,
+  "output_tokens_details": {
+   "thinking_tokens": 321
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 321,
+ "stop_reason": "end_turn"
+}

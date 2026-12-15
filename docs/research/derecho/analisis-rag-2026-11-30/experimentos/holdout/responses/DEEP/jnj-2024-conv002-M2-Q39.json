@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q39",
+ "text": "Respuesta: C\n\nEl texto del Acuerdo Plenario N° 10-2019/CIJ-116 (XI Pleno Jurisdiccional, asunto «Organización criminal y técnicas especiales de investigación») define el punto. El fundamento sobre principios lo recoge en el apartado «6. Principio de pertinencia». Dice: «Autorizada la técnica especial de investigación, su ejecución ha de tener en cuenta la relación costo-beneficio y la complejidad de la investigación. Solo se ejecuta lo necesario para el debido esclarecimiento de los hechos investigados. Este principio sirve para definir el ámbito objetivo y subjetivo y la duración de la medida». La frase del enunciado coincide casi literalmente con ese pasaje.\n\nLas demás alternativas quedan descartadas:\n- **Especialidad (A):** el Acuerdo trata un principio de «especialidad» distinto. Exige que la técnica se relacione con la investigación de un hecho delictivo concreto y prohíbe usarla en investigaciones prospectivas.\n- **Celeridad (B) y Economía (D):** el pasaje de los principios de estas técnicas no desarrolla ninguno de los dos con esa definición. La descripción de costo-beneficio y complejidad pertenece solo al principio de pertinencia.\n\nLa clave es C. El análisis A (economía) se basó en la memoria y no en el texto del Acuerdo.\n\nFuente: Acuerdo Plenario N° 10-2019/CIJ-116, apartado «Principio de pertinencia». Como marco normativo de las técnicas especiales están los arts. 340 y 341 del CPP y el art. 13 de la Ley 30077.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 10-2019/CIJ-116 principio de pertinencia relación costo-beneficio complejidad de la investigación técnica especial"
+   },
+   "chars": 7950
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 10-2019/CIJ-116 principios técnicas especiales de investigación idoneidad necesidad subsidiariedad celeridad especialidad"
+   },
+   "chars": 7872
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 806,
+  "cache_creation_input_tokens": 25732,
+  "cache_read_input_tokens": 17961
+ },
+ "usd": 0.038,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

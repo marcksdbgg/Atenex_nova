@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q26",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa B es la incorrecta. En la Ley General de Sociedades (Ley N.º 26887), la transformación no da a los acreedores derecho de oposición. El Título sobre transformación (arts. 333 y ss.) solo contempla el derecho de separación de los socios que no votaron a favor del acuerdo (art. 336). Además, dispone que la transformación no modifica la responsabilidad de los socios frente a terceros ni afecta los derechos de los acreedores, que se mantienen (art. 342, según mi recuerdo de la numeración).\n\nLas otras alternativas son correctas:\n- **A y C (escisión y fusión):** los acreedores de las sociedades participantes pueden oponerse a la fusión (art. 355). A la escisión se le aplican las normas de la fusión (art. 367), de modo que el acreedor también puede oponerse si considera afectado su crédito.\n- **D (reducción de capital):** el acreedor cuyo crédito no esté adecuadamente garantizado puede oponerse a la ejecución del acuerdo de reducción de capital (art. 219).\n\nNo pude verificar la numeración exacta de los artículos sobre transformación, fusión y reducción de capital. Lo que sustenta la respuesta es el régimen descrito, no esa numeración.",
+ "usage": {
+  "input_tokens": 370,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1069,
+  "output_tokens_details": {
+   "thinking_tokens": 623
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 623,
+ "stop_reason": "end_turn"
+}

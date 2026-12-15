@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q46",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Base normativa:** Decreto Legislativo N.° 1049, Ley del Notariado, Sección de poderes (aproximadamente arts. 118 a 120). Cito la numeración de memoria; conviene verificarla en el texto vigente. La ley gradúa la formalidad del poder según la cuantía que se cobre o maneje:\n\n- **Poder por carta con firma legalizada:** procede cuando el monto no excede de media UIT (alternativa A, correcta).\n- **Poder fuera de registro:** procede para montos mayores a media UIT y hasta 3 UIT (alternativa B, correcta).\n- **Poder por escritura pública:** se exige para montos superiores a 3 UIT (alternativa C, correcta).\n\n**Por qué D es la incorrecta:** el tope del poder por carta con firma legalizada es media UIT, no 1 UIT. Un poder para un monto de hasta 1 UIT que supere media UIT debe otorgarse fuera de registro.",
+ "usage": {
+  "input_tokens": 268,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1105,
+  "output_tokens_details": {
+   "thinking_tokens": 761
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 761,
+ "stop_reason": "end_turn"
+}

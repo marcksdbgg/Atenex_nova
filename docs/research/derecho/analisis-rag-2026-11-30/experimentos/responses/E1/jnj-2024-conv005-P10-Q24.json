@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q24",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El llamado \"hurto famélico\" no está regulado como figura típica autónoma en el Código Penal peruano. Se trata de una situación que se analiza bajo el **estado de necesidad justificante** (art. 20 inc. 4 del Código Penal) o el **estado de necesidad exculpante** (art. 20 inc. 5). Ambos exigen un peligro actual e insuperable para bienes jurídicos como la vida, la integridad o la libertad, y que no pueda evitarse de otro modo. En la doctrina se entiende como la sustracción mínima de alimento para satisfacer una necesidad urgente, inmediata y grave de alimentación, propia o de la familia.\n\nEn el caso, no concurren esos requisitos:\n- Cada joven sustrajo una caja de 35 kilos de atún, valorizada en 350 soles. Esa cantidad excede por mucho el consumo inmediato.\n- Los jóvenes actuaban en grupo, revisando y abriendo vehículos con el fin de sustraer lo que encontraran, sin dirigirse específicamente a alimento. Esto indica un propósito de lucro y no una necesidad apremiante.\n- No hay evidencia de un peligro actual ni de una necesidad extrema.\n\nLas demás alternativas son incorrectas:\n- **A y B:** equiparan cualquier sustracción de alimento con el hurto famélico, lo cual es falso. Debe haber una necesidad real, actual y apremiante.\n- **D:** exige que el autor deba mantener a una familia, requisito que la norma no contempla. El estado de necesidad puede invocarse también para la propia necesidad.\n\nAdemás, la conducta podría configurar hurto agravado en banda o con concurso de personas (art. 186 del Código Penal), no un hurto famélico.",
+ "usage": {
+  "input_tokens": 642,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 625,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

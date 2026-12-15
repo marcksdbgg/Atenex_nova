@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q49",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El artículo 22 de la Ley General de Sociedades (Ley 26887) establece que el aporte transfiere en propiedad a la sociedad el bien aportado, salvo que se estipule que se hace a otro título [p13]. Por eso el socio no conserva el bien en su patrimonio personal, lo que descarta A y B.\n- Una vez inscrita, la sociedad tiene personalidad jurídica propia, distinta de la de sus socios (art. 6) [a1]. Su patrimonio responde por las obligaciones sociales (art. 31) [a5].\n- En la sociedad anónima el capital se integra con los aportes de los accionistas, que no responden personalmente de las deudas sociales (art. 51) [a2]. Esto confirma la separación entre el patrimonio social y el de los socios.\n- La alternativa D es incorrecta porque limita la falsedad de la afirmación a que la sociedad esté inscrita. El aporte transfiere la propiedad a la sociedad, y la inscripción es lo que le da personalidad jurídica (art. 6), pero la afirmación del socio es errónea en todo caso, no \"únicamente\" cuando hay inscripción [a1][p13].",
+ "usage": {
+  "input_tokens": 13510,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 562,
+  "output_tokens_details": {
+   "thinking_tokens": 147
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 147,
+ "stop_reason": "end_turn"
+}

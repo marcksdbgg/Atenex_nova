@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2025-11-16-Q52",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nLa capitalización de utilidades, reservas, beneficios, primas de capital o excedentes de revaluación es una modalidad de aumento de capital [a1]. Se hace con recursos que ya pertenecen a la sociedad y a sus accionistas, de modo que no entra ningún aporte externo. Las acciones nuevas se asignan a prorrata a los accionistas existentes, o se incrementa el valor nominal de las acciones ya emitidas (art. 203) [p1.s7]. Por tanto, no ingresan nuevos accionistas y la estructura accionaria no cambia. Esto la hace la alternativa falsa.\n\nLas demás alternativas sí pueden implicar el ingreso de nuevos accionistas:\n- **A:** En el aumento por nuevos aportes con oferta a terceros, las nuevas acciones se ofrecen a personas ajenas a la sociedad [p2.s4]. Los accionistas actuales tienen preferencia (art. 207), pero pueden no ejercerla o transferir su derecho, y entonces ingresan terceros [a2].\n- **B:** La capitalización de créditos de terceros convierte a los acreedores en accionistas [a1].\n- **D:** En la fusión por absorción, los socios de las sociedades extinguidas reciben acciones o participaciones de la absorbente, es decir, ingresan como accionistas nuevos [a4].\n- **E:** En la conversión de obligaciones en acciones no hay derecho de suscripción preferente de los accionistas [a2], y los obligacionistas pasan a ser accionistas [a1].",
+ "usage": {
+  "input_tokens": 13954,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 548,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

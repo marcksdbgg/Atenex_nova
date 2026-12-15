@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q13",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nEl inicio del procedimiento administrativo está regulado en el **TUO de la Ley del Procedimiento Administrativo General, Ley N.º 27444 (D.S. N.º 004-2019-JUS), artículo 119**, que establece que los procedimientos se inician **de oficio o a instancia de parte**. Además, el **artículo 124** regula el inicio de oficio, y los **artículos 122 y 124** (requisitos de escritos y solicitudes) regulan el inicio a pedido de parte.\n\nAnálisis de las opciones:\n\n- **A) Incorrecta.** El procedimiento no se inicia únicamente a pedido de parte. También puede iniciarse de oficio, por iniciativa de la propia autoridad (art. 119 y 128 del TUO de la LPAG).\n- **B) Incorrecta.** No exige en todos los casos la publicación en el Diario Oficial El Peruano. La publicación solo aplica en supuestos específicos, como normas de alcance general. El inicio de un procedimiento se formaliza con la presentación de la solicitud o con la notificación del acto de inicio al administrado.\n- **C) Incorrecta.** Los procedimientos clásicos de gravamen o sancionadores no son a pedido de parte, sino de oficio. Los procedimientos a pedido de parte clásicos son los de **aprobación automática, evaluación previa** (positivo o negativo) y otros, como las solicitudes de autorizaciones o licencias, que buscan obtener un beneficio o derecho. Los procedimientos de gravamen (sancionadores, de fiscalización) son los típicos de oficio.\n- **D) Correcta.** Ninguna de las anteriores es correcta.",
+ "usage": {
+  "input_tokens": 266,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 598,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

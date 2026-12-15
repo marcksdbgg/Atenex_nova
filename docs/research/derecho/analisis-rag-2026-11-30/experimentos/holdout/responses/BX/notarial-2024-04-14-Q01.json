@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q01",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El terreno estaba inscrito a favor de los esposos antes de iniciarse la obra. El art. 2012 del Código Civil presume, sin admitir prueba en contrario, que toda persona conoce el contenido de las inscripciones [a3]. Por eso el poseedor no propietario no puede alegar buena fe y se entiende que edificó de mala fe en terreno ajeno [conocimiento propio].\n- Según el art. 943, ante una edificación de mala fe el dueño del suelo puede elegir entre dos opciones [a2]:\n  - Exigir la demolición si le causa perjuicio, más la indemnización correspondiente. La demolición corre a cargo del invasor.\n  - Hacer suyo lo edificado sin pagar su valor.\n- La alternativa I describe la segunda opción y la II describe la primera. Ambas son correctas.\n- Las alternativas III y IV parten de una buena fe del edificante. Esa buena fe es la que activa el art. 941 [a1], pero aquí queda descartada por la presunción del art. 2012. Por tanto, III y IV son incorrectas.",
+ "usage": {
+  "input_tokens": 13205,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 565,
+  "output_tokens_details": {
+   "thinking_tokens": 178
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 178,
+ "stop_reason": "end_turn"
+}

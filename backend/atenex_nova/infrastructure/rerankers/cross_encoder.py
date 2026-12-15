@@ -6,6 +6,15 @@ autocast on CUDA (fp32 on CPU), and by default (``overflow="error"``, the experi
 ``max_length`` tokens instead of truncating it: a cut passage can lose the exception or condition that makes it
 evidence. The product chat path uses ``overflow="truncate"``: an over-long pair is re-encoded with the passage cut to
 ``max_length`` (``truncation="only_second"``, as the AJ-10 BGE-FT runs did) and counted by ``score_with_stats``.
+``overflow="windows"`` keeps the whole passage instead: it is scored as overlapping token windows
+(``return_overflowing_tokens`` with ``stride=window_overlap``), every window next to the whole question, and the
+passage takes its best window's score.
+
+The question is never truncated in any mode. When it leaves fewer than the passage reserve
+(``min(min_passage_tokens, max_length // 2)`` tokens) the pair limit of that request is raised to
+``question + reserve``, up to the model's own limit; beyond that the request is rejected with a ``ValueError``.
+In the ``truncate`` and ``windows`` modes the encoded units are scored in batches sorted by length (less padding) and
+the scores are returned in the caller's order. Attention uses the transformers default (SDPA on current versions).
 
 ``CrossEncoderPassageReranker`` maps passage ids to texts for the scorer. ``passage_reranker_from_settings`` builds
 the reranker selected by ``RerankerSettings`` (``none`` returns ``None``: the caller injects its own reranker or uses
@@ -29,8 +38,8 @@ from atenex_nova.application.passage_rerankers import (
 
 PairScorer = Callable[[str, Sequence[str]], Sequence[float]]
 
-__all__ = ["CrossEncoderPassageReranker", "CrossEncoderScorer", "PairScorer", "passage_reranker_from_settings",
-           "shared_cross_encoder_scorer"]
+__all__ = ["CrossEncoderPassageReranker", "CrossEncoderScorer", "PairScorer", "RerankStats",
+           "passage_reranker_from_settings", "shared_cross_encoder_scorer"]
 
 
 @dataclass
@@ -39,7 +48,10 @@ class CrossEncoderScorer:
     max_length: int = 512
     batch_size: int = 16
     device: str = "cuda"
-    overflow: str = field(default="error", kw_only=True)  # "error" rejects over-long pairs, "truncate" cuts them
+    # "error" rejects over-long pairs, "truncate" cuts the passage, "windows" scores overlapping passage windows
+    overflow: str = field(default="error", kw_only=True)
+    window_overlap: int = field(default=64, kw_only=True)
+    min_passage_tokens: int = field(default=128, kw_only=True)
     _loaded: tuple[Any, Any, Any] | None = field(default=None, init=False, repr=False)
     _lock: threading.Lock = field(default_factory=threading.Lock, init=False, repr=False)
 
@@ -61,50 +73,138 @@ class CrossEncoderScorer:
         return self.score_with_stats(question, texts)[0]
 
     def score_with_stats(self, question: str, texts: Sequence[str]) -> tuple[list[float], int]:
-        """Scores plus the number of pairs cut to ``max_length`` (always 0 with ``overflow="error"``)."""
+        """Scores plus the number of pairs cut to the pair limit (always 0 with ``overflow="error"``/``"windows"``)."""
+        stats = self.score_detailed(question, texts)
+        return stats.scores, stats.truncated_pairs
+
+    def score_detailed(self, question: str, texts: Sequence[str]) -> RerankStats:
+        """Scores with the overflow accounting of this call (cut pairs, windowed pairs, effective pair limit)."""
         torch, tokenizer, model = self._load()
         device = next(model.parameters()).device
-        scores: list[float] = []
-        truncated = 0
-        for start in range(0, len(texts), self.batch_size):
-            chunk = list(texts[start:start + self.batch_size])
-            if self.overflow == "truncate":
-                batch, cut = self._truncated_batch(tokenizer, question, chunk)
-                truncated += cut
-            else:
+        if self.overflow == "error":
+            scores: list[float] = []
+            for start in range(0, len(texts), self.batch_size):
+                chunk = list(texts[start:start + self.batch_size])
                 batch = tokenizer([question] * len(chunk), chunk, truncation=False, padding=True, return_tensors="pt")
                 if batch["input_ids"].shape[1] > self.max_length:
                     raise ValueError(f"(question, passage) pair over {self.max_length} tokens; not truncated")
-            with torch.inference_mode(), torch.autocast(device.type, dtype=torch.float16, enabled=device.type == "cuda"):
-                logits = model(**{k: v.to(device) for k, v in batch.items()}).logits[:, 0].float()
-            scores += logits.cpu().tolist()
-        return scores, truncated
+                scores += self._logits(torch, model, device, batch)
+            return RerankStats(scores, pair_limit=self.max_length)
 
-    def _truncated_batch(self, tokenizer: Any, question: str, chunk: list[str]) -> tuple[Any, int]:
-        encoded = [tokenizer(question, text, truncation=False) for text in chunk]
-        cut = 0
-        for j, item in enumerate(encoded):
-            if len(item["input_ids"]) > self.max_length:
-                cut += 1
-                try:  # cut the passage, keep the question whole
-                    encoded[j] = tokenizer(question, chunk[j], truncation="only_second", max_length=self.max_length)
-                except Exception:  # the question alone exceeds the limit
-                    encoded[j] = tokenizer(question, chunk[j], truncation="longest_first", max_length=self.max_length)
-        return tokenizer.pad(encoded, padding=True, return_tensors="pt"), cut
+        limit = self._pair_limit(tokenizer, model, question)
+        units: list[tuple[int, dict[str, Any]]] = []  # (text index, encoded pair or window)
+        truncated = windowed = 0
+        for index, text in enumerate(texts):
+            item = tokenizer(question, text, truncation=False)
+            if len(item["input_ids"]) <= limit:
+                units.append((index, _features(item)))
+            elif self.overflow == "windows":
+                windowed += 1
+                units.extend((index, window) for window in self._windows(tokenizer, question, text, limit))
+            else:  # cut the passage, keep the question whole
+                truncated += 1
+                units.append((index, _features(tokenizer(question, text, truncation="only_second",
+                                                         max_length=limit))))
+        # length-sorted batches: pairs of similar length share a batch, so little of each batch is padding
+        order = sorted(range(len(units)), key=lambda position: (len(units[position][1]["input_ids"]), position))
+        unit_scores = [0.0] * len(units)
+        for start in range(0, len(order), self.batch_size):
+            positions = order[start:start + self.batch_size]
+            batch = tokenizer.pad([units[position][1] for position in positions], padding=True, return_tensors="pt")
+            for position, value in zip(positions, self._logits(torch, model, device, batch), strict=True):
+                unit_scores[position] = value
+        best: list[float | None] = [None] * len(texts)
+        for (index, _unit), value in zip(units, unit_scores, strict=True):
+            current = best[index]
+            best[index] = value if current is None or value > current else current
+        return RerankStats([float(value) for value in best if value is not None], truncated_pairs=truncated,
+                           windowed_pairs=windowed, windows=len(units) - (len(texts) - windowed) if windowed else 0,
+                           pair_limit=limit)
+
+    @staticmethod
+    def _logits(torch: Any, model: Any, device: Any, batch: Any) -> list[float]:
+        with torch.inference_mode(), torch.autocast(device.type, dtype=torch.float16, enabled=device.type == "cuda"):
+            logits = model(**{k: v.to(device) for k, v in batch.items()}).logits[:, 0].float()
+        return [float(value) for value in logits.cpu().tolist()]
+
+    def _pair_limit(self, tokenizer: Any, model: Any, question: str) -> int:
+        """Token limit of the pairs of this request: ``max_length``, raised when the question needs the room."""
+        question_tokens = len(tokenizer(question, "", truncation=False)["input_ids"])  # question + special tokens
+        reserve = max(1, min(self.min_passage_tokens, self.max_length // 2))
+        needed = question_tokens + reserve
+        if needed <= self.max_length:
+            return self.max_length
+        hard_limit = _model_token_limit(tokenizer, model)
+        if hard_limit is not None and needed > hard_limit:
+            raise ValueError(
+                f"the question takes {question_tokens} tokens and leaves no room for a passage within the reranker's "
+                f"limit of {hard_limit}; the question is never truncated"
+            )
+        return needed
+
+    def _windows(self, tokenizer: Any, question: str, text: str, limit: int) -> list[dict[str, Any]]:
+        """The passage as overlapping token windows, each encoded next to the whole question."""
+        question_tokens = len(tokenizer(question, "", truncation=False)["input_ids"])
+        room = max(1, limit - question_tokens)
+        stride = max(0, min(self.window_overlap, (room - 1) // 2))
+        encoded = tokenizer(question, text, truncation="only_second", max_length=limit, stride=stride,
+                            return_overflowing_tokens=True)
+        ids = encoded["input_ids"]
+        if not ids or isinstance(ids[0], int):  # a tokenizer without overflow support returned one cut pair
+            return [_features(encoded)]
+        windows: list[dict[str, Any]] = []
+        for position, window_ids in enumerate(ids):
+            window: dict[str, Any] = {"input_ids": list(window_ids)}
+            for name in ("attention_mask", "token_type_ids"):
+                values = encoded.get(name) if hasattr(encoded, "get") else None
+                if values is not None:
+                    window[name] = list(values[position])
+            windows.append(window)
+        return windows
 
 
-_SHARED_SCORERS: dict[tuple[str, int, int, str, str], CrossEncoderScorer] = {}
+@dataclass(frozen=True)
+class RerankStats:
+    """Scores of one scorer call and how its over-long pairs were handled."""
+
+    scores: list[float]
+    truncated_pairs: int = 0
+    windowed_pairs: int = 0
+    windows: int = 0
+    pair_limit: int = 0
+
+
+def _features(item: Any) -> dict[str, Any]:
+    """Model inputs of one encoded pair (drops bookkeeping such as ``overflow_to_sample_mapping``)."""
+    return {name: item[name] for name in ("input_ids", "attention_mask", "token_type_ids") if name in item}
+
+
+def _model_token_limit(tokenizer: Any, model: Any) -> int | None:
+    """The model's own sequence limit when it declares one (tokenizer limit and/or position embeddings)."""
+    limits: list[int] = []
+    tokenizer_limit = getattr(tokenizer, "model_max_length", None)
+    if isinstance(tokenizer_limit, int) and 0 < tokenizer_limit < 1_000_000:
+        limits.append(tokenizer_limit)
+    positions = getattr(getattr(model, "config", None), "max_position_embeddings", None)
+    if isinstance(positions, int) and positions > 0:
+        limits.append(positions)
+    return min(limits) if limits else None
+
+
+_SHARED_SCORERS: dict[tuple[str, int, int, str, str, int, int], CrossEncoderScorer] = {}
 _SHARED_LOCK = threading.Lock()
 
 
 def shared_cross_encoder_scorer(model: str, max_length: int, batch_size: int, device: str, *,
-                                overflow: str = "error") -> CrossEncoderScorer:
-    """One lazily loaded scorer per (model, max_length, batch size, device, overflow) for the whole process."""
-    key = (model, max_length, batch_size, device, overflow)
+                                overflow: str = "error", window_overlap: int = 64,
+                                min_passage_tokens: int = 128) -> CrossEncoderScorer:
+    """One lazily loaded scorer per (model, max_length, batch size, device, overflow options) for the whole process."""
+    key = (model, max_length, batch_size, device, overflow, window_overlap, min_passage_tokens)
     with _SHARED_LOCK:
         scorer = _SHARED_SCORERS.get(key)
         if scorer is None:
-            scorer = CrossEncoderScorer(model, max_length, batch_size, device, overflow=overflow)
+            scorer = CrossEncoderScorer(model, max_length, batch_size, device, overflow=overflow,
+                                        window_overlap=window_overlap, min_passage_tokens=min_passage_tokens)
             _SHARED_SCORERS[key] = scorer
         return scorer
 
@@ -130,8 +230,9 @@ def passage_reranker_from_settings(
 ) -> PassageReranker | None:
     """The reranker selected by ``settings`` over ``texts`` (``None`` for ``RerankerKind.NONE``)."""
     overflow = getattr(settings, "overflow", "error")
+    options = settings.scorer_options() if hasattr(settings, "scorer_options") else {}
     make = scorer_factory or (lambda model, max_length, batch, device: CrossEncoderScorer(model, max_length, batch, device,
-                                                                                         overflow=overflow))
+                                                                                         overflow=overflow, **options))
     if settings.kind is RerankerKind.NONE:
         return None
     assert settings.model is not None

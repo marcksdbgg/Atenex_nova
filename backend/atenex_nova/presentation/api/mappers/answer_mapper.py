@@ -12,6 +12,7 @@ from typing import Any
 from atenex_nova.domain.entities.answer import Answer
 from atenex_nova.domain.entities.citation import Citation
 from atenex_nova.domain.entities.evidence_item import EvidenceItem
+from atenex_nova.domain.services.sentence_citation import BASIS_OWN_KNOWLEDGE, claim_basis
 from atenex_nova.presentation.api.dto.schemas import (
     AnswerClaimResponse,
     AnswerDiscrepancyResponse,
@@ -79,6 +80,7 @@ def sentence_answer_details(
     raw_claims = response.get("claims") if isinstance(response, Mapping) else None
     if isinstance(raw_claims, list):
         unanchored = set(_int_list(verification_data.get("unanchored_claim_indices"))) if verification_data else set()
+        v3 = trace.get("contract") == "sentence_ids_v3"
         claims = []
         for index, claim in enumerate(raw_claims):
             if not isinstance(claim, Mapping) or not isinstance(claim.get("text"), str):
@@ -88,9 +90,12 @@ def sentence_answer_details(
             if verification_data is not None:
                 # an enforced response keeps only anchored claims; a reported one is checked by index
                 anchored = True if isinstance(shown, Mapping) else index not in unanchored
+            basis = claim_basis(claim) if v3 else None
+            if basis == BASIS_OWN_KNOWLEDGE:
+                anchored = None  # own knowledge is declared, not verified against the passages
             claims.append(AnswerClaimResponse(index=index, text=claim["text"],
                                               citation_count=len(citations) if isinstance(citations, list) else 0,
-                                              anchored=anchored))
+                                              anchored=anchored, basis=basis))
 
     verification: AnswerVerificationResponse | None = None
     if verification_data is not None:

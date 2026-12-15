@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q35",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** La culpa inexcusable y la culpa leve son categorías propias de la responsabilidad civil por inejecución de obligaciones (responsabilidad contractual). El Código Civil peruano las regula en el Libro VI (Las obligaciones), Sección Segunda, Título IX, \"Inejecución de obligaciones\":\n\n- **Art. 1319:** incurre en culpa inexcusable quien, por negligencia grave, no ejecuta la obligación.\n- **Art. 1320:** actúa con culpa leve quien omite la diligencia ordinaria exigida por la naturaleza de la obligación y que corresponde a las circunstancias de las personas, del tiempo y del lugar.\n- **Art. 1321:** queda sujeto a indemnización por daños y perjuicios quien no ejecuta sus obligaciones por dolo, culpa inexcusable o culpa leve.\n\nLas demás alternativas no corresponden. La responsabilidad extracontractual (art. 1969 y ss.) se funda en el dolo o la culpa de modo general, sin esa graduación. La responsabilidad objetiva (art. 1970) prescinde de la culpa. El \"riesgo propio del acreedor\" no es una categoría de responsabilidad en la que se gradúe la culpa del deudor.",
+ "usage": {
+  "input_tokens": 265,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 734,
+  "output_tokens_details": {
+   "thinking_tokens": 283
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 283,
+ "stop_reason": "end_turn"
+}

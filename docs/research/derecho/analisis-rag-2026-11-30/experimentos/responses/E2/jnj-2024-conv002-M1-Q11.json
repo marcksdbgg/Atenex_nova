@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q11",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Norma aplicable.** El delito de negociación incompatible o aprovechamiento indebido del cargo está en el **artículo 399 del Código Penal peruano**, modificado por la Ley N.° 30111 y el D. Leg. N.° 1243. Sanciona al funcionario o servidor público que, indebidamente, de forma directa, indirecta o por acto simulado, se interesa en provecho propio o de un tercero por cualquier contrato u operación en que interviene por razón de su cargo.\n\n**Es un delito especial propio.**\n- Solo puede ser autor el funcionario o servidor público, en el sentido del artículo 425 del Código Penal, que interviene en el contrato u operación por razón de su cargo.\n- No existe un tipo común paralelo que sancione la misma conducta cometida por un particular. La condición de funcionario fundamenta el injusto; no se limita a agravarlo.\n- Por eso no es un delito especial impropio, lo que descarta las alternativas B y C.\n\n**Es un delito de infracción de deber.**\n- El fundamento de la autoría es el quebrantamiento del deber especial, de carácter institucional y extrapenal, que el funcionario tiene respecto de la Administración Pública.\n- Ese deber consiste en actuar con imparcialidad y en defensa exclusiva de los intereses estatales en los contratos u operaciones a su cargo.\n- La jurisprudencia de la Corte Suprema así lo ha calificado. Las casaciones N.° 841-2015-Ayacucho y N.° 231-2017-Puno lo describen como delito especial propio, de infracción de deber y de peligro.\n- Esto descarta las alternativas C y D.\n\n**Aplicación al caso.** Juan y José, como funcionarios municipales, intervinieron por razón de su cargo en la operación de traslado de fondos. Omitieron la Directiva de Tesorería y actuaron movidos por un interés ajeno al de la Administración, con provecho para un tercero, el Banco AB. Su conducta fue conscientemente peligrosa para el bien jurídico. Con ello infringieron su deber especial de imparcialidad y de protección de los recursos municipales, que es precisamente el núcleo del artículo 399 del Código Penal.",
+ "usage": {
+  "input_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1268,
+  "output_tokens_details": {
+   "thinking_tokens": 490
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 490,
+ "stop_reason": "end_turn"
+}

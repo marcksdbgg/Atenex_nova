@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q30",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:**\n\n1. **Ineficacia frente al Banco.** La donación (simulada como compraventa) fue un acto gratuito que redujo el patrimonio de David Dongo en perjuicio de su acreedor. Por eso el Banco pudo pedir su ineficacia mediante la acción pauliana (art. 195 del Código Civil). Esa ineficacia solo opera frente al acreedor. No protege a Pedro Paredes, pese a su buena fe, porque adquirió a título gratuito (art. 197 CC). Así, el Banco pudo embargar y rematar el inmueble.\n\n2. **Enriquecimiento sin causa del donante.** Con el remate, la deuda de David Dongo (US$ 200 000) se extinguió con un bien que estaba en el patrimonio de Pedro Paredes. David se liberó de su obligación a costa del empobrecimiento de Pedro, sin causa que lo justifique. El art. 1954 CC dispone: *\"Aquel que se enriquece indebidamente a expensas de otro está obligado a indemnizarlo.\"*\n\n3. **Descarte de las demás alternativas.**\n   - **A) Resolución de contrato:** no hay incumplimiento contractual que resolver.\n   - **B) Restitución:** el bien no está en poder del donante; fue rematado.\n   - **D) Resarcimiento por daños y perjuicios:** no hay daño contractual ni extracontractual imputable de forma autónoma.\n\n   Además, Pedro no cuenta con otra acción específica para obtener la indemnización, lo que hace procedente esta acción, que es subsidiaria según el art. 1955 CC.\n\nNota: es posible que el examen espere otra alternativa (por ejemplo, la D). La C me parece la más sólida, pero no he podido verificar en el Código si existe una regla de saneamiento por evicción aplicable a la donación que cambie el análisis.",
+ "usage": {
+  "input_tokens": 652,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1527,
+  "output_tokens_details": {
+   "thinking_tokens": 863
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 863,
+ "stop_reason": "end_turn"
+}

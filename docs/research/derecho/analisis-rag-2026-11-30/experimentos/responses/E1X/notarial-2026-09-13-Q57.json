@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q57",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** La alternativa incorrecta es la A. El Código Civil peruano, en su artículo 696, enumera las formalidades esenciales del testamento por escritura pública. Cito de memoria y no he podido verificar el texto vigente a la fecha del examen, que incluye la modificación por el Decreto Legislativo 1384 sobre apoyos y ajustes razonables. Entre esas formalidades están:\n\n- La expresión directa de la voluntad del testador, salvo que requiera apoyo o ajustes razonables (alternativa C).\n- La unidad de acto (alternativa B).\n- La firma de cada página por el testador, los testigos y el notario (alternativa D).\n- La lectura clara y distinta del testamento **por el notario o por el testigo testamentario que el testador elija**, con verificación al final de cada cláusula de que expresa su voluntad.\n\nLa alternativa A es incorrecta porque la norma no exige que el notario, los testigos y el testador lean el testamento a la vez. La lectura la hace una sola persona, el notario o el testigo que el testador designe. Por eso A no corresponde a la formalidad que establece el artículo 696.",
+ "usage": {
+  "input_tokens": 302,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2075,
+  "output_tokens_details": {
+   "thinking_tokens": 1672
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1672,
+ "stop_reason": "end_turn"
+}

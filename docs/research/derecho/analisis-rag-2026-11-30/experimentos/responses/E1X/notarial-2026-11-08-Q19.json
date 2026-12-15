@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q19",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:**\n\n- **B (correcta):** Transigir es un acto de disposición, pues exige capacidad para disponer de los derechos comprendidos en la transacción (art. 1305 del Código Civil). Un apoderado solo puede realizarlo si tiene facultad expresa. El poder general abarca solo actos de administración (art. 155 CC), y los actos que exceden la administración ordinaria requieren encargo expreso e indubitable (art. 156 CC). Por eso la contraparte debe verificar que el apoderado de la empresa tenga poder especial para transigir. Si hubiera proceso, el art. 75 del Código Procesal Civil exige igualmente facultades especiales para transigir.\n- **A (incorrecta):** El art. 1303 CC exige que la transacción conste por escrito bajo sanción de nulidad, pero no exige la legalización notarial de las firmas.\n- **C (incorrecta):** La intervención del juez, mediante petición al juez de la causa, solo procede si el proceso ya está iniciado (art. 1303 CC). Aquí la transacción busca evitar el pleito, por lo que no se necesita aprobación judicial.\n- **D (incorrecta):** El art. 1302 CC permite que, con las concesiones recíprocas, se creen, regulen, modifiquen o extingan relaciones jurídicas distintas de las que fueron objeto de la controversia. No hay obligación de limitarse a las relaciones propias de la controversia.",
+ "usage": {
+  "input_tokens": 389,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2657,
+  "output_tokens_details": {
+   "thinking_tokens": 2143
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2143,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q40",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El Código Civil peruano de 1984 limita la retribución del tutor. En el art. 526 se prevé que quien nombra al tutor, como el padre o la madre en testamento (art. 502), puede señalarle una retribución, pero esta tiene un tope porcentual sobre las rentas o productos líquidos de los bienes del menor. En el caso, el testador fijó el 10 % de los intereses y el 10 % de la merced conductiva, y eso excede el límite legal. Por eso la retribución no es legítima (se descarta A) y es excesiva (B).\n\nMi recuerdo del art. 526 es que el tope es del 8 %, no del 4 % que menciona la alternativa B. B sigue siendo la única opción correcta porque acierta en lo esencial: la retribución es excesiva por superar el máximo legal.\n\nLas alternativas C y D no tienen sustento en el Código Civil. Este no condiciona el ejercicio de la tutela testamentaria a un dictamen fiscal previo ni a una garantía previa.",
+ "usage": {
+  "input_tokens": 648,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1574,
+  "output_tokens_details": {
+   "thinking_tokens": 1209
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1209,
+ "stop_reason": "end_turn"
+}

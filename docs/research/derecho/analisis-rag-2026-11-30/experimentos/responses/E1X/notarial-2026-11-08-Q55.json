@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q55",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** el artículo 428 del Código Penal peruano sanciona al que inserta o hace insertar, en un instrumento público, declaraciones falsas sobre hechos que deben probarse con el documento, con el fin de emplearlo como si fueran verdaderas.\n\n- **Alternativa A (correcta):** el tipo del primer párrafo del art. 428 no exige perjuicio efectivo. La exigencia de que \"pueda resultar algún perjuicio\" aparece en el segundo párrafo, y solo respecto de quien usa el documento. El delito se consuma con la inserción de la declaración falsa, porque se protege la fe pública, es decir, la confianza social en la veracidad del contenido de los documentos públicos. Mi lectura se apoya en recordar la doctrina nacional sobre este punto, que no he contrastado con una fuente concreta, y reconozco que hay debate sobre si se exige perjuicio potencial.\n- **Alternativa B (incorrecta):** la edad de la compradora no es un hecho que deba probarse con la escritura de compraventa. El documento acredita la venta y no la edad, por lo que no hay falsedad ideológica penalmente relevante.\n- **Alternativa C (incorrecta):** la fecha de nacimiento sí es un hecho que debe probarse con la partida de nacimiento. Su alteración sí encaja en el art. 428 y sí puede generar perjuicio.\n- **Alternativa D (incorrecta):** la falsedad ideológica no afecta la autenticidad del documento, que es genuino, sino la veracidad de su contenido. La afectación de la autenticidad corresponde a la falsedad material del art. 427.",
+ "usage": {
+  "input_tokens": 476,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3994,
+  "output_tokens_details": {
+   "thinking_tokens": 3411
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 3411,
+ "stop_reason": "end_turn"
+}

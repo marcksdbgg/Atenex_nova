@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2023-09-03-Q54",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Sustento:** Decreto Legislativo 1049 (Ley del Notariado), art. 55, modificado por el Decreto Legislativo 1232. Esta norma regula la verificación de identidad mediante comparación biométrica de huellas dactilares. Cito de memoria y no he podido contrastar el texto literal del artículo.\n\n- **A es correcta.** La verificación biométrica es obligatoria en los actos de disposición o gravamen de bienes, o de otorgamiento de poderes con esas facultades, cuando se realizan mediante escrituras públicas, actas de transferencia de bienes muebles registrables o actas de aportes de capital para constituir o aumentar el capital de personas jurídicas. También lo es en ciertos documentos extraprotocolares.\n- **B es incorrecta.** La obligación no es exigible donde no existen facilidades tecnológicas para la verificación biométrica en la provincia o distrito del oficio notarial. En ese caso el notario aplica los mecanismos alternativos de identificación.\n- **C es incorrecta.** Desfigura el texto legal. La norma no se refiere a documentos extraprotocolares que impliquen afectación sobre cualquier bien mueble o inmueble, sino a supuestos específicos de disposición o gravamen.\n- **D es incorrecta.** Si la comparación biométrica da resultado negativo, el notario sí puede pedir al compareciente que actualice sus huellas ante el RENIEC y puede suspender el otorgamiento del instrumento hasta que se subsane.",
+ "usage": {
+  "input_tokens": 645,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1493,
+  "output_tokens_details": {
+   "thinking_tokens": 958
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 958,
+ "stop_reason": "end_turn"
+}

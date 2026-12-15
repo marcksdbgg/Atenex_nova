@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q23",
+ "text": "Respuesta: D\n\n- **Artículo decisivo:** el artículo 68 de la Nueva Ley Procesal del Trabajo (Ley 29497) dice: «La mera solicitud de entrega de documentos se sigue como proceso no contencioso siempre que ésta se tramite como pretensión única. Cuando se presente acumuladamente, se siguen las reglas establecidas para las otras pretensiones». Lo encontré en el texto de la ley que arrojó la búsqueda.\n- **Competencia:** el artículo 1, numeral 3, de la misma ley atribuye a los juzgados de paz letrados laborales los asuntos no contenciosos, sin importar la cuantía. Un curso sobre procesos especiales en la Nueva Ley Procesal del Trabajo confirma que la entrega de documentos es uno de esos procesos no contenciosos.\n- **Por qué se descartan A y C:** acumular es una facultad de la demandante, no una obligación. Por eso puede plantear una demanda por los beneficios sociales truncos, que es contenciosa y se tramita según la cuantía y la materia, y otra por la entrega de documentos como pretensión única. El artículo 68 solo dice que, si ambas pretensiones se acumulan, se siguen las reglas de las otras pretensiones. Nada obliga a acumularlas. C además es incorrecta porque ubica el proceso único en la vía abreviada.\n- **Por qué se descarta B:** B es incompleta. No recoge que la entrega de documentos puede seguir la vía no contenciosa, que es lo que la trabajadora busca para avanzar con más rapidez.\n- **Fecha del examen:** la Ley 32155 (7/11/2024) es posterior al examen (21/07/2024). Su reforma de la cuantía no cambia esta respuesta.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "NLPT",
+    "numero": "1"
+   },
+   "chars": 3365
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "NLPT proceso no contencioso entrega de documentos certificado de trabajo juzgado de paz letrado"
+   },
+   "chars": 7717
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1314,
+  "cache_creation_input_tokens": 22254,
+  "cache_read_input_tokens": 16946
+ },
+ "usd": 0.0361,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

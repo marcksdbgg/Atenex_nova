@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M30-Q34",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nNinguna alternativa es plenamente exacta. D es la menos incorrecta, y esa elección se apoya en mi conocimiento propio y no en los textos.\n\n- **A (pago inmediato retroactivo desde el nacimiento): incorrecta.** El fiscal no ordena pagos, porque fijar la pensión corresponde al Juez especializado [a1]. Las pensiones devengadas se liquidan desde el día siguiente a la notificación de la demanda, no desde el nacimiento [a5]. Con un resultado positivo del ADN, el Juez declara la paternidad y sentencia sobre los alimentos [p10].\n- **B (plan de pagos): incorrecta.** Ninguna norma da al fiscal esa facultad. Los alimentos se fijan según las necesidades de quien los pide y las posibilidades de quien debe darlos [a4], y esa valoración es judicial.\n- **C (visitas supervisadas): incorrecta.** El régimen de visitas lo dispone el Juez, respetando en lo posible el acuerdo de los padres y atendiendo al interés superior del niño [a6]. Además, quien pide visitas debe acreditar el cumplimiento de la obligación alimentaria [a6]. Así, no es una medida que el fiscal \"recomiende\" de forma automática tras el ADN.\n- **D (acuerdo amistoso): la menos incorrecta.** La demanda de alimentos solo se pone en conocimiento del Fiscal si este promovió la acción [a2]. Aun así, la función que se reconoce a los fiscales de familia en alimentos es promover soluciones consensuadas y conciliatorias, atendiendo al interés superior del niño [a3]. Una vez confirmada la paternidad, lo coherente es buscar que las partes acuerden la pensión y eviten nuevos conflictos [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14495,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1202,
+  "output_tokens_details": {
+   "thinking_tokens": 556
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 556,
+ "stop_reason": "end_turn"
+}

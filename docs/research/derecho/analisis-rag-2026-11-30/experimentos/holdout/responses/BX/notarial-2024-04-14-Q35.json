@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q35",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Alternativa A (incorrecta).** En la comprobación de testamento la prueba está limitada por ley. El art. 821 del TUO del CPC señala qué medios se admiten según el tipo de testamento:\n- Testamento cerrado: \"sólo se admite\" el acta notarial de otorgamiento. Si falta o el sobre está deteriorado, solo se admiten la copia certificada del acta, la declaración de los testigos y el cotejo de firma y letra.\n- Testamento ológrafo: solo se admiten el cotejo de letra y firma, la pericia y, en su defecto, de tres a cinco testigos con requisitos específicos [p13].\n\nPor eso no rige una libertad de prueba \"sin ninguna limitación\". La libertad probatoria general existe, pero este procedimiento especial la restringe [p13].\n\n**Alternativa B (correcta).** Las contradicciones sobre la validez del contenido del testamento se declaran improcedentes (art. 822) [p1][p13].\n\n**Alternativa D (correcta).** El art. 823 dice que la resolución \"no prejuzga la validez formal del testamento ni la del contenido de las disposiciones testamentarias\" [p1].\n\n**Alternativa C.** También es inexacta, porque el art. 817 inc. 1 legitima a \"quien tenga en su poder el testamento\" [p4][p11]. Aun así, la que contradice con más claridad la regla del proceso es la A, por su expresión \"sin ninguna limitación\", y es la que marco como la incorrecta.",
+ "usage": {
+  "input_tokens": 12281,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1558,
+  "output_tokens_details": {
+   "thinking_tokens": 1031
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1031,
+ "stop_reason": "end_turn"
+}

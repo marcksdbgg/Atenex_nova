@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q32",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Ley 29497, Nueva Ley Procesal del Trabajo, art. 57.** Este artículo lista los títulos ejecutivos que se tramitan en el proceso de ejecución laboral. Entre ellos incluye la liquidación para cobranza de aportes previsionales del Sistema Privado de Pensiones. La competencia corresponde al juez de paz letrado laboral (art. 1).\n\n- **TUO de la Ley del SPP, D.S. 054-97-EF, arts. 34 y 37–38, y su reglamento.** El empleador está obligado a declarar, retener y pagar los aportes a la AFP. Si no lo hace, la AFP emite la \"Liquidación para Cobranza\", que tiene mérito ejecutivo, y la cobra por la vía ejecutiva.\n\n**Por qué se descartan las demás opciones**\n\n- La AFP no necesita discutir el fondo en un proceso ordinario ni en uno abreviado. Tampoco cabe un proceso no contencioso, porque existe un deudor.\n- La defensa de la empresa, que alega haber pagado a la ONP por error, solo podría plantearse como contradicción dentro del proceso de ejecución. También podría reclamar la devolución o el traslado de esos aportes ante la ONP por vía separada.",
+ "usage": {
+  "input_tokens": 524,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1063,
+  "output_tokens_details": {
+   "thinking_tokens": 605
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 605,
+ "stop_reason": "end_turn"
+}

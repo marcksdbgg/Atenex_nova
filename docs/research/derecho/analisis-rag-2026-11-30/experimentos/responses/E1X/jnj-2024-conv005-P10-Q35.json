@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q35",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- La pretensión de María consiste en que se declare que una parte de su predio (2 m²) está ocupada por la construcción de Jorge y que este la restituya. Se sustenta en el derecho de propiedad del **art. 923 del Código Civil**, que otorga al propietario el poder de usar, disfrutar, disponer y reivindicar el bien. También se sustenta en la defensa de la propiedad frente a quien la perturba o la ocupa, prevista en el **art. 927 del Código Civil**.\n- El punto central que el juez debe esclarecer es un hecho: si hay superposición real entre la construcción de Jorge y el terreno de María, según los linderos del título. El levantamiento topográfico del perito es el medio probatorio que lo acredita.\n- Conforme al **art. 196 del Código Procesal Civil**, quien afirma hechos debe probarlos. Según el **art. 188 del Código Procesal Civil**, los medios probatorios sirven para acreditar los hechos y producir certeza en el juez. Por eso la valoración de la prueba (título y topografía) es lo que determina si la demanda procede.\n\n**Por qué no las otras opciones:**\n\n- **A)** Los permisos de construcción son una cuestión administrativa y municipal. No definen quién es el titular del área en disputa.\n- **C)** La duración de la posesión de Jorge sobre su propia propiedad no es el punto controvertido. Solo sería relevante si él alegara prescripción adquisitiva (arts. 950 y ss. del Código Civil), y el enunciado no lo plantea.\n- **D)** El impacto en el valor de la propiedad de María solo importaría para una indemnización. No es un presupuesto de la restitución.",
+ "usage": {
+  "input_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1453,
+  "output_tokens_details": {
+   "thinking_tokens": 853
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 853,
+ "stop_reason": "end_turn"
+}

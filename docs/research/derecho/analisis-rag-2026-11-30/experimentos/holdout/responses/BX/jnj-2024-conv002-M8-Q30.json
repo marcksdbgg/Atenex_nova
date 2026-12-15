@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q30",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nUlises es perito (médico legista) y solicitó a Miguel un beneficio económico de S/. 50.00 para aumentar los días de incapacidad en su certificado médico legal, es decir, para influir en un asunto sometido a su conocimiento. Esa conducta corresponde al delito de cohecho pasivo específico.\n\n- El artículo 395 del Código Penal tipifica el cohecho pasivo específico y nombra expresamente al «Perito» entre sus sujetos activos. Su segundo párrafo sanciona al perito que «solicite, directa o indirectamente, donativo, promesa o cualquier otra ventaja o beneficio, con el fin de influir en la decisión de un asunto que esté sometido a su conocimiento», con pena de 8 a 15 años [a1][p2].\n- El cohecho pasivo propio (art. 393) y el impropio (art. 394) están dirigidos al funcionario o servidor público en general. El primero exige realizar u omitir un acto en violación de sus obligaciones y el segundo, un acto propio del cargo sin faltar a la obligación [a2][a3]. Ninguno de los dos exige el fin de influir en la decisión de un asunto sometido a conocimiento, que es lo que se imputa aquí, y existe un tipo especial para el perito.\n- La alternativa A (corrupción de funcionarios en programas de apoyo) no corresponde. El «apoyo» que menciona el enunciado es solo la forma en que se pidió el dinero. No se trata de un programa de apoyo [conocimiento propio].\n- La alternativa B (cohecho pasivo genérico) no es la denominación que el Código Penal da a ninguno de los tipos citados. Los tipos pasivos son el propio, el impropio y el específico [a1][a2][a3].",
+ "usage": {
+  "input_tokens": 14641,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 706,
+  "output_tokens_details": {
+   "thinking_tokens": 85
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 85,
+ "stop_reason": "end_turn"
+}

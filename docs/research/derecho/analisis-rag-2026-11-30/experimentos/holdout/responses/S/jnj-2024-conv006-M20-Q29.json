@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El hecho encaja en el delito de defraudación del **artículo 198 del Código Penal peruano**, en el supuesto de quien *abusa de firma en blanco, extendiendo con ella algún documento en perjuicio del firmante o de un tercero*. No recuerdo con certeza el número exacto del inciso, así que cito solo el artículo.\n\n- Mariana entregó voluntariamente hojas firmadas en blanco a Luis, su representante, por la confianza depositada en él.\n- Luis usó una de esas hojas para extender un documento distinto del fin encomendado, que era gestionar contratos con productoras. Con ese documento registró en Indecopi el nombre artístico como propio.\n- Con ello perjudicó a la firmante, que no pudo usar su nombre en nuevos contratos ni eventos y sufrió un perjuicio económico.\n\nLas demás opciones no se ajustan al caso:\n\n- **A)** Los delitos contra la información sobre gestión de derechos (Ley sobre el Derecho de Autor) no son un supuesto de defraudación, y aquí no se alteró información de gestión de derechos.\n- **C)** No existe en el artículo 198 un supuesto llamado \"uso indebido de la marca\". Los delitos contra la propiedad industrial están en otra norma y exigen otros elementos.\n- **D)** La estafa agravada es un tipo distinto (artículos 196 y 196-A). El engaño no fue el medio central, pues lo determinante es el uso abusivo del documento firmado en blanco.",
+ "usage": {
+  "input_tokens": 739,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1923,
+  "output_tokens_details": {
+   "thinking_tokens": 1387
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1387,
+ "stop_reason": "end_turn"
+}

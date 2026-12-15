@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2024-04-14-Q12",
+ "text": "Respuesta: A\n\n**Punto decisivo.** El art. 1477 del Código Civil dice: «La entrega de arras confirmatorias importa la conclusión del contrato. En caso de cumplimiento, quien recibió las arras las devolverá o las imputará sobre su crédito, según la naturaleza de la prestación». Verifiqué el texto con las herramientas (arts. 1476 a 1479).\n\n- **A es correcta.** El art. 1477 enuncia la regla sin condición ni «salvo pacto en contrario». La palabra «siempre» no agrega nada que el texto no diga. El único riesgo es que el examinador haya querido tratar «siempre» como un absoluto falso. Descarto esa lectura porque ningún artículo del Título XIII prevé una excepción.\n- **B es incorrecta.** El art. 1478 permite dejar sin efecto el contrato y conservar las arras solo si la contraparte incumple «por causa imputable a ella». El caso fortuito o la fuerza mayor no son causa imputable.\n- **C es incorrecta.** El propio art. 1477 regula que quien recibió las arras, en caso de cumplimiento, las devuelve o las imputa sobre su crédito.\n- **D es incorrecta**, porque A es correcta.\n\nLos dos análisis previos que eligen D descartan A solo por el adverbio «siempre». Eso no encuentra apoyo en el texto vigente del art. 1477.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1476"
+   },
+   "chars": 465
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1479"
+   },
+   "chars": 295
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "arras confirmatorias importa la conclusión del contrato artículo 1477 Código Civil"
+   },
+   "chars": 7632
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 2323,
+  "cache_creation_input_tokens": 20375,
+  "cache_read_input_tokens": 15200
+ },
+ "usd": 0.0386,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

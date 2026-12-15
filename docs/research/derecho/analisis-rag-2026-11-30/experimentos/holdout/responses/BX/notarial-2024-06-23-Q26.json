@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q26",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nLa regla está en el artículo 44.2 del TUO de la Ley de Contrataciones del Estado (Ley 30225), que enumera los casos en que la Entidad puede declarar la nulidad de oficio después de celebrados los contratos.\n\n- **I (correcto):** el literal b) prevé la trasgresión del principio de presunción de veracidad durante el procedimiento de selección o para el perfeccionamiento del contrato, previo descargo [p2].\n- **II (correcto):** el literal c) prevé que se haya suscrito el contrato no obstante encontrarse en trámite un recurso de apelación [p2].\n- **III (incorrecto):** ningún literal habla de emplear \"un método de contratación distinto del que corresponde\". Los literales cubren la contravención del artículo 11, la contratación directa sin cumplir las condiciones del Reglamento, los pagos indebidos y \"contratar sin el previo procedimiento de selección que correspondiera\" (literal g). Esa última causal es contratar sin ningún procedimiento de selección, no usar uno distinto [p2][p12]. Esta lectura del ítem III es una inferencia sobre cómo está construida la pregunta, no una referencia expresa del texto [conocimiento propio].\n\nPor tanto, solo I y II son correctos.",
+ "usage": {
+  "input_tokens": 12601,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1142,
+  "output_tokens_details": {
+   "thinking_tokens": 695
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 695,
+ "stop_reason": "end_turn"
+}

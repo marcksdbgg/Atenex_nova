@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q47",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El cliente tiene con el abogado una relación contractual de servicios profesionales, y el abogado debe cumplir esa obligación de patrocinio. Que el practicante olvide presentar la apelación es una inejecución, o cumplimiento defectuoso, de esa obligación [conocimiento propio].\n- El art. 1325 CC dispone que el deudor que se vale de terceros para ejecutar la obligación responde de los hechos dolosos o culposos de estos. El abogado responde entonces ante el cliente por el descuido del practicante [a1].\n- La consecuencia es la indemnización por inejecución de obligaciones, según el art. 1321 CC [a2].\n\nLas otras alternativas fallan por estas razones:\n- **A)** Es incorrecta porque la mancomunidad se rige por las reglas de las obligaciones divisibles (art. 1182) [a4]. Además, el cliente no tiene un vínculo obligacional directo con el practicante, y no hay pluralidad de deudores frente a él [conocimiento propio].\n- **B)** Es incorrecta porque la responsabilidad vicaria recae en quien responde por el hecho ajeno, es decir, el abogado. No recae en \"ambos\" [conocimiento propio].\n- **C)** Es incorrecta porque la responsabilidad es contractual. El art. 1981 (responsabilidad extracontractual del principal por sus dependientes) no es el régimen aplicable cuando existe una obligación previa con el cliente [a6].",
+ "usage": {
+  "input_tokens": 14015,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 715,
+  "output_tokens_details": {
+   "thinking_tokens": 197
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 197,
+ "stop_reason": "end_turn"
+}

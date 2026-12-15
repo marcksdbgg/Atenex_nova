@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv006-M26-Q34",
+ "text": "Respuesta: B\n\nLa alternativa decisiva es la B. Los análisis previos B y C me parecen correctos en lo esencial. El análisis A tiene razón en que la Ley 30424 no cubre delitos ambientales, pero de ahí no se sigue que la incorporación sea improcedente.\n\n- **Incorporación (art. 90 CPP).** Se puede emplazar e incorporar a la persona jurídica en el proceso penal, a instancia del Fiscal, cuando sea pasible de las medidas de los arts. 104 y 105 del Código Penal. El art. 91 CPP exige que la solicitud se presente al Juez de la Investigación Preparatoria antes de concluir esa etapa. Los arts. 92 y 93 regulan el apoderado y los derechos de la persona jurídica incorporada.\n- **Aplicación al caso (art. 105 CP).** El art. 105 alcanza al hecho punible cometido en el ejercicio de la actividad de cualquier persona jurídica o usando su organización. Aquí el gerente está procesado por pesca ilegal cometida en el giro de la empresa. Por eso son aplicables las consecuencias accesorias del art. 105 CP (clausura, suspensión, disolución, multa) y la incorporación procede.\n- **Ley 30424.** Su art. 1 regula un catálogo cerrado de delitos (cohecho, colusión, tráfico de influencias, lavado de activos, financiamiento del terrorismo). No se ve que incluya los delitos ambientales, aunque no pude verificar el contenido de la Ley 31740. Además, esa ley establece responsabilidad administrativa, no penal. Eso solo debilita el fundamento adicional que invoca la Fiscalía. No impide la incorporación por la vía de los arts. 90 y ss. CPP y 105 CP.\n- **Alternativa A.** Es incorrecta como razón para negar la incorporación, porque esa vía no depende de que la Ley 30424 cubra el delito.\n- **Alternativa C.** Es incorrecta porque el modelo de prevención solo opera como eximente o atenuante de la responsabilidad (arts. 12 y 17 de la Ley 30424). No impide que la persona jurídica sea incorporada.\n- **Alternativa D.** Es incorrecta porque la persona jurídica puede incorporarse también como sujeto pasible de consecuencias accesorias, no solo como tercero civilmente responsable.\n\nFuente: arts. 90–93 del Código Procesal Penal (D. Leg. 957) y art. 105 del Código Penal.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31740 modifica Ley 30424 responsabilidad administrativa personas jurídicas catálogo de delitos artículo 1"
+   },
+   "chars": 7708
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L30424",
+    "numero": "1"
+   },
+   "chars": 665
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31740 personas jurídicas delitos ambientales responsabilidad administrativa Ley 30424 modificación"
+   },
+   "chars": 7710
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 2968,
+  "cache_creation_input_tokens": 28344,
+  "cache_read_input_tokens": 43654
+ },
+ "usd": 0.0546,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

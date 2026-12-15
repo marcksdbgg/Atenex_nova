@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q36",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** La asignación familiar del régimen laboral privado está regulada por la Ley N.º 25129 (art. 1) y su Reglamento, el D.S. N.º 035-90-TR.\n\n- La perciben los trabajadores cuyas remuneraciones no se regulan por negociación colectiva y que tienen a su cargo uno o más hijos menores de 18 años.\n- Equivale al 10 % de la remuneración mínima vital, no de la remuneración mensual del trabajador. Esto descarta la B.\n- Si el hijo mayor de edad sigue estudios superiores o universitarios, el beneficio continúa. La ley lo limita a un máximo de 6 años posteriores a la mayoría de edad, de ahí la referencia aproximada a los 24 años en la alternativa A.\n- Es un solo beneficio por trabajador, con independencia del número de hijos. Esto descarta la C, que lo reconoce \"por cada hijo\".\n- La ley no exige que los estudios sean en entidades privadas, por lo que la D es incorrecta.\n\nLa A es la alternativa más acertada, aunque el plazo exacto de la ley es de 6 años después de los 18 y no un tope literal de 24 años.",
+ "usage": {
+  "input_tokens": 415,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 802,
+  "output_tokens_details": {
+   "thinking_tokens": 378
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 378,
+ "stop_reason": "end_turn"
+}

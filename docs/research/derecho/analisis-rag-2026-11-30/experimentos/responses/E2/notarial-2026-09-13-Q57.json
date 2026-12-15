@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q57",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\nLa alternativa A es incorrecta porque el **artículo 696 del Código Civil peruano**, modificado por el Decreto Legislativo N.° 1384 (2018), no exige que el testamento sea leído por el notario, los testigos y el testador a la vez. El inciso 5 dispone que el testamento sea leído \"clara y distintamente por el notario, el testador **o** el testigo testamentario que este elija\". Basta, por tanto, que lo lea **uno** de ellos.\n\nLas demás alternativas sí son formalidades esenciales según el mismo artículo:\n\n- **B) Unidad de acto.** El inciso 1 exige que el testador, el notario y dos testigos hábiles estén reunidos en un solo acto, desde el principio hasta el fin. El inciso 8 añade que firmen en el mismo acto.\n- **C) Expresión directa de la voluntad, salvo apoyos o ajustes razonables.** El inciso 2 exige que el testador exprese por sí mismo su voluntad. Si se trata de una persona con discapacidad, puede hacerlo con ajustes razonables o apoyos, en caso de requerirlos.\n- **D) Firma de cada página.** El inciso 4 exige que cada una de las páginas sea firmada por el testador, los testigos y el notario.",
+ "usage": {
+  "input_tokens": 302,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1086,
+  "output_tokens_details": {
+   "thinking_tokens": 637
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 637,
+ "stop_reason": "end_turn"
+}

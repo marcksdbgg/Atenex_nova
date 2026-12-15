@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q11",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La norma aplicable es el Decreto Legislativo 1034, Ley de Represión de Conductas Anticompetitivas, en su artículo 11. Este artículo regula las prácticas colusorias horizontales y comprende no solo los acuerdos, sino también las decisiones, recomendaciones y **prácticas concertadas** entre competidores. Por eso no se exige un contrato formal ni una declaración expresa de voluntad.\n\nCuando no hay prueba directa del acuerdo, la autoridad (INDECOPI, mediante la Comisión y la Secretaría Técnica) puede inferir la concertación a partir de indicios. Pero el simple comportamiento paralelo no basta, porque puede deberse a la dinámica normal del mercado, como en un oligopolio con transparencia de precios o ante un alza común de costos. El elemento clave es que ese paralelismo sea consciente, es decir, coordinado, y que no tenga una explicación económica racional e independiente. Esa es la lógica de la prueba indiciaria y de los \"factores adicionales\" que exige la doctrina y la práctica de INDECOPI.\n\nLas demás alternativas son incorrectas:\n- **A)** La presencia de multinacionales es irrelevante para configurar la práctica.\n- **B)** La falta de innovación tecnológica no es un elemento de la colusión.\n- **D)** La variación simultánea de precios es solo un indicio y, por sí sola, no acredita la concertación.\n\nNota: cito el artículo 11 de manera general. No recuerdo con certeza el numeral exacto sobre la inferencia de la concertación a partir de indicios, así que conviene verificarlo en el texto vigente.",
+ "usage": {
+  "input_tokens": 397,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1159,
+  "output_tokens_details": {
+   "thinking_tokens": 569
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 569,
+ "stop_reason": "end_turn"
+}

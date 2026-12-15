@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q52",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El principio que fija la posición jerárquica de la Constitución frente a la ley es la **supremacía constitucional**. Lo recoge el **artículo 51 de la Constitución Política del Perú de 1993**: *\"La Constitución prevalece sobre toda norma legal; la ley, sobre las normas de inferior jerarquía, y así sucesivamente.\"* El **artículo 138, segundo párrafo**, lo complementa al ordenar a los jueces preferir la norma constitucional cuando exista incompatibilidad con una norma legal.\n\nQue la Constitución prevalezca no implica que la autoridad administrativa pueda inaplicar la ley por sí misma. El Tribunal Constitucional dejó sin efecto el precedente que permitía el control difuso administrativo (STC Exp. N.° 3741-2004-AA/TC) mediante la **STC Exp. N.° 04293-2012-PA/TC** (caso Consorcio Requena). Por eso el enunciado pide no afirmar esa facultad.\n\n**Descarte de las demás alternativas:**\n- **A) Jerarquía administrativa:** organiza las relaciones entre órganos de la Administración, no entre normas.\n- **C) Presunción de veracidad:** es un principio del procedimiento administrativo (artículo IV, numeral 1.7, del TUO de la Ley N.° 27444) que se aplica a las declaraciones y documentos de los administrados.\n- **D) Descentralización administrativa:** se refiere a la distribución territorial del poder (artículo 188 de la Constitución).",
+ "usage": {
+  "input_tokens": 321,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 718,
+  "output_tokens_details": {
+   "thinking_tokens": 169
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 169,
+ "stop_reason": "end_turn"
+}

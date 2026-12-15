@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q36",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El artículo 1470 del Código Civil peruano (Decreto Legislativo N.º 295), que regula la promesa de la obligación o del hecho de un tercero, dispone: *\"Se puede prometer la obligación o el hecho de un tercero, con cargo de que el promitente quede obligado a indemnizar al otro contratante si el tercero no asume la obligación o no cumple el hecho prometido, respectivamente.\"*\n\nEl tercero no queda vinculado por un contrato del que no es parte. Quien sí se obliga es el promitente: garantiza que el tercero asumirá la obligación o cumplirá el hecho. Si eso no ocurre, el promitente debe indemnizar.\n\nPor eso se descartan las demás opciones:\n- **A)** El incumplimiento del tercero no causa nulidad, porque no afecta la validez del contrato.\n- **C)** La ley sí impone al promitente el deber de indemnizar.\n- **D)** La norma no prevé ninguna modificación del contrato.\n\nEl artículo 1471 añade que el pago de la indemnización corresponde al promitente.",
+ "usage": {
+  "input_tokens": 295,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 491,
+  "output_tokens_details": {
+   "thinking_tokens": 104
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 104,
+ "stop_reason": "end_turn"
+}

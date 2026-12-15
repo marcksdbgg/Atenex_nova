@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q27",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl cheque es el título valor que contiene una orden pura y simple de pagar una cantidad determinada de dinero, librada por el emitente contra un banco (empresa del sistema financiero) en el que tiene fondos disponibles. Así se desprende de los artículos 172.1 y 174 de la Ley de Títulos Valores (Ley 27287).\n\n- El artículo 172.1 establece que los cheques se emiten solo a cargo de bancos, término que incluye a las empresas del Sistema Financiero Nacional autorizadas a mantener cuentas corrientes con giro de cheques [a3].\n- El artículo 174, inciso c), exige \"la orden pura y simple de pagar una cantidad determinada de dinero\", y el inciso e) exige el nombre y domicilio del banco a cuyo cargo se emite [p14].\n- El artículo 173 exige contar con fondos disponibles en la cuenta corriente, ya sea por depósito o por autorización de sobregiro [p14].\n\nLas demás alternativas no corresponden:\n- A) El pagaré contiene una promesa incondicional de pago, no una orden (art. 158.1 c) [a4].\n- C) El certificado bancario acredita un depósito y no es una orden de pago contra fondos en cuenta [conocimiento propio].\n- D) La letra de cambio sí contiene una orden dirigida al girado, pero este puede ser cualquier persona, no necesariamente una entidad financiera, y no requiere fondos en cuenta. Esa es la nota distintiva del cheque [conocimiento propio].",
+ "usage": {
+  "input_tokens": 15787,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 539,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q06",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación (Código Civil peruano, Libro VII, Sección Segunda, Título VI, arts. 1484 y ss.):**\n\n- **Alternativa D (incorrecta):** el saneamiento sí puede ser modificado por pacto, pero no en todos los casos. El art. 1488 permite ampliar, limitar o suprimir el saneamiento, aunque el pacto no surte efecto si el transferente actuó con dolo o culpa inexcusable. El art. 1521 dispone que el pacto de exclusión del saneamiento por evicción es nulo si el enajenante actuó de mala fe. El art. 1528 aplica la misma regla a los vicios ocultos. Por eso no puede afirmarse que se excluya \"en todos los casos de compraventa\".\n- **Alternativa B (correcta):** en la donación, el donante responde por evicción cuando actuó con dolo o se obligó expresamente a ello (art. 1635 y ss.).\n- **Alternativa C (correcta):** el arrendador responde por el saneamiento de la evicción y de los vicios ocultos del bien (arts. 1484 y ss., aplicables al arrendamiento por remisión del art. 1680).\n- **Alternativa A:** es discutible. En la doctrina el saneamiento es un elemento natural de los contratos onerosos traslativos, no un elemento esencial. Aun así, D es la única que resulta claramente falsa por la limitación legal expresa, de modo que es la respuesta.",
+ "usage": {
+  "input_tokens": 285,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1567,
+  "output_tokens_details": {
+   "thinking_tokens": 1052
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1052,
+ "stop_reason": "end_turn"
+}

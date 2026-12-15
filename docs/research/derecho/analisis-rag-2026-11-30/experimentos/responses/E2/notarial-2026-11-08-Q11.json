@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q11",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El artículo 503 del Código Civil peruano establece que tienen facultad de nombrar tutor, en testamento o por escritura pública:\n\n1. **El padre o la madre sobreviviente**, para los hijos que estén bajo su patria potestad. Por eso son correctas las alternativas A y B.\n2. **El abuelo o la abuela**, para los nietos que estén sujetos a su **tutela legítima**. Por eso es correcta la alternativa D.\n\nLa alternativa C es incorrecta porque condiciona la facultad de los abuelos a que los nietos estén sujetos a tutela \"testamentaria u oficiosa\". La norma exige que estén sujetos a su **tutela legítima**, es decir, la que los abuelos ejercen por mandato de la ley (art. 506 del Código Civil).",
+ "usage": {
+  "input_tokens": 325,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 441,
+  "output_tokens_details": {
+   "thinking_tokens": 153
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 153,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q31",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma aplicable:** Texto Único Ordenado del D. Leg. 728, Ley de Productividad y Competitividad Laboral (D.S. N.° 003-97-TR), artículo 58.\n\n**Por qué D (necesidad de mercado):** el art. 58 regula este contrato para atender incrementos coyunturales de la producción causados por variaciones sustanciales de la demanda en el mercado. Se aplica aun cuando se trate de labores ordinarias de la empresa que no pueden cubrirse con el personal permanente. El contrato debe consignar la causa objetiva y puede durar hasta 5 años. La doctrina y la jurisprudencia exigen que ese incremento sea imprevisible, lo que lo distingue de las variaciones cíclicas o de temporada. El caso encaja: el laboratorio ya fabricaba vacunas y lo que cambió fue la demanda, que creció de forma súbita e imprevisible por la pandemia.\n\n**Por qué no las otras opciones:**\n- **A y C (inicio o incremento de actividad, art. 57):** suponen que la empresa abre una nueva actividad o amplía las existentes por decisión propia. Aquí el incremento no se origina en la empresa, sino en una variación externa de la demanda.\n- **B (reconversión empresarial, art. 59):** procede cuando se sustituyen, amplían o modifican actividades, o hay cambios tecnológicos. No es el caso.\n- **E (ocasional, art. 60):** cubre necesidades transitorias distintas de la actividad habitual de la empresa. Producir vacunas es precisamente la actividad habitual del laboratorio.",
+ "usage": {
+  "input_tokens": 297,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 830,
+  "output_tokens_details": {
+   "thinking_tokens": 256
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 256,
+ "stop_reason": "end_turn"
+}

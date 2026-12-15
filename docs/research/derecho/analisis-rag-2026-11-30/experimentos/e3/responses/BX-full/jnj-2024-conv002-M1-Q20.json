@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q20",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa alternativa B altera el texto del artículo 36 de la Constitución. Este dice: «En caso de expulsión, **no** se entrega al asilado al país cuyo gobierno lo persigue» [a1][p16]. La alternativa B afirma lo contrario («se entrega»), así que es la incorrecta.\n\nLas demás alternativas reproducen fielmente la Constitución:\n- A coincide con el artículo 32, sobre las materias que pueden y las que no pueden someterse a referéndum [a2][p15].\n- C coincide con el artículo 35, que dispone que el financiamiento de las organizaciones políticas puede ser público y privado y se rige por ley conforme a criterios de transparencia y rendición de cuentas [a3].\n- D coincide con el artículo 37, sobre la extradición [a4].",
+ "usage": {
+  "input_tokens": 14362,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 285,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q51",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** Según la Ley General de Sociedades (Ley N.° 26887), el aumento de capital es una atribución de la Junta General de Accionistas. El Directorio no tiene que intervenir para que el acuerdo sea válido.\n\n- **Art. 114:** entre las facultades de la Junta General figuran modificar el estatuto y aumentar o reducir el capital social.\n- **Art. 201:** el aumento de capital se acuerda por la Junta General, con los requisitos de la modificación del estatuto. Esto implica convocatoria, quórum y mayorías calificadas (arts. 126 y 127) y formalización en escritura pública.\n- **Art. 206:** el Directorio solo actúa si la Junta le delega la facultad dentro del capital autorizado. Es una posibilidad, no un requisito. Por eso no es cierto que solo el Directorio pueda aprobar aumentos (descarta A).\n\n**Descarte de las otras alternativas:**\n- **B:** la ley no exige autorización judicial previa para aumentar el capital.\n- **D:** el aumento puede hacerse por nuevos aportes, capitalización de créditos, utilidades, reservas u otras formas previstas en la ley, no solo por capitalización de utilidades.\n\nEl acuerdo será válido si se adoptó conforme a la ley y al estatuto. El accionista minoritario conserva el derecho de suscripción preferente (art. 207) y puede impugnar el acuerdo si se vulneraron las reglas de convocatoria, quórum o mayorías (art. 139), pero no por la falta de intervención del Directorio.",
+ "usage": {
+  "input_tokens": 399,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1507,
+  "output_tokens_details": {
+   "thinking_tokens": 948
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 948,
+ "stop_reason": "end_turn"
+}

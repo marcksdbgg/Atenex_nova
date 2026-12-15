@@ -1,0 +1,54 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q39",
+ "text": "Respuesta: B\n\n**Norma decisiva:** el art. 20-A de la Ley 26662, incorporado por la Ley 31721 (publicada el 4/04/2023), antes de la fecha del examen (21/07/2024). El art. 15 de la misma ley refuerza la conclusión.\n\n- **Art. 20-A.1 y 20-A.2:** los titulares de partidas de nacimiento pueden solicitar ante notario la rectificación de errores materiales \"con fines sucesorios\". Basta que el error resulte evidente de la propia partida o de otros documentos probatorios. El caso encaja casi literalmente. Jorge es mayor de edad y necesita corregir el nombre de su madre en su partida para ser incluido en la sucesión intestada. La discrepancia (\"Nora Eulalia\" frente a \"Nora\") se prueba con los documentos de la causante.\n- **Art. 20-A.3 y 20-B:** el notario publica un extracto del aviso. Transcurridos diez días útiles desde el último aviso, cursa partes al RENIEC. El RENIEC solo inscribe la anotación marginal \"por el solo mérito de los partes cursados por notario\". Por eso Jorge no acude al RENIEC (A). Tampoco hay un trámite combinado \"Notaría-Reniec\" (D). El RENIEC únicamente ejecuta lo que el notario le comunica.\n- **Art. 15 de la Ley 26662:** los errores u omisiones de nombre u otros evidentes de la propia partida o de otros documentos probatorios se tramitan ante notario. Esto es válido siempre que no se pretenda un cambio de nombre, apellidos o sexo.\n- **Vía judicial (C):** los arts. 826 y ss. del Código Procesal Civil son una vía alternativa, porque el art. 1 de la Ley 26662 permite acudir indistintamente al juez o al notario. No es necesaria cuando el error es evidente y no hay controversia.\n- **Rectificación administrativa en el RENIEC:** según los TUPA consultados, procede para errores atribuibles al registrador. Este caso no tiene esa característica.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "13"
+   },
+   "chars": 647
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "1"
+   },
+   "chars": 1661
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "rectificación de partida de nacimiento error en el nombre de la madre vía notarial Ley 26662 o administrativa RENIEC"
+   },
+   "chars": 7506
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "L26662",
+    "numero": "20-A"
+   },
+   "chars": 2007
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley 31721 rectificación de partida de nacimiento fines sucesorios notario RENIEC"
+   },
+   "chars": 7604
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 1641,
+  "cache_creation_input_tokens": 25031,
+  "cache_read_input_tokens": 35956
+ },
+ "usd": 0.0431,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

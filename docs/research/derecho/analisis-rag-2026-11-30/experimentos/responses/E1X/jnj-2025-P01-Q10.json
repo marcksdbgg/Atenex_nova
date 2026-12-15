@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q10",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Artículo 926 del Código Civil:** las restricciones de la propiedad establecidas por pacto solo surten efecto frente a terceros si se inscriben en el registro. El pacto entre Juan y Pablo es una restricción convencional al uso del inmueble (no destinarlo a restaurante). Obliga a Pablo como parte del contrato, aunque no esté inscrito. Si Juan quiere oponerlo a quien luego adquiera el bien de Pablo, debe inscribirlo.\n\n- **Libertad contractual:** el artículo 62 de la Constitución y el artículo 1354 del Código Civil permiten pactar libremente el contenido del contrato, siempre que no se contravengan normas imperativas. El pacto no es inconstitucional, porque la propiedad se ejerce \"en armonía con el bien común y dentro de los límites de ley\" (art. 70 de la Constitución). Esto descarta la alternativa A.\n\n- **Por qué no es B:** el artículo 882 del Código Civil permite pactar la prohibición de enajenar o gravar solo hasta por 10 años, y reduce a ese límite cualquier plazo mayor. La alternativa B es incorrecta al sostener que se puede pactar sin más la prohibición de vender, y se apoya solo en que \"la firma vincula\".\n\n- **Por qué no es D:** la falta de inscripción no priva de eficacia al pacto entre las partes. Solo lo hace inoponible a terceros (art. 926).",
+ "usage": {
+  "input_tokens": 560,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 915,
+  "output_tokens_details": {
+   "thinking_tokens": 392
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 392,
+ "stop_reason": "end_turn"
+}

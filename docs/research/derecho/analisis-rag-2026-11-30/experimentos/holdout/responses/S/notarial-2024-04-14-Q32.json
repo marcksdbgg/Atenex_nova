@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q32",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Según el Texto Único Ordenado del Reglamento General de los Registros Públicos (Resolución N.º 126-2012-SUNARP/SN), el procedimiento registral se inicia con la presentación del título (asiento de presentación) y termina con la inscripción del acto o derecho. Cito de memoria que esta regla se encuentra en el art. 6 del TUO, así que conviene confirmar la numeración en el texto.\n\nLas demás alternativas no son la forma normal de terminar el procedimiento:\n\n- **A)** La presentación del título es el inicio del procedimiento, no su fin.\n- **B)** El desistimiento de la rogatoria es una forma excepcional de concluir sin inscripción. No es la que corresponde al término del procedimiento.\n- **C)** La tacha, incluida la que se da por vencimiento de la vigencia del asiento de presentación, tampoco es la forma ordinaria de término. Es una consecuencia de que el título no se inscribió.",
+ "usage": {
+  "input_tokens": 219,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1186,
+  "output_tokens_details": {
+   "thinking_tokens": 840
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 840,
+ "stop_reason": "end_turn"
+}

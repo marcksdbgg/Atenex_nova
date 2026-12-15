@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q50",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Código Procesal Civil, art. 673 (anotación de demanda).** Cuando la pretensión se refiere a bienes inscritos, el juez remite partes al registrador. Esos partes deben incluir copia íntegra de la demanda, de la resolución que la admite y de la resolución que concede la medida cautelar.\n\n- **Reglamento General de los Registros Públicos (TUO, Res. N.º 126-2012-SUNARP-SN), art. 9 y concordantes.** Las inscripciones dispuestas por resolución judicial se realizan en mérito al parte judicial. Este se compone del oficio cursado por el juez y de las copias certificadas por el auxiliar jurisdiccional (secretario o especialista legal). Así lo ha reiterado el Tribunal Registral.\n\n**Por qué se descartan las demás alternativas**\n\n- **A:** atribuye al juez la certificación de las copias, cuando esa función corresponde al auxiliar jurisdiccional.\n- **B:** admite un oficio del secretario cursor y copias simples, que carecen de autenticidad.\n- **D:** omite las copias certificadas exigidas por el art. 673 del CPC.\n\nPor tanto, la observación debe indicar que la copia simple no forma parte de un título válido. Lo que debe presentarse es el parte judicial completo.",
+ "usage": {
+  "input_tokens": 490,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1035,
+  "output_tokens_details": {
+   "thinking_tokens": 566
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 566,
+ "stop_reason": "end_turn"
+}

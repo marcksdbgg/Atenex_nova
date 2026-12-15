@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-M01-Q41",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 9 de la Convención de Belém do Pará dice que los Estados Partes tendrán especialmente en cuenta la situación de vulnerabilidad de la mujer en razón, entre otras, de su raza, condición étnica, de migrante, refugiada o desplazada [p6.s3]. Añade que \"en igual sentido se considerará a la mujer que es objeto de violencia cuando está embarazada, es discapacitada, menor de edad, anciana, o está en situación socioeconómica desfavorable o afectada por situaciones de conflictos armados o de privación de su libertad\" [p3.s2].\n\nLa alternativa B reproduce ese texto casi literalmente. Las demás no coinciden con él:\n- A limita la discapacidad a la \"estrictamente física\" y omite los demás supuestos.\n- C incluye \"más de tres hijos\", que el artículo no menciona.\n- D excluye el embarazo (\"no importa si está embarazada\"), cuando el artículo lo incluye expresamente.\n\nLa Convención es un tratado en vigor en el Perú y forma parte del derecho nacional (art. 55 de la Constitución) [a1]. El Perú la ratificó en 1996 [p9.s3].",
+ "usage": {
+  "input_tokens": 13351,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 418,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

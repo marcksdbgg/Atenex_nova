@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q24",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento normativo:** artículo 384 del Código Penal peruano (Decreto Legislativo N.º 635), en su redacción modificada por la Ley N.º 29758 y la Ley N.º 30111, vigente a la fecha del examen.\n\n**Justificación:**\n- El núcleo típico del delito de colusión es la **concertación** entre el funcionario o servidor público y los interesados (particulares). El funcionario debe intervenir, directa o indirectamente y por razón de su cargo, en cualquier etapa de la adquisición o contratación pública de bienes, obras o servicios, concesiones u otras operaciones a cargo del Estado.\n- Esa concertación debe tener la finalidad de **defraudar al Estado**.\n- Es un delito **doloso**: exige conocimiento y voluntad de concertarse ilícitamente.\n- El artículo distingue dos modalidades:\n  - **Colusión simple** (primer párrafo): basta la concertación para defraudar, con un perjuicio potencial. Es un delito de peligro.\n  - **Colusión agravada** (segundo párrafo): requiere que el funcionario, mediante la concertación, **defraude patrimonialmente** al Estado, es decir, un perjuicio material. Es un delito de resultado.\n\n**Por qué se descartan las demás alternativas:**\n- **A)** La transparencia en la gestión contractual es lo contrario de la conducta típica.\n- **B)** El desacuerdo con los superiores jerárquicos no es un elemento del tipo.\n- **D)** La omisión involuntaria de requisitos formales es una conducta culposa o una irregularidad administrativa. El tipo penal no admite la modalidad culposa.",
+ "usage": {
+  "input_tokens": 302,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 860,
+  "output_tokens_details": {
+   "thinking_tokens": 270
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 270,
+ "stop_reason": "end_turn"
+}

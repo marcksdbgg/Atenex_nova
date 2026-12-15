@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q10",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Fundamento:** Decreto Legislativo N.º 1049, Ley del Notariado, que regula los requisitos de forma de los instrumentos públicos notariales (artículo 54, citado de memoria). Estos instrumentos deben extenderse con caracteres legibles, en forma manuscrita o con cualquier medio de impresión que asegure su permanencia.\n\n**Por qué las demás son incorrectas:**\n- **A)** Las actas y demás certificaciones notariales son instrumentos **extraprotocolares**, no protocolares (art. 51 de la Ley del Notariado). Los protocolares son, por ejemplo, las escrituras públicas.\n- **B)** Los instrumentos se extienden en castellano. Si algún otorgante no lo conoce, se admite el uso de intérprete o traductor, pero no un idioma elegido libremente.\n- **C)** La ley exige que no haya espacios en blanco, o que estos se llenen o inutilicen. No exige \"un mínimo de espacios en blanco\".",
+ "usage": {
+  "input_tokens": 358,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1056,
+  "output_tokens_details": {
+   "thinking_tokens": 699
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 699,
+ "stop_reason": "end_turn"
+}

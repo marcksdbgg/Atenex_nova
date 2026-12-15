@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q13",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** La pregunta alude al artículo 11 de la Declaración Universal de los Derechos Humanos (DUDH), que tiene dos apartados:\n- **Art. 11.1:** toda persona acusada de delito tiene derecho a que se presuma su inocencia mientras no se pruebe su culpabilidad en juicio público con las garantías necesarias para su defensa. Esto es la **presunción de inocencia**.\n- **Art. 11.2:** nadie será condenado por actos u omisiones que, al cometerse, no fueran delictivos según el derecho aplicable, ni se impondrá pena más grave que la vigente en ese momento. Esto es el **principio de legalidad penal**, con su corolario de irretroactividad de la ley penal desfavorable (*nullum crimen, nulla poena sine lege*).\n\n**Sustento en el derecho peruano:**\n- **Constitución Política, art. 2 inc. 24 lit. e):** \"Toda persona es considerada inocente mientras no se haya declarado judicialmente su responsabilidad\".\n- **Constitución Política, art. 2 inc. 24 lit. d):** nadie será procesado ni condenado por acto u omisión que al tiempo de cometerse no esté previamente calificado en la ley, de manera expresa e inequívoca, como infracción punible, ni sancionado con pena no prevista en la ley.\n- **Cuarta Disposición Final y Transitoria de la Constitución:** los derechos y libertades se interpretan de conformidad con la DUDH y los tratados internacionales ratificados por el Perú.\n- **Código Penal, Título Preliminar, art. II:** principio de legalidad.\n- **Nuevo Código Procesal Penal, Título Preliminar, art. II:** presunción de inocencia.\n\n**Por qué no son correctas las otras opciones:**\n- **A)** La publicidad registral no está en el art. 11 de la DUDH.\n- **B)** El debido proceso es una garantía más amplia, y la retroactividad benigna no es el contenido central del art. 11.2.\n- **D)** La oralidad y la discrecionalidad judicial no se desprenden de ese artículo.",
+ "usage": {
+  "input_tokens": 298,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1205,
+  "output_tokens_details": {
+   "thinking_tokens": 452
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 452,
+ "stop_reason": "end_turn"
+}

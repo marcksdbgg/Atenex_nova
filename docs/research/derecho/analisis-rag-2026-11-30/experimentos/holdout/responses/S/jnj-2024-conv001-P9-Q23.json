@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q23",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** El artículo 389 del Código Civil peruano establece que el hijo extramatrimonial puede ser reconocido por los abuelos o abuelas de la respectiva línea, si el padre o la madre ha muerto o se encuentra impedido de manifestar su voluntad.\n\nEn el caso, el hijo nace 15 días después de la muerte de Lucas, el padre, antes de que este pudiera reconocerlo. La línea que no puede reconocer es la paterna, por lo que el reconocimiento corresponde a los abuelos paternos, es decir, los padres de Lucas.\n\nLa madre, Alejandra, vive y puede reconocer al hijo por sí misma. Por eso no corresponde a los abuelos maternos. Tampoco procede el reconocimiento por los tíos, porque la norma solo faculta a los abuelos.",
+ "usage": {
+  "input_tokens": 594,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 696,
+  "output_tokens_details": {
+   "thinking_tokens": 398
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 398,
+ "stop_reason": "end_turn"
+}

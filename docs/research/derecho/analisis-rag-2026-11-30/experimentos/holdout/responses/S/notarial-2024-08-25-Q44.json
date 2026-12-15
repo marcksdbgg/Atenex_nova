@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q44",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Fundamento:** Código Civil peruano de 1984, art. 1295. Este artículo dispone que la condonación de la deuda, efectuada de común acuerdo entre acreedor y deudor y probada de cualquier modo, extingue la obligación, sin perjuicio del derecho de tercero. Cito de memoria el texto de este artículo, así que conviene confirmarlo en el Código.\n\n**Por qué no las otras:**\n- **A) Incorrecta.** La condonación a uno de los garantes no extingue la obligación del deudor principal, y tampoco extingue la de los demás garantes. Solo la condonación al deudor principal libera a los garantes (arts. 1297 y ss.).\n- **B) Incorrecta.** Según el art. 1313 (mutuo disenso), si el acuerdo perjudica el derecho de un tercero, se tiene por no efectuado. No conserva su validez ni obliga a las partes a indemnizar al tercero.\n- **D) Incorrecta**, porque la alternativa C sí es correcta.",
+ "usage": {
+  "input_tokens": 362,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2224,
+  "output_tokens_details": {
+   "thinking_tokens": 1860
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1860,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q52",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 494 del Código Civil dice que el requisito esencial para constituir patrimonio familiar es \"no tener deudas cuyo pago sea perjudicado por la constitución\" [p3]. La ley no prohíbe constituirlo por el solo hecho de tener deudas. Lo que impide la constitución es que el pago de esas deudas quede perjudicado.\n\nAplicado al caso:\n- Juana y Fernando cumplen sus préstamos bancarios sin atraso, así que no hay riesgo de impago ni perjuicio a los acreedores [p3].\n- El inmueble es un bien social, adquirido en la vigencia de la sociedad de gananciales. Los cónyuges pueden constituir patrimonio familiar sobre bienes de la sociedad de común acuerdo (art. 493 inc. 2) [a3].\n- La hipoteca a favor del banco es anterior y la sigue garantizando. El patrimonio familiar no la extingue ni impide cobrar la deuda. Por eso la hipoteca no es un impedimento en sí misma [conocimiento propio].\n\nLas otras alternativas fallan por estas razones:\n- A) y D) afirman una prohibición que el artículo 494 no contiene. El simple riesgo abstracto o la existencia de una hipoteca no bastan para impedir la constitución.\n- B) se apoya en una distinción entre bienes propios y sociales que no es el criterio del artículo 494. Además, el inmueble en cuestión es social.",
+ "usage": {
+  "input_tokens": 13029,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 925,
+  "output_tokens_details": {
+   "thinking_tokens": 409
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 409,
+ "stop_reason": "end_turn"
+}

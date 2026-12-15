@@ -1,0 +1,30 @@
+{
+ "case_id": "jnj-2024-conv006-M23-Q39",
+ "text": "Respuesta: C\n\nEl Acuerdo Plenario N.º 3-2008/CJ-116 trata este caso exacto: «Correo de drogas, delito de TID y la circunstancia agravante del artículo 297.6 del Código Penal». Los fundamentos 7 a 10 son doctrina legal vinculante.\n\n- **Criterio del Acuerdo Plenario 3-2008.** El «correo de drogas» o *burrier* solo interviene en el transporte de la droga. Es ajeno al núcleo de personas, integradas o no a una organización criminal, que lo captaron y hicieron posible el desplazamiento. Por eso, su sola condición de correo no permite aplicarle la agravante del art. 297 inc. 6 del Código Penal. Solo cabría esa agravante si intervienen, mediando concierto, tres o más *burriers*. Esto se confirma en el fundamento 10 del Acuerdo y se complementa con el AP 3-2005/CJ-116, que excluye la responsabilidad objetiva y exige que cada agente conozca la intervención de al menos otras dos personas.\n- **Aplicación al caso.** Thomas transporta la maleta a cambio de 200 dólares, entregada por una mujer que conoció en una discoteca. No consta que intervinieran tres o más agentes en concierto, ni que él integrara o conociera una organización. Su conducta encaja en el tipo base del art. 296 del Código Penal.\n- **Descarte de las otras alternativas:**\n  - A es falsa porque el Acuerdo Plenario sostiene lo contrario.\n  - B presume sin prueba que la mujer pertenece a una organización.\n  - D es falsa porque Thomas tiene 28 años y no concurre ninguna causa de inimputabilidad del art. 20 del Código Penal, así que el *burrier* sí responde penalmente.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 3-2008/CJ-116 correo de drogas burrier agravante organización criminal artículo 297 inciso 6"
+   },
+   "chars": 7829
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "correo de drogas no es por sí mismo integrante de organización; agravante 297.6 no se aplica al correo salvo que se acredite concierto y conocimiento"
+   },
+   "chars": 7907
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1455,
+  "cache_creation_input_tokens": 25795,
+  "cache_read_input_tokens": 40024
+ },
+ "usd": 0.0435,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

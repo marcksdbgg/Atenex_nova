@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q01",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** el enunciado C reproduce casi literalmente el artículo 72 de la Constitución Política del Perú de 1993: \"La ley puede, solo por razón de seguridad nacional, establecer temporalmente restricciones y prohibiciones específicas para la adquisición, posesión, explotación y transferencia de determinados bienes\".\n\nLas demás alternativas son incorrectas:\n\n- **A)** Es falsa en su última parte. El artículo 70 de la Constitución dice que \"hay acción ante el Poder Judicial para contestar el valor de la propiedad que el Estado haya señalado en el procedimiento expropiatorio\". El enunciado afirma lo contrario.\n- **B)** Es falsa por la expresión \"sin excepción\". El artículo 71 exceptúa el caso de necesidad pública expresamente declarada por decreto supremo aprobado por el Consejo de Ministros, conforme a ley.\n- **D)** Es falsa en su segunda parte. El artículo 73 establece que los bienes de dominio público son inalienables e imprescriptibles, pero que los bienes de uso público **sí pueden** ser concedidos a particulares, conforme a ley, para su aprovechamiento económico.",
+ "usage": {
+  "input_tokens": 599,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1007,
+  "output_tokens_details": {
+   "thinking_tokens": 583
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 583,
+ "stop_reason": "end_turn"
+}

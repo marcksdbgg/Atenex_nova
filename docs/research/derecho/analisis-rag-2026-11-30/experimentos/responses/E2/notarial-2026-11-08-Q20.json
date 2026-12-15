@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q20",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\n**Justificación:**\n\n- **Calificación del trabajador.** El abogado es un **trabajador de confianza** según el **artículo 43 del TUO del D. Leg. 728, Ley de Productividad y Competitividad Laboral (D.S. N.º 003-97-TR)**. Esta norma define así a quienes trabajan en contacto personal y directo con el empleador o con el personal de dirección y tienen acceso a secretos industriales, comerciales o profesionales y, en general, a información reservada. Ese es el caso descrito: trabaja directamente con el Gerente General y maneja información confidencial.\n\n- **Duración del periodo de prueba.** El **artículo 10 del mismo TUO** fija un periodo de prueba general de **tres meses**. Las partes pueden ampliarlo por escrito según el tipo de trabajador:\n  - hasta **seis meses** en total para trabajadores calificados o **de confianza**;\n  - hasta **un año** solo para el **personal de dirección**.\n\n- **Conclusión.** Como trabajador de confianza (no de dirección), el contrato escrito debe consignar un periodo de prueba de **seis meses**.",
+ "usage": {
+  "input_tokens": 276,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 663,
+  "output_tokens_details": {
+   "thinking_tokens": 259
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 259,
+ "stop_reason": "end_turn"
+}

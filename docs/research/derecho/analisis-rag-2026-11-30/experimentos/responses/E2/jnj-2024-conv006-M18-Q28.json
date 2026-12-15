@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q28",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Art. 159 del Código Procesal Penal (D. Leg. 957):** dispone que el juez no podrá utilizar, directa o indirectamente, las fuentes o medios de prueba obtenidos con vulneración del contenido esencial de los derechos fundamentales. La consecuencia es, por tanto, la **inutilización** de la prueba en el proceso, es decir, la prohibición de valorarla.\n- **Art. VIII del Título Preliminar del CPP:** solo se valora la prueba obtenida e incorporada por un procedimiento constitucionalmente legítimo. Carecen de efecto legal las pruebas obtenidas, directa o indirectamente, con violación del contenido esencial de los derechos fundamentales. Esto alcanza también a la prueba derivada.\n\n**Por qué se descartan las demás:**\n\n- **A) Incorrecta.** La prueba ilícita se define por la vulneración de derechos fundamentales. La sola infracción de formalidades procesales configura prueba irregular, que puede ser subsanable según los arts. 149 a 154 del CPP.\n- **B) Incorrecta.** La finalidad disuasoria (*deterrence effect*) es propia del modelo norteamericano. En el Perú, el Tribunal Constitucional (STC Exp. 00655-2010-PHC/TC) ha señalado que el fundamento de la prueba prohibida es la protección de los derechos fundamentales, y la reconoce como un derecho fundamental en sí misma. No se trata de un mero mecanismo para disciplinar a la policía.\n- **C) Incorrecta.** La prohibición rige para toda prueba obtenida con lesión de derechos fundamentales, sea que la obtenga el Estado o un particular. El art. VIII del Título Preliminar no hace distinción.\n\nEn el caso, el acta de allanamiento firmada sin intérprete, por personas que no entendían el español, vulnera el derecho de defensa y el derecho a contar con intérprete (art. 139.14 de la Constitución y art. IX del Título Preliminar del CPP). Por ello, esa acta no puede ser utilizada en el proceso.",
+ "usage": {
+  "input_tokens": 633,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1103,
+  "output_tokens_details": {
+   "thinking_tokens": 351
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 351,
+ "stop_reason": "end_turn"
+}

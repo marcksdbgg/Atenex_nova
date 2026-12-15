@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q50",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** El procedimiento notarial de declaración de unión de hecho está regulado en la Ley 26662 (Ley de Competencia Notarial en Asuntos No Contenciosos), en la parte incorporada por la Ley 29560. Es un trámite no contencioso y consensual. La solicitud la presentan ambos convivientes, que deben estar vivos y de acuerdo. La unión de hecho propia que se declara es la regulada en el art. 326 del Código Civil. El notario no resuelve controversias. Si hay oposición, se deriva la causa al Poder Judicial.\n\nEn cambio, el proceso judicial (Código Procesal Civil, proceso de conocimiento) permite que la acción la interponga uno solo de los convivientes. También puede iniciarse después de la muerte de uno de ellos, por el supérstite o por los herederos, y admite contradicción y actividad probatoria.\n\n**Por qué no son correctas las otras:**\n- **A y C:** el art. 1 de la Ley 26662 solo da la opción de acudir al notario o al juez. No significa que ambos trámites sean iguales.\n- **D:** la diferencia no está en el título normativo donde se ubica cada trámite. Esa es una distinción formal y no la diferencia principal.\n- **E:** el proceso judicial sí admite contradicción, por lo que no carece de ella.\n\nNo pude contrastar el texto exacto de los artículos ni la numeración de los títulos de la Ley 26662. Por eso cito la norma de forma general y no con artículos específicos del procedimiento.",
+ "usage": {
+  "input_tokens": 564,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2048,
+  "output_tokens_details": {
+   "thinking_tokens": 1506
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1506,
+ "stop_reason": "end_turn"
+}

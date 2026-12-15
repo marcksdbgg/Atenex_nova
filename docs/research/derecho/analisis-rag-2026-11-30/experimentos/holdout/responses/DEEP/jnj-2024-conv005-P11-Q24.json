@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q24",
+ "text": "Respuesta: D\n\nEl decisivo es el plazo de pago de los beneficios al cese: 48 horas. No encontré en las fuentes una frase que diga expresamente «reclamar pasadas las 48 horas». Esa lectura es una inferencia, pero es la que mejor encaja con las alternativas.\n\n- **Plazo de pago:** el TUO de la Ley de CTS (D.S. 001-97-TR) dice que la CTS pendiente \"le será pagada directamente por el empleador, dentro de las 48 horas de producido el cese\". El art. 51 del TUO del D. Leg. 728 (D.S. 003-97-TR) también exige acreditar el pago total de la CTS dentro de esas 48 horas. Los arts. 45 y 46 del TUO de CTS fijan el mismo plazo para entregar la certificación de cese. Esa regla se aplica en la práctica a la liquidación de los beneficios truncos en general.\n- **Exigibilidad:** vencidas las 48 horas sin pago, el empleador incumple y el reclamo procede. Por eso es incorrecta la alternativa A, porque antes de ese plazo no hay incumplimiento que reclamar.\n- **B (72 horas) y C (30 días hábiles):** ninguna tiene base legal como plazo para exigir el pago. Los 30 días del art. 36 del D. Leg. 728 son de caducidad para accionar por despido, y no limitan el cobro de beneficios sociales.\n- **Prescripción:** la Ley 27321 (artículo único) fija 4 años desde el día siguiente al cese. Eso marca hasta cuándo se puede reclamar, no desde cuándo es exigible el pago.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LCTS",
+    "numero": "3"
+   },
+   "chars": 62
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "beneficios sociales pago dentro de las 48 horas de producido el cese"
+   },
+   "chars": 8131
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "prescripción acciones derivadas de la relación laboral cuatro años contados desde el día siguiente de extinguido el vínculo laboral Ley 27321"
+   },
+   "chars": 7788
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1584,
+  "cache_creation_input_tokens": 22830,
+  "cache_read_input_tokens": 15168
+ },
+ "usd": 0.038,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

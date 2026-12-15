@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q54",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Base legal:** Decreto Legislativo N.° 1049, Decreto Legislativo del Notariado, artículo 86. Esta norma dispone que, en el caso de testamentos, mientras viva el testador solo él puede solicitar el testimonio o la boleta. Una vez acreditado su fallecimiento, el notario puede expedir los traslados a quien los solicite, conforme a la regla general del artículo 85 del mismo decreto. Cito estos artículos de memoria, así que conviene contrastar el texto exacto con la norma.\n\n**Por qué se descartan las demás alternativas:**\n- **A)** Es falsa, porque la ley sí permite pedir traslados de testamentos.\n- **B)** Es falsa, porque en vida del testador este puede solicitar el traslado.\n- **D)** Es falsa, porque mientras el testador vive sus familiares no están legitimados para pedirlo. Así se protege la reserva y la revocabilidad del testamento.",
+ "usage": {
+  "input_tokens": 329,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 777,
+  "output_tokens_details": {
+   "thinking_tokens": 437
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 437,
+ "stop_reason": "end_turn"
+}

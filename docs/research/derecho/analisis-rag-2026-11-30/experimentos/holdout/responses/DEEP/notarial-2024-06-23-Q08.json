@@ -1,0 +1,56 @@
+{
+ "case_id": "notarial-2024-06-23-Q08",
+ "text": "Respuesta: B\n\n- **I. No es admisible.** El art. 279 de la LGS dice que la sociedad en comandita, simple o por acciones, realiza sus actividades bajo una razón social. La razón social se integra con el nombre de todos los socios colectivos o de alguno de ellos, más «S. en C.» o «S. en C. por A.». La ley no prevé denominación social para la comandita por acciones. Los análisis A y C afirmaron lo contrario, pero el texto vigente de la ley lo desmiente.\n- **II. Es admisible.** El art. 88 dice que «pueden existir diversas clases de acciones», que se crean en el pacto social o por acuerdo de la junta general. El art. 82 fija las reglas generales de las acciones.\n- **III. Es admisible.** El art. 265 regula la responsabilidad solidaria e ilimitada de los socios, y los arts. 266 a 268 regulan la razón social, la duración y la modificación del pacto. Ninguno de ellos exige que algún socio aporte servicios. El art. 1 permite aportar bienes o servicios, así que una colectiva en la que todos aportan bienes es válida. No consulté el art. 1 ni el art. 51 con las herramientas: me apoyo en el análisis C, que los cita, y en mi conocimiento de la ley.\n\nSon admisibles solo II y III.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "279"
+   },
+   "chars": 567
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "264"
+   },
+   "chars": 485
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "266"
+   },
+   "chars": 404
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "267"
+   },
+   "chars": 263
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "LGS",
+    "numero": "268"
+   },
+   "chars": 250
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 1130,
+  "cache_creation_input_tokens": 17593,
+  "cache_read_input_tokens": 32675
+ },
+ "usd": 0.0309,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

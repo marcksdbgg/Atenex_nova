@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q60",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:** Las anotaciones preventivas en el sistema registral peruano son asientos provisionales. Se usan para dar publicidad y asegurar la efectividad de derechos de crédito que por sí mismos no son inscribibles ni tienen eficacia real. Es el caso de embargos, demandas y medidas cautelares derivadas de un procedimiento judicial o administrativo en curso, como la ejecución coactiva por deudas impagas. Por eso son temporales (caducan o se convierten en inscripción definitiva), accesorias (dependen del procedimiento o del derecho principal) y de eficacia limitada, porque solo aseguran el resultado futuro.\n\n**Base normativa:**\n- Reglamento General de los Registros Públicos (Res. 126-2012-SUNARP/SN), en sus disposiciones sobre anotaciones preventivas (arts. 64 y ss.). No estoy seguro de la numeración exacta.\n- Código Civil, art. 2019 y ss., sobre los actos inscribibles en el Registro de Propiedad Inmueble.\n- Código Procesal Civil, arts. 637 y 656 y ss., sobre las medidas cautelares y el embargo en forma de inscripción.\n- Ley 26979 (Procedimiento de Ejecución Coactiva), art. 33, sobre el embargo en forma de inscripción en la vía administrativa.\n\n**Por qué las otras no son correctas:**\n- **A:** las anotaciones preventivas no otorgan derechos reales y no son perpetuas ni principales.\n- **B:** confunde funciones con características.\n- **C:** no son inscripciones constitutivas ni cierran la partida.\n- **E:** no son mecanismos de presión para la dación en pago ni se negocia su rango hipotecario.",
+ "usage": {
+  "input_tokens": 673,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1404,
+  "output_tokens_details": {
+   "thinking_tokens": 784
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 784,
+ "stop_reason": "end_turn"
+}

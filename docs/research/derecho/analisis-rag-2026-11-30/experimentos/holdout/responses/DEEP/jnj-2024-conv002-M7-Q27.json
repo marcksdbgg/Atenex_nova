@@ -1,0 +1,44 @@
+{
+ "case_id": "jnj-2024-conv002-M7-Q27",
+ "text": "Respuesta: D\n\n**Punto decisivo.** La discrepancia es si presentar facturas falsas para rendir viáticos es peculado (art. 387 CP) o solo falsedad documental (art. 427 CP).\n\n**Fuente.** El Acuerdo Plenario 7-2019/CIJ-116 (XI Pleno Jurisdiccional) resuelve este punto.\n- En el fundamento 43.2 dice que, si el agente público rinde cuentas con comprobantes espurios de gastos que no hizo, comete los delitos de falsedad (art. 427, primer párrafo), uso de documentos falsos (art. 427, segundo párrafo) o falsedad genérica (art. 438), según corresponda. Dice expresamente que no comete peculado por apropiación. Cito este fundamento a partir del fragmento recuperado, que está truncado, así que su alcance exacto es una inferencia mía.\n- En los demás fragmentos recuperados el Pleno rechaza equiparar peculado con no rendir cuentas o rendirlas de modo deficiente. Eso es, como mucho, un indicio que debe valorarse con otros elementos.\n- El peculado por viáticos solo se plantea cuando la comisión no se realizó y el agente se queda con el dinero. Aquí Alberto sí viajó a Cajamarca y cumplió la comisión, y el enunciado no indica que se apropiara del dinero.\n\n**Aplicación.**\n- Las alternativas A y B afirman peculado, que el Acuerdo Plenario descarta cuando la comisión se cumplió y solo hay rendición con facturas falsas.\n- La alternativa C es errónea, porque sí hay delito: el uso de las facturas falsas. Se trata de documentos privados que pueden perjudicar a la administración, y la presentación es el uso sancionado por el art. 427, segundo párrafo.\n- La alternativa D es la que encaja: Alberto usó como legítimas las facturas falsas ante la administración, y de ese uso puede resultar perjuicio.\n\n**Reserva.** No localicé los fundamentos 35 a 49 completos. Tampoco pude verificar la Casación 131-2014 que cita el análisis B. Mi conclusión se apoya en el fundamento 43.2 y en los fragmentos que rechazan identificar peculado con rendición deficiente.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 7-2019/CIJ-116 viáticos peculado rendición de cuentas"
+   },
+   "chars": 7976
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "viáticos comprobantes falsos rendición de cuentas peculado o falsedad documental"
+   },
+   "chars": 7877
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Acuerdo Plenario 7-2019 fundamento 40 viáticos no constituyen objeto del delito de peculado; falsedad documental concurso"
+   },
+   "chars": 7877
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "doctrina legal viáticos peculado comisión de servicios cumplida rendición con documentos falsos delito de falsedad documental no peculado fundamento 45"
+   },
+   "chars": 7829
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2368,
+  "cache_creation_input_tokens": 31739,
+  "cache_read_input_tokens": 68499
+ },
+ "usd": 0.0584,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

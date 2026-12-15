@@ -1,0 +1,40 @@
+{
+ "case_id": "jnj-2024-conv001-P6-Q34",
+ "text": "Respuesta: D\n\nEl caso es de saneamiento por vicios ocultos. Las polillas en los techos de madera ya existían al transferirse la casa y no fueron advertidas por las partes. Además, disminuyen considerablemente el valor del bien, de modo que el transferente responde conforme al art. 1503 del Código Civil.\n\n- **Acción redhibitoria (art. 1511):** el adquirente puede pedir la resolución del contrato. El art. 1512 inc. 5 añade que el transferente debe pagar la indemnización de daños y perjuicios cuando haya incurrido en dolo o culpa respecto de la existencia de los vicios. Acreditada la mala fe, procede esa indemnización.\n- **Acción estimatoria (art. 1513):** el adquirente puede pedir que se le pague lo que el bien vale de menos por el vicio. Esto es «sin perjuicio del derecho que contempla el artículo 1512, inciso 5», es decir, también con daños y perjuicios.\n- **Plazo (art. 1514):** ambas acciones caducan a los seis meses en inmuebles, contados desde la recepción del bien. El bien se recibió en enero y el vicio se detectó en mayo, a los cinco meses, así que Nancy aún está en plazo.\n- **Alternativa C:** es incorrecta. El error (art. 201) es causal de anulación, no de rescisión, y el caso se resuelve por el régimen especial del saneamiento.\n\nLas alternativas A y B son ambas correctas, por lo que corresponde la D. Nancy solo puede ejercer una de las dos acciones, porque son opciones excluyentes. Aun así, la opción D recoge ambas como válidas.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1512"
+   },
+   "chars": 703
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1513"
+   },
+   "chars": 377
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1516"
+   },
+   "chars": 208
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 1243,
+  "cache_creation_input_tokens": 17309,
+  "cache_read_input_tokens": 16087
+ },
+ "usd": 0.0295,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

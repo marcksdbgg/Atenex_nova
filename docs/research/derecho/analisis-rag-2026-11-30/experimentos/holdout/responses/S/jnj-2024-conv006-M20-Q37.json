@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q37",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:**\n\n- **Plagio (art. 219 del Código Penal peruano).** Este artículo sanciona a quien, con el fin de obtener un beneficio económico y en perjuicio de otro, se atribuye falsamente la calidad de titular originario del derecho de autor sobre una obra, copiándola o reproduciéndola en lo esencial. Juan copió el código fuente y lo vendió a una competidora haciéndose pasar por autor. Esa conducta, que combina la copia con la atribución de la autoría, es el núcleo del plagio. Por eso es el delito principal, y no la mera reproducción no autorizada.\n\n- **Protección sin registro (DL 822, Ley sobre el Derecho de Autor, arts. 3 y 5, y Decisión Andina 351).** El software está protegido como obra literaria (DL 822, art. 5, literal m). La protección nace con la creación y no depende de ningún registro ni formalidad. Que el practicante nunca inscribiera el programa ante INDECOPI no impide la tutela penal, por lo que la opción C es incorrecta.\n\n- **Por qué no las otras opciones.**\n  - La D (arts. 216 y 217 del Código Penal, reproducción, distribución y comercialización sin autorización) también podría concurrir. Sin embargo, es el delito base, y lo que caracteriza el caso es la apropiación de la autoría.\n  - La B (falsificación) no corresponde, porque el Código Penal no tipifica así los delitos contra el derecho de autor sobre software.",
+ "usage": {
+  "input_tokens": 616,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1537,
+  "output_tokens_details": {
+   "thinking_tokens": 1002
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1002,
+ "stop_reason": "end_turn"
+}

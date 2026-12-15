@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q04",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nEl artículo 2068 del Código Civil dispone que «el principio y fin de la persona natural se rige por la ley de su domicilio» [a1][p1]. Esta es la regla de conflicto del Libro X, Título III (Ley Aplicable), y a ella se acoge el sistema peruano.\n\nLas demás alternativas no coinciden con el texto:\n- La lex fori (A) es la ley del tribunal que conoce el caso, y el artículo no la menciona [a1].\n- La lex causae (C) es un término genérico para la ley que rige el fondo del asunto. No es el punto de conexión que fija el artículo [a1].\n- La ley de la nacionalidad (D) no es el criterio peruano. El Código Civil usa el domicilio también para el estado y la capacidad (art. 2070) [p6].",
+ "usage": {
+  "input_tokens": 12571,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 283,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

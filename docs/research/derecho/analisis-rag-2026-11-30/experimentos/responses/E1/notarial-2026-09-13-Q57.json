@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q57",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El artículo 696 del Código Civil peruano enumera las formalidades esenciales del testamento por escritura pública. Entre ellas está la lectura clara del testamento, que no la hacen conjuntamente el notario, los testigos y el testador. La hace el notario o el testigo testamentario que el testador designe. Por eso la alternativa A es la incorrecta, ya que atribuye la lectura a los tres a la vez.\n\nLas demás alternativas coinciden con el mismo artículo 696, con el texto modificado por el Decreto Legislativo 1384:\n- **B)** La unidad de acto es una formalidad esencial.\n- **C)** El testador debe expresar su voluntad de forma directa, salvo que requiera apoyos o ajustes razonables.\n- **D)** El testador, los testigos y el notario deben firmar cada una de las páginas. Esto lo cito de memoria y no he podido confirmar el inciso exacto en el texto vigente.",
+ "usage": {
+  "input_tokens": 302,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1376,
+  "output_tokens_details": {
+   "thinking_tokens": 1036
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1036,
+ "stop_reason": "end_turn"
+}

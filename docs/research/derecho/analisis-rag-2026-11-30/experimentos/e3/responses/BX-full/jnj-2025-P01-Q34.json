@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q34",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n- El tráfico de influencias del art. 400 CP solo se castiga a título de dolo. Las penas \"se aplican siempre al agente de infracción dolosa\", y la culpa solo es punible cuando la ley lo establece expresamente [a2]. El art. 400 no prevé la modalidad culposa [a1]. Los delitos son acciones u omisiones dolosas o culposas penadas por la ley [a3].\n- El dolo supone conocer el riesgo para el bien jurídico y querer realizar la conducta típica: invocar o tener influencias, y recibir o hacer dar o prometer la ventaja a cambio de interceder [a1]. Si el agente desconoce ese riesgo, hay error de tipo y no hay dolo [p1.s3] [a4].\n- El Acuerdo Plenario sobre el art. 400 identifica el bien jurídico protegido como el correcto funcionamiento de la administración pública y, en las influencias simuladas, su prestigio y buen nombre. La conducta se castiga por su idoneidad para poner en riesgo o lesionar ese bien [p6.s5] [p8.s4]. Por eso el elemento subjetivo es el conocimiento de que la conducta puede lesionar la institucionalidad administrativa.\n\nLas otras alternativas no corresponden al dolo:\n- **A)** El desconocimiento de la norma penal es, a lo sumo, error de prohibición, que no integra el dolo [a4].\n- **B)** Generar confianza en las instituciones es contrario al sentido del delito, que lesiona esa confianza.\n- **D)** La certeza de que el acto beneficiará al servidor público no es un elemento del tipo. La ventaja es para el agente o un tercero [a1].",
+ "usage": {
+  "input_tokens": 13448,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 756,
+  "output_tokens_details": {
+   "thinking_tokens": 157
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 157,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q42",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n- **Constitución Política del Perú, art. 102, inc. 2:** el Congreso tiene la atribución de \"velar por el respeto de la Constitución y de las leyes, y disponer lo conveniente para hacer efectiva la responsabilidad de los infractores\". Su fiscalización de la administración se hace, por tanto, conforme a la Constitución y la ley.\n- **Art. 45 y art. 51 de la Constitución:** el poder del Estado se ejerce con las limitaciones y responsabilidades que establecen la Constitución y las leyes, y la Constitución prevalece sobre toda norma legal. Esto vincula también al Congreso, de modo que la legalidad no se limita al Ejecutivo (descarta A y E).\n- **Art. 97 de la Constitución y Reglamento del Congreso (control político, art. 82 y ss.):** el control no se reduce a los presupuestos (descarta B). Comprende investigaciones, interpelación, preguntas, etc., y debe respetar el debido procedimiento y la legalidad. Tampoco habilita aprobar actos administrativos con efecto retroactivo (descarta D).",
+ "usage": {
+  "input_tokens": 332,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 913,
+  "output_tokens_details": {
+   "thinking_tokens": 507
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 507,
+ "stop_reason": "end_turn"
+}

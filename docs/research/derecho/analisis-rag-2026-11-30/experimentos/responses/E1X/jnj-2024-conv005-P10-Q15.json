@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q15",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La Ley N.º 28518, Ley sobre Modalidades Formativas Laborales, regula el convenio de prácticas. Su finalidad es que el practicante aplique y complemente su formación en una actividad vinculada a su carrera (art. 3 y las normas sobre el contenido del convenio). Por eso solo puede hacer labores relacionadas con su especialidad, dentro de una jornada formativa limitada que el convenio fija (art. 12, jornada máxima, y su Reglamento, D.S. 007-2005-TR).\n\nEn el caso hay dos desviaciones:\n\n- **Informática y entrenamiento del equipo de fútbol:** son labores ajenas a la carrera de Derecho, que no cumplen fin formativo alguno.\n- **Horas fuera de la jornada:** se excedió la jornada pactada para el practicante.\n\nEsto desnaturaliza el convenio. La consecuencia es que se configura una relación laboral común, a plazo indeterminado, con todos los derechos de un trabajador, entre ellos el pago de horas extras. Por tanto, la terminación comunicada después del reclamo sería un despido arbitrario, no una simple extinción del convenio.\n\n**Por qué no las demás:**\n- **B:** la ley no autoriza el sobretiempo \"eventual\" como parte normal de las prácticas.\n- **C:** las prácticas solo comprenden labores relacionadas con la carrera del practicante, no todas las del estudio.\n- **D:** es demasiado amplia. La ley establece causales de extinción del convenio, pero no un derecho general de \"todo practicante\" a que se justifique la terminación en cualquier caso.\n\nNo pude verificar el texto exacto de los artículos citados. Conviene contrastar la numeración con la norma vigente, sobre todo tras las modificaciones de la Ley N.º 31396.",
+ "usage": {
+  "input_tokens": 639,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 4742,
+  "output_tokens_details": {
+   "thinking_tokens": 4099
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 4099,
+ "stop_reason": "end_turn"
+}

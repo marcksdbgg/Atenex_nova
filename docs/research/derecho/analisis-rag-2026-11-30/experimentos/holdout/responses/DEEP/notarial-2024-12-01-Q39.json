@@ -1,0 +1,31 @@
+{
+ "case_id": "notarial-2024-12-01-Q39",
+ "text": "Respuesta: D\n\nNo es una respuesta limpia, porque según el texto vigente del artículo 240 del CPC tres alternativas (B, C y D) son falsas. Elijo D porque es la que invierte directamente la regla de ese artículo. No tengo una fuente que confirme cuál fue la clave oficial.\n\n**Norma decisiva.** El artículo 240 del CPC dice: «Es improcedente el ofrecimiento de expedientes administrativos o judiciales en trámite. En este caso la parte interesada puede presentar copias certificadas de éste. Si se ofrece como medio probatorio un expediente fenecido, debe acreditarse su existencia con documento». Lo consulté con la herramienta. El artículo 190 del CPC y el artículo I del Título Preliminar solo aportan las reglas generales de pertinencia y tutela jurisdiccional.\n\n**Aplicación al caso.** El expediente 1372-2023 tiene sentencia de primera instancia, pero Blanca aún está dentro del plazo para impugnarla. Por eso sigue en trámite y no es firme. Herminia no puede ofrecerlo, pero sí puede presentar copias certificadas para acreditar la litispendencia.\n\n**Análisis de las alternativas:**\n- **A) Correcta.** El juez debe garantizar el debido proceso y la tutela jurisdiccional de Herminia (Constitución, art. 139 incs. 3 y 5; CPC, art. I del Título Preliminar).\n- **B) También inexacta, aunque es la más defendible.** Es cierto que no procede ofrecer el expediente en trámite. Pero el artículo 240 sí admite el expediente fenecido, acreditando su existencia con documento. Cabe leerla como que ningún expediente se «exhibe» y se usan copias o documentos, y por eso no la elijo.\n- **C) Incorrecta.** Que el expediente «no haya sido apelado» no lo vuelve fenecido mientras corra el plazo de impugnación. Sigue en trámite, así que su ofrecimiento es improcedente.\n- **D) Incorrecta, y la más clara.** Dice que el juez «solo» debe admitir expedientes en trámite. El artículo 240 dispone lo contrario: declara improcedentes justamente los expedientes en trámite y admite los fenecidos.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CPC",
+    "numero": "240"
+   },
+   "chars": 357
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "improcedente ofrecer como medio probatorio expediente judicial en trámite; expediente fenecido copias certificadas Código Procesal Civil"
+   },
+   "chars": 7680
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 4520,
+  "cache_creation_input_tokens": 21840,
+  "cache_read_input_tokens": 18170
+ },
+ "usd": 0.0517,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

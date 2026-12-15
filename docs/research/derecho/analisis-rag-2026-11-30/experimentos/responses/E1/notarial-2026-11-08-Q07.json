@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q07",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación (Ley General de Sociedades, Ley 26887):**\n\n- **C es la alternativa correcta.** Según el art. 114 inc. 3 y el art. 155, corresponde a la junta general elegir a los miembros del directorio, mediante el sistema de voto acumulativo. La regla general es que la elige la junta. Admite una excepción en el art. 157, que permite al propio directorio cubrir vacantes por cooptación, pero la pregunta busca esta alternativa por ser la única no errónea.\n- **A es incorrecta.** El directorio es el órgano colegiado de administración, que dirige y controla (art. 172). La ejecución de las decisiones corresponde a la gerencia (arts. 185 y ss.), no al directorio.\n- **B es incorrecta.** Los directores suplentes o alternos no deciden conjuntamente con los titulares. Solo reemplazan al titular, el suplente en caso de vacancia y el alterno en caso de ausencia (art. 163). Mientras el titular está en funciones, el alterno no vota.\n- **D es incorrecta,** porque A y B son falsas.",
+ "usage": {
+  "input_tokens": 234,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1142,
+  "output_tokens_details": {
+   "thinking_tokens": 751
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 751,
+ "stop_reason": "end_turn"
+}

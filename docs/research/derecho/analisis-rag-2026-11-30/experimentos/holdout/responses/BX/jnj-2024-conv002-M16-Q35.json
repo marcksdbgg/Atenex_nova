@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M16-Q35",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLa bigamia está tipificada en el artículo 139 del Código Penal común, que sanciona al casado que contrae matrimonio [a3]. No es un delito previsto en el Código Penal Militar Policial.\n\nEl artículo 173 de la Constitución limita el fuero militar a los delitos de función cometidos por miembros de las Fuerzas Armadas y la Policía Nacional [a1]. El artículo II del Título Preliminar del Código Penal Militar Policial define el delito de función como la conducta ilícita cometida por un militar o policía en actividad, en acto del servicio o con ocasión de él, que atenta contra bienes jurídicos vinculados con la existencia, organización, operatividad o funciones de las Fuerzas Armadas o la Policía Nacional [p20]. Por tanto, no basta con que el oficial esté en actividad (alternativa A).\n\nLa jurisprudencia vinculante exige tres elementos. El bien jurídico afectado debe ser institucional, el sujeto activo debe ser un militar en actividad y el hecho debe ocurrir en acto del servicio [p3]. Si el deber puede ser vulnerado por cualquier ciudadano ajeno a las instituciones, no hay delito de función [p9]. La bigamia lesiona el matrimonio y el estado civil, que son bienes jurídicos individuales y de familia. No afecta bienes institucionales de las Fuerzas Armadas, y cualquier ciudadano puede cometerla.\n\nEl Código Penal Militar Policial también prohíbe la analogía para calificar un hecho como delito de función [p4]. Haber sido destacado a una zona militar o a la jurisdicción militar correspondiente (alternativas C y D) no convierte la bigamia en delito de función. Lo que corresponde es la justicia ordinaria.",
+ "usage": {
+  "input_tokens": 15047,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 626,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

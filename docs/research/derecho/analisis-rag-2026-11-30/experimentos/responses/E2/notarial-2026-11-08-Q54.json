@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q54",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\nEl **principio de tracto sucesivo** exige que el derecho de quien transfiere o constituye un derecho real conste previamente inscrito. Así se mantiene una cadena ininterrumpida de titularidades en la partida registral.\n\n- **Código Civil, artículo 2015:** «Ninguna inscripción, salvo la primera, se hace sin que esté inscrito o se inscriba el derecho de donde emane.»\n- **TUO del Reglamento General de los Registros Públicos (Res. N.° 126-2012-SUNARP-SN), Título Preliminar, artículo VI:** desarrolla el mismo principio en sede registral.\n\n**Por qué se descartan las demás alternativas:**\n\n- **A) Especialidad:** se refiere a abrir una partida registral por cada bien o persona jurídica (art. IV del T.P. del Reglamento General).\n- **C) Legitimación:** presume que el contenido de la inscripción es cierto y produce todos sus efectos mientras no se rectifique o se declare judicialmente su invalidez (art. 2013 C.C.).\n- **D) Prioridad excluyente:** impide inscribir un título incompatible con otro ya inscrito o con presentación anterior (art. 2017 C.C.).",
+ "usage": {
+  "input_tokens": 259,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 567,
+  "output_tokens_details": {
+   "thinking_tokens": 127
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 127,
+ "stop_reason": "end_turn"
+}

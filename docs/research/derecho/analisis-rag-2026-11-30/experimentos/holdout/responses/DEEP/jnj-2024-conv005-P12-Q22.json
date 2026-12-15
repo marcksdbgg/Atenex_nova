@@ -1,0 +1,56 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q22",
+ "text": "Respuesta: B\n\nEl artículo 626 del Código Civil fija el número mínimo. Según su texto, si en el lugar donde debe formarse el consejo, o dentro de cincuenta kilómetros, no hay **cuatro miembros natos**, el juez completa ese número llamando a los demás parientes consanguíneos. Prefiere al más próximo sobre el más remoto y, a igual grado, al de mayor edad. El mismo artículo añade que, «en defecto del número necesario de miembros del consejo, éste no se constituirá», y que sus atribuciones las ejerce entonces el juez. Por eso el consejo se forma con cuatro miembros como mínimo.\n\nEl artículo 619 solo dice que habrá consejo de familia para los incapaces mayores de edad sin padre ni madre. Eso encaja con Nando, pero no fija el número de integrantes. El artículo 627 tampoco lo fija: dispensa de integrar el consejo a quienes viven a más de cincuenta kilómetros. Esto importa en el caso, porque José y Rosa residen en el extranjero y no pueden ser obligados a formar parte.\n\nNo pude abrir el artículo 623, que probablemente regula la composición. Por eso el mínimo de cuatro se apoya en la lectura del artículo 626 y en mi conocimiento del Código Civil, no en un texto que lo declare de forma expresa.\n\nDescarto las demás alternativas: 2 es menos que el mínimo legal, y 5 y 6 son más que el mínimo.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "626"
+   },
+   "chars": 744
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "627"
+   },
+   "chars": 371
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "625"
+   },
+   "chars": 298
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "624"
+   },
+   "chars": 229
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "620"
+   },
+   "chars": 279
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 1855,
+  "cache_creation_input_tokens": 17046,
+  "cache_read_input_tokens": 47457
+ },
+ "usd": 0.0353,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

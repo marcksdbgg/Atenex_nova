@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q29",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** El enunciado C contradice el artículo 74 de la Constitución Política del Perú de 1993. Ese artículo dispone que las leyes de presupuesto y los decretos de urgencia **no pueden** contener normas sobre materia tributaria. El enunciado dice lo contrario, que \"pueden\" contenerlas. La segunda parte de C, sobre los tributos de periodicidad anual que rigen desde el 1 de enero del año siguiente a la promulgación, sí es correcta. La Constitución añade que no surten efecto las normas tributarias dictadas en violación del artículo 74.\n\nLos demás enunciados son correctos:\n- **A y B** reproducen el artículo 74 de la Constitución: reserva de ley, decreto legislativo por delegación, aranceles y tasas por decreto supremo, potestad de los gobiernos regionales y locales sobre contribuciones y tasas, principios limitadores y no confiscatoriedad.\n- **D** reproduce el artículo 75 de la Constitución sobre la garantía de la deuda pública, el endeudamiento aprobado conforme a ley y las operaciones de crédito de los municipios con cargo a sus propios recursos y bienes, sin autorización legal.",
+ "usage": {
+  "input_tokens": 635,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1184,
+  "output_tokens_details": {
+   "thinking_tokens": 753
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 753,
+ "stop_reason": "end_turn"
+}

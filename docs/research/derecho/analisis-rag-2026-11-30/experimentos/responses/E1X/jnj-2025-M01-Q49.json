@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q49",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** El artículo 7, literal b), de la Ley N.° 30364, «Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar», según el texto modificado por el Decreto Legislativo N.° 1386, define a los miembros del grupo familiar. Son los cónyuges, excónyuges, convivientes y exconvivientes; los padrastros y madrastras; quienes hayan procreado hijos en común, convivan o no; los ascendientes y descendientes; y los parientes colaterales de los cónyuges y convivientes hasta el cuarto grado de consanguinidad y segundo de afinidad. También incluye a quienes, sin tener esas condiciones, habiten en el mismo hogar, **siempre que no medien relaciones contractuales o laborales** al momento de producirse la violencia.\n\nDescarto las otras opciones por estos motivos:\n- **A** limita la afinidad al cuarto grado, cuando la norma habla de segundo, y omite a los exconvivientes y a los padrastros y madrastras.\n- **B** y **C** exigen que «medien» relaciones contractuales o laborales, lo contrario de lo que dice la norma. Además, B omite a los excónyuges y exconvivientes, y C omite a los padrastros y madrastras.\n\nLa opción D es la que recoge correctamente todos los supuestos, incluida la condición de que no medien relaciones contractuales o laborales.",
+ "usage": {
+  "input_tokens": 814,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1166,
+  "output_tokens_details": {
+   "thinking_tokens": 655
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 655,
+ "stop_reason": "end_turn"
+}

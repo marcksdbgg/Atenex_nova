@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M13-Q23",
+ "text": "Respuesta: D\n\nEl texto de la pregunta reproduce literalmente el «Principio de aplicación en el tiempo» del Reglamento del D. Leg. 1373, aprobado por D.S. 007-2019-JUS (art. 5.3). Dice así: «Los actos jurídicos recaídos sobre bienes patrimoniales de origen o destino ilícito, al ser nulos de pleno derecho, no generan relaciones ni efectos jurídicos por el paso del tiempo y, por tanto, pueden ser objeto de un proceso de extinción en cualquier momento, con independencia de que los presupuestos para su procedencia hayan ocurrido con anterioridad a la vigencia del Decreto Legislativo».\n\nLa nulidad solo aparece como premisa de esa regla («al ser nulos de pleno derecho»). El principio de nulidad tiene su propio texto, que no menciona el paso del tiempo ni la vigencia temporal (art. II, num. 2.1 del Título Preliminar del D. Leg. 1373; en el Reglamento está en el art. 5.1).\n\nEl Título Preliminar del D. Leg. 1373 trae el mismo principio en el art. II, num. 2.5, de forma más breve: «la extinción de dominio se declara con independencia de que los presupuestos para su procedencia hayan ocurrido con anterioridad a la vigencia del presente decreto legislativo». La sentencia del TC 135-2025 (Exp. 00008-2024) cita ese numeral con el mismo rótulo y analiza su relación con el art. 103 de la Constitución.\n\nLa cosa juzgada (num. 2.8; Reglamento, art. 5.4) exige identidad de sujeto, objeto y fundamento. La buena fe aparece solo como derecho del tercero adquirente. Ninguna de las dos corresponde al enunciado.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1373",
+    "numero": "II"
+   },
+   "chars": 2794
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "extinción de dominio principio de aplicación en el tiempo nulos de pleno derecho no generan efectos por el paso del tiempo"
+   },
+   "chars": 7649
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 820,
+  "cache_creation_input_tokens": 20257,
+  "cache_read_input_tokens": 15754
+ },
+ "usd": 0.031,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

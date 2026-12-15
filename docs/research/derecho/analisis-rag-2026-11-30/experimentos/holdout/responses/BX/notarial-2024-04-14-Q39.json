@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q39",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El crédito del hospedante caduca a los seis meses contados desde la terminación del contrato [p1]. Holga abandonó el hotel el 29 de diciembre de 2022, y ese día se toma como terminación del contrato.\n- El plazo por meses se cumple en el mes del vencimiento, en el día que corresponde a la fecha del mes inicial, y excluye el día inicial e incluye el día del vencimiento [a3]. Seis meses después del 29 de diciembre de 2022 es el 29 de junio de 2023.\n- El 29 de junio de 2023 fue feriado (San Pedro y San Pablo). La regla general del art. 183 inc. 5 prorrogaría un plazo cuyo último día sea inhábil hasta el primer día hábil siguiente [a3]. Esa regla no se aplica a la caducidad, que se produce transcurrido el último día del plazo aunque sea inhábil (art. 2007) [a4]. Por eso no se traslada al 30 de junio ni al 1 de julio, lo que descarta B y C.\n- Las promesas reiteradas de pago no cambian la fecha, porque la caducidad no admite interrupción ni suspensión (art. 2005), salvo el caso del art. 1994 inc. 8, que aquí no aplica [a5]. Esto descarta D, que además adelantaría el plazo.\n\nLa caducidad se produce, entonces, vencido el 29 de junio de 2023.",
+ "usage": {
+  "input_tokens": 13296,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 823,
+  "output_tokens_details": {
+   "thinking_tokens": 322
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 322,
+ "stop_reason": "end_turn"
+}

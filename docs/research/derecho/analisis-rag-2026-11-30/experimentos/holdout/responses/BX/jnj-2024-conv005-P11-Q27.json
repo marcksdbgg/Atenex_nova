@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q27",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- El domicilio donde presta servicios un trabajador del hogar es un lugar sujeto a inspección, pero con limitaciones a la facultad de entrada libre del inspector cuando es el domicilio del empleador (Ley 28806, art. 4, inc. 5) [p8].\n- Cuando el centro de trabajo coincide con el domicilio de la persona afectada, el inspector debe obtener su expreso consentimiento o, en su defecto, la oportuna autorización judicial (Ley 28806, art. 5, inc. 1) [a2].\n- Esa regla se alinea con la inviolabilidad del domicilio: nadie puede ingresar sin autorización del habitante o sin mandato judicial, salvo flagrante delito (Const. art. 2, inc. 9) [a1].\n- Por tanto, el inspector sí puede ingresar, pero la negativa del dueño no es de por sí obstrucción. Debe pedir autorización judicial. Descarto la C, que habla de obstrucción, porque la negativa de ingreso al domicilio se suple con esa autorización.\n- La A y la B son incorrectas: la vía inspectiva sigue abierta y no hace falta repetir la solicitud de inspección [conocimiento propio].",
+ "usage": {
+  "input_tokens": 16965,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 721,
+  "output_tokens_details": {
+   "thinking_tokens": 289
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 289,
+ "stop_reason": "end_turn"
+}

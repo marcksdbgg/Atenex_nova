@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q11",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n1. Federico seguía casado con Virginia. La separación de hecho de 2010 no disolvió el vínculo ni le quitó a Virginia su condición de cónyuge: la pérdida de derechos hereditarios (art. 343) exige sentencia de separación o divorcio, y aquí no hubo ninguna [p7][p17]. Por tanto, Virginia es heredera.\n\n2. Carola no es heredera. El art. 326 exige que la unión de hecho esté formada por personas \"libres de impedimento matrimonial\". Federico tenía un matrimonio vigente, de modo que esa convivencia no genera derechos sucesorios, y a Carola solo le quedaría, en su caso, la acción de enriquecimiento indebido [a1][a3].\n\n3. Los herederos son entonces Flavio (hijo matrimonial), Carlita (hija extramatrimonial reconocida) y Virginia (cónyuge). Todos los hijos tienen iguales derechos sucesorios [p20]. El cónyuge que concurre con hijos hereda una parte igual a la de un hijo [a5][a3].\n\n4. El anticipo de legítima de la casa de La Molina a Carlita se computa como anticipo de herencia y se colaciona a la masa, salvo dispensa expresa que aquí no consta [a6][a7]. Esto aumenta la masa pero no cambia las cuotas: cada heredero recibe una parte igual.\n\n5. Al ser tres herederos con partes iguales, la cuota de Flavio es 1/3. Las partes iguales se dividen sobre la masa hereditaria de Federico, es decir, sus bienes propios más su mitad de los gananciales. La otra mitad de los gananciales corresponde a Virginia por su sociedad conyugal, que seguía vigente al no haber divorcio [a2][p18].",
+ "usage": {
+  "input_tokens": 14974,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1424,
+  "output_tokens_details": {
+   "thinking_tokens": 792
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 792,
+ "stop_reason": "end_turn"
+}

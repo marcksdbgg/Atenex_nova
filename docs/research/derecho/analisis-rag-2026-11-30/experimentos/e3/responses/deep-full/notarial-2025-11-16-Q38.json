@@ -1,0 +1,39 @@
+{
+ "case_id": "notarial-2025-11-16-Q38",
+ "text": "Respuesta: B\n\nLa alternativa B es la incorrecta. Contradice el art. 55, literal d), del D. Leg. 1049, texto modificado por el D. Leg. 1232.\n\n- **Literal d):** \"excepcionalmente y por razón justificada, el notario podrá dar fe de conocimiento o de identidad sin necesidad de seguir los procedimientos señalados en los literales a) y b)\". En ese caso responde conforme a ley si hay suplantación de identidad. Por eso un defecto del sistema biométrico no le impide al notario dar fe de conocimiento, como afirma B.\n- **E:** coincide con el literal a). Cuando hay acceso a internet, el notario exige el DNI y verifica la identidad por comparación biométrica de huellas dactilares, mediante el servicio de RENIEC.\n- **D:** coincide con el literal b). Si la comparación biométrica no puede hacerse por causa no imputable al notario, exige el DNI y consulta en línea las imágenes y datos de RENIEC. La alternativa omite esa condición, pero en lo demás reproduce el texto de la norma.\n- **C:** coincide con el literal b), segunda frase. El notario puede recurrir adicionalmente a otros documentos o a testigos.\n- **A:** coincide con el literal c). Para extranjeros, residentes o no, el notario exige el documento oficial de identidad y accede a las bases de datos de carnés de extranjería, pasaportes y control migratorio.\n\nPude consultar el literal d) solo en el texto original del D. Leg. 1232 y en el compilado del D. Leg. 1049 actualizado a 2017. No verifiqué si hubo modificaciones posteriores hasta 2025. El análisis A parte de que D es incorrecta, pero D reproduce el literal b), así que esa lectura no se sostiene.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL1049",
+    "numero": "55"
+   },
+   "chars": 6062
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "notario no podrá dar fe de conocimiento por defecto de la aplicación del sistema biométrico artículo 55 Decreto Legislativo 1232"
+   },
+   "chars": 7903
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "artículo 55 literal d) excepcionalmente y por razón justificada el notario podrá dar fe de conocimiento o de identidad suplantación"
+   },
+   "chars": 7891
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1795,
+  "cache_creation_input_tokens": 18188,
+  "cache_read_input_tokens": 22346
+ },
+ "usd": 0.0679,
+ "latency_s": 14.2,
+ "stop_reason": "end_turn",
+ "model": "claude-sonnet-5-5",
+ "effort": "xhigh"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M11-Q35",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: C**\n\nLa compra de las dos casas es un **auto-lavado de activos**, y en el Perú el auto-lavado sí se castiga.\n\n1. **El delito previo genera ganancias ilícitas.** La usura está tipificada en el **artículo 214 del Código Penal**. Marco la comete al cobrar intereses por encima de los límites legales, a sabiendas, y obtiene así dinero de origen ilícito.\n\n2. **La compra de las casas es un acto de lavado.** El **artículo 1 del Decreto Legislativo N.º 1106** sanciona los actos de conversión y transferencia. Comprar inmuebles con el dinero usurero es una conversión. Además, Marco lo hace para evitar el decomiso, que es justamente la finalidad que exige el tipo.\n\n3. **El autor del delito previo también responde por el lavado.** El **artículo 10 del D. Leg. 1106** establece tres cosas relevantes:\n   - El lavado es un delito autónomo.\n   - Puede originarse en cualquier delito capaz de generar ganancias ilegales. La única excepción es la receptación (art. 194 CP), así que la usura queda incluida.\n   - Puede ser autor del lavado quien ejecutó o participó en las actividades criminales que generaron el dinero. Esto consagra expresamente la punibilidad del auto-lavado.\n\n**Por qué se descartan las demás alternativas:**\n- **A:** no es un simple agotamiento impune de la usura. Es una conducta autónoma y típica de lavado.\n- **B:** el auto-lavado sí es punible en el Perú, conforme al artículo 10 del D. Leg. 1106.\n- **D:** no hay auto-encubrimiento amparado por una excusa absolutoria. La ley tipifica la conducta específicamente como lavado de activos.",
+ "usage": {
+  "input_tokens": 629,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 989,
+  "output_tokens_details": {
+   "thinking_tokens": 360
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 360,
+ "stop_reason": "end_turn"
+}

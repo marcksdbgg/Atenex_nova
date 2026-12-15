@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q57",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n- El artículo 202, inciso 3, de la Constitución dispone que corresponde al Tribunal Constitucional conocer los conflictos de competencia o de atribuciones asignadas por la Constitución, conforme a ley.\n- El Código Procesal Constitucional (art. 109 de la Ley 28237, recogido en el Nuevo Código Procesal Constitucional, Ley 31307) desarrolla esa regla. Señala que el TC conoce los conflictos sobre competencias o atribuciones asignadas directamente por la Constitución o por las leyes orgánicas que delimitan los ámbitos de los poderes del Estado, los órganos constitucionales y los gobiernos regionales o municipales.\n- El proceso competencial se tramita en instancia única ante el TC, sin intervención del Poder Judicial. Por eso el TC es el único competente para resolverlo.\n\n**Por qué no son correctas las demás:**\n- **A)** Es falsa. Los conflictos sobre competencias o atribuciones del Poder Ejecutivo sí son materia del proceso competencial, porque el Ejecutivo es uno de los poderes del Estado comprendidos en la norma.\n- **B)** Es falsa. Los conflictos entre gobiernos municipales y regionales se resuelven con la Constitución y el bloque de constitucionalidad, es decir, las leyes orgánicas que reparten las competencias. No existe una presunción a favor del nivel con mayor jerarquía.\n- **D)** Es falsa. El Poder Judicial no interviene en la resolución del conflicto.\n- **E)** Es falsa. La revisión judicial de la constitucionalidad es compatible con el gobierno democrático y propia del Estado constitucional.",
+ "usage": {
+  "input_tokens": 384,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2114,
+  "output_tokens_details": {
+   "thinking_tokens": 1506
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1506,
+ "stop_reason": "end_turn"
+}

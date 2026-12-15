@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2023-07-23-Q05",
+ "mode": "standard",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEn el sistema anglosajón (notary public) el notario es un simple fedatario de firmas. Se limita a certificar la identidad del firmante y que la firma es suya. No asesora a las partes ni redacta o conforma el contenido del documento, y no tiene la función de dar forma jurídica al acto [conocimiento propio].\n\nLas demás alternativas no corresponden a este sistema:\n- B describe el notariado latino, cuyo notario \"da fe y da forma\", es decir, formaliza la voluntad de los otorgantes, redacta el instrumento y le confiere autenticidad [conocimiento propio]. Esa doble función coincide con el art. 2 del D. Leg. 1049 [a1].\n- C es falsa. El Perú sigue el sistema del notariado latino, como lo muestra el art. 138 del D. Leg. 1049, que alude a \"los principios fundamentales del sistema de notariado latino\" [p3].\n- D es falsa. La colegiación obligatoria de los notarios es propia del sistema latino. En el anglosajón los notarios normalmente no se agrupan en colegios profesionales [conocimiento propio]. En el Perú, en cambio, existen los colegios de notarios (arts. 127-129 del D. Leg. 1049) [p2].",
+ "usage": {
+  "input_tokens": 13223,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 540,
+  "output_tokens_details": {
+   "thinking_tokens": 100
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 100,
+ "stop_reason": "end_turn",
+ "latency_s": 4.78
+}

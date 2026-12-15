@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q38",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- El artículo 399 del Código Penal castiga la negociación incompatible con pena privativa de libertad de cuatro a seis años, días-multa e \"inhabilitación conforme a los incisos 1 y 2 del artículo 36\". Se trata, por tanto, de una inhabilitación prevista en el propio tipo como pena conjunta, es decir, principal [a1].\n- El artículo 426, modificado por la Ley 31178, incluye expresamente el artículo 399 entre los delitos cuya inhabilitación principal es \"de cinco a veinte años\". Es una pena temporal [a4].\n- Esa inhabilitación solo pasa a ser perpetua si concurre alguno de tres supuestos: organización criminal, conducta sobre programas asistenciales, de apoyo, inclusión social o desarrollo, o situación de calamidad o emergencia sanitaria. Los hechos describen un solo alquiler de camioneta por S/ 4,400 para un proyecto productivo. No se menciona ninguno de esos supuestos, por lo que no hay base para la perpetua [a4].\n- La inhabilitación accesoria (art. 39) opera solo de forma subsidiaria, cuando el tipo no prevé inhabilitación principal, y se extiende por igual tiempo que la pena principal. Aquí el tipo sí la prevé, de modo que no corresponde la accesoria [a3].\n- El artículo 38 confirma que los supuestos del artículo 426 son una excepción al plazo general de seis meses a diez años [a5].\n\nCorresponde, entonces, una inhabilitación principal temporal de cinco a veinte años.",
+ "usage": {
+  "input_tokens": 16178,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1021,
+  "output_tokens_details": {
+   "thinking_tokens": 456
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 456,
+ "stop_reason": "end_turn"
+}

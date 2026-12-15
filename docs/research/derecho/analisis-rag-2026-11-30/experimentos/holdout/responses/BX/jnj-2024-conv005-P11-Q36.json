@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q36",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\nLa cuantía de la indemnización por despido arbitrario en la microempresa no la fija el art. 38 del TUO del D.Leg. 728, sino el régimen laboral especial de la micro y pequeña empresa.\n\n- **Régimen general.** El art. 38 del TUO del D.Leg. 728 establece una remuneración y media ordinaria mensual por cada año completo de servicios, con un máximo de 12 remuneraciones. Es la regla de la alternativa A, pero no se aplica a la microempresa [a1].\n- **Régimen MYPE.** El TUO de la Ley MYPE (D.S. 013-2013-PRODUCE, art. 45, según la Ley 30056) fija la indemnización en la microempresa en 10 remuneraciones diarias por cada año completo de servicios, con un máximo de 90 remuneraciones diarias. Las fracciones de año se abonan por dozavos y treintavos. En la pequeña empresa son 20 remuneraciones diarias, con un máximo de 120 [conocimiento propio].\n- **Alternativa correcta.** La opción D, 10 días de remuneración por año de servicio, es la que corresponde a la microempresa. La alternativa C (20 días) corresponde a la pequeña empresa.\n\nLa redacción de D dice \"días de remuneración mensual\", pero lo que se paga son 10 remuneraciones diarias por año.",
+ "usage": {
+  "input_tokens": 13014,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 679,
+  "output_tokens_details": {
+   "thinking_tokens": 197
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 197,
+ "stop_reason": "end_turn"
+}

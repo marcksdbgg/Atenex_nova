@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q30",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **B es incorrecta.** El Código Civil (art. 156) exige poder otorgado por escritura pública, bajo sanción de nulidad, para disponer o gravar los bienes del poderdante. La cuantía del encargo no cambia esa exigencia. Por eso no basta una carta poder con firma legalizada, aunque el monto no supere media UIT. La Ley del Notariado (D. Leg. 1049, arts. 116 y ss., sobre poderes) no admite esa excepción. En ella la carta poder con firma legalizada se reserva para actos que no requieren escritura pública.\n- **A es correcta.** La Ley del Notariado reconoce tres formas de poder ante notario: escritura pública, poder fuera de registro y carta poder con firma legalizada.\n- **C es correcta.** El notario debe llevar un índice cronológico de los poderes fuera de registro, según la Ley del Notariado.\n- **D es correcta.** La modificación o revocación del poder puede otorgarse ante otro notario, y se debe comunicar al notario que lo extendió o al registro donde esté inscrito. Esto está en la misma sección de la Ley del Notariado.\n\nCito de memoria los números de artículo de la Ley del Notariado (aparte del art. 156 del Código Civil), así que conviene verificarlos en el texto vigente.",
+ "usage": {
+  "input_tokens": 363,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1297,
+  "output_tokens_details": {
+   "thinking_tokens": 823
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 823,
+ "stop_reason": "end_turn"
+}

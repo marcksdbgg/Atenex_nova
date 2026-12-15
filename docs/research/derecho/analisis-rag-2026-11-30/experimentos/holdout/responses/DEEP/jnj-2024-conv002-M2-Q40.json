@@ -1,0 +1,31 @@
+{
+ "case_id": "jnj-2024-conv002-M2-Q40",
+ "text": "Respuesta: C\n\nEl artículo 296 del Código Penal, en el texto modificado por el D. Leg. 1592 (publicado el 14/12/2023 y vigente el 21/07/2024), define el objeto material del tráfico ilícito de drogas como «drogas tóxicas, sean estupefacientes, sustancias psicotrópicas o nuevas sustancias psicoactivas». Esa misma fórmula aparece en la promoción o facilitamiento del consumo, en la posesión para usos ilegales y en la elaboración ilegal. El artículo 299, también modificado por el D. Leg. 1592, la repite al excluir de la posesión no punible a quien tiene dos o más tipos de droga.\n\nLas demás alternativas omiten una categoría. A omite las nuevas sustancias psicoactivas, B omite las sustancias psicotrópicas y D omite los estupefacientes.\n\nEl análisis A se apoya en una versión anterior de la norma, que no incluía las nuevas sustancias psicoactivas. La consulta del texto oficial del artículo 296 lo contradice.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CP",
+    "numero": "296"
+   },
+   "chars": 1944
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Decreto Legislativo 1592 nuevas sustancias psicoactivas tráfico ilícito de drogas artículo 296 Código Penal"
+   },
+   "chars": 7592
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 662,
+  "cache_creation_input_tokens": 20265,
+  "cache_read_input_tokens": 15828
+ },
+ "usd": 0.0302,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

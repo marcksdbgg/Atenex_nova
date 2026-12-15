@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-08-25-Q17",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Sustento:** La opción C reproduce casi literalmente la regla del Reglamento de Inscripciones del Registro de Personas Jurídicas No Societarias (Resolución SUNARP/SN N.° 038-2013), en su subsección sobre la asamblea general de reconocimiento de acuerdos no inscritos (cito de memoria y no tengo seguro el número exacto del artículo, que creo que es el 33). Según esa norma, los acuerdos no registrados en su oportunidad pueden inscribirse mediante su reconocimiento en una asamblea general. El Registrador solo exige el acta de esa asamblea y los instrumentos relativos a ella que necesite para calificar. No se pide la documentación de las asambleas originales, y si se presenta, no se califica y se devuelve.\n\nLas otras opciones son incorrectas por estas razones:\n- **A:** el reconocimiento no se limita a regularizar tres o más periodos eleccionarios vencidos.\n- **B:** la convocatoria puede hacerla el último presidente o integrante inscrito aunque su periodo haya vencido, así que no se exige que esté vigente.\n- **D:** el reglamento no exige usar la palabra \"reconocimiento\". Basta que del acta se desprenda con claridad que se reconocen los acuerdos.",
+ "usage": {
+  "input_tokens": 570,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 996,
+  "output_tokens_details": {
+   "thinking_tokens": 542
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 542,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-04-14-Q41",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\nEl artículo 31 del Código Penal establece que las penas limitativas de derechos son tres: prestación de servicios a la comunidad, limitación de días libres e inhabilitación [a1][p13]. Ese catálogo coincide exactamente con la alternativa A.\n\nLas demás alternativas no son correctas:\n- B: la vigilancia electrónica personal y la expulsión del país no figuran en el artículo 31. El Acuerdo Plenario 9-2019 menciona la vigilancia electrónica solo como pena adicional de aplicación análoga a una limitativa de derechos, no como una de las del catálogo [p19].\n- C: la multa es una pena autónoma, distinta de las limitativas de derechos. El artículo 28 las enumera por separado: privativas de libertad, restrictivas de libertad, limitativas de derechos y multa [a11]. La inhabilitación sí es limitativa [a1].\n- D: la reparación civil no es una pena. Se determina junto con la pena y es un derecho de la víctima [a10].",
+ "usage": {
+  "input_tokens": 17117,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 359,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

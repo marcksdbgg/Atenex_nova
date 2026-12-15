@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv005-P11-Q39",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 648, inciso 6, del TUO del Código Procesal Civil declara inembargables las remuneraciones y pensiones que no excedan de cinco unidades de referencia procesal, y el exceso es embargable hasta una tercera parte. Para garantizar obligaciones alimentarias, el embargo procede hasta el sesenta por ciento del total de los ingresos, con la sola deducción de los descuentos establecidos por ley [a1].\n\nPor eso la alternativa A es incorrecta: las remuneraciones sí son embargables cuando se trata de alimentos. Las alternativas B (50%) y D (70%) no coinciden con el porcentaje legal.\n\nEl tope se aplica sobre el \"total de los ingresos\", y no solo sobre la remuneración en efectivo. La norma laboral entiende por remuneración todo lo que el trabajador recibe por sus servicios, en dinero o en especie, siempre que sea de su libre disposición [p11]. Por eso el juez hace bien en pedir al empleador todos los ingresos del demandado antes de fijar el porcentaje. Los vales de alimentos entregados bajo suministro indirecto no son remuneración computable para beneficios laborales [p11][p4]. Aun así, el juez puede conocerlos al evaluar la capacidad económica del obligado [p6].",
+ "usage": {
+  "input_tokens": 13625,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 551,
+  "output_tokens_details": {
+   "thinking_tokens": 90
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 90,
+ "stop_reason": "end_turn"
+}

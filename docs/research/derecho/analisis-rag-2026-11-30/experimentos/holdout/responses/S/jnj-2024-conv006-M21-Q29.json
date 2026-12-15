@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q29",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** Luis es juez, aunque supernumerario, y ejerce funciones jurisdiccionales en el Juzgado de Familia. Solicitó y recibió un adelanto de S/ 500 de un total de S/ 2000, ofreciendo \"ayudar\" a Carlos en un proceso de tenencia que él mismo conocía. Esa conducta corresponde al **cohecho pasivo específico del artículo 395 del Código Penal**. Este artículo sanciona al Magistrado, Fiscal, Perito, Árbitro, Miembro de Tribunal Administrativo o cualquier otro análogo que, bajo cualquier modalidad, solicita, acepta o recibe donativo, promesa o cualquier otra ventaja o beneficio, a sabiendas de que se hace para influir o decidir en un asunto sometido a su conocimiento o competencia.\n\nComo el sujeto activo es un magistrado y el asunto está bajo su conocimiento, el artículo 395 desplaza al tipo genérico del artículo 393, que es el cohecho pasivo propio, y al artículo 394, que es el cohecho pasivo impropio. Para efectos penales, el juez supernumerario es funcionario público conforme al artículo 425 del Código Penal.",
+ "usage": {
+  "input_tokens": 586,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1353,
+  "output_tokens_details": {
+   "thinking_tokens": 909
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 909,
+ "stop_reason": "end_turn"
+}

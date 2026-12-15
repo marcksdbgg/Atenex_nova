@@ -1,0 +1,37 @@
+{
+ "case_id": "jnj-2024-conv002-M13-Q33",
+ "text": "Respuesta: C\n\n**Punto decisivo.** El caso gira en torno a dos literales del art. 7.1 del D. Leg. 1373: el literal a) (alternativa C) y el literal f) (alternativa D). Los otros dos se descartan sin dificultad:\n- **A (literal d):** no es un bien abandonado ni \"no reclamado\". Un abogado lo reclama en nombre de Rigoberto.\n- **B (literal e):** no hay enajenación ni permuta de otros bienes de origen ilícito.\n\n**Por qué C.** El art. 7.1.a) comprende los bienes que constituyan objeto, instrumento, efectos o ganancias de la comisión de actividades ilícitas. Los hechos apuntan a ese origen ilícito:\n- Son US$ 200 000 ocultos en el equipaje y de procedencia desconocida.\n- El abogado atribuye el dinero a un robo. Ese robo sería la actividad ilícita y el dinero, su objeto.\n- Quien reclama el dinero es un abogado conocido por defender contrabandistas, y Corina teme por su vida si habla. Eso sugiere un origen ligado al contrabando u otra criminalidad organizada.\n\n**Por qué no D.** El art. 7.1.f) exige que el bien haya sido \"afectado dentro de un proceso penal\". Es el supuesto de un proceso penal que termina sin pronunciarse sobre la licitud del bien: archivo, sobreseimiento o ausencia de decisión definitiva. El enunciado solo dice que se inició una investigación contra Corina. No habla de incautación del dinero ni de que el proceso penal haya concluido sin decidir sobre él. Además, la extinción de dominio es un proceso autónomo del penal (art. 3 del D. Leg. 1373).\n\n**Reserva.** El dinero de origen desconocido encajaría mejor en el art. 7.1.b), incremento patrimonial no justificado, que no figura entre las opciones. Entre las ofrecidas, C es la que mejor se ajusta. La elección es interpretativa y no es concluyente: el enunciado no precisa el delito investigado y sí menciona una investigación penal en curso. No hallé en las fuentes consultadas jurisprudencia que resuelva este punto.\n\n**Fuentes:** D. Leg. 1373, art. 7.1.a) y f), texto verificado. También consulté la STC 135-2025 (Exp. 00008-2024), que cita ambos literales; es posterior al examen y no cambia el análisis.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "extinción de dominio dinero de origen desconocido aeropuerto incautado presupuesto de procedencia 7.1 literal f afectados en proceso penal"
+   },
+   "chars": 7680
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "extinción de dominio bienes afectados dentro de un proceso penal origen no investigado sin decisión definitiva casación"
+   },
+   "chars": 7664
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Corina detenida aeropuerto doscientos mil dólares abogado contrabandistas Rigoberto extinción de dominio"
+   },
+   "chars": 7667
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 4744,
+  "cache_creation_input_tokens": 29462,
+  "cache_read_input_tokens": 40555
+ },
+ "usd": 0.0646,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M8-Q24",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Tipo penal:** Romano es miembro de la PNP y, durante el operativo, solicitó S/ 200 para no intervenir al conductor ni a su vehículo. Con ello omite actos en violación de sus obligaciones, lo que configura el **cohecho pasivo específico del policía (art. 395 del Código Penal)**. Este artículo prevé pena privativa de libertad, días-multa e inhabilitación conforme al art. 36 del Código Penal.\n- **Clase de inhabilitación:** la inhabilitación del art. 395 no depende de otra pena, sino que se impone junto a ella como pena **principal conjunta**. Por eso no es accesoria (descarta B y D).\n- **Duración:** tras la reforma de la Ley 30650 (2017), para los delitos de corrupción de funcionarios (arts. 382 a 401 del Código Penal), entre ellos el cohecho, la inhabilitación principal puede ser **definitiva** (arts. 36 y 38 del Código Penal, concordados con el art. 41 de la Constitución). Esto descarta la temporal (C).\n\nNo he podido verificar el texto literal vigente de los arts. 36, 38 y 395 a la fecha del examen. Mi elección de A se apoya en lo que recuerdo de la reforma de la Ley 30650, así que conviene contrastarla con el texto oficial.",
+ "usage": {
+  "input_tokens": 578,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3704,
+  "output_tokens_details": {
+   "thinking_tokens": 3217
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 3217,
+ "stop_reason": "end_turn"
+}

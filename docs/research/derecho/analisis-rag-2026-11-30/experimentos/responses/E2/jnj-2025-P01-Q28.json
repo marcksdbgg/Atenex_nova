@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q28",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma:** artículo 384 del Código Penal peruano (delito de colusión simple y agravada), modificado por la Ley N.° 30111 y el Decreto Legislativo N.° 1243.\n- **Alcance típico:** el artículo sanciona al funcionario o servidor público que, interviniendo directa o indirectamente por razón de su cargo, se concierta con los interesados para defraudar al Estado. Esto aplica *\"en cualquier etapa de las modalidades de adquisición o contratación pública de bienes, obras o servicios, concesiones o cualquier operación a cargo del Estado\"*.\n- **Consecuencia:** la cláusula abierta *\"cualquier operación a cargo del Estado\"* impide restringir el tipo a los procesos regulados por la Ley de Contrataciones del Estado (hoy Ley N.° 32069 y antes Ley N.° 30225). Por eso la doctrina y la jurisprudencia de la Corte Suprema extienden el delito a todo contrato u operación de contenido económico con participación estatal, sea administrativo o civil. Ejemplos son las compraventas, los arrendamientos, las permutas, las concesiones y las transacciones.\n- **Descarte de las demás alternativas:**\n  - **A** es incorrecta porque el tipo no se limita a la adquisición de bienes; incluye también obras, servicios y concesiones.\n  - **B** es incorrecta porque el tipo no se limita a la Ley de Contrataciones del Estado.\n  - **D** es incorrecta porque las operaciones civiles a cargo del Estado sí están comprendidas.",
+ "usage": {
+  "input_tokens": 364,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 680,
+  "output_tokens_details": {
+   "thinking_tokens": 110
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 110,
+ "stop_reason": "end_turn"
+}

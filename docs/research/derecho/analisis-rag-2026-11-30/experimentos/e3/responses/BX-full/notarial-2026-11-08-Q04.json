@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-11-08-Q04",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n- La función de legislar es del Congreso. Según el art. 102 (texto de la reforma de la Ley 31988), el Congreso da leyes y resoluciones legislativas, y la Cámara de Diputados aprueba propuestas normativas que se remiten al Senado [p14][p3].\n- La representación de la Nación corresponde a los parlamentarios. El art. 93 de la reforma dispone que \"los senadores y diputados representan a la Nación\" [p5].\n- El control político también es función del Congreso. Se ejerce mediante la interpelación, la censura, la cuestión de confianza, las comisiones investigadoras y el juicio político [p3][p7][p4][p10].\n\nLas demás alternativas fallan por lo siguiente:\n- **A:** Representar al Estado es atribución del Presidente de la República (art. 118.2) [a2]. Además, la censura no alcanza a \"todos\" los ministros de forma genérica, y corresponde a la Cámara de Diputados [p3].\n- **B:** Compilar leyes, representar a sindicatos y \"validar\" al Ejecutivo no son funciones del Congreso [conocimiento propio].\n- **C:** Reglamentar las leyes es potestad del Presidente (art. 118.8) [a2].",
+ "usage": {
+  "input_tokens": 15765,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 533,
+  "output_tokens_details": {
+   "thinking_tokens": 99
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 99,
+ "stop_reason": "end_turn"
+}

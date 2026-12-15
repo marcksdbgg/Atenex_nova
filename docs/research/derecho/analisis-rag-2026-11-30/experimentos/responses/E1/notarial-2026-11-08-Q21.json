@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-11-08-Q21",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Fundamento:** El Art. 663 del Código Civil fija el fuero sucesorio en el lugar del último domicilio del causante en el país. La Ley 26662 (competencia notarial en asuntos no contenciosos), en sus arts. 38 y 39 sobre la sucesión intestada, remite al notario de la provincia del último domicilio del causante. Por eso es competente el notario cuya circunscripción provincial coincide con ese fuero sucesorio.\n\n**Por qué no las otras opciones:**\n- **A)** El lugar del fallecimiento no determina la competencia. Que la persona muriera en Sullana no basta si su último domicilio estaba en otro lugar.\n- **C)** El Art. 14 del Código Procesal Civil no regula la competencia notarial, y el domicilio del solicitante no es criterio de competencia en sucesiones.\n- **D)** El Reglamento del Registro de Sucesiones Intestadas no otorga competencia a cualquier notario. La competencia territorial la fija la ley (Código Civil y Ley 26662).\n\nCito los artículos de memoria, así que conviene verificar su numeración exacta en el texto vigente.",
+ "usage": {
+  "input_tokens": 395,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1054,
+  "output_tokens_details": {
+   "thinking_tokens": 646
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 646,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q05",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: A**\n\n**Justificación:**\n\n- **Norma aplicable:** el artículo 427 del Código Penal peruano (Decreto Legislativo N.° 635) tipifica en su primer párrafo la **falsedad propia**: hacer, en todo o en parte, un documento falso o adulterar uno verdadero, con el propósito de utilizarlo. En su segundo párrafo tipifica la **falsedad impropia**: hacer uso del documento falso o falsificado como si fuese legítimo. Para el documento privado la pena es de dos a cuatro años de pena privativa de libertad.\n\n- **Por qué hay un solo delito:** el tipo ya exige el propósito de utilizar el documento. Por eso, cuando el mismo sujeto que falsifica luego usa el documento, ese uso solo agota la finalidad de la falsificación. No lesiona de nuevo el bien jurídico (la fe pública) de forma autónoma. Se trata de un **acto posterior copenado**, absorbido por el **principio de consunción**. En consecuencia, existe un **concurso aparente de leyes penales** y se responde por un único delito del art. 427.\n\n- **Por qué se descartan las otras alternativas:**\n  - **Concurso ideal (art. 48 CP):** requiere una sola acción que encaje en varios tipos que concurren efectivamente. Aquí no hay pluralidad delictiva real.\n  - **Concurso real (art. 50 CP):** requiere varias acciones independientes que constituyan varios delitos autónomos. Aquí el uso no es independiente de la falsificación.\n  - **Delito continuado (art. 49 CP):** requiere pluralidad de acciones que violen la misma ley en momentos distintos con una misma resolución criminal. No se configura con la falsificación y el uso del mismo documento.",
+ "usage": {
+  "input_tokens": 347,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1043,
+  "output_tokens_details": {
+   "thinking_tokens": 417
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 417,
+ "stop_reason": "end_turn"
+}

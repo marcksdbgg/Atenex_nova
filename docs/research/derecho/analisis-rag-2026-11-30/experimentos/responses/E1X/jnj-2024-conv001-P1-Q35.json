@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q35",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Sustento:** La regla sobre la oportunidad de la prueba de oficio está en el X Pleno Casatorio Civil (Casación N.° 1242-2017-Lima Este), que interpreta el artículo 194 del Código Procesal Civil. Este artículo la regula como facultad excepcional del juez de primera o segunda instancia, que se ejerce con resolución motivada e inimpugnable.\n\n- **A, B y C** reproducen el contenido de las reglas del Pleno: la facultad es excepcional y no una obligación (art. 194 CPC), los puntos controvertidos se fijan con precisión y exhaustividad, y la prueba de oficio está sujeta a límites obligatorios (excepcionalidad, pertinencia, fuentes de prueba, motivación, contradictorio, no suplir a las partes y una sola oportunidad).\n- **D es incorrecta** porque el proceso civil peruano no tiene una \"audiencia preliminar\". Esa figura es propia de otros ordenamientos. En el proceso escrito del Código Procesal Civil las audiencias son la de saneamiento y conciliación, con la fijación de puntos controvertidos, y la de pruebas (arts. 468 y ss. y 202). Según el Pleno, la prueba de oficio se dispone en la audiencia de pruebas, una vez actuados los medios probatorios de las partes, y excepcionalmente antes de sentenciar. Como no pude contrastar el texto literal de la regla, esta conclusión se apoya en que D menciona una audiencia que el Código no contempla.",
+ "usage": {
+  "input_tokens": 626,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2667,
+  "output_tokens_details": {
+   "thinking_tokens": 2122
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2122,
+ "stop_reason": "end_turn"
+}

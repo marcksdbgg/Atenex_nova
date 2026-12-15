@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q06",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** La pregunta describe la **función sistemática** de la Parte Especial. Esta consiste en ordenar y explicar los delitos de forma coherente según indicadores de prevalencia: la naturaleza y jerarquía del bien jurídico, la gravedad del hecho y su estructura dogmática. Las otras opciones no encajan:\n\n- La función garantista se vincula con el principio de legalidad y la tipicidad estricta.\n- La función dogmática se refiere a la interpretación y construcción conceptual de los tipos.\n- La función delimitadora se refiere a fijar el ámbito de lo punible frente a lo no punible.\n\nSe trata de una clasificación doctrinal, no de un artículo expreso. Su correlato normativo es la estructura del **Código Penal peruano (Decreto Legislativo N.º 635)**, cuyo **Libro Segundo, \"Parte Especial – Delitos\"** (desde el **art. 106**) agrupa los delitos en títulos según el bien jurídico protegido. Empieza por la vida, el cuerpo y la salud (Título I, arts. 106 y ss.), sigue con otros bienes personales y continúa con los bienes colectivos e institucionales. Ese orden refleja la jerarquía de los bienes jurídicos.\n\nLa función garantista tiene su base en el **art. II del Título Preliminar** del Código Penal (legalidad) y en el **art. 2, inc. 24, literal d), de la Constitución**. Por eso no corresponde a lo que describe el enunciado.",
+ "usage": {
+  "input_tokens": 336,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1012,
+  "output_tokens_details": {
+   "thinking_tokens": 478
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 478,
+ "stop_reason": "end_turn"
+}

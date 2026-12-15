@@ -1,0 +1,56 @@
+{
+ "case_id": "jnj-2024-conv002-M5-Q40",
+ "text": "Respuesta: D\n\n- **A es incorrecta.** El art. 539 del Código Civil dice que la retribución del tutor la fija el juez, según la importancia de los bienes y el trabajo de administración. El testador no puede fijarla libremente. Además, el tope es del 8 % de las rentas o productos líquidos consumidos y del 10 % de los capitalizados. El 10 % sobre los arriendos supera ese tope, de modo que no es legítima.\n- **B es incorrecta.** Su razón es falsa. El 4 % es el límite aplicable al albacea, no al tutor. El tutor tiene su propio régimen en el art. 539.\n- **C es incorrecta o, al menos, incompleta.** Presenta el dictamen fiscal como único requisito, y omite los requisitos previos que sí establece el art. 520.\n- **D es la mejor opción.** El art. 520 fija los requisitos previos al ejercicio de la tutela:\n  - inventario judicial de los bienes del menor;\n  - garantía hipotecaria, prendaria o fianza;\n  - discernimiento del cargo.\n\n  Solo el tutor legítimo tiene un régimen distinto de garantía, por remisión al art. 426. El testamentario no está exceptuado, así que no puede ejercer el cargo por la sola inscripción del parte notarial. La intervención del Fiscal de Familia en el discernimiento la recuerdo del proceso no contencioso del Código Procesal Civil, que no pude verificar. D acierta en lo esencial: el tutor testamentario necesita garantía antes de ejercer. Su mención del dictamen fiscal es la parte menos segura.\n\nElijo D principalmente por descarte de A, B y C.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "539"
+   },
+   "chars": 477
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "520"
+   },
+   "chars": 882
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "538"
+   },
+   "chars": 355
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "521"
+   },
+   "chars": 245
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "503"
+   },
+   "chars": 839
+  }
+ ],
+ "usage": {
+  "input_tokens": 10,
+  "output_tokens": 2060,
+  "cache_creation_input_tokens": 18245,
+  "cache_read_input_tokens": 32916
+ },
+ "usd": 0.0364,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M16-Q35",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Constitución Política del Perú, art. 173.** La justicia militar policial solo procede cuando un miembro de las Fuerzas Armadas o de la Policía Nacional comete un **delito de función**. Los demás delitos quedan sujetos al fuero común, según el art. 139, inc. 1, que consagra la unidad de la función jurisdiccional.\n\n- **Código Penal Militar Policial (D. Leg. 1094), art. II del Título Preliminar.** Define el delito de función como una conducta ilícita que cumple dos condiciones:\n  - la comete un militar o policía en situación de actividad, en acto del servicio o con ocasión de él;\n  - atenta contra bienes jurídicos vinculados a la existencia, organización, operatividad o funciones de las Fuerzas Armadas o de la Policía Nacional.\n\n- **Aplicación al caso.** La bigamia está tipificada en el **art. 139 del Código Penal común** como delito contra la familia, en concreto contra el matrimonio. No protege ningún bien jurídico castrense ni policial y no guarda relación con el servicio. Por eso no es un delito de función.\n\n- **Por qué se descartan las demás alternativas.** Que el oficial esté en actividad (A), destacado en una zona militar (C) o dentro de una jurisdicción militar (D) no basta para que el delito sea de función. El Tribunal Constitucional ha establecido que lo decisivo es la naturaleza del bien jurídico afectado, no la condición del agente ni el lugar de los hechos (STC 0017-2003-AI/TC, STC 0012-2006-PI/TC y STC 0022-2011-PI/TC).\n\nPor lo tanto, el proceso corresponde al **Poder Judicial (fuero ordinario)**, no al Fuero Militar Policial.",
+ "usage": {
+  "input_tokens": 579,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 638,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2026-09-13-Q54",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\nLa norma decisiva es el artículo 6 de la Ley 26662, modificado por la Ley 32377 (07/06/2025). Exige el consentimiento unánime de los interesados. Si alguno se opone en cualquier momento, el notario debe suspender de inmediato su actuación y remitir lo actuado al juez, bajo responsabilidad. Por eso, en la facción de inventarios notarial (art. 1, inc. 4, y arts. 29-34 de la Ley 26662), la oposición impide al notario continuar. En la vía judicial, en cambio, el juez sigue conociendo el proceso y resuelve la contradicción (arts. 763-765 del Código Procesal Civil). Esa es la diferencia que plantea A.\n\n- **B es incorrecta.** El filtro documental que introdujo la Ley 32377 se limita a la sucesión intestada: la oposición debe acreditarse con los documentos del artículo 834 del Código Procesal Civil o el notario la rechaza. No se extiende al inventario. Además, el notario no declara inadmisible la solicitud.\n- **C es incorrecta.** El artículo 29 de la Ley 26662 permite al notario actuar fuera de su provincia cuando los bienes están en distintos lugares.\n- **D es incorrecta.** Que ambos procedimientos sean no contenciosos no elimina las diferencias de régimen. La oposición es una de ellas; el plazo para pedir la inclusión de bienes es otra (art. 32 de la Ley 26662 frente al art. 765 del Código Procesal Civil).",
+ "usage": {
+  "input_tokens": 14833,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 650,
+  "output_tokens_details": {
+   "thinking_tokens": 104
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 104,
+ "stop_reason": "end_turn"
+}

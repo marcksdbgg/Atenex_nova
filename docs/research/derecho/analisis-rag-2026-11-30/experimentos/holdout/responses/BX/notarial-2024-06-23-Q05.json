@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-06-23-Q05",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **I es correcta.** El artículo 42 del Código Civil reconoce plena capacidad de ejercicio a toda persona mayor de 18 años, incluidas las personas con discapacidad [a1]. La excepción son quienes están en los supuestos de capacidad restringida del artículo 44, es decir, los numerales 4 al 9 vigentes (pródigos, mala gestión, ebrios habituales, toxicómanos, pena con interdicción civil y estado de coma) [a2].\n- **II es correcta.** El artículo 46-A, incorporado por la Ley 31945, dispone que la incapacidad de los mayores de 16 años cesa al obtener un título oficial que les autorice a ejercer profesión u oficio [p5][p2]. La norma añade que esto no se aplica para contraer matrimonio.\n- **III es incorrecta.** La Ley 31945 fijó en 18 años la edad mínima para casarse: el artículo 241 impide el matrimonio de menores de 18 años y el artículo 274 inciso 10 lo sanciona con nulidad [p4][p10]. El matrimonio ya no hace cesar la incapacidad de un menor de 18 años.\n- **IV es incorrecta.** El artículo 46 hace cesar la incapacidad por el nacimiento de un hijo solo para actos puntuales, como inscribir el nacimiento, reconocer al hijo, demandar alimentos, tenencia o filiación e impugnar la paternidad [a3]. No otorga plena capacidad, y esa norma tampoco exige tener más de 14 años [a3].\n\nPor tanto, solo I y II son correctas.",
+ "usage": {
+  "input_tokens": 13908,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1016,
+  "output_tokens_details": {
+   "thinking_tokens": 447
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 447,
+ "stop_reason": "end_turn"
+}

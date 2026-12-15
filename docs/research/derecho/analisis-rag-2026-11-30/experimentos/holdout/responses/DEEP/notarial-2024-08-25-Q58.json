@@ -1,0 +1,56 @@
+{
+ "case_id": "notarial-2024-08-25-Q58",
+ "text": "Respuesta: B\n\n- **Vicio oculto.** La batería tenía un defecto de fábrica que existía al momento de la venta. Una prueba de manejo no lo habría revelado, así que Roberto debe el saneamiento (arts. 1503 y 1504 CC).\n- **Plazo.** El plazo de caducidad para bienes muebles es de tres meses desde la recepción (art. 1514 CC). Gabriel reclama a los dos meses, de modo que está en plazo.\n- **Poca importancia.** El defecto afecta solo la batería, que es reemplazable, y el resto de la camioneta funciona bien. Es un vicio de poca importancia.\n- **Regla decisiva.** El art. 1515 CC dice que, en vicios de poca importancia, el transferente puede ofrecer subsanarlos si es posible. Si el adquirente rechaza la oferta, «éste puede intentar sólo la acción estimatoria, perdiendo la redhibitoria». Roberto ofreció cambiar la batería por una de mayor calidad y Gabriel lo rechazó. Por eso pierde la acción redhibitoria (la resolución del art. 1511) y solo conserva la estimatoria del art. 1513, es decir, pedir lo que el bien vale de menos.\n\nDescarto A y C porque suponen que Gabriel conserva la redhibitoria, lo que contradice el art. 1515. Descarto D porque la estimatoria sí le queda, de modo que B es correcta. El análisis B se equivocó al decir que el art. 1515 también cierra la estimatoria. El texto del artículo dice lo contrario.",
+ "calls": [
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1511"
+   },
+   "chars": 199
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1512"
+   },
+   "chars": 703
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1514"
+   },
+   "chars": 290
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1515"
+   },
+   "chars": 335
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "CC",
+    "numero": "1513"
+   },
+   "chars": 377
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 1303,
+  "cache_creation_input_tokens": 17763,
+  "cache_read_input_tokens": 16103
+ },
+ "usd": 0.0303,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

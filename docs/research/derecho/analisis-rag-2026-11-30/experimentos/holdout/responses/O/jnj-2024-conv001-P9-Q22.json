@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P9-Q22",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Advertencia previa:** el enunciado no incluye los hechos del caso. Asumo el supuesto habitual de esta pregunta: Carlos compró el departamento siendo soltero, y la camioneta se adquirió a título oneroso durante el matrimonio, bajo el régimen de sociedad de gananciales. Si los hechos fueran distintos, la respuesta podría variar.\n\n**Justificación (Código Civil peruano):**\n\n- **Departamento en Miraflores: bien propio.** El art. 302, inc. 1, establece que son bienes propios de cada cónyuge los que aporta al iniciarse el régimen de sociedad de gananciales. Al haberlo adquirido antes del matrimonio, el departamento es propio de Carlos.\n\n- **Frutos del departamento: bien social.** El art. 310 dispone que son bienes sociales los frutos y productos de todos los bienes propios y de la sociedad. Por ello, las rentas o frutos que produzca el departamento son sociales, aunque el bien que los genera sea propio.\n\n- **Camioneta 4x4: bien social.** El art. 310 también establece que son sociales los bienes no comprendidos en el art. 302, en particular los adquiridos a título oneroso durante el matrimonio. Además, el art. 311, inc. 1, presume que todos los bienes son sociales salvo prueba en contrario. La camioneta no encaja en ninguno de los supuestos de bien propio del art. 302 (por ejemplo, adquisición a título gratuito o con dinero propio), por lo que es social.",
+ "usage": {
+  "input_tokens": 240,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 901,
+  "output_tokens_details": {
+   "thinking_tokens": 361
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 361,
+ "stop_reason": "end_turn"
+}

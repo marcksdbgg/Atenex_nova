@@ -1,0 +1,38 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q26",
+ "text": "Respuesta: B\n\n- **Requisito de procedibilidad.** El art. 7 del D. Leg. 813 (Ley Penal Tributaria), modificado por el CPP, dispone que el Ministerio Público formaliza la investigación preparatoria en delitos tributarios \"previo informe motivado del Órgano Administrador del Tributo\". La fuente es la Disposición Complementaria del CPP (8.ª ed. oficial) y el V Pleno Jurisdiccional 2009 (Acuerdo Plenario 2-2009/CJ-116), que cita los arts. 7 y 8 LPT. Aquí la SUNAT ya emitió el Informe de Auditoría 456-2021, que cuantifica el perjuicio y documenta la conducta de la empresa y del funcionario. Eso satisface el requisito.\n- **Artículo 336.1 CPP.** Exige indicios reveladores, acción no prescrita, imputado individualizado y, si fuera el caso, requisitos de procedibilidad. Todo está cumplido. Por eso corresponde formalizar.\n- **A y C.** La ampliación de declaraciones y la remisión de declaraciones juradas son diligencias de investigación, no requisitos de procedibilidad. El art. 336.2.d CPP prevé que la propia disposición de formalización indique las diligencias que deben actuarse de inmediato.\n- **D.** La acción penal no ha prescrito. Los hechos son de 2017 a 2019 y la defraudación tributaria se sanciona con pena máxima de 8 años. El plazo del art. 80 CP se duplica si interviene un funcionario contra el patrimonio del Estado. Además, la prescripción extraordinaria del art. 83 CP sigue lejos, incluso al 21/07/2024. El art. 80 CP fija esa regla general.\n\nSi el caso se leyera como defraudación de rentas de aduanas (Ley 28008), el art. 19 solo exige comunicar los indicios al Ministerio Público. En ese supuesto el informe de la SUNAT tampoco condiciona la formalización, y B sigue siendo la única alternativa coherente.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delitos aduaneros Ley 28008 defraudación de rentas de aduanas requisito de procedibilidad informe órgano administrador"
+   },
+   "chars": 7494
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "delito tributario formalización investigación preparatoria informe de SUNAT no es requisito de procedibilidad Código Tributario artículo 189"
+   },
+   "chars": 7866
+  },
+  {
+   "name": "articulo",
+   "input": {
+    "norma": "DL813",
+    "numero": "7"
+   },
+   "chars": 63
+  }
+ ],
+ "usage": {
+  "input_tokens": 6,
+  "output_tokens": 3068,
+  "cache_creation_input_tokens": 25923,
+  "cache_read_input_tokens": 17228
+ },
+ "usd": 0.0495,
+ "turns": 2,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

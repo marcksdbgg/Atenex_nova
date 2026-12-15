@@ -1,0 +1,44 @@
+{
+ "case_id": "notarial-2024-04-14-Q24",
+ "text": "Respuesta: D\n\nNo pude contrastar el punto III en el corpus (no incluye el D. Leg. 1192), así que lo sustento en mi conocimiento de esa norma. Las tres afirmaciones me parecen verdaderas.\n\n- **I (verdadera).** El art. 70 de la Constitución exige «previo pago en efectivo de indemnización justipreciada». Un bono u otro título de deuda no es pago en efectivo, a diferencia de lo que permitía el régimen anterior de reforma agraria.\n- **II (verdadera).** El art. 70 exige que la causa de seguridad nacional o necesidad pública sea «declarada por ley». Un decreto supremo no tiene ese rango. La Ley General de Expropiaciones (Ley 27117) y el D. Leg. 1192 mantienen que la declaración es por ley. El acto administrativo posterior solo ejecuta esa ley, y en el D. Leg. 1192 lo hace una resolución ministerial, no un decreto supremo.\n- **III (verdadera, con menos certeza).** El art. 70 solo reconoce la acción ante el Poder Judicial para contestar el valor. No prohíbe el arbitraje, que la Constitución admite en los arts. 62 y 139 inc. 1. Según recuerdo, el D. Leg. 1192 (modificado por el D. Leg. 1330) permite que el sujeto pasivo discuta el valor de tasación en la vía arbitral. Este es el punto que más depende de mi memoria, pero no hay base para considerarlo falso.\n\nFuente decisiva: Constitución, art. 70 (con arts. 62 y 139 inc. 1), y D. Leg. 1192 sobre adquisición y expropiación.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "expropiación arbitraje valor de tasación Decreto Legislativo 1192 sujeto pasivo controversia"
+   },
+   "chars": 7969
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "expropiación pago en efectivo bonos declarada por ley decreto supremo Constitución artículo 70"
+   },
+   "chars": 7772
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "sujeto pasivo no acepta valor de tasación puede acudir a arbitraje o proceso judicial expropiación ley marco adquisición"
+   },
+   "chars": 7699
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "Ley General de Expropiaciones 27117 expropiación solo por ley del Congreso; pago en efectivo; no bonos"
+   },
+   "chars": 7798
+  }
+ ],
+ "usage": {
+  "input_tokens": 8,
+  "output_tokens": 3620,
+  "cache_creation_input_tokens": 33256,
+  "cache_read_input_tokens": 43120
+ },
+ "usd": 0.064,
+ "turns": 3,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q22",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\n- **Ley aplicable.** El hecho ocurrió en Cusco, así que rige el principio de territorialidad del art. 1 del Código Penal (D. Leg. 635). Que el aborto sea libre hasta los 3 meses en Bélgica no importa, porque la ley penal peruana se aplica a quien delinque en el territorio nacional, sea o no extranjero.\n- **Tipo penal.** En el Perú el aborto es delito. El art. 115 CP sanciona el aborto consentido (quien causa el aborto con consentimiento de la gestante), y el art. 114 CP sanciona el autoaborto. Maurice convenció a Beatriz de abortar, por lo que responde como autor del aborto consentido si lo practicó o lo hizo practicar, o como instigador del autoaborto en caso contrario. La única excepción legal es el aborto terapéutico del art. 119 CP, que aquí no concurre.\n- **Descarte de A.** El error de comprensión culturalmente condicionado (art. 15 CP) exige que, por su cultura o costumbres, el sujeto no pueda comprender el carácter delictivo del acto. Una simple diferencia de legislación entre Bélgica y el Perú no basta. Como mucho podría discutirse un error de prohibición (art. 14 CP, segundo párrafo), que si es vencible solo atenúa la pena.\n- **Descarte de B.** No hay error de tipo (art. 14 CP, primer párrafo), porque Maurice conocía perfectamente que estaba provocando un aborto.\n- **Descarte de C.** Es falsa, porque en Bélgica el aborto está permitido en los plazos legales.",
+ "usage": {
+  "input_tokens": 543,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1524,
+  "output_tokens_details": {
+   "thinking_tokens": 935
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 935,
+ "stop_reason": "end_turn"
+}

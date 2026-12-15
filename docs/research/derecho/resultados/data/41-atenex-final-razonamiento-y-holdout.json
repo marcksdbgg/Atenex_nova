@@ -1,0 +1,269 @@
+{
+ "n": 1031,
+ "disparados": 320,
+ "deep_respondidos": 320,
+ "filas": {
+  "S Sonnet high cerrado": {
+   "aciertos": 811,
+   "exactitud": 78.66,
+   "vs S": {
+    "dif_pp": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "gana_pierde": [
+     0,
+     0
+    ],
+    "p": 1.0
+   },
+   "vs O": {
+    "dif_pp": -3.69,
+    "ic95": [
+     -5.8,
+     -1.6
+    ],
+    "gana_pierde": [
+     44,
+     82
+    ],
+    "p": 0.0009052774630786375
+   }
+  },
+  "O Opus medium cerrado": {
+   "aciertos": 849,
+   "exactitud": 82.35,
+   "vs S": {
+    "dif_pp": 3.69,
+    "ic95": [
+     1.6,
+     5.8
+    ],
+    "gana_pierde": [
+     82,
+     44
+    ],
+    "p": 0.0009052774630786375
+   },
+   "vs O": {
+    "dif_pp": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ],
+    "gana_pierde": [
+     0,
+     0
+    ],
+    "p": 1.0
+   }
+  },
+  "BX Atenex E3 corpus v2": {
+   "aciertos": 843,
+   "exactitud": 81.77,
+   "vs S": {
+    "dif_pp": 3.1,
+    "ic95": [
+     1.1,
+     5.1
+    ],
+    "gana_pierde": [
+     75,
+     43
+    ],
+    "p": 0.004123703844699421
+   },
+   "vs O": {
+    "dif_pp": -0.58,
+    "ic95": [
+     -2.6,
+     1.4
+    ],
+    "gana_pierde": [
+     54,
+     60
+    ],
+    "p": 0.63976936864295
+   }
+  },
+  "V voto": {
+   "aciertos": 843,
+   "exactitud": 81.77,
+   "vs S": {
+    "dif_pp": 3.1,
+    "ic95": [
+     1.6,
+     4.7
+    ],
+    "gana_pierde": [
+     50,
+     18
+    ],
+    "p": 0.00013083876154198454
+   },
+   "vs O": {
+    "dif_pp": -0.58,
+    "ic95": [
+     -2.0,
+     0.9
+    ],
+    "gana_pierde": [
+     26,
+     32
+    ],
+    "p": 0.5118423084381689
+   }
+  },
+  "ATX Atenex final": {
+   "aciertos": 862,
+   "exactitud": 83.61,
+   "vs S": {
+    "dif_pp": 4.95,
+    "ic95": [
+     3.0,
+     7.0
+    ],
+    "gana_pierde": [
+     79,
+     28
+    ],
+    "p": 8.420013817717514e-07
+   },
+   "vs O": {
+    "dif_pp": 1.26,
+    "ic95": [
+     -0.5,
+     2.9
+    ],
+    "gana_pierde": [
+     47,
+     34
+    ],
+    "p": 0.1820767469408432
+   }
+  }
+ },
+ "por_familia": {
+  "jnj": {
+   "S Sonnet high cerrado": 557,
+   "O Opus medium cerrado": 581,
+   "BX Atenex E3 corpus v2": 580,
+   "V voto": 579,
+   "ATX Atenex final": 585,
+   "n": 734
+  },
+  "notarial": {
+   "S Sonnet high cerrado": 254,
+   "O Opus medium cerrado": 268,
+   "BX Atenex E3 corpus v2": 263,
+   "V voto": 264,
+   "ATX Atenex final": 277,
+   "n": 297
+  }
+ },
+ "sensibilidad_conglomerado": {
+  "ATX vs S": {
+   "dif_pp": 4.95,
+   "ic95_conglomerado": [
+    2.92,
+    6.99
+   ]
+  },
+  "BX vs S": {
+   "dif_pp": 3.1,
+   "ic95_conglomerado": [
+    0.96,
+    5.29
+   ]
+  },
+  "ATX vs O": {
+   "dif_pp": 1.26,
+   "ic95_conglomerado": [
+    -0.49,
+    2.98
+   ]
+  }
+ },
+ "conglomerados": {
+  "n": 683,
+  "con_mas_de_un_item": 346
+ },
+ "por_examen": {
+  "jnj-2024-conv001": {
+   "n": 184,
+   "S": 152,
+   "O": 150,
+   "BX": 151,
+   "ATX": 150
+  },
+  "jnj-2024-conv002": {
+   "n": 287,
+   "S": 208,
+   "O": 221,
+   "BX": 227,
+   "ATX": 229
+  },
+  "jnj-2024-conv004": {
+   "n": 16,
+   "S": 15,
+   "O": 14,
+   "BX": 15,
+   "ATX": 15
+  },
+  "jnj-2024-conv005": {
+   "n": 40,
+   "S": 30,
+   "O": 32,
+   "BX": 30,
+   "ATX": 31
+  },
+  "jnj-2024-conv006": {
+   "n": 207,
+   "S": 152,
+   "O": 164,
+   "BX": 157,
+   "ATX": 160
+  },
+  "notarial-2024-04-14": {
+   "n": 60,
+   "S": 54,
+   "O": 55,
+   "BX": 53,
+   "ATX": 58
+  },
+  "notarial-2024-06-23": {
+   "n": 59,
+   "S": 47,
+   "O": 52,
+   "BX": 48,
+   "ATX": 53
+  },
+  "notarial-2024-08-25": {
+   "n": 59,
+   "S": 52,
+   "O": 52,
+   "BX": 53,
+   "ATX": 55
+  },
+  "notarial-2024-10-13": {
+   "n": 60,
+   "S": 49,
+   "O": 53,
+   "BX": 54,
+   "ATX": 55
+  },
+  "notarial-2024-12-01": {
+   "n": 59,
+   "S": 52,
+   "O": 56,
+   "BX": 55,
+   "ATX": 56
+  }
+ },
+ "ruta_profunda": {
+  "disparados_puntuables": 319,
+  "voto_aciertos": 194,
+  "profunda_aciertos": 213
+ }
+}

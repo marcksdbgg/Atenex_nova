@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q18",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Norma aplicable:** Texto Único Ordenado de la Ley N.° 27444, Ley del Procedimiento Administrativo General (D.S. N.° 004-2019-JUS).\n\n- **Art. 197.1:** enumera las formas de poner fin al procedimiento. Además de la resolución sobre el fondo, incluye el **desistimiento**, el abandono, el silencio administrativo, la conciliación o transacción y la prestación efectiva de lo pedido. Salvo la resolución de fondo, son formas de conclusión anticipada o \"anormal\".\n- **Arts. 200 y 201:** regulan el desistimiento del procedimiento y de la pretensión. Ambos concluyen el procedimiento antes de que se emita pronunciamiento sobre el fondo.\n\n**Descarte de las demás alternativas:**\n- **A y B (recusación y abstención):** están reguladas en los arts. 99 y siguientes del TUO. Son mecanismos para apartar a la autoridad que carece de imparcialidad, no formas de concluir el procedimiento.\n- **C (mutuo disenso):** es una figura del derecho civil (art. 1313 del Código Civil) para dejar sin efecto un contrato. No es una forma de conclusión del procedimiento administrativo.\n- **E (ninguna de las anteriores):** no procede, porque la alternativa D es correcta.",
+ "usage": {
+  "input_tokens": 215,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 808,
+  "output_tokens_details": {
+   "thinking_tokens": 327
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 327,
+ "stop_reason": "end_turn"
+}

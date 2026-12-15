@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-M01-Q11",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Norma aplicable.** El Texto Único Ordenado del Decreto Legislativo N.° 1034, Ley de Represión de Conductas Anticompetitivas (D.S. N.° 030-2019-PCM), regula la materia. Su **artículo 11.1** define las prácticas colusorias horizontales como \"acuerdos, decisiones, recomendaciones o **prácticas concertadas**\" entre competidores que restringen la competencia. La \"práctica concertada\" es la coordinación tácita, que no requiere contrato ni declaración expresa.\n\n- **Prueba indiciaria.** La concertación tácita se acredita con indicios y prueba indirecta, valorados conforme al régimen probatorio del procedimiento sancionador de la ley (Título V, arts. 18 y ss.). El Indecopi y el Tribunal exigen **paralelismo consciente más factores adicionales** (\"paralelismo plus\"). Es decir, comportamientos coincidentes que no tienen una explicación racional e independiente, como las condiciones de costos, la estructura del mercado o la reacción natural a la competencia, y que solo se explican por la coordinación.\n\n- **Precisión sobre el enunciado.** La ley no establece una presunción legal automática de concertación. Lo que existe es una inferencia a partir de indicios.\n\n**Por qué se descartan las demás alternativas**\n\n- **A)** Que haya empresas multinacionales en el sector no prueba ninguna coordinación.\n- **B)** La falta de innovación tecnológica no guarda relación con el tipo infractor.\n- **D)** La variación simultánea de precios, por sí sola, es mero paralelismo. Puede responder a causas legítimas, como un alza de insumos o un mercado oligopólico transparente. Sin factores adicionales no basta para acreditar la colusión.",
+ "usage": {
+  "input_tokens": 395,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 953,
+  "output_tokens_details": {
+   "thinking_tokens": 314
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 314,
+ "stop_reason": "end_turn"
+}

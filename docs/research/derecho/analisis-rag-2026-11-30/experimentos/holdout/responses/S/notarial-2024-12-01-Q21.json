@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q21",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: B**\n\n**Sustento:**\n- El artículo 2018 del Código Civil exige, para la primera inscripción de dominio (inmatriculación), títulos que acrediten la propiedad por un período ininterrumpido de cinco años.\n- El Reglamento de Inscripciones del Registro de Predios (Resolución N.° 097-2013-SUNARP/SN) desarrolla esa regla en su artículo sobre inmatriculación en mérito a títulos con antigüedad de cinco años. Recuerdo que es el art. 23, pero no estoy seguro del número exacto. Según esa regla, en la sucesión testamentaria solo da mérito a inmatricular el testamento en el que se ha individualizado el predio transferido, siempre que tenga la antigüedad de cinco años.\n\n**Por qué las demás son incorrectas:**\n- **A)** Es incorrecta porque no siempre se requiere una pluralidad de títulos. Basta un solo título si por sí mismo tiene la antigüedad de cinco años. Solo se suman títulos cuando ninguno la alcanza por sí solo.\n- **C)** Es incorrecta porque el documento privado no cuenta desde la fecha que consigna. El cómputo se hace desde su fecha cierta, por ejemplo la de la legalización notarial de firmas, y no desde la fecha del documento sin más.\n- **D)** Es incorrecta porque el cómputo no parte de la aceptación de la herencia, que no es el hecho que determina la antigüedad del título sucesorio.",
+ "usage": {
+  "input_tokens": 465,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1528,
+  "output_tokens_details": {
+   "thinking_tokens": 998
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 998,
+ "stop_reason": "end_turn"
+}

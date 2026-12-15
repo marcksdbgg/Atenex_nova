@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q02",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamentos:**\n\n1. **Procedencia contra particulares.** El artículo 200, inciso 1, de la Constitución establece que el hábeas corpus procede ante el hecho u omisión de *cualquier autoridad, funcionario o persona* que vulnere o amenace la libertad individual o los derechos conexos. Por eso cabe interponerlo contra la madre.\n\n2. **Legitimidad activa (descarta A).** El artículo 31 del Nuevo Código Procesal Constitucional (Ley 31307) permite que la demanda la interponga el afectado o *cualquier otra persona en su favor*, sin necesidad de representación. El padre está legitimado para hacerlo.\n\n3. **Derechos tutelados (descarta B).** Encerrar a la hija tras rejas en un ambiente de 8 m², sin poder salir ni comunicarse con nadie salvo la madre, afecta varios derechos:\n   - la libertad personal (art. 2, inc. 24, de la Constitución);\n   - la integridad y dignidad;\n   - el derecho a no ser incomunicado.\n\n   Todos están protegidos por el hábeas corpus según el artículo 33 del NCPConst. La situación encaja en un hábeas corpus correctivo y restringido.\n\n4. **Afectación actual, no amenaza (descarta D).** El encierro ya se está produciendo, así que hay una vulneración efectiva. No se trata de un riesgo futuro, cierto e inminente.\n\n**Jurisprudencia:** El Tribunal Constitucional resolvió un caso análogo de una persona con discapacidad mental enrejada en su habitación por un familiar (caso Natalia Foronda Crespo, STC Exp. N.° 2333-2004-HC/TC). Declaró fundada la demanda y ordenó cesar el encierro. Precisó que la discapacidad no justifica privar de libertad ni incomunicar, y que la persona debe recibir el tratamiento médico que corresponda.",
+ "usage": {
+  "input_tokens": 547,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1257,
+  "output_tokens_details": {
+   "thinking_tokens": 572
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 572,
+ "stop_reason": "end_turn"
+}

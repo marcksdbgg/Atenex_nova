@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q40",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Tipo penal aplicable.** Los hechos encajan en el **art. 122-B del Código Penal** (agresiones en contra de las mujeres o integrantes del grupo familiar). Este artículo sanciona a quien causa a una mujer, por su condición de tal, o a un integrante del grupo familiar, lesiones que requieran menos de 10 días de asistencia o descanso, **\"o algún tipo de afectación psicológica, cognitiva o conductual que no califique como daño psíquico\"**. Fue modificado por el D. Leg. 1323 y la Ley 30364. El art. 124-B CP solo fija cómo se determina el nivel de daño psíquico (leve, moderado, grave o muy grave), para distinguirlo de las figuras de lesiones graves y leves.\n\n- **La afectación psicológica no se reduce a una categoría técnica.** Según la jurisprudencia de la Corte Suprema, en especial el **Acuerdo Plenario N.° 09-2019/CIJ-116**, la afectación psicológica es una **noción amplia**. Abarca la totalidad del funcionamiento psicológico de la persona y no puede reducirse a un listado sintomatológico ni encasillarse obligatoriamente como \"cognitiva\" o \"conductual\". La conjunción \"o\" del tipo es enunciativa y alternativa, no un requisito de precisión pericial.\n\n- **Valor de la pericia.** La pericia concluyó que Lucila presenta \"indicadores de afectación psicológica compatibles con violencia familiar\". Eso basta para acreditar el resultado típico del art. 122-B CP. El sobreseimiento del art. 344 del CPP no procede: el hecho sí es típico y existen elementos de convicción suficientes.\n\n**Por qué se descartan las demás alternativas**\n\n- **A)** La imputación necesaria exige describir hechos y circunstancias. No exige rotular el tipo técnico de daño psicológico.\n- **B)** Es incorrecta, porque precisamente el art. 122-B CP tipifica las agresiones leves y la afectación psicológica que no llega a daño psíquico.\n- **C)** Es incorrecta, porque la afectación no se circunscribe solo a lo cognitivo o conductual.",
+ "usage": {
+  "input_tokens": 690,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1107,
+  "output_tokens_details": {
+   "thinking_tokens": 323
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 323,
+ "stop_reason": "end_turn"
+}

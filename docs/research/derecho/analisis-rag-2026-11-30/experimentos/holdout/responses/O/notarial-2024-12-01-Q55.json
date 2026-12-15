@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q55",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Justificación:**\n\n- **Código Civil, arts. 1118 y 1119.** El art. 1118, inciso 1, reconoce una hipoteca legal a favor del vendedor sobre el inmueble enajenado cuando el precio no se ha pagado total o parcialmente. El art. 1119 establece que esta hipoteca se constituye de pleno derecho y se inscribe de oficio, bajo responsabilidad del registrador, al inscribirse el contrato del que emana. El acreedor puede renunciar a ella.\n\n- **Reglamento de Inscripciones del Registro de Predios (Res. N.° 097-2013-SUNARP-SN).** Al regular el contenido del asiento de compraventa (art. 92, según mi recuerdo), dispone que, si el precio se pagó parcialmente, se consigna esa circunstancia. Además, se extiende simultáneamente el asiento de la hipoteca legal, salvo renuncia expresa, la cual se hace constar en el asiento de la compraventa.\n\n**Por qué se descartan las demás:**\n\n- **B y C:** son incorrectas porque el pago parcial sí debe indicarse en el asiento.\n- **D:** es incorrecta porque el pago con dinero de un tercero también tiene relevancia registral, ya que puede generar hipoteca legal a favor de ese tercero (CC, art. 1118, inc. 2).",
+ "usage": {
+  "input_tokens": 433,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 790,
+  "output_tokens_details": {
+   "thinking_tokens": 308
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 308,
+ "stop_reason": "end_turn"
+}

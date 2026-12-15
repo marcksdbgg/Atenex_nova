@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv001-P1-Q39",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:**\n\n- **Art. 897 del Código Civil (servidor de la posesión):** \"No es poseedor quien, encontrándose en relación de dependencia respecto a otro, conserva la posesión en nombre de éste y en cumplimiento de órdenes e instrucciones suyas.\" Serafina Solís recibió el inmueble del club para ejercer su guardianía. Es una servidora de la posesión, no una poseedora. Ejerce el control del bien en nombre y por encargo del club, y por eso no posee *animus domini*, es decir, \"como propietaria\".\n\n- **Art. 950 del Código Civil:** la usucapión exige posesión continua, pacífica, pública **como propietario** durante 10 años. Bastan 5 años solo si hay justo título y buena fe. Aquí falta el requisito de poseer como propietaria. Además, entre octubre de 2016 y enero de 2022 transcurrieron menos de 6 años, y no se alega justo título. Los recibos de luz y agua y las constancias de felicitación por su labor solo confirman la condición de guardiana.\n\n- **Art. 196 del Código Procesal Civil:** la carga de probar los hechos recae en quien los alega. La actora no acreditó la posesión a título de dueña.\n\nPor ello, la Sala debe **revocar** la sentencia y declarar **infundada** la demanda. No corresponde confirmarla (A). Tampoco corresponde anularla para actuar más pruebas (C), porque los hechos ya acreditados bastan para resolver. Y no hay falta de legitimidad para obrar (D), porque la actora sí puede demandar, aunque su pretensión carece de sustento.",
+ "usage": {
+  "input_tokens": 650,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1073,
+  "output_tokens_details": {
+   "thinking_tokens": 494
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 494,
+ "stop_reason": "end_turn"
+}

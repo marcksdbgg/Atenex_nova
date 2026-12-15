@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q46",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Naturaleza del bloqueo registral (Ley N.° 26481).** El bloqueo es una anotación preventiva que solicita el notario sobre la base de una minuta. Su fin es reservar la prioridad del acto mientras se otorga la escritura pública, de modo que, al inscribirse, sus efectos se retrotraigan a la fecha del bloqueo. Esto supone que el acto ya existe y es válido con la sola minuta, como ocurre con una compraventa, que es consensual.\n\n- **Donación de inmueble como acto solemne (Código Civil, art. 1625).** La donación de bienes inmuebles debe hacerse por escritura pública, bajo sanción de nulidad. Es una formalidad *ad solemnitatem*. Por tanto, la donación solo nace con la escritura pública. La minuta no contiene un acto jurídico existente cuya prioridad pueda reservarse, y no cabe retrotraer efectos a la fecha del bloqueo. Así lo ha entendido el Tribunal Registral en criterio reiterado, que según mi recuerdo es un precedente de observancia obligatoria, aunque no puedo citar aquí su número exacto.\n\n- **Calificación: tacha sustantiva.** El defecto afecta la validez y existencia del acto contenido en el título, no su forma. No es subsanable. Corresponde la tacha sustantiva prevista en el artículo 42, literal a), del Reglamento General de los Registros Públicos.\n\n**Por qué se descartan las demás**\n\n- **A:** El bloqueo se pide justamente con minuta, no con parte notarial. El problema no es el documento presentado, sino la naturaleza solemne de la donación.\n- **B y E:** Desconocen el artículo 1625 del Código Civil.\n- **D:** Describe mal los efectos del bloqueo. No supone un cierre de partida ni subsiste tras su caducidad para desvirtuar la buena fe de terceros.",
+ "usage": {
+  "input_tokens": 681,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1118,
+  "output_tokens_details": {
+   "thinking_tokens": 435
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 435,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q37",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **Impuesto de Alcabala.** Grava la transferencia de propiedad de inmuebles a título oneroso o gratuito y lo paga el comprador (TUO de la Ley de Tributación Municipal, D.S. 156-2004-EF, arts. 21 y ss.). Los notarios no elevan a escritura pública la transferencia sin acreditar su pago, según la regla de control de la misma ley, cuyo número de artículo no puedo precisar con certeza.\n- **Impuesto Predial.** Es un tributo anual sobre el predio (TUO LTM, art. 8 y ss.). Por la práctica notarial y registral, se exige tener al día el predial, o la constancia de no adeudo, del predio que se transfiere.\n- **Impuesto a la Renta de 2da. categoría (ganancia de capital).** La enajenación de un inmueble por una persona natural sin negocio genera renta de segunda categoría (TUO de la Ley del Impuesto a la Renta, D.S. 179-2004-EF, art. 2 y art. 24, con tasa del 5 % sobre la ganancia). El D. Leg. 1112 y su reglamento (D.S. 011-2013-EF) imponen a notarios y registradores no formalizar ni inscribir la transferencia sin acreditar el pago o la declaración de este impuesto.\n- **IGV.** No corresponde: el vendedor es persona natural sin negocio, que no realiza actividad habitual, y la venta no está gravada (TUO de la Ley del IGV, D.S. 055-99-EF, art. 1 y art. 2).\n- **ITF.** No es un impuesto cuyo pago condicione la escritura pública ni la inscripción registral. Es un tributo bancario (Ley 28194) que se retiene al canalizar el pago por el sistema financiero.\n\nPor eso la alternativa correcta es la D, que reúne Alcabala, Predial y Renta de 2da. categoría.",
+ "usage": {
+  "input_tokens": 444,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 2745,
+  "output_tokens_details": {
+   "thinking_tokens": 2060
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2060,
+ "stop_reason": "end_turn"
+}

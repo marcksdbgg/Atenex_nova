@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv002-M15-Q39",
+ "condition": "S",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** La Fiscalía de Prevención del Delito no investiga ni acusa. Su función es preventiva: recibe la denuncia y, sin necesidad de que el hecho ya esté plenamente tipificado, adopta medidas como requerimientos, advertencias o exhortaciones para evitar que se consume o se agrave un riesgo penalmente relevante. Aquí el riesgo es el posible incumplimiento deliberado de las normas de seguridad y salud en el trabajo, que podría configurar el delito de atentado contra las condiciones de seguridad y salud en el trabajo (art. 168-A del Código Penal). Por eso la fiscalía formularía una medida dirigida al empleador, para advertirle que ese incumplimiento puede constituir delito.\n\n**Base normativa:**\n- Decreto Legislativo 52, Ley Orgánica del Ministerio Público, art. 1 y art. 11: atribuyen al Ministerio Público la defensa de la legalidad y la prevención del delito, y le permiten actuar de oficio o a petición de parte.\n- Reglamento de las Fiscalías de Prevención del Delito: desarrolla esa función preventiva. No recuerdo con certeza la resolución de la Fiscalía de la Nación que lo aprueba, por lo que no la cito.\n- Ley 29783, Ley de Seguridad y Salud en el Trabajo: el deber de prevención del empleador incluye capacitar a los trabajadores y actualizar la matriz IPER.\n- Código Penal, art. 168-A: sanciona el incumplimiento deliberado de las normas de seguridad y salud en el trabajo que ponga en peligro la vida, la salud o la integridad de los trabajadores.\n\n**Por qué se descartan las demás:**\n- **A)** Remitir al trabajador a la SUNAFIL no es la actuación propia de la fiscalía. Esa vía es administrativa y no excluye la actuación preventiva.\n- **C)** Esperar a que la planta abra contradice la naturaleza preventiva de la fiscalía.\n- **D)** La Fiscalía de Prevención sí tiene competencia para actuar frente a hechos graves, por lo que no corresponde derivar el caso a la Fiscalía Penal por falta de competencia.",
+ "usage": {
+  "input_tokens": 811,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1314,
+  "output_tokens_details": {
+   "thinking_tokens": 521
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 521,
+ "stop_reason": "end_turn"
+}

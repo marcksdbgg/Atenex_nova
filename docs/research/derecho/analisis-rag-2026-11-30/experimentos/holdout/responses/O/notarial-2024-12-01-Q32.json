@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q32",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Fundamento normativo:** artículo 1650 del Código Civil peruano (Decreto Legislativo N.° 295), que regula el desplazamiento de la propiedad en el mutuo:\n\n> \"Desde el momento en que el bien mutuado es entregado al mutuatario, le corresponde a éste la mejora, el deterioro o destrucción que sobrevengan.\"\n\n**Análisis:**\n\n- El mutuo es un contrato traslativo de propiedad (art. 1648 CC). Con la entrega, el mutuatario se hace propietario del bien y asume sus riesgos y beneficios, conforme al principio *res perit domino* (el bien perece para su dueño).\n- Las alternativas A, B y D son **correctas**: al mutuatario le corresponden la mejora, el deterioro y la destrucción que sobrevengan.\n- La alternativa C es **incorrecta**: atribuye la mejora al mutuante, quien tras la entrega ya no es propietario del bien. Solo conserva un derecho de crédito a que se le devuelvan bienes de la misma especie, calidad y cantidad (art. 1648 CC).",
+ "usage": {
+  "input_tokens": 313,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 478,
+  "output_tokens_details": {
+   "thinking_tokens": 85
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 85,
+ "stop_reason": "end_turn"
+}

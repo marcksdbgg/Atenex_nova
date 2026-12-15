@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P2-Q16",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n- **Vía administrativa agotada (descarta C).** El pronunciamiento en segunda instancia, o el del Tribunal de Fiscalización Laboral, agota la vía administrativa. El recurso de revisión es excepcional. No hay que acudir además al Ministerio de Trabajo, y por eso se puede demandar en el proceso contencioso administrativo [p4]. Ese proceso sirve para el control jurídico de las actuaciones de la administración y la tutela de los derechos de los administrados [a2].\n- **Vicio del Tribunal.** Al resolver la apelación, el Tribunal añadió un incumplimiento que la primera instancia no había imputado, el de las capacitaciones mensuales, y elevó la multa de 300 a 1000 UIT. Con ello agravó la situación del apelante, lo que vulnera la prohibición de la *reformatio in peius*. También lo sorprendió con una imputación nueva sin posibilidad de defenderse, lo que vulnera el debido proceso y el derecho de defensa. El procedimiento sancionador se basa en el debido proceso, que permite exponer argumentos de defensa y ofrecer pruebas [p10]. El debido proceso rige también en sede administrativa [p14]. La prohibición de reforma peyorativa protege a quien impugna [p18]. Además, el TUO de la LPAG impide imponer una sanción más grave que la del acto recurrido [conocimiento propio].\n- **Alcance de la nulidad (A frente a B).** El vicio solo afecta el extremo agregado por el Tribunal. Las infracciones sancionadas en primera instancia (evaluaciones de riesgos y formación e información) no están viciadas por ese motivo. El juez declara fundada la demanda y anula únicamente el extremo sobre las capacitaciones, de modo que la multa vuelve a los 300 UIT originales [conocimiento propio].\n- **D no es posible.** El juez contencioso controla la legalidad de lo actuado. No puede trasladar al demandante la carga de desvirtuar en juicio una imputación que la administración no le formuló en el procedimiento, ni \"corregir\" la sanción en perjuicio del actor [a2][conocimiento propio].",
+ "usage": {
+  "input_tokens": 14947,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1429,
+  "output_tokens_details": {
+   "thinking_tokens": 659
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 659,
+ "stop_reason": "end_turn"
+}

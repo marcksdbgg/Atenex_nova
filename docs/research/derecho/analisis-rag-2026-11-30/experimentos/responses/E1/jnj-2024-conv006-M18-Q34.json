@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q34",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\n**Justificación:** En los delitos contra la administración pública, como la colusión (art. 384 del Código Penal), es difícil contar con prueba directa. Los acuerdos se hacen de forma reservada y los funcionarios y particulares involucrados tienden a ocultarlos. Por eso se recurre habitualmente a la **prueba indirecta, indiciaria o circunstancial**. En este caso, esa prueba se apoyaría en la amistad cercana, la omisión de exigir requisitos a una sola empresa, las adendas que extendieron plazos y el perjuicio económico. A partir de esos hechos se infiere el concierto o la defraudación.\n\n**Base normativa:** el art. 158.3 del Código Procesal Penal de 2004 (D. Leg. 957) regula la prueba por indicios. Exige que el indicio esté probado, que la inferencia se base en las reglas de la lógica, la ciencia o la experiencia, y que los indicios contingentes sean plurales, concordantes y convergentes, sin contraindicios consistentes. La jurisprudencia de la Corte Suprema, como el R.N. 1912-2005-Piura, ha desarrollado esta doctrina.",
+ "usage": {
+  "input_tokens": 557,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 766,
+  "output_tokens_details": {
+   "thinking_tokens": 350
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 350,
+ "stop_reason": "end_turn"
+}

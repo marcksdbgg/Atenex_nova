@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv004-M6-Q25",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "**Respuesta: B**\n\n**Justificación:**\n\n- **Base legal:** el artículo 107 del Código Penal peruano (parricidio), modificado por la Ley N.° 30068 (2013), sanciona a quien, a sabiendas, mata a su ascendiente o descendiente, natural o adoptivo, o a una persona con quien sostiene o **haya sostenido** una relación conyugal o de convivencia.\n- **A)** Matar al padre adoptivo es parricidio: el padre adoptivo es un ascendiente adoptivo (art. 107).\n- **C)** Matar al conviviente es parricidio: existe una relación de convivencia actual (art. 107).\n- **D)** Matar al ex cónyuge es parricidio: la norma comprende las relaciones conyugales pasadas (\"haya sostenido\") desde la Ley N.° 30068.\n- **B)** La madre que mata a su hijo recién nacido no comete parricidio, sino **infanticidio** (art. 110 del Código Penal). Este es un tipo privilegiado que se aplica cuando la madre mata a su hijo durante el parto o bajo la influencia del estado puerperal. Por especialidad, desplaza al parricidio.\n\n**Precisión:** el art. 110 exige que el hecho ocurra durante el parto o bajo la influencia del estado puerperal. Si la madre actúa fuera de ese estado, la conducta volvería a encuadrarse en el art. 107. Para efectos de la pregunta, la respuesta esperada es B.",
+ "usage": {
+  "input_tokens": 239,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 784,
+  "output_tokens_details": {
+   "thinking_tokens": 263
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 263,
+ "stop_reason": "end_turn"
+}

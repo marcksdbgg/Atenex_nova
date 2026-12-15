@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q41",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma sustantiva:** el artículo 384 del Código Penal regula la colusión simple y agravada. Su texto vigente fue modificado por el Decreto Legislativo 1243 (2016) y luego por la Ley 32130 (2024). El tipo exige que el funcionario o servidor, por razón de su cargo, se concierte con los interesados para defraudar al Estado en contrataciones públicas. La colusión agravada se configura cuando hay perjuicio patrimonial efectivo, es decir, cuando se defrauda al Estado.\n\n- **Concertación y prueba:** la concertación es un acuerdo clandestino y reservado, por lo que rara vez existe prueba directa. La jurisprudencia suprema (Acuerdo Plenario 3-2015/CIJ-116 y diversas casaciones y recursos de nulidad de la Corte Suprema) admite acreditarla mediante prueba indiciaria. El fundamento procesal es el artículo 158.3 del Código Procesal Penal, que exige:\n  - indicios plurales y concordantes,\n  - hechos base plenamente probados,\n  - una inferencia lógica conforme a las reglas de la sana crítica.\n\n- **Aplicación al caso:** los indicios son:\n  - reuniones previas a la licitación en casa de un regidor,\n  - adjudicación a una empresa sin experiencia en obras de saneamiento,\n  - paralización de la obra con solo 15 % de avance,\n  - valorizaciones irregulares pagadas.\n\n  Todos ellos permiten inferir la concertación y el perjuicio al Estado.\n\n- **Descarte de las demás alternativas:**\n  - A es incorrecta, porque no se exige prueba directa.\n  - B es incorrecta, porque el pago irregular de valorizaciones con obra paralizada evidencia el perjuicio patrimonial, de modo que corresponde la figura agravada.\n  - D es incorrecta, porque el cumplimiento formal del procedimiento no excluye la colusión: el delito consiste precisamente en la concertación que defrauda bajo apariencia de legalidad.\n\n- **Segunda instancia:** al resolver la apelación (art. 419 CPP), la Sala debe controlar la suficiencia y la razonabilidad de la valoración de la prueba indiciaria, es decir, si los indicios y la inferencia que fundamentan la condena son correctos.",
+ "usage": {
+  "input_tokens": 457,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 835,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

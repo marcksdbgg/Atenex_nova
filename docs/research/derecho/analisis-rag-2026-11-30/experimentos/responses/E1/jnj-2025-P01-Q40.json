@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q40",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación:**\n\nLa Sala debe examinar si el funcionario cumplía un rol funcional dentro del aparato organizativo que permita imputarle el hecho como coautor. Para ello se apoya en lo siguiente:\n\n1. **Cohecho pasivo propio (art. 393 CP).** El tipo penal sanciona al funcionario que \"acepta o recibe\" o **solicita** donativo, promesa o ventaja para realizar u omitir un acto en violación de sus obligaciones. El delito se consuma con la solicitud o la aceptación, aunque no haya recepción efectiva del dinero. Por eso la alegación de que no recibió dinero (opción A) no descarta el tipo penal. Tampoco es necesario que haya firmado una resolución, pues el acto funcional es el objeto del acuerdo ilícito y no un requisito de consumación.\n\n2. **Coautoría (art. 23 CP).** Quienes \"lo cometan conjuntamente\" responden como autores. En la coautoría hay reparto funcional de roles basado en un plan común y en el dominio funcional del hecho. Organizar las visitas técnicas y dar instrucciones para condicionar los pagos son aportes esenciales en la fase de ejecución, aunque no haya pedido dinero directamente. Es lo que debe evaluar la Sala.\n\n3. **Organización criminal (art. 317 CP, y Ley 30077).** Se configura con la pertenencia a una estructura estable, con reparto de tareas y roles, orientada a cometer delitos. La función del imputado en esa estructura es el eje de la imputación.\n\n**Descarte de las otras opciones:**\n- **B** es incorrecta porque el cohecho se consuma con la solicitud o la aceptación, sin que importe que el cobro se haya formalizado.\n- **C** es incorrecta porque los pagos periódicos reiterados indican pluralidad de delitos, y la organización criminal es un delito autónomo, distinto de los delitos fin.",
+ "usage": {
+  "input_tokens": 482,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 685,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P4-Q40",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: C\n\n**Justificación**\n\n- **Norma aplicable.** La Nueva Ley Procesal del Trabajo, Ley N.° 29497, artículo 2, inciso 1, atribuye a los juzgados especializados de trabajo, en proceso ordinario laboral, las pretensiones sobre derechos individuales originadas en la prestación personal de servicios. Incluye expresamente las relacionadas con **\"el nacimiento, desarrollo y extinción de la prestación personal de servicios; así como a los correspondientes actos jurídicos\"** (literal a).\n\n- **Aplicación al caso.** La renuncia es un acto jurídico que extingue el vínculo laboral (D.S. 003-97-TR, artículo 16, literal b). Si el trabajador alega que su voluntad estuvo viciada (presión, engaño o intimidación para firmar \"y evitarse problemas\"), pedir la nulidad de la carta es una pretensión sobre la extinción de la relación laboral. Por tanto, corresponde al **juez especializado de trabajo**.\n\n- **Por qué se descartan las demás:**\n  - **A) Jueces civiles:** no son competentes, porque el acto deriva de la relación laboral y existe una norma especial.\n  - **B) Salas laborales:** en primera instancia solo conocen los casos del artículo 3 de la Ley 29497 (acción popular, impugnación de laudos arbitrales, anulación de convenios colectivos, entre otros). La nulidad de una renuncia no está entre ellos.\n  - **D) Validez de la renuncia:** la renuncia no es inimpugnable. Si hubo vicio de la voluntad (Código Civil, artículos 201 y siguientes, sobre error, dolo e intimidación, aplicables supletoriamente), puede demandarse su invalidez.\n\n**Nota adicional.** Para demandar, el abogado necesita facultades especiales. El poder general no basta para actos de disposición, según el Código Procesal Civil, artículos 74 y 75, aplicable supletoriamente. Esto no afecta la determinación de la competencia.",
+ "usage": {
+  "input_tokens": 448,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1188,
+  "output_tokens_details": {
+   "thinking_tokens": 466
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 466,
+ "stop_reason": "end_turn"
+}

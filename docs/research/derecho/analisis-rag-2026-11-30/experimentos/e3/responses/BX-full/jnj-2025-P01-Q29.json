@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-P01-Q29",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 384 del Código Penal, modificado por la Ley 31178, distingue dos modalidades. El primer párrafo sanciona la colusión simple: el funcionario que interviene en una contratación estatal y «concierta con los interesados para defraudar al Estado». Esta modalidad se consuma con la concertación dirigida a defraudar, sin exigir un perjuicio efectivo [a1][p1.s1]. El segundo párrafo, la colusión agravada, sí exige que se defraude patrimonialmente al Estado, es decir, que se produzca un resultado lesivo [a1][p1.s4].\n\nLa pregunta se refiere a la modalidad básica, que es un delito de peligro. Por eso es correcto decir que se configura con el acuerdo colusorio idóneo para defraudar, aunque no se cause un daño efectivo [conocimiento propio: doctrina y jurisprudencia peruanas, como la Casación 661-2016/Piura].\n\nLas demás alternativas son incorrectas:\n- A) El pago del contrato no es requisito de consumación en la modalidad simple, porque basta la concertación [a1].\n- B) No se exige acreditar un perjuicio económico concreto en la modalidad simple; ese perjuicio solo es exigible en la agravada [a1].\n- D) El informe de control posterior no es un requisito típico del delito [conocimiento propio].",
+ "usage": {
+  "input_tokens": 13870,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 480,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 0,
+ "stop_reason": "end_turn"
+}

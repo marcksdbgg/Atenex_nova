@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q21",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: D\n\n**Justificación**\n\n- **A) Incorrecta.** El Decreto Legislativo N.° 1106 define el objeto material del lavado con una fórmula amplia: \"dinero, bienes, efectos o ganancias\" de origen ilícito (arts. 1, 2 y 10, y su definición de bienes). Esa fórmula no excluye los activos digitales o virtuales, que sí pueden ser objeto material.\n- **B) Incorrecta.** El tipo penal no se limita a la moneda extranjera. El D.L. 25428 solo mencionó el dinero por primera vez, y el D. Leg. 1106 lo amplió a cualquier bien o ganancia.\n- **C) Incorrecta.** El art. 3 del D. Leg. 1106 tipifica el transporte, traslado, ingreso o salida del país de dinero en efectivo o instrumentos financieros negociables al portador. Es solo una de las modalidades típicas. Las otras están en el art. 1 (actos de conversión y transferencia) y en el art. 2 (actos de ocultamiento y tenencia).\n- **D) Es la que corresponde.** La Ley N.° 28306 (que modificó la Ley N.° 27693, de la UIF-Perú) establece la obligación de declarar ante la SUNAT el ingreso o salida del país de dinero en efectivo o instrumentos financieros negociables emitidos al portador por sumas superiores al umbral legal.\n\n**Observación:** el umbral que recuerdo en la normativa peruana es de US$ 10,000, no de US$ 8,000. No pude verificarlo contra el texto de la ley, así que la cifra de la alternativa D puede ser imprecisa. Aun así, A, B y C son claramente erróneas, y D es la única que refleja la obligación que establece la Ley N.° 28306. Por eso la elijo por descarte.",
+ "usage": {
+  "input_tokens": 420,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 3279,
+  "output_tokens_details": {
+   "thinking_tokens": 2633
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 2633,
+ "stop_reason": "end_turn"
+}

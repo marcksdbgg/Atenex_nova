@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M20-Q29",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: B\n\nLuis recibió de Mariana hojas firmadas en blanco por confianza y luego usó una de ellas para redactar la solicitud de registro del nombre artístico ante Indecopi, a su favor y en perjuicio de la firmante. Esa conducta es la descrita en el Código Penal, art. 197 inc. 2, entre los casos de defraudación: «Se abusa de firma en blanco, extendiendo algún documento en perjuicio del firmante o de tercero» [p16]. La jurisprudencia también trata este supuesto como delito contra el patrimonio, defraudación en la modalidad de abuso de firma en blanco [p15][p18].\n\nDescarto las demás alternativas:\n- **A)** Los arts. 219 a 220-D protegen derechos de autor y conexos. El art. 220-D sanciona la manipulación de información sobre gestión de derechos, que no es lo ocurrido; aquí se registró un nombre como marca [p11].\n- **C)** La defraudación no tiene una modalidad llamada «uso indebido de la marca». Los delitos de propiedad industrial (arts. 222 y ss.) sancionan otras conductas, como comercializar productos con marca no registrada idéntica o similar a una registrada [p8].\n- **D)** La estafa agravada (arts. 196 y 196-A) exige inducir o mantener en error al agraviado mediante engaño [a2][a3]. Aquí el hecho central es el uso abusivo de un documento firmado en blanco, que es una figura específica de defraudación. Por el principio de especialidad, prevalece el art. 197 inc. 2 [conocimiento propio].",
+ "usage": {
+  "input_tokens": 14426,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 773,
+  "output_tokens_details": {
+   "thinking_tokens": 206
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 206,
+ "stop_reason": "end_turn"
+}

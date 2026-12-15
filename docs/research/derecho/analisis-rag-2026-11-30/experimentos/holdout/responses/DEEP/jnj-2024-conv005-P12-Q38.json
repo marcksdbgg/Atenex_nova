@@ -1,0 +1,51 @@
+{
+ "case_id": "jnj-2024-conv005-P12-Q38",
+ "text": "Respuesta: B\n\n**Norma decisiva.** El artículo 424 del Código Civil mantiene la obligación alimentaria hacia los hijos solteros mayores de 18 años que \"estén siguiendo con éxito estudios de una profesión u oficio hasta los 28 años\". El artículo 483 conduce al mismo resultado: pasada la mayoría de edad, la pensión continúa si el alimentista sigue una profesión u oficio \"exitosamente\".\n\n**Aplicación al caso.** Juana Rosa tiene 18 años, así que su derecho ya no se apoya en la minoría de edad. Lo que lo sostiene es que estudia con éxito, y eso le corresponde acreditarlo a ella. Lo hace con sus certificados de estudios y su condición de buena estudiante en el 4.º ciclo. Por eso no tiene razón Felipe cuando dice \"tienes 18, trabaja\": la obligación subsiste mientras ella estudie con éxito.\n\n**Monto de la pensión.** El aumento se resuelve con los artículos 481 y 482 del Código Civil. Según el 481, el juez fija los alimentos en proporción a las necesidades de quien los pide y a las posibilidades de quien debe darlos. Según el 482, la pensión se incrementa si aumentan las necesidades de la alimentista y las posibilidades del obligado. Aquí ambas condiciones se cumplen: los gastos de estudio han subido, y Felipe pasó de no tener trabajo fijo a percibir S/ 4,500 como gerente.\n\n**Descarte de las otras alternativas.**\n- **A** es incorrecta. La presunción del estado de necesidad no opera en general. Respecto de quien es mayor de edad, el artículo 473 solo le reconoce derecho a alimentos por incapacidad, y el 424 añade el supuesto de los estudios exitosos.\n- **C** enuncia una idea doctrinal conocida, pero no es el criterio que resuelve este caso. Ese criterio es la exigencia de probar los estudios exitosos del artículo 424, y el \"sólo\" de C la vuelve una afirmación absoluta que el texto legal no contiene.\n- **D** no procede, porque B es válida.\n\nMi elección de B frente a C es una apreciación: ambas son defendibles, y me inclino por B porque es la que responde directamente al requisito legal y a los hechos del caso. Las búsquedas de jurisprudencia no arrojaron un criterio vinculante que decida entre ellas.",
+ "calls": [
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "estado de necesidad se presume alimentos hijo mayor de edad estudios exitosos artículo 424 Código Civil"
+   },
+   "chars": 7425
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "presunción estado de necesidad alimentista menor de edad; mayor de edad debe acreditar necesidad casación alimentos"
+   },
+   "chars": 6884
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "hijo mayor de edad estudios superiores éxito acreditar; estado de necesidad se presume en menores de edad; mayor de edad debe probar"
+   },
+   "chars": 7604
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "pleno jurisdiccional familia alimentos mayores de edad que siguen estudios con éxito presunción de necesidad"
+   },
+   "chars": 7151
+  },
+  {
+   "name": "buscar",
+   "input": {
+    "consulta": "alimentos hijo mayor de dieciocho años estudios exitosos estado de necesidad presunción Corte Suprema casación"
+   },
+   "chars": 7786
+  }
+ ],
+ "usage": {
+  "input_tokens": 12,
+  "output_tokens": 3840,
+  "cache_creation_input_tokens": 35074,
+  "cache_read_input_tokens": 69868
+ },
+ "usd": 0.07,
+ "turns": 4,
+ "mode": "batch",
+ "stop_reason": "end_turn"
+}

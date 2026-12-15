@@ -193,6 +193,75 @@ Tests (**Verified**, 2026-11-14): `test_pipeline_preset.py`, `test_passage_reran
 `test_database_bootstrap_migrations.py` (new nullable columns). Live answer quality, latency and GPU memory with a
 real reranker and LLM are **Planned** (they need the local app, blocked by `backend/.env`).
 
+### Reasoning, answer contract v3 and structural article evidence (P0, 2026-12-15)
+
+**Implemented** with unit tests and fakes (no billed API, no Qdrant, no live database); product accuracy with these
+pieces is **Planned**. Source: `docs/research/derecho/analisis-rag-2026-11-30/producto/auditoria-producto.md` §7.3 P0
+and experiment E3.
+
+- `infrastructure/llm/anthropic_adapter.py`: `effort` and `max_output_tokens` per call (`EFFORT_LEVELS` =
+  low|medium|high|xhigh|max); no `thinking`, `budget_tokens` or sampling parameter is ever sent;
+  `AnthropicResult.thinking_tokens` reads `usage.output_tokens_details.thinking_tokens`. `llm_gateway.py` adds
+  `LLMGenerationResult.thinking_tokens` and the capability probes `supports_effort` / `supports_max_output_tokens`
+  (named keyword only). `gateway_factory` builds the adapter with `retrieval_rewrite_effort` as its default, so the
+  retrieval rewrite (which states no effort) runs at `low`; `AnswerOrchestrator._generate_with_limits` sends
+  `llm_effort` (default `xhigh`) and `llm_max_output_tokens` (32,000) to gateways that accept them.
+  `model_limits.settings_context_limits` reserves `max(answer reserve + 8,000, llm_max_output_tokens)` for Anthropic.
+- `domain/services/sentence_citation.py`: `AnswerContract.V3`, `OfficialText` (`[aN]` blocks), evidence-first
+  `build_prompt`, `build_response_v3` (keeps `analysis` and `basis`; own-knowledge claims lose any typed citation)
+  and `RESPONSE_SCHEMAS[V3]` (`analysis`, `claims`, `answer`, `insufficiency`, in that order). Sentence ids accept
+  `aN.sM`. Instructions: `INSTRUCTION_V3` (`legal-pe`) and `GENERIC_ES_V3`. Setting:
+  `answer_citation_contract=sentence_ids_v3` (v2 stays the default everywhere).
+  With `evidence_budget_mode=window`, `RetrievalOrchestrator._pack_evidence` packs whole passages for v2 and v3
+  alike (`Settings.uses_sentence_id_contract`).
+- `domain/services/answer_verification.py`: `assess_answer(..., own_knowledge_claims=)` skips declared
+  own-knowledge claims (not counted, never removed, never an abstention; reasons `own_knowledge_claims` /
+  `own_knowledge_only`). `AnswerOrchestrator._enforce_strict_answer(..., claim_basis=)`: with v3, an answer made only
+  of own knowledge passes strict mode; otherwise at least one passage claim must be anchored and
+  `grounding_score` is the anchored share of passage claims. An anchored `[aN]` quote counts although it is not a
+  `Citation` row (official texts have no product document). The API adds `AnswerClaimResponse.basis`.
+- Structural index: pure domain `article_segmentation.py`, `norm_citation_extraction.py`,
+  `norm_citation_resolution.py` (ports of E4 `01_index.py`, `02_extract.py`, `04_resolve.py`) over a
+  `NormCatalog` value object; the Peruvian catalogue is profile data
+  (`application/policies/corpus_profiles/legal_pe_norms.py`, `EvidenceProfile.norm_catalog` and `draft_template`).
+  Port `domain/ports/structural_index.py`; adapter `infrastructure/indexes/sqlite_structural_index.py` (separate
+  SQLite file `structural_index_path`, schema created on the first write, reads never create it);
+  `application/structural_index_builder.py` and `backend/scripts/build_structural_index.py` fill it from plain text.
+  Ingestion does not build it yet (**Planned**).
+- `application/article_evidence.py` (`DraftArticleEvidence`): closed-book draft of the same question at
+  `llm_draft_effort`, citations of the question then of the draft, resolved articles as `OfficialText` (limit 12,
+  5,000 characters each). It returns texts and a trace, never the draft (kept in the trace only with
+  `store_prompts`). `AnswerOrchestrator` builds it only for v3 with a profile that has a catalogue and a draft
+  template and `structural_article_evidence=profile`; when the prompt exceeds the window the lowest-ranked passages
+  are dropped before any article. Draft or index failures leave the answer with its passages.
+- **Verified** (2026-12-15): the port reproduces the E4 scripts exactly on their data (2,544 texts / 9,182
+  citations, 56 norms / 10,689 articles with the same offsets and completeness, 3,332 resolutions). Tests:
+  `test_llm_reasoning_controls.py`, `test_answer_contract_v3.py`, `test_structural_index.py`,
+  `test_article_evidence_flow.py`.
+
+### First stage per retrieval profile (P1, 2026-12-15)
+
+Status: **Implemented**; unit tests **Verified** (`tests/unit/test_p1_router_facets.py`, `test_p1_fusion.py`,
+`test_p1_lexical_dense.py`, `test_p1_reranker.py`, `test_p1_normative_chunking.py`). The `legal-pe` first stage is
+**Verified** offline only (pool of 100 holds the full gold support for 60/60 control items, 27/38 errors;
+[audit §10](research/derecho/analisis-rag-2026-11-30/producto/auditoria-producto.md)). A live collection indexed with
+it is **Planned**.
+
+| Concern | Module | Behaviour |
+|---|---|---|
+| Profile | `application/policies/retrieval_profiles.py` | `RetrievalProfile` per evidence profile (`route_default`, `facets_enabled`, `facet_weight`, `fusion`, `rrf_k`, `pool_source_types`, `candidate_depth`); `resolve_retrieval_profile(settings)` applies the `retrieval_*` overrides. Recorded in the search audit (`retrieval_profile`) |
+| Routing | `QueryRoutingPolicy.choose_mode(route_default=)` | Contextual cues for «según», «considera», «contra», «general», «figura»; `factual_local` default for `legal-pe` |
+| Facets | `MultiQueryRetrievalPolicy.build(enabled=, facet_weight=)` | Template headers and answer-format instructions stripped; `RetrievalQueryVariant.weight` used by `_fuse_query_variant_hits` |
+| Fusion | `RetrievalOrchestrator._fuse_hits_rrf`, `evidence_ranking.fuse_ranked_lists` | `rrf`: equal-weight RRF over every (variant, channel) list, whole union kept per variant, no overlap/heading/route terms, one contribution per list; pool filter by source type in `_rank_hits`; excluded layers are not retrieved. `heuristic` keeps the legacy score |
+| Sparse | `bm25_encoder.LexicalBM25Encoder`, `select_sparse_encoder`, `QdrantAdapter.init_collection(sparse_idf=)` | `sparse_encoder` = `auto` (legacy) / `bm25` / `splade` (required) / `lexical_hash`; same selection at indexing and query time; IDF modifier only on new collections, mismatch rejected |
+| Dense | `Settings.embedding_dimension_override`, `EmbeddingDimensionError` | Up to 768 for new collections; a model shorter than the configured size fails instead of falling back |
+| Reranker | `passage_rerankers.effective_reranker_model`, `CrossEncoderScorer.score_detailed` | Checkpoint per profile; `overflow=windows`; question never truncated (pair limit raised up to the model limit, else rejected); length-sorted batches; audit `windowed_pairs`, `pair_limit` |
+| Chunking / prompt | `mem_builder_job.build_document_chunks(article_units=)`, `domain/services/normative_units.py`, `context_packing_policy.passage_locator` | Whole articles when they fit, heading written back into the text, `metadata.articles`; prompt header `fuente=<title> · Artículo N` |
+| Graph markers | `domain/services/discourse_markers.py` | Whole-word Spanish/English contrast, definition and support markers for graph edges and the contradiction bonus |
+
+Index options (`sparse_encoder` other than `auto`, `embedding_dimension_override`, `chunk_article_units`) extend
+`embedding_contract_fingerprint`; with the defaults the fingerprint is byte-identical to `emb-v2`.
+
 ### Configurable Chat Completions generation
 
 `OpenAICompatibleAdapter` is **Implemented** and selected only with

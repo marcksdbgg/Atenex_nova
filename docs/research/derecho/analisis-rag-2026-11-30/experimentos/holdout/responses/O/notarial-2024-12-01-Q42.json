@@ -1,0 +1,24 @@
+{
+ "case_id": "notarial-2024-12-01-Q42",
+ "condition": "O",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: B\n\n**Justificación (Código Civil peruano):**\n\n- **B es correcta.**\n  - El **art. 1470** regula la promesa de la obligación o del hecho de un tercero. El prometiente se compromete a que un tercero asuma una obligación (o realice un hecho). Si el tercero no lo hace, el prometiente queda obligado a indemnizar a la otra parte.\n  - El **art. 1473** regula el contrato por persona a nombrar. Al celebrarse el contrato, cualquiera de las partes puede reservarse la facultad de nombrar, dentro de tres días, a la persona que asumirá los derechos y las obligaciones derivados de ese mismo contrato.\n  - La diferencia que describe la alternativa, por tanto, se ajusta a ambas normas.\n\n- **A es incorrecta.** Según el **art. 1475**, la persona nombrada adquiere los derechos y asume las obligaciones \"a partir de la celebración\" del contrato. El efecto es retroactivo, no desde la declaración de nombramiento. En cambio, en la cesión de posición contractual (**arts. 1435 y ss.**), el cesionario sustituye al cedente desde la cesión.\n\n- **C es incorrecta.** En la opción con reserva de beneficiario (**art. 1422**), el concedente o el optante se reserva el derecho de designar a la persona \"con la que se establecerá el vínculo definitivo\". El designado es parte del contrato definitivo. No asume los derechos y obligaciones del propio contrato de opción, como afirma la alternativa.\n\n- **D es incorrecta**, porque B es correcta.",
+ "usage": {
+  "input_tokens": 542,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1400,
+  "output_tokens_details": {
+   "thinking_tokens": 844
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 844,
+ "stop_reason": "end_turn"
+}

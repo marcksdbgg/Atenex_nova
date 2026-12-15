@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv006-M21-Q23",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nMiguel ofreció dinero a una policía en ejercicio de su función de tránsito para que no le impusiera una papeleta. El tipo aplicable es el cohecho activo en el ámbito de la función policial.\n\n- El artículo 398-A sanciona a quien, bajo cualquier modalidad, ofrece, da o promete a un miembro de la Policía Nacional donativo o cualquier ventaja o beneficio para que realice u omita actos derivados de la función policial. Incluye tanto los actos en violación de sus obligaciones como los actos propios de la función, sin faltar a ellas [a3][p7]. Aquí el billete de S/. 20.00 dentro de la libreta se entregó para evitar la papeleta, lo que encaja en este tipo.\n- No procede la alternativa B. El artículo 397 es el cohecho genérico, dirigido a un funcionario o servidor público en general [a2]. Para policías existe una norma específica, que prevalece por especialidad [conocimiento propio].\n- No procede la alternativa A. El artículo 398 se refiere a magistrados, fiscales, peritos, árbitros, auxiliares jurisdiccionales y similares, con el fin de influir en un asunto sometido a su conocimiento [a1].\n- No procede la alternativa D. El artículo 398-B no es un tipo penal autónomo. Solo agrega la inhabilitación (cancelación o incapacidad definitiva para obtener licencia de conducir) cuando se corrompe a un policía de tránsito o seguridad vial en los supuestos del 398-A [a4].\n- La alegación de que Miguel no sabía que era delito sería un error de prohibición. Si fuera vencible, solo atenúa la pena (art. 14 CP) y no cambia la tipicidad [a5].",
+ "usage": {
+  "input_tokens": 14628,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 777,
+  "output_tokens_details": {
+   "thinking_tokens": 158
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 158,
+ "stop_reason": "end_turn"
+}

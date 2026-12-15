@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2024-conv001-P5-Q26",
+ "condition": "BX",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Fundamento**\n\n- **Plazo constitucional.** El art. 2.24.f de la Constitución solo permite la detención policial en flagrante delito. Exige además que el detenido sea puesto a disposición del juez dentro del plazo máximo de 48 horas o en el término de la distancia [p21]. La detención no puede durar más del tiempo estrictamente necesario [p21].\n- **Habeas corpus procedente.** El art. 33 inc. 8 del Nuevo Código Procesal Constitucional protege expresamente este derecho: no ser detenido sino por mandato judicial motivado o por flagrancia, y ser puesto a disposición del juez dentro de las 48 horas más el término de la distancia [a3]. El art. 200 inc. 1 de la Constitución prevé el habeas corpus contra el hecho u omisión de cualquier autoridad que vulnere la libertad individual [a2]. El art. 7 del Código exceptúa al habeas corpus de las causales de improcedencia (vía específica, vías previas, plazo) [a4]. Por eso la demanda de la hermana es admisible, ya que cualquier persona puede interponerla a favor del afectado [p16].\n- **Vulneración por exceso de plazo.** La STC 06423-2007-PHC/TC declaró fundado un habeas corpus por una detención que superó el plazo máximo, y calificó la mora como una privación de libertad injustificada [p4][p6][p9]. Marlem estuvo detenida tres días en Lima. No hay término de la distancia que justifique pasar de las 48 horas, y la regla legal para la flagrancia es incluso más estricta: 24 horas [p2][p3].\n- **Flagrancia dudosa.** La flagrancia exige inmediatez, es decir, detener al momento del hecho o tras su persecución material [p2][p17]. Aquí el hecho ocurrió en las confrontaciones posteriores a la huelga y la detención fue en febrero, sin que se indique tal inmediatez. Pero aun si hubiera flagrancia, la detención excedió el plazo, así que fue arbitraria.\n\nEl juez debe declarar **fundada** la demanda y ordenar la inmediata libertad o puesta a disposición del juez competente. Esto corresponde al art. 34 del Código anterior, cuyo contenido se recoge en el vigente, según [p15].",
+ "usage": {
+  "input_tokens": 17303,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1301,
+  "output_tokens_details": {
+   "thinking_tokens": 481
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 481,
+ "stop_reason": "end_turn"
+}

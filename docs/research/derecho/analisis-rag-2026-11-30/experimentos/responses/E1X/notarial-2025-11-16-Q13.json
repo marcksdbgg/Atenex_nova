@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2025-11-16-Q13",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: A\n\n**Justificación:** El acuerdo entre Esteban y Conrado es un contrato de corretaje o mediación. Conrado se limita a acercar a las partes, sin obligarse a que Vilma venda, y Esteban solo debe pagar la comisión de S/ 1,000 si la compraventa se celebra. El Código Civil peruano no regula este contrato en su Libro VII (Fuentes de las Obligaciones), por lo que es atípico o innominado en el Código. Se rige por las reglas generales de los contratos, conforme al **art. 1353 del Código Civil**, y por la autonomía privada del **art. 1354**.\n\nLas demás alternativas no encajan:\n\n- **B y E (promesa de la obligación o del hecho de un tercero, arts. 1470 a 1472 CC):** Conrado no promete que Vilma se obligue ni que ejecute un hecho. No responde ni debe indemnizar si fracasa. Su \"riesgo\" es solo no cobrar la comisión.\n- **C (contrato por persona a nombrar, arts. 1473 a 1476 CC):** Aquí una parte se reserva la facultad de designar a un tercero que asuma su posición contractual. Esteban no designa a Vilma, que es la contraparte vendedora.\n- **D (contrato en favor de tercero, arts. 1457 a 1461 CC):** Las partes no pactan una prestación a favor de Esteban. Él es parte del acuerdo de comisión y no un tercero beneficiario.",
+ "usage": {
+  "input_tokens": 490,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1580,
+  "output_tokens_details": {
+   "thinking_tokens": 1060
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1060,
+ "stop_reason": "end_turn"
+}

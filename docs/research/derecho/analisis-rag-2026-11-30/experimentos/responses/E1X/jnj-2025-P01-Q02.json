@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2025-P01-Q02",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:**\n\n- **Norma:** el artículo 2, inciso 1 de la Constitución Política del Perú de 1993 reconoce el derecho de toda persona \"a la vida, a su identidad, a su integridad moral, psíquica y física y a su libre desarrollo y bienestar\".\n- **Derechos especiales:** la vida, la identidad y la integridad personal (alternativas A, B y D) protegen bienes jurídicos concretos y determinados. Son por tanto derechos especiales.\n- **Derecho general:** el libre desarrollo protege la libertad general de actuación de la persona, es decir, toda conducta que no esté amparada por un derecho fundamental específico ni prohibida por el ordenamiento. Por eso funciona de manera subsidiaria. Esta es la tesis que sigue el Tribunal Constitucional al tratarlo como una cláusula general de libertad, aunque no cito aquí una sentencia concreta.",
+ "usage": {
+  "input_tokens": 294,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 843,
+  "output_tokens_details": {
+   "thinking_tokens": 511
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 511,
+ "stop_reason": "end_turn"
+}

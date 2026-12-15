@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv005-P10-Q30",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\n**Justificación:** En el derecho peruano, la rectificación judicial de partidas de nacimiento se rige por el Código Procesal Civil, arts. 826 a 829 (Sección Quinta, proceso no contencioso, \"Rectificación de partidas\"). Según el art. 829, cuando la resolución que ampara la rectificación queda consentida o ejecutoriada, el juez ordena, mediante oficio o partes, que se anote o rectifique la partida en el Registro Civil (RENIEC o la oficina de registro competente). Así los registros reflejan el dato corregido. La Ley N.º 26497, Ley Orgánica del RENIEC, respalda esa actualización registral.\n\nLas demás alternativas no son pasos exigidos al juez:\n- **A:** no existe un deber general de informar a \"todas las partes relacionadas\". La notificación a quienes intervinieron en el proceso es la ordinaria.\n- **B:** la publicación en un diario no es el trámite posterior a la sentencia de rectificación. No lo establece el art. 829 para este caso.\n- **D:** la evaluación psicológica no es un requisito legal para corregir un error material de fecha.\n\nNo pude contrastar el texto literal de los arts. 826 a 829 y deben leerse en el texto vigente a julio de 2024. La alternativa C es de todos modos la que corresponde a la lógica del proceso: la sentencia se ejecuta ordenando la corrección en el registro.",
+ "usage": {
+  "input_tokens": 556,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1952,
+  "output_tokens_details": {
+   "thinking_tokens": 1447
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 1447,
+ "stop_reason": "end_turn"
+}

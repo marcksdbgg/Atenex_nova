@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv006-M18-Q05",
+ "condition": "E1X",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "**Respuesta: B**\n\n**Sustento:**\n- **Código Penal, art. 217** (Título VII, delitos contra los derechos intelectuales, Capítulo I, delitos contra los derechos de autor y conexos). Sanciona con pena privativa de libertad de 2 a 6 años y 30 a 90 días-multa a quien, sin autorización del titular, reproduce, difunde, distribuye o pone en circulación una obra por cualquier medio. El art. 218 prevé agravantes, como la finalidad de lucro o la conducta reiterada.\n- **Decreto Legislativo 822, Ley sobre el Derecho de Autor.** El art. 5 incluye los programas de ordenador (software) entre las obras protegidas. Los arts. 30 y siguientes reconocen al titular el derecho exclusivo de reproducción y distribución. TechHub vendía copias piratas de \"SoftManage Pro\" sin autorización, lo que encaja en esa conducta.\n- **Argumento del \"consumidor\".** Comprar un ejemplar o una licencia de uso no transfiere el derecho de reproducción ni de distribución comercial. Esos derechos siguen en el titular, por lo que la defensa no sirve.\n\n**Por qué no son las otras alternativas:**\n- **A) Plagio (art. 216 CP):** exige presentar la obra como propia, y aquí se vendían copias del software con su propia identidad.\n- **C) \"Robo de propiedad intelectual\":** no es un tipo penal en el ordenamiento peruano.\n- **D) Uso indebido de la marca:** es un delito contra la propiedad industrial (art. 222 CP y ss.). No se discute la marca, sino el software como obra protegida por derecho de autor.",
+ "usage": {
+  "input_tokens": 629,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1318,
+  "output_tokens_details": {
+   "thinking_tokens": 721
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 721,
+ "stop_reason": "end_turn"
+}

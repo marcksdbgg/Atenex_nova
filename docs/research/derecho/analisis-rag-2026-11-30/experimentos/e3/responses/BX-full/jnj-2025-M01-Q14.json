@@ -1,0 +1,24 @@
+{
+ "case_id": "jnj-2025-M01-Q14",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl artículo 14 de la Declaración Universal de Derechos Humanos reconoce el derecho a buscar asilo y a disfrutar de él en caso de persecución. Su numeral 2 dispone que ese derecho no puede invocarse contra una acción judicial realmente originada por delitos comunes o por actos opuestos a los propósitos y principios de las Naciones Unidas [conocimiento propio].\n\nEsa limitación coincide con los instrumentos americanos que aparecen en los textos:\n- El artículo XXVII de la Declaración Americana reconoce el asilo solo \"en caso de persecución que no sea motivada por delitos de derecho común\" [p4.s6].\n- El artículo 22.7 de la Convención Americana lo limita a la persecución \"por delitos políticos o comunes conexos con los políticos\" [p6.s5].\n- En el derecho interno, el artículo 36 de la Constitución reconoce el asilo político [a1].\n\nLas demás alternativas no son causas de exclusión previstas en el artículo 14 de la Declaración Universal. Ni el cruce irregular de la frontera (A), ni los motivos económicos (B), ni la falta de documentos (D) figuran entre las excepciones del numeral 2. Los motivos económicos (B) sí pueden restar fundamento a una solicitud, pero porque no hay persecución, no porque el artículo 14.2 los excluya [conocimiento propio].",
+ "usage": {
+  "input_tokens": 12980,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 679,
+  "output_tokens_details": {
+   "thinking_tokens": 186
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 186,
+ "stop_reason": "end_turn"
+}

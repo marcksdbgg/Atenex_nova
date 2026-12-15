@@ -1,0 +1,25 @@
+{
+ "case_id": "jnj-2024-conv002-M1-Q19",
+ "condition": "E1",
+ "mode": "batch",
+ "model": "claude-sonnet-5-5",
+ "text": "Respuesta: C\n\nEl juez de paz solo interviene en el proceso de hábeas corpus, según el Código Procesal Constitucional (Ley 31307, Nuevo Código Procesal Constitucional, vigente en 2024). La lógica es la siguiente:\n\n- **Hábeas corpus:** por la urgencia de proteger la libertad individual, el Código permite que, cuando no hay juez penal en el lugar, la demanda se presente ante otro juez, incluido el juez de paz letrado. Ese juez debe dictar de inmediato las medidas necesarias para hacer cesar la afectación. No recuerdo con certeza el número exacto del artículo, que se ubica en las reglas de competencia del Título sobre hábeas corpus.\n- **Amparo y hábeas data:** son de competencia del juez civil o mixto, y en segundo grado de la Sala Superior (arts. 51 y ss. del mismo Código). En ellos no interviene el juez de paz.\n- **Inconstitucionalidad:** es de conocimiento exclusivo del Tribunal Constitucional (art. 202.1 de la Constitución y art. 98 y ss. del Código Procesal Constitucional).",
+ "usage": {
+  "input_tokens": 208,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 1353,
+  "output_tokens_details": {
+   "thinking_tokens": 945
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 945,
+ "stop_reason": "end_turn"
+}

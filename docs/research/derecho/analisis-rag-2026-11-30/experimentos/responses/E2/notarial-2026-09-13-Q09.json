@@ -1,0 +1,25 @@
+{
+ "case_id": "notarial-2026-09-13-Q09",
+ "condition": "E2",
+ "mode": "batch",
+ "model": "claude-opus-5-5",
+ "text": "Respuesta: A\n\n**Fundamento:** el artículo 77 del Código Civil peruano establece que la existencia de la persona jurídica de derecho privado comienza el día de su inscripción en el registro respectivo, salvo disposición distinta de la ley.\n\n- **10 de diciembre de 2023:** el ingreso de la minuta a la notaría es solo un acto preparatorio y no otorga personalidad jurídica.\n- **18 de diciembre de 2023:** la firma de la escritura pública formaliza el acto constitutivo, pero tampoco crea la persona jurídica.\n- **01 de enero de 2024:** ninguna norma vincula el inicio de la existencia de la persona jurídica con el año calendario siguiente.\n\nLa inscripción tiene carácter constitutivo para las personas jurídicas de derecho privado, como la asociación de exalumnos (artículos 77 y 80 y siguientes del Código Civil). Por ello, la asociación existe desde el 29 de diciembre de 2023, fecha de su inscripción en los Registros Públicos.\n\nLos actos celebrados antes de la inscripción en nombre de la futura asociación quedan sujetos a su ratificación dentro de los tres meses siguientes a la inscripción. Si no se ratifican, quienes los celebraron responden de forma ilimitada y solidaria (artículo 77, segundo párrafo).",
+ "usage": {
+  "input_tokens": 382,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 600,
+  "output_tokens_details": {
+   "thinking_tokens": 128
+  },
+  "service_tier": "batch",
+  "inference_geo": "global",
+  "speed": "standard"
+ },
+ "thinking_tokens": 128,
+ "stop_reason": "end_turn"
+}
